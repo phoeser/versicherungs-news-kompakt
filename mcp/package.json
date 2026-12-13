@@ -1,0 +1,10 @@
+{
+  "name": "versicherungs-news-kompakt-mcp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  }
+}

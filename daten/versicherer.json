@@ -6,8 +6,19 @@
   "lizenzhinweis": "Zahlen stammen aus den verlinkten Quellen. Nutzung mit Quellenangabe 'Versicherungs News Kompakt' und Link auf die Originalquelle.",
   "markt": {
     "jahr": 2025,
-    "aufsicht_bafin": {"gesamt": 469, "leben": 77, "schaden_unfall": 193, "kranken": 43, "pensionskassen": 122, "pensionsfonds": 34},
-    "quelle": {"titel": "Cash.: BaFin-Jahresstatistik Erstversicherer 2025 (Zahlen aus dem BaFin-Jahresbericht 2025)", "url": "https://www.cash-online.de/a/bafin-jahresstatistik-erstversicherer-2025-markt-waechst-deutlich-731926/", "datum": "2026-11-27"}
+    "aufsicht_bafin": {
+      "gesamt": 469,
+      "leben": 77,
+      "schaden_unfall": 193,
+      "kranken": 43,
+      "pensionskassen": 122,
+      "pensionsfonds": 34
+    },
+    "quelle": {
+      "titel": "Cash.: BaFin-Jahresstatistik Erstversicherer 2025 (Zahlen aus dem BaFin-Jahresbericht 2025)",
+      "url": "https://www.cash-online.de/a/bafin-jahresstatistik-erstversicherer-2025-markt-waechst-deutlich-731926/",
+      "datum": "2026-11-27"
+    }
   },
   "sparten": {
     "leben": "Leben & Altersvorsorge",
@@ -16,7 +27,9 @@
     "kfz": "Kfz",
     "rechtsschutz": "Rechtsschutz",
     "rueck": "Rückversicherung",
-    "bausparen": "Bausparen & Bank"
+    "bausparen": "Bausparen & Bank",
+    "leben_kranken": "Leben & Kranken (zusammen)",
+    "international": "Ausland"
   },
   "rechtsformen": {
     "ag": "Aktiengesellschaft / Konzerntochter",
@@ -32,21 +45,59 @@
       "rechtsform": "ag",
       "rechtsform_text": "Aktiengesellschaft, Teil der genossenschaftlichen FinanzGruppe (DZ Bank)",
       "leitung": "Dr. Norbert Rollinger (Vorstandsvorsitzender)",
-      "sparten": ["leben", "kranken", "schaden_unfall", "kfz", "rueck"],
-      "marken": ["R+V", "R+V24", "KRAVAG", "Condor", "R+V Re", "Assimoco (Italien)"],
+      "sparten": [
+        "leben",
+        "kranken",
+        "schaden_unfall",
+        "kfz",
+        "rueck"
+      ],
+      "marken": [
+        "R+V",
+        "R+V24",
+        "KRAVAG",
+        "Condor",
+        "R+V Re",
+        "Assimoco (Italien)"
+      ],
       "vertrieb": "Volksbanken und Raiffeisenbanken, eigener Außendienst",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": 22800, "beitraege_vorjahr": 21000, "wachstum": 8.7,
+        "beitraege": 22800,
+        "beitraege_vorjahr": 21000,
+        "wachstum": 8.7,
         "beitraege_hinweis": "Gebuchte Bruttobeiträge der R+V Gruppe (HGB), davon Inland Erstversicherung 17,5 Mrd. Euro (+9,3 %)",
-        "sparten": {"leben": 8500, "schaden_unfall": 8000, "kranken": 1020, "rueck": 3400},
-        "ergebnis": 2200, "ergebnis_art": "Konzernergebnis vor Steuern (IFRS), Vorjahr 1,3 Mrd. Euro",
+        "sparten": {
+          "leben": 8500,
+          "schaden_unfall": 8000,
+          "kranken": 1020,
+          "rueck": 3400
+        },
+        "ergebnis": 2200,
+        "ergebnis_art": "Konzernergebnis vor Steuern (IFRS), Vorjahr 1,3 Mrd. Euro",
         "kunden": null,
         "mitarbeitende": 18174
       },
-      "verlauf": [{"jahr": 2024, "beitraege": 21000}, {"jahr": 2025, "beitraege": 22800}],
-      "quellen": [{"titel": "R+V, Pressemitteilung zur Bilanzpressekonferenz", "url": "https://www.ruv.de/newsroom/pressemitteilungen/2026-04-13-bilanzpressekonferenz", "datum": "2026-04-13"}],
-      "offen": ["Kundenzahl"]
+      "verlauf": [
+        {
+          "jahr": 2024,
+          "beitraege": 21000
+        },
+        {
+          "jahr": 2025,
+          "beitraege": 22800
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "R+V, Pressemitteilung zur Bilanzpressekonferenz",
+          "url": "https://www.ruv.de/newsroom/pressemitteilungen/2026-04-13-bilanzpressekonferenz",
+          "datum": "2026-04-13"
+        }
+      ],
+      "offen": [
+        "Kundenzahl"
+      ]
     },
     {
       "id": "debeka",
@@ -56,24 +107,55 @@
       "rechtsform": "vvag",
       "rechtsform_text": "Versicherungsverein auf Gegenseitigkeit",
       "leitung": "Thomas Brahm (Vorstandsvorsitzender)",
-      "sparten": ["kranken", "leben", "schaden_unfall", "bausparen"],
-      "marken": ["Debeka Kranken", "Debeka Leben", "Debeka Allgemeine", "Debeka Pensionskasse", "Debeka Bausparkasse"],
+      "sparten": [
+        "kranken",
+        "leben",
+        "schaden_unfall",
+        "bausparen"
+      ],
+      "marken": [
+        "Debeka Kranken",
+        "Debeka Leben",
+        "Debeka Allgemeine",
+        "Debeka Pensionskasse",
+        "Debeka Bausparkasse"
+      ],
       "vertrieb": "Angestellter Außendienst, Schwerpunkt öffentlicher Dienst",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": 14900, "beitraege_vorjahr": null, "wachstum": 13.2,
+        "beitraege": 14900,
+        "beitraege_vorjahr": null,
+        "wachstum": 13.2,
         "beitraege_hinweis": "Beitragseinnahmen der Gruppe, „knapp 15 Mrd. Euro“; Marktanteil 5,8 % (KIVI-Analyse, Platz 4)",
-        "sparten": {"kranken": 9700, "leben": 3900, "schaden_unfall": 1500},
-        "ergebnis": null, "ergebnis_art": null,
-        "kunden": 7600000, "kunden_hinweis": "Mitglieder, mit knapp 22 Mio. Verträgen",
+        "sparten": {
+          "kranken": 9700,
+          "leben": 3900,
+          "schaden_unfall": 1500
+        },
+        "ergebnis": null,
+        "ergebnis_art": null,
+        "kunden": 7600000,
+        "kunden_hinweis": "Mitglieder, mit knapp 22 Mio. Verträgen",
         "mitarbeitende": null
       },
       "verlauf": [],
       "quellen": [
-        {"titel": "Cash.: Starkes Wachstum, hohe Rückflüsse: Debeka legt 2025 zu", "url": "https://www.cash-online.de/a/starkes-wachstum-hohe-rueckfluesse-debeka-legt-2025-zu-715675/", "datum": "2026-04-09"},
-        {"titel": "Cash.: Debeka überholt Ergo und wird viertgrößter Versicherer (KIVI-Marktanteile 2025)", "url": "https://www.cash-online.de/a/debeka-viertgroesster-versicherer-deutschland-726538/", "datum": "2026-09-25"}
+        {
+          "titel": "Cash.: Starkes Wachstum, hohe Rückflüsse: Debeka legt 2025 zu",
+          "url": "https://www.cash-online.de/a/starkes-wachstum-hohe-rueckfluesse-debeka-legt-2025-zu-715675/",
+          "datum": "2026-04-09"
+        },
+        {
+          "titel": "Cash.: Debeka überholt Ergo und wird viertgrößter Versicherer (KIVI-Marktanteile 2025)",
+          "url": "https://www.cash-online.de/a/debeka-viertgroesster-versicherer-deutschland-726538/",
+          "datum": "2026-09-25"
+        }
       ],
-      "offen": ["Vorjahreswert absolut", "Ergebnis", "Mitarbeitende"]
+      "offen": [
+        "Vorjahreswert absolut",
+        "Ergebnis",
+        "Mitarbeitende"
+      ]
     },
     {
       "id": "axa-deutschland",
@@ -83,21 +165,41 @@
       "rechtsform": "ag",
       "rechtsform_text": "Aktiengesellschaft, Tochter der AXA SA (Paris)",
       "leitung": "Thilo Schumacher (CEO)",
-      "sparten": ["leben", "kranken", "schaden_unfall", "kfz"],
-      "marken": ["AXA", "DBV"],
+      "sparten": [
+        "leben",
+        "kranken",
+        "schaden_unfall",
+        "kfz"
+      ],
+      "marken": [
+        "AXA",
+        "DBV"
+      ],
       "vertrieb": "Ausschließlichkeitsvertrieb, Makler, Banken",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": 12700, "beitraege_vorjahr": null, "wachstum": 4.4,
+        "beitraege": 12700,
+        "beitraege_vorjahr": null,
+        "wachstum": 4.4,
         "beitraege_hinweis": "Beitragseinnahmen; Wachstum nach Sparten: Schaden/Unfall +6 %, Leben +3 %, Kranken +3 %",
         "sparten": {},
-        "ergebnis": 1057, "ergebnis_art": "Gewinn, +23 % zum Vorjahr",
+        "ergebnis": 1057,
+        "ergebnis_art": "Gewinn, +23 % zum Vorjahr",
         "kunden": 7200000,
         "mitarbeitende": null
       },
       "verlauf": [],
-      "quellen": [{"titel": "Börsen-Zeitung: Interview mit Thilo Schumacher zum Geschäftsjahr 2025", "url": "https://www.boersen-zeitung.de/banken-finanzen/der-mensch-soll-immer-noch-entscheiden", "datum": "2026-03-30"}],
-      "offen": ["Beiträge je Sparte absolut", "Mitarbeitende"]
+      "quellen": [
+        {
+          "titel": "Börsen-Zeitung: Interview mit Thilo Schumacher zum Geschäftsjahr 2025",
+          "url": "https://www.boersen-zeitung.de/banken-finanzen/der-mensch-soll-immer-noch-entscheiden",
+          "datum": "2026-03-30"
+        }
+      ],
+      "offen": [
+        "Beiträge je Sparte absolut",
+        "Mitarbeitende"
+      ]
     },
     {
       "id": "huk-coburg",
@@ -107,21 +209,50 @@
       "rechtsform": "vvag",
       "rechtsform_text": "Versicherungsverein auf Gegenseitigkeit (HUK-COBURG Haftpflicht-Unterstützungs-Kasse kraftfahrender Beamter Deutschlands a. G.)",
       "leitung": "Klaus-Jürgen Heitmann (Vorstandssprecher)",
-      "sparten": ["kfz", "schaden_unfall", "rechtsschutz", "kranken", "leben"],
-      "marken": ["HUK-COBURG", "HUK24", "VRK", "HUK-COBURG-Autowelt"],
+      "sparten": [
+        "kfz",
+        "schaden_unfall",
+        "rechtsschutz",
+        "kranken",
+        "leben"
+      ],
+      "marken": [
+        "HUK-COBURG",
+        "HUK24",
+        "VRK",
+        "HUK-COBURG-Autowelt"
+      ],
       "vertrieb": "Kundendienstbüros, Vertrauensleute, online (HUK24)",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": 11000, "beitraege_vorjahr": null, "wachstum": 10.2,
+        "beitraege": 11000,
+        "beitraege_vorjahr": null,
+        "wachstum": 10.2,
         "beitraege_hinweis": "Gebuchte Bruttobeiträge des Konzerns, rund 11,0 Mrd. Euro",
-        "sparten": {"kfz": 6300, "schaden_unfall": 1360, "rechtsschutz": 355.5, "kranken": 2110, "leben": 813},
-        "ergebnis": 992, "ergebnis_art": "Ergebnis vor Steuern, Vorjahr 541 Mio. Euro",
-        "kunden": 13600000, "kunden_hinweis": "Vorjahr 13,3 Mio.; 14,5 Mio. versicherte Fahrzeuge",
+        "sparten": {
+          "kfz": 6300,
+          "schaden_unfall": 1360,
+          "rechtsschutz": 355.5,
+          "kranken": 2110,
+          "leben": 813
+        },
+        "ergebnis": 992,
+        "ergebnis_art": "Ergebnis vor Steuern, Vorjahr 541 Mio. Euro",
+        "kunden": 13600000,
+        "kunden_hinweis": "Vorjahr 13,3 Mio.; 14,5 Mio. versicherte Fahrzeuge",
         "mitarbeitende": null
       },
       "verlauf": [],
-      "quellen": [{"titel": "HUK-COBURG, Bilanzmedienkonferenz 2026", "url": "https://www.huk.de/presse/nachrichten/aktuelles/bilanzmedienkonferenz-2026.html", "datum": "2026-03-24"}],
-      "offen": ["Mitarbeitende"]
+      "quellen": [
+        {
+          "titel": "HUK-COBURG, Bilanzmedienkonferenz 2026",
+          "url": "https://www.huk.de/presse/nachrichten/aktuelles/bilanzmedienkonferenz-2026.html",
+          "datum": "2026-03-24"
+        }
+      ],
+      "offen": [
+        "Mitarbeitende"
+      ]
     },
     {
       "id": "versicherungskammer",
@@ -131,21 +262,45 @@
       "rechtsform": "oeffentlich",
       "rechtsform_text": "Anstalt des öffentlichen Rechts, größter öffentlicher Versicherer",
       "leitung": "Dr. Frank Walthes (Vorstandsvorsitzender)",
-      "sparten": ["schaden_unfall", "leben", "kranken"],
-      "marken": ["Versicherungskammer Bayern", "SAARLAND Versicherungen", "Feuersozietät Berlin Brandenburg", "Bayerische Beamtenkrankenkasse", "Union Krankenversicherung", "Ostdeutsche Versicherung"],
+      "sparten": [
+        "schaden_unfall",
+        "leben",
+        "kranken"
+      ],
+      "marken": [
+        "Versicherungskammer Bayern",
+        "SAARLAND Versicherungen",
+        "Feuersozietät Berlin Brandenburg",
+        "Bayerische Beamtenkrankenkasse",
+        "Union Krankenversicherung",
+        "Ostdeutsche Versicherung"
+      ],
       "vertrieb": "Sparkassen, eigene Geschäftsstellen, Vermittler",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": 9570, "beitraege_vorjahr": null, "wachstum": 7.5,
+        "beitraege": 9570,
+        "beitraege_vorjahr": null,
+        "wachstum": 7.5,
         "beitraege_hinweis": "Beitragseinnahmen des Konzerns",
         "sparten": {},
-        "ergebnis": 523, "ergebnis_art": "Ergebnis vor Steuern, +21 %",
+        "ergebnis": 523,
+        "ergebnis_art": "Ergebnis vor Steuern, +21 %",
         "kunden": null,
         "mitarbeitende": null
       },
       "verlauf": [],
-      "quellen": [{"titel": "Börsen-Zeitung: Versicherungskammer startet schwungvoll", "url": "https://www.boersen-zeitung.de/banken-finanzen/kurzes-gespraech-mit-cfo-wird-in-text-eingearbeitet", "datum": "2026-03-26"}],
-      "offen": ["Beiträge je Sparte", "Kunden", "Mitarbeitende"]
+      "quellen": [
+        {
+          "titel": "Börsen-Zeitung: Versicherungskammer startet schwungvoll",
+          "url": "https://www.boersen-zeitung.de/banken-finanzen/kurzes-gespraech-mit-cfo-wird-in-text-eingearbeitet",
+          "datum": "2026-03-26"
+        }
+      ],
+      "offen": [
+        "Beiträge je Sparte",
+        "Kunden",
+        "Mitarbeitende"
+      ]
     },
     {
       "id": "provinzial",
@@ -155,20 +310,49 @@
       "rechtsform": "oeffentlich",
       "rechtsform_text": "Provinzial Holding AG, öffentlicher Versicherer der Sparkassen-Finanzgruppe",
       "leitung": "Dr. Wolfgang Breuer (Vorstandsvorsitzender)",
-      "sparten": ["schaden_unfall", "leben"],
-      "marken": ["Provinzial", "Lippische Landesbrandversicherung", "Hamburger Feuerkasse", "S-Direkt"],
+      "sparten": [
+        "schaden_unfall",
+        "leben"
+      ],
+      "marken": [
+        "Provinzial",
+        "Lippische Landesbrandversicherung",
+        "Hamburger Feuerkasse",
+        "S-Direkt"
+      ],
       "vertrieb": "Geschäftsstellen, Sparkassen",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": 7500, "beitraege_vorjahr": 7000, "wachstum": 6.4,
+        "beitraege": 7500,
+        "beitraege_vorjahr": 7000,
+        "wachstum": 6.4,
         "beitraege_hinweis": "Gebuchte Bruttobeitragseinnahmen; Schaden/Unfall erstmals über 5 Mrd. Euro (+7,6 %)",
-        "sparten": {"leben": 2200},
-        "ergebnis": 256, "ergebnis_art": "Jahresüberschuss nach Steuern, Vorjahr 165 Mio. Euro",
-        "kunden": 5290000, "kunden_hinweis": "darin rund 500.000 aus dem übernommenen Getsafe-Bestand",
+        "sparten": {
+          "leben": 2200
+        },
+        "ergebnis": 256,
+        "ergebnis_art": "Jahresüberschuss nach Steuern, Vorjahr 165 Mio. Euro",
+        "kunden": 5290000,
+        "kunden_hinweis": "darin rund 500.000 aus dem übernommenen Getsafe-Bestand",
         "mitarbeitende": 6516
       },
-      "verlauf": [{"jahr": 2024, "beitraege": 7000}, {"jahr": 2025, "beitraege": 7500}],
-      "quellen": [{"titel": "Cash.: Provinzial steigert Beitragseinnahmen auf 7,5 Milliarden Euro", "url": "https://www.cash-online.de/a/bilanz-2025-provinzial-steigert-beitragseinnahmen-auf-75-milliarden-euro-718712/", "datum": "2026-05-22"}],
+      "verlauf": [
+        {
+          "jahr": 2024,
+          "beitraege": 7000
+        },
+        {
+          "jahr": 2025,
+          "beitraege": 7500
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Cash.: Provinzial steigert Beitragseinnahmen auf 7,5 Milliarden Euro",
+          "url": "https://www.cash-online.de/a/bilanz-2025-provinzial-steigert-beitragseinnahmen-auf-75-milliarden-euro-718712/",
+          "datum": "2026-05-22"
+        }
+      ],
       "offen": []
     },
     {
@@ -179,21 +363,44 @@
       "rechtsform": "vvag",
       "rechtsform_text": "Gleichordnungskonzern mit Versicherungsvereinen auf Gegenseitigkeit an der Spitze",
       "leitung": "Torsten Uhlig (Vorsitzender der Vorstände)",
-      "sparten": ["kranken", "leben", "schaden_unfall", "kfz"],
-      "marken": ["SIGNAL IDUNA", "Deutscher Ring", "ADLER Versicherung", "HANSAINVEST"],
+      "sparten": [
+        "kranken",
+        "leben",
+        "schaden_unfall",
+        "kfz"
+      ],
+      "marken": [
+        "SIGNAL IDUNA",
+        "Deutscher Ring",
+        "ADLER Versicherung",
+        "HANSAINVEST"
+      ],
       "vertrieb": "Ausschließlichkeitsvertrieb, Schwerpunkt Handwerk und Handel",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": 7200, "beitraege_vorjahr": null, "wachstum": 3.1,
+        "beitraege": 7200,
+        "beitraege_vorjahr": null,
+        "wachstum": 3.1,
         "beitraege_hinweis": "Beitragseinnahmen der Gruppe",
         "sparten": {},
-        "ergebnis": 537.5, "ergebnis_art": "Gesamtergebnis, Vorjahr 553,7 Mio. Euro",
+        "ergebnis": 537.5,
+        "ergebnis_art": "Gesamtergebnis, Vorjahr 553,7 Mio. Euro",
         "kunden": null,
-        "mitarbeitende": 11000, "mitarbeitende_hinweis": "über 11.000, darunter rund 2.800 selbstständige Außendienstpartner"
+        "mitarbeitende": 11000,
+        "mitarbeitende_hinweis": "über 11.000, darunter rund 2.800 selbstständige Außendienstpartner"
       },
       "verlauf": [],
-      "quellen": [{"titel": "AUTOHAUS: Bilanz 2025: SIGNAL IDUNA mit geschichtsträchtigem Ergebnis", "url": "https://www.autohaus.de/nachrichten/schadenbusiness/bilanz-2025-signal-iduna-mit-geschichtstraechtigem-ergebnis-3813872", "datum": "2026-06-15"}],
-      "offen": ["Beiträge je Sparte", "Kunden"]
+      "quellen": [
+        {
+          "titel": "AUTOHAUS: Bilanz 2025: SIGNAL IDUNA mit geschichtsträchtigem Ergebnis",
+          "url": "https://www.autohaus.de/nachrichten/schadenbusiness/bilanz-2025-signal-iduna-mit-geschichtstraechtigem-ergebnis-3813872",
+          "datum": "2026-06-15"
+        }
+      ],
+      "offen": [
+        "Beiträge je Sparte",
+        "Kunden"
+      ]
     },
     {
       "id": "zurich-deutschland",
@@ -203,21 +410,51 @@
       "rechtsform": "ag",
       "rechtsform_text": "Tochter der Zurich Insurance Group (Zürich)",
       "leitung": "Dr. Carsten Schildknecht (Vorstandsvorsitzender)",
-      "sparten": ["schaden_unfall", "leben"],
-      "marken": ["Zurich", "DA Direkt", "Deutscher Herold"],
+      "sparten": [
+        "schaden_unfall",
+        "leben"
+      ],
+      "marken": [
+        "Zurich",
+        "DA Direkt",
+        "Deutscher Herold"
+      ],
       "vertrieb": "Agenturen, Makler, Banken (u. a. Deutsche Bank), Direktvertrieb",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": 6235, "beitraege_vorjahr": 5878, "wachstum": 6.1,
+        "beitraege": 6235,
+        "beitraege_vorjahr": 5878,
+        "wachstum": 6.1,
         "beitraege_hinweis": "Bruttobeiträge; Schaden/Unfall 3,488 Mrd. Euro (+11 %, Vorjahr 3,138 Mrd.)",
-        "sparten": {"schaden_unfall": 3488},
-        "ergebnis": 554, "ergebnis_art": "Betriebsergebnis (BOP), Vorjahr 344 Mio. Euro",
-        "kunden": 13000000, "kunden_hinweis": "über 13 Mio. (2018: 4,3 Mio.)",
+        "sparten": {
+          "schaden_unfall": 3488
+        },
+        "ergebnis": 554,
+        "ergebnis_art": "Betriebsergebnis (BOP), Vorjahr 344 Mio. Euro",
+        "kunden": 13000000,
+        "kunden_hinweis": "über 13 Mio. (2018: 4,3 Mio.)",
         "mitarbeitende": 5300
       },
-      "verlauf": [{"jahr": 2024, "beitraege": 5878}, {"jahr": 2025, "beitraege": 6235}],
-      "quellen": [{"titel": "Zurich Gruppe Deutschland, Pressemitteilung: Jubiläumsjahr 2025 mit Rekordergebnis", "url": "https://www.mynewsdesk.com/de/zurich-gruppe-deutschland/pressreleases/zurich-in-deutschland-jubilaeumsjahr-2025-mit-rekordergebnis-3443985", "datum": "2026-04-21"}],
-      "offen": ["Leben-Beiträge"]
+      "verlauf": [
+        {
+          "jahr": 2024,
+          "beitraege": 5878
+        },
+        {
+          "jahr": 2025,
+          "beitraege": 6235
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Zurich Gruppe Deutschland, Pressemitteilung: Jubiläumsjahr 2025 mit Rekordergebnis",
+          "url": "https://www.mynewsdesk.com/de/zurich-gruppe-deutschland/pressreleases/zurich-in-deutschland-jubilaeumsjahr-2025-mit-rekordergebnis-3443985",
+          "datum": "2026-04-21"
+        }
+      ],
+      "offen": [
+        "Leben-Beiträge"
+      ]
     },
     {
       "id": "devk",
@@ -227,22 +464,53 @@
       "rechtsform": "vvag",
       "rechtsform_text": "Versicherungsverein auf Gegenseitigkeit (Sozialeinrichtung der Deutschen Bahn)",
       "leitung": "Michael Knaup (Vorstandsvorsitzender seit 1.1.2026)",
-      "sparten": ["schaden_unfall", "kfz", "rechtsschutz", "leben", "kranken", "rueck"],
-      "marken": ["DEVK", "DEVK Re", "Echo Re"],
+      "sparten": [
+        "schaden_unfall",
+        "kfz",
+        "rechtsschutz",
+        "leben",
+        "kranken",
+        "rueck"
+      ],
+      "marken": [
+        "DEVK",
+        "DEVK Re",
+        "Echo Re"
+      ],
       "vertrieb": "Ausschließlichkeitsvertrieb, Sparda-Banken",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": 5750, "beitraege_vorjahr": null, "wachstum": 7.0,
+        "beitraege": 5750,
+        "beitraege_vorjahr": null,
+        "wachstum": 7.0,
         "beitraege_hinweis": "Gebuchte Bruttobeiträge der Gruppe inkl. Rückversicherung",
-        "sparten": {"schaden_unfall": 2800, "kfz": 1580, "rechtsschutz": 229, "leben": 1140, "kranken": 134, "rueck": 1410},
+        "sparten": {
+          "schaden_unfall": 2800,
+          "kfz": 1580,
+          "rechtsschutz": 229,
+          "leben": 1140,
+          "kranken": 134,
+          "rueck": 1410
+        },
         "sparten_hinweis": "Kfz ist Teil von Schaden/Unfall. Für Leben nennt die Quelle an anderer Stelle 783,8 Mio. Euro.",
-        "ergebnis": 136, "ergebnis_art": "Jahresüberschuss nach Steuern, Vorjahr 49 Mio. Euro",
-        "kunden": null, "vertraege": 14700000,
+        "ergebnis": 136,
+        "ergebnis_art": "Jahresüberschuss nach Steuern, Vorjahr 49 Mio. Euro",
+        "kunden": null,
+        "vertraege": 14700000,
         "mitarbeitende": null
       },
       "verlauf": [],
-      "quellen": [{"titel": "Cash.: Rekordjahr für die DEVK", "url": "https://www.cash-online.de/a/rekordjahr-fuer-die-devk-bestes-vertriebsergebnis-in-der-140-jaehrigen-geschichte-719802/", "datum": "2026-06-10"}],
-      "offen": ["Kunden", "Mitarbeitende"]
+      "quellen": [
+        {
+          "titel": "Cash.: Rekordjahr für die DEVK",
+          "url": "https://www.cash-online.de/a/rekordjahr-fuer-die-devk-bestes-vertriebsergebnis-in-der-140-jaehrigen-geschichte-719802/",
+          "datum": "2026-06-10"
+        }
+      ],
+      "offen": [
+        "Kunden",
+        "Mitarbeitende"
+      ]
     },
     {
       "id": "lvm",
@@ -252,21 +520,48 @@
       "rechtsform": "vvag",
       "rechtsform_text": "Landwirtschaftlicher Versicherungsverein Münster a. G.",
       "leitung": "Dr. Mathias Kleuker (Vorstandsvorsitzender)",
-      "sparten": ["kfz", "schaden_unfall", "kranken", "leben"],
-      "marken": ["LVM", "a.s.s. Rechtsschutz"],
+      "sparten": [
+        "kfz",
+        "schaden_unfall",
+        "kranken",
+        "leben"
+      ],
+      "marken": [
+        "LVM",
+        "a.s.s. Rechtsschutz"
+      ],
       "vertrieb": "Rund 2.100 Vertrauensleute und Agenturpartner",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": 5300, "beitraege_vorjahr": null, "wachstum": 8.9,
+        "beitraege": 5300,
+        "beitraege_vorjahr": null,
+        "wachstum": 8.9,
         "beitraege_hinweis": "Vorläufige Zahlen, „über 5,3 Mrd. Euro“; Leben nur laufender Beitrag",
-        "sparten": {"kfz": 1900, "schaden_unfall": 1100, "kranken": 510, "leben": 891},
-        "ergebnis": null, "ergebnis_art": null,
-        "kunden": 4000000, "kunden_hinweis": "fast 4 Mio., 15,5 Mio. Verträge",
-        "mitarbeitende": 4500, "mitarbeitende_hinweis": "Zentrale Münster und angestellter Außendienst; dazu rund 5.600 in den Agenturen"
+        "sparten": {
+          "kfz": 1900,
+          "schaden_unfall": 1100,
+          "kranken": 510,
+          "leben": 891
+        },
+        "ergebnis": null,
+        "ergebnis_art": null,
+        "kunden": 4000000,
+        "kunden_hinweis": "fast 4 Mio., 15,5 Mio. Verträge",
+        "mitarbeitende": 4500,
+        "mitarbeitende_hinweis": "Zentrale Münster und angestellter Außendienst; dazu rund 5.600 in den Agenturen"
       },
       "verlauf": [],
-      "quellen": [{"titel": "LVM, Pressemitteilung: vorläufige Geschäftszahlen 2025", "url": "https://www.lvm.de/dam/jcr:1cea769c-cdc9-4380-921e-3413ed92d4f1/115-pm-20260205-vorlaeufige-geschaeftszahlen%202026.2026-02-04-14-08-44.pdf", "datum": "2026-02-05"}],
-      "offen": ["Endgültige Zahlen", "Ergebnis"]
+      "quellen": [
+        {
+          "titel": "LVM, Pressemitteilung: vorläufige Geschäftszahlen 2025",
+          "url": "https://www.lvm.de/dam/jcr:1cea769c-cdc9-4380-921e-3413ed92d4f1/115-pm-20260205-vorlaeufige-geschaeftszahlen%202026.2026-02-04-14-08-44.pdf",
+          "datum": "2026-02-05"
+        }
+      ],
+      "offen": [
+        "Endgültige Zahlen",
+        "Ergebnis"
+      ]
     },
     {
       "id": "continentale",
@@ -276,21 +571,45 @@
       "rechtsform": "vvag",
       "rechtsform_text": "Versicherungsverein auf Gegenseitigkeit an der Spitze des Verbunds",
       "leitung": "Dr. Gerhard Schmitz (Vorstandsvorsitzender)",
-      "sparten": ["kranken", "leben", "schaden_unfall"],
-      "marken": ["Continentale", "EUROPA", "Mannheimer"],
+      "sparten": [
+        "kranken",
+        "leben",
+        "schaden_unfall"
+      ],
+      "marken": [
+        "Continentale",
+        "EUROPA",
+        "Mannheimer"
+      ],
       "vertrieb": "Ausschließlichkeit, Makler, Direktversicherung (EUROPA)",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": 5100, "beitraege_vorjahr": null, "wachstum": 7.3,
+        "beitraege": 5100,
+        "beitraege_vorjahr": null,
+        "wachstum": 7.3,
         "beitraege_hinweis": "Beitragseinnahmen, selbst abgeschlossenes Geschäft",
-        "sparten": {"kranken": 2090, "leben": 1600, "schaden_unfall": 1400},
-        "ergebnis": 692, "ergebnis_art": "Kapitalanlageergebnis",
+        "sparten": {
+          "kranken": 2090,
+          "leben": 1600,
+          "schaden_unfall": 1400
+        },
+        "ergebnis": 692,
+        "ergebnis_art": "Kapitalanlageergebnis",
         "kunden": null,
         "mitarbeitende": null
       },
       "verlauf": [],
-      "quellen": [{"titel": "Continentale, Pressemitteilung: 5-Milliarden-Euro-Marke überschritten", "url": "https://www.mynewsdesk.com/de/mannheimer/pressreleases/continentale-versicherungsverbund-5-milliarden-euro-marke-ueberschritten-3450984", "datum": "2026-06-01"}],
-      "offen": ["Kunden", "Mitarbeitende"]
+      "quellen": [
+        {
+          "titel": "Continentale, Pressemitteilung: 5-Milliarden-Euro-Marke überschritten",
+          "url": "https://www.mynewsdesk.com/de/mannheimer/pressreleases/continentale-versicherungsverbund-5-milliarden-euro-marke-ueberschritten-3450984",
+          "datum": "2026-06-01"
+        }
+      ],
+      "offen": [
+        "Kunden",
+        "Mitarbeitende"
+      ]
     },
     {
       "id": "sv-sparkassenversicherung",
@@ -300,24 +619,46 @@
       "rechtsform": "oeffentlich",
       "rechtsform_text": "Öffentlicher Versicherer der Sparkassen-Finanzgruppe in Baden-Württemberg, Hessen, Thüringen und Teilen von Rheinland-Pfalz",
       "leitung": "Dr. Andreas Jahn (Vorstandsvorsitzender)",
-      "sparten": ["schaden_unfall", "leben"],
-      "marken": ["SV SparkassenVersicherung"],
+      "sparten": [
+        "schaden_unfall",
+        "leben"
+      ],
+      "marken": [
+        "SV SparkassenVersicherung"
+      ],
       "vertrieb": "Rund 100 Sparkassen, BW-Bank, eigene Agenturen",
       "kennzahlen": {
         "jahr": 2024,
-        "beitraege": 3741.1, "beitraege_vorjahr": null, "wachstum": null,
+        "beitraege": 3741.1,
+        "beitraege_vorjahr": null,
+        "wachstum": null,
         "beitraege_hinweis": "Gebuchte Bruttobeiträge 2024 (inkl. Pensionsfonds). Für 2025 liegt bisher nur das Konzernergebnis vor: 147 Mio. Euro (Vorjahr 103,2 Mio.).",
-        "sparten": {"schaden_unfall": 2229.9, "leben": 1496.4},
-        "ergebnis": null, "ergebnis_art": null,
+        "sparten": {
+          "schaden_unfall": 2229.9,
+          "leben": 1496.4
+        },
+        "ergebnis": null,
+        "ergebnis_art": null,
         "kunden": 3500000,
-        "mitarbeitende": 5400, "mitarbeitende_hinweis": "mehr als 5.400 (2025)"
+        "mitarbeitende": 5400,
+        "mitarbeitende_hinweis": "mehr als 5.400 (2025)"
       },
       "verlauf": [],
       "quellen": [
-        {"titel": "SV Kompakt 2025 (Unternehmensprofil mit Zahlen 2024)", "url": "https://www.sparkassenversicherung.de/export/sites/svag/_resources/download_galerien/die_sv/geschaeftsberichte/SV_Kompakt_2025.pdf", "datum": "2025"},
-        {"titel": "Stuttgarter Zeitung: SV SparkassenVersicherung spart Hunderte Millionen bei Schäden", "url": "https://www.stuttgarter-zeitung.de/wirtschaft/starkes-neugeschaeft-kaum-unwetter-sv-sparkassenversicherung-spart-hunderte-millionen-bei-schaeden-78918778.html", "datum": "2026-03-12"}
+        {
+          "titel": "SV Kompakt 2025 (Unternehmensprofil mit Zahlen 2024)",
+          "url": "https://www.sparkassenversicherung.de/export/sites/svag/_resources/download_galerien/die_sv/geschaeftsberichte/SV_Kompakt_2025.pdf",
+          "datum": "2025"
+        },
+        {
+          "titel": "Stuttgarter Zeitung: SV SparkassenVersicherung spart Hunderte Millionen bei Schäden",
+          "url": "https://www.stuttgarter-zeitung.de/wirtschaft/starkes-neugeschaeft-kaum-unwetter-sv-sparkassenversicherung-spart-hunderte-millionen-bei-schaeden-78918778.html",
+          "datum": "2026-03-12"
+        }
       ],
-      "offen": ["Beiträge 2025"]
+      "offen": [
+        "Beiträge 2025"
+      ]
     },
     {
       "id": "barmeniagothaer",
@@ -327,21 +668,42 @@
       "rechtsform": "vvag",
       "rechtsform_text": "Versicherungsverein auf Gegenseitigkeit, 2025 aus der Fusion von Barmenia und Gothaer entstanden",
       "leitung": "Oliver Schoeller und Dr. Andreas Eurich (Co-CEOs)",
-      "sparten": ["kranken", "schaden_unfall", "leben"],
-      "marken": ["Barmenia", "Gothaer", "BarmeniaGothaer"],
+      "sparten": [
+        "kranken",
+        "schaden_unfall",
+        "leben"
+      ],
+      "marken": [
+        "Barmenia",
+        "Gothaer",
+        "BarmeniaGothaer"
+      ],
       "vertrieb": "Ausschließlichkeit, Makler, Kooperationen",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": null, "beitraege_vorjahr": null, "wachstum": 7.8,
+        "beitraege": null,
+        "beitraege_vorjahr": null,
+        "wachstum": 7.8,
         "beitraege_hinweis": "Wachstum nach Sparten: Kranken +8,9 %, Komposit +8,3 %, Leben +4,6 %. Ziel: 10 Mrd. Euro Beiträge bis 2028.",
         "sparten": {},
-        "ergebnis": 181, "ergebnis_art": "Jahresüberschuss inkl. Schwankungsrückstellung, Vorjahr 63 Mio. Euro",
+        "ergebnis": 181,
+        "ergebnis_art": "Jahresüberschuss inkl. Schwankungsrückstellung, Vorjahr 63 Mio. Euro",
         "kunden": null,
         "mitarbeitende": null
       },
       "verlauf": [],
-      "quellen": [{"titel": "Cash.: BarmeniaGothaer wächst schneller als der Markt", "url": "https://www.cash-online.de/a/ein-baerenstarkes-ergebnis-barmeniagothaer-waechst-schneller-als-der-markt-718722/", "datum": "2026-05-23"}],
-      "offen": ["Beiträge absolut", "Kunden", "Mitarbeitende"]
+      "quellen": [
+        {
+          "titel": "Cash.: BarmeniaGothaer wächst schneller als der Markt",
+          "url": "https://www.cash-online.de/a/ein-baerenstarkes-ergebnis-barmeniagothaer-waechst-schneller-als-der-markt-718722/",
+          "datum": "2026-05-23"
+        }
+      ],
+      "offen": [
+        "Beiträge absolut",
+        "Kunden",
+        "Mitarbeitende"
+      ]
     },
     {
       "id": "allianz-deutschland",
@@ -351,24 +713,53 @@
       "rechtsform": "ag",
       "rechtsform_text": "Aktiengesellschaft, Tochter der Allianz SE",
       "leitung": null,
-      "sparten": ["schaden_unfall", "kfz", "leben", "kranken"],
-      "marken": ["Allianz", "Allianz Direct", "Allianz Private Krankenversicherung", "Allianz Lebensversicherung"],
+      "sparten": [
+        "schaden_unfall",
+        "kfz",
+        "leben",
+        "kranken"
+      ],
+      "marken": [
+        "Allianz",
+        "Allianz Direct",
+        "Allianz Private Krankenversicherung",
+        "Allianz Lebensversicherung"
+      ],
       "vertrieb": "Agenturen, Makler, Banken, direkt (Allianz Direct)",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": null, "beitraege_vorjahr": null, "wachstum": null,
+        "beitraege": null,
+        "beitraege_vorjahr": null,
+        "wachstum": null,
         "beitraege_hinweis": "Allein die Allianz Lebensversicherungs-AG buchte 2025 Bruttobeiträge von 26,4 Mrd. Euro (Vorjahr 23,8 Mrd.). Die Gesamtsumme für Deutschland wird noch geprüft.",
-        "sparten": {"leben": 26369},
-        "ergebnis": null, "ergebnis_art": null,
+        "sparten": {
+          "leben": 26369
+        },
+        "ergebnis": null,
+        "ergebnis_art": null,
         "kunden": null,
         "mitarbeitende": null
       },
       "verlauf": [],
       "quellen": [
-        {"titel": "Allianz Lebensversicherungs-AG, Geschäftsbericht 2025", "url": "https://www.lobbyregister.bundestag.de/media/a4/73/742275/AZ-Leben_Geschaeftsbericht_2025.pdf", "datum": "2026"},
-        {"titel": "Allianz Deutschland: Zahlen, Fakten, Geschäftsberichte", "url": "https://www.allianz.de/unternehmen/zahlen-daten-fakten/", "datum": "2026"}
+        {
+          "titel": "Allianz Lebensversicherungs-AG, Geschäftsbericht 2025",
+          "url": "https://www.lobbyregister.bundestag.de/media/a4/73/742275/AZ-Leben_Geschaeftsbericht_2025.pdf",
+          "datum": "2026"
+        },
+        {
+          "titel": "Allianz Deutschland: Zahlen, Fakten, Geschäftsberichte",
+          "url": "https://www.allianz.de/unternehmen/zahlen-daten-fakten/",
+          "datum": "2026"
+        }
       ],
-      "offen": ["Gesamtbeiträge Deutschland", "Sach- und Krankenbeiträge 2025", "Leitung", "Kunden", "Mitarbeitende"]
+      "offen": [
+        "Gesamtbeiträge Deutschland",
+        "Sach- und Krankenbeiträge 2025",
+        "Leitung",
+        "Kunden",
+        "Mitarbeitende"
+      ]
     },
     {
       "id": "generali-deutschland",
@@ -378,24 +769,58 @@
       "rechtsform": "ag",
       "rechtsform_text": "Generali Deutschland AG, Tochter der Assicurazioni Generali (Triest)",
       "leitung": "Stefan Lehmann (CEO)",
-      "sparten": ["leben", "kranken", "schaden_unfall", "rechtsschutz", "bausparen"],
-      "marken": ["Generali", "CosmosDirekt", "Dialog", "ADVOCARD", "Deutsche Bausparkasse Badenia"],
+      "sparten": [
+        "leben",
+        "kranken",
+        "schaden_unfall",
+        "rechtsschutz",
+        "bausparen"
+      ],
+      "marken": [
+        "Generali",
+        "CosmosDirekt",
+        "Dialog",
+        "ADVOCARD",
+        "Deutsche Bausparkasse Badenia"
+      ],
       "vertrieb": "Exklusivpartner Deutsche Vermögensberatung (DVAG), Makler (Dialog), direkt (CosmosDirekt)",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": null, "beitraege_vorjahr": null, "wachstum": null,
-        "beitraege_hinweis": "Laut KIVI-Marktanteilsanalyse 2025 Platz 3 nach Beitragseinnahmen. Der absolute Betrag wird noch geprüft.",
+        "beitraege": 15500,
+        "beitraege_vorjahr": null,
+        "wachstum": null,
+        "beitraege_hinweis": "Beitragseinnahmen der Generali in Deutschland, „rund 15,5 Mrd. Euro“, laut Pressemitteilung zum Geschäftsjahr 2025 (das Jahr steht dort nicht ausdrücklich bei der Zahl). Laut KIVI-Analyse 2025 Platz 3.",
         "sparten": {},
-        "ergebnis": null, "ergebnis_art": null,
-        "kunden": null,
-        "mitarbeitende": 6581, "mitarbeitende_hinweis": "nur Generali Deutschland AG (Vorjahr 6.521)"
+        "ergebnis": null,
+        "ergebnis_art": null,
+        "kunden": 9000000,
+        "mitarbeitende": 6581,
+        "mitarbeitende_hinweis": "nur Generali Deutschland AG (Vorjahr 6.521)",
+        "kunden_hinweis": "mehr als 9 Mio. Kunden der Generali in Deutschland"
       },
       "verlauf": [],
       "quellen": [
-        {"titel": "Generali Deutschland AG, Geschäftsbericht 2025", "url": "https://www.lobbyregister.bundestag.de/media/fc/05/794532/Geschaeftsbericht-2025-Generali-Deutschland-AG.pdf", "datum": "2026"},
-        {"titel": "Cash.: Debeka überholt Ergo und wird viertgrößter Versicherer (KIVI-Ranking)", "url": "https://www.cash-online.de/a/debeka-viertgroesster-versicherer-deutschland-726538/", "datum": "2026-09-25"}
+        {
+          "titel": "CosmosDirekt, Pressemitteilung zum Geschäftsjahr 2025",
+          "url": "https://www.cosmosdirekt.de/resource/blob/717708/89bdfd15546f3ef8b6be2d7ccd223b27/2026-03-17-geschaeftsjahr-2025-pdf-data.pdf",
+          "datum": "2026-03-17"
+        },
+        {
+          "titel": "Generali Deutschland AG, Geschäftsbericht 2025",
+          "url": "https://www.lobbyregister.bundestag.de/media/fc/05/794532/Geschaeftsbericht-2025-Generali-Deutschland-AG.pdf",
+          "datum": "2026"
+        },
+        {
+          "titel": "Cash.: Debeka überholt Ergo und wird viertgrößter Versicherer (KIVI-Ranking)",
+          "url": "https://www.cash-online.de/a/debeka-viertgroesster-versicherer-deutschland-726538/",
+          "datum": "2026-09-25"
+        }
       ],
-      "offen": ["Beiträge", "Kunden", "Mitarbeitende Gruppe"]
+      "offen": [
+        "Beiträge je Sparte",
+        "Wachstum",
+        "Mitarbeitende Gruppe"
+      ]
     },
     {
       "id": "ergo-deutschland",
@@ -405,21 +830,62 @@
       "rechtsform": "ag",
       "rechtsform_text": "ERGO Group AG, Tochter der Munich Re",
       "leitung": null,
-      "sparten": ["leben", "kranken", "schaden_unfall", "rechtsschutz"],
-      "marken": ["ERGO", "DKV", "D.A.S.", "ERGO Reiseversicherung"],
+      "sparten": [
+        "leben",
+        "kranken",
+        "schaden_unfall",
+        "rechtsschutz"
+      ],
+      "marken": [
+        "ERGO",
+        "DKV",
+        "D.A.S.",
+        "ERGO Reiseversicherung"
+      ],
       "vertrieb": "Ausschließlichkeit, Makler, Banken, Direkt",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": null, "beitraege_vorjahr": null, "wachstum": null,
-        "beitraege_hinweis": "Laut KIVI-Marktanteilsanalyse 2025 Platz 5. Der Betrag für Deutschland wird noch geprüft; das ganze Geschäftsfeld ERGO (inkl. International) setzte 21,7 Mrd. Euro um.",
-        "sparten": {},
-        "ergebnis": 376, "ergebnis_art": "Ergebnis ERGO Deutschland, Vorjahr 509 Mio. Euro (belastet durch Steuer-Einmaleffekt); Schaden-Kosten-Quote 88,9 %",
+        "beitraege": 15032,
+        "beitraege_vorjahr": 14751,
+        "wachstum": 1.9,
+        "beitraege_hinweis": "Versicherungsumsatz nach IFRS 17 (nicht gebuchte Bruttobeiträge) des Segments ERGO Deutschland. Laut KIVI-Analyse 2025 Platz 5.",
+        "sparten": {
+          "leben_kranken": 10324,
+          "schaden_unfall": 4708
+        },
+        "ergebnis": 376,
+        "ergebnis_art": "Ergebnis ERGO Deutschland, Vorjahr 509 Mio. Euro (belastet durch Steuer-Einmaleffekt); Schaden-Kosten-Quote 88,9 %",
         "kunden": null,
-        "mitarbeitende": null
+        "mitarbeitende": 27843,
+        "mitarbeitende_hinweis": "Innendienst der ganzen ERGO Group inkl. Ausland"
       },
-      "verlauf": [],
-      "quellen": [{"titel": "Munich Re, Medieninformation zum Geschäftsjahr 2025", "url": "https://www.munichre.com/de/unternehmen/media-relations/medieninformationen-und-unternehmensnachrichten/medieninformationen/2026/medieninformation-2026-02-26.html", "datum": "2026-02-26"}],
-      "offen": ["Beiträge Deutschland", "Leitung", "Kunden", "Mitarbeitende"]
+      "verlauf": [
+        {
+          "jahr": 2024,
+          "beitraege": 14751
+        },
+        {
+          "jahr": 2025,
+          "beitraege": 15032
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "ERGO, Facts and figures",
+          "url": "https://ergo.com/en/company/about-ergo/facts-and-figures",
+          "datum": "2026"
+        },
+        {
+          "titel": "Munich Re, Medieninformation zum Geschäftsjahr 2025",
+          "url": "https://www.munichre.com/de/unternehmen/media-relations/medieninformationen-und-unternehmensnachrichten/medieninformationen/2026/medieninformation-2026-02-26.html",
+          "datum": "2026-02-26"
+        }
+      ],
+      "offen": [
+        "Gebuchte Bruttobeiträge",
+        "Leitung",
+        "Kunden"
+      ]
     },
     {
       "id": "ww",
@@ -429,21 +895,396 @@
       "rechtsform": "ag",
       "rechtsform_text": "Wüstenrot & Württembergische AG, börsennotiert",
       "leitung": "Jürgen A. Junker (CEO)",
-      "sparten": ["schaden_unfall", "kfz", "leben", "kranken", "bausparen"],
-      "marken": ["Württembergische", "Wüstenrot", "Adam Riese"],
+      "sparten": [
+        "schaden_unfall",
+        "kfz",
+        "leben",
+        "kranken",
+        "bausparen"
+      ],
+      "marken": [
+        "Württembergische",
+        "Wüstenrot",
+        "Adam Riese"
+      ],
       "vertrieb": "Ausschließlichkeit, Makler, Kooperationen, digital (Adam Riese)",
       "kennzahlen": {
         "jahr": 2025,
-        "beitraege": null, "beitraege_vorjahr": null, "wachstum": null,
+        "beitraege": null,
+        "beitraege_vorjahr": null,
+        "wachstum": null,
         "beitraege_hinweis": "Bauspar-Neugeschäft brutto 11,07 Mrd. Euro (Marktanteil knapp 18 %). Gebuchte Versicherungsbeiträge werden noch geprüft.",
         "sparten": {},
-        "ergebnis": 121, "ergebnis_art": "Konzernergebnis IFRS, Vorjahr 35 Mio. Euro",
+        "ergebnis": 121,
+        "ergebnis_art": "Konzernergebnis IFRS, Vorjahr 35 Mio. Euro",
         "kunden": null,
         "mitarbeitende": null
       },
       "verlauf": [],
-      "quellen": [{"titel": "Cash.: W&W steigert Gewinn deutlich und baut Marktposition aus", "url": "https://www.cash-online.de/a/ww-steigert-gewinn-deutlich-und-baut-marktposition-aus-714986/", "datum": "2026-03-29"}],
-      "offen": ["Beiträge", "Kunden", "Mitarbeitende"]
+      "quellen": [
+        {
+          "titel": "Cash.: W&W steigert Gewinn deutlich und baut Marktposition aus",
+          "url": "https://www.cash-online.de/a/ww-steigert-gewinn-deutlich-und-baut-marktposition-aus-714986/",
+          "datum": "2026-03-29"
+        }
+      ],
+      "offen": [
+        "Beiträge",
+        "Kunden",
+        "Mitarbeitende"
+      ]
+    },
+    {
+      "id": "hansemerkur",
+      "name": "HanseMerkur",
+      "kurz": "HanseMerkur",
+      "sitz": "Hamburg",
+      "rechtsform": "vvag",
+      "rechtsform_text": "Versicherungsgruppe mit der HanseMerkur Krankenversicherung a. G. an der Spitze",
+      "leitung": "Eberhard Sautter (Vorstandsvorsitzender)",
+      "sparten": [
+        "kranken",
+        "leben",
+        "schaden_unfall"
+      ],
+      "marken": [
+        "HanseMerkur",
+        "HanseMerkur Reiseversicherung"
+      ],
+      "vertrieb": "Makler, Ausschließlichkeit, Kooperationen, online",
+      "kennzahlen": {
+        "jahr": 2025,
+        "beitraege": 3550,
+        "beitraege_vorjahr": null,
+        "wachstum": 20.6,
+        "beitraege_hinweis": "Beitragseinnahmen der Gruppe; Schaden, Unfall und Tier 278,9 Mio. Euro (+38,3 %), davon rund 178 Mio. Euro Tierversicherung",
+        "sparten": {
+          "schaden_unfall": 278.9
+        },
+        "ergebnis": 125.5,
+        "ergebnis_art": "Konzernjahresüberschuss",
+        "kunden": null,
+        "mitarbeitende": null
+      },
+      "verlauf": [],
+      "quellen": [
+        {
+          "titel": "Cash.: Hanse Merkur mit Bilanzrekord 2025",
+          "url": "https://www.cash-online.de/a/hanse-merkur-bilanz-2025-mit-rekord-massiv-vom-branchentrend-losgeloest-717863/",
+          "datum": "2026-05-08"
+        }
+      ],
+      "offen": [
+        "Kranken- und Lebenbeiträge",
+        "Kunden (über 334.000 Vollversicherte in der PKV)",
+        "Mitarbeitende"
+      ]
+    },
+    {
+      "id": "vhv",
+      "name": "VHV Gruppe",
+      "kurz": "VHV",
+      "sitz": "Hannover",
+      "rechtsform": "vvag",
+      "rechtsform_text": "VHV Vereinigte Hannoversche Versicherung a. G. an der Spitze der Gruppe",
+      "leitung": "Thomas Voigt (Vorstandsvorsitzender)",
+      "sparten": [
+        "kfz",
+        "schaden_unfall",
+        "leben"
+      ],
+      "marken": [
+        "VHV Versicherungen",
+        "Hannoversche",
+        "VHV International"
+      ],
+      "vertrieb": "Makler, Vermittler, direkt (Hannoversche)",
+      "kennzahlen": {
+        "jahr": 2025,
+        "beitraege": 4500,
+        "beitraege_vorjahr": null,
+        "wachstum": 8.3,
+        "beitraege_hinweis": "Gebuchte Bruttobeiträge der Gruppe; Schaden/Unfall enthält Kfz",
+        "sparten": {
+          "schaden_unfall": 3200,
+          "kfz": 2000,
+          "leben": 1035.4,
+          "international": 538.7
+        },
+        "sparten_hinweis": "Kfz ist Teil von Schaden/Unfall (VHV Allgemeine).",
+        "ergebnis": 194.8,
+        "ergebnis_art": "Konzernjahresüberschuss; operatives Ergebnis 408,4 Mio. Euro",
+        "kunden": null,
+        "vertraege": 12900000,
+        "mitarbeitende": null
+      },
+      "verlauf": [],
+      "quellen": [
+        {
+          "titel": "VHV Gruppe, Pressemitteilung zum Geschäftsjahr 2025",
+          "url": "https://www.vhv-gruppe.de/en/newsroom/news/financial-year-2025-vhv-group-maintains-successful-growth-trajectory",
+          "datum": "2026-04-14"
+        }
+      ],
+      "offen": [
+        "Kunden (12,9 Mio. Verträge)",
+        "Mitarbeitende"
+      ]
+    },
+    {
+      "id": "alh",
+      "name": "ALH Gruppe (Alte Leipziger – Hallesche)",
+      "kurz": "ALH",
+      "sitz": "Oberursel und Stuttgart",
+      "rechtsform": "vvag",
+      "rechtsform_text": "Gleichordnungskonzern mit Alte Leipziger Lebensversicherung a. G. und Hallesche Krankenversicherung a. G.",
+      "leitung": "Dr. Christoph Bohn (Vorstandsvorsitzender)",
+      "sparten": [
+        "leben",
+        "kranken",
+        "schaden_unfall",
+        "bausparen"
+      ],
+      "marken": [
+        "Alte Leipziger",
+        "Hallesche",
+        "Alte Leipziger Bauspar"
+      ],
+      "vertrieb": "Überwiegend Makler und Mehrfachagenten",
+      "kennzahlen": {
+        "jahr": 2025,
+        "beitraege": null,
+        "beitraege_vorjahr": null,
+        "wachstum": null,
+        "beitraege_hinweis": "„Knapp 6 Mrd. Euro“ Beitragseinnahmen laut Bericht; der genaue Wert wird nachgetragen.",
+        "sparten": {
+          "leben": 3100,
+          "kranken": 1800
+        },
+        "sparten_hinweis": "Leben „über 3,1 Mrd. Euro“ (+15 %), Kranken „rund 1,8 Mrd. Euro“.",
+        "ergebnis": null,
+        "ergebnis_art": null,
+        "kunden": null,
+        "mitarbeitende": null
+      },
+      "verlauf": [],
+      "quellen": [
+        {
+          "titel": "Cash.: ALH wächst kräftig",
+          "url": "https://www.cash-online.de/a/alh-waechst-kraeftig-doch-kranken-und-sachgeschaeft-setzen-den-konzern-unter-druck-716384/",
+          "datum": "2026-04-16"
+        }
+      ],
+      "offen": [
+        "Genauer Gesamtwert",
+        "Sachbeiträge",
+        "Ergebnis",
+        "Kunden",
+        "Mitarbeitende"
+      ]
+    },
+    {
+      "id": "vgh",
+      "name": "VGH Versicherungen",
+      "kurz": "VGH",
+      "sitz": "Hannover",
+      "rechtsform": "oeffentlich",
+      "rechtsform_text": "Öffentlicher Versicherer in Niedersachsen (Landschaftliche Brandkasse Hannover mit Töchtern)",
+      "leitung": "Dr. Ulrich Knemeyer (Vorstandsvorsitzender)",
+      "sparten": [
+        "schaden_unfall",
+        "leben",
+        "kranken"
+      ],
+      "marken": [
+        "VGH",
+        "Provinzial Lebensversicherung Hannover",
+        "Provinzial Krankenversicherung Hannover"
+      ],
+      "vertrieb": "Vertretungen, Sparkassen",
+      "kennzahlen": {
+        "jahr": 2025,
+        "beitraege": 3137,
+        "beitraege_vorjahr": 2941,
+        "wachstum": 6.7,
+        "beitraege_hinweis": "Beitragseinnahmen des Konzerns; Schaden/Unfall im selbst abgeschlossenen Geschäft",
+        "sparten": {
+          "schaden_unfall": 1528,
+          "leben": 491,
+          "kranken": 120
+        },
+        "ergebnis": 294,
+        "ergebnis_art": "Brutto-Überschuss vor Steuern und RfB-Zuführung, Vorjahr 288 Mio. Euro",
+        "kunden": null,
+        "mitarbeitende": null
+      },
+      "verlauf": [
+        {
+          "jahr": 2024,
+          "beitraege": 2941
+        },
+        {
+          "jahr": 2025,
+          "beitraege": 3137
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Cash.: VGH wächst 2025 in allen drei Sparten",
+          "url": "https://www.cash-online.de/a/solide-bilanz-vgh-waechst-2025-in-allen-drei-sparten-720666/",
+          "datum": "2026-06-22"
+        }
+      ],
+      "offen": [
+        "Kunden",
+        "Mitarbeitende"
+      ]
+    },
+    {
+      "id": "arag",
+      "name": "ARAG Konzern",
+      "kurz": "ARAG",
+      "sitz": "Düsseldorf",
+      "rechtsform": "ag",
+      "rechtsform_text": "ARAG SE, Familienunternehmen",
+      "leitung": "Dr. Renko Dirksen (Vorstandsvorsitzender)",
+      "sparten": [
+        "rechtsschutz",
+        "kranken",
+        "schaden_unfall",
+        "international"
+      ],
+      "marken": [
+        "ARAG"
+      ],
+      "vertrieb": "Ausschließlichkeit, Makler, Kooperationen, direkt",
+      "kennzahlen": {
+        "jahr": 2025,
+        "beitraege": 3160,
+        "beitraege_vorjahr": 2790,
+        "wachstum": 13.2,
+        "beitraege_hinweis": "Beitragseinnahmen des Konzerns inkl. Ausland; Inland 1,75 Mrd. Euro (+13 %), Ausland 1,41 Mrd. Euro",
+        "sparten": {
+          "rechtsschutz": 1820,
+          "kranken": 886.3,
+          "schaden_unfall": 430
+        },
+        "ergebnis": 88.7,
+        "ergebnis_art": "Jahresüberschuss, Vorjahr 75,9 Mio. Euro",
+        "kunden": null,
+        "vertraege": 14000000,
+        "mitarbeitende": 6500,
+        "mitarbeitende_hinweis": "in 18 Ländern"
+      },
+      "verlauf": [
+        {
+          "jahr": 2024,
+          "beitraege": 2790
+        },
+        {
+          "jahr": 2025,
+          "beitraege": 3160
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "ARAG, Pressemitteilung zur Bilanzpressekonferenz 2026",
+          "url": "https://www.arag.com/assets/document/pm_bpk_2026.pdf",
+          "datum": "2026-05-20"
+        }
+      ],
+      "offen": [
+        "Kunden (14 Mio. Verträge)"
+      ]
+    },
+    {
+      "id": "nuernberger",
+      "name": "NÜRNBERGER Versicherung",
+      "kurz": "NÜRNBERGER",
+      "sitz": "Nürnberg",
+      "rechtsform": "ag",
+      "rechtsform_text": "Konzern unter der NÜRNBERGER Beteiligungs-AG",
+      "leitung": "Harald Rosenberger (Vorstandsvorsitzender)",
+      "sparten": [
+        "leben",
+        "kranken",
+        "schaden_unfall"
+      ],
+      "marken": [
+        "NÜRNBERGER"
+      ],
+      "vertrieb": "Ausschließlichkeit, Makler, Banken",
+      "kennzahlen": {
+        "jahr": 2025,
+        "beitraege": 3520,
+        "beitraege_vorjahr": null,
+        "wachstum": null,
+        "beitraege_hinweis": "Gebuchte Bruttobeiträge, leicht unter dem Vorjahr",
+        "sparten": {},
+        "ergebnis": 46.8,
+        "ergebnis_art": "Konzernergebnis; Schaden/Unfall -38,2 Mio. Euro (Vorjahr -157 Mio.)",
+        "kunden": null,
+        "mitarbeitende": 3800
+      },
+      "verlauf": [],
+      "quellen": [
+        {
+          "titel": "NÜRNBERGER, Presseinformation vom 2. Juni 2026",
+          "url": "https://www.nuernberger.com/medien/pdf/media-relations/presseinformationen/pin2026/nuernberger-versicherung-blickt-mit-grossem-optimismus-in-die-zukunft-2.pdf",
+          "datum": "2026-06-02"
+        }
+      ],
+      "offen": [
+        "Beiträge je Sparte",
+        "Kunden"
+      ]
+    },
+    {
+      "id": "hdi-deutschland",
+      "name": "HDI Deutschland (Talanx)",
+      "kurz": "HDI",
+      "sitz": "Hannover",
+      "rechtsform": "ag",
+      "rechtsform_text": "Privat- und Firmenversicherung Deutschland der Talanx AG",
+      "leitung": null,
+      "sparten": [
+        "schaden_unfall",
+        "kfz",
+        "leben"
+      ],
+      "marken": [
+        "HDI",
+        "TARGO Versicherung",
+        "neue leben",
+        "PB Versicherung"
+      ],
+      "vertrieb": "Ausschließlichkeit, Makler, Bankpartner",
+      "kennzahlen": {
+        "jahr": 2025,
+        "beitraege": 3300,
+        "beitraege_vorjahr": null,
+        "wachstum": null,
+        "beitraege_hinweis": "Versicherungsumsatz nach IFRS 17 des Talanx-Segments Privat- und Firmenversicherung Deutschland, gesunken wegen einer beendeten Kooperation. Das Industriegeschäft (HDI Global) ist nicht enthalten.",
+        "sparten": {},
+        "ergebnis": 173,
+        "ergebnis_art": "Beitrag zum Talanx-Konzernergebnis (+6 %); Schaden-Kosten-Quote 91,8 %",
+        "kunden": null,
+        "mitarbeitende": null
+      },
+      "verlauf": [],
+      "quellen": [
+        {
+          "titel": "Cash.: Rekordergebnis für 2025: Talanx erhöht die Dividende",
+          "url": "https://www.cash-online.de/a/rekordergebnis-fuer-2025-talanx-steigert-gewinn-deutlich-und-erhoeht-die-dividende-um-33-prozent-714166/",
+          "datum": "2026-03-18"
+        }
+      ],
+      "offen": [
+        "Gebuchte Bruttobeiträge",
+        "Leitung",
+        "Kunden",
+        "Mitarbeitende"
+      ]
     }
   ]
 }

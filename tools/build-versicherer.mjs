@@ -89,7 +89,7 @@ const uebersicht = kopf('Versicherer-Datenbank: Steckbriefe der Versicherer in D
 <div class="sec-head"><div><p class="kicker">Ranking</p><h2>Beitragseinnahmen ${RJ} in Mrd. Euro</h2></div></div>
 <div class="scard">
 ${rangHtml}
-<p class="meta vnote">Nur Gruppen mit belegtem Gesamtwert ${RJ}. Die Gruppen grenzen unterschiedlich ab (mit oder ohne Rückversicherung und Ausland), siehe Hinweis im Steckbrief. Allianz, Generali und ERGO fehlen noch, weil ihr Deutschland-Wert für ${RJ} noch geprüft wird.</p>
+<p class="meta vnote">Nur Gruppen mit belegtem Gesamtwert ${RJ}. Die Gruppen grenzen unterschiedlich ab (mit oder ohne Rückversicherung und Ausland), siehe Hinweis im Steckbrief. Noch ohne belegten Gesamtwert: ${db.versicherer.filter(v => v.kennzahlen.beitraege == null).map(v => v.kurz).join(', ')}.</p>
 </div>
 
 <div class="sec-head" id="liste"><div><p class="kicker">Alle Steckbriefe</p><h2>${db.versicherer.length} Versicherungsgruppen <small class="vanz" id="anz"></small></h2></div><a href="../daten/versicherer.json">Rohdaten (JSON)</a></div>
@@ -149,7 +149,7 @@ const steckbrief = v => {
 <ul class="stats vstats">
 ${kachel(`Beitragseinnahmen ${k.jahr}`, geld(k.beitraege), k.beitraege_vorjahr ? `Vorjahr ${geld(k.beitraege_vorjahr)}` : null)}
 ${kachel('Wachstum zum Vorjahr', pct(k.wachstum), null)}
-${kachel('Kunden', anzahl(k.kunden), k.kunden_hinweis || null)}
+${kachel('Kunden', anzahl(k.kunden), k.kunden_hinweis || (k.vertraege ? `${anzahl(k.vertraege)} Verträge` : null))}
 ${kachel('Mitarbeitende', anzahl(k.mitarbeitende), k.mitarbeitende_hinweis || null)}
 ${kachel('Ergebnis', geld(k.ergebnis), k.ergebnis_art || null)}
 </ul>
