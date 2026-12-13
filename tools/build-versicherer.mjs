@@ -24,13 +24,14 @@ const rang = db.versicherer.filter(v => v.kennzahlen.beitraege != null && v.kenn
   .sort((a, b) => b.kennzahlen.beitraege - a.kennzahlen.beitraege);
 const sortiert = [...db.versicherer].sort((a, b) => (b.kennzahlen.beitraege ?? -1) - (a.kennzahlen.beitraege ?? -1) || a.name.localeCompare(b.name, 'de'));
 
+const SITE = 'https://versicherungs-news-kompakt.de';
 const ICON = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%230c0a16%22/%3E%3Cpath d=%22M8 9.5a2.5 2.5 0 0 1 2.5-2.5h11a2.5 2.5 0 0 1 2.5 2.5v9a2.5 2.5 0 0 1-2.5 2.5H15l-4.6 3.8V21a2.4 2.4 0 0 1-2.4-2.5z%22 fill=%22none%22 stroke=%22%238f6bff%22 stroke-width=%222.3%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M12 12.4h8M12 16.2h5%22 stroke=%22%23c38bff%22 stroke-width=%222.1%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2224.4%22 cy=%2224.2%22 r=%222.7%22 fill=%22%238f6bff%22 stroke=%22%230c0a16%22 stroke-width=%221.4%22/%3E%3C/svg%3E';
 const kopf = (titel, beschreibung, tiefe, extra = '') => {
   const up = '../'.repeat(tiefe);
   return `<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(titel)}</title><meta name="description" content="${esc(beschreibung)}"><meta name="theme-color" content="#0c0a16">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Versicherungs News Kompakt"><meta property="og:title" content="${esc(titel)}"><meta property="og:description" content="${esc(beschreibung)}"><meta property="og:image" content="https://phoeser.github.io/versicherungs-news-kompakt/img/cover.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Versicherungs News Kompakt"><meta property="og:title" content="${esc(titel)}"><meta property="og:description" content="${esc(beschreibung)}"><meta property="og:image" content="${SITE}/img/cover.png">
 <link rel="icon" href="${ICON}">
 <link rel="stylesheet" href="${up}style.css"><link rel="stylesheet" href="${up}versicherer.css"><script>try{var t=localStorage.getItem('vnk-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 ${extra}</head><body>
@@ -70,7 +71,7 @@ const zeile = v => {
 
 const m = db.markt.aufsicht_bafin;
 const uebersicht = kopf('Versicherer-Datenbank: Steckbriefe der Versicherer in Deutschland – Versicherungs News Kompakt',
-  'Steckbriefe der großen Versicherungsgruppen in Deutschland: Sparten, Beitragseinnahmen, Wachstum, Kunden und Mitarbeitende, jede Zahl mit Quelle.', 1) + `
+  'Steckbriefe der großen Versicherungsgruppen in Deutschland: Sparten, Beitragseinnahmen, Wachstum, Kunden und Mitarbeitende, jede Zahl mit Quelle.', 1, `<link rel="canonical" href="${SITE}/versicherer/">\n`) + `
 <main class="wrap">
 <section class="vhero">
 <p class="kicker">Versicherer-Datenbank · Stand ${stand}</p>
@@ -138,7 +139,7 @@ const steckbrief = v => {
   if (k.mitarbeitende) ld.numberOfEmployees = { '@type': 'QuantitativeValue', value: k.mitarbeitende };
   const beschreibung = `${v.name} im Steckbrief: Sitz ${v.sitz}, Sparten ${v.sparten.map(s => SP[s]).join(', ')}${k.beitraege ? `, Beitragseinnahmen ${k.jahr} ${geld(k.beitraege)}` : ''}. Mit Quellen.`;
   return kopf(`${v.name}: Steckbrief mit Zahlen ${k.jahr} – Versicherungs News Kompakt`, beschreibung, 2,
-    `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`) + `
+    `<link rel="canonical" href="${SITE}/versicherer/${v.id}/">\n<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`) + `
 <main class="wrap">
 <section class="vhero">
 <p class="meta crumbs"><a href="../../">Start</a> › <a href="../">Versicherer</a> › ${esc(v.kurz)}</p>
