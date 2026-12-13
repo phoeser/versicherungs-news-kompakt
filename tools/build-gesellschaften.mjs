@@ -85,7 +85,7 @@ const SEITE_TYP = Object.fromEntries(SPARTEN_SEITEN.filter(s => s.typ).map(s => 
 const KURZ = { solvenzquote: 'Solvenz­quote', verd_bbe: 'Beiträge', verd_nbe: 'Netto-Beiträge', vertraege_tsd: 'Verträge', durchschnittsbeitrag_eur: 'Ø-Beitrag', combined_ratio_brutto: 'CR brutto', combined_ratio_netto: 'CR netto',
   schadenquote_brutto: 'Schaden­quote', schadenquote_netto: 'Schaden­quote netto', kostenquote_brutto: 'Kosten­quote', kostenquote_netto: 'Kosten­quote netto', nettoergebnis: 'Netto­ergebnis',
   vt_ergebnis_nach_schwr: 'Vt. Ergebnis n. SchwR', vt_ergebnis_vor_schwr: 'Vt. Ergebnis v. SchwR', schadenrueckstellungsquote_brutto: 'Rück­stellungs­quote', schwankungsrueckstellungsquote: 'Schwank.-Rückst.',
-  kapitalanlagen: 'Kapital­anlagen', lfd_verzinsung: 'Lfd. Verz.', nettoverzinsung: 'Netto­verz.', jahresergebnis_quote: 'Ergebnis­quote', neugeschaeft_vs: 'Neu­geschäft', bestand_vs: 'Bestand',
+  kapitalanlagen: 'Kapital­anlagen', lfd_verzinsung: 'Lfd. Verz.', nettoverzinsung: 'Netto­verz.', jahresergebnis_quote: 'Ergebnis­quote', neugeschaeft_vs: 'Neu­geschäft (Vers.-Summe)', bestand_vs: 'Bestand (Vers.-Summe)',
   stornoquote: 'Storno', abschlusskostenquote: 'Abschluss­kosten', verwaltungskostenquote: 'Verwaltungs­kosten', rfb_zufuehrungsquote: 'RfB-Zuführung', versicherte_personen: 'Versicherte',
   leistungsquote: 'Leistungs­quote', bre_erfolgsabhaengig: 'BRE erfolgsabh.', bre_erfolgsunabhaengig: 'BRE erfolgsunabh.', rfb_entnahmequote: 'Aus RfB', bilanzsumme: 'Bilanz­summe',
   anwaerter: 'Anwärter', rentner: 'Rentner', ueberschuss_quote: 'Über­schuss', kapitalanlagen_arbeitnehmer: 'KA Arbeit­nehmer', nettoverzinsung_arbeitnehmer: 'Netto­verz. AN' };
@@ -176,7 +176,7 @@ ${zwRows ? `<h2>Sparten ${J}: Beiträge, Verträge und Combined Ratio</h2>
 ${bsRows ? `<h2>Beschwerden bei der BaFin</h2>
 <div class="vtab-wrap"><table class="vtab gtab"><thead><tr><th scope="col">Sparte</th><th scope="col" class="num">Beschwerden ${J}</th><th scope="col" class="num">Bestand</th><th scope="col" class="num">je 100.000</th><th scope="col" class="num">je 100.000 (${VJ})</th></tr></thead><tbody>${bsRows}</tbody></table></div>
 <p class="meta vnote">Von der BaFin abschließend bearbeitete Beschwerden; ob sie begründet waren, sagt die Statistik nicht. Bestand zum Ende des Vorjahres, nur bei mehr als 10 Mio. Euro Beiträgen in der Sparte.</p>` : ''}
-${!sv ? `<h2>Solvenzquote</h2><p class="vmute">Die Solvenzquote (Bedeckung der Solvenzkapitalanforderung nach Solvency II) tragen wir aus dem Bericht über Solvabilität und Finanzlage (SFCR) der Gesellschaft nach.</p>` : `<h2>Solvenzquote</h2><p>${esc(de(sv.quote, 1))} % im Geschäftsjahr ${esc(sv.jahr)}${sv.ohne_uebergang != null ? `, ohne Übergangsmaßnahmen ${esc(de(sv.ohne_uebergang, 1))} %` : ''}${sv.eigenmittel != null ? `. Anrechnungsfähige Eigenmittel ${esc(mio(sv.eigenmittel))}, SCR ${esc(mio(sv.scr))}` : ''}.</p>`}
+${!sv ? `<h2>Solvenzquote</h2><p class="vmute">Die Solvenzquote (Bedeckung der Solvenzkapitalanforderung nach Solvency II) tragen wir aus dem Bericht über Solvabilität und Finanzlage (SFCR) der Gesellschaft nach.</p>` : `<h2>Solvenzquote</h2><p>${esc(de(sv.quote, 1))} % im Geschäftsjahr ${esc(sv.jahr)}${sv.quote_ohne_va != null ? `, ohne Volatilitätsanpassung ${esc(de(sv.quote_ohne_va, 1))} %` : ''}${sv.quote_ohne_massnahmen != null ? `, ohne Volatilitätsanpassung und Übergangsmaßnahmen ${esc(de(sv.quote_ohne_massnahmen, 1))} %` : ''}${sv.eigenmittel != null ? `. Anrechnungsfähige Eigenmittel ${esc(mio(sv.eigenmittel))}, SCR ${esc(mio(sv.scr))}` : ''}.</p>`}
 </div>
 <aside class="card vprofil">
 <h3>Profil</h3>
@@ -301,7 +301,7 @@ const sparte = s => {
 <tbody id="tb">
 ${zeilen}
 </tbody></table></div>
-<p class="meta vfoot">${s.zweig ? 'Selbst abgeschlossenes Geschäft der Schaden- und Unfallversicherer. Quoten in Prozent der verdienten Brutto-Beiträge (Nettoergebnis: der Netto-Beiträge). Ø-Beitrag und Combined Ratio sind aus den BaFin-Werten berechnet.' : 'Quoten in Prozent der verdienten Beiträge, Definitionen beim Überfahren der Spaltenköpfe.'} Quelle: <a href="${esc(Q.st2025.url)}">${esc(Q.st2025.titel)}</a>. ${esc(Q.st2025.hinweis || '')}</p>
+<p class="meta vfoot">${s.zweig ? 'Selbst abgeschlossenes Geschäft der Schaden- und Unfallversicherer. Quoten in Prozent der verdienten Brutto-Beiträge (Nettoergebnis: der Netto-Beiträge). Ø-Beitrag und Combined Ratio sind aus den BaFin-Werten berechnet.' : (s.typ === 'leben' ? 'Neugeschäft und Bestand sind Versicherungssummen, also die versicherten Leistungen der Verträge (bei Renten die zwölffache Jahresrente), keine Beiträge. Deshalb liegen sie weit über den Beiträgen eines Jahres. ' : '') + 'Quoten in Prozent der verdienten Beiträge, Definitionen beim Überfahren der Spaltenköpfe.'} Quelle: <a href="${esc(Q.st2025.url)}">${esc(Q.st2025.titel)}</a>. ${esc(Q.st2025.hinweis || '')}</p>
 </main>
 ${fuss(3)}<script>
 const rows=[...document.querySelectorAll('#tb tr')];let key='${s.zweig ? 'verd_bbe' : sortKey}',dir=-1;const idx=k=>[...document.querySelectorAll('#vt thead button')].findIndex(b=>b.dataset.s===k);
