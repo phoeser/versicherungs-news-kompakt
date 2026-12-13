@@ -2113,6 +2113,41 @@
     "url": "https://www.ideal-versicherung.de/idam2.0/media/6654/SFCR_5573_2025",
     "datum": "2026-04"
    }
+  },
+  "ideal-leben": {
+   "quote": 662.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 339.0,
+   "scr": 51.2,
+   "quote_ohne_massnahmen": 650.0,
+   "quelle": {
+    "titel": "IDEAL Lebensversicherung a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.ideal-versicherung.de/idam2.0/media/6653/SFCR_1047_2025",
+    "datum": "2026-04"
+   }
+  },
+  "die-bayerische-lebensversicherung-ag": {
+   "quote": 246.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 176.7,
+   "scr": 71.8,
+   "quelle": {
+    "titel": "BL die Bayerische Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.diebayerische.de/dam/jcr:4c67f3f9-d125-4c64-b506-bbabb5ec550d/sfcr_bl_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "inter-kv-ag": {
+   "quote": 339.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "INTER Krankenversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.inter.de/fileadmin/user_upload/inter/inter/sfcr/SFCR_2025_INTER_Krankenversicherung_AG.pdf",
+    "datum": "2026-04"
+   }
   }
  }
 }
