@@ -2046,6 +2046,18 @@
     "url": "https://www.heidelberger-leben.de/fileadmin/Media/HLE/Content_Elemente/05_Downloads/03_Publikationen/02_Bericht_%C3%BCber_Solvabilit%C3%A4t_und_Finanzlage/HLE_Bericht_ueber_Solvabilitaet_und_Finanzlage_2025.pdf",
     "datum": "2026-04"
    }
+  },
+  "debeka-kranken": {
+   "quote": 372.1,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 2332.7,
+   "scr": 626.9,
+   "quelle": {
+    "titel": "Debeka Krankenversicherungsverein a. G.: Bericht über die Solvabilität und Finanzlage 2025 (geänderte Fassung vom 21.05.2026, Downloadbereich auf debeka.de)",
+    "url": "https://www.debeka.de",
+    "datum": "2026-05-21"
+   }
   }
  }
 }
