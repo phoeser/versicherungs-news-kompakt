@@ -110,3 +110,54 @@ footer ul{list-style:none;margin:0;padding:0}footer li{padding:3px 0}
 footer a{color:inherit;opacity:.85}
 .proto{font-size:13px;color:var(--mute);text-align:center;padding:10px 16px;border-bottom:1px solid var(--line)}
 .legal{max-width:760px;padding:32px 0 48px}.legal h1{font-size:clamp(32px,4vw,44px);line-height:1.05;margin:0 0 20px}.legal h2{font-size:20px;margin:28px 0 6px}.legal p{margin:0 0 10px}
+/* Versicherer-Datenbank */
+.vdb-head{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);padding:28px 0 20px;align-items:start}
+@media(max-width:860px){.vdb-head{grid-template-columns:minmax(0,1fr)}}
+.vdb-head h1,.vsb h1{font-size:clamp(30px,4vw,46px);line-height:1.05;margin:0 0 14px;font-weight:800}
+.vdb-head .sum,.vsb .sum{font-size:18px;color:var(--mute);margin:0 0 18px;max-width:62ch}
+.vfacts{list-style:none;margin:0 0 10px;padding:0}
+.vfacts li{display:flex;gap:10px;align-items:baseline;padding:5px 0;border-top:1px solid var(--line);font-size:15px}
+.vfacts li:first-child{border-top:0}
+.vfacts b{font:800 22px/1 "Inter Tight",sans-serif;color:var(--redt);min-width:44px;text-align:right;font-variant-numeric:tabular-nums}
+.vdb-rang{background:var(--pale)}
+.vdb-rang .in{padding:28px 0}
+.vdb-rang h2{font-size:clamp(22px,2.6vw,28px);margin:0 0 6px}
+.vdb-rang .meta{max-width:80ch;margin:0 0 16px}
+.vbar{grid-template-columns:150px minmax(0,1fr) 104px}
+@media(max-width:520px){.vbar{grid-template-columns:110px minmax(0,1fr) 96px}.vdb-rang .vbar{grid-template-columns:120px minmax(0,1fr) 40px}}
+.vbar a{text-decoration:none;font-weight:600}.vbar a:hover{text-decoration:underline}
+.vdb-rang .vbar{grid-template-columns:150px minmax(0,1fr) 44px}
+.vdb-tools h2 small{font-size:.6em;color:var(--mute);font-weight:600}
+.vdb-filter{display:flex;flex-wrap:wrap;gap:8px}
+.vdb-filter select{font:inherit;font-size:16px;padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.vtab-wrap{overflow-x:auto}
+.vtab{width:100%;border-collapse:collapse;font-size:15px}
+.vtab th,.vtab td{text-align:left;padding:12px 10px;border-top:1px solid var(--line);vertical-align:top}
+.vtab thead th{border-top:0;border-bottom:2px solid var(--ink);font-size:13px;color:var(--mute);font-weight:600}
+.vtab thead button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;min-height:24px}
+.vtab thead th[aria-sort=descending] button::after{content:" ↓"}.vtab thead th[aria-sort=ascending] button::after{content:" ↑"}
+.vtab tbody th a{font:700 17px "Inter Tight",sans-serif;text-decoration:none}.vtab tbody th a:hover{text-decoration:underline}
+.vtab tbody th span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.vtab .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.vtab small{color:var(--mute)}
+.offen{color:var(--mute);font-style:italic;font-weight:400}
+.tags{display:flex;flex-wrap:wrap;gap:4px}
+.tags span{font-size:12px;background:var(--steel);border-radius:4px;padding:2px 7px;white-space:nowrap}
+.vsb{padding:24px 0 40px}
+.crumbs{margin:0 0 12px}.crumbs a{color:var(--mute)}
+.vks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:2px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0 0 8px}
+.vk{background:var(--bg);padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.vk span{font-size:13px;color:var(--mute)}
+.vk b{font:800 26px/1.15 "Inter Tight",sans-serif;font-variant-numeric:tabular-nums}
+.vk b .offen{font:italic 400 18px Inter,sans-serif}
+.vk small{font-size:12px;color:var(--mute);line-height:1.35}
+.vhin{margin:0 0 24px;max-width:90ch}
+.vsb-grid h2{font-size:22px;margin:24px 0 10px}.vsb-grid>div>h2:first-child{margin-top:0}
+.vtags{margin:0 0 14px}
+.vverlauf{max-width:420px}
+.vdl{margin:0 0 16px;font-size:15px}
+.vdl dt{font-size:13px;color:var(--mute);margin-top:8px}
+.vdl dd{margin:0}
+.vq{list-style:none;margin:0 0 12px;padding:0;font-size:14px}
+.vq li{padding:7px 0;border-top:1px solid var(--line)}.vq li:first-child{border-top:0}
+.vq a{color:var(--redt)}.vq span{display:block;color:var(--mute);font-size:13px}
