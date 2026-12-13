@@ -188,3 +188,6 @@ details.belege .bl{display:block;margin-top:3px}details.belege .an{display:block
 .legal{max-width:760px;padding:30px 0 10px}.legal h1{font-size:34px;line-height:1.1;margin:0 0 18px}.legal h2{font-size:19px;margin:26px 0 6px}.legal p,.legal li{color:var(--mute)}.legal .meta{margin-top:26px;font-size:14px}
 .brand{flex:none}@media (max-width:400px){nav.links a{padding:6px 8px}}
 @media (max-width:420px){nav.links{font-size:14px;gap:0}nav.links a{padding:6px 7px}header.top .wrap{gap:8px}}
+
+/* Audioplayer in den Folgenkarten */
+.ep audio{display:block;width:100%;margin-top:.7rem;height:36px}
