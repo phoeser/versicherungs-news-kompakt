@@ -2148,6 +2148,41 @@
     "url": "https://www.inter.de/fileadmin/user_upload/inter/inter/sfcr/SFCR_2025_INTER_Krankenversicherung_AG.pdf",
     "datum": "2026-04"
    }
+  },
+  "frankfurter-leben": {
+   "quote": 268.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 133.4,
+   "scr": 49.8,
+   "quelle": {
+    "titel": "Frankfurter Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://flgruppe.de/wp-content/uploads/2026/04/FL-AG_SFCR_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "volkswohl-bund-sach": {
+   "quote": 249.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "VOLKSWOHL BUND Sachversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://druckstuecke.volkswohl-bund.de/api/products/2925/documents/SFCR_VBS_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "credit-life-ag": {
+   "quote": 491.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 95.8,
+   "scr": 19.5,
+   "quote_ohne_massnahmen": 511.0,
+   "quelle": {
+    "titel": "Credit Life AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.creditlife.net/fileadmin/GERMANY/SFCR_1115_2025.pdf",
+    "datum": "2026-04"
+   }
   }
  }
 }
