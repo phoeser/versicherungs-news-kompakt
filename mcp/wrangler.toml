@@ -2,9 +2,10 @@ name = "versicherungs-news-kompakt-mcp"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
 
-# Öffentliche Datenquelle (wird 10 Minuten zwischengespeichert)
+# Eigene Subdomain (Zone liegt bei Cloudflare), seit 13.12.2026 aktiv
+routes = [{ pattern = "mcp.versicherungs-news-kompakt.de", custom_domain = true }]
+
+# Öffentliche Datenquellen (werden 10 Minuten zwischengespeichert).
+# daten/gesellschaften.json wird aus derselben Adresse abgeleitet (GES_URL optional).
 [vars]
 DATA_URL = "https://versicherungs-news-kompakt.de/daten/versicherer.json"
-
-# Nach dem ersten Deploy die eigene Subdomain eintragen (Zone liegt bei Cloudflare):
-# routes = [{ pattern = "mcp.versicherungs-news-kompakt.de", custom_domain = true }]

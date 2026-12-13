@@ -54,3 +54,28 @@
 .vtab td.num::before{display:block;font-size:12px}
 .sec-head{flex-wrap:wrap}
 }
+/* Gesellschaften und Spartenvergleiche */
+.vsp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px;margin:8px 0 28px}
+.vsp{display:block;text-decoration:none;color:var(--ink);padding:18px 20px}
+.vsp h3{margin:0 0 6px;font-size:18px}.vsp .kicker{margin:0 0 6px}.vsp .meta{margin:0}
+.vsp:hover h3{color:var(--teal)}
+.vstart{margin-top:24px}
+.gtab td.vgut,.gtab .vgut,span.vgut{color:#1f9d63}
+.gtab td.vschlecht,span.vschlecht{color:#d2465a}
+[data-theme=dark] .gtab td.vgut,[data-theme=dark] span.vgut{color:#5fd39b}
+[data-theme=dark] .gtab td.vschlecht,[data-theme=dark] span.vschlecht{color:#ff7a8c}
+.gtab .vmarkt th,.gtab .vmarkt td{background:color-mix(in srgb,var(--card) 80%,#8f6bff 20%);font-weight:650}
+.gtab .vmarkt th span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.gtab tbody th[title],.gtab thead th[title]{cursor:help}
+.gs{font-size:14px}.gs th,.gs td{padding:10px 10px}
+.gs thead th{white-space:normal;min-width:74px;vertical-align:bottom;hyphens:manual}
+.gs tbody th{min-width:200px;max-width:260px}
+.gk tbody th{font-weight:500;font-size:15px}
+.gl tbody th a{font-size:16px}
+@media (max-width:720px){
+.vtab.gtab td.num:nth-of-type(n)::before{content:attr(data-l) " ";color:var(--mute);display:block;font-size:12px}
+.gtab tr{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gk thead{display:none}.gk tr{grid-template-columns:repeat(3,auto)}
+.vtab.gk td.num:nth-of-type(1)::before{content:"2025"}.vtab.gk td.num:nth-of-type(2)::before{content:"2024"}.vtab.gk td.num:nth-of-type(3)::before{content:"Markt"}
+.gs tbody th{min-width:0}
+}
