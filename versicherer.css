@@ -1,0 +1,56 @@
+/* Versicherer-Datenbank: ergänzt style.css */
+.vhero{padding:44px 0 8px}
+.vhero h1{max-width:22ch}
+.vsrc{margin-top:12px}
+.crumbs a{color:var(--mute)}
+.vstats span,.vhero .stats span{display:block;line-height:1.35}
+.stats li small{display:block;font-size:12.5px;color:var(--mute);line-height:1.35;margin-top:4px}
+.vstats{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.vstats b{font-size:26px}
+.offen{color:var(--mute);font-style:italic;font-weight:400;-webkit-text-fill-color:var(--mute);background:none;font-size:15px}
+.stats b .offen{font-size:18px}
+.vbar{grid-template-columns:160px minmax(0,1fr) 92px}
+.vbar a{text-decoration:none;font-weight:650;color:var(--ink)}.vbar a:hover{color:var(--teal)}
+.vbar .vw{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink);white-space:nowrap}
+.vnote{margin-top:12px}
+.sec-head h2 small{font-size:15px;color:var(--mute);font-weight:600}
+.vtab-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.vtab{width:100%;border-collapse:collapse;font-size:15px}
+.vtab th,.vtab td{text-align:left;padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}
+.vtab thead th{border-top:0;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:700}
+.vtab thead button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;min-height:24px}
+.vtab thead th[aria-sort=descending] button::after{content:" ↓"}.vtab thead th[aria-sort=ascending] button::after{content:" ↑"}
+.vtab tbody th a{font-weight:700;font-size:16.5px;color:var(--ink);text-decoration:none}.vtab tbody th a:hover{color:var(--teal)}
+.vtab tbody th span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.vtab .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.vtab small{color:var(--mute)}
+.vtab .chip{white-space:nowrap}
+.vfoot{margin-top:14px}
+.vsb-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:32px;align-items:start;margin-top:12px}
+.vsb-grid h2{font-size:24px;margin:32px 0 12px}.vsb-grid>div>h2:first-child{margin-top:0}
+.vprofil{margin-top:0}.vprofil:hover{transform:none}
+.vprofil h3{margin:0 0 4px}.vprofil h3+.vq,.vprofil .facts+h3{margin-top:20px}
+.vprofil .facts dt{font-size:13px;color:var(--mute);font-weight:600;margin-top:10px}
+.vprofil .facts dd{font-size:15px}
+.vq{list-style:none;padding:0;margin:8px 0 14px;font-size:14px}
+.vq li{padding:8px 0;border-top:1px solid var(--line)}.vq li:first-child{border-top:0}
+.vq span{display:block;color:var(--mute);font-size:13px}
+.vmute{color:var(--mute)}
+.vverlauf{max-width:420px;background:var(--card);border:1px solid var(--line);border-radius:14px;border-collapse:separate;overflow:hidden}
+@media (max-width:900px){.vsb-grid{grid-template-columns:1fr}}
+@media (max-width:720px){.vhero h1{font-size:34px}.vbar{grid-template-columns:110px minmax(0,1fr) 84px}.vtab th,.vtab td{padding:10px}}
+@media (max-width:720px){
+.vtab thead{display:none}
+.vtab,.vtab tbody{display:block}
+.vtab tr{display:grid;grid-template-columns:repeat(3,auto);gap:4px 12px;padding:14px;border-top:1px solid var(--line)}
+.vtab tr:first-child{border-top:0}
+.vtab tr[hidden]{display:none}
+.vtab th,.vtab td{display:block;padding:0;border:0}
+.vtab tbody th,.vtab tbody td:last-child{grid-column:1/-1}
+.vtab .num{text-align:left;font-size:14px}
+.vtab td.num:nth-of-type(1)::before{content:"Beiträge ";color:var(--mute)}
+.vtab td.num:nth-of-type(2)::before{content:"Wachstum ";color:var(--mute)}
+.vtab td.num:nth-of-type(3)::before{content:"Kunden ";color:var(--mute)}
+.vtab td.num::before{display:block;font-size:12px}
+.sec-head{flex-wrap:wrap}
+}
