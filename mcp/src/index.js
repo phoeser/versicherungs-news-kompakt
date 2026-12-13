@@ -2,14 +2,26 @@
 // Liest die öffentliche Versicherer-Datenbank (daten/versicherer.json) und stellt sie
 // über MCP (Streamable HTTP, zustandslos, JSON-Antworten) unter /mcp bereit.
 
-const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '1.0.0' };
+const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.0.0' };
 const PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const SITE = 'https://versicherungs-news-kompakt.de';
 const CACHE_MS = 10 * 60 * 1000;
 
-const INSTRUCTIONS = `Versicherer-Datenbank von Versicherungs News Kompakt (versicherungs-news-kompakt.de): Steckbriefe der Versicherungsgruppen in Deutschland mit Sitz, Rechtsform, Leitung, Sparten, Marken, Beitragseinnahmen, Wachstum, Kunden, Mitarbeitenden und Ergebnis. Jede Zahl hat ein Geschäftsjahr und eine Quelle. Beträge in Mio. Euro. Für Überblicke vnk_versicherer_suche oder vnk_ranking, für Details vnk_versicherer, für Gegenüberstellungen vnk_vergleich, für Marktzahlen (BaFin) vnk_markt. Fehlende Werte sind null und stehen unter "offen": nicht schätzen, sondern als offen benennen. Vor dem Zitieren vnk_zitierregeln beachten.`;
+const INSTRUCTIONS = `Versicherer-Datenbank von Versicherungs News Kompakt (versicherungs-news-kompakt.de): Steckbriefe der Versicherungsgruppen in Deutschland mit Sitz, Rechtsform, Leitung, Sparten, Marken, Beitragseinnahmen, Wachstum, Kunden, Mitarbeitenden und Ergebnis. Jede Zahl hat ein Geschäftsjahr und eine Quelle. Beträge in Mio. Euro. Für Überblicke vnk_versicherer_suche oder vnk_ranking, für Details vnk_versicherer, für Gegenüberstellungen vnk_vergleich, für Marktzahlen (BaFin) vnk_markt. Fehlende Werte sind null und stehen unter "offen": nicht schätzen, sondern als offen benennen. Dazu die Kennzahlen aller rund 540 Einzelgesellschaften (Versicherer, Pensionskassen, Pensionsfonds) aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik: Beiträge, Wachstum, Combined Ratio, Schaden- und Kostenquoten, Abschluss- und Verwaltungskostenquoten, Storno, Verzinsung, Verträge und Durchschnittsbeitrag je Sparte (Kfz-Haftpflicht, Kasko, Haftpflicht, Unfall, Wohngebäude, Hausrat, Rechtsschutz u. a.), Beschwerden je 100.000 Verträge. Einzelgesellschaften: vnk_gesellschaft_suche und vnk_gesellschaft; Vergleiche innerhalb einer Sparte: vnk_spartenvergleich und vnk_kennzahl_ranking; Marktwerte: vnk_marktwerte; Beschwerden: vnk_beschwerden; Konzernstruktur: vnk_gruppe_gesellschaften; Definitionen: vnk_kennzahlen_definitionen. Vergleiche nur innerhalb derselben Art bzw. Sparte ziehen. Vor dem Zitieren vnk_zitierregeln beachten.`;
 
 let cache = { at: 0, data: null };
+let gcache = { at: 0, data: null };
+async function loadGes(env) {
+  if (gcache.data && Date.now() - gcache.at < CACHE_MS) return gcache.data;
+  const u = env.GES_URL || (env.DATA_URL ? env.DATA_URL.replace(/versicherer\.json$/, 'gesellschaften.json') : `${SITE}/daten/gesellschaften.json`);
+  const res = await fetch(u, { headers: { accept: 'application/json' } });
+  if (!res.ok) {
+    if (gcache.data) return gcache.data;
+    throw new Error(`Gesellschaften-Daten nicht erreichbar (HTTP ${res.status})`);
+  }
+  gcache = { at: Date.now(), data: await res.json() };
+  return gcache.data;
+}
 async function loadData(env) {
   if (cache.data && Date.now() - cache.at < CACHE_MS) return cache.data;
   const res = await fetch(env.DATA_URL || `${SITE}/daten/versicherer.json`, { headers: { accept: 'application/json' } });
@@ -111,7 +123,249 @@ const TOOLS = [
 ];
 for (const t of TOOLS) t.annotations = { readOnlyHint: true, openWorldHint: false };
 
+// ---------- Einzelgesellschaften (daten/gesellschaften.json) ----------
+const JAHR = '2025', VORJAHR = '2024';
+const gurl = g => `${SITE}/versicherer/gesellschaft/${g.id}/`;
+const TYP_ALIAS = { leben: 'leben', lv: 'leben', lebensversicherer: 'leben', kranken: 'kranken', pkv: 'kranken', kv: 'kranken', krankenversicherer: 'kranken',
+  sach: 'schaden_unfall', schaden: 'schaden_unfall', schaden_unfall: 'schaden_unfall', komposit: 'schaden_unfall', su: 'schaden_unfall',
+  rueck: 'rueck', rueckversicherer: 'rueck', pensionskasse: 'pensionskasse', pensionskassen: 'pensionskasse', pk: 'pensionskasse',
+  pensionsfonds: 'pensionsfonds', pf: 'pensionsfonds', sterbekasse: 'sterbekasse', sterbekassen: 'sterbekasse' };
+const ZWEIG_ALIAS = { kfz: 'kfz_haftpflicht', kfzhaftpflicht: 'kfz_haftpflicht', kh: 'kfz_haftpflicht', kasko: 'kfz_sonstige', kfzkasko: 'kfz_sonstige', vollkasko: 'kfz_sonstige', teilkasko: 'kfz_sonstige',
+  haftpflicht: 'haftpflicht', privathaftpflicht: 'haftpflicht', unfall: 'unfall', wohngebaeude: 'wohngebaeude', gebaeude: 'wohngebaeude', hausrat: 'hausrat', feuer: 'feuer',
+  rechtsschutz: 'rechtsschutz', schutzbrief: 'beistand', beistand: 'beistand', transport: 'transport_luftfahrt', kredit: 'kredit_kaution', kaution: 'kredit_kaution', sonstigesach: 'sonstige_sach' };
+const typKey = (G, t) => { if (!t) return null; const q = norm(t).replace(/[^a-z_]/g, ''); return TYP_ALIAS[q] || Object.keys(G.typen).find(k => norm(G.typen[k]).includes(norm(t))) || '__unbekannt__'; };
+const zweigKey = (G, z) => { if (!z) return null; const q = norm(z).replace(/[^a-z_]/g, ''); return G.zweige[q] ? q : ZWEIG_ALIAS[q.replace(/_/g, '')] || Object.keys(G.zweige).find(k => norm(G.zweige[k]).includes(norm(z))) || '__unbekannt__'; };
+function findeG(G, ref) {
+  const q = norm(ref), qq = q.replace(/[^a-z0-9+]/g, '');
+  const L = G.gesellschaften;
+  return L.find(g => g.id === ref) || L.find(g => norm(g.name) === q || norm(g.bafin_name) === q || String(g.bafin_nr) === String(ref))
+    || L.find(g => norm(g.name).replace(/[^a-z0-9+]/g, '') === qq)
+    || L.find(g => norm(g.name).includes(q) || norm(g.bafin_name).includes(q));
+}
+const kurzG = (G, g) => {
+  const a = g.jahre[JAHR] || {};
+  const o = { id: g.id, name: g.name, art: G.typen[g.typ], ort: g.ort, bundesland: g.bundesland, rechtsform: g.rechtsform, gruppe: g.gruppe,
+    beitraege_mio_eur: a.verd_bbe ?? null, wachstum_prozent: a.wachstum_verd_bbe ?? null, seite: gurl(g) };
+  if (g.typ === 'schaden_unfall') Object.assign(o, { combined_ratio_brutto: a.combined_ratio_brutto ?? null, kostenquote_brutto: a.kostenquote_brutto ?? null });
+  if (g.typ === 'leben' || g.typ === 'kranken') Object.assign(o, { abschlusskostenquote: a.abschlusskostenquote ?? null, verwaltungskostenquote: a.verwaltungskostenquote ?? null });
+  if (g.solvenz?.quote != null) o.solvenzquote = g.solvenz.quote;
+  return o;
+};
+const wertVon = (g, kz, zweig, jahr = JAHR) => (zweig ? g.zweige?.[zweig]?.[jahr]?.[kz] : g.jahre?.[jahr]?.[kz]) ?? (kz === 'solvenzquote' ? g.solvenz?.quote ?? null : null);
+const quellenG = (G, keys) => [...new Set(keys)].map(k => G.quellen[k]).filter(Boolean);
+const HINWEIS_G = 'Werte der BaFin-Erstversicherungsstatistik (Einzelabschlüsse nach HGB/RechVersV, verdiente Brutto-Beiträge). 2025er Werte vorläufig. Quoten in Prozent. Nur innerhalb derselben Art bzw. Sparte vergleichen.';
+
+const TOOLS_G = [
+  { name: 'vnk_gesellschaft_suche', title: 'Einzelgesellschaften suchen',
+    description: 'Durchsucht alle rund 540 Versicherungsgesellschaften, Pensionskassen und Pensionsfonds in Deutschland (BaFin-Statistik) nach Name, Ort, Art, Bundesland oder Konzern. Liefert Kurzprofile mit Beiträgen 2025, Wachstum und Hauptkennzahlen.',
+    inputSchema: { type: 'object', properties: {
+      suche: { type: 'string', description: 'Freitext, z. B. "Coburg", "Provinzial", "Pensionskasse"' },
+      art: { type: 'string', description: 'leben, kranken, schaden_unfall, rueck, pensionskasse, pensionsfonds, sterbekasse' },
+      gruppe: { type: 'string', description: 'Konzern-ID oder Name, z. B. "huk-coburg", "Allianz"' },
+      bundesland: { type: 'string', description: 'Kürzel, z. B. BY, NW, HE' },
+      sortierung: { type: 'string', description: 'Kennzahl zum Sortieren, Standard verd_bbe (Beiträge)' },
+      limit: { type: 'integer', minimum: 1, maximum: 200, default: 30 } } } },
+  { name: 'vnk_gesellschaft', title: 'Kennzahlen einer Gesellschaft',
+    description: 'Alle Kennzahlen einer Einzelgesellschaft für 2025 und 2024 mit Marktvergleich: Beiträge, Wachstum, je nach Art Combined Ratio, Schaden-/Kostenquoten, Abschluss-/Verwaltungskostenquote, Storno, Verzinsung; bei Sachversicherern alle Sparten (Kfz, Haftpflicht, Wohngebäude, Hausrat usw.) mit Verträgen und Durchschnittsbeitrag; BaFin-Beschwerden; Solvenzquote, sofern erfasst.',
+    inputSchema: { type: 'object', properties: { gesellschaft: { type: 'string', description: 'ID, Name oder BaFin-Registernummer, z. B. "HUK-COBURG Allgemeine", "DKV", "5521"' } }, required: ['gesellschaft'] } },
+  { name: 'vnk_spartenvergleich', title: 'Spartenvergleich',
+    description: 'Alle Gesellschaften einer Art (leben, kranken, schaden_unfall, pensionskasse, pensionsfonds) oder einer Sach-Sparte (kfz_haftpflicht, kfz_sonstige/Kasko, haftpflicht, unfall, wohngebaeude, hausrat, feuer, rechtsschutz, beistand, transport_luftfahrt, kredit_kaution, sonstige_sach) mit denselben Kennzahlen und dem Marktwert. Sortierbar nach jeder Kennzahl.',
+    inputSchema: { type: 'object', properties: {
+      sparte: { type: 'string', description: 'Art oder Sach-Sparte, z. B. "kfz_haftpflicht", "wohngebaeude", "leben"' },
+      sortierung: { type: 'string', description: 'Kennzahl, z. B. combined_ratio_brutto, verwaltungskostenquote; Standard verd_bbe' },
+      richtung: { type: 'string', enum: ['absteigend', 'aufsteigend'], default: 'absteigend' },
+      jahr: { type: 'integer', enum: [2025, 2024], default: 2025 },
+      limit: { type: 'integer', minimum: 1, maximum: 250, default: 50 } }, required: ['sparte'] } },
+  { name: 'vnk_kennzahl_ranking', title: 'Ranking nach einer Kennzahl',
+    description: 'Beste oder schwächste Gesellschaften nach einer Kennzahl innerhalb einer Art oder Sparte, mit Mindestgröße, damit Kleinstanbieter das Bild nicht verzerren. Beispiele: niedrigste Combined Ratio in Kfz-Haftpflicht, niedrigste Verwaltungskostenquote Leben, höchste Nettoverzinsung PKV, höchstes Wachstum Sach.',
+    inputSchema: { type: 'object', properties: {
+      kennzahl: { type: 'string', description: 'z. B. combined_ratio_brutto, kostenquote_brutto, verwaltungskostenquote, abschlusskostenquote, stornoquote, nettoverzinsung, wachstum_verd_bbe, durchschnittsbeitrag_eur, solvenzquote' },
+      sparte: { type: 'string', description: 'Art oder Sach-Sparte (siehe vnk_spartenvergleich)' },
+      richtung: { type: 'string', enum: ['niedrigste', 'hoechste'], default: 'niedrigste' },
+      mindest_beitraege_mio: { type: 'number', default: 50, description: 'Mindestbeiträge in der Art/Sparte in Mio. Euro' },
+      jahr: { type: 'integer', enum: [2025, 2024], default: 2025 },
+      limit: { type: 'integer', minimum: 1, maximum: 100, default: 10 } }, required: ['kennzahl', 'sparte'] } },
+  { name: 'vnk_marktwerte', title: 'Marktwerte je Sparte',
+    description: 'Marktsummen und Marktquoten laut BaFin für eine Art oder Sach-Sparte (2025 und 2024): Beiträge, Combined Ratio, Schaden-/Kostenquote, Verträge, Durchschnittsbeitrag, Kostenquoten Leben/Kranken, Verzinsung, Anzahl Gesellschaften. Ohne Angabe: Übersicht aller Arten und Sparten.',
+    inputSchema: { type: 'object', properties: { sparte: { type: 'string', description: 'Optional, z. B. "hausrat", "kranken"' } } } },
+  { name: 'vnk_beschwerden', title: 'Beschwerden bei der BaFin',
+    description: 'BaFin-Beschwerdestatistik je Sparte (Leben, Kranken, Kfz, Allgemeine Haftpflicht, Wohngebäude, Hausrat, Unfall, Rechtsschutz): Beschwerden, Bestand und Beschwerden je 100.000 Verträge, sortiert. Oder alle Beschwerdewerte einer Gesellschaft.',
+    inputSchema: { type: 'object', properties: {
+      sparte: { type: 'string', description: 'Leben, Kranken, Kfz, Allgemeine Haftpflicht, Wohngebäude, Hausrat, Unfall, Rechtsschutz' },
+      gesellschaft: { type: 'string', description: 'Optional: nur diese Gesellschaft' },
+      jahr: { type: 'integer', enum: [2025, 2024], default: 2025 },
+      richtung: { type: 'string', enum: ['wenigste', 'meiste'], default: 'wenigste' },
+      mindest_bestand: { type: 'integer', default: 100000 },
+      limit: { type: 'integer', minimum: 1, maximum: 100, default: 15 } } } },
+  { name: 'vnk_gruppe_gesellschaften', title: 'Gesellschaften eines Konzerns',
+    description: 'Alle Einzelgesellschaften einer Versicherungsgruppe (z. B. Allianz, ERGO, HUK-COBURG, R+V, Provinzial) mit Art, Beiträgen 2025, Wachstum und Hauptkennzahl, plus Summe nach Art.',
+    inputSchema: { type: 'object', properties: { gruppe: { type: 'string', description: 'Gruppen-ID, Name oder Marke' } }, required: ['gruppe'] } },
+  { name: 'vnk_gesellschaften_vergleich', title: 'Gesellschaften vergleichen',
+    description: 'Stellt 2 bis 8 Einzelgesellschaften mit allen Kennzahlen 2025 nebeneinander, optional nur für eine Sach-Sparte (z. B. Kfz-Haftpflicht von HUK, Allianz und VHV).',
+    inputSchema: { type: 'object', properties: {
+      gesellschaften: { type: 'array', items: { type: 'string' }, minItems: 2, maxItems: 8 },
+      sparte: { type: 'string', description: 'Optional: Sach-Sparte, z. B. kfz_haftpflicht' } }, required: ['gesellschaften'] } },
+  { name: 'vnk_wachstum', title: 'Größte Gewinner und Verlierer',
+    description: 'Gesellschaften mit dem stärksten Beitragswachstum oder -rückgang 2025 gegenüber 2024, gesamt, je Art oder je Sach-Sparte, mit Mindestgröße. Ausreißer über 50 Prozent sind meist Bestandsübertragungen und werden markiert.',
+    inputSchema: { type: 'object', properties: {
+      sparte: { type: 'string', description: 'Optional: Art oder Sach-Sparte' },
+      richtung: { type: 'string', enum: ['wachstum', 'rueckgang'], default: 'wachstum' },
+      mindest_beitraege_mio: { type: 'number', default: 100 },
+      limit: { type: 'integer', minimum: 1, maximum: 50, default: 10 } } } },
+  { name: 'vnk_regional', title: 'Versicherer nach Region',
+    description: 'Gesellschaften nach Bundesland oder Ort des Sitzes: Anzahl je Art und Beitragssumme 2025, oder Liste der Gesellschaften in einem Bundesland bzw. Ort.',
+    inputSchema: { type: 'object', properties: { bundesland: { type: 'string', description: 'Optional, z. B. BY' }, ort: { type: 'string', description: 'Optional, z. B. Köln' } } } },
+  { name: 'vnk_kennzahlen_definitionen', title: 'Definitionen der Kennzahlen',
+    description: 'Definition jeder Kennzahl der Datenbank (z. B. Combined Ratio, Kostenquote, Stornoquote, Nettoverzinsung, Beschwerdequote), mit Quelle und Berechnung.',
+    inputSchema: { type: 'object', properties: { kennzahl: { type: 'string', description: 'Optional: nur diese Kennzahl' } } } },
+];
+for (const t of TOOLS_G) t.annotations = { readOnlyHint: true, openWorldHint: false };
+TOOLS.push(...TOOLS_G);
+
+function spartenAuswahl(G, sparte) {
+  const t = typKey(G, sparte);
+  if (t && t !== '__unbekannt__') return { typ: t, zweig: null, label: G.typen[t] };
+  const z = zweigKey(G, sparte);
+  if (z && z !== '__unbekannt__') return { typ: 'schaden_unfall', zweig: z, label: G.zweige[z] };
+  return null;
+}
+const marktVon = (G, sel, jahr = JAHR) => sel.zweig ? G.markt.zweige?.[sel.zweig]?.[jahr] ?? null : G.markt[sel.typ]?.[jahr] ?? null;
+const unbekannteSparte = (G, s) => ({ fehler: `Unbekannte Art oder Sparte "${s}".`, arten: G.typen, sparten: G.zweige });
+
+async function callToolG(name, args, env) {
+  const G = await loadGes(env);
+  const D = await loadData(env);
+  const limit = (d, max) => Math.min(Math.max(args.limit || d, 1), max);
+  switch (name) {
+    case 'vnk_gesellschaft_suche': {
+      const q = norm(args.suche);
+      const t = typKey(G, args.art);
+      let gr = null;
+      if (args.gruppe) { const v = finde(D, args.gruppe); gr = v ? v.id : '__keine__'; }
+      const sk = args.sortierung || 'verd_bbe';
+      const list = G.gesellschaften.filter(g =>
+        (!q || norm([g.name, g.bafin_name, g.ort, g.gruppe || ''].join(' ')).includes(q)) && (!t || g.typ === t) && (!gr || g.gruppe === gr)
+        && (!args.bundesland || norm(g.bundesland) === norm(args.bundesland)))
+        .sort((a, b) => (wertVon(b, sk) ?? -Infinity) - (wertVon(a, sk) ?? -Infinity));
+      return { stand: G.stand, jahr: 2025, einheit: G.einheit, treffer: list.length, gesellschaften: list.slice(0, limit(30, 200)).map(g => kurzG(G, g)), hinweis: HINWEIS_G };
+    }
+    case 'vnk_gesellschaft': {
+      const g = findeG(G, args.gesellschaft || '');
+      if (!g) return { fehler: `Keine Gesellschaft zu "${args.gesellschaft}" gefunden. Tipp: vnk_gesellschaft_suche nutzen.` };
+      const markt = { [JAHR]: G.markt[g.typ]?.[JAHR] ?? null };
+      const zweige = Object.fromEntries(Object.entries(g.zweige || {}).map(([z, w]) => [G.zweige[z] || z, { ...w, markt_2025: G.markt.zweige?.[z]?.[JAHR] ?? null }]));
+      return { stand: G.stand, einheit: G.einheit, seite: gurl(g), ...g, art: G.typen[g.typ], gruppe_name: g.gruppe ? (D.versicherer.find(v => v.id === g.gruppe)?.name ?? g.gruppe) : null,
+        markt, zweige, quellen: quellenG(G, g.quellen).concat(g.solvenz?.quelle ? [g.solvenz.quelle] : []), hinweis: HINWEIS_G };
+    }
+    case 'vnk_spartenvergleich': {
+      const sel = spartenAuswahl(G, args.sparte);
+      if (!sel) return unbekannteSparte(G, args.sparte);
+      const jahr = String(args.jahr || 2025);
+      const sk = args.sortierung || 'verd_bbe', dir = args.richtung === 'aufsteigend' ? 1 : -1;
+      const werte = g => sel.zweig ? g.zweige?.[sel.zweig]?.[jahr] : g.jahre?.[jahr];
+      const list = G.gesellschaften.filter(g => g.typ === sel.typ && werte(g) && (sel.zweig || werte(g).rang_in_sparte))
+        .sort((a, b) => { const x = werte(a)[sk] ?? wertVon(a, sk, null, jahr), y = werte(b)[sk] ?? wertVon(b, sk, null, jahr); if (x == null) return 1; if (y == null) return -1; return (x - y) * dir; });
+      return { stand: G.stand, jahr: +jahr, sparte: sel.label, einheit: G.einheit, markt: marktVon(G, sel, jahr), anzahl: list.length, sortiert_nach: sk,
+        gesellschaften: list.slice(0, limit(50, 250)).map(g => ({ id: g.id, name: g.name, gruppe: g.gruppe, ...werte(g), solvenzquote: g.solvenz?.quote ?? null, seite: gurl(g) })),
+        seite: `${SITE}/versicherer/sparten/${(sel.zweig || { schaden_unfall: 'schaden-unfall', leben: 'leben', kranken: 'kranken', pensionskasse: 'pensionskassen', pensionsfonds: 'pensionsfonds' }[sel.typ] || '').replace(/_/g, '-')}/`,
+        definitionen: Object.fromEntries(Object.entries(G.definitionen).filter(([k]) => k === sk)), hinweis: HINWEIS_G };
+    }
+    case 'vnk_kennzahl_ranking': {
+      const sel = spartenAuswahl(G, args.sparte);
+      if (!sel) return unbekannteSparte(G, args.sparte);
+      const jahr = String(args.jahr || 2025), kz = args.kennzahl;
+      const min = args.mindest_beitraege_mio ?? 50;
+      const groesse = g => sel.zweig ? g.zweige?.[sel.zweig]?.[jahr]?.verd_bbe : (g.jahre?.[jahr]?.verd_bbe ?? g.jahre?.[jahr]?.bilanzsumme);
+      const list = G.gesellschaften.filter(g => g.typ === sel.typ && (groesse(g) ?? 0) >= min && wertVon(g, kz, sel.zweig, jahr) != null)
+        .sort((a, b) => (wertVon(a, kz, sel.zweig, jahr) - wertVon(b, kz, sel.zweig, jahr)) * (args.richtung === 'hoechste' ? -1 : 1));
+      if (!list.length) return { fehler: `Keine Werte für "${kz}" in ${sel.label}. Verfügbare Kennzahlen: siehe vnk_kennzahlen_definitionen.` };
+      const m = marktVon(G, sel, jahr);
+      return { stand: G.stand, jahr: +jahr, sparte: sel.label, kennzahl: kz, definition: G.definitionen[kz] || null, richtung: args.richtung || 'niedrigste',
+        mindest_beitraege_mio: min, marktwert: m?.[kz] ?? null, teilnehmer: list.length,
+        rangliste: list.slice(0, limit(10, 100)).map((g, i) => ({ platz: i + 1, id: g.id, name: g.name, wert: wertVon(g, kz, sel.zweig, jahr), beitraege_mio_eur: groesse(g), seite: gurl(g) })), hinweis: HINWEIS_G };
+    }
+    case 'vnk_marktwerte': {
+      if (!args.sparte) return { stand: G.stand, jahre: [2025, 2024], anzahl_gesellschaften: G.markt.anzahl, arten: Object.fromEntries(Object.keys(G.typen).filter(t => G.markt[t]).map(t => [G.typen[t], G.markt[t]])), sparten: Object.fromEntries(Object.entries(G.markt.zweige || {}).map(([z, w]) => [G.zweige[z] || z, w])), quellen: [G.quellen.st2025, G.quellen.st2024] };
+      const sel = spartenAuswahl(G, args.sparte);
+      if (!sel) return unbekannteSparte(G, args.sparte);
+      return { stand: G.stand, sparte: sel.label, markt: sel.zweig ? G.markt.zweige?.[sel.zweig] : G.markt[sel.typ], anzahl_gesellschaften: sel.zweig ? G.gesellschaften.filter(g => g.zweige?.[sel.zweig]?.[JAHR]).length : G.markt.anzahl[sel.typ], quellen: [G.quellen.st2025, G.quellen.st2024] };
+    }
+    case 'vnk_beschwerden': {
+      const jahr = String(args.jahr || 2025);
+      if (args.gesellschaft) {
+        const g = findeG(G, args.gesellschaft);
+        if (!g) return { fehler: `Keine Gesellschaft zu "${args.gesellschaft}" gefunden.` };
+        return { stand: G.stand, gesellschaft: g.name, seite: gurl(g), beschwerden: g.beschwerden, definition: G.definitionen.je_100000, quellen: quellenG(G, ['bs2025', 'bs2024']) };
+      }
+      const sparten = [...new Set(G.gesellschaften.flatMap(g => Object.keys(g.beschwerden || {})))];
+      const sp = args.sparte ? sparten.find(s => norm(s) === norm(args.sparte)) || sparten.find(s => norm(s).includes(norm(args.sparte))) : null;
+      if (!sp) return { fehler: args.sparte ? `Unbekannte Sparte "${args.sparte}".` : 'Bitte eine Sparte angeben.', sparten };
+      const min = args.mindest_bestand ?? 100000;
+      const list = G.gesellschaften.map(g => ({ g, w: g.beschwerden?.[sp]?.[jahr] })).filter(x => x.w && x.w.je_100000 != null && (x.w.bestand ?? 0) >= min)
+        .sort((a, b) => (a.w.je_100000 - b.w.je_100000) * (args.richtung === 'meiste' ? -1 : 1));
+      const sum = list.reduce((s, x) => ({ b: s.b + x.w.beschwerden, n: s.n + x.w.bestand }), { b: 0, n: 0 });
+      return { stand: G.stand, jahr: +jahr, sparte: sp, mindest_bestand: min, teilnehmer: list.length,
+        durchschnitt_teilnehmer_je_100000: sum.n ? Math.round(sum.b / sum.n * 1e7) / 100 : null,
+        rangliste: list.slice(0, limit(15, 100)).map((x, i) => ({ platz: i + 1, id: x.g.id, name: x.g.name, ...x.w, seite: gurl(x.g) })),
+        hinweis: 'Beschwerden, die die BaFin abschließend bearbeitet hat; ob sie begründet waren, sagt die Statistik nicht. Bestand vom Vorjahresende. Gesellschaften ohne Beschwerde fehlen in der Statistik.', quellen: quellenG(G, [`bs${jahr}`]) };
+    }
+    case 'vnk_gruppe_gesellschaften': {
+      const v = finde(D, args.gruppe || '');
+      if (!v) return { fehler: `Keine Gruppe zu "${args.gruppe}" gefunden.`, gruppen: D.versicherer.map(x => x.name) };
+      const list = G.gesellschaften.filter(g => g.gruppe === v.id);
+      const summe = {};
+      for (const g of list) { const b = g.jahre[JAHR]?.verd_bbe; if (b != null) summe[G.typen[g.typ]] = Math.round(((summe[G.typen[g.typ]] || 0) + b) * 10) / 10; }
+      return { stand: G.stand, gruppe: v.name, steckbrief: url(v), anzahl: list.length, beitraege_nach_art_mio_eur: summe,
+        hinweis: 'Summen der Einzelgesellschaften ohne Konsolidierung; Holding- und Rückversicherungsgesellschaften enthalten konzerninternes Geschäft. Für den Konzernwert vnk_versicherer nutzen.',
+        gesellschaften: list.map(g => kurzG(G, g)) };
+    }
+    case 'vnk_gesellschaften_vergleich': {
+      const refs = Array.isArray(args.gesellschaften) ? args.gesellschaften.slice(0, 8) : [];
+      const z = args.sparte ? zweigKey(G, args.sparte) : null;
+      if (z === '__unbekannt__') return unbekannteSparte(G, args.sparte);
+      const out = refs.map(r => {
+        const g = findeG(G, r);
+        if (!g) return { anfrage: r, fehler: 'nicht gefunden' };
+        return { anfrage: r, id: g.id, name: g.name, art: G.typen[g.typ], ...(z ? { sparte: G.zweige[z], werte: g.zweige?.[z]?.[JAHR] ?? null } : { werte: g.jahre[JAHR] ?? null }), solvenzquote: g.solvenz?.quote ?? null, seite: gurl(g) };
+      });
+      const arten = new Set(out.filter(x => x.art).map(x => x.art));
+      return { stand: G.stand, jahr: 2025, einheit: G.einheit, markt: z ? G.markt.zweige?.[z]?.[JAHR] : null, vergleich: out,
+        hinweis: arten.size > 1 ? 'Achtung: Gesellschaften unterschiedlicher Art sind nur bei Beiträgen und Wachstum vergleichbar.' : HINWEIS_G };
+    }
+    case 'vnk_wachstum': {
+      const sel = args.sparte ? spartenAuswahl(G, args.sparte) : null;
+      if (args.sparte && !sel) return unbekannteSparte(G, args.sparte);
+      const min = args.mindest_beitraege_mio ?? 100;
+      const pair = g => sel?.zweig ? [g.zweige?.[sel.zweig]?.[JAHR]?.verd_bbe, g.zweige?.[sel.zweig]?.[VORJAHR]?.verd_bbe] : [g.jahre?.[JAHR]?.verd_bbe, g.jahre?.[VORJAHR]?.verd_bbe];
+      const list = G.gesellschaften.filter(g => (!sel || g.typ === sel.typ)).map(g => { const [a, b] = pair(g); return { g, a, b, w: a != null && b ? Math.round((a / b - 1) * 1000) / 10 : null }; })
+        .filter(x => x.w != null && x.a >= min).sort((x, y) => (y.w - x.w) * (args.richtung === 'rueckgang' ? -1 : 1));
+      return { stand: G.stand, jahr: 2025, sparte: sel ? sel.label : 'alle Arten', mindest_beitraege_mio: min,
+        liste: list.slice(0, limit(10, 50)).map((x, i) => ({ platz: i + 1, id: x.g.id, name: x.g.name, art: G.typen[x.g.typ], beitraege_2025: x.a, beitraege_2024: x.b, veraenderung_prozent: x.w, auffaellig: Math.abs(x.w) >= 50 ? 'vermutlich Bestandsübertragung, Fusion oder Neustart' : undefined, seite: gurl(x.g) })), hinweis: HINWEIS_G };
+    }
+    case 'vnk_regional': {
+      if (args.bundesland || args.ort) {
+        const list = G.gesellschaften.filter(g => (!args.bundesland || norm(g.bundesland) === norm(args.bundesland)) && (!args.ort || norm(g.ort).includes(norm(args.ort))));
+        return { stand: G.stand, bundesland: args.bundesland || null, ort: args.ort || null, anzahl: list.length, gesellschaften: list.map(g => kurzG(G, g)) };
+      }
+      const r = {};
+      for (const g of G.gesellschaften) {
+        const k = g.bundesland || '?'; r[k] ??= { anzahl: 0, beitraege_mio_eur: 0, nach_art: {} };
+        r[k].anzahl++; r[k].beitraege_mio_eur = Math.round((r[k].beitraege_mio_eur + (g.jahre[JAHR]?.verd_bbe || 0)) * 10) / 10;
+        r[k].nach_art[G.typen[g.typ]] = (r[k].nach_art[G.typen[g.typ]] || 0) + 1;
+      }
+      return { stand: G.stand, jahr: 2025, nach_bundesland: Object.fromEntries(Object.entries(r).sort((a, b) => b[1].beitraege_mio_eur - a[1].beitraege_mio_eur)), hinweis: 'Sitz der Geschäftsleitung laut BaFin; Beiträge der Einzelgesellschaften inkl. Rückversicherer.' };
+    }
+    case 'vnk_kennzahlen_definitionen': {
+      if (args.kennzahl) return { kennzahl: args.kennzahl, definition: G.definitionen[args.kennzahl] ?? null, alle: G.definitionen[args.kennzahl] ? undefined : Object.keys(G.definitionen) };
+      return { definitionen: G.definitionen, quellen: G.quellen };
+    }
+  }
+  return null;
+}
+
+
 async function callTool(name, args, env) {
+  if (TOOLS_G.some(t => t.name === name)) return callToolG(name, args, env);
   const db = await loadData(env);
   switch (name) {
     case 'vnk_versicherer_suche': {
@@ -160,7 +414,7 @@ async function callTool(name, args, env) {
       return { stand: db.stand, einheit: db.einheit, vergleich: out };
     }
     case 'vnk_markt':
-      return { stand: db.stand, markt: db.markt, anzahl_steckbriefe: db.versicherer.length, sparten: db.sparten, rechtsformen: db.rechtsformen, datenbank: `${SITE}/versicherer/`, rohdaten: `${SITE}/daten/versicherer.json` };
+      return { stand: db.stand, markt: db.markt, anzahl_steckbriefe: db.versicherer.length, anzahl_gesellschaften: (await loadGes(env)).gesellschaften.length, gesellschaften_nach_art: (await loadGes(env)).markt.anzahl, sparten: db.sparten, rechtsformen: db.rechtsformen, datenbank: `${SITE}/versicherer/`, rohdaten: `${SITE}/daten/versicherer.json` };
     case 'vnk_zitierregeln':
       return {
         regeln: [
@@ -169,6 +423,9 @@ async function callTool(name, args, env) {
           'Beträge sind in Mio. Euro gespeichert; in Texten als Mrd. bzw. Mio. Euro ausschreiben.',
           'Werte mit null sind nicht belegt: als "offen" bzw. "nicht veröffentlicht" benennen, nie schätzen.',
           'Hinweise zur Abgrenzung (mit/ohne Rückversicherung, Ausland, IFRS-Versicherungsumsatz statt Bruttobeiträge) beim Vergleich erwähnen.',
+          'Kennzahlen der Einzelgesellschaften: Quelle "BaFin-Erstversicherungsstatistik 2025" bzw. "BaFin-Beschwerdestatistik" nennen; 2025er Werte sind vorläufig.',
+          'Combined Ratio, Durchschnittsbeitrag und Beschwerden je 100.000 sind aus BaFin-Werten berechnet: so kennzeichnen.',
+          'Quoten nur innerhalb derselben Art bzw. Sparte vergleichen (z. B. Kfz-Haftpflicht mit Kfz-Haftpflicht).',
           'Daten sind Information, keine Versicherungs- oder Anlageberatung.',
         ],
         stand: (await loadData(env)).stand,

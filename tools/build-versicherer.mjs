@@ -10,12 +10,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const db = JSON.parse(readFileSync(join(root, 'daten/versicherer.json'), 'utf8'));
 const SP = db.sparten, RF = db.rechtsformen;
 
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const de = (n, d = 1) => n.toLocaleString('de-DE', { minimumFractionDigits: 0, maximumFractionDigits: d });
-const geld = m => m == null ? null : m >= 1000 ? `${(m / 1000).toLocaleString("de-DE", { minimumFractionDigits: 1, maximumFractionDigits: 2 })} Mrd. €` : `${de(m, 1)} Mio. €`;
-const anzahl = n => n == null ? null : n >= 1e6 ? `${de(n / 1e6, 2)} Mio.` : de(n, 0);
-const pct = p => p == null ? null : `${p > 0 ? '+' : ''}${de(p, 1)} %`;
-const datum = iso => /^\d{4}-\d{2}-\d{2}$/.test(iso) ? new Date(iso + 'T12:00:00Z').toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' }) : esc(iso);
+import { esc, de, geld, anzahl, pct, datum, SITE, ICON, kopf, fuss } from './seite.mjs';
+import { schreiben as gesellschaftenSchreiben, gruppenTabelle, marktZahlen } from './build-gesellschaften.mjs';
 const stand = datum(db.stand);
 
 // Ranking: nur Einträge mit Gesamtbeiträgen für dasselbe Jahr
@@ -24,32 +20,6 @@ const rang = db.versicherer.filter(v => v.kennzahlen.beitraege != null && v.kenn
   .sort((a, b) => b.kennzahlen.beitraege - a.kennzahlen.beitraege);
 const sortiert = [...db.versicherer].sort((a, b) => (b.kennzahlen.beitraege ?? -1) - (a.kennzahlen.beitraege ?? -1) || a.name.localeCompare(b.name, 'de'));
 
-const SITE = 'https://versicherungs-news-kompakt.de';
-const ICON = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%230c0a16%22/%3E%3Cpath d=%22M8 9.5a2.5 2.5 0 0 1 2.5-2.5h11a2.5 2.5 0 0 1 2.5 2.5v9a2.5 2.5 0 0 1-2.5 2.5H15l-4.6 3.8V21a2.4 2.4 0 0 1-2.4-2.5z%22 fill=%22none%22 stroke=%22%238f6bff%22 stroke-width=%222.3%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M12 12.4h8M12 16.2h5%22 stroke=%22%23c38bff%22 stroke-width=%222.1%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2224.4%22 cy=%2224.2%22 r=%222.7%22 fill=%22%238f6bff%22 stroke=%22%230c0a16%22 stroke-width=%221.4%22/%3E%3C/svg%3E';
-const kopf = (titel, beschreibung, tiefe, extra = '') => {
-  const up = '../'.repeat(tiefe);
-  return `<!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(titel)}</title><meta name="description" content="${esc(beschreibung)}"><meta name="theme-color" content="#0c0a16">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Versicherungs News Kompakt"><meta property="og:title" content="${esc(titel)}"><meta property="og:description" content="${esc(beschreibung)}"><meta property="og:image" content="${SITE}/img/cover.png">
-<link rel="icon" href="${ICON}">
-<link rel="stylesheet" href="${up}style.css"><link rel="stylesheet" href="${up}versicherer.css"><script>try{var t=localStorage.getItem('vnk-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
-${extra}</head><body>
-<header class="top"><div class="wrap"><a class="brand" href="${up}"><img src="${ICON}" alt=""><span>Versicherungs News <b>Kompakt</b></span></a>
-<nav class="links"><a href="${up}#meldungen">Nachrichten</a><a href="${up}#folgen">Folgen</a><a href="${up}versicherer/" aria-current="page">Versicherer</a><a href="${up}#weitere-podcasts" class=hide-s>Weitere Podcasts</a></nav>
-<button class="theme" onclick="vnkTheme()" aria-label="Hell/Dunkel umschalten" title="Hell/Dunkel"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button></div></header>
-`;
-};
-const fuss = tiefe => {
-  const up = '../'.repeat(tiefe);
-  return `<footer><div class="wrap"><div class="cols">
-<div><a class="brand" href="${up}" style="margin-bottom:10px"><span>Versicherungs News <b>Kompakt</b></span></a><p style="margin:8px 0 0;max-width:38ch">Die Nachrichten der Versicherungswirtschaft, Montag bis Freitag als Podcast und Portal. Jede Meldung mit Quelle.</p></div>
-<div><h4>Entdecken</h4><ul><li><a href="${up}#meldungen">Nachrichten</a></li><li><a href="${up}#folgen">Folgen</a></li><li><a href="${up}versicherer/">Versicherer-Datenbank</a></li><li><a href="${up}daten/versicherer.json">Rohdaten als JSON</a></li></ul></div>
-<div><h4>Rechtliches</h4><ul><li><a href="${up}impressum/">Impressum</a></li><li><a href="${up}datenschutz/">Datenschutz</a></li></ul></div>
-</div><div class="copy">© 2026 Paul Höser · Versicherungs News Kompakt</div></div></footer>
-<script>function vnkTheme(){var r=document.documentElement,n=(r.getAttribute('data-theme')||'dark')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('vnk-theme',n)}catch(e){}}</script>
-`;
-};
 
 // ---------- Übersicht ----------
 const zahl1 = m => (m / 1000).toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
@@ -85,6 +55,12 @@ const uebersicht = kopf('Versicherer-Datenbank: Steckbriefe der Versicherer in D
 </ul>
 <p class="meta vsrc">Dazu ${m.pensionskassen} Pensionskassen und ${m.pensionsfonds} Pensionsfonds, Stand ${db.markt.jahr}. Quelle: <a href="${esc(db.markt.quelle.url)}">${esc(db.markt.quelle.titel)}</a></p>
 </section>
+
+<div class="vsp-grid vstart">
+<a class="card vsp" href="gesellschaften/"><p class="kicker">Neu</p><h3>Alle ${marktZahlen().gesamt} Gesellschaften</h3><p class="meta">Jede Versicherungsgesellschaft mit eigener Seite: Beiträge, Kosten- und Schadenquoten, Sparten, Beschwerden.</p></a>
+<a class="card vsp" href="sparten/"><p class="kicker">Neu</p><h3>Spartenvergleiche</h3><p class="meta">Kfz, Haftpflicht, Wohngebäude, Hausrat, Rechtsschutz, Leben, Kranken: alle Anbieter mit denselben Kennzahlen.</p></a>
+<a class="card vsp" href="../daten/gesellschaften.json"><p class="kicker">Daten</p><h3>Rohdaten und MCP-Server</h3><p class="meta">Alle Werte als JSON und für KI-Assistenten unter mcp.versicherungs-news-kompakt.de/mcp.</p></a>
+</div>
 
 <div class="sec-head"><div><p class="kicker">Ranking</p><h2>Beitragseinnahmen ${RJ} in Mrd. Euro</h2></div></div>
 <div class="scard">
@@ -162,6 +138,7 @@ ${k.beitraege_hinweis ? `<p class="note">${esc(k.beitraege_hinweis)}</p>` : ''}
 <p>${v.sparten.map(s => `<span class="chip">${esc(SP[s])}</span>`).join('')}</p>
 ${sp.length ? `<div class="scard">${sp.sort((a, b) => b[1] - a[1]).map(([s, w]) => balken(`<span>${esc(SP[s])}</span>`, w, spMax, geld(w))).join('')}${k.sparten_hinweis ? `<p class="meta vnote">${esc(k.sparten_hinweis)}</p>` : ''}</div>` : '<p class="meta">Beiträge je Sparte sind noch offen.</p>'}
 ${v.verlauf?.length > 1 ? `<h2>Entwicklung</h2><table class="vtab vverlauf"><thead><tr><th scope="col">Jahr</th><th scope="col" class="num">Beitragseinnahmen</th></tr></thead><tbody>${v.verlauf.map(r => `<tr><td>${r.jahr}</td><td class="num">${geld(r.beitraege)}</td></tr>`).join('')}</tbody></table>` : ''}
+${gruppenTabelle(v.id, 2)}
 ${v.offen?.length ? `<h2>Noch offen</h2><p class="vmute">Diese Angaben tragen wir nach, sobald eine belastbare Quelle vorliegt: ${esc(v.offen.join(', '))}.</p>` : ''}
 </div>
 <aside class="card vprofil">
@@ -193,4 +170,5 @@ for (const v of db.versicherer) {
   mkdirSync(join(out, v.id), { recursive: true });
   writeFileSync(join(out, v.id, 'index.html'), steckbrief(v));
 }
-console.log(`${db.versicherer.length} Steckbriefe und Übersicht geschrieben.`);
+const gs = gesellschaftenSchreiben(out);
+console.log(`${db.versicherer.length} Steckbriefe, ${gs.gesellschaften} Gesellschaften, ${gs.sparten} Spartenvergleiche und Übersicht geschrieben.`);

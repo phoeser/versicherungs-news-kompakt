@@ -2,7 +2,7 @@
 
 Remote-MCP-Server (nur lesend) für die Versicherer-Datenbank von Versicherungs News Kompakt.
 Läuft als Cloudflare Worker, liest `https://versicherungs-news-kompakt.de/daten/versicherer.json`
-(10 Minuten Cache) und spricht MCP über Streamable HTTP unter `/mcp` (zustandslos, ohne Login).
+(Konzerne) und `daten/gesellschaften.json` (alle rund 540 Einzelgesellschaften, BaFin-Kennzahlen), jeweils 10 Minuten Cache, und spricht MCP über Streamable HTTP unter `/mcp` (zustandslos, ohne Login).
 
 ## Werkzeuge
 
@@ -14,6 +14,17 @@ Läuft als Cloudflare Worker, liest `https://versicherungs-news-kompakt.de/daten
 | `vnk_vergleich` | 2–6 Versicherer nebeneinander |
 | `vnk_markt` | BaFin-Marktzahlen, Datenstand, Sparten |
 | `vnk_zitierregeln` | Wie die Zahlen korrekt zitiert werden |
+| `vnk_gesellschaft_suche` | Alle Einzelgesellschaften nach Name, Ort, Art, Bundesland, Konzern |
+| `vnk_gesellschaft` | Alle Kennzahlen einer Gesellschaft 2025/2024 mit Marktvergleich, Sparten, Beschwerden, Solvenz |
+| `vnk_spartenvergleich` | Alle Anbieter einer Art oder Sach-Sparte (Kfz, Kasko, Haftpflicht, Wohngebäude …) mit Marktwert |
+| `vnk_kennzahl_ranking` | Beste/schwächste nach einer Kennzahl, mit Mindestgröße |
+| `vnk_marktwerte` | Marktsummen und -quoten je Art und Sparte |
+| `vnk_beschwerden` | BaFin-Beschwerden je 100.000 Verträge je Sparte oder Gesellschaft |
+| `vnk_gruppe_gesellschaften` | Einzelgesellschaften eines Konzerns |
+| `vnk_gesellschaften_vergleich` | 2–8 Gesellschaften nebeneinander, optional je Sparte |
+| `vnk_wachstum` | Stärkstes Wachstum bzw. stärkster Rückgang |
+| `vnk_regional` | Gesellschaften nach Bundesland bzw. Ort |
+| `vnk_kennzahlen_definitionen` | Definitionen aller Kennzahlen |
 
 ## Testen
 
@@ -22,9 +33,12 @@ node test.mjs                       # gegen die Live-Daten
 node test.mjs http://localhost:8765/daten/versicherer.json   # gegen lokale Daten
 ```
 
-## Deploy (einmalig)
+## Deploy
 
-1. `npx wrangler login` (Cloudflare-Konto, in dem die Zone versicherungs-news-kompakt.de liegt)
-2. In `wrangler.toml` die Zeile `routes = …` einkommentieren
-3. `npx wrangler deploy`
-4. Prüfen: `https://mcp.versicherungs-news-kompakt.de/` zeigt die Server-Info, Endpunkt ist `/mcp`
+Der Worker `versicherungs-news-kompakt-mcp` läuft seit 13.12.2026 im Cloudflare-Konto, Domain `mcp.versicherungs-news-kompakt.de`.
+
+- Per Kommandozeile: `npx wrangler login`, dann `npx wrangler deploy`.
+- Ohne Kommandozeile: Cloudflare-Dashboard › Workers & Pages › versicherungs-news-kompakt-mcp › Edit code, Inhalt von `src/index.js` einfügen, Deploy.
+- Prüfen: `https://mcp.versicherungs-news-kompakt.de/` zeigt die Server-Info, Endpunkt ist `/mcp`.
+
+Neue Daten brauchen keinen neuen Deploy: Der Worker liest die JSON-Dateien von der Website.

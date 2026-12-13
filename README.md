@@ -8,3 +8,10 @@ Website zum Podcast von Paul Höser: Montag bis Freitag die Nachrichten der Vers
 - Eigene Styles in `versicherer.css` (ergänzt `style.css`, die nicht angefasst wird).
 - `node tools/build-versicherer.mjs` erzeugt daraus `versicherer/index.html` (Übersicht mit Suche, Filtern, Ranking) und je Versicherer `versicherer/<id>/index.html`. Nach jeder Änderung an der JSON-Datei neu ausführen und die erzeugten Seiten mit committen.
 - Regel: keine Zahl ohne Quelle. Was nicht belegt ist, bleibt `null` und steht unter `offen`.
+
+### Einzelgesellschaften (BaFin-Kennzahlen)
+
+- `rohdaten/bafin/` enthält die Original-Excel-Dateien der BaFin (Erstversicherungsstatistik 2025 und 2024, Beschwerdestatistik 2025 und 2024, KH-Gemeinschaftsstatistik 2025).
+- `python3 tools/import-bafin.py` liest sie (über `tools/bafin_lesen.py`) und schreibt `daten/gesellschaften.json`: alle rund 540 Gesellschaften mit Kennzahlen je Art und je Sach-Sparte, Marktwerten, Beschwerden und Definitionen. Konzernzuordnung, lesbare Namen und Abkürzungen stehen oben im Skript. Solvenzquoten kommen aus `daten/sfcr.json` (nur mit Quelle).
+- `node tools/build-versicherer.mjs` baut danach auch `versicherer/gesellschaften/`, `versicherer/gesellschaft/<id>/` und `versicherer/sparten/<sparte>/` (über `tools/build-gesellschaften.mjs`).
+- Neue BaFin-Jahrgänge: Dateien nach `rohdaten/bafin/` legen, `DATEIEN` in `tools/bafin_lesen.py` und `JAHRE` in `tools/import-bafin.py` anpassen.
