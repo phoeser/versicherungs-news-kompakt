@@ -536,15 +536,14 @@
    }
   },
   "generali-deutschland": {
-   "quote": 375.7,
+   "quote": 220.0,
    "jahr": 2025,
    "stichtag": "2025-12-31",
-   "eigenmittel": 3883.2,
-   "scr": 1033.7,
-   "quote_ohne_va": 327.9,
+   "eigenmittel": 1310.4,
+   "scr": 595.7,
    "quelle": {
-    "titel": "Generali Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
-    "url": "https://eu-assets.contentstack.com/v3/assets/bltcba55c71291ad2c3/blt5de8248621682bed/69d630afc3a090f75ffbd0b2/Generali_Vers_SFCR-Bericht_2025_web.pdf",
+    "titel": "Generali Deutschland Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.generali.de/resource/blob/120096/797d6429a210aaf2634370ca425ce9ce/SFCR%202025%20Generali%20Deutschland%20Versicherung%20AG.pdf",
     "datum": "2026-04"
    }
   },
@@ -1766,6 +1765,108 @@
     "titel": "HanseMerkur: Kennzahlen und Geschäftsergebnisse (Solvenzquoten 2025, abgerufen 13.12.2026)",
     "url": "https://www.hmrv.de/kennzahlen",
     "datum": "2026-12"
+   }
+  },
+  "axa-leben": {
+   "quote": 372.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 2062.3,
+   "scr": 554.5,
+   "quote_ohne_va": 337.0,
+   "quelle": {
+    "titel": "AXA Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.axa.de/site/axa-de/get/documents_E1674567573/axade/medien/ueber-axa/daten-publikationen/2025/sfcr-axa-lebensversicherung-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "axa-kranken": {
+   "quote": 303.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 2488.8,
+   "scr": 820.5,
+   "quote_ohne_va": 287.0,
+   "quelle": {
+    "titel": "AXA Krankenversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.axa.de/site/axa-de/get/documents_E158983030/axade/medien/ueber-axa/daten-publikationen/2025/sfcr-axa-krankenversicherung-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "axa-versicherung": {
+   "quote": 207.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 2807.6,
+   "scr": 1359.4,
+   "quote_ohne_va": 198.0,
+   "quelle": {
+    "titel": "AXA Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.axa.de/site/axa-de/get/documents_E-2074687841/axade/medien/ueber-axa/daten-publikationen/2025/sfcr-axa-versicherung-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "deutsche-arzteversicherung": {
+   "quote": 399.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 633.1,
+   "scr": 158.6,
+   "quote_ohne_va": 398.0,
+   "quelle": {
+    "titel": "Deutsche Ärzteversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.axa.de/site/axa-de/get/documents_E14578671/axade/medien/ueber-axa/daten-publikationen/2025/sfcr-deutsche-aerzteversicherung-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "ager-leben": {
+   "quote": 291.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1239.8,
+   "scr": 425.5,
+   "quote_ohne_va": 244.0,
+   "quelle": {
+    "titel": "AGER Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.axa.de/site/axa-de/get/documents_E-1459927313/axade/medien/ueber-axa/daten-publikationen/2025/sfcr-ager-lebensversicherung-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "axa-easy": {
+   "quote": 203.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 6.0,
+   "scr": 2.9,
+   "quote_ohne_va": 190.0,
+   "quelle": {
+    "titel": "AXA easy Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.axa.de/site/axa-de/get/documents_E-1182555085/axade/medien/ueber-axa/daten-publikationen/2025/sfcr-axa-easy-versicherung-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "generali-leben-ag": {
+   "quote": 498.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 6266.8,
+   "scr": 1259.6,
+   "quelle": {
+    "titel": "Generali Deutschland Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.generali.de/resource/blob/120092/dc0fc2603ac2bbd0a7d42c55671bd825/SFCR%202025%20Generali%20Deutschland%20Lebensversicherung%20AG.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "generali-kranken-ag": {
+   "quote": 378.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 2097.8,
+   "scr": 555.2,
+   "quelle": {
+    "titel": "Generali Deutschland Krankenversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.generali.de/resource/blob/120088/0ac7d334d7ff74f7e120d00477774c4f/SFCR%202025%20Generali%20Deutschland%20Krankenversicherung%20AG.pdf",
+    "datum": "2026-04"
    }
   }
  }
