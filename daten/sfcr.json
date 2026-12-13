@@ -703,6 +703,347 @@
     "url": "https://medien.devk.de/assets/content/download/unternehmen/2025/sfcr-bericht-devk-rueckversicherungs-und-beteiligungs-ag-2025.pdf",
     "datum": "2026-04"
    }
+  },
+  "bavariadirekt": {
+   "quote": 366.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 34.8,
+   "scr": 9.5,
+   "quelle": {
+    "titel": "BavariaDirekt Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.konzern-versicherungskammer.de/dam/jcr:fe4f8727-0711-4e7e-820b-57bee606e8ae/BDAG-SFCR-2025_final.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "saarland-feuerversicherung": {
+   "quote": 252.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 37.5,
+   "scr": 14.9,
+   "quelle": {
+    "titel": "SAARLAND Feuerversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.konzern-versicherungskammer.de/dam/jcr:d1999cd9-832e-4fd1-9f3f-ed3b411e4f03/SF-SFCR-2025_final.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "feuersozietat": {
+   "quote": 316.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 53.9,
+   "scr": 17.1,
+   "quelle": {
+    "titel": "Feuersozietät Berlin Brandenburg Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.konzern-versicherungskammer.de/dam/jcr:be0c0643-127e-454b-99c0-8b8fb5d1bce4/FS-SFCR-2025_final.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "adac-versicherung": {
+   "quote": 212.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 891.1,
+   "scr": 420.7,
+   "quelle": {
+    "titel": "ADAC Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://assets.adac.de/image/upload/v1775651558/ADAC-SE/Unternehmenskommunikation%20SE/Versicherung/SFCR_5498_2025_vqn1zt.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "adac-autoversicherung": {
+   "quote": 158.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 429.7,
+   "scr": 272.0,
+   "quelle": {
+    "titel": "ADAC Autoversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://assets.adac.de/image/upload/v1775650290/ADAC-SE/Unternehmenskommunikation%20SE/Autoversicherung/ADAC_Autoversicherung_AG__SFCR_2025_bwow7m.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "continentale-sachversicherung": {
+   "quote": 173.7,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 699.0,
+   "scr": 402.5,
+   "quelle": {
+    "titel": "Continentale Sachversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.continentale.de/documents/39054/1523076110/SFCR-Bericht+Continentale+Sachversicherung+AG+2025.pdf/c3fc3a0b-3d26-7ab0-d7b5-a03e3c59dcfc?version=2.0&t=1775644412094&download=true",
+    "datum": "2026-04"
+   }
+  },
+  "continentale-kranken": {
+   "quote": 303.5,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1403.5,
+   "scr": 462.5,
+   "quelle": {
+    "titel": "Continentale Krankenversicherung a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.continentale.de/documents/39054/1523076110/SFCR-Bericht+Continentale+Krankenversicherung+a.G.+2025.pdf/f3359bac-d81c-0c55-1de7-7c7db6308f70?version=2.0&t=1775644259249&download=true",
+    "datum": "2026-04"
+   }
+  },
+  "continentale-lv-ag": {
+   "quote": 406.4,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1132.3,
+   "scr": 278.6,
+   "quote_ohne_va": 403.6,
+   "quelle": {
+    "titel": "Continentale Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.continentale.de/documents/39054/1523076110/SFCR-Bericht+Continentale+Lebensversicherung+AG+2025.pdf/ef4ac7c5-d576-45b5-35ac-cb0ba6530445?version=2.0&t=1775644349375&download=true",
+    "datum": "2026-04"
+   }
+  },
+  "europa-versicherung": {
+   "quote": 174.3,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 208.9,
+   "scr": 119.8,
+   "quelle": {
+    "titel": "EUROPA Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.continentale.de/documents/39054/1523076110/SFCR-Bericht+EUROPA+Versicherung+AG+2025.pdf/1eba83fb-6f5f-f8b1-4326-f4261ddb75aa?version=2.0&t=1775644519462&download=true",
+    "datum": "2026-04"
+   }
+  },
+  "europa-leben": {
+   "quote": 606.3,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 905.1,
+   "scr": 149.3,
+   "quelle": {
+    "titel": "EUROPA Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.continentale.de/documents/39054/1523076110/SFCR-Bericht+EUROPA+Lebensversicherung+2025.pdf/8179e95d-239b-6eec-7b71-ea0e5a9db710?version=2.0&t=1775644452715&download=true",
+    "datum": "2026-04"
+   }
+  },
+  "mannheimer-versicherung": {
+   "quote": 153.5,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 226.7,
+   "scr": 147.7,
+   "quelle": {
+    "titel": "Mannheimer Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.continentale.de/documents/39054/1523076110/SFCR-Bericht+Mannheimer+Versicherung+AG+2025.pdf/14fd07fa-418c-bcb3-8ba3-8f41231ced67?version=2.0&t=1775644611170&download=true",
+    "datum": "2026-04"
+   }
+  },
+  "baloise-sach-ag": {
+   "quote": 209.1,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 615.7,
+   "scr": 294.4,
+   "quelle": {
+    "titel": "Baloise Sachversicherung AG Deutschland: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.helvetia.de/dam/helvetia-de/ueber-uns/documents/solvenz-finanz-report/SFCR-2025/SFCR_2025_Baloise-Sachversicherung-AG-Deutschland.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "baloise-leben": {
+   "quote": 364.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1184.8,
+   "scr": 325.5,
+   "quelle": {
+    "titel": "Baloise Lebensversicherung AG Deutschland: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.helvetia.de/dam/helvetia-de/ueber-uns/documents/solvenz-finanz-report/SFCR-2025/SFCR_2025_Baloise-Lebensversicherung-AG-Deutschland.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "helvetia": {
+   "quote": 264.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 97.5,
+   "scr": 36.9,
+   "quelle": {
+    "titel": "Helvetia Versicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.helvetia.de/dam/helvetia-de/ueber-uns/documents/solvenz-finanz-report/SFCR-Helvetia/SFCR-2025/Helvetia_Versicherungs-AG_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "helvetia-leben": {
+   "quote": 511.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 236.0,
+   "scr": 46.2,
+   "quote_ohne_va": 487.0,
+   "quelle": {
+    "titel": "Helvetia schweizerische Lebensversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.helvetia.de/dam/helvetia-de/ueber-uns/documents/solvenz-finanz-report/SFCR-Helvetia/SFCR-2025/Helvetia_schweizerische_Lebensversicherungs-AG_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "helvetia-versicherung-ch": {
+   "quote": 187.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 459.1,
+   "scr": 245.9,
+   "quelle": {
+    "titel": "Helvetia Schweizerische Versicherungsgesellschaft AG, Direktion für Deutschland: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.helvetia.de/dam/helvetia-de/ueber-uns/documents/solvenz-finanz-report/SFCR-Helvetia/SFCR-2025/Helvetia_Schweizerische_Versicherungsgesellschaft_AG_Direktion_fu-r_Deutschland_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "die-bayerische-allgemeine-versicherung": {
+   "quote": 243.4,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 153.3,
+   "scr": 63.0,
+   "quelle": {
+    "titel": "BA die Bayerische Allgemeine Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.diebayerische.de/dam/jcr:45dff256-c374-4e36-b8be-c29dd43b2365/sfcr_ba_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "universa-allgemeine-versicherung": {
+   "quote": 363.5,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 90.2,
+   "scr": 24.8,
+   "quelle": {
+    "titel": "uniVersa Allgemeine Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.universa.de/site/assets/files/175366/universa-bericht-solvabilitaet-finanzanlage-allgemeine-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "alte-oldenburger-krankenversicherung-vvag": {
+   "quote": 470.9,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 97.7,
+   "scr": 20.8,
+   "quelle": {
+    "titel": "ALTE OLDENBURGER Krankenversicherung von 1927 VVaG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://alte-oldenburger.de/files/medien/Ueber_Uns/SFCR/SFCR-Bericht2025ALTE.OLDENBURGER.Krankenversicherung.von.1927VVaG.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "alte-leipziger-versicherung": {
+   "quote": 194.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 367.5,
+   "scr": 189.4,
+   "quelle": {
+    "titel": "Alte Leipziger Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.alh.de/sfcr_al_versicherung_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "gothaer-allgemeine-ag": {
+   "quote": 181.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1407.6,
+   "scr": 777.8,
+   "quote_ohne_va": 179.0,
+   "quelle": {
+    "titel": "Gothaer Allgemeine Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://cdn.barmeniagothaer.de/barmeniagothaer/media/ueber_uns/solvabilitaets_und_finanzbericht/2025/sfcr_ga.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "barmenia-allgemeine-versicherung": {
+   "quote": 123.5,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 136.0,
+   "scr": 110.1,
+   "quelle": {
+    "titel": "Barmenia Allgemeine Versicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://cdn.barmeniagothaer.de/barmeniagothaer/media/ueber_uns/solvabilitaets_und_finanzbericht/2025/sfcr_ba.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "barmenia-kv-ag": {
+   "quote": 421.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1247.1,
+   "scr": 296.1,
+   "quote_ohne_va": 414.0,
+   "quelle": {
+    "titel": "Barmenia Krankenversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://cdn.barmeniagothaer.de/barmeniagothaer/media/ueber_uns/solvabilitaets_und_finanzbericht/2025/sfcr_bk.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "barmenia-versicherung": {
+   "quote": 396.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1849.0,
+   "scr": 466.6,
+   "quelle": {
+    "titel": "Barmenia Versicherungen a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://cdn.barmeniagothaer.de/barmeniagothaer/media/ueber_uns/solvabilitaets_und_finanzbericht/2025/sfcr_bv.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "gothaer-versicherungsbank-vvag": {
+   "quote": 415.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 3490.1,
+   "scr": 841.0,
+   "quelle": {
+    "titel": "Gothaer Versicherungsbank VVaG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://cdn.barmeniagothaer.de/barmeniagothaer/media/ueber_uns/solvabilitaets_und_finanzbericht/2025/sfcr_gvb.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "gothaer-kv-ag": {
+   "quote": 322.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 443.7,
+   "scr": 138.0,
+   "quote_ohne_va": 310.0,
+   "quelle": {
+    "titel": "Gothaer Krankenversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://cdn.barmeniagothaer.de/barmeniagothaer/media/ueber_uns/solvabilitaets_und_finanzbericht/2025/sfcr_gk.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "gothaer-leben-ag": {
+   "quote": 267.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1465.5,
+   "scr": 548.8,
+   "quelle": {
+    "titel": "BarmeniaGothaer Lebensversicherung AG (Gothaer Lebensversicherung AG): Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://cdn.barmeniagothaer.de/barmeniagothaer/media/ueber_uns/solvabilitaets_und_finanzbericht/2025/sfcr_gl.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "provinzial-kranken": {
+   "quote": 648.8,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 70.1,
+   "scr": 10.8,
+   "quelle": {
+    "titel": "Provinzial Krankenversicherung Hannover AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.vgh.de/vgh/export/sites/vgh/_resources/downloads/pdf/unternehmen/scfr/2026-04-08-VGH-PK-SFCR-2025.pdf",
+    "datum": "2026-04-08"
+   }
   }
  }
 }
