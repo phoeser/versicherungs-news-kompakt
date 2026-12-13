@@ -27,6 +27,8 @@
 <div class="sec-head"><div><p class="kicker">Ranking</p><h2>Beitragseinnahmen 2025 in Mrd. Euro</h2></div></div>
 <div class="scard">
 <div class="bar vbar"><a href="r-und-v/">R+V</a><i><em style="width:100.0%"></em></i><span class="vw">22,8</span></div>
+<div class="bar vbar"><a href="generali-deutschland/">Generali</a><i><em style="width:68.0%"></em></i><span class="vw">15,5</span></div>
+<div class="bar vbar"><a href="ergo-deutschland/">ERGO</a><i><em style="width:65.9%"></em></i><span class="vw">15,0</span></div>
 <div class="bar vbar"><a href="debeka/">Debeka</a><i><em style="width:65.4%"></em></i><span class="vw">14,9</span></div>
 <div class="bar vbar"><a href="axa-deutschland/">AXA</a><i><em style="width:55.7%"></em></i><span class="vw">12,7</span></div>
 <div class="bar vbar"><a href="huk-coburg/">HUK-COBURG</a><i><em style="width:48.2%"></em></i><span class="vw">11,0</span></div>
@@ -37,13 +39,19 @@
 <div class="bar vbar"><a href="devk/">DEVK</a><i><em style="width:25.2%"></em></i><span class="vw">5,8</span></div>
 <div class="bar vbar"><a href="lvm/">LVM</a><i><em style="width:23.2%"></em></i><span class="vw">5,3</span></div>
 <div class="bar vbar"><a href="continentale/">Continentale</a><i><em style="width:22.4%"></em></i><span class="vw">5,1</span></div>
-<p class="meta vnote">Nur Gruppen mit belegtem Gesamtwert 2025. Die Gruppen grenzen unterschiedlich ab (mit oder ohne Rückversicherung und Ausland), siehe Hinweis im Steckbrief. Allianz, Generali und ERGO fehlen noch, weil ihr Deutschland-Wert für 2025 noch geprüft wird.</p>
+<div class="bar vbar"><a href="vhv/">VHV</a><i><em style="width:19.7%"></em></i><span class="vw">4,5</span></div>
+<div class="bar vbar"><a href="hansemerkur/">HanseMerkur</a><i><em style="width:15.6%"></em></i><span class="vw">3,6</span></div>
+<div class="bar vbar"><a href="nuernberger/">NÜRNBERGER</a><i><em style="width:15.4%"></em></i><span class="vw">3,5</span></div>
+<div class="bar vbar"><a href="hdi-deutschland/">HDI</a><i><em style="width:14.5%"></em></i><span class="vw">3,3</span></div>
+<div class="bar vbar"><a href="arag/">ARAG</a><i><em style="width:13.9%"></em></i><span class="vw">3,2</span></div>
+<div class="bar vbar"><a href="vgh/">VGH</a><i><em style="width:13.8%"></em></i><span class="vw">3,1</span></div>
+<p class="meta vnote">Nur Gruppen mit belegtem Gesamtwert 2025. Die Gruppen grenzen unterschiedlich ab (mit oder ohne Rückversicherung und Ausland), siehe Hinweis im Steckbrief. Noch ohne belegten Gesamtwert: BarmeniaGothaer, Allianz, W&W, ALH.</p>
 </div>
 
-<div class="sec-head" id="liste"><div><p class="kicker">Alle Steckbriefe</p><h2>17 Versicherungsgruppen <small class="vanz" id="anz"></small></h2></div><a href="../daten/versicherer.json">Rohdaten (JSON)</a></div>
+<div class="sec-head" id="liste"><div><p class="kicker">Alle Steckbriefe</p><h2>24 Versicherungsgruppen <small class="vanz" id="anz"></small></h2></div><a href="../daten/versicherer.json">Rohdaten (JSON)</a></div>
 <div class="sfilter">
 <input id="q" type="search" placeholder="Suchen, z. B. Köln oder CosmosDirekt" aria-label="Versicherer durchsuchen">
-<select id="sp" aria-label="Sparte"><option value="">Alle Sparten</option><option value="leben">Leben &amp; Altersvorsorge</option><option value="kranken">Kranken &amp; Pflege</option><option value="schaden_unfall">Schaden &amp; Unfall</option><option value="kfz">Kfz</option><option value="rechtsschutz">Rechtsschutz</option><option value="rueck">Rückversicherung</option><option value="bausparen">Bausparen &amp; Bank</option></select>
+<select id="sp" aria-label="Sparte"><option value="">Alle Sparten</option><option value="leben">Leben &amp; Altersvorsorge</option><option value="kranken">Kranken &amp; Pflege</option><option value="schaden_unfall">Schaden &amp; Unfall</option><option value="kfz">Kfz</option><option value="rechtsschutz">Rechtsschutz</option><option value="rueck">Rückversicherung</option><option value="bausparen">Bausparen &amp; Bank</option><option value="leben_kranken">Leben &amp; Kranken (zusammen)</option><option value="international">Ausland</option></select>
 <select id="rf" aria-label="Rechtsform"><option value="">Alle Rechtsformen</option><option value="ag">Aktiengesellschaft / Konzerntochter</option><option value="vvag">Versicherungsverein auf Gegenseitigkeit</option><option value="oeffentlich">Öffentlicher Versicherer (Sparkassen-Finanzgruppe)</option></select>
 </div>
 <div class="vtab-wrap">
@@ -56,6 +64,20 @@
 <td class="num">+8,7 %</td>
 <td class="num"><span class="offen">offen</span></td>
 <td><span class="chip">Leben &amp; Altersvorsorge</span><span class="chip">Kranken &amp; Pflege</span><span class="chip">Schaden &amp; Unfall</span><span class="chip">Kfz</span><span class="chip">Rückversicherung</span></td>
+</tr>
+<tr data-id="generali-deutschland" data-sp="leben kranken schaden_unfall rechtsschutz bausparen" data-rf="ag" data-b="15500" data-w="" data-k="9000000" data-q="generali deutschland generali münchen generali cosmosdirekt dialog advocard deutsche bausparkasse badenia">
+<th scope="row"><a href="generali-deutschland/">Generali Deutschland</a><span>München · Aktiengesellschaft / Konzerntochter</span></th>
+<td class="num">15,5 Mrd. €</td>
+<td class="num"><span class="offen">offen</span></td>
+<td class="num">9 Mio.</td>
+<td><span class="chip">Leben &amp; Altersvorsorge</span><span class="chip">Kranken &amp; Pflege</span><span class="chip">Schaden &amp; Unfall</span><span class="chip">Rechtsschutz</span><span class="chip">Bausparen &amp; Bank</span></td>
+</tr>
+<tr data-id="ergo-deutschland" data-sp="leben kranken schaden_unfall rechtsschutz" data-rf="ag" data-b="15032" data-w="1.9" data-k="" data-q="ergo deutschland ergo düsseldorf ergo dkv d.a.s. ergo reiseversicherung">
+<th scope="row"><a href="ergo-deutschland/">ERGO Deutschland</a><span>Düsseldorf · Aktiengesellschaft / Konzerntochter</span></th>
+<td class="num">15,03 Mrd. €</td>
+<td class="num">+1,9 %</td>
+<td class="num"><span class="offen">offen</span></td>
+<td><span class="chip">Leben &amp; Altersvorsorge</span><span class="chip">Kranken &amp; Pflege</span><span class="chip">Schaden &amp; Unfall</span><span class="chip">Rechtsschutz</span></td>
 </tr>
 <tr data-id="debeka" data-sp="kranken leben schaden_unfall bausparen" data-rf="vvag" data-b="14900" data-w="13.2" data-k="7600000" data-q="debeka debeka koblenz debeka kranken debeka leben debeka allgemeine debeka pensionskasse debeka bausparkasse">
 <th scope="row"><a href="debeka/">Debeka</a><span>Koblenz · Versicherungsverein auf Gegenseitigkeit</span></th>
@@ -127,12 +149,61 @@
 <td class="num"><span class="offen">offen</span></td>
 <td><span class="chip">Kranken &amp; Pflege</span><span class="chip">Leben &amp; Altersvorsorge</span><span class="chip">Schaden &amp; Unfall</span></td>
 </tr>
+<tr data-id="vhv" data-sp="kfz schaden_unfall leben" data-rf="vvag" data-b="4500" data-w="8.3" data-k="" data-q="vhv gruppe vhv hannover vhv versicherungen hannoversche vhv international">
+<th scope="row"><a href="vhv/">VHV Gruppe</a><span>Hannover · Versicherungsverein auf Gegenseitigkeit</span></th>
+<td class="num">4,5 Mrd. €</td>
+<td class="num">+8,3 %</td>
+<td class="num"><span class="offen">offen</span></td>
+<td><span class="chip">Kfz</span><span class="chip">Schaden &amp; Unfall</span><span class="chip">Leben &amp; Altersvorsorge</span></td>
+</tr>
 <tr data-id="sv-sparkassenversicherung" data-sp="schaden_unfall leben" data-rf="oeffentlich" data-b="3741.1" data-w="" data-k="3500000" data-q="sv sparkassenversicherung sv stuttgart sv sparkassenversicherung">
 <th scope="row"><a href="sv-sparkassenversicherung/">SV SparkassenVersicherung</a><span>Stuttgart · Öffentlicher Versicherer (Sparkassen-Finanzgruppe)</span></th>
 <td class="num">3,74 Mrd. € <small>(2024)</small></td>
 <td class="num"><span class="offen">offen</span></td>
 <td class="num">3,5 Mio.</td>
 <td><span class="chip">Schaden &amp; Unfall</span><span class="chip">Leben &amp; Altersvorsorge</span></td>
+</tr>
+<tr data-id="hansemerkur" data-sp="kranken leben schaden_unfall" data-rf="vvag" data-b="3550" data-w="20.6" data-k="" data-q="hansemerkur hansemerkur hamburg hansemerkur hansemerkur reiseversicherung">
+<th scope="row"><a href="hansemerkur/">HanseMerkur</a><span>Hamburg · Versicherungsverein auf Gegenseitigkeit</span></th>
+<td class="num">3,55 Mrd. €</td>
+<td class="num">+20,6 %</td>
+<td class="num"><span class="offen">offen</span></td>
+<td><span class="chip">Kranken &amp; Pflege</span><span class="chip">Leben &amp; Altersvorsorge</span><span class="chip">Schaden &amp; Unfall</span></td>
+</tr>
+<tr data-id="nuernberger" data-sp="leben kranken schaden_unfall" data-rf="ag" data-b="3520" data-w="" data-k="" data-q="nürnberger versicherung nürnberger nürnberg nürnberger">
+<th scope="row"><a href="nuernberger/">NÜRNBERGER Versicherung</a><span>Nürnberg · Aktiengesellschaft / Konzerntochter</span></th>
+<td class="num">3,52 Mrd. €</td>
+<td class="num"><span class="offen">offen</span></td>
+<td class="num"><span class="offen">offen</span></td>
+<td><span class="chip">Leben &amp; Altersvorsorge</span><span class="chip">Kranken &amp; Pflege</span><span class="chip">Schaden &amp; Unfall</span></td>
+</tr>
+<tr data-id="hdi-deutschland" data-sp="schaden_unfall kfz leben" data-rf="ag" data-b="3300" data-w="" data-k="" data-q="hdi deutschland (talanx) hdi hannover hdi targo versicherung neue leben pb versicherung">
+<th scope="row"><a href="hdi-deutschland/">HDI Deutschland (Talanx)</a><span>Hannover · Aktiengesellschaft / Konzerntochter</span></th>
+<td class="num">3,3 Mrd. €</td>
+<td class="num"><span class="offen">offen</span></td>
+<td class="num"><span class="offen">offen</span></td>
+<td><span class="chip">Schaden &amp; Unfall</span><span class="chip">Kfz</span><span class="chip">Leben &amp; Altersvorsorge</span></td>
+</tr>
+<tr data-id="arag" data-sp="rechtsschutz kranken schaden_unfall international" data-rf="ag" data-b="3160" data-w="13.2" data-k="" data-q="arag konzern arag düsseldorf arag">
+<th scope="row"><a href="arag/">ARAG Konzern</a><span>Düsseldorf · Aktiengesellschaft / Konzerntochter</span></th>
+<td class="num">3,16 Mrd. €</td>
+<td class="num">+13,2 %</td>
+<td class="num"><span class="offen">offen</span></td>
+<td><span class="chip">Rechtsschutz</span><span class="chip">Kranken &amp; Pflege</span><span class="chip">Schaden &amp; Unfall</span><span class="chip">Ausland</span></td>
+</tr>
+<tr data-id="vgh" data-sp="schaden_unfall leben kranken" data-rf="oeffentlich" data-b="3137" data-w="6.7" data-k="" data-q="vgh versicherungen vgh hannover vgh provinzial lebensversicherung hannover provinzial krankenversicherung hannover">
+<th scope="row"><a href="vgh/">VGH Versicherungen</a><span>Hannover · Öffentlicher Versicherer (Sparkassen-Finanzgruppe)</span></th>
+<td class="num">3,14 Mrd. €</td>
+<td class="num">+6,7 %</td>
+<td class="num"><span class="offen">offen</span></td>
+<td><span class="chip">Schaden &amp; Unfall</span><span class="chip">Leben &amp; Altersvorsorge</span><span class="chip">Kranken &amp; Pflege</span></td>
+</tr>
+<tr data-id="alh" data-sp="leben kranken schaden_unfall bausparen" data-rf="vvag" data-b="" data-w="" data-k="" data-q="alh gruppe (alte leipziger – hallesche) alh oberursel und stuttgart alte leipziger hallesche alte leipziger bauspar">
+<th scope="row"><a href="alh/">ALH Gruppe (Alte Leipziger – Hallesche)</a><span>Oberursel und Stuttgart · Versicherungsverein auf Gegenseitigkeit</span></th>
+<td class="num"><span class="offen">offen</span></td>
+<td class="num"><span class="offen">offen</span></td>
+<td class="num"><span class="offen">offen</span></td>
+<td><span class="chip">Leben &amp; Altersvorsorge</span><span class="chip">Kranken &amp; Pflege</span><span class="chip">Schaden &amp; Unfall</span><span class="chip">Bausparen &amp; Bank</span></td>
 </tr>
 <tr data-id="allianz-deutschland" data-sp="schaden_unfall kfz leben kranken" data-rf="ag" data-b="" data-w="" data-k="" data-q="allianz deutschland allianz münchen allianz allianz direct allianz private krankenversicherung allianz lebensversicherung">
 <th scope="row"><a href="allianz-deutschland/">Allianz Deutschland</a><span>München · Aktiengesellschaft / Konzerntochter</span></th>
@@ -147,20 +218,6 @@
 <td class="num">+7,8 %</td>
 <td class="num"><span class="offen">offen</span></td>
 <td><span class="chip">Kranken &amp; Pflege</span><span class="chip">Schaden &amp; Unfall</span><span class="chip">Leben &amp; Altersvorsorge</span></td>
-</tr>
-<tr data-id="ergo-deutschland" data-sp="leben kranken schaden_unfall rechtsschutz" data-rf="ag" data-b="" data-w="" data-k="" data-q="ergo deutschland ergo düsseldorf ergo dkv d.a.s. ergo reiseversicherung">
-<th scope="row"><a href="ergo-deutschland/">ERGO Deutschland</a><span>Düsseldorf · Aktiengesellschaft / Konzerntochter</span></th>
-<td class="num"><span class="offen">offen</span></td>
-<td class="num"><span class="offen">offen</span></td>
-<td class="num"><span class="offen">offen</span></td>
-<td><span class="chip">Leben &amp; Altersvorsorge</span><span class="chip">Kranken &amp; Pflege</span><span class="chip">Schaden &amp; Unfall</span><span class="chip">Rechtsschutz</span></td>
-</tr>
-<tr data-id="generali-deutschland" data-sp="leben kranken schaden_unfall rechtsschutz bausparen" data-rf="ag" data-b="" data-w="" data-k="" data-q="generali deutschland generali münchen generali cosmosdirekt dialog advocard deutsche bausparkasse badenia">
-<th scope="row"><a href="generali-deutschland/">Generali Deutschland</a><span>München · Aktiengesellschaft / Konzerntochter</span></th>
-<td class="num"><span class="offen">offen</span></td>
-<td class="num"><span class="offen">offen</span></td>
-<td class="num"><span class="offen">offen</span></td>
-<td><span class="chip">Leben &amp; Altersvorsorge</span><span class="chip">Kranken &amp; Pflege</span><span class="chip">Schaden &amp; Unfall</span><span class="chip">Rechtsschutz</span><span class="chip">Bausparen &amp; Bank</span></td>
 </tr>
 <tr data-id="ww" data-sp="schaden_unfall kfz leben kranken bausparen" data-rf="ag" data-b="" data-w="" data-k="" data-q="w&amp;w-gruppe (württembergische) w&amp;w stuttgart württembergische wüstenrot adam riese">
 <th scope="row"><a href="ww/">W&amp;W-Gruppe (Württembergische)</a><span>Stuttgart · Aktiengesellschaft / Konzerntochter</span></th>

@@ -1,0 +1,41 @@
+// Lokaler Test: node test.mjs [DATA_URL]
+import worker from './src/index.js';
+const env = { DATA_URL: process.argv[2] || 'https://versicherungs-news-kompakt.de/daten/versicherer.json' };
+let n = 0;
+const rpc = async (method, params, id = ++n) => {
+  const r = await worker.fetch(new Request('https://x/mcp', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ jsonrpc: '2.0', id, method, params }) }), env);
+  return r.status === 202 ? null : r.json();
+};
+const call = async (name, args) => (await rpc('tools/call', { name, arguments: args })).result;
+const assert = (c, m) => { if (!c) { console.error('FEHLER:', m); process.exitCode = 1; } else console.log('ok:', m); };
+
+const init = await rpc('initialize', { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 't', version: '1' } });
+assert(init.result.protocolVersion === '2025-06-18' && init.result.capabilities.tools, 'initialize');
+const notif = await worker.fetch(new Request('https://x/mcp', { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' }) }), env);
+assert(notif.status === 202, 'notification → 202');
+const list = await rpc('tools/list', {});
+assert(list.result.tools.length === 6, 'tools/list: 6 Werkzeuge');
+const s = await call('vnk_versicherer_suche', { suche: 'köln' });
+assert(s.structuredContent.treffer >= 3, `Suche Köln: ${s.structuredContent.versicherer.map(v => v.name).join(', ')}`);
+const s2 = await call('vnk_versicherer_suche', { sparte: 'kranken', rechtsform: 'vvag' });
+assert(s2.structuredContent.treffer > 0, `Suche Kranken+VVaG: ${s2.structuredContent.treffer}`);
+const d = await call('vnk_versicherer', { versicherer: 'DKV' });
+assert(d.structuredContent.id === 'ergo-deutschland', 'Marke DKV → ERGO');
+const d2 = await call('vnk_versicherer', { versicherer: 'huk' });
+assert(d2.structuredContent.kennzahlen.sparten['Kfz'] === 6300, 'HUK Steckbrief mit Kfz-Beiträgen');
+const nf = await call('vnk_versicherer', { versicherer: 'Gibtsnicht AG' });
+assert(nf.isError === true, 'Unbekannter Versicherer → isError');
+const r = await call('vnk_ranking', {});
+assert(r.structuredContent.rangliste[0].id === 'r-und-v', `Ranking Platz 1: ${r.structuredContent.rangliste[0].name}`);
+const rk = await call('vnk_ranking', { sparte: 'kranken' });
+assert(rk.structuredContent.rangliste[0].id === 'debeka', `Ranking Kranken Platz 1: ${rk.structuredContent.rangliste[0].name}`);
+const v = await call('vnk_vergleich', { versicherer: ['HUK-COBURG', 'LVM', 'DEVK'] });
+assert(v.structuredContent.vergleich.every(x => !x.fehler), 'Vergleich HUK/LVM/DEVK');
+const m = await call('vnk_markt', {});
+assert(m.structuredContent.markt.aufsicht_bafin.gesamt === 469, 'Markt: 469 unter BaFin-Aufsicht');
+const z = await call('vnk_zitierregeln', {});
+assert(z.structuredContent.regeln.length >= 5, 'Zitierregeln');
+const bad = await rpc('foo/bar', {});
+assert(bad.error.code === -32601, 'unbekannte Methode → -32601');
+const get = await worker.fetch(new Request('https://x/mcp', { method: 'GET' }), env);
+assert(get.status === 405, 'GET /mcp → 405');
