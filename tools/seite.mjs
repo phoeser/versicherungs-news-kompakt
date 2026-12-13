@@ -4,7 +4,8 @@ const de = (n, d = 1) => n.toLocaleString('de-DE', { minimumFractionDigits: 0, m
 const geld = m => m == null ? null : m >= 1000 ? `${(m / 1000).toLocaleString("de-DE", { minimumFractionDigits: 1, maximumFractionDigits: 2 })} Mrd. €` : `${de(m, 1)} Mio. €`;
 const anzahl = n => n == null ? null : n >= 1e6 ? `${de(n / 1e6, 2)} Mio.` : de(n, 0);
 const pct = p => p == null ? null : `${p > 0 ? '+' : ''}${de(p, 1)} %`;
-const datum = iso => /^\d{4}-\d{2}-\d{2}$/.test(iso) ? new Date(iso + 'T12:00:00Z').toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' }) : esc(iso);
+const datum = iso => /^\d{4}-\d{2}-\d{2}$/.test(iso) ? new Date(iso + 'T12:00:00Z').toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })
+  : /^\d{4}-\d{2}$/.test(iso) ? new Date(iso + '-15T12:00:00Z').toLocaleDateString('de-DE', { month: 'long', year: 'numeric' }) : esc(iso);
 const SITE = 'https://versicherungs-news-kompakt.de';
 const ICON = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%230c0a16%22/%3E%3Cpath d=%22M8 9.5a2.5 2.5 0 0 1 2.5-2.5h11a2.5 2.5 0 0 1 2.5 2.5v9a2.5 2.5 0 0 1-2.5 2.5H15l-4.6 3.8V21a2.4 2.4 0 0 1-2.4-2.5z%22 fill=%22none%22 stroke=%22%238f6bff%22 stroke-width=%222.3%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M12 12.4h8M12 16.2h5%22 stroke=%22%23c38bff%22 stroke-width=%222.1%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2224.4%22 cy=%2224.2%22 r=%222.7%22 fill=%22%238f6bff%22 stroke=%22%230c0a16%22 stroke-width=%221.4%22/%3E%3C/svg%3E';
 const kopf = (titel, beschreibung, tiefe, extra = '') => {

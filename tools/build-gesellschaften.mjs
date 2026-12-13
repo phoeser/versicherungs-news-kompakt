@@ -82,7 +82,7 @@ const SPARTEN_SEITEN = [
 const SEITE_ZWEIG = Object.fromEntries(SPARTEN_SEITEN.filter(s => s.zweig).map(s => [s.zweig, s.key]));
 const SEITE_TYP = Object.fromEntries(SPARTEN_SEITEN.filter(s => s.typ).map(s => [s.typ, s.key]));
 
-const KURZ = { verd_bbe: 'Beiträge', verd_nbe: 'Netto-Beiträge', vertraege_tsd: 'Verträge', durchschnittsbeitrag_eur: 'Ø-Beitrag', combined_ratio_brutto: 'CR brutto', combined_ratio_netto: 'CR netto',
+const KURZ = { solvenzquote: 'Solvenz­quote', verd_bbe: 'Beiträge', verd_nbe: 'Netto-Beiträge', vertraege_tsd: 'Verträge', durchschnittsbeitrag_eur: 'Ø-Beitrag', combined_ratio_brutto: 'CR brutto', combined_ratio_netto: 'CR netto',
   schadenquote_brutto: 'Schaden­quote', schadenquote_netto: 'Schaden­quote netto', kostenquote_brutto: 'Kosten­quote', kostenquote_netto: 'Kosten­quote netto', nettoergebnis: 'Netto­ergebnis',
   vt_ergebnis_nach_schwr: 'Vt. Ergebnis n. SchwR', vt_ergebnis_vor_schwr: 'Vt. Ergebnis v. SchwR', schadenrueckstellungsquote_brutto: 'Rück­stellungs­quote', schwankungsrueckstellungsquote: 'Schwank.-Rückst.',
   kapitalanlagen: 'Kapital­anlagen', lfd_verzinsung: 'Lfd. Verz.', nettoverzinsung: 'Netto­verz.', jahresergebnis_quote: 'Ergebnis­quote', neugeschaeft_vs: 'Neu­geschäft', bestand_vs: 'Bestand',
@@ -122,7 +122,7 @@ const seite = g => {
     tiles.push(kachel('Versorgungsberechtigte', stk((a.anwaerter || 0) + (a.rentner || 0) || null), a.rentner != null ? `davon ${stk(a.rentner)} Rentner` : null));
   }
   const sv = g.solvenz;
-  tiles.push(kachel('Solvenzquote (SFCR)', sv?.quote != null ? `${de(sv.quote, 0)} %` : null, sv?.jahr ? `Geschäftsjahr ${sv.jahr}` : 'wird aus dem SFCR nachgetragen'));
+  tiles.push(kachel('Solvenzquote (SFCR)', sv?.quote != null ? `${de(sv.quote, sv.quote % 1 ? 1 : 0)} %` : null, sv?.quote != null ? `Stichtag 31.12.${sv.jahr}${sv.quote_ohne_va != null ? `, ohne VA ${de(sv.quote_ohne_va, sv.quote_ohne_va % 1 ? 1 : 0)} %` : ''}` : 'wird aus dem SFCR nachgetragen'));
 
   const kzRows = kz.filter(([k]) => a[k] != null || b[k] != null).map(([k, l, f, besser]) =>
     `<tr><th scope="row"${defn(k)}>${esc(l)}</th><td class="num${vergleich(a[k], m[k], besser)}">${a[k] != null ? esc(f(a[k])) : '–'}</td><td class="num">${b[k] != null ? esc(f(b[k])) : '–'}</td><td class="num vmute">${m[k] != null ? esc(f(m[k])) : '–'}</td></tr>`).join('');
@@ -249,8 +249,8 @@ const p=new URLSearchParams(location.search);if(p.get('art'))$('t').value=p.get(
 
 // ---------- Spartenvergleich ----------
 const sparte = s => {
-  const spalten = s.zweig ? KZ_ZWEIG : KZ[s.typ];
-  const werte = g => s.zweig ? g.zweige[s.zweig]?.[J] : g.jahre[J];
+  const spalten = s.zweig ? KZ_ZWEIG : ['schaden_unfall', 'leben', 'kranken'].includes(s.typ) ? [...KZ[s.typ], ['solvenzquote', 'Solvenzquote (SFCR)', proz, 'hoch']] : KZ[s.typ];
+  const werte = g => s.zweig ? g.zweige[s.zweig]?.[J] : g.jahre[J] && { ...g.jahre[J], solvenzquote: g.solvenz?.quote ?? null };
   const ges = db.gesellschaften.filter(g => (s.zweig ? g.typ === 'schaden_unfall' : g.typ === s.typ) && werte(g) && (s.zweig || werte(g).rang_in_sparte))
     .sort((x, y) => (werte(y).verd_bbe ?? werte(y).bilanzsumme ?? -1) - (werte(x).verd_bbe ?? werte(x).bilanzsumme ?? -1));
   const m = s.zweig ? M.zweige?.[s.zweig]?.[J] || {} : M[s.typ]?.[J] || {};

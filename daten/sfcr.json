@@ -1,0 +1,708 @@
+{
+ "stand": "2026-12-13",
+ "hinweis": "Solvenzquote = anrechnungsfähige Eigenmittel / Solvenzkapitalanforderung (SCR) laut SFCR des Unternehmens, Stichtag 31.12.2025. Eigenmittel und SCR in Mio. Euro.",
+ "werte": {
+  "signal-iduna-allgemeine": {
+   "quote": 225.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1983.3,
+   "scr": 881.4,
+   "quelle": {
+    "titel": "SIGNAL IDUNA Allgemeine Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://signal-iduna.de/unternehmen/sfcrs/inland/2025/sfcr-2025-signal-iduna-allgemeine-versicherung.pdf.coredownload.inline.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "signal-iduna-unfall": {
+   "quote": 466.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1166.8,
+   "scr": 250.4,
+   "quelle": {
+    "titel": "SIGNAL IDUNA Unfallversicherung a. G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://signal-iduna.de/unternehmen/sfcrs/inland/2025/sfcr-2025-signal-iduna-unfallversicherung.pdf.coredownload.inline.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "adler-versicherung-ag": {
+   "quote": 292.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 133.4,
+   "scr": 45.7,
+   "quelle": {
+    "titel": "ADLER Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://signal-iduna.de/unternehmen/sfcrs/inland/2025/sfcr-2025-adler-versicherung.pdf.coredownload.inline.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "concordia-versicherung": {
+   "quote": 297.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1063.1,
+   "scr": 357.8,
+   "quelle": {
+    "titel": "Concordia Versicherungs-Gesellschaft a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.concordia.de/fileadmin/user_upload/Website/Unternehmen/Dateien/SFCR-Berichte/2025_SFCR_5338_CC.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "bgv-versicherung-ag": {
+   "quote": 302.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 319.8,
+   "scr": 105.8,
+   "quelle": {
+    "titel": "BGV-Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://media.bgv.de/cmsmedia/cmsmedia-www21/ueber-den-bgv/unternehmen/geschaeftsberichte/2025/sfcr-bgv-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "wurttembergische-gemeinde-versicherung-wgv": {
+   "quote": 474.5,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 2277.7,
+   "scr": 480.0,
+   "quelle": {
+    "titel": "Württembergische Gemeinde-Versicherung a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.wgv.de/docs/wdb/cms/SFCR_WGV_2025.pdf",
+    "datum": "2026-04-08"
+   }
+  },
+  "wgv-versicherung": {
+   "quote": 171.6,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 538.9,
+   "scr": 314.1,
+   "quelle": {
+    "titel": "WGV-Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.wgv.de/docs/wdb/cms/SFCR_WGVV_2025.pdf",
+    "datum": "2026-04-08"
+   }
+  },
+  "da-deutsche-allgemeine-versicherung": {
+   "quote": 237.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 193.1,
+   "scr": 81.6,
+   "quelle": {
+    "titel": "DA Deutsche Allgemeine Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.da-direkt.de/zurichinsur200c-zwpdadd1dc-prodf075-c74a/media/project/zurich-headless/dadirekt/website/dateien-pdf/unternehmen/2025_sfcr_da_direkt.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "vhv-allgemeine-versicherung": {
+   "quote": 239.9,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "VHV Allgemeine Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.vhv.de/files/bfsg/service/downloads/geschaeftsberichte/SFCR_5862_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "huk-coburg-allgemeine-versicherung": {
+   "quote": 205.2,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 3255.5,
+   "scr": 1586.8,
+   "quelle": {
+    "titel": "HUK-COBURG Allgemeine Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/presse/solvency_2025_huk-coburg-allgemeine.pdf",
+    "datum": "2026-04-07"
+   }
+  },
+  "huk-coburg-unterstutzungskasse": {
+   "quote": 443.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 16945.0,
+   "scr": 3825.7,
+   "quelle": {
+    "titel": "HUK-COBURG Haftpflicht-Unterstützungs-Kasse kraftfahrender Beamter Deutschlands a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/presse/solvency_2025_huk-coburg.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "huk24-ag": {
+   "quote": 176.6,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1085.0,
+   "scr": 614.5,
+   "quelle": {
+    "titel": "HUK24 AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/presse/solvency_2025_huk24.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "huk-coburg-rechtsschutzversicherung": {
+   "quote": 199.9,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 475.4,
+   "scr": 237.8,
+   "quelle": {
+    "titel": "HUK-COBURG-Rechtsschutzversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/presse/solvency_2025_huk-coburg-rechtsschutzversicherung.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "huk-coburg-leben": {
+   "quote": 349.2,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1044.9,
+   "scr": 299.3,
+   "quelle": {
+    "titel": "HUK-COBURG-Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/presse/solvency_2025_huk-coburg-lebensversicherung.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "huk-coburg-kranken": {
+   "quote": 263.6,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 510.5,
+   "scr": 193.6,
+   "quelle": {
+    "titel": "HUK-COBURG-Krankenversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/presse/solvency_2025_huk-coburg-krankenversicherung.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "lvm-sach": {
+   "quote": 320.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 9690.2,
+   "scr": 3027.1,
+   "quelle": {
+    "titel": "LVM Landwirtschaftlicher Versicherungsverein Münster a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.lvm.de/dam/jcr:61683583-4699-4db0-a9ef-850a88cd5ddc/114-SFCR_LVMaG_2025.2026-04-08-09-15-12.pdf",
+    "datum": "2026-04-08"
+   }
+  },
+  "arag-se": {
+   "quote": 330.2,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 2313.6,
+   "scr": 700.6,
+   "quelle": {
+    "titel": "ARAG SE: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.arag.com/assets/document/sfcr_arag_se_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "vpv-allgemeine-versicherung": {
+   "quote": 150.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 63.1,
+   "scr": 42.0,
+   "quelle": {
+    "titel": "VPV Allgemeine Versicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.vpv.de/media/content/unternehmen/dokumente/presse/mediacenter/solvency-ii/bericht-ueber-die-solvabilitaet-und-finanzlage-sfcr-vpv-allgemeine-versicherungs-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "nv-versicherungen": {
+   "quote": 234.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 34.1,
+   "scr": 14.6,
+   "quelle": {
+    "titel": "NV-Versicherungen VVaG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.nv-online.de/fileadmin/downloadcenter/sfcr/2025_SFCR.pdf",
+    "datum": "2026-03-31"
+   }
+  },
+  "sparkassen-versicherung-sachsen-allgemeine": {
+   "quote": 230.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 157.4,
+   "scr": 68.4,
+   "quelle": {
+    "titel": "Sparkassen-Versicherung Sachsen Allgemeine Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.sv-sachsen.de/export/sites/svsa/_resources/pdf/geschaeftsbericht/SFCR_SAS_2025.pdf",
+    "datum": "2026-04-20"
+   }
+  },
+  "allianz-global-se": {
+   "quote": 193.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 3438.8,
+   "scr": 1786.0,
+   "quelle": {
+    "titel": "Allianz Global Corporate & Specialty SE: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://commercial.allianz.com/content/dam/onemarketing/commercial/commercial/about-agcs/AGCS-SFCR-2025-DE.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "allianz-direct": {
+   "quote": 188.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 352.6,
+   "scr": 187.3,
+   "quelle": {
+    "titel": "Allianz Direct Versicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.allianzdirect.de/dam/documents/berichte/allianz-direct-SFCR-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "r-und-v-allgemeine-versicherung": {
+   "quote": 241.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 7127.7,
+   "scr": 2955.7,
+   "quelle": {
+    "titel": "R+V Allgemeine Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.ruv.de/dam/jcr:9c8441a7-28dd-4d98-9b79-3eb3c8b4afa5/2025-SFCR-Allgemeine.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "r-und-v-versicherung-ag": {
+   "quote": 349.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 15215.1,
+   "scr": 4354.1,
+   "quelle": {
+    "titel": "R+V Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.ruv.de/dam/jcr:b450b2ed-83c4-42f7-ad5d-355af5ff18aa/2025-SFCR-Versicherung-AG.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "r-und-v-kranken": {
+   "quote": 717.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 555.5,
+   "scr": 77.5,
+   "quelle": {
+    "titel": "R+V Krankenversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.ruv.de/dam/jcr:3d09ae32-09df-4e92-9b1f-59ba5f19d691/2025-SFCR-Kranken.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "r-und-v-lebensversicherung-ag": {
+   "quote": 289.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 4430.5,
+   "scr": 1531.4,
+   "quelle": {
+    "titel": "R+V Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.ruv.de/dam/jcr:b6c95966-d98b-47ec-b2e8-4ea364d398ee/2025-SFCR-Leben-AG.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "r-und-v-lebensversicherung-a-g": {
+   "quote": 480.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "R+V Lebensversicherung a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.ruv.de/dam/jcr:a175ddfd-6f75-4e01-8c61-73adac049d79/2025-SFCR-Leben-kleinaG.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "vereinigte-tierversicherung": {
+   "quote": 136.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 123.9,
+   "scr": 91.1,
+   "quelle": {
+    "titel": "Vereinigte Tierversicherung Gesellschaft a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.ruv.de/dam/jcr:cc7f762b-a2b2-4961-bfae-1ec3033c2c89/2025-SFCR-VTV.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "zurich-insurance-europe-ag": {
+   "quote": 153.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1633.9,
+   "scr": 1069.8,
+   "quelle": {
+    "titel": "Zurich Insurance Europe AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.zurich.de/-/media-assets/project/zurich-headless/germany/br/documents/dokumente-formulare/sfcr-bericht-deutsch_zie_2026_04.pdf",
+    "datum": "2026-04-01"
+   }
+  },
+  "allianz-versicherung": {
+   "quote": 269.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 6283.2,
+   "scr": 2332.3,
+   "quote_ohne_va": 258.0,
+   "quelle": {
+    "titel": "Allianz Versicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.allianz.de/content/dam/onemarketing/azde/azd/unternehmenskommunikation/pdfs/unternehmen/zahlen-daten-fakten/solvabilitaet/AZV_SFCR_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "allianz-leben": {
+   "quote": 411.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 26000.5,
+   "scr": 6318.6,
+   "quote_ohne_va": 331.0,
+   "quelle": {
+    "titel": "Allianz Lebensversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.allianz.de/content/dam/onemarketing/azde/azd/unternehmenskommunikation/pdfs/unternehmen/zahlen-daten-fakten/solvabilitaet/SFCR_2025_AZL-AG_websafe.pdf",
+    "datum": "2026-04-08"
+   }
+  },
+  "allianz-private-krankenversicherung": {
+   "quote": 454.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 5203.3,
+   "scr": 1145.0,
+   "quote_ohne_va": 449.0,
+   "quelle": {
+    "titel": "Allianz Private Krankenversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.allianz.de/content/dam/onemarketing/azde/azd/unternehmenskommunikation/pdfs/unternehmen/zahlen-daten-fakten/solvabilitaet/APKV_SFCR_2025_Website.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "stuttgarter-versicherung": {
+   "quote": 279.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 123.3,
+   "scr": 44.2,
+   "quelle": {
+    "titel": "Stuttgarter Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.stuttgarter.de/documents/d/stuttgarter/sfcr_sva_2025",
+    "datum": "2026-04"
+   }
+  },
+  "stuttgarter-leben": {
+   "quote": 743.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 979.3,
+   "scr": 131.9,
+   "quelle": {
+    "titel": "Stuttgarter Lebensversicherung a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.stuttgarter.de/documents/d/stuttgarter/sfcr_slv_2025",
+    "datum": "2026-04"
+   }
+  },
+  "suddeutsche-kranken": {
+   "quote": 784.4,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 436.0,
+   "scr": 55.6,
+   "quelle": {
+    "titel": "Süddeutsche Krankenversicherung a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.sdk.de/downloads/Unternehmen/SDK-Kranken-SFCR-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "envivas-kranken": {
+   "quote": 409.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 136.7,
+   "scr": 33.4,
+   "quelle": {
+    "titel": "ENVIVAS Krankenversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.envivas.de/resource/blob/27160/2c6bd3d21fb7342ca0b0b20f08a5b43b/bericht-zur-solvenz-und-finanzlage-2025-data.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "grundeigentumer-versicherung": {
+   "quote": 300.7,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 53.5,
+   "scr": 17.8,
+   "quelle": {
+    "titel": "Grundeigentümer-Versicherung VVaG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.gev-versicherung.de/Downloads/PDF/geschaeftsberichte/SFCR-Bericht_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "hdi-versicherung": {
+   "quote": 223.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1271.9,
+   "scr": 569.8,
+   "quelle": {
+    "titel": "HDI Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.talanx.com/media/files/investor-relations/pdf/geschaeftsberichte/risikoberichte/2025/2025-sfcr-hdi-versicherung-de.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "hdi-global-se": {
+   "quote": 198.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 4746.6,
+   "scr": 2396.7,
+   "quelle": {
+    "titel": "HDI Global SE: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.talanx.com/media/files/investor-relations/pdf/geschaeftsberichte/risikoberichte/2025/2025-sfcr-hdi-global-de.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "wurttembergische-versicherung": {
+   "quote": 213.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "Württembergische Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.ww-ag.com/media/dokumente/investor_relations_1/berichte_1/solvency_2_berichte/2025_11/SFCR_WV_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "wurttembergische-leben": {
+   "quote": 675.4,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "Württembergische Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.ww-ag.com/media/dokumente/investor_relations_1/berichte_1/solvency_2_berichte/2025_11/SFCR_WL_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "wurttembergische-kranken": {
+   "quote": 734.2,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "Württembergische Krankenversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.ww-ag.com/media/dokumente/investor_relations_1/berichte_1/solvency_2_berichte/2025_11/SFCR_WK_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "provinzial-versicherung-ag": {
+   "quote": 258.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 4519.9,
+   "scr": 1752.4,
+   "quelle": {
+    "titel": "Provinzial Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.provinzial-konzern.de/dam/jcr:65d8c18a-1782-45de-becd-b6461b886042/SFCR_PV_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "provinzial-nord-brandkasse": {
+   "quote": 217.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 586.9,
+   "scr": 271.0,
+   "quelle": {
+    "titel": "Provinzial Nord Brandkasse AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.provinzial-konzern.de/dam/jcr:8ca630fd-1e5d-4025-af8c-88081b9902ac/SFCR_PNB_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "protect-versicherung": {
+   "quote": 175.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 50.2,
+   "scr": 28.7,
+   "quelle": {
+    "titel": "ProTect Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.provinzial-konzern.de/dam/jcr:32753100-07ff-497f-8d0a-9bb867e0df4e/SFCR_PTV_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "generali-deutschland": {
+   "quote": 375.7,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 3883.2,
+   "scr": 1033.7,
+   "quote_ohne_va": 327.9,
+   "quelle": {
+    "titel": "Generali Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://eu-assets.contentstack.com/v3/assets/bltcba55c71291ad2c3/blt5de8248621682bed/69d630afc3a090f75ffbd0b2/Generali_Vers_SFCR-Bericht_2025_web.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "vgh-landschaftliche-brandkasse-hannover": {
+   "quote": 224.6,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 2698.0,
+   "scr": 1201.5,
+   "quelle": {
+    "titel": "Landschaftliche Brandkasse Hannover: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.vgh.de/vgh/export/sites/vgh/_resources/downloads/pdf/unternehmen/scfr/2026-04-08-VGH-LH-SFCR-2025.pdf",
+    "datum": "2026-04-08"
+   }
+  },
+  "nurnberger-allgemeine": {
+   "quote": 153.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 430.1,
+   "scr": 281.4,
+   "quelle": {
+    "titel": "NÜRNBERGER Allgemeine Versicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.nuernberger.com/medien/pdf/investor-relations/sfcr-nav-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "uelzener-allgemeine-versicherung": {
+   "quote": 187.3,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 146.5,
+   "scr": 78.2,
+   "quelle": {
+    "titel": "Uelzener Allgemeine Versicherungs-Gesellschaft a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://uelzener.de/app/uploads/2026/04/Bericht-zur-Solvenz-und-Finanzlage-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "okv-ostdeutsche-kommunalversicherung": {
+   "quote": 230.4,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 85.3,
+   "scr": 37.0,
+   "quelle": {
+    "titel": "OKV Ostdeutsche Kommunalversicherung a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://okv.de/wp-content/uploads/2026/04/sfcr-okv-2025-www.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "great-lakes-insurance-se": {
+   "quote": 148.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 976.3,
+   "scr": 660.4,
+   "quelle": {
+    "titel": "Great Lakes Insurance SE: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.munichre.com/content/dam/munichre/contentlounge/website-pieces/documents/Great-Lakes_SFCR-2025_DE.pdf/_jcr_content/renditions/original./Great-Lakes_SFCR-2025_DE.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "sv-sparkassenversicherung-gebaudeversicherung": {
+   "quote": 294.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 3381.6,
+   "scr": 1150.2,
+   "quelle": {
+    "titel": "SV SparkassenVersicherung Gebäudeversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://sparkassenversicherung.de/dam/jcr:e04a11c7-c6fe-49ca-8268-7684a8379295/sfcr_svg_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "devk-deutsche-eisenbahn-versicherung-sach-und-huk": {
+   "quote": 418.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 5511.3,
+   "scr": 1318.4,
+   "quelle": {
+    "titel": "DEVK Deutsche Eisenbahn Versicherung Sach- und HUK-Versicherungsverein a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://medien.devk.de/assets/content/download/unternehmen/2025/sfcr-bericht-devk-sach-und-huk-versicherungsverein-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "devk-deutsche-eisenbahn-versicherung-lebensversicherungsverein": {
+   "quote": 534.5,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 444.2,
+   "scr": 83.1,
+   "quelle": {
+    "titel": "DEVK Deutsche Eisenbahn Versicherung Lebensversicherungsverein a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://medien.devk.de/assets/content/download/unternehmen/2025/sfcr-bericht-devk-lebensversicherungsverein-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "devk-allgemeine-versicherung": {
+   "quote": 186.8,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1554.1,
+   "scr": 832.2,
+   "quelle": {
+    "titel": "DEVK Allgemeine Versicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://medien.devk.de/assets/content/download/unternehmen/2025/sfcr-bericht-devk-allgemeine-versicherungs-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "devk-rechtsschutz": {
+   "quote": 230.8,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 271.4,
+   "scr": 117.6,
+   "quelle": {
+    "titel": "DEVK Rechtsschutz-Versicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://medien.devk.de/assets/content/download/unternehmen/2025/sfcr-bericht-devk-rechtsschutz-versicherungs-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "devk-krankenversicherung-ag": {
+   "quote": 703.2,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 93.1,
+   "scr": 13.2,
+   "quelle": {
+    "titel": "DEVK Krankenversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://medien.devk.de/assets/content/download/unternehmen/2025/sfcr-bericht-devk-krankenversicherungs-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "devk-allgemeine-leben": {
+   "quote": 323.8,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 626.5,
+   "scr": 193.4,
+   "quelle": {
+    "titel": "DEVK Allgemeine Lebensversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://medien.devk.de/assets/content/download/unternehmen/2025/sfcr-bericht-devk-allgemeine-lebensversicherung-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "devk-ruckversicherung": {
+   "quote": 333.9,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 4364.4,
+   "scr": 1307.1,
+   "quelle": {
+    "titel": "DEVK Rückversicherungs- und Beteiligungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://medien.devk.de/assets/content/download/unternehmen/2025/sfcr-bericht-devk-rueckversicherungs-und-beteiligungs-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  }
+ }
+}
