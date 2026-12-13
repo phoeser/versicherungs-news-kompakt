@@ -1999,6 +1999,53 @@
     "url": "https://www.wwk.de/medien/dokumente/unternehmen/sfcr-wwk-allgemeine_2025.pdf",
     "datum": "2026-04"
    }
+  },
+  "sv-sparkassenversicherung-lebensversicherung": {
+   "quote": 417.3,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1370.8,
+   "scr": 328.5,
+   "quote_ohne_va": 421.3,
+   "quelle": {
+    "titel": "SV SparkassenVersicherung Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://sparkassenversicherung.de/dam/jcr:a718a650-ddb5-49c0-aee4-59459e316cb1/sfcr_svl_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "neue-leben-lebensversicherung": {
+   "quote": 232.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "neue leben Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.talanx.com/media/files/investor-relations/pdf/geschaeftsberichte/risikoberichte/2025/2025-sfcr-neue-leben-lebensversicherung-de.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "neue-leben-unfall": {
+   "quote": 173.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 14.6,
+   "scr": 8.4,
+   "quelle": {
+    "titel": "neue leben Unfallversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.talanx.com/media/files/investor-relations/pdf/geschaeftsberichte/risikoberichte/2025/2025-sfcr-neue-leben-unfallversicherung-de.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "heidelberger-lv": {
+   "quote": 221.4,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 878.4,
+   "scr": 396.8,
+   "quelle": {
+    "titel": "Heidelberger Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.heidelberger-leben.de/fileadmin/Media/HLE/Content_Elemente/05_Downloads/03_Publikationen/02_Bericht_%C3%BCber_Solvabilit%C3%A4t_und_Finanzlage/HLE_Bericht_ueber_Solvabilitaet_und_Finanzlage_2025.pdf",
+    "datum": "2026-04"
+   }
   }
  }
 }
