@@ -1044,6 +1044,156 @@
     "url": "https://www.vgh.de/vgh/export/sites/vgh/_resources/downloads/pdf/unternehmen/scfr/2026-04-08-VGH-PK-SFCR-2025.pdf",
     "datum": "2026-04-08"
    }
+  },
+  "signal-iduna-kranken": {
+   "quote": 558.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1650.1,
+   "scr": 295.5,
+   "quote_ohne_va": 556.0,
+   "quelle": {
+    "titel": "SIGNAL IDUNA Krankenversicherung a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://signal-iduna.de/unternehmen/sfcrs/inland/2025/sfcr-2025-signal-iduna-krankenversicherung.pdf.coredownload.inline.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "signal-iduna-lebensversicherung-a-g": {
+   "quote": 304.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1110.6,
+   "scr": 364.7,
+   "quote_ohne_va": 297.0,
+   "quelle": {
+    "titel": "SIGNAL IDUNA Lebensversicherung a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://signal-iduna.de/unternehmen/sfcrs/inland/2025/sfcr-2025-signal-iduna-lebensversicherung-auf-gegenseitigkeit.pdf.coredownload.inline.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "signal-iduna-lebensversicherung-ag": {
+   "quote": 244.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 166.4,
+   "scr": 68.1,
+   "quote_ohne_va": 244.0,
+   "quelle": {
+    "titel": "SIGNAL IDUNA Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://signal-iduna.de/unternehmen/sfcrs/inland/2025/sfcr-2025-signal-iduna-lebensversicherung-aktiengesellschaft.pdf.coredownload.inline.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "provinzial-leben-hannover": {
+   "quote": 326.5,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 707.9,
+   "scr": 216.8,
+   "quote_ohne_va": 321.6,
+   "quelle": {
+    "titel": "Provinzial Lebensversicherung Hannover: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.vgh.de/vgh/export/sites/vgh/_resources/downloads/pdf/unternehmen/scfr/2026-04-08-VGH-PH-SFCR-2025.pdf",
+    "datum": "2026-04-08"
+   }
+  },
+  "pvag-polizeiversicherung": {
+   "quote": 316.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 79.5,
+   "scr": 25.2,
+   "quelle": {
+    "titel": "PVAG Polizeiversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://signal-iduna.de/unternehmen/sfcrs/inland/2025/sfcr-2025-polizeiversicherungs-ag.pdf.coredownload.inline.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "deurag-deutsche-rs": {
+   "quote": 376.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 212.4,
+   "scr": 56.5,
+   "quelle": {
+    "titel": "DEURAG Deutsche Rechtsschutz-Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://signal-iduna.de/unternehmen/sfcrs/inland/2025/sfcr-2025-deurag.pdf.coredownload.inline.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "proxalto-leben-ag": {
+   "quote": 235.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 2757.1,
+   "scr": 1173.4,
+   "quelle": {
+    "titel": "Proxalto Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.viridium-gruppe.com/fileadmin/Media/Viridium-Gruppe/Media_Center/02_Berichte/02_Proxalto_Lebensversicherung_AG/02_SFCR-Berichte/PLE_Bericht_ueber_Solvabilitaet_und_Finanzlage_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "entis-lv-ag": {
+   "quote": 584.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 113.4,
+   "scr": 19.4,
+   "quelle": {
+    "titel": "Entis Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.viridium-gruppe.com/fileadmin/Media/Viridium-Gruppe/Media_Center/02_Berichte/03_Entis_Lebensversicherung_AG/02_SFCR-Berichte/ELE_Bericht_ueber_Solvabilitaet_und_Finanzlage_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "wgv-leben": {
+   "quote": 711.5,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 91.1,
+   "scr": 12.8,
+   "quote_ohne_va": 717.5,
+   "quelle": {
+    "titel": "WGV-Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.wgv.de/docs/wdb/cms/SFCR_WGVL_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "sparkassen-versicherung-sachsen-lebensversicherung": {
+   "quote": 405.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 239.3,
+   "scr": 59.1,
+   "quote_ohne_va": 408.0,
+   "quelle": {
+    "titel": "Sparkassen-Versicherung Sachsen Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.sv-sachsen.de/export/sites/svsa/_resources/pdf/geschaeftsbericht/SFCR_SLS_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "vpv-leben": {
+   "quote": 333.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 443.2,
+   "scr": 133.0,
+   "quelle": {
+    "titel": "VPV Lebensversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.vpv.de/media/content/unternehmen/dokumente/presse/mediacenter/solvency-ii/bericht-ueber-die-solvabilitaet-und-finanzlage-sfcr-vpv-lebensversicherungs-ag-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "deutsche-lebensversicherung": {
+   "quote": 738.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 419.3,
+   "scr": 56.8,
+   "quelle": {
+    "titel": "Deutsche Lebensversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://dlvag.allianz.de/content/dam/onemarketing/azde/dlv/pdf/geschaeftsberichte/sfcr_2025_dlvag-bericht-solvabilitaet-finanzlage.pdf",
+    "datum": "2026-04"
+   }
   }
  }
 }
