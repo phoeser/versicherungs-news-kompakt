@@ -26,7 +26,7 @@ assert(d2.structuredContent.kennzahlen.sparten['Kfz'] === 6300, 'HUK Steckbrief 
 const nf = await call('vnk_versicherer', { versicherer: 'Gibtsnicht AG' });
 assert(nf.isError === true, 'Unbekannter Versicherer → isError');
 const r = await call('vnk_ranking', {});
-assert(r.structuredContent.rangliste[0].id === 'r-und-v', `Ranking Platz 1: ${r.structuredContent.rangliste[0].name}`);
+assert(r.structuredContent.rangliste[0].id === 'allianz-deutschland', `Ranking Platz 1 (BaFin-Summe): ${r.structuredContent.rangliste[0].name}`);
 const rk = await call('vnk_ranking', { sparte: 'kranken' });
 assert(rk.structuredContent.rangliste[0].id === 'debeka', `Ranking Kranken Platz 1: ${rk.structuredContent.rangliste[0].name}`);
 const v = await call('vnk_vergleich', { versicherer: ['HUK-COBURG', 'LVM', 'DEVK'] });

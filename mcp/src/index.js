@@ -2,7 +2,7 @@
 // Liest die öffentliche Versicherer-Datenbank (daten/versicherer.json) und stellt sie
 // über MCP (Streamable HTTP, zustandslos, JSON-Antworten) unter /mcp bereit.
 
-const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.0.0' };
+const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.1.0' };
 const PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const SITE = 'https://versicherungs-news-kompakt.de';
 const CACHE_MS = 10 * 60 * 1000;
@@ -88,7 +88,7 @@ const TOOLS = [
   {
     name: 'vnk_ranking',
     title: 'Ranking nach Beiträgen',
-    description: 'Rangliste der Versicherungsgruppen nach Beitragseinnahmen eines Geschäftsjahres, gesamt oder in einer Sparte. Gruppen ohne belegten Wert werden separat genannt.',
+    description: 'Rangliste der Versicherungsgruppen nach Beiträgen. Gesamt: einheitlich als Summe der deutschen Erstversicherungsgesellschaften laut BaFin (Allianz, R+V, ERGO …), mit der Konzernangabe daneben. Mit Sparte: Konzernangaben je Sparte.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -149,6 +149,7 @@ const kurzG = (G, g) => {
   if (g.typ === 'schaden_unfall') Object.assign(o, { combined_ratio_brutto: a.combined_ratio_brutto ?? null, kostenquote_brutto: a.kostenquote_brutto ?? null });
   if (g.typ === 'leben' || g.typ === 'kranken') Object.assign(o, { abschlusskostenquote: a.abschlusskostenquote ?? null, verwaltungskostenquote: a.verwaltungskostenquote ?? null });
   if (g.solvenz?.quote != null) o.solvenzquote = g.solvenz.quote;
+  if (g.kunden_angabe) o.kunden_laut_unternehmen = { anzahl: g.kunden_angabe.wert, art: g.kunden_angabe.art, jahr: g.kunden_angabe.jahr };
   return o;
 };
 const wertVon = (g, kz, zweig, jahr = JAHR) => (zweig ? g.zweige?.[zweig]?.[jahr]?.[kz] : g.jahre?.[jahr]?.[kz]) ?? (kz === 'solvenzquote' ? g.solvenz?.quote ?? null : null);
@@ -255,7 +256,7 @@ async function callToolG(name, args, env) {
       const markt = { [JAHR]: G.markt[g.typ]?.[JAHR] ?? null };
       const zweige = Object.fromEntries(Object.entries(g.zweige || {}).map(([z, w]) => [G.zweige[z] || z, { ...w, markt_2025: G.markt.zweige?.[z]?.[JAHR] ?? null }]));
       return { stand: G.stand, einheit: G.einheit, seite: gurl(g), ...g, art: G.typen[g.typ], gruppe_name: g.gruppe ? (D.versicherer.find(v => v.id === g.gruppe)?.name ?? g.gruppe) : null,
-        markt, zweige, quellen: quellenG(G, g.quellen).concat(g.solvenz?.quelle ? [g.solvenz.quelle] : []), hinweis: HINWEIS_G };
+        markt, zweige, quellen: quellenG(G, g.quellen).concat(g.solvenz?.quelle ? [g.solvenz.quelle] : [], g.kunden_angabe?.quelle ? [g.kunden_angabe.quelle] : []), hinweis: HINWEIS_G };
     }
     case 'vnk_spartenvergleich': {
       const sel = spartenAuswahl(G, args.sparte);
@@ -393,14 +394,39 @@ async function callTool(name, args, env) {
     case 'vnk_ranking': {
       const jahr = args.jahr || 2025;
       const sp = spartenKey(db, args.sparte);
-      const wert = v => (v.kennzahlen.jahr !== jahr ? null : sp ? v.kennzahlen.sparten?.[sp] ?? null : v.kennzahlen.beitraege);
-      const mit = db.versicherer.filter(v => wert(v) != null).sort((a, b) => wert(b) - wert(a));
       const limit = Math.min(Math.max(args.limit || 20, 1), 100);
+      if (sp) {
+        const wert = v => (v.kennzahlen.jahr !== jahr ? null : v.kennzahlen.sparten?.[sp] ?? null);
+        const mit = db.versicherer.filter(v => wert(v) != null).sort((a, b) => wert(b) - wert(a));
+        return {
+          stand: db.stand, einheit: db.einheit, jahr, sparte: db.sparten[sp] || args.sparte, methode: 'Angaben der Gruppen (Konzernangaben), unterschiedlich abgegrenzt.',
+          rangliste: mit.slice(0, limit).map((v, i) => ({ platz: i + 1, id: v.id, name: v.name, wert_mio_eur: wert(v), steckbrief: url(v) })),
+          ohne_belegten_wert: db.versicherer.filter(v => wert(v) == null).map(v => v.name),
+          tipp: 'Für einen einheitlichen Vergleich je Sparte über alle Gesellschaften: vnk_kennzahl_ranking oder vnk_spartenvergleich.',
+        };
+      }
+      // Gesamt: einheitliche Methode für alle Gruppen = Summe der deutschen Erstversicherungsgesellschaften laut BaFin
+      const G = await loadGes(env);
+      const VJ = String(jahr - 1), J = String(jahr);
+      const summe = id => {
+        const L = G.gesellschaften.filter(g => g.gruppe === id && ['leben', 'kranken', 'schaden_unfall'].includes(g.typ) && g.jahre?.[J]?.verd_bbe != null);
+        if (!L.length) return null;
+        const b = L.reduce((s, g) => s + g.jahre[J].verd_bbe, 0);
+        const mv = L.filter(g => g.jahre?.[VJ]?.verd_bbe != null);
+        const bv = mv.reduce((s, g) => s + g.jahre[VJ].verd_bbe, 0), bj = mv.reduce((s, g) => s + g.jahre[J].verd_bbe, 0);
+        let w = bv ? (bj / bv - 1) * 100 : null;
+        if (w != null && Math.abs(w) > 40) w = null;
+        return { b: Math.round(b * 10) / 10, w: w == null ? null : Math.round(w * 10) / 10, n: L.length };
+      };
+      const S = Object.fromEntries(db.versicherer.map(v => [v.id, summe(v.id)]));
+      const mit = db.versicherer.filter(v => S[v.id]).sort((a, b) => S[b.id].b - S[a.id].b);
       return {
-        stand: db.stand, einheit: db.einheit, jahr, sparte: sp ? db.sparten[sp] || args.sparte : 'gesamt',
-        hinweis: 'Die Gruppen grenzen unterschiedlich ab (mit/ohne Rückversicherung und Ausland; ERGO und HDI melden Versicherungsumsatz nach IFRS 17). Hinweise im Steckbrief beachten.',
-        rangliste: mit.slice(0, limit).map((v, i) => ({ platz: i + 1, id: v.id, name: v.name, wert_mio_eur: wert(v), wachstum_prozent: sp ? null : v.kennzahlen.wachstum, steckbrief: url(v) })),
-        ohne_belegten_wert: db.versicherer.filter(v => wert(v) == null).map(v => v.name),
+        stand: db.stand, einheit: db.einheit, jahr, sparte: 'gesamt',
+        methode: `Summe der verdienten Brutto-Beiträge ${jahr} aller deutschen Erstversicherungsgesellschaften (Leben, Kranken, Schaden/Unfall) der Gruppe laut BaFin-Erstversicherungsstatistik. Für alle Gruppen gleich gerechnet; keine Konzernbilanz: ohne Rückversicherer, Pensionskassen, Pensionsfonds, Sterbekassen und Auslandstöchter, aber mit dem Geschäft ausländischer Niederlassungen deutscher Industrieversicherer (z. B. Allianz Global SE, HDI Global, Zurich Insurance Europe). Wachstum nur über Gesellschaften mit Vorjahreswert; bei Bestandsübertragungen in der Gruppe (über 40 %) null.`,
+        rangliste: mit.slice(0, limit).map((v, i) => ({ platz: i + 1, id: v.id, name: v.name, beitraege_bafin_mio_eur: S[v.id].b, wachstum_prozent: S[v.id].w, gesellschaften: S[v.id].n,
+          konzernangabe_mio_eur: v.kennzahlen.beitraege ?? null, konzernangabe_jahr: v.kennzahlen.beitraege != null ? v.kennzahlen.jahr : null, steckbrief: url(v) })),
+        ohne_bafin_wert: db.versicherer.filter(v => !S[v.id]).map(v => v.name),
+        hinweis: 'Konzernangaben grenzen unterschiedlich ab (mit/ohne Rückversicherung und Ausland; ERGO und HDI melden Versicherungsumsatz nach IFRS 17). Für Rankings die BaFin-Summe nutzen, die Konzernangabe nur ergänzend nennen.',
       };
     }
     case 'vnk_vergleich': {

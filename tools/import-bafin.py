@@ -185,6 +185,14 @@ def main():
     kz_idx = {j: {t: {schluessel(n): w for n, w in tab.items()} for t, tab in kz[j].items() if t != 'zweige'} for j in JAHRE}
     zw_idx = {j: {z: {schluessel(n): w for n, w in tab.items()} for z, tab in kz[j]['zweige'].items()} for j in JAHRE}
     sfcr = json.load(open('daten/sfcr.json')) if os.path.exists('daten/sfcr.json') else {'werte': {}}
+    # Kundenzahlen laut Unternehmen (Geschäftsbericht/Pressemitteilung), nur mit Quelle und Jahr, nie geschätzt
+    KUNDEN = {}
+    if os.path.exists('rohdaten/kunden/kunden.tsv'):
+        for z in open('rohdaten/kunden/kunden.tsv', encoding='utf-8').read().splitlines()[1:]:
+            f = z.split('\t')
+            if len(f) < 7 or not f[0] or not f[1] or not f[4] or not f[2]:
+                continue
+            KUNDEN[f[0]] = {'wert': int(f[1]), 'jahr': int(f[2]), 'art': f[3] or 'Kunden', 'quelle': {'url': f[4], 'titel': f[5], 'datum': f[6]}}
 
     # Beschwerden: Register-Nr. -> Kurzname über die Tabellen hinweg
     bes = {j: B.beschwerden(j) for j in JAHRE}
@@ -258,6 +266,9 @@ def main():
                         e['beschwerden'].setdefault(BESCHWERDE_SPARTEN.get(sp, sp), {})[str(j)] = w
             if any(str(j) in v for v in e['beschwerden'].values()):
                 e['quellen'].append(f'bs{j}')
+        ku = KUNDEN.get(gid)
+        if ku:
+            e['kunden_angabe'] = ku
         sv = sfcr['werte'].get(gid)
         if sv:
             e['solvenz'] = sv

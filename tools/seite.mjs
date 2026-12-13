@@ -32,4 +32,18 @@ const fuss = tiefe => {
 <script>function vnkTheme(){var r=document.documentElement,n=(r.getAttribute('data-theme')||'dark')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('vnk-theme',n)}catch(e){}}</script>
 `;
 };
-export { esc, de, geld, anzahl, pct, datum, SITE, ICON, kopf, fuss };
+
+// Macht jede sortierbare Tabelle (Spaltenköpfe mit Buttons) auch per Auswahlfeld sortierbar,
+// sichtbar auf dem Handy, wo die Spaltenköpfe ausgeblendet sind.
+const SORT_JS = `<script>
+document.querySelectorAll('table.vtab').forEach((tab,ti)=>{const bs=[...tab.querySelectorAll('thead button[data-s]')];if(bs.length<2)return;
+const wrap=tab.closest('.vtab-wrap')||tab,box=document.createElement('div');box.className='vsort';
+const id='vsort'+ti;box.innerHTML='<label for="'+id+'">Sortieren nach</label><select id="'+id+'"></select><span class="meta">oder auf einen Spaltenkopf klicken (erneut klicken kehrt die Reihenfolge um)</span>';
+const sel=box.querySelector('select');
+bs.forEach((b,i)=>{const l=(b.getAttribute('aria-label')||b.textContent).trim();[['d','absteigend'],['a','aufsteigend']].forEach(([d,t])=>{const o=document.createElement('option');o.value=i+d;o.textContent=l+' ('+t+')';sel.appendChild(o);});});
+const sync=()=>{bs.forEach((b,i)=>{const s=b.closest('th').getAttribute('aria-sort');if(s==='descending')sel.value=i+'d';if(s==='ascending')sel.value=i+'a';});};
+sel.addEventListener('change',()=>{const i=parseInt(sel.value),want=sel.value.endsWith('d')?'descending':'ascending',b=bs[i];for(let k=0;k<2&&b.closest('th').getAttribute('aria-sort')!==want;k++)b.click();});
+bs.forEach(b=>b.addEventListener('click',()=>setTimeout(sync)));wrap.parentNode.insertBefore(box,wrap);sync();});
+</script>`;
+
+export { SORT_JS, esc, de, geld, anzahl, pct, datum, SITE, ICON, kopf, fuss };
