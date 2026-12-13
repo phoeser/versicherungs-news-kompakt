@@ -19,7 +19,7 @@
 .vtab th,.vtab td{text-align:left;padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}
 .vtab thead th{border-top:0;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:700}
 .vtab thead button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;min-height:24px}
-.vtab thead th[aria-sort=descending] button::after{content:" ↓"}.vtab thead th[aria-sort=ascending] button::after{content:" ↑"}
+.vtab thead th button::after{content:" ↕";opacity:.45}.vtab thead th[aria-sort=descending] button::after{content:" ↓";opacity:1}.vtab thead th[aria-sort=ascending] button::after{content:" ↑";opacity:1}
 .vtab tbody th a{font-weight:700;font-size:16.5px;color:var(--ink);text-decoration:none}.vtab tbody th a:hover{color:var(--teal)}
 .vtab tbody th span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
 .vtab .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -79,3 +79,16 @@
 .vtab.gk td.num:nth-of-type(1)::before{content:"2025"}.vtab.gk td.num:nth-of-type(2)::before{content:"2024"}.vtab.gk td.num:nth-of-type(3)::before{content:"Markt"}
 .gs tbody th{min-width:0}
 }
+
+.vsort{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 10px}
+.vsort label{font-size:13px;font-weight:700;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+.vsort select{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.vsort .meta{font-size:13px}
+.vcheck{grid-column:1/-1;display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mute)}
+.vtabs{display:flex;gap:8px;margin:0 0 14px}
+.vtabs button{font:inherit;font-weight:700;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.vtabs button[aria-selected=true]{background:var(--ink);color:var(--bg,#0c0a16)}
+.stats a.vkachel{display:block;color:inherit;text-decoration:none}.stats a.vkachel:hover b{color:var(--teal)}
+.stats a.vkachel small{display:block;color:var(--mute);font-size:12.5px;margin-top:4px}
+@media (max-width:720px){.vsort .meta{display:none}}
+.vcheck input{width:auto;flex:none;margin:0}

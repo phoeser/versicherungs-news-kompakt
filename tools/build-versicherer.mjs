@@ -10,36 +10,39 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const db = JSON.parse(readFileSync(join(root, 'daten/versicherer.json'), 'utf8'));
 const SP = db.sparten, RF = db.rechtsformen;
 
-import { esc, de, geld, anzahl, pct, datum, SITE, ICON, kopf, fuss } from './seite.mjs';
-import { schreiben as gesellschaftenSchreiben, gruppenTabelle, marktZahlen } from './build-gesellschaften.mjs';
+import { esc, de, geld, anzahl, pct, datum, SITE, ICON, kopf, fuss, SORT_JS } from './seite.mjs';
+import { schreiben as gesellschaftenSchreiben, gruppenTabelle, marktZahlen, gruppenSumme, gesellschaftenListe, gesellschaftenStatistik } from './build-gesellschaften.mjs';
 const stand = datum(db.stand);
 
-// Ranking: nur Einträge mit Gesamtbeiträgen für dasselbe Jahr
+// Ranking: Summe der deutschen Erstversicherungsgesellschaften laut BaFin, für alle Gruppen nach derselben Methode
 const RJ = 2025;
-const rang = db.versicherer.filter(v => v.kennzahlen.beitraege != null && v.kennzahlen.jahr === RJ)
-  .sort((a, b) => b.kennzahlen.beitraege - a.kennzahlen.beitraege);
-const sortiert = [...db.versicherer].sort((a, b) => (b.kennzahlen.beitraege ?? -1) - (a.kennzahlen.beitraege ?? -1) || a.name.localeCompare(b.name, 'de'));
+const BS = Object.fromEntries(db.versicherer.map(v => [v.id, gruppenSumme(v.id)]));
+const rang = db.versicherer.filter(v => BS[v.id]).sort((a, b) => BS[b.id].b - BS[a.id].b);
+const sortiert = [...db.versicherer].sort((a, b) => (BS[b.id]?.b ?? -1) - (BS[a.id]?.b ?? -1) || a.name.localeCompare(b.name, 'de'));
 
 
 // ---------- Übersicht ----------
 const zahl1 = m => (m / 1000).toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-const maxB = rang[0]?.kennzahlen.beitraege || 1;
+const maxB = BS[rang[0]?.id]?.b || 1;
 const balken = (label, wert, max, text) => `<div class="bar vbar">${label}<i><em style="width:${(wert / max * 100).toFixed(1)}%"></em></i><span class="vw">${text}</span></div>`;
-const rangHtml = rang.map(v => balken(`<a href="${esc(v.id)}/">${esc(v.kurz)}</a>`, v.kennzahlen.beitraege, maxB, zahl1(v.kennzahlen.beitraege))).join('\n');
+const rangHtml = rang.map(v => balken(`<a href="${esc(v.id)}/">${esc(v.kurz)}</a>`, BS[v.id].b, maxB, zahl1(BS[v.id].b))).join('\n');
 const OFFEN = '<span class="offen">offen</span>';
 
 const zeile = v => {
-  const k = v.kennzahlen;
-  return `<tr data-id="${esc(v.id)}" data-sp="${esc(v.sparten.join(' '))}" data-rf="${esc(v.rechtsform)}" data-b="${k.beitraege ?? ''}" data-w="${k.wachstum ?? ''}" data-k="${k.kunden ?? ''}" data-q="${esc([v.name, v.kurz, v.sitz, ...(v.marken || [])].join(' ').toLowerCase())}">
+  const k = v.kennzahlen, bs = BS[v.id];
+  return `<tr data-id="${esc(v.id)}" data-sp="${esc(v.sparten.join(' '))}" data-rf="${esc(v.rechtsform)}" data-b="${bs?.b ?? ''}" data-w="${bs?.w ?? ''}" data-kb="${k.beitraege ?? ''}" data-k="${k.kunden ?? ''}" data-q="${esc([v.name, v.kurz, v.sitz, ...(v.marken || [])].join(' ').toLowerCase())}">
 <th scope="row"><a href="${esc(v.id)}/">${esc(v.name)}</a><span>${esc(v.sitz)} · ${esc(RF[v.rechtsform])}</span></th>
-<td class="num">${k.beitraege != null ? `${geld(k.beitraege)}${k.jahr !== RJ ? ` <small>(${k.jahr})</small>` : ''}` : OFFEN}</td>
-<td class="num">${pct(k.wachstum) ?? OFFEN}</td>
-<td class="num">${anzahl(k.kunden) ?? OFFEN}</td>
+<td class="num" data-l="Beiträge ${RJ} (BaFin)">${bs ? `${geld(bs.b)}` : OFFEN}</td>
+<td class="num" data-l="Wachstum (BaFin)">${pct(bs?.w) ?? '–'}</td>
+<td class="num" data-l="Konzernangabe">${k.beitraege != null ? `${geld(k.beitraege)}${k.jahr !== RJ ? ` <small>(${k.jahr})</small>` : ''}` : OFFEN}</td>
+<td class="num" data-l="Kunden">${anzahl(k.kunden) ?? OFFEN}</td>
 <td>${v.sparten.map(s => `<span class="chip">${esc(SP[s])}</span>`).join('')}</td>
 </tr>`;
 };
 
 const m = db.markt.aufsicht_bafin;
+const ST = gesellschaftenStatistik();
+const GL = gesellschaftenListe('', 'x');
 const uebersicht = kopf('Versicherer-Datenbank: Steckbriefe der Versicherer in Deutschland – Versicherungs News Kompakt',
   'Steckbriefe der großen Versicherungsgruppen in Deutschland: Sparten, Beitragseinnahmen, Wachstum, Kunden und Mitarbeitende, jede Zahl mit Quelle.', 1, `<link rel="canonical" href="${SITE}/versicherer/">\n`) + `
 <main class="wrap">
@@ -48,12 +51,14 @@ const uebersicht = kopf('Versicherer-Datenbank: Steckbriefe der Versicherer in D
 <h1>Versicherer in Deutschland: <span class="g">wer wie groß ist</span> und womit er wächst</h1>
 <p class="lead">Für jede Versicherungsgruppe ein Steckbrief mit Sparten, Beitragseinnahmen, Wachstum, Kunden, Mitarbeitenden und Ergebnis. Jede Zahl hat ein Jahr und eine Quelle. Was wir noch nicht belegen konnten, steht als „offen“ da und wird nachgetragen.</p>
 <ul class="stats">
-<li><b>${m.gesamt}</b><span>Unternehmen unter BaFin-Aufsicht</span></li>
-<li><b>${m.schaden_unfall}</b><span>Schaden- und Unfallversicherer</span></li>
-<li><b>${m.leben}</b><span>Lebensversicherer</span></li>
-<li><b>${m.kranken}</b><span>private Krankenversicherer</span></li>
+<li><a class="vkachel" href="gesellschaften/?aktiv=1"><b>${m.gesamt}</b><span>Unternehmen unter BaFin-Aufsicht</span><small>Liste: ${ST.aktivBund} geschäftstätig ›</small></a></li>
+<li><a class="vkachel" href="gesellschaften/?art=schaden_unfall&amp;aktiv=1"><b>${m.schaden_unfall}</b><span>Schaden- und Unfallversicherer</span><small>Liste: ${ST.z('schaden_unfall')} ›</small></a></li>
+<li><a class="vkachel" href="gesellschaften/?art=leben&amp;aktiv=1"><b>${m.leben}</b><span>Lebensversicherer</span><small>Liste: ${ST.z('leben')} ›</small></a></li>
+<li><a class="vkachel" href="gesellschaften/?art=kranken&amp;aktiv=1"><b>${m.kranken}</b><span>private Krankenversicherer</span><small>Liste: ${ST.z('kranken')} ›</small></a></li>
 </ul>
-<p class="meta vsrc">Dazu ${m.pensionskassen} Pensionskassen und ${m.pensionsfonds} Pensionsfonds, Stand ${db.markt.jahr}. Quelle: <a href="${esc(db.markt.quelle.url)}">${esc(db.markt.quelle.titel)}</a></p>
+<p class="meta vsrc">Dazu <a href="gesellschaften/?art=pensionskasse&amp;aktiv=1">${m.pensionskassen} Pensionskassen</a> und <a href="gesellschaften/?art=pensionsfonds&amp;aktiv=1">${m.pensionsfonds} Pensionsfonds</a>, Stand ${db.markt.jahr}. Quelle: <a href="${esc(db.markt.quelle.url)}">${esc(db.markt.quelle.titel)}</a></p>
+<details class="meta vsrc"><summary>Warum die Liste andere Zahlen zeigt</summary>
+<p>Die Kästen zeigen die Zahlen aus dem BaFin-Jahresbericht (${m.gesamt} = ${m.schaden_unfall} + ${m.leben} + ${m.kranken} + ${m.pensionskassen} + ${m.pensionsfonds}). Unsere Liste enthält ${ST.gesamt} Gesellschaften aus der BaFin-Erstversicherungsstatistik, weil sie mehr umfasst: ${ST.rueck} Rückversicherer, ${ST.sterbe} Sterbekassen, ${ST.land} Unternehmen unter Landesaufsicht und ${ST.inaktiv} Gesellschaften, die kein Neugeschäft mehr zeichnen oder im Berichtsjahr aufgegangen sind. Ein Klick auf einen Kasten filtert die Liste auf geschäftstätige Unternehmen unter Bundesaufsicht. Kleine Abweichungen (zum Beispiel ${ST.z('kranken')} statt ${m.kranken} Krankenversicherer) entstehen, weil die Statistik einen anderen Stichtag hat als der Jahresbericht.</p></details>
 </section>
 
 <div class="vsp-grid vstart">
@@ -62,31 +67,37 @@ const uebersicht = kopf('Versicherer-Datenbank: Steckbriefe der Versicherer in D
 <a class="card vsp" href="../daten/gesellschaften.json"><p class="kicker">Daten</p><h3>Rohdaten und MCP-Server</h3><p class="meta">Alle Werte als JSON und für KI-Assistenten unter mcp.versicherungs-news-kompakt.de/mcp.</p></a>
 </div>
 
-<div class="sec-head"><div><p class="kicker">Ranking</p><h2>Beitragseinnahmen ${RJ} in Mrd. Euro</h2></div></div>
+<div class="sec-head"><div><p class="kicker">Ranking</p><h2>Beiträge ${RJ} der deutschen Erstversicherer je Gruppe, in Mrd. Euro</h2></div></div>
 <div class="scard">
 ${rangHtml}
-<p class="meta vnote">Nur Gruppen mit belegtem Gesamtwert ${RJ}. Die Gruppen grenzen unterschiedlich ab (mit oder ohne Rückversicherung und Ausland), siehe Hinweis im Steckbrief. Noch ohne belegten Gesamtwert: ${db.versicherer.filter(v => v.kennzahlen.beitraege == null).map(v => v.kurz).join(', ')}.</p>
+<p class="meta vnote">Methode: Summe der verdienten Brutto-Beiträge ${RJ} aller deutschen Erstversicherungsgesellschaften der Gruppe laut BaFin-Erstversicherungsstatistik (Leben, Kranken, Schaden/Unfall). So rechnen wir alle Gruppen gleich. Das ist keine Konzernbilanz: Rückversicherer, Pensionskassen, Pensionsfonds, Sterbekassen und Auslandstöchter fehlen. Enthalten ist dagegen das Geschäft der Industrieversicherer über ausländische Niederlassungen (etwa Allianz Global SE, HDI Global, Zurich Insurance Europe). Die Zahl, die der Konzern selbst nennt, steht als „Konzernangabe“ in der Tabelle und im Steckbrief.</p>
 </div>
 
-<div class="sec-head" id="liste"><div><p class="kicker">Alle Steckbriefe</p><h2>${db.versicherer.length} Versicherungsgruppen <small class="vanz" id="anz"></small></h2></div><a href="../daten/versicherer.json">Rohdaten (JSON)</a></div>
+<div class="sec-head" id="liste"><div><p class="kicker">Alle Steckbriefe</p><h2>Gruppen und Gesellschaften <small class="vanz" id="anz"></small></h2></div><a href="../daten/versicherer.json">Rohdaten (JSON)</a></div>
+<div class="vtabs" role="tablist"><button type="button" role="tab" id="tab-g" aria-controls="pan-g" aria-selected="true">${db.versicherer.length} Gruppen</button><button type="button" role="tab" id="tab-x" aria-controls="pan-x" aria-selected="false">${ST.gesamt} Gesellschaften</button></div>
+<div id="pan-g" role="tabpanel" aria-labelledby="tab-g">
 <div class="sfilter">
 <input id="q" type="search" placeholder="Suchen, z. B. Köln oder CosmosDirekt" aria-label="Versicherer durchsuchen">
 <select id="sp" aria-label="Sparte"><option value="">Alle Sparten</option>${Object.entries(SP).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('')}</select>
 <select id="rf" aria-label="Rechtsform"><option value="">Alle Rechtsformen</option>${Object.entries(RF).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('')}</select>
 </div>
 <div class="vtab-wrap">
-<table class="vtab">
-<thead><tr><th scope="col">Versicherer</th><th scope="col" class="num"><button type="button" data-s="b">Beiträge</button></th><th scope="col" class="num"><button type="button" data-s="w">Wachstum</button></th><th scope="col" class="num"><button type="button" data-s="k">Kunden</button></th><th scope="col">Sparten</th></tr></thead>
+<table class="vtab" id="gtab">
+<thead><tr><th scope="col">Versicherer</th><th scope="col" class="num"><button type="button" data-s="b">Beiträge ${RJ} (BaFin)</button></th><th scope="col" class="num"><button type="button" data-s="w">Wachstum</button></th><th scope="col" class="num"><button type="button" data-s="kb">Konzernangabe</button></th><th scope="col" class="num"><button type="button" data-s="k">Kunden</button></th><th scope="col">Sparten</th></tr></thead>
 <tbody id="tb">
 ${sortiert.map(zeile).join('\n')}
 </tbody>
 </table>
 </div>
 <p class="meta" id="leer" hidden>Kein Versicherer passt zu diesen Filtern.</p>
-<p class="meta vfoot">Beiträge und Wachstum beziehen sich auf ${RJ}, sonst steht das Jahr dahinter. Die Rohdaten gibt es als <a href="../daten/versicherer.json">JSON-Datei</a>, damit sie sich auch maschinell abfragen lassen.</p>
+<p class="meta vfoot">Beiträge ${RJ} (BaFin) und Wachstum: Summe der deutschen Erstversicherungsgesellschaften der Gruppe, für alle Gruppen gleich gerechnet. Konzernangabe: Beitragseinnahmen, wie sie die Gruppe selbst veröffentlicht (Abgrenzung je nach Konzern unterschiedlich, Jahr in Klammern, wenn nicht ${RJ}). Kunden: Angabe der Gruppe mit Quelle im Steckbrief.</p>
+</div>
+<div id="pan-x" role="tabpanel" aria-labelledby="tab-x" hidden>
+${GL.html}
+</div>
 </main>
 ${fuss(1)}<script>
-const $=id=>document.getElementById(id),rows=[...document.querySelectorAll('#tb tr')];
+const $=id=>document.getElementById(id),rows=[...document.querySelectorAll('#tb tr')],gt=$('gtab');
 let key='b',dir=-1;
 function run(){
  const q=$('q').value.trim().toLowerCase(),sp=$('sp').value,rf=$('rf').value;let n=0;
@@ -94,12 +105,18 @@ function run(){
   const ok=(!q||r.dataset.q.includes(q))&&(!sp||r.dataset.sp.split(' ').includes(sp))&&(!rf||r.dataset.rf===rf);
   r.hidden=!ok;if(ok)n++;$('tb').appendChild(r);});
  $('anz').textContent=n<rows.length?'· '+n+' gefiltert':'';$('leer').hidden=n>0;
- document.querySelectorAll('thead button').forEach(b=>b.closest('th').setAttribute('aria-sort',b.dataset.s===key?(dir<0?'descending':'ascending'):'none'));
+ gt.querySelectorAll('thead button').forEach(b=>b.closest('th').setAttribute('aria-sort',b.dataset.s===key?(dir<0?'descending':'ascending'):'none'));
 }
 ['q','sp','rf'].forEach(id=>$(id).addEventListener('input',run));
-document.querySelectorAll('thead button').forEach(b=>b.addEventListener('click',()=>{if(key===b.dataset.s)dir=-dir;else{key=b.dataset.s;dir=-1;}run();}));
+gt.querySelectorAll('thead button').forEach(b=>b.addEventListener('click',()=>{if(key===b.dataset.s)dir=-dir;else{key=b.dataset.s;dir=-1;}run();}));
 run();
+function zeig(x){['g','x'].forEach(t=>{$('tab-'+t).setAttribute('aria-selected',t===x);$('pan-'+t).hidden=t!==x;});$('anz').hidden=x!=='g';}
+$('tab-g').addEventListener('click',()=>{zeig('g');history.replaceState(null,'',location.pathname+'#liste');});
+$('tab-x').addEventListener('click',()=>{zeig('x');history.replaceState(null,'',location.pathname+'#gesellschaften');});
+if(location.hash==='#gesellschaften')zeig('x');
+${GL.js}
 </script>
+${SORT_JS}
 </body></html>
 `;
 
@@ -119,11 +136,12 @@ const steckbrief = v => {
 <main class="wrap">
 <section class="vhero">
 <p class="meta crumbs"><a href="../../">Start</a> › <a href="../">Versicherer</a> › ${esc(v.kurz)}</p>
-<p class="kicker">${esc(RF[v.rechtsform])}${platz >= 0 ? ` · Platz ${platz + 1} nach Beiträgen ${RJ}` : ''}</p>
+<p class="kicker">${esc(RF[v.rechtsform])}${platz >= 0 ? ` · Platz ${platz + 1} nach Beiträgen ${RJ} (BaFin, deutsche Erstversicherer)` : ''}</p>
 <h1>${esc(v.name)}</h1>
 <p class="lead">${esc(v.rechtsform_text)}. Sitz: ${esc(v.sitz)}.</p>
 <ul class="stats vstats">
-${kachel(`Beitragseinnahmen ${k.jahr}`, geld(k.beitraege), k.beitraege_vorjahr ? `Vorjahr ${geld(k.beitraege_vorjahr)}` : null)}
+${BS[v.id] ? kachel(`Beiträge ${RJ} laut BaFin`, geld(BS[v.id].b), `Summe von ${BS[v.id].n} deutschen Erstversicherern der Gruppe${BS[v.id].w != null ? `, ${pct(BS[v.id].w)} zum Vorjahr` : ''}`) : ''}
+${kachel(`Beitragseinnahmen ${k.jahr} (Konzernangabe)`, geld(k.beitraege), k.beitraege_vorjahr ? `Vorjahr ${geld(k.beitraege_vorjahr)}` : null)}
 ${kachel('Wachstum zum Vorjahr', pct(k.wachstum), null)}
 ${kachel('Kunden', anzahl(k.kunden), k.kunden_hinweis || (k.vertraege ? `${anzahl(k.vertraege)} Verträge` : null))}
 ${kachel('Mitarbeitende', anzahl(k.mitarbeitende), k.mitarbeitende_hinweis || null)}

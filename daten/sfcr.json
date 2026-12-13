@@ -2046,6 +2046,73 @@
     "url": "https://www.heidelberger-leben.de/fileadmin/Media/HLE/Content_Elemente/05_Downloads/03_Publikationen/02_Bericht_%C3%BCber_Solvabilit%C3%A4t_und_Finanzlage/HLE_Bericht_ueber_Solvabilitaet_und_Finanzlage_2025.pdf",
     "datum": "2026-04"
    }
+  },
+  "debeka-kranken": {
+   "quote": 372.1,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 2332.7,
+   "scr": 626.9,
+   "quelle": {
+    "titel": "Debeka Krankenversicherungsverein a. G.: Bericht über die Solvabilität und Finanzlage 2025 (geänderte Fassung vom 21.05.2026, Downloadbereich auf debeka.de)",
+    "url": "https://www.debeka.de",
+    "datum": "2026-05-21"
+   }
+  },
+  "lvm-leben": {
+   "quote": 634.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1047.8,
+   "scr": 165.3,
+   "quelle": {
+    "titel": "LVM Lebensversicherungs-AG: Bericht über die Solvabilität und Finanzlage (SFCR) 2025, S. 4 (Download auf lvm.de)",
+    "url": "https://www.lvm.de/unternehmen",
+    "datum": "2026-04"
+   }
+  },
+  "itzehoer-leben": {
+   "quote": 628.5,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quote_ohne_va": 632.7,
+   "quelle": {
+    "titel": "Itzehoer Lebensversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.prodneu.itzehoer.de/dokumente/daten-und-fakten/solvabilitaet-und-finanzlage/bericht-zur-solvabilitaet-und-finanzlage-sfcr-itzehoer-lebensversicherung-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "dfv-deutsche-familienversicherung": {
+   "quote": 263.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "DFV Deutsche Familienversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.deutsche-familienversicherung.de/fileadmin/media/pdf/unternehmen/bericht-solvabilitaet-und-finanzlage-SFCR-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "neodigital-versicherung": {
+   "quote": 227.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "Neodigital Versicherung AG: Bericht über die Solvabilität und Finanzlage 2025 (korrigierte Fassung)",
+    "url": "https://neodigital.de/app/uploads/2026/04/Neodigital_SFCR_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "ideal-versicherung": {
+   "quote": 395.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 20.6,
+   "scr": 5.2,
+   "quelle": {
+    "titel": "IDEAL Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.ideal-versicherung.de/idam2.0/media/6654/SFCR_5573_2025",
+    "datum": "2026-04"
+   }
   }
  }
 }

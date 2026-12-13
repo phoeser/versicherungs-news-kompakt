@@ -6,7 +6,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { esc, de, datum, SITE, kopf, fuss } from './seite.mjs';
+import { esc, de, datum, SITE, kopf, fuss, SORT_JS } from './seite.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const db = JSON.parse(readFileSync(join(root, 'daten/gesellschaften.json'), 'utf8'));
@@ -85,7 +85,7 @@ const SEITE_TYP = Object.fromEntries(SPARTEN_SEITEN.filter(s => s.typ).map(s => 
 const KURZ = { solvenzquote: 'Solvenz­quote', verd_bbe: 'Beiträge', verd_nbe: 'Netto-Beiträge', vertraege_tsd: 'Verträge', durchschnittsbeitrag_eur: 'Ø-Beitrag', combined_ratio_brutto: 'CR brutto', combined_ratio_netto: 'CR netto',
   schadenquote_brutto: 'Schaden­quote', schadenquote_netto: 'Schaden­quote netto', kostenquote_brutto: 'Kosten­quote', kostenquote_netto: 'Kosten­quote netto', nettoergebnis: 'Netto­ergebnis',
   vt_ergebnis_nach_schwr: 'Vt. Ergebnis n. SchwR', vt_ergebnis_vor_schwr: 'Vt. Ergebnis v. SchwR', schadenrueckstellungsquote_brutto: 'Rück­stellungs­quote', schwankungsrueckstellungsquote: 'Schwank.-Rückst.',
-  kapitalanlagen: 'Kapital­anlagen', lfd_verzinsung: 'Lfd. Verz.', nettoverzinsung: 'Netto­verz.', jahresergebnis_quote: 'Ergebnis­quote', neugeschaeft_vs: 'Neu­geschäft', bestand_vs: 'Bestand',
+  kapitalanlagen: 'Kapital­anlagen', lfd_verzinsung: 'Lfd. Verz.', nettoverzinsung: 'Netto­verz.', jahresergebnis_quote: 'Ergebnis­quote', neugeschaeft_vs: 'Neu­geschäft (Vers.-Summe)', bestand_vs: 'Bestand (Vers.-Summe)',
   stornoquote: 'Storno', abschlusskostenquote: 'Abschluss­kosten', verwaltungskostenquote: 'Verwaltungs­kosten', rfb_zufuehrungsquote: 'RfB-Zuführung', versicherte_personen: 'Versicherte',
   leistungsquote: 'Leistungs­quote', bre_erfolgsabhaengig: 'BRE erfolgsabh.', bre_erfolgsunabhaengig: 'BRE erfolgsunabh.', rfb_entnahmequote: 'Aus RfB', bilanzsumme: 'Bilanz­summe',
   anwaerter: 'Anwärter', rentner: 'Rentner', ueberschuss_quote: 'Über­schuss', kapitalanlagen_arbeitnehmer: 'KA Arbeit­nehmer', nettoverzinsung_arbeitnehmer: 'Netto­verz. AN' };
@@ -121,6 +121,8 @@ const seite = g => {
     tiles.push(kachel('Bilanzsumme', mio(a.bilanzsumme), null));
     tiles.push(kachel('Versorgungsberechtigte', stk((a.anwaerter || 0) + (a.rentner || 0) || null), a.rentner != null ? `davon ${stk(a.rentner)} Rentner` : null));
   }
+  const ka = g.kunden_angabe;
+  tiles.push(kachel(ka ? `${ka.art} laut Unternehmen` : 'Kunden laut Unternehmen', ka ? stk(ka.wert) : null, ka ? `Stand ${ka.jahr}, Quelle unten` : 'nicht veröffentlicht oder noch nicht erfasst'));
   const sv = g.solvenz;
   tiles.push(kachel('Solvenzquote (SFCR)', sv?.quote != null ? `${de(sv.quote, sv.quote % 1 ? 1 : 0)} %` : null, sv?.quote != null ? `Stichtag 31.12.${sv.jahr}${sv.quote_ohne_va != null ? `, ohne VA ${de(sv.quote_ohne_va, sv.quote_ohne_va % 1 ? 1 : 0)} %` : ''}${sv.quote_ohne_massnahmen != null ? `, ohne VA und Übergangsmaßnahmen ${de(sv.quote_ohne_massnahmen, sv.quote_ohne_massnahmen % 1 ? 1 : 0)} %` : ''}` : 'wird aus dem SFCR nachgetragen'));
 
@@ -149,7 +151,7 @@ const seite = g => {
   const ld = { '@context': 'https://schema.org', '@type': 'Organization', name: g.name, alternateName: g.bafin_name, address: { '@type': 'PostalAddress', addressLocality: g.ort, addressCountry: 'DE' } };
   if (gr) ld.parentOrganization = { '@type': 'Organization', name: gr.name, url: `${SITE}/versicherer/${gr.id}/` };
   const desc = `${g.name} (${T[g.typ]}, ${g.ort}): Beiträge, Wachstum${g.typ === 'schaden_unfall' ? ', Combined Ratio je Sparte' : ''}, Kostenquoten, Beschwerden und Solvenzquote – mit Quellen.`;
-  const quellen = [...new Set(g.quellen)].map(quelle).join('') + (sv?.quelle ? `<li><a href="${esc(sv.quelle.url)}">${esc(sv.quelle.titel)}</a><span>${datum(sv.quelle.datum || '')}</span></li>` : '');
+  const quellen = [...new Set(g.quellen)].map(quelle).join('') + (sv?.quelle ? `<li><a href="${esc(sv.quelle.url)}">${esc(sv.quelle.titel)}</a><span>${datum(sv.quelle.datum || '')}</span></li>` : '') + (g.kunden_angabe ? `<li><a href="${esc(g.kunden_angabe.quelle.url)}">${esc(g.kunden_angabe.quelle.titel)}</a><span>${datum(g.kunden_angabe.quelle.datum || '')}</span></li>` : '');
 
   return kopf(`${g.name}: Kennzahlen ${J} – Versicherungs News Kompakt`, desc, 3,
     `<link rel="canonical" href="${SITE}/versicherer/gesellschaft/${g.id}/">\n<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`) + `
@@ -176,7 +178,7 @@ ${zwRows ? `<h2>Sparten ${J}: Beiträge, Verträge und Combined Ratio</h2>
 ${bsRows ? `<h2>Beschwerden bei der BaFin</h2>
 <div class="vtab-wrap"><table class="vtab gtab"><thead><tr><th scope="col">Sparte</th><th scope="col" class="num">Beschwerden ${J}</th><th scope="col" class="num">Bestand</th><th scope="col" class="num">je 100.000</th><th scope="col" class="num">je 100.000 (${VJ})</th></tr></thead><tbody>${bsRows}</tbody></table></div>
 <p class="meta vnote">Von der BaFin abschließend bearbeitete Beschwerden; ob sie begründet waren, sagt die Statistik nicht. Bestand zum Ende des Vorjahres, nur bei mehr als 10 Mio. Euro Beiträgen in der Sparte.</p>` : ''}
-${!sv ? `<h2>Solvenzquote</h2><p class="vmute">Die Solvenzquote (Bedeckung der Solvenzkapitalanforderung nach Solvency II) tragen wir aus dem Bericht über Solvabilität und Finanzlage (SFCR) der Gesellschaft nach.</p>` : `<h2>Solvenzquote</h2><p>${esc(de(sv.quote, 1))} % im Geschäftsjahr ${esc(sv.jahr)}${sv.ohne_uebergang != null ? `, ohne Übergangsmaßnahmen ${esc(de(sv.ohne_uebergang, 1))} %` : ''}${sv.eigenmittel != null ? `. Anrechnungsfähige Eigenmittel ${esc(mio(sv.eigenmittel))}, SCR ${esc(mio(sv.scr))}` : ''}.</p>`}
+${!sv ? `<h2>Solvenzquote</h2><p class="vmute">Die Solvenzquote (Bedeckung der Solvenzkapitalanforderung nach Solvency II) tragen wir aus dem Bericht über Solvabilität und Finanzlage (SFCR) der Gesellschaft nach.</p>` : `<h2>Solvenzquote</h2><p>${esc(de(sv.quote, 1))} % im Geschäftsjahr ${esc(sv.jahr)}${sv.quote_ohne_va != null ? `, ohne Volatilitätsanpassung ${esc(de(sv.quote_ohne_va, 1))} %` : ''}${sv.quote_ohne_massnahmen != null ? `, ohne Volatilitätsanpassung und Übergangsmaßnahmen ${esc(de(sv.quote_ohne_massnahmen, 1))} %` : ''}${sv.eigenmittel != null ? `. Anrechnungsfähige Eigenmittel ${esc(mio(sv.eigenmittel))}, SCR ${esc(mio(sv.scr))}` : ''}.</p>`}
 </div>
 <aside class="card vprofil">
 <h3>Profil</h3>
@@ -200,15 +202,61 @@ ${fuss(3)}</body></html>
 };
 
 // ---------- Liste aller Gesellschaften ----------
-const liste = () => {
+// Kunden-Näherung: die BaFin meldet keine Kundenzahlen. Kranken: versicherte Personen;
+// Schaden/Unfall: Verträge der ausgewiesenen Sparten; Pensionskassen/-fonds: Anwärter + Rentner.
+const SU_SUMME = [['kfz_haftpflicht'], ['kfz_sonstige'], ['haftpflicht'], ['feuer_sach', 'feuer', 'wohngebaeude', 'hausrat', 'sonstige_sach'], ['unfall_kranken', 'unfall', 'kranken_su'], ['rechtsschutz'], ['transport_luftfahrt'], ['kredit_kaution'], ['beistand'], ['sonstige']];
+export const kunden = g => {
+  const a = g.jahre[J] || {};
+  if (g.typ === 'kranken') return a.versicherte_personen != null ? { n: a.versicherte_personen, art: 'Versicherte' } : null;
+  if (g.typ === 'pensionskasse' || g.typ === 'pensionsfonds') return a.anwaerter != null || a.rentner != null ? { n: (a.anwaerter || 0) + (a.rentner || 0), art: 'Anwärter + Rentner' } : null;
+  if (g.typ === 'schaden_unfall') {
+    const v = z => g.zweige?.[z]?.[J]?.vertraege_tsd;
+    let s = 0, n = 0;
+    for (const [ges, ...teile] of SU_SUMME) {
+      if (v(ges) != null) { s += v(ges); n++; } else for (const t of teile) if (v(t) != null) { s += v(t); n++; }
+    }
+    return n ? { n: Math.round(s * 1000), art: 'Verträge' } : null;
+  }
+  return null;
+};
+// Tabelle mit Filtern, auf der Gesellschaften-Seite und in der Versicherer-Übersicht genutzt.
+// up = relativer Weg zu /versicherer/, p = Präfix für Element-IDs
+export const gesellschaftenListe = (up = '../', p = '') => {
   const rows = db.gesellschaften.map(g => {
     const a = g.jahre[J] || {};
+    const k = kunden(g);
     const q = [g.name, g.bafin_name, g.ort, GR[g.gruppe]?.name || ''].join(' ').toLowerCase();
-    return `<tr data-t="${g.typ}" data-g="${g.gruppe || ''}" data-q="${esc(q)}" data-b="${a.verd_bbe ?? ''}" data-w="${a.wachstum_verd_bbe ?? ''}">
-<th scope="row"><a href="../gesellschaft/${g.id}/">${esc(g.name)}</a><span>${esc(T[g.typ])} · ${esc(g.ort)}${GR[g.gruppe] ? ` · ${esc(GR[g.gruppe].kurz)}` : ''}</span></th>${zelle(a.verd_bbe, mio, 'Beiträge')}${zelle(a.wachstum_verd_bbe, plus, 'Veränderung')}</tr>`;
+    return `<tr data-t="${g.typ}" data-g="${g.gruppe || ''}" data-a="${g.geschaeftstaetig && g.aufsicht.startsWith('Bund') ? 1 : 0}" data-q="${esc(q)}" data-b="${a.verd_bbe ?? ''}" data-w="${a.wachstum_verd_bbe ?? ''}" data-k="${k?.n ?? ''}" data-ku="${g.kunden_angabe?.wert ?? ''}">
+<th scope="row"><a href="${up}gesellschaft/${g.id}/">${esc(g.name)}</a><span>${esc(T[g.typ])} · ${esc(g.ort)}${GR[g.gruppe] ? ` · ${esc(GR[g.gruppe].kurz)}` : ''}${g.geschaeftstaetig ? '' : ' · nicht mehr geschäftstätig'}${g.aufsicht.startsWith('Land') ? ' · Landesaufsicht' : ''}</span></th>${zelle(a.verd_bbe, mio, `Beiträge ${J}`)}${zelle(a.wachstum_verd_bbe, plus, 'Wachstum')}<td class="num" data-l="${k ? esc(k.art) : 'Verträge/Versicherte'}">${k ? `${esc(stk(k.n))}<small> ${esc(k.art)}</small>` : '–'}</td><td class="num" data-l="Kunden laut Unternehmen">${g.kunden_angabe ? `${esc(stk(g.kunden_angabe.wert))}<small> ${esc(g.kunden_angabe.jahr)}</small>` : '–'}</td></tr>`;
   }).join('\n');
+  const html = `<div class="sfilter">
+<input id="${p}q" type="search" placeholder="Suchen, z. B. Coburg, Allianz oder Pensionskasse" aria-label="Gesellschaften durchsuchen">
+<select id="${p}t" aria-label="Art"><option value="">Alle Arten</option>${Object.entries(T).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('')}</select>
+<select id="${p}g" aria-label="Gruppe"><option value="">Alle Gruppen</option>${gruppen.slice().sort((x, y) => x.kurz.localeCompare(y.kurz, 'de')).map(x => `<option value="${x.id}">${esc(x.kurz)}</option>`).join('')}</select>
+<label class="vcheck"><input type="checkbox" id="${p}a"> nur geschäftstätig unter BaFin-Aufsicht</label>
+</div>
+<p class="meta"><span id="${p}anz"></span></p>
+<div class="vtab-wrap"><table class="vtab gtab gl">
+<thead><tr><th scope="col">Gesellschaft</th><th scope="col" class="num"><button type="button" data-s="b" aria-label="Beiträge ${J}">Beiträge ${J}</button></th><th scope="col" class="num"><button type="button" data-s="w" aria-label="Wachstum zum Vorjahr">Wachstum</button></th><th scope="col" class="num" title="Die BaFin meldet keine Kundenzahlen. Kranken: versicherte Personen; Schaden/Unfall: Verträge der von der BaFin ausgewiesenen Sparten; Pensionskassen und -fonds: Anwärter und Rentner. Für Lebensversicherer liegt kein Wert vor."><button type="button" data-s="k" aria-label="Verträge bzw. Versicherte">Verträge / Versicherte</button></th><th scope="col" class="num" title="Kundenzahl, wie das Unternehmen sie selbst veröffentlicht (Geschäftsbericht oder Pressemitteilung), mit Quelle auf der Seite der Gesellschaft. Leer, wo es keine Angabe gibt."><button type="button" data-s="ku">Kunden</button></th></tr></thead>
+<tbody id="${p}tb">
+${rows}
+</tbody></table></div>
+<p class="meta" id="${p}leer" hidden>Keine Gesellschaft passt zu diesen Filtern.</p>
+<p class="meta vfoot">Beiträge: verdiente Brutto-Beiträge des Gesamtgeschäfts laut BaFin, Wachstum zum Vorjahr. Die BaFin meldet keine Kundenzahlen; als Näherung stehen bei Krankenversicherern die versicherten Personen, bei Schaden-/Unfallversicherern die Verträge der ausgewiesenen Sparten (kleine Sparten fehlen, eine Person kann mehrere Verträge haben), bei Pensionskassen und -fonds Anwärter und Rentner. Für Lebensversicherer weist die Statistik keine vergleichbare Zahl aus. Kunden: Zahl, die die Gesellschaft selbst veröffentlicht, mit Quelle und Jahr auf ihrer Seite; leer, wo es keine Angabe gibt (wir schätzen nicht). Vergleiche innerhalb einer Sparte: <a href="${up}sparten/">Spartenvergleiche</a>.</p>`;
+  const js = `(()=>{const $=id=>document.getElementById('${p}'+id),rows=[...document.querySelectorAll('#${p}tb tr')],tab=$('tb').closest('table');let key='b',dir=-1;
+function run(){const q=$('q').value.trim().toLowerCase(),t=$('t').value,g=$('g').value,a=$('a').checked;let n=0;
+rows.sort((x,y)=>{const u=x.dataset[key],v=y.dataset[key];if(u===''&&v==='')return 0;if(u==='')return 1;if(v==='')return -1;return (u-v)*dir;}).forEach(r=>{const ok=(!q||r.dataset.q.includes(q))&&(!t||r.dataset.t===t)&&(!g||r.dataset.g===g)&&(!a||r.dataset.a==='1');r.hidden=!ok;if(ok)n++;$('tb').appendChild(r);});
+$('anz').textContent=n+' von '+rows.length+' Gesellschaften';$('leer').hidden=n>0;
+tab.querySelectorAll('thead button').forEach(b=>b.closest('th').setAttribute('aria-sort',b.dataset.s===key?(dir<0?'descending':'ascending'):'none'));}
+['q','t','g','a'].forEach(id=>$(id).addEventListener('input',run));
+tab.querySelectorAll('thead button').forEach(b=>b.addEventListener('click',()=>{if(key===b.dataset.s)dir=-dir;else{key=b.dataset.s;dir=-1;}run();}));
+const p=new URLSearchParams(location.search);if(p.get('art'))$('t').value=p.get('art');if(p.get('gruppe'))$('g').value=p.get('gruppe');if(p.get('aktiv'))$('a').checked=true;run();})();`;
+  return { html, js };
+};
+const liste = () => {
   const n = db.gesellschaften.length;
   const anzahl = Object.entries(T).map(([t, l]) => `${M.anzahl[t][J]} ${l}`).join(', ');
+  const L = gesellschaftenListe('../', '');
   return kopf(`Alle ${n} Versicherungsunternehmen in Deutschland – Versicherungs News Kompakt`, `Alle ${n} Versicherer, Pensionskassen und Pensionsfonds unter Aufsicht in Deutschland mit Beiträgen ${J}, Kennzahlen und Beschwerden.`, 2,
     `<link rel="canonical" href="${SITE}/versicherer/gesellschaften/">\n`) + `
 <main class="wrap">
@@ -216,33 +264,15 @@ const liste = () => {
 <p class="meta crumbs"><a href="../../">Start</a> › <a href="../">Versicherer</a> › Gesellschaften</p>
 <p class="kicker">Gesellschaften · Stand ${stand}</p>
 <h1>Alle <span class="g">${n} Versicherungsunternehmen</span> in Deutschland</h1>
-<p class="lead">Jede Gesellschaft unter BaFin-Aufsicht, dazu die in der BaFin-Statistik geführten öffentlichen Versicherer unter Landesaufsicht. Für jede gibt es eine eigene Seite mit Beiträgen, Kosten- und Schadenquoten, Sparten und Beschwerden.</p>
+<p class="lead">Jede Gesellschaft der BaFin-Erstversicherungsstatistik, dazu die dort geführten öffentlichen Versicherer unter Landesaufsicht. Für jede gibt es eine eigene Seite mit Beiträgen, Kosten- und Schadenquoten, Sparten und Beschwerden.</p>
 <p class="meta vsrc">Geschäftstätig Ende ${J}: ${esc(anzahl)}. Quelle: <a href="${esc(Q.st2025.url)}">${esc(Q.st2025.titel)}</a></p>
 </section>
-<div class="sfilter">
-<input id="q" type="search" placeholder="Suchen, z. B. Coburg, Allianz oder Pensionskasse" aria-label="Gesellschaften durchsuchen">
-<select id="t" aria-label="Art"><option value="">Alle Arten</option>${Object.entries(T).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('')}</select>
-<select id="g" aria-label="Gruppe"><option value="">Alle Gruppen</option>${gruppen.slice().sort((x, y) => x.kurz.localeCompare(y.kurz, 'de')).map(x => `<option value="${x.id}">${esc(x.kurz)}</option>`).join('')}</select>
-</div>
-<p class="meta"><span id="anz"></span></p>
-<div class="vtab-wrap"><table class="vtab gtab gl">
-<thead><tr><th scope="col">Gesellschaft</th><th scope="col" class="num"><button type="button" data-s="b">Beiträge ${J}</button></th><th scope="col" class="num"><button type="button" data-s="w">Veränderung</button></th></tr></thead>
-<tbody id="tb">
-${rows}
-</tbody></table></div>
-<p class="meta" id="leer" hidden>Keine Gesellschaft passt zu diesen Filtern.</p>
-<p class="meta vfoot">Verdiente Brutto-Beiträge des Gesamtgeschäfts laut BaFin. Vergleiche innerhalb einer Sparte: <a href="../sparten/">Spartenvergleiche</a>.</p>
+${L.html}
 </main>
 ${fuss(2)}<script>
-const $=id=>document.getElementById(id),rows=[...document.querySelectorAll('#tb tr')];let key='b',dir=-1;
-function run(){const q=$('q').value.trim().toLowerCase(),t=$('t').value,g=$('g').value;let n=0;
-rows.sort((a,b)=>{const x=a.dataset[key],y=b.dataset[key];if(x===''&&y==='')return 0;if(x==='')return 1;if(y==='')return -1;return (x-y)*dir;}).forEach(r=>{const ok=(!q||r.dataset.q.includes(q))&&(!t||r.dataset.t===t)&&(!g||r.dataset.g===g);r.hidden=!ok;if(ok)n++;$('tb').appendChild(r);});
-$('anz').textContent=n+' von '+rows.length+' Gesellschaften';$('leer').hidden=n>0;
-document.querySelectorAll('thead button').forEach(b=>b.closest('th').setAttribute('aria-sort',b.dataset.s===key?(dir<0?'descending':'ascending'):'none'));}
-['q','t','g'].forEach(id=>$(id).addEventListener('input',run));
-document.querySelectorAll('thead button').forEach(b=>b.addEventListener('click',()=>{if(key===b.dataset.s)dir=-dir;else{key=b.dataset.s;dir=-1;}run();}));
-const p=new URLSearchParams(location.search);if(p.get('art'))$('t').value=p.get('art');if(p.get('gruppe'))$('g').value=p.get('gruppe');run();
+${L.js}
 </script>
+${SORT_JS}
 </body></html>
 `;
 };
@@ -301,7 +331,7 @@ const sparte = s => {
 <tbody id="tb">
 ${zeilen}
 </tbody></table></div>
-<p class="meta vfoot">${s.zweig ? 'Selbst abgeschlossenes Geschäft der Schaden- und Unfallversicherer. Quoten in Prozent der verdienten Brutto-Beiträge (Nettoergebnis: der Netto-Beiträge). Ø-Beitrag und Combined Ratio sind aus den BaFin-Werten berechnet.' : 'Quoten in Prozent der verdienten Beiträge, Definitionen beim Überfahren der Spaltenköpfe.'} Quelle: <a href="${esc(Q.st2025.url)}">${esc(Q.st2025.titel)}</a>. ${esc(Q.st2025.hinweis || '')}</p>
+<p class="meta vfoot">${s.zweig ? 'Selbst abgeschlossenes Geschäft der Schaden- und Unfallversicherer. Quoten in Prozent der verdienten Brutto-Beiträge (Nettoergebnis: der Netto-Beiträge). Ø-Beitrag und Combined Ratio sind aus den BaFin-Werten berechnet.' : (s.typ === 'leben' ? 'Neugeschäft und Bestand sind Versicherungssummen, also die versicherten Leistungen der Verträge (bei Renten die zwölffache Jahresrente), keine Beiträge. Deshalb liegen sie weit über den Beiträgen eines Jahres. ' : '') + 'Quoten in Prozent der verdienten Beiträge, Definitionen beim Überfahren der Spaltenköpfe.'} Quelle: <a href="${esc(Q.st2025.url)}">${esc(Q.st2025.titel)}</a>. ${esc(Q.st2025.hinweis || '')}</p>
 </main>
 ${fuss(3)}<script>
 const rows=[...document.querySelectorAll('#tb tr')];let key='${s.zweig ? 'verd_bbe' : sortKey}',dir=-1;const idx=k=>[...document.querySelectorAll('#vt thead button')].findIndex(b=>b.dataset.s===k);
@@ -309,6 +339,7 @@ function run(){const i=idx(key);rows.sort((a,b)=>{const x=a.children[i+1].datase
 document.querySelectorAll('#vt thead button').forEach(b=>b.closest('th').setAttribute('aria-sort',b.dataset.s===key?(dir<0?'descending':'ascending'):'none'));}
 document.querySelectorAll('#vt thead button').forEach(b=>b.addEventListener('click',()=>{if(key===b.dataset.s)dir=-dir;else{key=b.dataset.s;dir=-1;}run();}));run();
 </script>
+${SORT_JS}
 </body></html>
 `;
 };
@@ -376,3 +407,24 @@ export function schreiben(out) {
   }
   return { gesellschaften: db.gesellschaften.length, sparten: SPARTEN_SEITEN.length };
 }
+
+// Summe der deutschen Erstversicherungsgesellschaften einer Gruppe laut BaFin (Leben, Kranken, Schaden/Unfall;
+// ohne Rückversicherer, Pensionskassen, Pensionsfonds und Sterbekassen; nicht konsolidiert).
+export const ERST = ['leben', 'kranken', 'schaden_unfall'];
+export const gruppenSumme = id => {
+  const L = db.gesellschaften.filter(g => g.gruppe === id && ERST.includes(g.typ) && g.jahre[J]?.verd_bbe != null);
+  if (!L.length) return null;
+  const b = L.reduce((s, g) => s + g.jahre[J].verd_bbe, 0);
+  const mitVj = L.filter(g => g.jahre[VJ]?.verd_bbe != null);
+  const bv = mitVj.reduce((s, g) => s + g.jahre[VJ].verd_bbe, 0);
+  const bj = mitVj.reduce((s, g) => s + g.jahre[J].verd_bbe, 0);
+  let w = bv ? (bj / bv - 1) * 100 : null;
+  if (w != null && Math.abs(w) > 40) w = null; // Bestandsübertragungen innerhalb der Gruppe verzerren den Vergleich
+  return { b, w: w == null ? null : Math.round(w * 10) / 10, n: L.length, jahr: J };
+};
+export const gesellschaftenStatistik = () => {
+  const aktivBund = db.gesellschaften.filter(g => g.geschaeftstaetig && g.aufsicht.startsWith('Bund'));
+  const z = t => aktivBund.filter(g => g.typ === t).length;
+  return { gesamt: db.gesellschaften.length, aktivBund: aktivBund.length, z, land: db.gesellschaften.filter(g => g.aufsicht.startsWith('Land')).length,
+    inaktiv: db.gesellschaften.filter(g => !g.geschaeftstaetig).length, rueck: db.gesellschaften.filter(g => g.typ === 'rueck').length, sterbe: db.gesellschaften.filter(g => g.typ === 'sterbekasse').length };
+};
