@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Baut daten/sfcr.json aus rohdaten/sfcr/sfcr_2025.tsv.
 
-Spalten (Tab-getrennt): id, quote (%), eigenmittel (TEUR), scr (TEUR), url, titel, datum (optional), quote_ohne_va (optional), quote_ohne_massnahmen (optional: ohne VA und ohne Übergangsmaßnahmen).
+Spalten (Tab-getrennt): id, quote (%), eigenmittel (TEUR), scr (TEUR), url, titel (mit '=' davor wörtlich übernommen, z. B. für Kennzahlenseiten), datum (optional), quote_ohne_va (optional), quote_ohne_massnahmen (optional: ohne VA und ohne Übergangsmaßnahmen).
 Jede Zeile stammt aus dem SFCR-Bericht (Stichtag 31.12.2025) des Unternehmens selbst.
 Leere Felder bleiben leer: keine Zahl ohne Quelle.
 """
@@ -28,7 +28,7 @@ for n, z in enumerate(open('rohdaten/sfcr/sfcr_2025.tsv', encoding='utf-8'), 1):
         e['quote_ohne_va'] = float(ohne_va)
     if ohne_alle:
         e['quote_ohne_massnahmen'] = float(ohne_alle)
-    e['quelle'] = {'titel': f'{titel}: Bericht über Solvabilität und Finanzlage (SFCR) 2025', 'url': url, 'datum': datum or '2026-04'}
+    e['quelle'] = {'titel': titel[1:] if titel.startswith('=') else f'{titel}: Bericht über Solvabilität und Finanzlage (SFCR) 2025', 'url': url, 'datum': datum or '2026-04'}
     werte[gid] = e
 json.dump({'stand': '2026-12-13', 'hinweis': 'Solvenzquote = anrechnungsfähige Eigenmittel / Solvenzkapitalanforderung (SCR) laut SFCR des Unternehmens, Stichtag 31.12.2025. Eigenmittel und SCR in Mio. Euro.', 'werte': werte},
           open('daten/sfcr.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

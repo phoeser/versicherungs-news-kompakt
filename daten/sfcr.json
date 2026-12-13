@@ -1697,6 +1697,76 @@
     "url": "https://www.arag.com/assets/document/sfcr_arag_allgemeine_2025_en.pdf",
     "datum": "2026-04"
    }
+  },
+  "hansemerkur-krankenversicherung-ag": {
+   "quote": 244.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "HanseMerkur: Kennzahlen und Geschäftsergebnisse (Solvenzquoten 2025, abgerufen 13.12.2026)",
+    "url": "https://www.hmrv.de/kennzahlen",
+    "datum": "2026-12"
+   }
+  },
+  "hansemerkur-leben": {
+   "quote": 326.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "HanseMerkur: Kennzahlen und Geschäftsergebnisse (Solvenzquoten 2025, abgerufen 13.12.2026)",
+    "url": "https://www.hmrv.de/kennzahlen",
+    "datum": "2026-12"
+   }
+  },
+  "hansemerkur-reise": {
+   "quote": 163.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "HanseMerkur: Kennzahlen und Geschäftsergebnisse (Solvenzquoten 2025, abgerufen 13.12.2026)",
+    "url": "https://www.hmrv.de/kennzahlen",
+    "datum": "2026-12"
+   }
+  },
+  "hansemerkur-allgemeine": {
+   "quote": 144.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "HanseMerkur: Kennzahlen und Geschäftsergebnisse (Solvenzquoten 2025, abgerufen 13.12.2026)",
+    "url": "https://www.hmrv.de/kennzahlen",
+    "datum": "2026-12"
+   }
+  },
+  "hansemerkur-speziale": {
+   "quote": 295.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "HanseMerkur: Kennzahlen und Geschäftsergebnisse (Solvenzquoten 2025, abgerufen 13.12.2026)",
+    "url": "https://www.hmrv.de/kennzahlen",
+    "datum": "2026-12"
+   }
+  },
+  "hansemerkur-krankenversicherung-a-g": {
+   "quote": 453.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "HanseMerkur: Kennzahlen und Geschäftsergebnisse (Solvenzquoten 2025, abgerufen 13.12.2026)",
+    "url": "https://www.hmrv.de/kennzahlen",
+    "datum": "2026-12"
+   }
+  },
+  "bd24-ag": {
+   "quote": 264.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "HanseMerkur: Kennzahlen und Geschäftsergebnisse (Solvenzquoten 2025, abgerufen 13.12.2026)",
+    "url": "https://www.hmrv.de/kennzahlen",
+    "datum": "2026-12"
+   }
   }
  }
 }
