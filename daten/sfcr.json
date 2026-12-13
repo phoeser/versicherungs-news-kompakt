@@ -1522,6 +1522,123 @@
     "url": "https://www.haftpflichtkasse.de/export/sites/default/.downloads/Downloadcenter/Bericht-ueber-die-Solvabilitaet-und-Finanzlage-SFCR/SFCR_2025.pdf",
     "datum": "2026-04"
    }
+  },
+  "zurich-deutscher-herold-lebensversicherung": {
+   "quote": 241.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1647.5,
+   "scr": 683.0,
+   "quelle": {
+    "titel": "Zurich Deutscher Herold Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.zurich.de/-/media-assets/project/zurich-headless/germany/br/documents/dokumente-formulare/sfcr-bericht_zdhl_2026_04.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "zurich-life": {
+   "quote": 244.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 1038.3,
+   "scr": 424.9,
+   "quelle": {
+    "titel": "Zurich Life Legacy Versicherung AG (Deutschland): Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.zurich.de/-/media-assets/project/zurich-headless/germany/br/documents/dokumente-formulare/sfcr-bericht_zll_2026_04.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "alte-leipziger-leben": {
+   "quote": 358.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 2777.3,
+   "scr": 775.7,
+   "quote_ohne_va": 360.0,
+   "quelle": {
+    "titel": "Alte Leipziger Lebensversicherung a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.alh.de/-/media/dokumente/berichte/solvency-ii-berichte/al-leben/sfcr_al_leben_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "hallesche-kranken": {
+   "quote": 493.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 741.0,
+   "scr": 150.2,
+   "quelle": {
+    "titel": "Hallesche Krankenversicherung a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.alh.de/-/media/dokumente/berichte/solvency-ii-berichte/hallesche/sfcr_hallesche_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "landeskrankenhilfe": {
+   "quote": 557.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 598.9,
+   "scr": 107.6,
+   "quelle": {
+    "titel": "Landeskrankenhilfe V.V.a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://backend.prod1.lkh.de/Unternehmen/Newsroom/SFCR/SFCR_2025_LKH.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "universa-leben": {
+   "quote": 453.5,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 107.5,
+   "scr": 23.7,
+   "quote_ohne_va": 446.9,
+   "quelle": {
+    "titel": "uniVersa Lebensversicherung a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.universa.de/site/assets/files/175364/universa-bericht-solvabilitaet-finanzanlage-lebensversicherung-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "universa-kranken": {
+   "quote": 916.8,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 505.0,
+   "scr": 55.1,
+   "quelle": {
+    "titel": "uniVersa Krankenversicherung a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.universa.de/site/assets/files/175365/universa-bericht-solvabilitaet-finanzanlage-krankenversicherung-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "mecklenburgische-krankenversicherung": {
+   "quote": 443.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "Mecklenburgische Krankenversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.mecklenburgische.de/pdfs/berichte/sfcr_kranken/sfcr-bericht_mek_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "mecklenburgische-leben": {
+   "quote": 439.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quote_ohne_massnahmen": 438.0,
+   "quelle": {
+    "titel": "Mecklenburgische Lebensversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.mecklenburgische.de/pdfs/berichte/sfcr_leben/sfcr-bericht_mel_-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "mecklenburgische-versicherung": {
+   "quote": 324.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "Mecklenburgische Versicherungs-Gesellschaft a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.mecklenburgische.de/pdfs/berichte/sfcr_vvag/sfcr-bericht_vvag_2025.pdf",
+    "datum": "2026-04"
+   }
   }
  }
 }
