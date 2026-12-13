@@ -122,7 +122,7 @@ const seite = g => {
     tiles.push(kachel('Versorgungsberechtigte', stk((a.anwaerter || 0) + (a.rentner || 0) || null), a.rentner != null ? `davon ${stk(a.rentner)} Rentner` : null));
   }
   const sv = g.solvenz;
-  tiles.push(kachel('Solvenzquote (SFCR)', sv?.quote != null ? `${de(sv.quote, sv.quote % 1 ? 1 : 0)} %` : null, sv?.quote != null ? `Stichtag 31.12.${sv.jahr}${sv.quote_ohne_va != null ? `, ohne VA ${de(sv.quote_ohne_va, sv.quote_ohne_va % 1 ? 1 : 0)} %` : ''}` : 'wird aus dem SFCR nachgetragen'));
+  tiles.push(kachel('Solvenzquote (SFCR)', sv?.quote != null ? `${de(sv.quote, sv.quote % 1 ? 1 : 0)} %` : null, sv?.quote != null ? `Stichtag 31.12.${sv.jahr}${sv.quote_ohne_va != null ? `, ohne VA ${de(sv.quote_ohne_va, sv.quote_ohne_va % 1 ? 1 : 0)} %` : ''}${sv.quote_ohne_massnahmen != null ? `, ohne VA und Übergangsmaßnahmen ${de(sv.quote_ohne_massnahmen, sv.quote_ohne_massnahmen % 1 ? 1 : 0)} %` : ''}` : 'wird aus dem SFCR nachgetragen'));
 
   const kzRows = kz.filter(([k]) => a[k] != null || b[k] != null).map(([k, l, f, besser]) =>
     `<tr><th scope="row"${defn(k)}>${esc(l)}</th><td class="num${vergleich(a[k], m[k], besser)}">${a[k] != null ? esc(f(a[k])) : '–'}</td><td class="num">${b[k] != null ? esc(f(b[k])) : '–'}</td><td class="num vmute">${m[k] != null ? esc(f(m[k])) : '–'}</td></tr>`).join('');

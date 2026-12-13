@@ -1194,6 +1194,334 @@
     "url": "https://dlvag.allianz.de/content/dam/onemarketing/azde/dlv/pdf/geschaeftsberichte/sfcr_2025_dlvag-bericht-solvabilitaet-finanzlage.pdf",
     "datum": "2026-04"
    }
+  },
+  "lebensversicherung-von-1871": {
+   "quote": 809.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 755.6,
+   "scr": 93.4,
+   "quote_ohne_va": 798.0,
+   "quelle": {
+    "titel": "Lebensversicherung von 1871 a.G. München: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.lv1871.de/app/uploads/2026/04/sfcr_lv1871_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "skandia-leben": {
+   "quote": 184.8,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 161.1,
+   "scr": 87.2,
+   "quelle": {
+    "titel": "Skandia Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.viridium-gruppe.com/fileadmin/Media/Viridium-Gruppe/Media_Center/02_Berichte/05_Skandia_Lebensversicherung_AG/02_SFCR-Berichte/SLE_Bericht_ueber_Solvabilitaet_und_Finanzlage_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "volkswohl-bund-leben": {
+   "quote": 513.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quote_ohne_va": 508.0,
+   "quelle": {
+    "titel": "VOLKSWOHL BUND Lebensversicherung a.G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://druckstuecke.volkswohl-bund.de/api/products/2927/documents/SFCR_VBL_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "lpv-lebensversicherung": {
+   "quote": 214.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "LPV Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.talanx.com/media/files/investor-relations/pdf/geschaeftsberichte/risikoberichte/2025/2025-sfcr-lpv-lebensversicherung-de.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "garanta-versicherung": {
+   "quote": 159.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 59.7,
+   "scr": 37.6,
+   "quelle": {
+    "titel": "GARANTA Versicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.nuernberger.com/medien/pdf/investor-relations/sfcr-gav-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "nurnberger-leben": {
+   "quote": 513.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 2298.4,
+   "scr": 448.2,
+   "quelle": {
+    "titel": "NÜRNBERGER Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.nuernberger.com/medien/pdf/investor-relations/sfcr-nlv-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "nurnberger-kranken": {
+   "quote": 263.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 100.0,
+   "scr": 38.0,
+   "quelle": {
+    "titel": "NÜRNBERGER Krankenversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.nuernberger.com/medien/pdf/investor-relations/sfcr-nkv-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "nurnberger-beamten-allgemeine-versicherung": {
+   "quote": 187.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 23.7,
+   "scr": 12.7,
+   "quelle": {
+    "titel": "NÜRNBERGER Beamten Allgemeine Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.nuernberger.com/medien/pdf/investor-relations/sfcr-nba-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "hannoversche-lv-ag": {
+   "quote": 589.3,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "Hannoversche Lebensversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.hannoversche.de/dam/unternehmen/geschaeftsberichte/hl-solvabilitaet-2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "interlloyd-versicherung-ag": {
+   "quote": 205.1,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 34.8,
+   "scr": 17.0,
+   "quelle": {
+    "titel": "Interlloyd Versicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.interlloyd.de/medien/pdf/unternehmen/sfcr_interlloyd_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "concordia-oeco-leben": {
+   "quote": 237.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 84.9,
+   "scr": 35.9,
+   "quelle": {
+    "titel": "Concordia oeco Lebensversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.concordia.de/fileadmin/user_upload/Website/Unternehmen/Dateien/SFCR-Berichte/2025_SFCR_1177_COL.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "concordia-kranken": {
+   "quote": 474.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 37.8,
+   "scr": 8.0,
+   "quelle": {
+    "titel": "Concordia Krankenversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.concordia.de/fileadmin/user_upload/Website/Unternehmen/Dateien/SFCR-Berichte/2025_SFCR_4118_2025_CK_2.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "offentliche-lebensversicherung-braunschweig": {
+   "quote": 443.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 280.6,
+   "scr": 63.4,
+   "quote_ohne_massnahmen": 263.0,
+   "quelle": {
+    "titel": "Öffentliche Lebensversicherung Braunschweig: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.oeffentliche.de/dam/jcr:bbce433f-d95a-4bdd-b8d2-ab8d9f2d56d1/0100_SFCR_Leben_2025_final.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "offentliche-sachversicherung-braunschweig": {
+   "quote": 165.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 670.2,
+   "scr": 407.3,
+   "quelle": {
+    "titel": "Öffentliche Sachversicherung Braunschweig: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.oeffentliche.de/dam/jcr:9f9d8ab2-ef6d-4bd0-8a48-c2d299f27cfb/0501_SFCR_Sach_2025_final.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "vereinigte-hagel": {
+   "quote": 351.9,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 241.8,
+   "scr": 68.7,
+   "quelle": {
+    "titel": "Vereinigte Hagelversicherung VVaG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://vereinigte-hagel.net/wp-content/uploads/SFCR_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "orag-rechtsschutz": {
+   "quote": 178.4,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "ÖRAG Rechtsschutzversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.oerag.de/dam/jcr:7d640eeb-6d89-4543-bfda-9c6d3e409ce0/SFCR_5813_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "volkswagen-auto-ag": {
+   "quote": 182.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 274.6,
+   "scr": 150.8,
+   "quelle": {
+    "titel": "Volkswagen Autoversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.volkswagen-autoversicherung.de/content/dam/bluelabel/valid/www-volkswagen-autoversicherung-de/documents/VWAV_SFCR_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "gvo-gegenseitigkeit": {
+   "quote": 153.2,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "GVO Gegenseitigkeit Versicherung Oldenburg VVaG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.g-v-o.de/media/sfcr/SFCR_5365_2025_Homepage.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "kravag-allgemeine": {
+   "quote": 230.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 380.9,
+   "scr": 165.3,
+   "quelle": {
+    "titel": "KRAVAG-ALLGEMEINE Versicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.kravag.de/dam/jcr:0553137d-719e-4983-bc22-44cf802ca092/2025_SFCR_KA.2026-04-07-16-38-20.pdf",
+    "datum": "2026-04-07"
+   }
+  },
+  "kravag-logistic": {
+   "quote": 246.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 939.5,
+   "scr": 382.5,
+   "quelle": {
+    "titel": "KRAVAG-LOGISTIC Versicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.kravag.de/dam/jcr:76811fce-e9cd-474c-b709-56a1ba552c8d/2025_SFCR_KL.2026-04-07-16-38-20.pdf",
+    "datum": "2026-04-07"
+   }
+  },
+  "kravag-sach": {
+   "quote": 479.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 690.4,
+   "scr": 144.3,
+   "quelle": {
+    "titel": "KRAVAG-SACH Versicherung des Deutschen Kraftverkehrs VaG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.kravag.de/dam/jcr:faebf61a-1c02-49a5-9ae4-3043b879b346/2025_SFCR_KS.2026-04-07-16-38-20.pdf",
+    "datum": "2026-04-07"
+   }
+  },
+  "alte-oldenburger-krankenversicherung-ag": {
+   "quote": 567.8,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 156.7,
+   "scr": 27.6,
+   "quelle": {
+    "titel": "ALTE OLDENBURGER Krankenversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://alte-oldenburger.de/files/medien/Ueber_Uns/SFCR/SFCR-Bericht2025ALTE.OLDENBURGER.Krankenversicherung.AG.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "isselhorster-versicherung": {
+   "quote": 369.5,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "quelle": {
+    "titel": "ISSELHORSTER Versicherung VVaG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://isselhorster-versicherung.de/images/pdf/IV_SFCR-Bericht_2025.pdf",
+    "datum": "2026-04-01"
+   }
+  },
+  "oldenburgische-landesbrandkasse": {
+   "quote": 376.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 320.5,
+   "scr": 85.2,
+   "quelle": {
+    "titel": "Oldenburgische Landesbrandkasse: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.oeffentlicheoldenburg.de/oevo/export/sites/oevo/_resources/downloads/pdf/privat_unternehmen/unternehmen/sfcr/SFCR_2025_Oldenburgische_Landesbrandkasse.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "interrisk-versicherung": {
+   "quote": 299.7,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 191.7,
+   "scr": 64.0,
+   "quelle": {
+    "titel": "InterRisk Versicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.interrisk.de/wMedia/docs/sfcr-berichte/SFCR_5780_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "interrisk-lebensversicherung": {
+   "quote": 342.1,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 67.7,
+   "scr": 19.8,
+   "quelle": {
+    "titel": "InterRisk Lebensversicherungs-AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.interrisk.de/wMedia/docs/sfcr-berichte/SFCR_1119_2025.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "offentliche-leben-oldenburg": {
+   "quote": 288.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 169.4,
+   "scr": 58.8,
+   "quote_ohne_va": 219.0,
+   "quelle": {
+    "titel": "Öffentliche Lebensversicherungsanstalt Oldenburg: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.oeffentlicheoldenburg.de/oevo/export/sites/oevo/_resources/downloads/pdf/privat_unternehmen/unternehmen/sfcr/SFCR_2025_Oeffentliche_Lebensversicherungsanstalt_Oldenburg.pdf",
+    "datum": "2026-04"
+   }
+  },
+  "haftpflichtkasse": {
+   "quote": 268.7,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 223.7,
+   "scr": 83.3,
+   "quelle": {
+    "titel": "Die Haftpflichtkasse VVaG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.haftpflichtkasse.de/export/sites/default/.downloads/Downloadcenter/Bericht-ueber-die-Solvabilitaet-und-Finanzlage-SFCR/SFCR_2025.pdf",
+    "datum": "2026-04"
+   }
   }
  }
 }
