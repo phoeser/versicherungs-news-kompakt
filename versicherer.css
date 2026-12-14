@@ -104,3 +104,20 @@
 .vvt td.vgut{font-weight:700}
 .vvt td.vgut::after{content:" ✓";color:var(--a1,#8f6bff)}
 .vvt tr.vmarkt th{padding-top:18px;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+/* Zeitreihe 2021–2025 */
+.zr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:6px 0 14px}
+.zr-fig{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px 6px}
+.zr-fig figcaption{font-size:14px;font-weight:600;margin-bottom:4px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
+.zr-fig svg{display:block;width:100%;height:auto;overflow:visible}
+.zr-bar{fill:var(--lime)}.zr-hit:hover .zr-bar{fill:var(--teal)}
+.zr-l{fill:none;stroke:var(--lime);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.zr-lm{fill:none;stroke:var(--mute);stroke-width:2;stroke-dasharray:4 3;opacity:.8}
+.zr-p{fill:var(--lime);stroke:var(--card);stroke-width:2}.zr-pm{fill:var(--mute);stroke:var(--card);stroke-width:2}
+.zr-hit:hover .zr-p,.zr-hit:hover .zr-pm{r:6}
+.zr-base{stroke:var(--line);stroke-width:1}
+.zr-ax{fill:var(--mute);font-size:11px}
+.zr-val{fill:var(--ink);font-size:12px;font-weight:600}.zr-valm{fill:var(--mute);font-size:12px}
+.zr-leg{font-weight:400;font-size:12px;color:var(--mute);display:inline-flex;align-items:center;gap:5px}
+.zr-li,.zr-lim{display:inline-block;width:14px;height:0;border-top:2px solid var(--lime)}.zr-lim{border-top:2px dashed var(--mute);margin-left:6px}
+.zr-tab th,.zr-tab td{padding:9px 8px;font-size:14px;white-space:nowrap}
+.zr-tab tbody th{white-space:normal;min-width:120px}

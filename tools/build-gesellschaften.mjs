@@ -39,6 +39,78 @@ const tsd = v => v == null ? null : v >= 1000 ? `${de(v / 1000, 2)} Mio.` : `${d
 const eur = v => v == null ? null : `${de(v, 0)} €`;
 const pp = v => v == null ? null : `${de(v, 2)}`;
 
+// ---------- Zeitreihe 2021–2025 ----------
+const ZR_J = ['2021', '2022', '2023', '2024', '2025'];
+const ZR_ZEILEN = {
+  alle: [['verd_bbe', 'Verdiente Brutto-Beiträge', mio], ['kapitalanlagen', 'Kapitalanlagen', mio], ['nettoverzinsung', 'Nettoverzinsung', proz]],
+  schaden_unfall: [['combined_ratio_brutto', 'Combined Ratio brutto', proz], ['schadenquote_brutto', 'Schadenquote brutto', proz], ['kostenquote_brutto', 'Kostenquote brutto', proz]],
+  leben: [['stornoquote', 'Stornoquote', proz], ['abschlusskostenquote', 'Abschlusskostenquote', proz], ['verwaltungskostenquote', 'Verwaltungskostenquote', proz], ['neugeschaeft_vs', 'Neugeschäft (Versicherungssumme)', mio], ['bestand_vs', 'Bestand (Versicherungssumme)', mio]],
+  kranken: [['versicherte_personen', 'Versicherte Personen', stk], ['leistungsquote', 'Leistungsquote', proz], ['abschlusskostenquote', 'Abschlusskostenquote', proz], ['verwaltungskostenquote', 'Verwaltungskostenquote', proz]],
+  pensionskasse: [['bilanzsumme', 'Bilanzsumme', mio], ['anwaerter', 'Anwärter', stk], ['rentner', 'Rentner', stk]],
+};
+ZR_ZEILEN.pensionsfonds = ZR_ZEILEN.pensionskasse;
+// Zweite Grafik je Art: [Schlüssel, Bezeichnung, besser]
+const ZR_LINIE = { schaden_unfall: ['combined_ratio_brutto', 'Combined Ratio brutto', 'tief'], leben: ['stornoquote', 'Stornoquote', 'tief'], kranken: ['versicherte_personen', 'Versicherte Personen'], pensionskasse: ['bilanzsumme', 'Bilanzsumme'], pensionsfonds: ['bilanzsumme', 'Bilanzsumme'] };
+const kurzZahl = v => v >= 1e6 ? `${de(v / 1e6, 1)} Mio.` : v >= 1000 ? de(v / 1000, 1) + ' Mrd.' : de(v, v >= 100 ? 0 : 1);
+
+// Säulen: eine Reihe, keine Legende, Werte am ersten und letzten Balken, Tooltip über <title>
+function saeulen(werte, titel, fmt) {
+  const W = 320, H = 150, L = 8, R = 8, T = 22, B = 24, n = ZR_J.length, bw = 30, gap = (W - L - R - n * bw) / (n - 1);
+  const max = Math.max(...werte.filter(v => v != null)) || 1;
+  const y = v => T + (H - T - B) * (1 - v / max);
+  const idx = werte.map((v, i) => v != null ? i : -1).filter(i => i >= 0), erst = idx[0], letzt = idx[idx.length - 1];
+  const bars = werte.map((v, i) => {
+    const x = L + i * (bw + gap), lbl = `<text class="zr-ax" x="${x + bw / 2}" y="${H - 6}" text-anchor="middle">${ZR_J[i]}</text>`;
+    if (v == null) return lbl + `<text class="zr-ax" x="${x + bw / 2}" y="${H - B - 4}" text-anchor="middle">–</text>`;
+    const top = y(v), h = Math.max(H - B - top, 1), r = Math.min(4, h);
+    return `<g class="zr-hit"><title>${ZR_J[i]}: ${esc(fmt(v))}</title><rect x="${x - gap / 2}" y="${T - 4}" width="${bw + gap}" height="${H - B - T + 4}" fill="transparent"/>`
+      + `<path class="zr-bar" d="M${x},${H - B}V${top + r}Q${x},${top} ${x + r},${top}H${x + bw - r}Q${x + bw},${top} ${x + bw},${top + r}V${H - B}Z"/></g>`
+      + ((i === erst || i === letzt) ? `<text class="zr-val" x="${x + bw / 2}" y="${top - 6}" text-anchor="middle">${esc(kurzZahl(v))}</text>` : '') + lbl;
+  }).join('');
+  return `<figure class="zr-fig"><figcaption>${esc(titel)}</figcaption><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(titel)}: ${werte.map((v, i) => `${ZR_J[i]} ${v == null ? 'keine Angabe' : fmt(v)}`).join(', ')}"><line class="zr-base" x1="${L}" x2="${W - R}" y1="${H - B}" y2="${H - B}"/>${bars}</svg></figure>`;
+}
+
+// Linie Gesellschaft (Akzent) und optional Markt (grau), Endbeschriftung + kleine Legende
+function linien(eig, markt, titel, fmt, name) {
+  const W = 320, H = 150, L = 8, R = 62, T = 14, B = 24, n = ZR_J.length;
+  const alle = [...eig, ...(markt || [])].filter(v => v != null);
+  if (alle.length < 2) return '';
+  let lo = Math.min(...alle), hi = Math.max(...alle); const pad = (hi - lo) * 0.12 || Math.abs(hi) * 0.05 || 1; lo -= pad; hi += pad;
+  const x = i => L + i * (W - L - R) / (n - 1), y = v => T + (H - T - B) * (1 - (v - lo) / (hi - lo));
+  const pfad = w => { let d = '', auf = false; w.forEach((v, i) => { if (v == null) { auf = false; return; } d += `${auf ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`; auf = true; }); return d; };
+  const punkte = (w, k) => w.map((v, i) => v == null ? '' : `<g class="zr-hit"><title>${ZR_J[i]}, ${k}: ${esc(fmt(v))}</title><circle cx="${x(i)}" cy="${y(v)}" r="12" fill="transparent"/><circle class="${k === 'Markt' ? 'zr-pm' : 'zr-p'}" cx="${x(i)}" cy="${y(v)}" r="4"/></g>`).join('');
+  const ende = (w, k, cls) => { const i = w.map((v, j) => v != null ? j : -1).filter(j => j >= 0).pop(); return i == null ? null : { y: y(w[i]), t: `<text class="${cls}" x="${x(i) + 8}" y="__Y__">${esc(kurzZahl(w[i]))}</text>`, k }; };
+  const e1 = ende(eig, name, 'zr-val'), e2 = markt ? ende(markt, 'Markt', 'zr-valm') : null;
+  if (e1 && e2 && Math.abs(e1.y - e2.y) < 14) { const m = (e1.y + e2.y) / 2, o = e1.y <= e2.y ? -1 : 1; e1.y = m + o * 7; e2.y = m - o * 7; }
+  const lab = [e1, e2].filter(Boolean).map(e => e.t.replace('__Y__', (e.y + 4).toFixed(1))).join('');
+  const achse = ZR_J.map((j, i) => `<text class="zr-ax" x="${x(i)}" y="${H - 6}" text-anchor="middle">${j}</text>`).join('');
+  const leg = markt ? `<span class="zr-leg"><i class="zr-li"></i>${esc(name)} <i class="zr-lim"></i>Markt</span>` : '';
+  return `<figure class="zr-fig"><figcaption>${esc(titel)}${leg}</figcaption><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(titel)}: ${eig.map((v, i) => `${ZR_J[i]} ${v == null ? 'keine Angabe' : fmt(v)}`).join(', ')}"><line class="zr-base" x1="${L}" x2="${W - R}" y1="${H - B}" y2="${H - B}"/>${achse}`
+    + (markt ? `<path class="zr-lm" d="${pfad(markt)}"/>${punkte(markt, 'Markt')}` : '') + `<path class="zr-l" d="${pfad(eig)}"/>${punkte(eig, name)}${lab}</svg></figure>`;
+}
+
+function zeitreihe(g) {
+  const zr = g.zeitreihe; if (!zr) return '';
+  const mz = M.zeitreihe?.[g.typ] || {};
+  const reihe = k => ZR_J.map(j => zr[j]?.[k] ?? null);
+  const zeilen = [...ZR_ZEILEN.alle, ...(ZR_ZEILEN[g.typ] || [])].filter(([k]) => ZR_J.some(j => zr[j]?.[k] != null));
+  const kurzname = g.name.length > 18 ? g.name.split(/\s+/)[0] : g.name;
+  const li = ZR_LINIE[g.typ];
+  const quote = li && /quote|ratio/.test(li[0]);
+  const grafik = saeulen(reihe('verd_bbe'), 'Verdiente Brutto-Beiträge', mio)
+    + (li ? linien(reihe(li[0]), quote ? ZR_J.map(j => mz[j]?.[li[0]] ?? null) : null, li[1], quote ? proz : (li[0] === 'bilanzsumme' ? mio : stk), kurzname) : '');
+  const kopfz = ZR_J.map(j => `<th scope="col" class="num">${j}</th>`).join('');
+  const rows = zeilen.map(([k, l, f]) => `<tr><th scope="row"${defn(k)}>${esc(l)}</th>${ZR_J.map(j => `<td class="num" data-l="${j}">${zr[j]?.[k] != null ? esc(f(zr[j][k])) : '–'}</td>`).join('')}</tr>`).join('');
+  const zz = g.zeitreihe_zweige || {};
+  const zwz = ZWEIG_REIHE.filter(z => zz[z]).map(z => `<tr><th scope="row"><a href="../../sparten/${SEITE_ZWEIG[z]}/">${esc(Z[z])}</a></th>${ZR_J.map(j => `<td class="num" data-l="${j}">${zz[z][j]?.cr != null ? esc(proz(zz[z][j].cr)) : '–'}</td>`).join('')}</tr>`).join('');
+  const luecke = ZR_J.filter(j => !zr[j]);
+  return `<h2 id="entwicklung">Entwicklung ${ZR_J[0]} bis ${ZR_J[4]}</h2>
+<div class="zr-grid">${grafik}</div>
+<div class="vtab-wrap"><table class="vtab gtab zr-tab"><thead><tr><th scope="col">Kennzahl</th>${kopfz}</tr></thead><tbody>${rows}</tbody></table></div>
+${zwz ? `<h3>Combined Ratio je Sparte ${ZR_J[0]} bis ${ZR_J[4]}</h3><div class="vtab-wrap"><table class="vtab gtab zr-tab"><thead><tr><th scope="col">Sparte</th>${kopfz}</tr></thead><tbody>${zwz}</tbody></table></div>` : ''}
+<p class="meta vnote">Quelle: BaFin-Erstversicherungsstatistik der Jahre ${ZR_J[0]} bis ${ZR_J[4]} (Tabellen 010 und Ausgewählte Kennzahlen), Werte ${ZR_J[4]} vorläufig.${luecke.length ? ` Für ${luecke.join(', ')} führt die BaFin-Statistik die Gesellschaft nicht unter diesem Namen (Gründung, Umbenennung oder Fusion).` : ''}${quote ? ' Grau: Durchschnitt aller Gesellschaften dieser Art laut BaFin.' : ''}</p>`;
+}
+
 // Kennzahlen je Typ: [Schlüssel, Bezeichnung, Formatierer, besser = 'hoch'|'tief'|null]
 const KZ = {
   schaden_unfall: [
@@ -186,6 +258,7 @@ ${['leben', 'kranken', 'schaden_unfall'].includes(g.typ) ? `<p class="meta"><a h
 ${kzRows ? `<h2>Kennzahlen ${J} im Vergleich</h2>
 <div class="vtab-wrap"><table class="vtab gtab gk"><thead><tr><th scope="col">Kennzahl</th><th scope="col" class="num">${J}</th><th scope="col" class="num">${VJ}</th><th scope="col" class="num">Markt ${J}</th></tr></thead><tbody>${kzRows}</tbody></table></div>
 <p class="meta vnote">Markt = alle ${esc(T[g.typ])} laut BaFin. <span class="vgut">Grün</span> = günstiger als der Markt, <span class="vschlecht">Rot</span> = ungünstiger (nur bei Kennzahlen mit klarer Richtung). Fahren Sie über eine Kennzahl für die Definition. ${SEITE_TYP[g.typ] ? `<a href="../../sparten/${SEITE_TYP[g.typ]}/">Alle ${esc(T[g.typ])} vergleichen</a>` : ''}</p>` : ''}
+${zeitreihe(g)}
 ${zwRows ? `<h2>Sparten ${J}: Beiträge, Verträge und Combined Ratio</h2>
 <div class="vtab-wrap"><table class="vtab gtab"><thead><tr><th scope="col">Sparte</th><th scope="col" class="num">Beiträge</th><th scope="col" class="num">Verträge</th><th scope="col" class="num">Ø-Beitrag</th><th scope="col" class="num">Combined Ratio</th><th scope="col" class="num">Schadenquote</th><th scope="col" class="num">Kostenquote</th><th scope="col" class="num">Markt CR</th></tr></thead><tbody>${zwRows}</tbody></table></div>
 <p class="meta vnote">Selbst abgeschlossenes Geschäft, Quoten in Prozent der verdienten Brutto-Beiträge. Die BaFin weist Sparten erst ab einer Mindestgröße aus.</p>` : ''}
