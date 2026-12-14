@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "de.versicherungs-news-kompakt/versicherer-datenbank",
+  "title": "Versicherungs News Kompakt – Versicherer-Datenbank",
+  "description": "German insurers database: BaFin figures, combined ratios, solvency, rankings, trends.",
+  "websiteUrl": "https://versicherungs-news-kompakt.de/versicherer/daten/",
+  "repository": { "url": "https://github.com/phoeser/versicherungs-news-kompakt", "source": "github", "subfolder": "mcp" },
+  "version": "2.3.0",
+  "remotes": [ { "type": "streamable-http", "url": "https://mcp.versicherungs-news-kompakt.de/mcp" } ]
+}
