@@ -1133,7 +1133,7 @@ rows.sort((x,y)=>{const u=x.dataset[key],v=y.dataset[key];if(u===''&&v==='')retu
 tab.dataset.art=t;$('anz').textContent=n+' von '+rows.length+' Gesellschaften';$('leer').hidden=n>0;
 tab.querySelectorAll('thead button').forEach(b=>b.closest('th').setAttribute('aria-sort',b.dataset.s===key?(dir<0?'descending':'ascending'):'none'));}
 ['q','t','g','a'].forEach(id=>$(id).addEventListener('input',run));
-tab.querySelectorAll('thead button').forEach(b=>b.addEventListener('click',()=>{if(key===b.dataset.s)dir=-dir;else{key=b.dataset.s;dir=-1;}run();}));
+tab.querySelectorAll('thead button').forEach(b=>b.addEventListener('click',()=>{if(key===b.dataset.s)dir=-dir;else{key=b.dataset.s;dir=['cr','ak','vk'].includes(key)?1:-1;}run();}));
 const p=new URLSearchParams(location.search);if(p.get('art'))$('t').value=p.get('art');if(p.get('gruppe'))$('g').value=p.get('gruppe');if(p.get('aktiv'))$('a').checked=true;run();})();
 </script>
 <script>
