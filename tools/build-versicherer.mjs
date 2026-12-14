@@ -11,6 +11,7 @@ const db = JSON.parse(readFileSync(join(root, 'daten/versicherer.json'), 'utf8')
 const SP = db.sparten, RF = db.rechtsformen;
 
 import { esc, de, geld, anzahl, pct, datum, SITE, ICON, kopf, fuss, SORT_JS } from './seite.mjs';
+import { schreiben as ranglistenSchreiben } from './build-ranglisten.mjs';
 import { schreiben as gesellschaftenSchreiben, gruppenTabelle, marktZahlen, gruppenSumme, gesellschaftenListe, gesellschaftenStatistik } from './build-gesellschaften.mjs';
 const stand = datum(db.stand);
 
@@ -63,6 +64,7 @@ const uebersicht = kopf('Versicherer-Datenbank: Steckbriefe der Versicherer in D
 
 <div class="vsp-grid vstart">
 <a class="card vsp" href="gesellschaften/"><p class="kicker">Neu</p><h3>Alle ${marktZahlen().gesamt} Gesellschaften</h3><p class="meta">Jede Versicherungsgesellschaft mit eigener Seite: Beiträge, Kosten- und Schadenquoten, Sparten, Beschwerden.</p></a>
+<a class="card vsp" href="ranglisten/"><p class="kicker">Neu</p><h3>Ranglisten</h3><p class="meta">Combined Ratio je Sparte, Solvenzquoten, Kosten, Wachstum und Beschwerden: wer vorne liegt und wer hinten.</p></a>
 <a class="card vsp" href="sparten/"><p class="kicker">Neu</p><h3>Spartenvergleiche</h3><p class="meta">Kfz, Haftpflicht, Wohngebäude, Hausrat, Rechtsschutz, Leben, Kranken: alle Anbieter mit denselben Kennzahlen.</p></a>
 <a class="card vsp" href="../daten/gesellschaften.json"><p class="kicker">Daten</p><h3>Rohdaten und MCP-Server</h3><p class="meta">Alle Werte als JSON und für KI-Assistenten unter mcp.versicherungs-news-kompakt.de/mcp.</p></a>
 </div>
@@ -189,4 +191,5 @@ for (const v of db.versicherer) {
   writeFileSync(join(out, v.id, 'index.html'), steckbrief(v));
 }
 const gs = gesellschaftenSchreiben(out);
-console.log(`${db.versicherer.length} Steckbriefe, ${gs.gesellschaften} Gesellschaften, ${gs.sparten} Spartenvergleiche und Übersicht geschrieben.`);
+const rl = ranglistenSchreiben(out);
+console.log(`${db.versicherer.length} Steckbriefe, ${gs.gesellschaften} Gesellschaften, ${gs.sparten} Spartenvergleiche, ${rl.length} Ranglisten und Übersicht geschrieben.`);
