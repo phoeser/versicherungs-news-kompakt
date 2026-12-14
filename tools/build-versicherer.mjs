@@ -12,6 +12,7 @@ const SP = db.sparten, RF = db.rechtsformen;
 
 import { esc, de, geld, anzahl, pct, datum, SITE, ICON, kopf, fuss, SORT_JS } from './seite.mjs';
 import { schreiben as ranglistenSchreiben } from './build-ranglisten.mjs';
+import { schreiben as vergleichSchreiben, SUCHFELD } from './build-vergleich.mjs';
 import { schreiben as gesellschaftenSchreiben, gruppenTabelle, marktZahlen, gruppenSumme, gesellschaftenListe, gesellschaftenStatistik } from './build-gesellschaften.mjs';
 const stand = datum(db.stand);
 
@@ -45,12 +46,13 @@ const m = db.markt.aufsicht_bafin;
 const ST = gesellschaftenStatistik();
 const GL = gesellschaftenListe('', 'x');
 const uebersicht = kopf('Versicherer-Datenbank: Steckbriefe der Versicherer in Deutschland – Versicherungs News Kompakt',
-  'Steckbriefe der großen Versicherungsgruppen in Deutschland: Sparten, Beitragseinnahmen, Wachstum, Kunden und Mitarbeitende, jede Zahl mit Quelle.', 1, `<link rel="canonical" href="${SITE}/versicherer/">\n<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Dataset', name: 'Versicherer-Datenbank Deutschland', description: 'Kennzahlen aller Versicherungsunternehmen unter Aufsicht in Deutschland (BaFin-Erstversicherungsstatistik, BaFin-Beschwerdestatistik, Solvenzquoten aus den SFCR-Berichten) und Steckbriefe der Versicherungsgruppen, jede Zahl mit Quelle und Jahr.', url: `${SITE}/versicherer/`, inLanguage: 'de', isAccessibleForFree: true, creator: { '@type': 'Organization', name: 'Versicherungs News Kompakt', url: SITE }, temporalCoverage: '2024/2025', spatialCoverage: 'Deutschland', distribution: ['versicherer', 'gesellschaften', 'ranglisten'].map(n => ({ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITE}/daten/${n}.json` })) })}</script>\n`) + `
+  'Steckbriefe der großen Versicherungsgruppen in Deutschland: Sparten, Beitragseinnahmen, Wachstum, Kunden und Mitarbeitende, jede Zahl mit Quelle.', 1, `<link rel="canonical" href="${SITE}/versicherer/">\n<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Dataset', name: 'Versicherer-Datenbank Deutschland', description: 'Kennzahlen aller Versicherungsunternehmen unter Aufsicht in Deutschland (BaFin-Erstversicherungsstatistik, BaFin-Beschwerdestatistik, Solvenzquoten aus den SFCR-Berichten) und Steckbriefe der Versicherungsgruppen, jede Zahl mit Quelle und Jahr.', url: `${SITE}/versicherer/`, inLanguage: 'de', isAccessibleForFree: true, creator: { '@type': 'Organization', name: 'Versicherungs News Kompakt', url: SITE }, temporalCoverage: '2024/2025', spatialCoverage: 'Deutschland', distribution: ['versicherer', 'gesellschaften', 'ranglisten', 'vergleich'].map(n => ({ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITE}/daten/${n}.json` })) })}</script>\n`) + `
 <main class="wrap">
 <section class="vhero">
 <p class="kicker">Versicherer-Datenbank · Stand ${stand}</p>
 <h1>Versicherer in Deutschland: <span class="g">wer wie groß ist</span> und womit er wächst</h1>
 <p class="lead">Für jede Versicherungsgruppe ein Steckbrief mit Sparten, Beitragseinnahmen, Wachstum, Kunden, Mitarbeitenden und Ergebnis. Jede Zahl hat ein Jahr und eine Quelle. Was wir noch nicht belegen konnten, steht als „offen“ da und wird nachgetragen.</p>
+${SUCHFELD('../')}
 <ul class="stats">
 <li><a class="vkachel" href="gesellschaften/?aktiv=1"><b>${m.gesamt}</b><span>Unternehmen unter BaFin-Aufsicht</span><small>Liste: ${ST.aktivBund} geschäftstätig ›</small></a></li>
 <li><a class="vkachel" href="gesellschaften/?art=schaden_unfall&amp;aktiv=1"><b>${m.schaden_unfall}</b><span>Schaden- und Unfallversicherer</span><small>Liste: ${ST.z('schaden_unfall')} ›</small></a></li>
@@ -65,6 +67,7 @@ const uebersicht = kopf('Versicherer-Datenbank: Steckbriefe der Versicherer in D
 <div class="vsp-grid vstart">
 <a class="card vsp" href="gesellschaften/"><p class="kicker">Neu</p><h3>Alle ${marktZahlen().gesamt} Gesellschaften</h3><p class="meta">Jede Versicherungsgesellschaft mit eigener Seite: Beiträge, Kosten- und Schadenquoten, Sparten, Beschwerden.</p></a>
 <a class="card vsp" href="ranglisten/"><p class="kicker">Neu</p><h3>Ranglisten</h3><p class="meta">Combined Ratio je Sparte, Solvenzquoten, Kosten, Wachstum und Beschwerden: wer vorne liegt und wer hinten.</p></a>
+<a class="card vsp" href="vergleich/"><p class="kicker">Neu</p><h3>Zwei Versicherer vergleichen</h3><p class="meta">Zwei Gesellschaften nebeneinander: Beiträge, Wachstum, Combined Ratio je Sparte, Kosten, Solvenzquote, Beschwerden.</p></a>
 <a class="card vsp" href="sparten/"><p class="kicker">Neu</p><h3>Spartenvergleiche</h3><p class="meta">Kfz, Haftpflicht, Wohngebäude, Hausrat, Rechtsschutz, Leben, Kranken: alle Anbieter mit denselben Kennzahlen.</p></a>
 <a class="card vsp" href="../daten/gesellschaften.json"><p class="kicker">Daten</p><h3>Rohdaten und MCP-Server</h3><p class="meta">Alle Werte als JSON und für KI-Assistenten unter mcp.versicherungs-news-kompakt.de/mcp.</p></a>
 </div>
@@ -192,6 +195,7 @@ for (const v of db.versicherer) {
 }
 const gs = gesellschaftenSchreiben(out);
 const rl = ranglistenSchreiben(out);
+vergleichSchreiben(out, rl);
 console.log(`${db.versicherer.length} Steckbriefe, ${gs.gesellschaften} Gesellschaften, ${gs.sparten} Spartenvergleiche, ${rl.length} Ranglisten und Übersicht geschrieben.`);
 
 // ---------- Sitemap ----------

@@ -178,6 +178,7 @@ const seite = g => {
 ${tiles.join('\n')}
 </ul>
 ${g.offen.filter(o => !o.startsWith('Solvenzquote')).map(o => `<p class="note">${esc(o)}</p>`).join('')}
+${['leben', 'kranken', 'schaden_unfall'].includes(g.typ) ? `<p class="meta"><a href="../../vergleich/?a=${g.id}">Mit einem anderen Versicherer vergleichen ›</a></p>` : ''}
 </section>
 
 <div class="vsb-grid">
