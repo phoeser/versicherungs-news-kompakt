@@ -10,6 +10,19 @@ import { esc, de, datum, SITE, kopf, fuss, SORT_JS } from './seite.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const db = JSON.parse(readFileSync(join(root, 'daten/gesellschaften.json'), 'utf8'));
+const GDV = JSON.parse(readFileSync(join(root, 'daten/gdv.json'), 'utf8'));
+const GDV_SPARTE = s => s.typ === 'leben' ? 'leben' : s.typ === 'kranken' ? 'kranken' : s.typ === 'schaden_unfall' ? 'sach'
+  : /^kfz/.test(s.zweig || '') ? 'kfz' : s.zweig === 'rechtsschutz' ? 'rechtsschutz'
+  : ['haftpflicht', 'unfall', 'wohngebaeude', 'hausrat', 'feuer', 'sonstige_sach', 'feuer_sach', 'unfall_kranken'].includes(s.zweig) ? 'sach' : null;
+const vertriebswege = s => {
+  const k = GDV_SPARTE(s); if (!k) return '';
+  const V = GDV.vertriebswege, sp = V.sparten[k], a = sp[V.jahr], b = sp[V.vorjahr];
+  const pz = x => `${x.toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`;
+  return `<h2 id="vertrieb">Vertriebswege im Markt</h2>
+<p class="vmute">Anteile am Neugeschäft ${V.jahr} in der Sparte ${esc(sp.name)}, alle Versicherer zusammen. Werte je Gesellschaft veröffentlicht der GDV nicht.</p>
+<div class="scard">${V.wege.map((w, i) => `<div class="bar vbar">${esc(V.wege_text[w])}<i><em style="width:${a[i]}%"></em></i><span class="vw">${pz(a[i])} <small class="vmute">(${V.vorjahr}: ${pz(b[i])})</small></span></div>`).join('\n')}
+<p class="meta vnote">Quelle: <a href="${esc(GDV.quelle.url)}">${esc(GDV.quelle.titel)}</a>.</p></div>`;
+};
 const gruppen = JSON.parse(readFileSync(join(root, 'daten/versicherer.json'), 'utf8')).versicherer;
 const GR = Object.fromEntries(gruppen.map(g => [g.id, g]));
 const T = db.typen, Z = db.zweige, D = db.definitionen, M = db.markt, Q = db.quellen;
@@ -332,6 +345,7 @@ const sparte = s => {
 ${zeilen}
 </tbody></table></div>
 <p class="meta vfoot">${s.zweig ? 'Selbst abgeschlossenes Geschäft der Schaden- und Unfallversicherer. Quoten in Prozent der verdienten Brutto-Beiträge (Nettoergebnis: der Netto-Beiträge). Ø-Beitrag und Combined Ratio sind aus den BaFin-Werten berechnet.' : (s.typ === 'leben' ? 'Neugeschäft und Bestand sind Versicherungssummen, also die versicherten Leistungen der Verträge (bei Renten die zwölffache Jahresrente), keine Beiträge. Deshalb liegen sie weit über den Beiträgen eines Jahres. ' : '') + 'Quoten in Prozent der verdienten Beiträge, Definitionen beim Überfahren der Spaltenköpfe.'} Quelle: <a href="${esc(Q.st2025.url)}">${esc(Q.st2025.titel)}</a>. ${esc(Q.st2025.hinweis || '')}</p>
+${vertriebswege(s)}
 </main>
 ${fuss(3)}<script>
 const rows=[...document.querySelectorAll('#tb tr')];let key='${s.zweig ? 'verd_bbe' : sortKey}',dir=-1;const idx=k=>[...document.querySelectorAll('#vt thead button')].findIndex(b=>b.dataset.s===k);
