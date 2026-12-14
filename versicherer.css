@@ -92,3 +92,41 @@
 .stats a.vkachel small{display:block;color:var(--mute);font-size:12.5px;margin-top:4px}
 @media (max-width:720px){.vsort .meta{display:none}}
 .vcheck input{width:auto;flex:none;margin:0}
+/* Suche und Vergleich */
+.vsuche{position:relative;max-width:620px;margin:14px 0 6px}
+.vsuche input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 14px}
+.vsuche-l{position:absolute;z-index:20;left:0;right:0;top:100%;margin:4px 0 0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.18);max-height:60vh;overflow:auto}
+.vsuche-l li a{display:flex;justify-content:space-between;gap:10px;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+.vsuche-l li a:hover,.vsuche-l li a:focus{background:var(--line)}
+.vsuche-l small{color:var(--mute,#888);white-space:nowrap}
+.vsuche-l .vmute{padding:8px 10px}
+.vvgl input{flex:1 1 300px}
+.vvt td.vgut{font-weight:700}
+.vvt td.vgut::after{content:" ✓";color:var(--a1,#8f6bff)}
+.vvt tr.vmarkt th{padding-top:18px;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+/* Zeitreihe 2021–2025 */
+.zr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:6px 0 14px}
+.zr-fig{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px 6px}
+.zr-fig figcaption{font-size:14px;font-weight:600;margin-bottom:4px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
+.zr-fig svg{display:block;width:100%;height:auto;overflow:visible}
+.zr-bar{fill:var(--lime)}.zr-hit:hover .zr-bar{fill:var(--teal)}
+.zr-l{fill:none;stroke:var(--lime);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.zr-lm{fill:none;stroke:var(--mute);stroke-width:2;stroke-dasharray:4 3;opacity:.8}
+.zr-p{fill:var(--lime);stroke:var(--card);stroke-width:2}.zr-pm{fill:var(--mute);stroke:var(--card);stroke-width:2}
+.zr-hit:hover .zr-p,.zr-hit:hover .zr-pm{r:6}
+.zr-base{stroke:var(--line);stroke-width:1}
+.zr-ax{fill:var(--mute);font-size:11px}
+.zr-val{fill:var(--ink);font-size:12px;font-weight:600}.zr-valm{fill:var(--mute);font-size:12px}
+.zr-leg{font-weight:400;font-size:12px;color:var(--mute);display:inline-flex;align-items:center;gap:5px}
+.zr-li,.zr-lim{display:inline-block;width:14px;height:0;border-top:2px solid var(--lime)}.zr-lim{border-top:2px dashed var(--mute);margin-left:6px}
+.zr-tab th,.zr-tab td{padding:9px 8px;font-size:14px;white-space:nowrap}
+.zr-tab tbody th{white-space:normal;min-width:120px}
+/* Downloads */
+.vdl{list-style:none;padding:0;margin:8px 0 22px;display:grid;gap:12px}
+.vdl li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.vmcp code{font-size:15px;word-break:break-all;background:var(--card2);padding:4px 8px;border-radius:6px}
+/* Kennzahl-Spalten der Gesellschaftsliste je nach gewählter Art */
+.gl[data-art=leben] .c-cr,.gl[data-art=kranken] .c-cr,.gl[data-art=pensionskasse] .c-cr,.gl[data-art=pensionsfonds] .c-cr,.gl[data-art=sterbekasse] .c-cr,
+.gl[data-art=schaden_unfall] .c-ak,.gl[data-art=schaden_unfall] .c-vk,.gl[data-art=rueck] .c-ak,.gl[data-art=rueck] .c-vk,.gl[data-art=rueck] .c-cr,
+.gl[data-art=pensionskasse] .c-sq,.gl[data-art=pensionsfonds] .c-sq,.gl[data-art=sterbekasse] .c-sq{display:none}
+.gl th button{white-space:normal}

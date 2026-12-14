@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rohdaten und MCP-Server zum Herunterladen – Versicherer-Datenbank – Versicherungs News Kompakt</title><meta name="description" content="Alle Daten der Versicherer-Datenbank als JSON und als CSV für Excel, dazu der MCP-Server für KI-Assistenten: Konfiguration und Plugin zum Herunterladen."><meta name="theme-color" content="#0c0a16">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Versicherungs News Kompakt"><meta property="og:title" content="Rohdaten und MCP-Server zum Herunterladen – Versicherer-Datenbank – Versicherungs News Kompakt"><meta property="og:description" content="Alle Daten der Versicherer-Datenbank als JSON und als CSV für Excel, dazu der MCP-Server für KI-Assistenten: Konfiguration und Plugin zum Herunterladen."><meta property="og:image" content="https://versicherungs-news-kompakt.de/img/cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%230c0a16%22/%3E%3Cpath d=%22M8 9.5a2.5 2.5 0 0 1 2.5-2.5h11a2.5 2.5 0 0 1 2.5 2.5v9a2.5 2.5 0 0 1-2.5 2.5H15l-4.6 3.8V21a2.4 2.4 0 0 1-2.4-2.5z%22 fill=%22none%22 stroke=%22%238f6bff%22 stroke-width=%222.3%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M12 12.4h8M12 16.2h5%22 stroke=%22%23c38bff%22 stroke-width=%222.1%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2224.4%22 cy=%2224.2%22 r=%222.7%22 fill=%22%238f6bff%22 stroke=%22%230c0a16%22 stroke-width=%221.4%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../versicherer.css"><script>try{var t=localStorage.getItem('vnk-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="canonical" href="https://versicherungs-news-kompakt.de/versicherer/daten/">
+</head><body>
+<header class="top"><div class="wrap"><a class="brand" href="../../"><img src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%230c0a16%22/%3E%3Cpath d=%22M8 9.5a2.5 2.5 0 0 1 2.5-2.5h11a2.5 2.5 0 0 1 2.5 2.5v9a2.5 2.5 0 0 1-2.5 2.5H15l-4.6 3.8V21a2.4 2.4 0 0 1-2.4-2.5z%22 fill=%22none%22 stroke=%22%238f6bff%22 stroke-width=%222.3%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M12 12.4h8M12 16.2h5%22 stroke=%22%23c38bff%22 stroke-width=%222.1%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2224.4%22 cy=%2224.2%22 r=%222.7%22 fill=%22%238f6bff%22 stroke=%22%230c0a16%22 stroke-width=%221.4%22/%3E%3C/svg%3E" alt=""><span>Versicherungs News <b>Kompakt</b></span></a>
+<nav class="links"><a href="../../#meldungen">Nachrichten</a><a href="../../#folgen">Folgen</a><a href="../../versicherer/" aria-current="page">Versicherer</a><a href="../../#weitere-podcasts" class=hide-s>Weitere Podcasts</a></nav>
+<button class="theme" onclick="vnkTheme()" aria-label="Hell/Dunkel umschalten" title="Hell/Dunkel"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button></div></header>
+
+<main class="wrap">
+<section class="vhero">
+<p class="meta crumbs"><a href="../../">Start</a> › <a href="../">Versicherer</a> › Daten und Downloads</p>
+<p class="kicker">Downloads · Stand 13. Dezember 2026</p>
+<h1>Rohdaten und <span class="g">MCP-Server</span> zum Herunterladen</h1>
+<p class="lead">Alle Zahlen der Versicherer-Datenbank zum Weiterarbeiten: als CSV für Excel, als JSON für eigene Auswertungen und als MCP-Server, über den KI-Assistenten wie Claude direkt in der Datenbank nachschlagen.</p>
+</section>
+
+<h2>Tabellen für Excel (CSV)</h2>
+<p class="vmute">Semikolon getrennt, Dezimalkomma, UTF-8. In Excel einfach per Doppelklick öffnen.</p>
+<ul class="vdl">
+<li><a href="../../daten/gesellschaften.csv" download><b>Alle Gesellschaften</b></a> <span class="vmute">gesellschaften.csv · 176 KB</span><br><span class="meta">Eine Zeile je Gesellschaft: Art, Gruppe, Sitz, Beiträge 2021 bis 2025, Combined Ratio, Kosten-, Storno- und Verzinsungswerte 2025, Solvenzquote mit Quelle.</span></li>
+<li><a href="../../daten/sparten.csv" download><b>Sach-Sparten je Gesellschaft</b></a> <span class="vmute">sparten.csv · 181 KB</span><br><span class="meta">Kfz-Haftpflicht, Kasko, Haftpflicht, Unfall, Wohngebäude, Hausrat, Rechtsschutz u. a.: Beiträge, Verträge, Ø-Beitrag, Combined Ratio 2024 und 2025.</span></li>
+<li><a href="../../daten/ranglisten.csv" download><b>Alle Ranglisten</b></a> <span class="vmute">ranglisten.csv · 232 KB</span><br><span class="meta">Jede Rangliste mit Platz, Gesellschaft, Wert, Vorjahr und Marktwert.</span></li>
+<li><a href="../../daten/beschwerden.csv" download><b>Beschwerden bei der BaFin</b></a> <span class="vmute">beschwerden.csv · 64 KB</span><br><span class="meta">Beschwerden, Bestand und Beschwerden je 100.000 Verträge je Gesellschaft und Sparte.</span></li>
+</ul>
+
+<h2>Rohdaten (JSON)</h2>
+<p class="vmute">Vollständige Daten mit Quellenangabe zu jeder Zahl. Beträge in Mio. Euro, Quoten in Prozent.</p>
+<ul class="vdl">
+<li><a href="../../daten/gesellschaften.json" download><b>Einzelgesellschaften</b></a> <span class="vmute">gesellschaften.json · 1,8 MB</span><br><span class="meta">Alle rund 540 Gesellschaften mit Kennzahlen 2024 und 2025, Zeitreihe 2021 bis 2025, Sparten, Beschwerden, Solvenzquote, Quellen und Definitionen.</span></li>
+<li><a href="../../daten/versicherer.json" download><b>Versicherungsgruppen</b></a> <span class="vmute">versicherer.json · 41 KB</span><br><span class="meta">Steckbriefe der Konzerne: Sitz, Leitung, Marken, Beiträge, Kunden, Mitarbeitende, Ergebnis.</span></li>
+<li><a href="../../daten/ranglisten.json" download><b>Ranglisten</b></a> <span class="vmute">ranglisten.json · 323 KB</span><br><span class="meta">Alle Ranglisten mit Auswahlregel, Marktwert und ausgeblendeten Ausreißern.</span></li>
+<li><a href="../../daten/sfcr.json" download><b>Solvenzquoten</b></a> <span class="vmute">sfcr.json · 78 KB</span><br><span class="meta">Solvenzquoten, Eigenmittel und SCR aus den SFCR-Berichten 2025, je Wert mit Link zum Bericht.</span></li>
+<li><a href="../../daten/gdv.json" download><b>GDV-Marktdaten</b></a> <span class="vmute">gdv.json · 2 KB</span><br><span class="meta">Vertriebswege im Neugeschäft je Sparte laut GDV-Statistik.</span></li>
+</ul>
+
+<h2 id="mcp">MCP-Server für KI-Assistenten</h2>
+<p>Über das Model Context Protocol (MCP) fragen Claude und andere KI-Assistenten die Datenbank direkt ab, etwa „Welcher Kfz-Versicherer hatte 2025 die beste Combined Ratio?“ oder „Wie hat sich die Debeka seit 2021 entwickelt?“. Der Server ist kostenlos, braucht keine Anmeldung und liest nur.</p>
+<div class="scard vmcp">
+<p><b>Server-Adresse</b></p>
+<p><code>https://mcp.versicherungs-news-kompakt.de/mcp</code></p>
+<p class="meta">In Claude: Einstellungen › Konnektoren › Eigenen Konnektor hinzufügen, Adresse einfügen. In anderen Programmen als „Streamable HTTP“-Server eintragen.</p>
+</div>
+<ul class="vdl">
+<li><a href="../../daten/mcp-config.json" download><b>Konfigurationsdatei</b></a> <span class="vmute">mcp-config.json · 1 KB</span><br><span class="meta">Für Programme, die MCP-Server aus einer JSON-Datei laden (z. B. Claude Code, Cursor, Gemini CLI): Inhalt in die eigene Konfiguration übernehmen.</span></li>
+<li><a href="https://github.com/phoeser/versicherungs-news-kompakt-plugin/archive/refs/heads/main.zip"><b>Plugin für Claude Code und Gemini CLI</b></a> <span class="vmute">ZIP von GitHub</span><br><span class="meta">Enthält die Anbindung an den Server, eine Anleitung für den Assistenten und fertige Befehle wie /gesellschaft, /sparte, /rangliste und /entwicklung. Quelltext und Installation: <a href="https://github.com/phoeser/versicherungs-news-kompakt-plugin">github.com/phoeser/versicherungs-news-kompakt-plugin</a>.</span></li>
+</ul>
+
+<p class="meta vfoot">Nutzung frei mit Quellenangabe „Versicherungs News Kompakt, versicherungs-news-kompakt.de“ und der jeweils genannten Originalquelle (BaFin, GDV, Geschäfts- und SFCR-Berichte der Unternehmen). Die Daten sind Information, keine Versicherungsberatung.</p>
+</main>
+<footer><div class="wrap"><div class="cols">
+<div><a class="brand" href="../../" style="margin-bottom:10px"><span>Versicherungs News <b>Kompakt</b></span></a><p style="margin:8px 0 0;max-width:38ch">Die Nachrichten der Versicherungswirtschaft, Montag bis Freitag als Podcast und Portal. Jede Meldung mit Quelle.</p></div>
+<div><h4>Entdecken</h4><ul><li><a href="../../#meldungen">Nachrichten</a></li><li><a href="../../#folgen">Folgen</a></li><li><a href="../../versicherer/">Versicherer-Datenbank</a></li><li><a href="../../daten/versicherer.json">Rohdaten als JSON</a></li></ul></div>
+<div><h4>Rechtliches</h4><ul><li><a href="../../impressum/">Impressum</a></li><li><a href="../../datenschutz/">Datenschutz</a></li></ul></div>
+</div><div class="copy">© 2026 Paul Höser · Versicherungs News Kompakt</div></div></footer>
+<script>function vnkTheme(){var r=document.documentElement,n=(r.getAttribute('data-theme')||'dark')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('vnk-theme',n)}catch(e){}}</script>
+</body></html>

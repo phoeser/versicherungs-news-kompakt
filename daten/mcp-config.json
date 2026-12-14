@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "versicherungs-news-kompakt": {
+      "type": "http",
+      "url": "https://mcp.versicherungs-news-kompakt.de/mcp"
+    }
+  }
+}

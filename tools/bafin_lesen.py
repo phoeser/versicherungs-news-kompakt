@@ -27,6 +27,11 @@ DATEIEN = {
     },
 }
 
+for _j, _g in ((2023, 'gesamt'), (2022, 'gesamttabelle'), (2021, 'gesamttabelle')):
+    _y = str(_j)[2:]
+    DATEIEN[_j] = {'allg': f'dl_st_{_y}_erstvu_{_g}_va.xlsx', 'lv': f'dl_st_{_y}_erstvu_lv_va.xlsx', 'kv': f'dl_st_{_y}_erstvu_kv_va.xlsx',
+                   'su': f'dl_st_{_y}_erstvu_suv_va.xlsx', 'pk': f'dl_st_{_y}_erstvu_pk_va.xlsx', 'pf': f'dl_st_{_y}_erstvu_pf_va.xlsx'}
+
 TYPEN = {
     'a': 'leben', 'b': 'pensionskasse', 'c': 'pensionsfonds', 'd': 'sterbekasse',
     'e': 'kranken', 'f': 'schaden_unfall', 'g': 'rueck',

@@ -2,7 +2,7 @@
 //   versicherer/index.html        Übersicht mit Suche, Filtern und Ranking
 //   versicherer/<id>/index.html   ein Steckbrief je Versicherer
 // Aufruf im Repo-Ordner: node tools/build-versicherer.mjs
-import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -11,6 +11,9 @@ const db = JSON.parse(readFileSync(join(root, 'daten/versicherer.json'), 'utf8')
 const SP = db.sparten, RF = db.rechtsformen;
 
 import { esc, de, geld, anzahl, pct, datum, SITE, ICON, kopf, fuss, SORT_JS } from './seite.mjs';
+import { schreiben as ranglistenSchreiben } from './build-ranglisten.mjs';
+import { schreiben as vergleichSchreiben, SUCHFELD } from './build-vergleich.mjs';
+import { schreiben as downloadsSchreiben } from './build-downloads.mjs';
 import { schreiben as gesellschaftenSchreiben, gruppenTabelle, marktZahlen, gruppenSumme, gesellschaftenListe, gesellschaftenStatistik } from './build-gesellschaften.mjs';
 const stand = datum(db.stand);
 
@@ -44,12 +47,13 @@ const m = db.markt.aufsicht_bafin;
 const ST = gesellschaftenStatistik();
 const GL = gesellschaftenListe('', 'x');
 const uebersicht = kopf('Versicherer-Datenbank: Steckbriefe der Versicherer in Deutschland – Versicherungs News Kompakt',
-  'Steckbriefe der großen Versicherungsgruppen in Deutschland: Sparten, Beitragseinnahmen, Wachstum, Kunden und Mitarbeitende, jede Zahl mit Quelle.', 1, `<link rel="canonical" href="${SITE}/versicherer/">\n`) + `
+  'Steckbriefe der großen Versicherungsgruppen in Deutschland: Sparten, Beitragseinnahmen, Wachstum, Kunden und Mitarbeitende, jede Zahl mit Quelle.', 1, `<link rel="canonical" href="${SITE}/versicherer/">\n<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Dataset', name: 'Versicherer-Datenbank Deutschland', description: 'Kennzahlen aller Versicherungsunternehmen unter Aufsicht in Deutschland (BaFin-Erstversicherungsstatistik, BaFin-Beschwerdestatistik, Solvenzquoten aus den SFCR-Berichten) und Steckbriefe der Versicherungsgruppen, jede Zahl mit Quelle und Jahr.', url: `${SITE}/versicherer/`, inLanguage: 'de', isAccessibleForFree: true, creator: { '@type': 'Organization', name: 'Versicherungs News Kompakt', url: SITE }, temporalCoverage: '2021/2025', spatialCoverage: 'Deutschland', distribution: [...['versicherer', 'gesellschaften', 'ranglisten', 'sfcr'].map(n => ({ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITE}/daten/${n}.json` })), ...['gesellschaften', 'sparten', 'ranglisten', 'beschwerden'].map(n => ({ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${SITE}/daten/${n}.csv` }))] })}</script>\n`) + `
 <main class="wrap">
 <section class="vhero">
 <p class="kicker">Versicherer-Datenbank · Stand ${stand}</p>
 <h1>Versicherer in Deutschland: <span class="g">wer wie groß ist</span> und womit er wächst</h1>
 <p class="lead">Für jede Versicherungsgruppe ein Steckbrief mit Sparten, Beitragseinnahmen, Wachstum, Kunden, Mitarbeitenden und Ergebnis. Jede Zahl hat ein Jahr und eine Quelle. Was wir noch nicht belegen konnten, steht als „offen“ da und wird nachgetragen.</p>
+${SUCHFELD('../')}
 <ul class="stats">
 <li><a class="vkachel" href="gesellschaften/?aktiv=1"><b>${m.gesamt}</b><span>Unternehmen unter BaFin-Aufsicht</span><small>Liste: ${ST.aktivBund} geschäftstätig ›</small></a></li>
 <li><a class="vkachel" href="gesellschaften/?art=schaden_unfall&amp;aktiv=1"><b>${m.schaden_unfall}</b><span>Schaden- und Unfallversicherer</span><small>Liste: ${ST.z('schaden_unfall')} ›</small></a></li>
@@ -63,8 +67,10 @@ const uebersicht = kopf('Versicherer-Datenbank: Steckbriefe der Versicherer in D
 
 <div class="vsp-grid vstart">
 <a class="card vsp" href="gesellschaften/"><p class="kicker">Neu</p><h3>Alle ${marktZahlen().gesamt} Gesellschaften</h3><p class="meta">Jede Versicherungsgesellschaft mit eigener Seite: Beiträge, Kosten- und Schadenquoten, Sparten, Beschwerden.</p></a>
+<a class="card vsp" href="ranglisten/"><p class="kicker">Neu</p><h3>Ranglisten</h3><p class="meta">Combined Ratio je Sparte, Solvenzquoten, Kosten, Wachstum und Beschwerden: wer vorne liegt und wer hinten.</p></a>
+<a class="card vsp" href="vergleich/"><p class="kicker">Neu</p><h3>Zwei Versicherer vergleichen</h3><p class="meta">Zwei Gesellschaften nebeneinander: Beiträge, Wachstum, Combined Ratio je Sparte, Kosten, Solvenzquote, Beschwerden.</p></a>
 <a class="card vsp" href="sparten/"><p class="kicker">Neu</p><h3>Spartenvergleiche</h3><p class="meta">Kfz, Haftpflicht, Wohngebäude, Hausrat, Rechtsschutz, Leben, Kranken: alle Anbieter mit denselben Kennzahlen.</p></a>
-<a class="card vsp" href="../daten/gesellschaften.json"><p class="kicker">Daten</p><h3>Rohdaten und MCP-Server</h3><p class="meta">Alle Werte als JSON und für KI-Assistenten unter mcp.versicherungs-news-kompakt.de/mcp.</p></a>
+<a class="card vsp" href="daten/"><p class="kicker">Download</p><h3>Rohdaten und MCP-Server</h3><p class="meta">Alle Werte als CSV für Excel und als JSON, dazu der MCP-Server für KI-Assistenten mit Konfigurationsdatei und Plugin.</p></a>
 </div>
 
 <div class="sec-head"><div><p class="kicker">Ranking</p><h2>Beiträge ${RJ} der deutschen Erstversicherer je Gruppe, in Mrd. Euro</h2></div></div>
@@ -73,7 +79,7 @@ ${rangHtml}
 <p class="meta vnote">Methode: Summe der verdienten Brutto-Beiträge ${RJ} aller deutschen Erstversicherungsgesellschaften der Gruppe laut BaFin-Erstversicherungsstatistik (Leben, Kranken, Schaden/Unfall). So rechnen wir alle Gruppen gleich. Das ist keine Konzernbilanz: Rückversicherer, Pensionskassen, Pensionsfonds, Sterbekassen und Auslandstöchter fehlen. Enthalten ist dagegen das Geschäft der Industrieversicherer über ausländische Niederlassungen (etwa Allianz Global SE, HDI Global, Zurich Insurance Europe). Die Zahl, die der Konzern selbst nennt, steht als „Konzernangabe“ in der Tabelle und im Steckbrief.</p>
 </div>
 
-<div class="sec-head" id="liste"><div><p class="kicker">Alle Steckbriefe</p><h2>Gruppen und Gesellschaften <small class="vanz" id="anz"></small></h2></div><a href="../daten/versicherer.json">Rohdaten (JSON)</a></div>
+<div class="sec-head" id="liste"><div><p class="kicker">Alle Steckbriefe</p><h2>Gruppen und Gesellschaften <small class="vanz" id="anz"></small></h2></div><a href="daten/">Rohdaten und Downloads</a></div>
 <div class="vtabs" role="tablist"><button type="button" role="tab" id="tab-g" aria-controls="pan-g" aria-selected="true">${db.versicherer.length} Gruppen</button><button type="button" role="tab" id="tab-x" aria-controls="pan-x" aria-selected="false">${ST.gesamt} Gesellschaften</button></div>
 <div id="pan-g" role="tabpanel" aria-labelledby="tab-g">
 <div class="sfilter">
@@ -189,4 +195,25 @@ for (const v of db.versicherer) {
   writeFileSync(join(out, v.id, 'index.html'), steckbrief(v));
 }
 const gs = gesellschaftenSchreiben(out);
-console.log(`${db.versicherer.length} Steckbriefe, ${gs.gesellschaften} Gesellschaften, ${gs.sparten} Spartenvergleiche und Übersicht geschrieben.`);
+const rl = ranglistenSchreiben(out);
+vergleichSchreiben(out, rl);
+downloadsSchreiben(out, stand);
+console.log(`${db.versicherer.length} Steckbriefe, ${gs.gesellschaften} Gesellschaften, ${gs.sparten} Spartenvergleiche, ${rl.length} Ranglisten und Übersicht geschrieben.`);
+
+// ---------- Sitemap ----------
+{
+  const urls = [];
+  const lauf = (dir, rel) => {
+    for (const e of readdirSync(dir, { withFileTypes: true })) {
+      if (e.isDirectory()) lauf(join(dir, e.name), `${rel}${e.name}/`);
+      else if (e.name === 'index.html') urls.push(rel);
+    }
+  };
+  lauf(out, 'versicherer/');
+  const basis = ['', 'impressum/', 'datenschutz/'];
+  const heute = db.stand;
+  const prio = u => u === '' ? '1.0' : u === 'versicherer/' ? '0.9' : /ranglisten|sparten/.test(u) ? '0.8' : '0.6';
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...basis, ...urls.sort()].map(u => `<url><loc>${SITE}/${u}</loc><lastmod>${heute}</lastmod><priority>${prio(u)}</priority></url>`).join('\n')}\n</urlset>\n`;
+  writeFileSync(join(root, 'sitemap.xml'), xml);
+  console.log(`Sitemap: ${basis.length + urls.length} Adressen.`);
+}

@@ -1,0 +1,838 @@
+﻿id;name;sparte;jahr;beschwerden;bestand;je_100000_vertraege
+allianz-leben;Allianz Leben;Leben;2024;138;11527471;1,2
+allianz-leben;Allianz Leben;Leben;2025;118;11565699;1,02
+allianz-versicherung;Allianz Versicherung;Allgemeine Haftpflicht;2024;24;4729960;0,51
+allianz-versicherung;Allianz Versicherung;Allgemeine Haftpflicht;2025;34;4777742;0,71
+allianz-versicherung;Allianz Versicherung;Kfz;2024;232;13073265;1,77
+allianz-versicherung;Allianz Versicherung;Kfz;2025;428;13144761;3,26
+allianz-versicherung;Allianz Versicherung;Wohngebäude;2024;33;2268215;1,45
+allianz-versicherung;Allianz Versicherung;Wohngebäude;2025;42;2271102;1,85
+allianz-versicherung;Allianz Versicherung;Hausrat;2024;18;2847994;0,63
+allianz-versicherung;Allianz Versicherung;Hausrat;2025;15;2926876;0,51
+allianz-versicherung;Allianz Versicherung;Unfall;2024;8;4302945;0,19
+allianz-versicherung;Allianz Versicherung;Unfall;2025;13;4238541;0,31
+allianz-versicherung;Allianz Versicherung;Rechtsschutz;2024;38;2636565;1,44
+allianz-versicherung;Allianz Versicherung;Rechtsschutz;2025;50;2653296;1,88
+debeka-kranken;Debeka Kranken;Kranken;2024;122;4338918;2,81
+debeka-kranken;Debeka Kranken;Kranken;2025;172;4248514;4,05
+zurich-insurance-europe-ag;Zurich Insurance Europe AG;Allgemeine Haftpflicht;2024;2;;
+zurich-insurance-europe-ag;Zurich Insurance Europe AG;Allgemeine Haftpflicht;2025;5;743261;0,67
+zurich-insurance-europe-ag;Zurich Insurance Europe AG;Kfz;2024;31;;
+zurich-insurance-europe-ag;Zurich Insurance Europe AG;Kfz;2025;35;7469815;0,47
+zurich-insurance-europe-ag;Zurich Insurance Europe AG;Wohngebäude;2024;3;;
+zurich-insurance-europe-ag;Zurich Insurance Europe AG;Wohngebäude;2025;4;286013;1,4
+zurich-insurance-europe-ag;Zurich Insurance Europe AG;Unfall;2024;1;;
+zurich-insurance-europe-ag;Zurich Insurance Europe AG;Unfall;2025;3;2477695;0,12
+zurich-insurance-europe-ag;Zurich Insurance Europe AG;Rechtsschutz;2024;5;;
+zurich-insurance-europe-ag;Zurich Insurance Europe AG;Rechtsschutz;2025;9;486088;1,85
+zurich-insurance-europe-ag;Zurich Insurance Europe AG;Hausrat;2024;4;;
+r-und-v-lebensversicherung-ag;R+V Lebensversicherung AG;Leben;2024;29;5378317;0,54
+r-und-v-lebensversicherung-ag;R+V Lebensversicherung AG;Leben;2025;21;5303271;0,4
+hdi-global-se;HDI Global SE;Allgemeine Haftpflicht;2024;2;8719;22,94
+hdi-global-se;HDI Global SE;Allgemeine Haftpflicht;2025;5;8248;60,62
+hdi-global-se;HDI Global SE;Kfz;2024;37;429507;8,61
+hdi-global-se;HDI Global SE;Kfz;2025;26;877756;2,96
+hdi-global-se;HDI Global SE;Wohngebäude;2025;1;;
+generali-leben-ag;Generali Leben AG;Leben;2024;81;5278587;1,53
+generali-leben-ag;Generali Leben AG;Leben;2025;83;5245955;1,58
+r-und-v-allgemeine-versicherung;R+V Allgemeine Versicherung;Allgemeine Haftpflicht;2024;12;1951701;0,61
+r-und-v-allgemeine-versicherung;R+V Allgemeine Versicherung;Allgemeine Haftpflicht;2025;20;1989647;1,01
+r-und-v-allgemeine-versicherung;R+V Allgemeine Versicherung;Kfz;2024;36;4670707;0,77
+r-und-v-allgemeine-versicherung;R+V Allgemeine Versicherung;Kfz;2025;62;4603185;1,35
+r-und-v-allgemeine-versicherung;R+V Allgemeine Versicherung;Wohngebäude;2024;13;1036338;1,25
+r-und-v-allgemeine-versicherung;R+V Allgemeine Versicherung;Wohngebäude;2025;15;1073802;1,4
+r-und-v-allgemeine-versicherung;R+V Allgemeine Versicherung;Unfall;2024;1;1342272;0,07
+r-und-v-allgemeine-versicherung;R+V Allgemeine Versicherung;Unfall;2025;1;1326916;0,08
+r-und-v-allgemeine-versicherung;R+V Allgemeine Versicherung;Rechtsschutz;2024;4;867463;0,46
+r-und-v-allgemeine-versicherung;R+V Allgemeine Versicherung;Rechtsschutz;2025;6;865787;0,69
+r-und-v-allgemeine-versicherung;R+V Allgemeine Versicherung;Hausrat;2024;2;1123824;0,18
+dkv-deutsche-krankenversicherung;DKV Deutsche Krankenversicherung;Kranken;2024;72;4321126;1,67
+dkv-deutsche-krankenversicherung;DKV Deutsche Krankenversicherung;Kranken;2025;150;4336557;3,46
+great-lakes-insurance-se;Great Lakes Insurance SE;Allgemeine Haftpflicht;2025;2;704;284,09
+great-lakes-insurance-se;Great Lakes Insurance SE;Kfz;2025;1;2995332;0,03
+ergo-versicherung;ERGO Versicherung;Allgemeine Haftpflicht;2024;11;1593467;0,69
+ergo-versicherung;ERGO Versicherung;Allgemeine Haftpflicht;2025;22;1557991;1,41
+ergo-versicherung;ERGO Versicherung;Kfz;2024;125;2674254;4,67
+ergo-versicherung;ERGO Versicherung;Kfz;2025;141;2745664;5,14
+ergo-versicherung;ERGO Versicherung;Wohngebäude;2024;13;463640;2,8
+ergo-versicherung;ERGO Versicherung;Wohngebäude;2025;17;469093;3,62
+ergo-versicherung;ERGO Versicherung;Hausrat;2024;7;926268;0,76
+ergo-versicherung;ERGO Versicherung;Hausrat;2025;6;921276;0,65
+ergo-versicherung;ERGO Versicherung;Unfall;2024;7;1479202;0,47
+ergo-versicherung;ERGO Versicherung;Unfall;2025;7;1421925;0,49
+ergo-versicherung;ERGO Versicherung;Rechtsschutz;2024;25;1971898;1,27
+ergo-versicherung;ERGO Versicherung;Rechtsschutz;2025;40;1918522;2,08
+axa-versicherung;AXA Versicherung;Allgemeine Haftpflicht;2024;15;3389002;0,44
+axa-versicherung;AXA Versicherung;Allgemeine Haftpflicht;2025;24;3384011;0,71
+axa-versicherung;AXA Versicherung;Kfz;2024;100;4380870;2,28
+axa-versicherung;AXA Versicherung;Kfz;2025;153;4365771;3,5
+axa-versicherung;AXA Versicherung;Wohngebäude;2024;49;895681;5,47
+axa-versicherung;AXA Versicherung;Wohngebäude;2025;40;870262;4,6
+axa-versicherung;AXA Versicherung;Hausrat;2024;14;1197965;1,17
+axa-versicherung;AXA Versicherung;Hausrat;2025;13;1180587;1,1
+axa-versicherung;AXA Versicherung;Unfall;2024;9;679953;1,32
+axa-versicherung;AXA Versicherung;Unfall;2025;4;654150;0,61
+allianz-private-krankenversicherung;Allianz Private Krankenversicherung;Kranken;2024;60;2948565;2,03
+allianz-private-krankenversicherung;Allianz Private Krankenversicherung;Kranken;2025;90;3090849;2,91
+axa-kranken;AXA Kranken;Kranken;2024;113;1717278;6,58
+axa-kranken;AXA Kranken;Kranken;2025;171;1733381;9,87
+debeka-leben;Debeka Leben;Leben;2024;34;3115453;1,09
+debeka-leben;Debeka Leben;Leben;2025;23;3057423;0,75
+provinzial-versicherung-ag;Provinzial Versicherung AG;Allgemeine Haftpflicht;2024;6;1686034;0,36
+provinzial-versicherung-ag;Provinzial Versicherung AG;Allgemeine Haftpflicht;2025;11;1667582;0,66
+provinzial-versicherung-ag;Provinzial Versicherung AG;Kfz;2024;13;3228307;0,4
+provinzial-versicherung-ag;Provinzial Versicherung AG;Kfz;2025;45;3200028;1,41
+provinzial-versicherung-ag;Provinzial Versicherung AG;Wohngebäude;2024;24;1100746;2,18
+provinzial-versicherung-ag;Provinzial Versicherung AG;Wohngebäude;2025;23;1090198;2,11
+provinzial-versicherung-ag;Provinzial Versicherung AG;Hausrat;2024;3;999790;0,3
+provinzial-versicherung-ag;Provinzial Versicherung AG;Hausrat;2025;2;981686;0,2
+lvm-sach;LVM Sach;Allgemeine Haftpflicht;2024;2;1654207;0,12
+lvm-sach;LVM Sach;Allgemeine Haftpflicht;2025;8;1685160;0,47
+lvm-sach;LVM Sach;Kfz;2024;54;7094946;0,76
+lvm-sach;LVM Sach;Kfz;2025;91;7290967;1,25
+lvm-sach;LVM Sach;Wohngebäude;2024;13;785820;1,65
+lvm-sach;LVM Sach;Wohngebäude;2025;13;804378;1,62
+lvm-sach;LVM Sach;Hausrat;2024;2;997391;0,2
+lvm-sach;LVM Sach;Hausrat;2025;3;1014898;0,3
+lvm-sach;LVM Sach;Rechtsschutz;2024;6;932834;0,64
+lvm-sach;LVM Sach;Rechtsschutz;2025;11;951483;1,16
+lvm-sach;LVM Sach;Unfall;2024;1;978330;0,1
+signal-iduna-kranken;SIGNAL IDUNA Kranken;Kranken;2024;125;2480487;5,04
+signal-iduna-kranken;SIGNAL IDUNA Kranken;Kranken;2025;80;2474453;3,23
+generali-deutschland;Generali Deutschland;Allgemeine Haftpflicht;2024;17;2173277;0,78
+generali-deutschland;Generali Deutschland;Allgemeine Haftpflicht;2025;11;2153421;0,51
+generali-deutschland;Generali Deutschland;Kfz;2024;51;3956394;1,29
+generali-deutschland;Generali Deutschland;Kfz;2025;47;3920952;1,2
+generali-deutschland;Generali Deutschland;Wohngebäude;2024;22;704897;3,12
+generali-deutschland;Generali Deutschland;Wohngebäude;2025;9;701976;1,28
+generali-deutschland;Generali Deutschland;Hausrat;2024;12;1661947;0,72
+generali-deutschland;Generali Deutschland;Hausrat;2025;9;1653042;0,54
+generali-deutschland;Generali Deutschland;Unfall;2024;12;3810921;0,31
+generali-deutschland;Generali Deutschland;Unfall;2025;3;3829743;0,08
+vhv-allgemeine-versicherung;VHV Allgemeine Versicherung;Allgemeine Haftpflicht;2024;5;1667828;0,3
+vhv-allgemeine-versicherung;VHV Allgemeine Versicherung;Allgemeine Haftpflicht;2025;5;1658667;0,3
+vhv-allgemeine-versicherung;VHV Allgemeine Versicherung;Kfz;2024;116;6230168;1,86
+vhv-allgemeine-versicherung;VHV Allgemeine Versicherung;Kfz;2025;170;6125068;2,78
+vhv-allgemeine-versicherung;VHV Allgemeine Versicherung;Wohngebäude;2024;3;125397;2,39
+vhv-allgemeine-versicherung;VHV Allgemeine Versicherung;Wohngebäude;2025;3;133901;2,24
+vhv-allgemeine-versicherung;VHV Allgemeine Versicherung;Hausrat;2024;1;396855;0,25
+vhv-allgemeine-versicherung;VHV Allgemeine Versicherung;Hausrat;2025;1;390362;0,26
+vhv-allgemeine-versicherung;VHV Allgemeine Versicherung;Unfall;2024;2;613977;0,33
+huk-coburg-allgemeine-versicherung;HUK-COBURG Allgemeine Versicherung;Allgemeine Haftpflicht;2024;7;2016682;0,35
+huk-coburg-allgemeine-versicherung;HUK-COBURG Allgemeine Versicherung;Allgemeine Haftpflicht;2025;15;2066608;0,73
+huk-coburg-allgemeine-versicherung;HUK-COBURG Allgemeine Versicherung;Kfz;2024;310;11361257;2,73
+huk-coburg-allgemeine-versicherung;HUK-COBURG Allgemeine Versicherung;Kfz;2025;366;11203184;3,27
+huk-coburg-allgemeine-versicherung;HUK-COBURG Allgemeine Versicherung;Wohngebäude;2024;9;367030;2,45
+huk-coburg-allgemeine-versicherung;HUK-COBURG Allgemeine Versicherung;Wohngebäude;2025;9;376860;2,39
+huk-coburg-allgemeine-versicherung;HUK-COBURG Allgemeine Versicherung;Hausrat;2024;7;1175999;0,6
+huk-coburg-allgemeine-versicherung;HUK-COBURG Allgemeine Versicherung;Hausrat;2025;12;1225094;0,98
+alte-leipziger-leben;Alte Leipziger Leben;Leben;2024;17;1703358;1
+alte-leipziger-leben;Alte Leipziger Leben;Leben;2025;20;1718604;1,16
+wurttembergische-versicherung;Württembergische Versicherung;Allgemeine Haftpflicht;2024;12;1413171;0,85
+wurttembergische-versicherung;Württembergische Versicherung;Allgemeine Haftpflicht;2025;14;1441565;0,97
+wurttembergische-versicherung;Württembergische Versicherung;Kfz;2024;81;3558651;2,28
+wurttembergische-versicherung;Württembergische Versicherung;Kfz;2025;110;3489468;3,15
+wurttembergische-versicherung;Württembergische Versicherung;Wohngebäude;2024;11;496822;2,21
+wurttembergische-versicherung;Württembergische Versicherung;Wohngebäude;2025;18;502530;3,58
+wurttembergische-versicherung;Württembergische Versicherung;Hausrat;2024;6;752117;0,8
+wurttembergische-versicherung;Württembergische Versicherung;Hausrat;2025;3;746486;0,4
+wurttembergische-versicherung;Württembergische Versicherung;Unfall;2024;3;738871;0,41
+wurttembergische-versicherung;Württembergische Versicherung;Unfall;2025;1;730259;0,14
+wurttembergische-versicherung;Württembergische Versicherung;Rechtsschutz;2024;13;851273;1,53
+wurttembergische-versicherung;Württembergische Versicherung;Rechtsschutz;2025;10;868765;1,15
+gothaer-allgemeine-ag;Gothaer Allgemeine AG;Kranken;2025;2;;
+gothaer-allgemeine-ag;Gothaer Allgemeine AG;Allgemeine Haftpflicht;2024;15;1571193;0,95
+gothaer-allgemeine-ag;Gothaer Allgemeine AG;Allgemeine Haftpflicht;2025;17;1548073;1,1
+gothaer-allgemeine-ag;Gothaer Allgemeine AG;Kfz;2024;27;1589487;1,7
+gothaer-allgemeine-ag;Gothaer Allgemeine AG;Kfz;2025;93;1591168;5,84
+gothaer-allgemeine-ag;Gothaer Allgemeine AG;Wohngebäude;2024;21;408990;5,13
+gothaer-allgemeine-ag;Gothaer Allgemeine AG;Wohngebäude;2025;27;423943;6,37
+gothaer-allgemeine-ag;Gothaer Allgemeine AG;Hausrat;2024;5;642375;0,78
+gothaer-allgemeine-ag;Gothaer Allgemeine AG;Hausrat;2025;4;618771;0,65
+gothaer-allgemeine-ag;Gothaer Allgemeine AG;Unfall;2024;1;631038;0,16
+gothaer-allgemeine-ag;Gothaer Allgemeine AG;Unfall;2025;4;623402;0,64
+barmenia-kv-ag;Barmenia KV AG;Kranken;2024;28;2248739;1,25
+barmenia-kv-ag;Barmenia KV AG;Kranken;2025;98;2377943;4,12
+bayerischer-versicherungsverband-ag;Bayerischer Versicherungsverband AG;Allgemeine Haftpflicht;2024;7;1139354;0,61
+bayerischer-versicherungsverband-ag;Bayerischer Versicherungsverband AG;Allgemeine Haftpflicht;2025;6;1122716;0,53
+bayerischer-versicherungsverband-ag;Bayerischer Versicherungsverband AG;Kfz;2024;14;2213652;0,63
+bayerischer-versicherungsverband-ag;Bayerischer Versicherungsverband AG;Kfz;2025;37;2323761;1,59
+bayerischer-versicherungsverband-ag;Bayerischer Versicherungsverband AG;Wohngebäude;2024;8;873745;0,92
+bayerischer-versicherungsverband-ag;Bayerischer Versicherungsverband AG;Wohngebäude;2025;13;881443;1,47
+bayerischer-versicherungsverband-ag;Bayerischer Versicherungsverband AG;Hausrat;2025;3;546497;0,55
+bayerischer-versicherungsverband-ag;Bayerischer Versicherungsverband AG;Unfall;2024;1;4413310;0,02
+generali-kranken-ag;Generali Kranken AG;Kranken;2024;58;1849721;3,14
+generali-kranken-ag;Generali Kranken AG;Kranken;2025;86;1892946;4,54
+sv-sparkassenversicherung-gebaudeversicherung;SV SparkassenVersicherung Gebäudeversicherung;Allgemeine Haftpflicht;2024;3;1039228;0,29
+sv-sparkassenversicherung-gebaudeversicherung;SV SparkassenVersicherung Gebäudeversicherung;Allgemeine Haftpflicht;2025;5;1035543;0,48
+sv-sparkassenversicherung-gebaudeversicherung;SV SparkassenVersicherung Gebäudeversicherung;Kfz;2024;11;1130912;0,97
+sv-sparkassenversicherung-gebaudeversicherung;SV SparkassenVersicherung Gebäudeversicherung;Kfz;2025;34;1193184;2,85
+sv-sparkassenversicherung-gebaudeversicherung;SV SparkassenVersicherung Gebäudeversicherung;Wohngebäude;2024;19;1348268;1,41
+sv-sparkassenversicherung-gebaudeversicherung;SV SparkassenVersicherung Gebäudeversicherung;Wohngebäude;2025;19;1304864;1,46
+sv-sparkassenversicherung-gebaudeversicherung;SV SparkassenVersicherung Gebäudeversicherung;Hausrat;2025;1;528496;0,19
+sv-sparkassenversicherung-gebaudeversicherung;SV SparkassenVersicherung Gebäudeversicherung;Unfall;2024;1;267268;0,37
+bayern-versicherung-lebensversicherung;Bayern-Versicherung Lebensversicherung;Leben;2024;18;2232675;0,81
+bayern-versicherung-lebensversicherung;Bayern-Versicherung Lebensversicherung;Leben;2025;14;2201588;0,64
+bayerische-beamtenkrankenkasse;Bayerische Beamtenkrankenkasse;Kranken;2024;29;1536892;1,89
+bayerische-beamtenkrankenkasse;Bayerische Beamtenkrankenkasse;Kranken;2025;57;1586836;3,59
+huk-coburg-unterstutzungskasse;HUK-COBURG-Unterstützungskasse;Allgemeine Haftpflicht;2024;2;2065200;0,1
+huk-coburg-unterstutzungskasse;HUK-COBURG-Unterstützungskasse;Allgemeine Haftpflicht;2025;2;2064868;0,1
+huk-coburg-unterstutzungskasse;HUK-COBURG-Unterstützungskasse;Kfz;2024;68;7306425;0,93
+huk-coburg-unterstutzungskasse;HUK-COBURG-Unterstützungskasse;Kfz;2025;113;7183044;1,57
+huk-coburg-unterstutzungskasse;HUK-COBURG-Unterstützungskasse;Wohngebäude;2024;11;744498;1,48
+huk-coburg-unterstutzungskasse;HUK-COBURG-Unterstützungskasse;Wohngebäude;2025;8;752147;1,06
+huk-coburg-unterstutzungskasse;HUK-COBURG-Unterstützungskasse;Hausrat;2024;5;1488701;0,34
+huk-coburg-unterstutzungskasse;HUK-COBURG-Unterstützungskasse;Hausrat;2025;6;1517015;0,4
+huk-coburg-unterstutzungskasse;HUK-COBURG-Unterstützungskasse;Unfall;2024;1;1251055;0,08
+huk-coburg-unterstutzungskasse;HUK-COBURG-Unterstützungskasse;Unfall;2025;4;1287008;0,31
+provinzial-leben;Provinzial Leben;Leben;2024;6;1474050;0,41
+provinzial-leben;Provinzial Leben;Leben;2025;12;2473090;0,49
+nurnberger-leben;Nürnberger Leben;Leben;2024;32;2373247;1,35
+nurnberger-leben;Nürnberger Leben;Leben;2025;20;2384249;0,84
+zurich-deutscher-herold-lebensversicherung;Zurich Deutscher Herold Lebensversicherung;Leben;2024;72;2008508;3,58
+zurich-deutscher-herold-lebensversicherung;Zurich Deutscher Herold Lebensversicherung;Leben;2025;39;1958561;1,99
+continentale-kranken;Continentale Kranken;Kranken;2024;35;1302815;2,69
+continentale-kranken;Continentale Kranken;Kranken;2025;52;1319453;3,94
+devk-allgemeine-versicherung;DEVK Allgemeine Versicherung;Allgemeine Haftpflicht;2024;6;1374680;0,44
+devk-allgemeine-versicherung;DEVK Allgemeine Versicherung;Allgemeine Haftpflicht;2025;12;1361751;0,88
+devk-allgemeine-versicherung;DEVK Allgemeine Versicherung;Kfz;2024;72;4370125;1,65
+devk-allgemeine-versicherung;DEVK Allgemeine Versicherung;Kfz;2025;269;4754969;5,66
+devk-allgemeine-versicherung;DEVK Allgemeine Versicherung;Wohngebäude;2024;12;452862;2,65
+devk-allgemeine-versicherung;DEVK Allgemeine Versicherung;Wohngebäude;2025;14;452197;3,1
+devk-allgemeine-versicherung;DEVK Allgemeine Versicherung;Hausrat;2024;10;1005763;0,99
+devk-allgemeine-versicherung;DEVK Allgemeine Versicherung;Hausrat;2025;7;989079;0,71
+devk-allgemeine-versicherung;DEVK Allgemeine Versicherung;Unfall;2025;3;899800;0,33
+hansemerkur-krankenversicherung-ag;HanseMerkur Krankenversicherung AG;Kranken;2024;31;1599647;1,94
+hansemerkur-krankenversicherung-ag;HanseMerkur Krankenversicherung AG;Kranken;2025;96;1623916;5,91
+axa-leben;AXA Leben;Leben;2024;43;1535642;2,8
+axa-leben;AXA Leben;Leben;2025;34;1521868;2,23
+huk-coburg-kranken;HUK-COBURG Kranken;Kranken;2024;38;1198075;3,17
+huk-coburg-kranken;HUK-COBURG Kranken;Kranken;2025;63;1226820;5,14
+hallesche-kranken;Hallesche Kranken;Kranken;2024;42;905676;4,64
+hallesche-kranken;Hallesche Kranken;Kranken;2025;41;934724;4,39
+proxalto-leben-ag;Proxalto Leben AG;Leben;2024;179;2869725;6,24
+proxalto-leben-ag;Proxalto Leben AG;Leben;2025;111;2707894;4,1
+ergo-leben-ag;ERGO Leben AG;Leben;2024;34;3122054;1,09
+ergo-leben-ag;ERGO Leben AG;Leben;2025;43;2935265;1,46
+huk24-ag;HUK24 AG;Allgemeine Haftpflicht;2024;2;793021;0,25
+huk24-ag;HUK24 AG;Allgemeine Haftpflicht;2025;2;865997;0,23
+huk24-ag;HUK24 AG;Kfz;2024;109;5771200;1,89
+huk24-ag;HUK24 AG;Kfz;2025;170;6170083;2,76
+huk24-ag;HUK24 AG;Wohngebäude;2024;2;125442;1,59
+huk24-ag;HUK24 AG;Wohngebäude;2025;5;132268;3,78
+huk24-ag;HUK24 AG;Hausrat;2024;3;463333;0,65
+huk24-ag;HUK24 AG;Hausrat;2025;7;522563;1,34
+huk24-ag;HUK24 AG;Unfall;2024;1;588757;0,17
+huk24-ag;HUK24 AG;Rechtsschutz;2024;1;155733;0,64
+wurttembergische-leben;Württembergische Leben;Leben;2024;7;1747573;0,4
+wurttembergische-leben;Württembergische Leben;Leben;2025;14;1694306;0,83
+volkswohl-bund-leben;Volkswohl-Bund Leben;Leben;2024;13;1498872;0,87
+volkswohl-bund-leben;Volkswohl-Bund Leben;Leben;2025;20;1505568;1,33
+vgh-landschaftliche-brandkasse-hannover;VGH Landschaftliche Brandkasse Hannover;Allgemeine Haftpflicht;2024;1;787817;0,13
+vgh-landschaftliche-brandkasse-hannover;VGH Landschaftliche Brandkasse Hannover;Allgemeine Haftpflicht;2025;1;784031;0,13
+vgh-landschaftliche-brandkasse-hannover;VGH Landschaftliche Brandkasse Hannover;Kfz;2024;3;1859471;0,16
+vgh-landschaftliche-brandkasse-hannover;VGH Landschaftliche Brandkasse Hannover;Kfz;2025;10;1879298;0,53
+vgh-landschaftliche-brandkasse-hannover;VGH Landschaftliche Brandkasse Hannover;Wohngebäude;2024;3;456289;0,66
+vgh-landschaftliche-brandkasse-hannover;VGH Landschaftliche Brandkasse Hannover;Wohngebäude;2025;4;452086;0,88
+vgh-landschaftliche-brandkasse-hannover;VGH Landschaftliche Brandkasse Hannover;Hausrat;2025;1;447952;0,22
+vgh-landschaftliche-brandkasse-hannover;VGH Landschaftliche Brandkasse Hannover;Unfall;2025;1;3964264;0,03
+vgh-landschaftliche-brandkasse-hannover;VGH Landschaftliche Brandkasse Hannover;Rechtsschutz;2025;3;285317;1,05
+hdi-leben-ag;HDI Leben AG;Leben;2024;44;1754839;2,51
+hdi-leben-ag;HDI Leben AG;Leben;2025;60;1726826;3,47
+sv-sparkassenversicherung-lebensversicherung;SV SparkassenVersicherung Lebensversicherung;Leben;2024;9;1518507;0,59
+sv-sparkassenversicherung-lebensversicherung;SV SparkassenVersicherung Lebensversicherung;Leben;2025;8;1513185;0,53
+arag-se;ARAG SE;Wohngebäude;2025;1;;
+arag-se;ARAG SE;Rechtsschutz;2024;87;1900156;4,58
+arag-se;ARAG SE;Rechtsschutz;2025;165;2004478;8,23
+hdi-versicherung;HDI Versicherung;Allgemeine Haftpflicht;2024;9;1115699;0,81
+hdi-versicherung;HDI Versicherung;Allgemeine Haftpflicht;2025;12;1083386;1,11
+hdi-versicherung;HDI Versicherung;Kfz;2024;122;2204759;5,53
+hdi-versicherung;HDI Versicherung;Kfz;2025;76;1684700;4,51
+hdi-versicherung;HDI Versicherung;Wohngebäude;2024;9;229087;3,93
+hdi-versicherung;HDI Versicherung;Wohngebäude;2025;16;224006;7,14
+hdi-versicherung;HDI Versicherung;Hausrat;2024;7;535624;1,31
+hdi-versicherung;HDI Versicherung;Hausrat;2025;6;520200;1,15
+hdi-versicherung;HDI Versicherung;Unfall;2024;2;361856;0,55
+hdi-versicherung;HDI Versicherung;Unfall;2025;1;332824;0,3
+hdi-versicherung;HDI Versicherung;Rechtsschutz;2025;1;;
+ergo-vorsorge-leben;ERGO Vorsorge Leben;Leben;2024;12;1498290;0,8
+ergo-vorsorge-leben;ERGO Vorsorge Leben;Leben;2025;21;1549963;1,35
+signal-iduna-allgemeine;SIGNAL IDUNA Allgemeine;Kranken;2025;2;;
+signal-iduna-allgemeine;SIGNAL IDUNA Allgemeine;Allgemeine Haftpflicht;2024;8;834407;0,96
+signal-iduna-allgemeine;SIGNAL IDUNA Allgemeine;Allgemeine Haftpflicht;2025;9;555104;1,62
+signal-iduna-allgemeine;SIGNAL IDUNA Allgemeine;Kfz;2024;14;1255330;1,12
+signal-iduna-allgemeine;SIGNAL IDUNA Allgemeine;Kfz;2025;18;1278868;1,41
+signal-iduna-allgemeine;SIGNAL IDUNA Allgemeine;Wohngebäude;2024;9;266174;3,38
+signal-iduna-allgemeine;SIGNAL IDUNA Allgemeine;Wohngebäude;2025;24;271867;8,83
+signal-iduna-allgemeine;SIGNAL IDUNA Allgemeine;Hausrat;2024;7;326701;2,14
+signal-iduna-allgemeine;SIGNAL IDUNA Allgemeine;Hausrat;2025;6;326554;1,84
+signal-iduna-allgemeine;SIGNAL IDUNA Allgemeine;Unfall;2024;4;897551;0,45
+signal-iduna-allgemeine;SIGNAL IDUNA Allgemeine;Unfall;2025;7;1059875;0,66
+swiss-life-se;Swiss Life SE;Leben;2025;4;1070447;0,37
+debeka-allgemeine;Debeka Allgemeine;Allgemeine Haftpflicht;2024;2;1438914;0,14
+debeka-allgemeine;Debeka Allgemeine;Allgemeine Haftpflicht;2025;1;1447739;0,07
+debeka-allgemeine;Debeka Allgemeine;Kfz;2024;1;1133579;0,09
+debeka-allgemeine;Debeka Allgemeine;Kfz;2025;19;1260078;1,51
+debeka-allgemeine;Debeka Allgemeine;Wohngebäude;2024;2;313979;0,64
+debeka-allgemeine;Debeka Allgemeine;Wohngebäude;2025;2;325231;0,61
+debeka-allgemeine;Debeka Allgemeine;Hausrat;2024;1;821750;0,12
+debeka-allgemeine;Debeka Allgemeine;Hausrat;2025;2;831622;0,24
+debeka-allgemeine;Debeka Allgemeine;Unfall;2024;3;2004656;0,15
+debeka-allgemeine;Debeka Allgemeine;Unfall;2025;1;2010695;0,05
+debeka-allgemeine;Debeka Allgemeine;Rechtsschutz;2024;6;501648;1,2
+debeka-allgemeine;Debeka Allgemeine;Rechtsschutz;2025;6;514621;1,17
+gothaer-leben-ag;Gothaer Leben AG;Leben;2024;14;1129156;1,24
+gothaer-leben-ag;Gothaer Leben AG;Leben;2025;29;1398078;2,07
+allianz-direct;Allianz Direct;Allgemeine Haftpflicht;2025;3;;
+allianz-direct;Allianz Direct;Kfz;2024;30;1614581;1,86
+allianz-direct;Allianz Direct;Kfz;2025;76;1631017;4,66
+allianz-direct;Allianz Direct;Hausrat;2025;1;7523;13,29
+allianz-direct;Allianz Direct;Wohngebäude;2024;2;;
+cosmos-leben;Cosmos Leben;Leben;2024;26;1142078;2,28
+cosmos-leben;Cosmos Leben;Leben;2025;19;1077005;1,76
+continentale-lv-ag;Continentale LV AG;Leben;2024;9;935379;0,96
+continentale-lv-ag;Continentale LV AG;Leben;2025;11;964796;1,14
+wwk-leben;WWK Leben;Leben;2024;17;1013562;1,68
+wwk-leben;WWK Leben;Leben;2025;14;998175;1,4
+kravag-logistic;KRAVAG-LOGISTIC;Allgemeine Haftpflicht;2024;1;;
+kravag-logistic;KRAVAG-LOGISTIC;Allgemeine Haftpflicht;2025;1;;
+kravag-logistic;KRAVAG-LOGISTIC;Kfz;2024;12;1304118;0,92
+kravag-logistic;KRAVAG-LOGISTIC;Kfz;2025;29;1250909;2,32
+suddeutsche-kranken;Süddeutsche Kranken;Kranken;2024;14;680942;2,06
+suddeutsche-kranken;Süddeutsche Kranken;Kranken;2025;19;692872;2,74
+gothaer-kv-ag;Gothaer KV AG;Kranken;2024;21;740671;2,84
+gothaer-kv-ag;Gothaer KV AG;Kranken;2025;49;823061;5,95
+union-krankenversicherung;Union Krankenversicherung;Kranken;2024;20;1362227;1,47
+union-krankenversicherung;Union Krankenversicherung;Kranken;2025;40;1371547;2,92
+adac-versicherung;ADAC Versicherung;Allgemeine Haftpflicht;2025;1;;
+adac-versicherung;ADAC Versicherung;Kfz;2024;1;;
+adac-versicherung;ADAC Versicherung;Kfz;2025;5;;
+adac-versicherung;ADAC Versicherung;Unfall;2024;2;8966934;0,02
+adac-versicherung;ADAC Versicherung;Unfall;2025;3;9408152;0,03
+adac-versicherung;ADAC Versicherung;Rechtsschutz;2024;22;11212296;0,2
+adac-versicherung;ADAC Versicherung;Rechtsschutz;2025;34;11669381;0,29
+hannoversche-lv-ag;Hannoversche LV AG;Leben;2024;18;1126568;1,6
+hannoversche-lv-ag;Hannoversche LV AG;Leben;2025;22;1139744;1,93
+r-und-v-kranken;R+V Kranken;Kranken;2024;7;1669048;0,42
+r-und-v-kranken;R+V Kranken;Kranken;2025;3;1777702;0,17
+baloise-sach-ag;Baloise Sach AG;Allgemeine Haftpflicht;2024;2;551057;0,36
+baloise-sach-ag;Baloise Sach AG;Allgemeine Haftpflicht;2025;5;556953;0,9
+baloise-sach-ag;Baloise Sach AG;Kfz;2024;16;311610;5,13
+baloise-sach-ag;Baloise Sach AG;Kfz;2025;28;375879;7,45
+baloise-sach-ag;Baloise Sach AG;Wohngebäude;2024;2;205488;0,97
+baloise-sach-ag;Baloise Sach AG;Wohngebäude;2025;7;215621;3,25
+baloise-sach-ag;Baloise Sach AG;Hausrat;2024;1;328965;0,3
+baloise-sach-ag;Baloise Sach AG;Hausrat;2025;4;329316;1,21
+baloise-sach-ag;Baloise Sach AG;Unfall;2024;9;450382;2
+baloise-sach-ag;Baloise Sach AG;Unfall;2025;4;440180;0,91
+landeskrankenhilfe;Landeskrankenhilfe;Kranken;2024;25;316039;7,91
+landeskrankenhilfe;Landeskrankenhilfe;Kranken;2025;23;317404;7,25
+lvm-leben;LVM Leben;Leben;2024;4;827832;0,48
+lvm-leben;LVM Leben;Leben;2025;6;834508;0,72
+signal-iduna-lebensversicherung-a-g;SIGNAL IDUNA Lebensversicherung a.G.;Leben;2024;19;1350658;1,41
+signal-iduna-lebensversicherung-a-g;SIGNAL IDUNA Lebensversicherung a.G.;Leben;2025;22;1272524;1,73
+itzehoer-versicherung;Itzehoer Versicherung;Kfz;2024;127;2274434;5,58
+itzehoer-versicherung;Itzehoer Versicherung;Kfz;2025;147;2671209;5,5
+itzehoer-versicherung;Itzehoer Versicherung;Wohngebäude;2025;1;61591;1,62
+itzehoer-versicherung;Itzehoer Versicherung;Rechtsschutz;2024;9;367271;2,45
+itzehoer-versicherung;Itzehoer Versicherung;Rechtsschutz;2025;12;379123;3,17
+itzehoer-versicherung;Itzehoer Versicherung;Allgemeine Haftpflicht;2024;1;172908;0,58
+itzehoer-versicherung;Itzehoer Versicherung;Hausrat;2024;1;94124;1,06
+arag-kranken;ARAG Kranken;Kranken;2024;26;743208;3,5
+arag-kranken;ARAG Kranken;Kranken;2025;57;766678;7,43
+inter-kv-ag;INTER KV AG;Kranken;2024;56;382694;14,63
+inter-kv-ag;INTER KV AG;Kranken;2025;116;382758;30,31
+kravag-allgemeine;KRAVAG-ALLGEMEINE;Kfz;2024;22;2534613;0,87
+kravag-allgemeine;KRAVAG-ALLGEMEINE;Kfz;2025;48;2701887;1,78
+universa-kranken;Universa Kranken;Kranken;2024;13;354928;3,66
+universa-kranken;Universa Kranken;Kranken;2025;13;353485;3,68
+bayerische-landesbrandversicherung-ag;Bayerische Landesbrandversicherung AG;Wohngebäude;2024;1;1323270;0,08
+bayerische-landesbrandversicherung-ag;Bayerische Landesbrandversicherung AG;Wohngebäude;2025;3;1227818;0,24
+bayerische-landesbrandversicherung-ag;Bayerische Landesbrandversicherung AG;Hausrat;2025;1;;
+concordia-versicherung;Concordia Versicherung;Allgemeine Haftpflicht;2025;1;356833;0,28
+concordia-versicherung;Concordia Versicherung;Kfz;2024;3;1022507;0,29
+concordia-versicherung;Concordia Versicherung;Kfz;2025;9;1054730;0,85
+concordia-versicherung;Concordia Versicherung;Wohngebäude;2024;3;246952;1,21
+concordia-versicherung;Concordia Versicherung;Wohngebäude;2025;3;239631;1,25
+concordia-versicherung;Concordia Versicherung;Rechtsschutz;2024;4;515372;0,78
+concordia-versicherung;Concordia Versicherung;Rechtsschutz;2025;5;516317;0,97
+concordia-versicherung;Concordia Versicherung;Unfall;2024;1;350303;0,29
+ergo-kranken;ERGO Kranken;Kranken;2024;27;1891898;1,43
+ergo-kranken;ERGO Kranken;Kranken;2025;42;1968560;2,13
+continentale-sachversicherung;Continentale Sachversicherung;Allgemeine Haftpflicht;2024;1;491771;0,2
+continentale-sachversicherung;Continentale Sachversicherung;Allgemeine Haftpflicht;2025;10;505077;1,98
+continentale-sachversicherung;Continentale Sachversicherung;Kfz;2024;14;864451;1,62
+continentale-sachversicherung;Continentale Sachversicherung;Kfz;2025;34;904429;3,76
+continentale-sachversicherung;Continentale Sachversicherung;Hausrat;2024;4;229856;1,74
+continentale-sachversicherung;Continentale Sachversicherung;Hausrat;2025;1;231396;0,43
+continentale-sachversicherung;Continentale Sachversicherung;Unfall;2025;1;544186;0,18
+continentale-sachversicherung;Continentale Sachversicherung;Rechtsschutz;2025;3;153563;1,95
+continentale-sachversicherung;Continentale Sachversicherung;Wohngebäude;2024;6;153419;3,91
+neue-leben-lebensversicherung;neue leben Lebensversicherung;Leben;2024;9;815237;1,1
+neue-leben-lebensversicherung;neue leben Lebensversicherung;Leben;2025;11;806024;1,36
+adac-autoversicherung;ADAC Autoversicherung;Kfz;2024;89;2100193;4,24
+adac-autoversicherung;ADAC Autoversicherung;Kfz;2025;149;2350349;6,34
+lebensversicherung-von-1871;Lebensversicherung von 1871;Leben;2024;8;658842;1,21
+lebensversicherung-von-1871;Lebensversicherung von 1871;Leben;2025;10;665741;1,5
+deutsche-arzteversicherung;Deutsche Ärzteversicherung;Leben;2024;9;244143;3,69
+deutsche-arzteversicherung;Deutsche Ärzteversicherung;Leben;2025;9;245356;3,67
+provinzial-nord-brandkasse;Provinzial Nord Brandkasse;Kfz;2024;1;998380;0,1
+provinzial-nord-brandkasse;Provinzial Nord Brandkasse;Kfz;2025;5;1024305;0,49
+provinzial-nord-brandkasse;Provinzial Nord Brandkasse;Wohngebäude;2024;1;270129;0,37
+provinzial-nord-brandkasse;Provinzial Nord Brandkasse;Wohngebäude;2025;3;267950;1,12
+stuttgarter-leben;Stuttgarter Leben;Leben;2024;10;534514;1,87
+stuttgarter-leben;Stuttgarter Leben;Leben;2025;3;538239;0,56
+munchener-verein-krankenversicherung;Münchener Verein Krankenversicherung;Kranken;2024;16;563002;2,84
+munchener-verein-krankenversicherung;Münchener Verein Krankenversicherung;Kranken;2025;41;648327;6,32
+nurnberger-allgemeine;Nürnberger Allgemeine;Kfz;2024;5;366678;1,36
+nurnberger-allgemeine;Nürnberger Allgemeine;Kfz;2025;14;330983;4,23
+nurnberger-allgemeine;Nürnberger Allgemeine;Wohngebäude;2024;5;79238;6,31
+nurnberger-allgemeine;Nürnberger Allgemeine;Wohngebäude;2025;3;71455;4,2
+nurnberger-allgemeine;Nürnberger Allgemeine;Hausrat;2024;1;141375;0,71
+nurnberger-allgemeine;Nürnberger Allgemeine;Hausrat;2025;3;142695;2,1
+nurnberger-allgemeine;Nürnberger Allgemeine;Unfall;2024;2;350239;0,57
+nurnberger-allgemeine;Nürnberger Allgemeine;Unfall;2025;3;337364;0,89
+nurnberger-allgemeine;Nürnberger Allgemeine;Allgemeine Haftpflicht;2024;5;315203;1,59
+huk-coburg-leben;HUK-COBURG-LEBEN;Leben;2024;10;647661;1,54
+huk-coburg-leben;HUK-COBURG-LEBEN;Leben;2025;8;650244;1,23
+wgv-versicherung;WGV-VERSICHERUNG;Allgemeine Haftpflicht;2024;1;543287;0,18
+wgv-versicherung;WGV-VERSICHERUNG;Allgemeine Haftpflicht;2025;3;551602;0,54
+wgv-versicherung;WGV-VERSICHERUNG;Kfz;2024;24;2128623;1,13
+wgv-versicherung;WGV-VERSICHERUNG;Kfz;2025;51;2278238;2,24
+wgv-versicherung;WGV-VERSICHERUNG;Wohngebäude;2024;2;138515;1,44
+wgv-versicherung;WGV-VERSICHERUNG;Wohngebäude;2025;1;146880;0,68
+wgv-versicherung;WGV-VERSICHERUNG;Hausrat;2025;2;262339;0,76
+wgv-versicherung;WGV-VERSICHERUNG;Rechtsschutz;2024;7;499886;1,4
+wgv-versicherung;WGV-VERSICHERUNG;Rechtsschutz;2025;6;509807;1,18
+wgv-versicherung;WGV-VERSICHERUNG;Unfall;2024;1;210093;0,48
+hansemerkur-leben;HanseMerkur Leben;Leben;2024;3;283845;1,06
+hansemerkur-leben;HanseMerkur Leben;Leben;2025;3;277588;1,08
+mecklenburgische-versicherung;Mecklenburgische Versicherung;Allgemeine Haftpflicht;2024;1;311472;0,32
+mecklenburgische-versicherung;Mecklenburgische Versicherung;Allgemeine Haftpflicht;2025;1;316826;0,32
+mecklenburgische-versicherung;Mecklenburgische Versicherung;Kfz;2024;8;1025886;0,78
+mecklenburgische-versicherung;Mecklenburgische Versicherung;Kfz;2025;16;1076390;1,49
+mecklenburgische-versicherung;Mecklenburgische Versicherung;Wohngebäude;2024;6;128729;4,66
+mecklenburgische-versicherung;Mecklenburgische Versicherung;Wohngebäude;2025;6;133519;4,49
+mecklenburgische-versicherung;Mecklenburgische Versicherung;Rechtsschutz;2024;5;166650;3
+mecklenburgische-versicherung;Mecklenburgische Versicherung;Rechtsschutz;2025;3;170796;1,76
+mecklenburgische-versicherung;Mecklenburgische Versicherung;Hausrat;2024;1;208465;0,48
+mecklenburgische-versicherung;Mecklenburgische Versicherung;Unfall;2024;2;175473;1,14
+heidelberger-lv;Heidelberger LV;Leben;2024;27;320479;8,42
+heidelberger-lv;Heidelberger LV;Leben;2025;19;310382;6,12
+roland-rechtsschutz;Roland Rechtsschutz;Rechtsschutz;2024;35;1736334;2,02
+roland-rechtsschutz;Roland Rechtsschutz;Rechtsschutz;2025;61;1766443;3,45
+helvetia-versicherung-ch;Helvetia Versicherung (CH);Allgemeine Haftpflicht;2024;1;324475;0,31
+helvetia-versicherung-ch;Helvetia Versicherung (CH);Allgemeine Haftpflicht;2025;2;341776;0,59
+helvetia-versicherung-ch;Helvetia Versicherung (CH);Kfz;2024;9;379098;2,37
+helvetia-versicherung-ch;Helvetia Versicherung (CH);Kfz;2025;18;417023;4,32
+helvetia-versicherung-ch;Helvetia Versicherung (CH);Wohngebäude;2024;4;130619;3,06
+helvetia-versicherung-ch;Helvetia Versicherung (CH);Wohngebäude;2025;2;123901;1,61
+helvetia-versicherung-ch;Helvetia Versicherung (CH);Unfall;2024;1;98019;1,02
+helvetia-versicherung-ch;Helvetia Versicherung (CH);Unfall;2025;2;95612;2,09
+baloise-leben;Baloise Leben;Leben;2024;13;689824;1,88
+baloise-leben;Baloise Leben;Leben;2025;19;701130;2,71
+alte-leipziger-versicherung;Alte Leipziger Versicherung;Allgemeine Haftpflicht;2025;7;261307;2,68
+alte-leipziger-versicherung;Alte Leipziger Versicherung;Kfz;2024;7;443453;1,58
+alte-leipziger-versicherung;Alte Leipziger Versicherung;Kfz;2025;13;418007;3,11
+alte-leipziger-versicherung;Alte Leipziger Versicherung;Wohngebäude;2024;2;115612;1,73
+alte-leipziger-versicherung;Alte Leipziger Versicherung;Wohngebäude;2025;8;137045;5,84
+alte-leipziger-versicherung;Alte Leipziger Versicherung;Hausrat;2024;1;112704;0,89
+alte-leipziger-versicherung;Alte Leipziger Versicherung;Hausrat;2025;1;137185;0,73
+alte-leipziger-versicherung;Alte Leipziger Versicherung;Unfall;2025;1;68650;1,46
+dialog-versicherung-ag;Dialog Versicherung AG;Allgemeine Haftpflicht;2024;1;238678;0,42
+dialog-versicherung-ag;Dialog Versicherung AG;Allgemeine Haftpflicht;2025;2;227680;0,88
+dialog-versicherung-ag;Dialog Versicherung AG;Kfz;2024;8;366461;2,18
+dialog-versicherung-ag;Dialog Versicherung AG;Kfz;2025;3;295360;1,02
+dialog-versicherung-ag;Dialog Versicherung AG;Wohngebäude;2024;1;155928;0,64
+dialog-versicherung-ag;Dialog Versicherung AG;Wohngebäude;2025;1;152345;0,66
+dialog-versicherung-ag;Dialog Versicherung AG;Hausrat;2024;1;214778;0,47
+dialog-versicherung-ag;Dialog Versicherung AG;Hausrat;2025;2;203760;0,98
+dialog-versicherung-ag;Dialog Versicherung AG;Unfall;2024;2;466470;0,43
+dialog-versicherung-ag;Dialog Versicherung AG;Unfall;2025;2;446595;0,45
+zurich-life;Zurich Life;Leben;2024;13;627613;2,07
+zurich-life;Zurich Life;Leben;2025;12;583344;2,06
+targo-leben;TARGO Leben;Leben;2024;15;2353400;0,64
+targo-leben;TARGO Leben;Leben;2025;10;2299104;0,43
+ager-leben;Ager Leben;Leben;2024;10;823551;1,21
+ager-leben;Ager Leben;Leben;2025;11;773231;1,42
+lvm-kranken;LVM Kranken;Kranken;2024;5;430685;1,16
+lvm-kranken;LVM Kranken;Kranken;2025;6;442374;1,36
+mylife-deutschland;Mylife Deutschland;Leben;2025;2;103608;1,93
+provinzial-leben-hannover;Provinzial Leben Hannover;Leben;2024;3;672678;0,45
+devk-deutsche-eisenbahn-versicherung-sach-und-huk;DEVK Deutsche Eisenbahn Versicherung Sach- und HUK;Kfz;2024;1;986052;0,1
+devk-deutsche-eisenbahn-versicherung-sach-und-huk;DEVK Deutsche Eisenbahn Versicherung Sach- und HUK;Kfz;2025;6;1002680;0,6
+devk-deutsche-eisenbahn-versicherung-sach-und-huk;DEVK Deutsche Eisenbahn Versicherung Sach- und HUK;Hausrat;2024;1;365222;0,27
+devk-deutsche-eisenbahn-versicherung-sach-und-huk;DEVK Deutsche Eisenbahn Versicherung Sach- und HUK;Hausrat;2025;1;353109;0,28
+devk-deutsche-eisenbahn-versicherung-sach-und-huk;DEVK Deutsche Eisenbahn Versicherung Sach- und HUK;Unfall;2025;1;238466;0,42
+devk-deutsche-eisenbahn-versicherung-sach-und-huk;DEVK Deutsche Eisenbahn Versicherung Sach- und HUK;Allgemeine Haftpflicht;2024;2;519470;0,39
+devk-deutsche-eisenbahn-versicherung-sach-und-huk;DEVK Deutsche Eisenbahn Versicherung Sach- und HUK;Wohngebäude;2024;4;179868;2,22
+rheinland-versicherung-ag;Rheinland Versicherung AG;Allgemeine Haftpflicht;2025;1;110552;0,9
+rheinland-versicherung-ag;Rheinland Versicherung AG;Kfz;2024;2;252658;0,79
+rheinland-versicherung-ag;Rheinland Versicherung AG;Kfz;2025;8;253435;3,16
+rheinland-versicherung-ag;Rheinland Versicherung AG;Wohngebäude;2024;2;72389;2,76
+rheinland-versicherung-ag;Rheinland Versicherung AG;Wohngebäude;2025;1;69919;1,43
+rheinland-versicherung-ag;Rheinland Versicherung AG;Unfall;2024;1;77768;1,29
+orag-rechtsschutz;ÖRAG Rechtsschutz;Rechtsschutz;2024;26;2113060;1,23
+orag-rechtsschutz;ÖRAG Rechtsschutz;Rechtsschutz;2025;35;2138721;1,64
+mannheimer-versicherung;Mannheimer Versicherung;Allgemeine Haftpflicht;2024;1;165193;0,61
+mannheimer-versicherung;Mannheimer Versicherung;Allgemeine Haftpflicht;2025;1;158480;0,63
+mannheimer-versicherung;Mannheimer Versicherung;Kfz;2024;3;253434;1,18
+mannheimer-versicherung;Mannheimer Versicherung;Kfz;2025;9;268283;3,35
+mannheimer-versicherung;Mannheimer Versicherung;Wohngebäude;2024;2;49960;4
+mannheimer-versicherung;Mannheimer Versicherung;Wohngebäude;2025;2;44709;4,47
+mannheimer-versicherung;Mannheimer Versicherung;Unfall;2025;1;49641;2,01
+markel-insurance;Markel Insurance;Allgemeine Haftpflicht;2025;1;79388;1,26
+sparkassen-versicherung-sachsen-lebensversicherung;Sparkassen-Versicherung Sachsen Lebensversicherung;Leben;2024;1;592616;0,17
+devk-allgemeine-leben;DEVK Allgemeine Leben;Leben;2024;2;686339;0,29
+devk-allgemeine-leben;DEVK Allgemeine Leben;Leben;2025;2;671025;0,3
+da-deutsche-allgemeine-versicherung;DA Deutsche Allgemeine Versicherung;Allgemeine Haftpflicht;2025;1;;
+da-deutsche-allgemeine-versicherung;DA Deutsche Allgemeine Versicherung;Kfz;2024;35;958920;3,65
+da-deutsche-allgemeine-versicherung;DA Deutsche Allgemeine Versicherung;Kfz;2025;87;894482;9,73
+da-deutsche-allgemeine-versicherung;DA Deutsche Allgemeine Versicherung;Rechtsschutz;2025;2;;
+wurttembergische-gemeinde-versicherung-wgv;Württembergische Gemeinde-Versicherung (WGV);Allgemeine Haftpflicht;2025;2;175404;1,14
+wurttembergische-gemeinde-versicherung-wgv;Württembergische Gemeinde-Versicherung (WGV);Kfz;2024;2;1074965;0,19
+wurttembergische-gemeinde-versicherung-wgv;Württembergische Gemeinde-Versicherung (WGV);Kfz;2025;6;1069432;0,56
+wurttembergische-gemeinde-versicherung-wgv;Württembergische Gemeinde-Versicherung (WGV);Unfall;2024;1;148720;0,67
+lpv-lebensversicherung;LPV Lebensversicherung;Leben;2024;40;1068301;3,74
+lpv-lebensversicherung;LPV Lebensversicherung;Leben;2025;30;1049960;2,86
+barmenia-allgemeine-versicherung;Barmenia Allgemeine Versicherung;Kranken;2025;1;;
+barmenia-allgemeine-versicherung;Barmenia Allgemeine Versicherung;Allgemeine Haftpflicht;2025;4;411707;0,97
+barmenia-allgemeine-versicherung;Barmenia Allgemeine Versicherung;Kfz;2024;5;237504;2,11
+barmenia-allgemeine-versicherung;Barmenia Allgemeine Versicherung;Kfz;2025;5;247758;2,02
+barmenia-allgemeine-versicherung;Barmenia Allgemeine Versicherung;Wohngebäude;2024;4;90166;4,44
+barmenia-allgemeine-versicherung;Barmenia Allgemeine Versicherung;Wohngebäude;2025;8;101192;7,91
+barmenia-allgemeine-versicherung;Barmenia Allgemeine Versicherung;Hausrat;2024;1;213097;0,47
+barmenia-allgemeine-versicherung;Barmenia Allgemeine Versicherung;Hausrat;2025;3;219117;1,37
+barmenia-allgemeine-versicherung;Barmenia Allgemeine Versicherung;Unfall;2024;2;198032;1,01
+barmenia-allgemeine-versicherung;Barmenia Allgemeine Versicherung;Unfall;2025;2;193756;1,03
+volkswagen-auto-ag;Volkswagen Auto AG;Kfz;2024;28;961555;2,91
+volkswagen-auto-ag;Volkswagen Auto AG;Kfz;2025;85;1055917;8,05
+vpv-leben;VPV Leben;Leben;2024;2;529088;0,38
+vpv-leben;VPV Leben;Leben;2025;7;503892;1,39
+die-bayerische-lebensversicherung-ag;die Bayerische Lebensversicherung AG;Leben;2024;1;232670;0,43
+die-bayerische-lebensversicherung-ag;die Bayerische Lebensversicherung AG;Leben;2025;2;239144;0,84
+verti-versicherung;VERTI Versicherung;Kfz;2024;91;1675252;5,43
+verti-versicherung;VERTI Versicherung;Kfz;2025;124;1559200;7,95
+bgv-versicherung-ag;BGV-VERSICHERUNG AG;Kfz;2024;3;805702;0,37
+bgv-versicherung-ag;BGV-VERSICHERUNG AG;Kfz;2025;6;803498;0,75
+bgv-versicherung-ag;BGV-VERSICHERUNG AG;Wohngebäude;2025;3;79487;3,77
+bgv-versicherung-ag;BGV-VERSICHERUNG AG;Rechtsschutz;2025;2;;
+bgv-versicherung-ag;BGV-VERSICHERUNG AG;Allgemeine Haftpflicht;2024;1;163933;0,61
+cosmos-versicherung;Cosmos Versicherung;Allgemeine Haftpflicht;2024;1;374486;0,27
+cosmos-versicherung;Cosmos Versicherung;Allgemeine Haftpflicht;2025;3;383732;0,78
+cosmos-versicherung;Cosmos Versicherung;Kfz;2024;20;1028207;1,95
+cosmos-versicherung;Cosmos Versicherung;Kfz;2025;44;1021568;4,31
+cosmos-versicherung;Cosmos Versicherung;Hausrat;2025;1;129809;0,77
+cosmos-versicherung;Cosmos Versicherung;Wohngebäude;2024;1;36259;2,76
+cosmos-versicherung;Cosmos Versicherung;Unfall;2024;1;151962;0,66
+rhion-versicherung;RHION Versicherung;Kfz;2024;2;541294;0,37
+rhion-versicherung;RHION Versicherung;Kfz;2025;5;635248;0,79
+rhion-versicherung;RHION Versicherung;Wohngebäude;2024;3;139239;2,15
+rhion-versicherung;RHION Versicherung;Wohngebäude;2025;6;140861;4,26
+rhion-versicherung;RHION Versicherung;Allgemeine Haftpflicht;2024;2;300419;0,67
+rhion-versicherung;RHION Versicherung;Hausrat;2024;1;128010;0,78
+europa-leben;EUROPA Leben;Leben;2024;4;477778;0,84
+europa-leben;EUROPA Leben;Leben;2025;4;465894;0,86
+helvetia-leben;Helvetia Leben;Leben;2024;1;154480;0,65
+helvetia-leben;Helvetia Leben;Leben;2025;2;152536;1,31
+wurttembergische-kranken;Württembergische Kranken;Kranken;2025;2;507884;0,39
+ergo-reisevers;ERGO Reisevers;Allgemeine Haftpflicht;2025;1;;
+nurnberger-kranken;Nürnberger Kranken;Kranken;2024;2;430565;0,46
+nurnberger-kranken;Nürnberger Kranken;Kranken;2025;9;463934;1,94
+volkswagen-versicherung;Volkswagen Versicherung;Kfz;2024;3;;
+volkswagen-versicherung;Volkswagen Versicherung;Kfz;2025;2;;
+advocard-rs;ADVOCARD RS;Rechtsschutz;2024;23;1402941;1,64
+advocard-rs;ADVOCARD RS;Rechtsschutz;2025;26;1395260;1,86
+devk-deutsche-eisenbahn-versicherung-lebensversicherungsverein;DEVK Deutsche Eisenbahn Versicherung Lebensversicherungsverein;Leben;2024;1;434536;0,23
+devk-deutsche-eisenbahn-versicherung-lebensversicherungsverein;DEVK Deutsche Eisenbahn Versicherung Lebensversicherungsverein;Leben;2025;2;417169;0,48
+bavariadirekt;Bavariadirekt;Allgemeine Haftpflicht;2024;4;347425;1,15
+bavariadirekt;Bavariadirekt;Allgemeine Haftpflicht;2025;6;377212;1,59
+bavariadirekt;Bavariadirekt;Kfz;2024;47;653038;7,2
+bavariadirekt;Bavariadirekt;Kfz;2025;123;840393;14,64
+bavariadirekt;Bavariadirekt;Unfall;2024;1;;
+bavariadirekt;Bavariadirekt;Unfall;2025;1;;
+alte-oldenburger-krankenversicherung-ag;Alte Oldenburger Krankenversicherung AG;Kranken;2024;3;154815;1,94
+alte-oldenburger-krankenversicherung-ag;Alte Oldenburger Krankenversicherung AG;Kranken;2025;1;153391;0,65
+huk-coburg-rechtsschutzversicherung;HUK-COBURG Rechtsschutzversicherung;Rechtsschutz;2024;9;1924133;0,47
+huk-coburg-rechtsschutzversicherung;HUK-COBURG Rechtsschutzversicherung;Rechtsschutz;2025;18;1939519;0,93
+ideal-leben;IDEAL Leben;Leben;2024;6;583073;1,03
+condor-leben;CONDOR Leben;Leben;2024;4;232709;1,72
+condor-leben;CONDOR Leben;Leben;2025;6;225615;2,66
+hansemerkur-allgemeine;HanseMerkur Allgemeine;Allgemeine Haftpflicht;2024;3;366280;0,82
+hansemerkur-allgemeine;HanseMerkur Allgemeine;Allgemeine Haftpflicht;2025;7;359340;1,95
+hansemerkur-allgemeine;HanseMerkur Allgemeine;Kfz;2024;23;;
+hansemerkur-allgemeine;HanseMerkur Allgemeine;Kfz;2025;19;140686;13,51
+hansemerkur-allgemeine;HanseMerkur Allgemeine;Unfall;2024;2;113920;1,76
+hansemerkur-allgemeine;HanseMerkur Allgemeine;Unfall;2025;1;112997;0,88
+hansemerkur-allgemeine;HanseMerkur Allgemeine;Wohngebäude;2024;1;;
+hansemerkur-allgemeine;HanseMerkur Allgemeine;Hausrat;2024;1;;
+haftpflichtkasse;Haftpflichtkasse;Allgemeine Haftpflicht;2024;4;1554641;0,26
+haftpflichtkasse;Haftpflichtkasse;Allgemeine Haftpflicht;2025;5;1557036;0,32
+haftpflichtkasse;Haftpflichtkasse;Hausrat;2024;10;584534;1,71
+haftpflichtkasse;Haftpflichtkasse;Hausrat;2025;7;603067;1,16
+haftpflichtkasse;Haftpflichtkasse;Unfall;2025;3;257645;1,16
+haftpflichtkasse;Haftpflichtkasse;Wohngebäude;2024;1;;
+versicherungskammer-bayern;Versicherungskammer Bayern;Allgemeine Haftpflicht;2024;2;15031;13,31
+versicherungskammer-bayern;Versicherungskammer Bayern;Allgemeine Haftpflicht;2025;7;14948;46,83
+versicherungskammer-bayern;Versicherungskammer Bayern;Kfz;2024;7;184944;3,78
+versicherungskammer-bayern;Versicherungskammer Bayern;Kfz;2025;16;187973;8,51
+versicherungskammer-bayern;Versicherungskammer Bayern;Wohngebäude;2024;4;;
+versicherungskammer-bayern;Versicherungskammer Bayern;Wohngebäude;2025;8;;
+versicherungskammer-bayern;Versicherungskammer Bayern;Unfall;2025;1;;
+signal-iduna-lebensversicherung-ag;SIGNAL IDUNA Lebensversicherung AG;Leben;2024;4;106265;3,76
+signal-iduna-lebensversicherung-ag;SIGNAL IDUNA Lebensversicherung AG;Leben;2025;5;162145;3,08
+die-bayerische-allgemeine-versicherung;die Bayerische Allgemeine Versicherung;Kranken;2025;3;;
+die-bayerische-allgemeine-versicherung;die Bayerische Allgemeine Versicherung;Allgemeine Haftpflicht;2024;5;194229;2,57
+die-bayerische-allgemeine-versicherung;die Bayerische Allgemeine Versicherung;Allgemeine Haftpflicht;2025;1;176836;0,57
+die-bayerische-allgemeine-versicherung;die Bayerische Allgemeine Versicherung;Kfz;2024;3;289923;1,03
+die-bayerische-allgemeine-versicherung;die Bayerische Allgemeine Versicherung;Kfz;2025;3;310897;0,96
+die-bayerische-allgemeine-versicherung;die Bayerische Allgemeine Versicherung;Wohngebäude;2024;5;103389;4,84
+die-bayerische-allgemeine-versicherung;die Bayerische Allgemeine Versicherung;Wohngebäude;2025;1;100752;0,99
+die-bayerische-allgemeine-versicherung;die Bayerische Allgemeine Versicherung;Hausrat;2024;3;166898;1,8
+die-bayerische-allgemeine-versicherung;die Bayerische Allgemeine Versicherung;Rechtsschutz;2024;1;;
+europa-versicherung;EUROPA Versicherung;Kfz;2024;27;709210;3,81
+europa-versicherung;EUROPA Versicherung;Kfz;2025;52;701229;7,42
+europa-versicherung;EUROPA Versicherung;Wohngebäude;2024;3;;
+europa-versicherung;EUROPA Versicherung;Wohngebäude;2025;1;;
+europa-versicherung;EUROPA Versicherung;Hausrat;2025;1;;
+arag-allgemeine-versicherung;ARAG Allgemeine Versicherung;Allgemeine Haftpflicht;2025;2;21030233;0,01
+arag-allgemeine-versicherung;ARAG Allgemeine Versicherung;Wohngebäude;2024;3;43408;6,91
+arag-allgemeine-versicherung;ARAG Allgemeine Versicherung;Wohngebäude;2025;4;44351;9,02
+arag-allgemeine-versicherung;ARAG Allgemeine Versicherung;Hausrat;2024;3;196133;1,53
+arag-allgemeine-versicherung;ARAG Allgemeine Versicherung;Hausrat;2025;4;199264;2,01
+arag-allgemeine-versicherung;ARAG Allgemeine Versicherung;Unfall;2025;1;20793459;0
+arag-allgemeine-versicherung;ARAG Allgemeine Versicherung;Rechtsschutz;2024;7;;
+arag-allgemeine-versicherung;ARAG Allgemeine Versicherung;Rechtsschutz;2025;3;;
+garanta-versicherung;GARANTA Versicherung;Kfz;2024;3;492723;0,61
+garanta-versicherung;GARANTA Versicherung;Kfz;2025;6;505185;1,19
+devk-rechtsschutz;DEVK Rechtsschutz;Rechtsschutz;2024;22;1232155;1,79
+devk-rechtsschutz;DEVK Rechtsschutz;Rechtsschutz;2025;52;1217090;4,27
+deutsche-lebensversicherung;Deutsche Lebensversicherung;Leben;2025;1;609790;0,16
+sparkassen-versicherung-sachsen-allgemeine;Sparkassen-Versicherung Sachsen Allgemeine;Allgemeine Haftpflicht;2025;2;154154;1,3
+sparkassen-versicherung-sachsen-allgemeine;Sparkassen-Versicherung Sachsen Allgemeine;Kfz;2024;8;205867;3,89
+sparkassen-versicherung-sachsen-allgemeine;Sparkassen-Versicherung Sachsen Allgemeine;Kfz;2025;5;192990;2,59
+hamburger-feuerkasse;Hamburger Feuerkasse;Wohngebäude;2024;2;143562;1,39
+hamburger-feuerkasse;Hamburger Feuerkasse;Wohngebäude;2025;2;140085;1,43
+gvv-kommunalversicherung-vvag;GVV Kommunalversicherung VVaG;Allgemeine Haftpflicht;2024;4;4161;96,13
+gvv-kommunalversicherung-vvag;GVV Kommunalversicherung VVaG;Allgemeine Haftpflicht;2025;5;4192;119,27
+gvv-kommunalversicherung-vvag;GVV Kommunalversicherung VVaG;Kfz;2024;2;177483;1,13
+gvv-kommunalversicherung-vvag;GVV Kommunalversicherung VVaG;Kfz;2025;5;186178;2,69
+vrk-krankenversicherung-ag;VRK Krankenversicherung AG;Kranken;2024;2;167080;1,2
+uelzener-allgemeine-versicherung;Uelzener Allgemeine Versicherung;Allgemeine Haftpflicht;2024;1;244191;0,41
+uelzener-allgemeine-versicherung;Uelzener Allgemeine Versicherung;Allgemeine Haftpflicht;2025;1;232749;0,43
+dfv-deutsche-familienversicherung;DFV Deutsche Familienversicherung;Kranken;2024;22;;
+dfv-deutsche-familienversicherung;DFV Deutsche Familienversicherung;Kranken;2025;17;;
+dfv-deutsche-familienversicherung;DFV Deutsche Familienversicherung;Allgemeine Haftpflicht;2025;1;;
+dfv-deutsche-familienversicherung;DFV Deutsche Familienversicherung;Unfall;2024;1;;
+dfv-deutsche-familienversicherung;DFV Deutsche Familienversicherung;Unfall;2025;1;;
+skandia-leben;Skandia Leben;Leben;2024;26;191205;13,6
+skandia-leben;Skandia Leben;Leben;2025;19;179539;10,58
+feuersozietat;Feuersozietät;Allgemeine Haftpflicht;2024;4;175056;2,28
+feuersozietat;Feuersozietät;Allgemeine Haftpflicht;2025;2;174028;1,15
+feuersozietat;Feuersozietät;Kfz;2024;4;171806;2,33
+feuersozietat;Feuersozietät;Kfz;2025;3;179280;1,67
+feuersozietat;Feuersozietät;Wohngebäude;2024;7;90550;7,73
+feuersozietat;Feuersozietät;Wohngebäude;2025;3;90076;3,33
+feuersozietat;Feuersozietät;Hausrat;2024;2;121379;1,65
+hansemerkur-speziale;HanseMerkur Speziale;Kranken;2025;6;7988567;0,08
+deurag-deutsche-rs;DEURAG Deutsche RS;Rechtsschutz;2024;31;1112122;2,79
+deurag-deutsche-rs;DEURAG Deutsche RS;Rechtsschutz;2025;27;1093281;2,47
+offentliche-feuerversicherung-sachsen-anhalt;Öffentliche Feuerversicherung Sachsen-Anhalt;Allgemeine Haftpflicht;2025;1;128927;0,78
+offentliche-feuerversicherung-sachsen-anhalt;Öffentliche Feuerversicherung Sachsen-Anhalt;Kfz;2024;2;272244;0,73
+offentliche-feuerversicherung-sachsen-anhalt;Öffentliche Feuerversicherung Sachsen-Anhalt;Kfz;2025;4;280652;1,43
+offentliche-feuerversicherung-sachsen-anhalt;Öffentliche Feuerversicherung Sachsen-Anhalt;Wohngebäude;2024;2;50594;3,95
+s-direktversicherung;S Direktversicherung;Kfz;2024;17;488660;3,48
+s-direktversicherung;S Direktversicherung;Kfz;2025;43;519063;8,28
+vrk-sachversicherung-ag;VRK Sachversicherung AG;Kfz;2024;4;407180;0,98
+vrk-sachversicherung-ag;VRK Sachversicherung AG;Kfz;2025;5;402667;1,24
+vrk-sachversicherung-ag;VRK Sachversicherung AG;Hausrat;2025;1;160961;0,62
+vrk-sachversicherung-ag;VRK Sachversicherung AG;Wohngebäude;2024;4;54447;7,35
+concordia-oeco-leben;Concordia Oeco Leben;Leben;2024;1;158836;0,63
+helvetia;Helvetia;Kfz;2025;1;;
+helvetia;Helvetia;Wohngebäude;2025;1;;
+munchener-verein-leben;Münchener Verein Leben;Leben;2024;3;126480;2,37
+munchener-verein-leben;Münchener Verein Leben;Leben;2025;2;125307;1,6
+interrisk-versicherung;Interrisk Versicherung;Allgemeine Haftpflicht;2025;2;;
+interrisk-versicherung;Interrisk Versicherung;Wohngebäude;2024;5;141957;3,52
+interrisk-versicherung;Interrisk Versicherung;Wohngebäude;2025;1;137299;0,73
+interrisk-versicherung;Interrisk Versicherung;Unfall;2024;1;547166;0,18
+interrisk-versicherung;Interrisk Versicherung;Unfall;2025;3;544411;0,55
+interrisk-versicherung;Interrisk Versicherung;Hausrat;2024;1;182493;0,55
+wwk-allgemeine-versicherung;WWK Allgemeine Versicherung;Allgemeine Haftpflicht;2025;1;142916;0,7
+wwk-allgemeine-versicherung;WWK Allgemeine Versicherung;Kfz;2025;3;199081;1,51
+wwk-allgemeine-versicherung;WWK Allgemeine Versicherung;Hausrat;2025;1;96701;1,03
+wwk-allgemeine-versicherung;WWK Allgemeine Versicherung;Unfall;2024;1;322943;0,31
+wwk-allgemeine-versicherung;WWK Allgemeine Versicherung;Unfall;2025;3;322416;0,93
+universa-leben;Universa Leben;Leben;2025;4;162835;2,46
+adler-versicherung-ag;Adler Versicherung AG;Allgemeine Haftpflicht;2025;1;;
+adler-versicherung-ag;Adler Versicherung AG;Wohngebäude;2024;5;81561;6,13
+adler-versicherung-ag;Adler Versicherung AG;Wohngebäude;2025;4;80798;4,95
+adler-versicherung-ag;Adler Versicherung AG;Hausrat;2025;2;115315;1,73
+adler-versicherung-ag;Adler Versicherung AG;Unfall;2024;1;111977;0,89
+vrk-lebensversicherung;VRK Lebensversicherung;Leben;2024;1;194599;0,51
+vrk-lebensversicherung;VRK Lebensversicherung;Leben;2025;1;189461;0,53
+auxilia-rs;Auxilia RS;Rechtsschutz;2024;17;695428;2,44
+auxilia-rs;Auxilia RS;Rechtsschutz;2025;8;725693;1,1
+ergo-direkt;ERGO Direkt;Kfz;2024;4;;
+ergo-direkt;ERGO Direkt;Kfz;2025;4;;
+ergo-direkt;ERGO Direkt;Hausrat;2025;1;;
+ergo-direkt;ERGO Direkt;Wohngebäude;2024;1;;
+ergo-direkt;ERGO Direkt;Unfall;2024;5;179064;2,79
+ergo-direkt;ERGO Direkt;Rechtsschutz;2024;2;;
+envivas-kranken;Envivas Kranken;Kranken;2024;5;447299;1,12
+envivas-kranken;Envivas Kranken;Kranken;2025;5;449523;1,11
+stuttgarter-versicherung;Stuttgarter Versicherung;Unfall;2024;3;537703;0,56
+stuttgarter-versicherung;Stuttgarter Versicherung;Unfall;2025;7;532795;1,31
+stuttgarter-versicherung;Stuttgarter Versicherung;Allgemeine Haftpflicht;2024;1;;
+lippische-landesbrand-ag;Lippische Landesbrand AG;Kfz;2024;2;224066;0,89
+lippische-landesbrand-ag;Lippische Landesbrand AG;Kfz;2025;6;228381;2,63
+lippische-landesbrand-ag;Lippische Landesbrand AG;Wohngebäude;2024;2;49527;4,04
+concordia-kranken;Concordia Kranken;Kranken;2024;2;151240;1,32
+concordia-kranken;Concordia Kranken;Kranken;2025;15;189138;7,93
+devk-krankenversicherung-ag;DEVK Krankenversicherung -AG;Kranken;2024;2;492880;0,41
+devk-krankenversicherung-ag;DEVK Krankenversicherung -AG;Kranken;2025;7;495529;1,41
+janitos-versicherung;Janitos Versicherung;Allgemeine Haftpflicht;2024;1;194886;0,51
+janitos-versicherung;Janitos Versicherung;Allgemeine Haftpflicht;2025;2;186275;1,07
+janitos-versicherung;Janitos Versicherung;Kfz;2024;7;174947;4
+janitos-versicherung;Janitos Versicherung;Kfz;2025;7;117133;5,98
+janitos-versicherung;Janitos Versicherung;Wohngebäude;2024;2;;
+janitos-versicherung;Janitos Versicherung;Wohngebäude;2025;1;;
+janitos-versicherung;Janitos Versicherung;Unfall;2025;1;167061;0,6
+by-die-bayerische-lebensversicherung-vvag;BY die Bayerische Lebensversicherung VVaG;Leben;2024;2;112585;1,78
+by-die-bayerische-lebensversicherung-vvag;BY die Bayerische Lebensversicherung VVaG;Leben;2025;2;110208;1,81
+mecklenburgische-leben;Mecklenburgische Leben;Leben;2025;1;166026;0,6
+offentliche-lebensversicherung-sachsen-anhalt;Öffentliche Lebensversicherung Sachsen-Anhalt;Leben;2024;1;278967;0,36
+offentliche-lebensversicherung-sachsen-anhalt;Öffentliche Lebensversicherung Sachsen-Anhalt;Leben;2025;1;277405;0,36
+saarland-feuerversicherung;Saarland Feuerversicherung;Allgemeine Haftpflicht;2025;1;69936;1,43
+saarland-feuerversicherung;Saarland Feuerversicherung;Kfz;2025;1;124958;0,8
+saarland-feuerversicherung;Saarland Feuerversicherung;Hausrat;2025;1;;
+saarland-feuerversicherung;Saarland Feuerversicherung;Wohngebäude;2024;1;68739;1,45
+credit-life-ag;Credit Life AG;Leben;2025;5;732703;0,68
+neodigital-auto;NEODIGITAL Auto;Kfz;2024;9;;
+neodigital-auto;NEODIGITAL Auto;Kfz;2025;96;222841;43,08
+frankfurt-munchener;Frankfurt Münchener;Leben;2024;4;192942;2,07
+frankfurt-munchener;Frankfurt Münchener;Leben;2025;11;180424;6,1
+athora-lv-ag;Athora LV AG;Leben;2024;3;163134;1,84
+volkswohl-bund-sach;Volkswohl-Bund Sach;Allgemeine Haftpflicht;2024;2;114437;1,75
+volkswohl-bund-sach;Volkswohl-Bund Sach;Allgemeine Haftpflicht;2025;1;117393;0,85
+volkswohl-bund-sach;Volkswohl-Bund Sach;Kfz;2024;1;;
+volkswohl-bund-sach;Volkswohl-Bund Sach;Kfz;2025;2;;
+volkswohl-bund-sach;Volkswohl-Bund Sach;Hausrat;2024;1;;
+volkswohl-bund-sach;Volkswohl-Bund Sach;Unfall;2024;1;178523;0,56
+ammerlander-versicherung;Ammerländer Versicherung;Wohngebäude;2025;1;;
+ammerlander-versicherung;Ammerländer Versicherung;Hausrat;2024;3;806428;0,37
+ammerlander-versicherung;Ammerländer Versicherung;Hausrat;2025;10;855673;1,17
+ammerlander-versicherung;Ammerländer Versicherung;Unfall;2025;1;;
+neue-rechtsschutz;Neue Rechtsschutz;Rechtsschutz;2024;5;392704;1,27
+neue-rechtsschutz;Neue Rechtsschutz;Rechtsschutz;2025;8;384362;2,08
+grundeigentumer-versicherung;GRUNDEIGENTÜMER-Versicherung;Allgemeine Haftpflicht;2024;2;249770;0,8
+grundeigentumer-versicherung;GRUNDEIGENTÜMER-Versicherung;Allgemeine Haftpflicht;2025;1;265534;0,38
+grundeigentumer-versicherung;GRUNDEIGENTÜMER-Versicherung;Wohngebäude;2024;2;90776;2,2
+grundeigentumer-versicherung;GRUNDEIGENTÜMER-Versicherung;Wohngebäude;2025;4;97782;4,09
+inter-lebensversicherung-ag;INTER Lebensversicherung AG;Leben;2024;5;92534;5,4
+inter-lebensversicherung-ag;INTER Lebensversicherung AG;Leben;2025;3;89440;3,35
+badische-gemeinde-versicherungs-verband;Badische Gemeinde-Versicherungs-Verband;Kfz;2025;1;;
+inter-allgemeine-versicherung;INTER Allgemeine Versicherung;Kfz;2025;1;;
+inter-allgemeine-versicherung;INTER Allgemeine Versicherung;Allgemeine Haftpflicht;2024;1;107805;0,93
+inter-allgemeine-versicherung;INTER Allgemeine Versicherung;Wohngebäude;2024;1;19961;5,01
+fahrlehrerversicherung;Fahrlehrerversicherung;Kfz;2025;2;334098;0,6
+fahrlehrerversicherung;Fahrlehrerversicherung;Wohngebäude;2025;1;;
+vpv-allgemeine-versicherung;VPV Allgemeine Versicherung;Allgemeine Haftpflicht;2024;1;152621;0,66
+vpv-allgemeine-versicherung;VPV Allgemeine Versicherung;Allgemeine Haftpflicht;2025;1;150418;0,66
+vpv-allgemeine-versicherung;VPV Allgemeine Versicherung;Wohngebäude;2025;1;65074;1,54
+vpv-allgemeine-versicherung;VPV Allgemeine Versicherung;Hausrat;2025;2;133220;1,5
+axa-easy;AXA Easy;Kfz;2024;14;256518;5,46
+axa-easy;AXA Easy;Kfz;2025;19;234343;8,11
+axa-easy;AXA Easy;Unfall;2025;1;;
+ostangler-brandgilde;Ostangler Brandgilde;Allgemeine Haftpflicht;2024;1;;
+hdna-vvag;HDNA VVaG;Kfz;2024;4;56652;7,06
+hdna-vvag;HDNA VVaG;Kfz;2025;7;59938;11,68
+pvag-polizeiversicherung;PVAG Polizeiversicherung;Wohngebäude;2025;1;33594;2,98
+pvag-polizeiversicherung;PVAG Polizeiversicherung;Unfall;2025;1;331963;0,3
+pvag-polizeiversicherung;PVAG Polizeiversicherung;Allgemeine Haftpflicht;2024;1;;
+munchener-verein-allgemeine;Münchener Verein Allgemeine;Kranken;2025;1;;
+wurzburger-versicherung;Würzburger Versicherung;Kranken;2025;1;;
+wurzburger-versicherung;Würzburger Versicherung;Unfall;2024;2;;
+wurzburger-versicherung;Würzburger Versicherung;Unfall;2025;1;;
+nv-versicherungen;NV-VERSICHERUNGEN;Allgemeine Haftpflicht;2024;1;241018;0,41
+nv-versicherungen;NV-VERSICHERUNGEN;Allgemeine Haftpflicht;2025;1;236445;0,42
+nv-versicherungen;NV-VERSICHERUNGEN;Kfz;2025;1;;
+nv-versicherungen;NV-VERSICHERUNGEN;Unfall;2024;1;66159;1,51
+nv-versicherungen;NV-VERSICHERUNGEN;Unfall;2025;1;68458;1,46
+ottonova-kranken;Ottonova Kranken;Kranken;2024;2;45614;4,38
+ottonova-kranken;Ottonova Kranken;Kranken;2025;9;52712;17,07
+gvv-direktversicherung;GVV Direktversicherung;Kfz;2024;3;162920;1,84
+gvv-direktversicherung;GVV Direktversicherung;Kfz;2025;7;166538;4,2
+gvv-direktversicherung;GVV Direktversicherung;Wohngebäude;2025;1;;
+nurnberger-beamten-allgemeine-versicherung;Nürnberger Beamten Allgemeine Versicherung;Unfall;2024;1;60118;1,66
+andsafe-ag;Andsafe AG;Allgemeine Haftpflicht;2024;4;;
+andsafe-ag;Andsafe AG;Allgemeine Haftpflicht;2025;8;116760;6,85
+andsafe-ag;Andsafe AG;Kfz;2025;1;;
+andsafe-ag;Andsafe AG;Wohngebäude;2024;1;;
+andsafe-ag;Andsafe AG;Wohngebäude;2025;1;;
+andsafe-ag;Andsafe AG;Hausrat;2025;2;;
+frankfurter-leben;Frankfurter Leben;Leben;2024;5;76147;6,57
+frankfurter-leben;Frankfurter Leben;Leben;2025;2;70768;2,83
+dortmunder-leben;Dortmunder Leben;Leben;2024;1;32091;3,12
+dortmunder-leben;Dortmunder Leben;Leben;2025;1;38229;2,62
+entis-lv-ag;ENTIS LV AG;Leben;2024;8;55625;14,38
+entis-lv-ag;ENTIS LV AG;Leben;2025;1;50641;1,97
+dmb-rechtsschutz;DMB Rechtsschutz;Rechtsschutz;2024;6;858481;0,7
+dmb-rechtsschutz;DMB Rechtsschutz;Rechtsschutz;2025;7;874826;0,8
+bayerische-hausbesitzer;Bayerische Hausbesitzer;Wohngebäude;2024;2;35448;5,64
+mvk-versicherung;MVK Versicherung;Allgemeine Haftpflicht;2025;3;;
+mvk-versicherung;MVK Versicherung;Rechtsschutz;2025;1;;
+mvk-versicherung;MVK Versicherung;Hausrat;2024;3;;
+mvk-versicherung;MVK Versicherung;Unfall;2024;2;;
+gvo-gegenseitigkeit;GVO Gegenseitigkeit;Allgemeine Haftpflicht;2024;3;;
+gvo-gegenseitigkeit;GVO Gegenseitigkeit;Allgemeine Haftpflicht;2025;1;;
+gvo-gegenseitigkeit;GVO Gegenseitigkeit;Wohngebäude;2024;6;24004;25
+gvo-gegenseitigkeit;GVO Gegenseitigkeit;Wohngebäude;2025;3;;
+gvo-gegenseitigkeit;GVO Gegenseitigkeit;Hausrat;2024;2;;
+neodigital-versicherung;NEODIGITAL Versicherung;Allgemeine Haftpflicht;2024;3;249110;1,2
+neodigital-versicherung;NEODIGITAL Versicherung;Allgemeine Haftpflicht;2025;12;287582;4,17
+neodigital-versicherung;NEODIGITAL Versicherung;Wohngebäude;2024;1;;
+neodigital-versicherung;NEODIGITAL Versicherung;Wohngebäude;2025;3;;
+neodigital-versicherung;NEODIGITAL Versicherung;Hausrat;2024;1;;
+neodigital-versicherung;NEODIGITAL Versicherung;Hausrat;2025;4;;
+neodigital-versicherung;NEODIGITAL Versicherung;Unfall;2025;3;;
+neodigital-versicherung;NEODIGITAL Versicherung;Kfz;2024;9;;
+vigo-kranken;Vigo Kranken;Kranken;2025;14;54623;25,63
+waldenburger-versicherung;Waldenburger Versicherung;Wohngebäude;2025;1;;
+waldenburger-versicherung;Waldenburger Versicherung;Hausrat;2024;1;;
+waldenburger-versicherung;Waldenburger Versicherung;Hausrat;2025;3;;
+astra-versicherung;Astra Versicherung;Kranken;2025;6;;
+gothaer-versicherungsbank-vvag;Gothaer Versicherungsbank VVaG;Allgemeine Haftpflicht;2024;1;;
+euro-aviation;Euro-Aviation;Unfall;2024;1;;
+freeyou;FREEYOU;Kfz;2024;8;;
+freeyou;FREEYOU;Kfz;2025;4;;
+nexible-versicherung-ag;NEXIBLE Versicherung AG;Kfz;2024;5;;
+nexible-versicherung-ag;NEXIBLE Versicherung AG;Kfz;2025;1;;
+lbn;LBN;Hausrat;2024;1;96634;1,03
+lbn;LBN;Hausrat;2025;1;93710;1,07
+docura-vvag;DOCURA VVaG;Wohngebäude;2025;1;;
+vrk-versicherungsverein-auf-gegenseitigkeit-im-raum-der-kirchen;VRK Versicherungsverein auf Gegenseitigkeit im Raum der Kirchen;Unfall;2024;1;;
+vrk-versicherungsverein-auf-gegenseitigkeit-im-raum-der-kirchen;VRK Versicherungsverein auf Gegenseitigkeit im Raum der Kirchen;Unfall;2025;1;;
+vrk-versicherungsverein-auf-gegenseitigkeit-im-raum-der-kirchen;VRK Versicherungsverein auf Gegenseitigkeit im Raum der Kirchen;Kfz;2024;6;;
+schleswiger-versicherungsverein;Schleswiger Versicherungsverein;Wohngebäude;2024;3;;
+schleswiger-versicherungsverein;Schleswiger Versicherungsverein;Wohngebäude;2025;1;;
+schleswiger-versicherungsverein;Schleswiger Versicherungsverein;Hausrat;2024;1;;
+alte-oldenburger-krankenversicherung-vvag;Alte Oldenburger Krankenversicherung VVaG;Kranken;2024;3;154815;1,94
+alte-oldenburger-krankenversicherung-vvag;Alte Oldenburger Krankenversicherung VVaG;Kranken;2025;1;153391;0,65
+barmenia-versicherung;Barmenia Versicherung;Wohngebäude;2024;1;;
+darag-deutschland;DARAG Deutschland;Kfz;2025;1;;
+hdi-haftpflichtverband-der-deutschen-industrie;HDI Haftpflichtverband der Deutschen Industrie;Kfz;2024;2;;
+signal-iduna-unfall;SIGNAL IDUNA Unfall;Unfall;2025;2;;
+hansemerkur-krankenversicherung-a-g;HanseMerkur Krankenversicherung a.G.;Kranken;2024;31;1599647;1,94
+hansemerkur-krankenversicherung-a-g;HanseMerkur Krankenversicherung a.G.;Kranken;2025;96;1623916;5,91
+vhv-vereinigte-hannoversche-versicherung-a-g;VHV Vereinigte Hannoversche Versicherung a.G.;Kfz;2024;6;;
+kuk-hannover;KUK Hannover;Kranken;2024;1;1164;85,91
+element;Element;Allgemeine Haftpflicht;2024;1;;
+element;Element;Allgemeine Haftpflicht;2025;1;;
+element;Element;Wohngebäude;2024;1;;
+element;Element;Wohngebäude;2025;5;;
+element;Element;Unfall;2024;1;;
+element;Element;Unfall;2025;2;;
+element;Element;Rechtsschutz;2024;4;;
+element;Element;Rechtsschutz;2025;6;;
+element;Element;Hausrat;2024;1;;

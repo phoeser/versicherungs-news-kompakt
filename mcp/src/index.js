@@ -2,15 +2,24 @@
 // Liest die öffentliche Versicherer-Datenbank (daten/versicherer.json) und stellt sie
 // über MCP (Streamable HTTP, zustandslos, JSON-Antworten) unter /mcp bereit.
 
-const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.1.0' };
+const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.3.0' };
 const PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const SITE = 'https://versicherungs-news-kompakt.de';
 const CACHE_MS = 10 * 60 * 1000;
 
-const INSTRUCTIONS = `Versicherer-Datenbank von Versicherungs News Kompakt (versicherungs-news-kompakt.de): Steckbriefe der Versicherungsgruppen in Deutschland mit Sitz, Rechtsform, Leitung, Sparten, Marken, Beitragseinnahmen, Wachstum, Kunden, Mitarbeitenden und Ergebnis. Jede Zahl hat ein Geschäftsjahr und eine Quelle. Beträge in Mio. Euro. Für Überblicke vnk_versicherer_suche oder vnk_ranking, für Details vnk_versicherer, für Gegenüberstellungen vnk_vergleich, für Marktzahlen (BaFin) vnk_markt. Fehlende Werte sind null und stehen unter "offen": nicht schätzen, sondern als offen benennen. Dazu die Kennzahlen aller rund 540 Einzelgesellschaften (Versicherer, Pensionskassen, Pensionsfonds) aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik: Beiträge, Wachstum, Combined Ratio, Schaden- und Kostenquoten, Abschluss- und Verwaltungskostenquoten, Storno, Verzinsung, Verträge und Durchschnittsbeitrag je Sparte (Kfz-Haftpflicht, Kasko, Haftpflicht, Unfall, Wohngebäude, Hausrat, Rechtsschutz u. a.), Beschwerden je 100.000 Verträge. Einzelgesellschaften: vnk_gesellschaft_suche und vnk_gesellschaft; Vergleiche innerhalb einer Sparte: vnk_spartenvergleich und vnk_kennzahl_ranking; Marktwerte: vnk_marktwerte; Beschwerden: vnk_beschwerden; Konzernstruktur: vnk_gruppe_gesellschaften; Definitionen: vnk_kennzahlen_definitionen. Vergleiche nur innerhalb derselben Art bzw. Sparte ziehen. Vor dem Zitieren vnk_zitierregeln beachten.`;
+const INSTRUCTIONS = `Versicherer-Datenbank von Versicherungs News Kompakt (versicherungs-news-kompakt.de): Steckbriefe der Versicherungsgruppen in Deutschland mit Sitz, Rechtsform, Leitung, Sparten, Marken, Beitragseinnahmen, Wachstum, Kunden, Mitarbeitenden und Ergebnis. Jede Zahl hat ein Geschäftsjahr und eine Quelle. Beträge in Mio. Euro. Für Überblicke vnk_versicherer_suche oder vnk_ranking, für Details vnk_versicherer, für Gegenüberstellungen vnk_vergleich, für Marktzahlen (BaFin) vnk_markt. Fehlende Werte sind null und stehen unter "offen": nicht schätzen, sondern als offen benennen. Dazu die Kennzahlen aller rund 540 Einzelgesellschaften (Versicherer, Pensionskassen, Pensionsfonds) aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik: Beiträge, Wachstum, Combined Ratio, Schaden- und Kostenquoten, Abschluss- und Verwaltungskostenquoten, Storno, Verzinsung, Verträge und Durchschnittsbeitrag je Sparte (Kfz-Haftpflicht, Kasko, Haftpflicht, Unfall, Wohngebäude, Hausrat, Rechtsschutz u. a.), Beschwerden je 100.000 Verträge. Einzelgesellschaften: vnk_gesellschaft_suche und vnk_gesellschaft; Vergleiche innerhalb einer Sparte: vnk_spartenvergleich und vnk_kennzahl_ranking; Marktwerte: vnk_marktwerte; Beschwerden: vnk_beschwerden; Konzernstruktur: vnk_gruppe_gesellschaften; Definitionen: vnk_kennzahlen_definitionen; fertige Ranglisten (Combined Ratio je Sparte, Solvenz, Kosten, Beschwerden): vnk_rangliste; Entwicklung 2021 bis 2025: vnk_zeitreihe. Vergleiche nur innerhalb derselben Art bzw. Sparte ziehen. Vor dem Zitieren vnk_zitierregeln beachten.`;
 
 let cache = { at: 0, data: null };
 let gcache = { at: 0, data: null };
+let rcache = { at: 0, data: null };
+async function loadRL(env) {
+  if (rcache.data && Date.now() - rcache.at < CACHE_MS) return rcache.data;
+  const u = env.DATA_URL ? env.DATA_URL.replace(/versicherer\.json$/, 'ranglisten.json') : `${SITE}/daten/ranglisten.json`;
+  const res = await fetch(u, { headers: { accept: 'application/json' } });
+  if (!res.ok) { if (rcache.data) return rcache.data; throw new Error(`Ranglisten nicht erreichbar (HTTP ${res.status})`); }
+  rcache = { at: Date.now(), data: await res.json() };
+  return rcache.data;
+}
 async function loadGes(env) {
   if (gcache.data && Date.now() - gcache.at < CACHE_MS) return gcache.data;
   const u = env.GES_URL || (env.DATA_URL ? env.DATA_URL.replace(/versicherer\.json$/, 'gesellschaften.json') : `${SITE}/daten/gesellschaften.json`);
@@ -216,6 +225,18 @@ const TOOLS_G = [
   { name: 'vnk_regional', title: 'Versicherer nach Region',
     description: 'Gesellschaften nach Bundesland oder Ort des Sitzes: Anzahl je Art und Beitragssumme 2025, oder Liste der Gesellschaften in einem Bundesland bzw. Ort.',
     inputSchema: { type: 'object', properties: { bundesland: { type: 'string', description: 'Optional, z. B. BY' }, ort: { type: 'string', description: 'Optional, z. B. Köln' } } } },
+  { name: 'vnk_rangliste', title: 'Fertige Ranglisten der Website',
+    description: 'Die redaktionellen Ranglisten von versicherungs-news-kompakt.de/versicherer/ranglisten/: Combined Ratio je Sach-Sparte (Kfz-Haftpflicht, Kasko, Wohngebäude, Hausrat, Haftpflicht, Unfall, Rechtsschutz), Solvenzquoten, Kosten- und Stornoquoten, Nettoverzinsung, Wachstum und Beschwerden je Sparte, jeweils mit Auswahlregel, Marktwert und Link. Ohne Angabe: Verzeichnis aller Ranglisten mit den ersten drei Plätzen. Gut als Grundlage für Podcast-Themen und Whitepaper.',
+    inputSchema: { type: 'object', properties: {
+      rangliste: { type: 'string', description: 'Slug oder Stichwort, z. B. "kfz-haftpflicht-combined-ratio", "Solvenz Leben", "Beschwerden Kfz"' },
+      thema: { type: 'string', description: 'Optional als Filter fürs Verzeichnis: Schaden/Unfall, Leben, Kranken, Beschwerden' },
+      teil: { type: 'string', enum: ['alle', 'spitze', 'ende'], default: 'alle', description: 'spitze = beste Plätze, ende = schwächste Plätze' },
+      limit: { type: 'integer', minimum: 1, maximum: 200, default: 200 } } } },
+  { name: 'vnk_zeitreihe', title: 'Entwicklung über fünf Jahre',
+    description: 'Zeitreihe 2021 bis 2025 aus den BaFin-Erstversicherungsstatistiken: für eine Gesellschaft Beiträge, Kapitalanlagen, Nettoverzinsung und die Kennzahlen ihrer Art (Combined Ratio, Schaden- und Kostenquote; Storno- und Kostenquoten Leben; versicherte Personen PKV) plus Combined Ratio, Beiträge und Verträge je Sach-Sparte und die Marktwerte zum Vergleich. Ohne Gesellschaft, mit sparte: die Marktentwicklung dieser Art oder Sach-Sparte. Jahre ohne Wert fehlen (Gründung, Umbenennung, Fusion).',
+    inputSchema: { type: 'object', properties: {
+      gesellschaft: { type: 'string', description: 'Name, ID oder BaFin-Nummer' },
+      sparte: { type: 'string', description: 'Ohne gesellschaft: Art (leben, kranken, schaden_unfall) oder Sach-Sparte (kfz_haftpflicht, wohngebaeude …) für die Marktreihe' } } } },
   { name: 'vnk_kennzahlen_definitionen', title: 'Definitionen der Kennzahlen',
     description: 'Definition jeder Kennzahl der Datenbank (z. B. Combined Ratio, Kostenquote, Stornoquote, Nettoverzinsung, Beschwerdequote), mit Quelle und Berechnung.',
     inputSchema: { type: 'object', properties: { kennzahl: { type: 'string', description: 'Optional: nur diese Kennzahl' } } } },
@@ -355,6 +376,37 @@ async function callToolG(name, args, env) {
         r[k].nach_art[G.typen[g.typ]] = (r[k].nach_art[G.typen[g.typ]] || 0) + 1;
       }
       return { stand: G.stand, jahr: 2025, nach_bundesland: Object.fromEntries(Object.entries(r).sort((a, b) => b[1].beitraege_mio_eur - a[1].beitraege_mio_eur)), hinweis: 'Sitz der Geschäftsleitung laut BaFin; Beiträge der Einzelgesellschaften inkl. Rückversicherer.' };
+    }
+    case 'vnk_rangliste': {
+      const R = await loadRL(env);
+      const kurz = r => ({ slug: r.slug, titel: r.titel, thema: r.thema, besser: r.besser, markt: r.markt, anzahl: r.rangliste.length, top3: r.rangliste.slice(0, 3).map(x => `${x.name} ${x.wert}`), seite: r.seite });
+      if (!args.rangliste) {
+        const t = args.thema ? norm(args.thema) : null;
+        return { stand: R.stand, jahr: R.jahr, ranglisten: R.ranglisten.filter(r => !t || norm(r.thema).includes(t)).map(kurz), hinweis: 'Mit rangliste: "<slug>" die ganze Liste abrufen.' };
+      }
+      const q = norm(args.rangliste), w = q.split(/[^a-z0-9]+/).filter(Boolean);
+      const r = R.ranglisten.find(x => x.slug === q) || R.ranglisten.map(x => ({ x, s: w.filter(t => norm(x.slug + ' ' + x.titel + ' ' + x.thema).includes(t)).length })).filter(o => o.s === w.length).sort((a, b) => a.x.slug.length - b.x.slug.length)[0]?.x;
+      if (!r) return { fehler: `Keine Rangliste zu "${args.rangliste}".`, ranglisten: R.ranglisten.map(x => x.slug) };
+      const n = Math.min(Math.max(args.limit || 200, 1), 200);
+      const liste = args.teil === 'ende' ? r.rangliste.slice(-n).reverse() : r.rangliste.slice(0, n);
+      return { ...r, rangliste: liste, teil: args.teil || 'alle', quelle: 'BaFin-Erstversicherungsstatistik bzw. BaFin-Beschwerdestatistik, Solvenzquoten aus den SFCR-Berichten der Gesellschaften. Quellen je Wert auf den Seiten der Gesellschaften.' };
+    }
+    case 'vnk_zeitreihe': {
+      const MZ = G.markt.zeitreihe || {}, MZZ = G.markt.zeitreihe_zweige || {};
+      const QZ = ['st2021', 'st2022', 'st2023', 'st2024', 'st2025'];
+      const zwText = o => Object.fromEntries(Object.entries(o || {}).map(([z, w]) => [G.zweige[z] || z, Object.fromEntries(Object.entries(w).map(([j, v]) => [j, { beitraege_mio_eur: v.b ?? null, combined_ratio_brutto: v.cr ?? null, vertraege_tsd: v.n ?? null }]))]));
+      if (!args.gesellschaft) {
+        if (!args.sparte) return { fehler: 'Bitte gesellschaft oder sparte angeben.', arten: G.typen };
+        const sel = spartenAuswahl(G, args.sparte);
+        if (!sel) return unbekannteSparte(G, args.sparte);
+        return { sparte: sel.label, markt: sel.zweig ? zwText({ [sel.zweig]: MZZ[sel.zweig] })[G.zweige[sel.zweig]] : MZ[sel.typ] ?? null, einheit: 'Mio. EUR; Quoten in Prozent', quellen: quellenG(G, QZ), hinweis: HINWEIS_G };
+      }
+      const g = findeG(G, args.gesellschaft);
+      if (!g) return { fehler: `Keine Gesellschaft zu "${args.gesellschaft}" gefunden. Tipp: vnk_gesellschaft_suche nutzen.` };
+      if (!g.zeitreihe) return { ...kurzG(G, g), fehler: 'Für diese Gesellschaft gibt es keine Zeitreihe (weniger als zwei Jahre in der BaFin-Statistik).' };
+      const zr = g.zeitreihe, js = Object.keys(zr).sort(), a = zr[js[0]], b = zr[js[js.length - 1]];
+      const entw = a.verd_bbe && b.verd_bbe ? { von: js[0], bis: js[js.length - 1], beitraege_veraenderung_prozent: Math.round((b.verd_bbe / a.verd_bbe - 1) * 1000) / 10 } : null;
+      return { ...kurzG(G, g), zeitreihe: zr, entwicklung: entw, sparten: zwText(g.zeitreihe_zweige), markt: MZ[g.typ] ?? null, einheit: 'Mio. EUR; Quoten in Prozent', quellen: quellenG(G, QZ), hinweis: HINWEIS_G };
     }
     case 'vnk_kennzahlen_definitionen': {
       if (args.kennzahl) return { kennzahl: args.kennzahl, definition: G.definitionen[args.kennzahl] ?? null, alle: G.definitionen[args.kennzahl] ? undefined : Object.keys(G.definitionen) };

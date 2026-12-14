@@ -12,9 +12,19 @@ sys.path.insert(0, os.path.dirname(__file__))
 import bafin_lesen as B
 
 JAHRE = [2025, 2024]
+ZR_JAHRE = [2021, 2022, 2023, 2024, 2025]  # Zeitreihe
+ZR_KZ = {
+    'alle': ['kapitalanlagen', 'nettoverzinsung'],
+    'schaden_unfall': ['combined_ratio_brutto', 'schadenquote_brutto', 'kostenquote_brutto'],
+    'leben': ['stornoquote', 'abschlusskostenquote', 'verwaltungskostenquote', 'neugeschaeft_vs', 'bestand_vs'],
+    'kranken': ['versicherte_personen', 'abschlusskostenquote', 'verwaltungskostenquote', 'leistungsquote'],
+    'pensionskasse': ['bilanzsumme', 'anwaerter', 'rentner'], 'pensionsfonds': ['bilanzsumme', 'anwaerter', 'rentner'],
+}
+ZR_ZWEIGE = ['kfz_haftpflicht', 'kfz_sonstige', 'haftpflicht', 'unfall', 'wohngebaeude', 'hausrat', 'rechtsschutz']
 QUELLEN = {
     'st2025': {'titel': 'BaFin: Statistik der BaFin – Erstversicherungsunternehmen 2025 (Tabellenteil)', 'url': 'https://www.bafin.de/DE/die-bafin/publikationen-daten/statistiken/erstversicherung/erstversicherung_node.html', 'datum': '2026-11-26', 'hinweis': 'Vorläufige Werte; die BaFin korrigiert einzelne XBRL-Meldungen noch.'},
     'st2024': {'titel': 'BaFin: Statistik der BaFin – Erstversicherungsunternehmen 2024 (Tabellenteil)', 'url': 'https://www.bafin.de/DE/die-bafin/publikationen-daten/statistiken/erstversicherung/erstversicherung_node.html', 'datum': '2025-11-17'},
+    **{f'st{j}': {'titel': f'BaFin: Statistik der BaFin – Erstversicherungsunternehmen {j} (Tabellenteil)', 'url': 'https://www.bafin.de/DE/die-bafin/publikationen-daten/statistiken/erstversicherung/erstversicherung_node.html', 'datum': None} for j in (2021, 2022, 2023)},
     'bs2025': {'titel': 'BaFin: Beschwerdestatistik 2025 (Beschwerden 2025, Bestand 31.12.2024)', 'url': 'https://www.bafin.de/DE/die-bafin/publikationen-daten/statistiken/beschwerdestatistik/2025/2025_node.html', 'datum': '2026-05-12'},
     'bs2024': {'titel': 'BaFin: Beschwerdestatistik 2024 (Beschwerden 2024, Bestand 31.12.2023)', 'url': 'https://www.bafin.de/DE/die-bafin/publikationen-daten/statistiken/beschwerdestatistik/beschwerdestatistik_node.html', 'datum': '2025'},
 }
@@ -184,6 +194,11 @@ def main():
     kz = {j: B.alle_kennzahlen(j) for j in JAHRE}
     kz_idx = {j: {t: {schluessel(n): w for n, w in tab.items()} for t, tab in kz[j].items() if t != 'zweige'} for j in JAHRE}
     zw_idx = {j: {z: {schluessel(n): w for n, w in tab.items()} for z, tab in kz[j]['zweige'].items()} for j in JAHRE}
+    # Zeitreihe 2021–2025 (Tabellen 010 und Kennzahlentabellen jedes Jahrgangs)
+    zr_vz = {j: {schluessel(x['bafin_name']): x for x in B.verzeichnis(j)} for j in ZR_JAHRE}
+    zr_kz = {j: (kz[j] if j in kz else B.alle_kennzahlen(j)) for j in ZR_JAHRE}
+    zr_idx = {j: {t: {schluessel(n): w for n, w in tab.items()} for t, tab in zr_kz[j].items() if t != 'zweige'} for j in ZR_JAHRE}
+    zr_zw = {j: {z: {schluessel(n): w for n, w in zr_kz[j]['zweige'][z].items()} for z in ZR_ZWEIGE} for j in ZR_JAHRE}
     sfcr = json.load(open('daten/sfcr.json')) if os.path.exists('daten/sfcr.json') else {'werte': {}}
     # Kundenzahlen laut Unternehmen (Geschäftsbericht/Pressemitteilung), nur mit Quelle und Jahr, nie geschätzt
     KUNDEN = {}
@@ -246,6 +261,33 @@ def main():
                         zusatz(w)
                         e['zweige'].setdefault(z, {})[str(j)] = w
             e['quellen'].append(f'st{j}')
+        zr, zrz = {}, {}
+        for j in ZR_JAHRE:
+            vz = zr_vz[j].get(k)
+            if not vz or vz['typ'] != x['typ']:
+                continue
+            d = {'verd_bbe': vz['verd_bbe']}
+            w = zr_idx[j].get(x['typ'], {}).get(k) or {}
+            for a in ZR_KZ['alle'] + ZR_KZ.get(x['typ'], []):
+                if a == 'combined_ratio_brutto':
+                    if w.get('schadenquote_brutto') is not None and w.get('kostenquote_brutto') is not None:
+                        d[a] = round(w['schadenquote_brutto'] + w['kostenquote_brutto'], 1)
+                elif w.get(a) is not None:
+                    d[a] = w[a]
+            zr[str(j)] = d
+            if x['typ'] == 'schaden_unfall':
+                for z in ZR_ZWEIGE:
+                    t = zr_zw[j][z].get(k)
+                    if t and t.get('verd_bbe') is not None:
+                        q = {'b': t['verd_bbe'], 'n': t.get('vertraege_tsd')}
+                        if t.get('schadenquote_brutto') is not None and t.get('kostenquote_brutto') is not None:
+                            q['cr'] = round(t['schadenquote_brutto'] + t['kostenquote_brutto'], 1)
+                        zrz.setdefault(z, {})[str(j)] = {a: b for a, b in q.items() if b is not None}
+        if len(zr) >= 2:
+            e['zeitreihe'] = zr
+            if zrz:
+                e['zeitreihe_zweige'] = zrz
+            e['quellen'] += [f'st{j}' for j in (2023, 2022, 2021) if str(j) in zr]
         y25, y24 = e['jahre'].get('2025', {}), e['jahre'].get('2024', {})
         if y25.get('verd_bbe') and y24.get('verd_bbe'):
             w = round((y25['verd_bbe'] / y24['verd_bbe'] - 1) * 100, 1)
@@ -292,6 +334,21 @@ def main():
                     w['combined_ratio_brutto'] = round(w['schadenquote_brutto'] + w['kostenquote_brutto'], 1)
                     w['combined_ratio_netto'] = round(w['schadenquote_netto'] + w['kostenquote_netto'], 1)
                 markt.setdefault(t, {})[str(j)] = w
+    for j in ZR_JAHRE:
+        for t, tab in zr_kz[j].items():
+            if t != 'zweige' and '__branche__' in tab:
+                w = tab['__branche__']
+                d = {a: w[a] for a in ['verd_bbe'] + ZR_KZ['alle'] + ZR_KZ.get(t, []) if w.get(a) is not None}
+                if t == 'schaden_unfall' and w.get('schadenquote_brutto') is not None and w.get('kostenquote_brutto') is not None:
+                    d['combined_ratio_brutto'] = round(w['schadenquote_brutto'] + w['kostenquote_brutto'], 1)
+                markt.setdefault('zeitreihe', {}).setdefault(t, {})[str(j)] = d
+        for z in ZR_ZWEIGE:
+            w = zr_kz[j]['zweige'][z].get('__branche__')
+            if w and w.get('verd_bbe') is not None:
+                q = {'b': w['verd_bbe'], 'n': w.get('vertraege_tsd')}
+                if w.get('schadenquote_brutto') is not None and w.get('kostenquote_brutto') is not None:
+                    q['cr'] = round(w['schadenquote_brutto'] + w['kostenquote_brutto'], 1)
+                markt.setdefault('zeitreihe_zweige', {}).setdefault(z, {})[str(j)] = {a: b for a, b in q.items() if b is not None}
     for t in TYPEN:
         for j in JAHRE:
             lst = [e for e in ges if e['typ'] == t and str(j) in e['jahre'] and e['geschaeftstaetig']]

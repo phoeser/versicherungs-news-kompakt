@@ -2183,6 +2183,44 @@
     "url": "https://www.creditlife.net/fileadmin/GERMANY/SFCR_1115_2025.pdf",
     "datum": "2026-04"
    }
+  },
+  "ottonova-kranken": {
+   "quote": 212.0,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 18.3,
+   "scr": 8.6,
+   "quelle": {
+    "titel": "ottonova Krankenversicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://assets.ottonova.de/assets/img/documents/SFCR_2025.pdf",
+    "datum": "2026-04-02"
+   }
+  },
+  "debeka-leben": {
+   "quote": 321.4,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 4691.2,
+   "scr": 1459.7,
+   "quote_ohne_va": 289.9,
+   "quote_ohne_massnahmen": 289.9,
+   "quelle": {
+    "titel": "Debeka Lebensversicherungsverein a. G.: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.debeka.de/content/dam/de/webauftritt/sonstige/unternehmen/berichte-und-erkl%C3%A4rungen/sfcr/2025-sfcr-bericht-debeka-lv.pdf",
+    "datum": "2026-04-08"
+   }
+  },
+  "debeka-allgemeine": {
+   "quote": 236.6,
+   "jahr": 2025,
+   "stichtag": "2025-12-31",
+   "eigenmittel": 2102.3,
+   "scr": 888.6,
+   "quelle": {
+    "titel": "Debeka Allgemeine Versicherung AG: Bericht über Solvabilität und Finanzlage (SFCR) 2025",
+    "url": "https://www.debeka.de/content/dam/de/webauftritt/sonstige/unternehmen/berichte-und-erkl%C3%A4rungen/sfcr/2025-sfcr-bericht-debeka-av.pdf",
+    "datum": "2026-04-08"
+   }
   }
  }
 }
