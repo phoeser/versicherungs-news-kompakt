@@ -1,0 +1,27 @@
+{
+  "titel": "Marktwerte des GDV (nur Gesamtmarkt, keine Werte je Unternehmen)",
+  "quelle": {
+    "titel": "GDV: Statistiken zur deutschen Versicherungswirtschaft (Taschenbuch), September 2025, Tab. 12 und 13",
+    "url": "https://gdv.de/resource/blob/152652/4a475238113e764d7dcfb9fd0f54dff1/statistiken-zur-deutschen-versicherungswirtschaft-taschenbuch-data.pdf",
+    "datum": "2025-09"
+  },
+  "vertriebswege": {
+    "jahr": 2024,
+    "vorjahr": 2023,
+    "einheit": "Prozent des Neugeschäfts",
+    "wege": ["einfirmenvermittler", "mehrfirmenvermittler", "kreditinstitute", "direktvertrieb", "sonstige"],
+    "wege_text": {"einfirmenvermittler": "Ausschließlichkeitsvertreter (ein Versicherer)", "mehrfirmenvermittler": "Makler und Mehrfachvertreter", "kreditinstitute": "Banken und Sparkassen", "direktvertrieb": "Direktvertrieb", "sonstige": "Sonstige"},
+    "sparten": {
+      "leben": {"name": "Lebensversicherung", "2024": [37.6, 37.5, 19.4, 2.4, 3.1], "2023": [39.3, 36.7, 18.4, 2.6, 3.0]},
+      "kranken": {"name": "Private Krankenversicherung", "2024": [53.4, 30.7, 4.2, 10.0, 1.7], "2023": [55.0, 29.5, 3.9, 9.7, 1.9]},
+      "sach": {"name": "Sach, Unfall, Haftpflicht", "2024": [41.1, 44.4, 5.9, 4.9, 3.7], "2023": [41.4, 44.8, 5.6, 4.2, 4.0]},
+      "kfz": {"name": "Kraftfahrt", "2024": [44.4, 26.1, 2.3, 20.2, 7.0], "2023": [44.0, 27.2, 2.5, 19.4, 6.9]},
+      "rechtsschutz": {"name": "Rechtsschutz", "2024": [56.6, 20.3, 6.4, 14.4, 2.3], "2023": [57.2, 21.0, 6.9, 12.6, 2.3]}
+    }
+  },
+  "vermittler": {
+    "einheit": "Tausend, selbstständige Vermittler und Berater (Vermittlerregister)",
+    "2024": {"gesamt": 181.8, "gebundene_vermittler": 101.8, "vertreter_mit_erlaubnis": 27.4, "makler": 46.6, "produktakzessorisch": 5.6, "berater": 0.3},
+    "2023": {"gesamt": 183.7, "gebundene_vermittler": 103.8, "vertreter_mit_erlaubnis": 28.0, "makler": 46.6, "produktakzessorisch": 5.0, "berater": 0.3}
+  }
+}
