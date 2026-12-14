@@ -25,6 +25,7 @@ Läuft als Cloudflare Worker, liest `https://versicherungs-news-kompakt.de/daten
 | `vnk_wachstum` | Stärkstes Wachstum bzw. stärkster Rückgang |
 | `vnk_regional` | Gesellschaften nach Bundesland bzw. Ort |
 | `vnk_kennzahlen_definitionen` | Definitionen aller Kennzahlen |
+| `vnk_rangliste` | Fertige Ranglisten der Website (Combined Ratio je Sparte, Solvenz, Kosten, Wachstum, Beschwerden), Verzeichnis oder ganze Liste |
 
 ## Testen
 

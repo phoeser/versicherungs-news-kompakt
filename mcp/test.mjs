@@ -14,7 +14,7 @@ assert(init.result.protocolVersion === '2025-06-18' && init.result.capabilities.
 const notif = await worker.fetch(new Request('https://x/mcp', { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' }) }), env);
 assert(notif.status === 202, 'notification → 202');
 const list = await rpc('tools/list', {});
-assert(list.result.tools.length === 17, `tools/list: ${list.result.tools.length} Werkzeuge`);
+assert(list.result.tools.length === 18, `tools/list: ${list.result.tools.length} Werkzeuge`);
 const s = await call('vnk_versicherer_suche', { suche: 'köln' });
 assert(s.structuredContent.treffer >= 3, `Suche Köln: ${s.structuredContent.versicherer.map(v => v.name).join(', ')}`);
 const s2 = await call('vnk_versicherer_suche', { sparte: 'kranken', rechtsform: 'vvag' });
@@ -65,6 +65,12 @@ const rg = await call('vnk_regional', {});
 assert(Object.keys(rg.structuredContent.nach_bundesland).length >= 14, 'Regional nach Bundesland');
 const df = await call('vnk_kennzahlen_definitionen', { kennzahl: 'combined_ratio_brutto' });
 assert(df.structuredContent.definition?.includes('Schadenquote'), 'Definition Combined Ratio');
+const rv = await call('vnk_rangliste', {});
+assert(rv.structuredContent.ranglisten.length >= 25, `Ranglisten-Verzeichnis: ${rv.structuredContent.ranglisten.length}`);
+const r1 = await call('vnk_rangliste', { rangliste: 'kfz-haftpflicht-combined-ratio', teil: 'spitze', limit: 3 });
+assert(r1.structuredContent.rangliste.length === 3 && r1.structuredContent.markt > 0, `Kfz-Haftpflicht-CR Spitze: ${r1.structuredContent.rangliste.map(x => x.name + ' ' + x.wert).join('; ')}`);
+const r2 = await call('vnk_rangliste', { rangliste: 'Solvenz Leben' });
+assert(r2.structuredContent.slug?.includes('solvenz'), `Stichwort Solvenz Leben → ${r2.structuredContent.slug}`);
 const us = await call('vnk_spartenvergleich', { sparte: 'quatsch' });
 assert(us.isError === true, 'Unbekannte Sparte → isError');
 
