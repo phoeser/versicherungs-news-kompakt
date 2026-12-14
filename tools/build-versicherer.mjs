@@ -79,7 +79,7 @@ ${rangHtml}
 <p class="meta vnote">Methode: Summe der verdienten Brutto-Beiträge ${RJ} aller deutschen Erstversicherungsgesellschaften der Gruppe laut BaFin-Erstversicherungsstatistik (Leben, Kranken, Schaden/Unfall). So rechnen wir alle Gruppen gleich. Das ist keine Konzernbilanz: Rückversicherer, Pensionskassen, Pensionsfonds, Sterbekassen und Auslandstöchter fehlen. Enthalten ist dagegen das Geschäft der Industrieversicherer über ausländische Niederlassungen (etwa Allianz Global SE, HDI Global, Zurich Insurance Europe). Die Zahl, die der Konzern selbst nennt, steht als „Konzernangabe“ in der Tabelle und im Steckbrief.</p>
 </div>
 
-<div class="sec-head" id="liste"><div><p class="kicker">Alle Steckbriefe</p><h2>Gruppen und Gesellschaften <small class="vanz" id="anz"></small></h2></div><a href="../daten/versicherer.json">Rohdaten (JSON)</a></div>
+<div class="sec-head" id="liste"><div><p class="kicker">Alle Steckbriefe</p><h2>Gruppen und Gesellschaften <small class="vanz" id="anz"></small></h2></div><a href="daten/">Rohdaten und Downloads</a></div>
 <div class="vtabs" role="tablist"><button type="button" role="tab" id="tab-g" aria-controls="pan-g" aria-selected="true">${db.versicherer.length} Gruppen</button><button type="button" role="tab" id="tab-x" aria-controls="pan-x" aria-selected="false">${ST.gesamt} Gesellschaften</button></div>
 <div id="pan-g" role="tabpanel" aria-labelledby="tab-g">
 <div class="sfilter">

@@ -125,3 +125,8 @@
 .vdl{list-style:none;padding:0;margin:8px 0 22px;display:grid;gap:12px}
 .vdl li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .vmcp code{font-size:15px;word-break:break-all;background:var(--card2);padding:4px 8px;border-radius:6px}
+/* Kennzahl-Spalten der Gesellschaftsliste je nach gewählter Art */
+.gl[data-art=leben] .c-cr,.gl[data-art=kranken] .c-cr,.gl[data-art=pensionskasse] .c-cr,.gl[data-art=pensionsfonds] .c-cr,.gl[data-art=sterbekasse] .c-cr,
+.gl[data-art=schaden_unfall] .c-ak,.gl[data-art=schaden_unfall] .c-vk,.gl[data-art=rueck] .c-ak,.gl[data-art=rueck] .c-vk,.gl[data-art=rueck] .c-cr,
+.gl[data-art=pensionskasse] .c-sq,.gl[data-art=pensionsfonds] .c-sq,.gl[data-art=sterbekasse] .c-sq{display:none}
+.gl th button{white-space:normal}
