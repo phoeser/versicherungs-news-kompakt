@@ -6,7 +6,7 @@ Jede Woche entsteht automatisch eine Rückblick-Folge mit der „Zahl der Woche�
 
 | Wann | Was | Wer |
 |---|---|---|
-| Donnerstag 16:00 | Meldungen Mo–Do sammeln, Zahl der Woche erzeugen, Skript, Shownotes und LinkedIn-Post entwerfen, Paul zur Freigabe vorlegen | Claude (geplante Aufgabe) |
+| Donnerstag 15:30 | Meldungen Mo–Do sammeln, Zahl der Woche erzeugen, Skript, Shownotes und LinkedIn-Post entwerfen, Paul zur Freigabe vorlegen | Claude (geplante Aufgabe) |
 | Donnerstag abends | Lesen, ändern oder freigeben | Paul |
 | nach Freigabe | Vertonen, MP3 ins Repo, bei Spotify für Freitag 6:30 einplanen, Folge auf der Website eintragen | Claude |
 | Freitag 6:30 | Folge geht live; LinkedIn-Post veröffentlicht Paul selbst (oder gibt ihn ausdrücklich frei) | Spotify / Paul |
@@ -31,7 +31,8 @@ Schreibt `daten/zahl-der-woche.json` (Archiv). Jeder Eintrag hat Zahl, Überschr
 
 ## 3. Skript
 
-- Freitagsfolge „Wochenfazit“: 8 bis 10 Minuten, rund 1.300 Wörter, Paul und Paula im Wechsel.
+- Länge: **nie unter 8 Minuten, Ziel 8 bis 10 Minuten.** Paul und Paula sprechen rund 180 Wörter pro Minute, das Skript braucht also **1.500 bis 1.800 Wörter** (Startfolgen: 1.150 Wörter = 6:24). Wörter vor der Vorlage zählen.
+- Nach dem Zusammenbau Länge mit ffprobe prüfen. Unter 8:00 wird nicht eingeplant: Skript um eine Meldung oder mehr Einordnung ergänzen, nur die neuen Zeilen vertonen und neu zusammensetzen.
 - Aufbau: Begrüßung mit Datum und drei Themen; Thema 1 bis 3 der Woche (je ca. 2 Min.); Zahl der Woche (ca. 1 Min.); Kurzmeldungen inkl. Deals & Bestände und Insurtech (immer mit einer Personalie); Ausblick auf die nächste Woche; Abschied mit Hinweis auf die Webseite.
 - Abkürzungen ausschreiben, die die Stimme falsch liest (z. B. „W&W“ → „Wüstenrot und Württembergische“).
 
