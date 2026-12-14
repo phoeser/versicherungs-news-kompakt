@@ -166,7 +166,7 @@ const seite = g => {
   const desc = `${g.name} (${T[g.typ]}, ${g.ort}): Beiträge, Wachstum${g.typ === 'schaden_unfall' ? ', Combined Ratio je Sparte' : ''}, Kostenquoten, Beschwerden und Solvenzquote – mit Quellen.`;
   const quellen = [...new Set(g.quellen)].map(quelle).join('') + (sv?.quelle ? `<li><a href="${esc(sv.quelle.url)}">${esc(sv.quelle.titel)}</a><span>${datum(sv.quelle.datum || '')}</span></li>` : '') + (g.kunden_angabe ? `<li><a href="${esc(g.kunden_angabe.quelle.url)}">${esc(g.kunden_angabe.quelle.titel)}</a><span>${datum(g.kunden_angabe.quelle.datum || '')}</span></li>` : '');
 
-  return kopf(`${g.name}: Kennzahlen ${J} – Versicherungs News Kompakt`, desc, 3,
+  return kopf(`${g.name}: ${({ schaden_unfall: 'Combined Ratio, Beiträge, Beschwerden', leben: 'Solvenzquote, Kosten, Verzinsung', kranken: 'Beiträge, Kosten, Versicherte', pensionskasse: 'Kennzahlen', pensionsfonds: 'Kennzahlen', rueck: 'Beiträge', sterbekasse: 'Kennzahlen' })[g.typ] || 'Kennzahlen'} ${J} – Versicherungs News Kompakt`, desc, 3,
     `<link rel="canonical" href="${SITE}/versicherer/gesellschaft/${g.id}/">\n<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`) + `
 <main class="wrap">
 <section class="vhero">
