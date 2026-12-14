@@ -5238,6 +5238,15 @@
     },
     {
      "platz": 35,
+     "id": "debeka-allgemeine",
+     "name": "Debeka Allgemeine",
+     "gruppe": "debeka",
+     "wert": 236.6,
+     "vorjahr": null,
+     "beitraege": 1455.833
+    },
+    {
+     "platz": 36,
      "id": "nv-versicherungen",
      "name": "NV-VERSICHERUNGEN",
      "gruppe": null,
@@ -5246,7 +5255,7 @@
      "beitraege": 57.649
     },
     {
-     "platz": 36,
+     "platz": 37,
      "id": "devk-rechtsschutz",
      "name": "DEVK Rechtsschutz",
      "gruppe": "devk",
@@ -5255,7 +5264,7 @@
      "beitraege": 228.833
     },
     {
-     "platz": 37,
+     "platz": 38,
      "id": "okv-ostdeutsche-kommunalversicherung",
      "name": "OKV Ostdeutsche Kommunalversicherung",
      "gruppe": null,
@@ -5264,7 +5273,7 @@
      "beitraege": 99.26
     },
     {
-     "platz": 38,
+     "platz": 39,
      "id": "kravag-allgemeine",
      "name": "KRAVAG-ALLGEMEINE",
      "gruppe": "r-und-v",
@@ -5273,7 +5282,7 @@
      "beitraege": 836.206
     },
     {
-     "platz": 39,
+     "platz": 40,
      "id": "sparkassen-versicherung-sachsen-allgemeine",
      "name": "Sparkassen-Versicherung Sachsen Allgemeine",
      "gruppe": null,
@@ -5282,7 +5291,7 @@
      "beitraege": 221.066
     },
     {
-     "platz": 40,
+     "platz": 41,
      "id": "signal-iduna-allgemeine",
      "name": "SIGNAL IDUNA Allgemeine",
      "gruppe": "signal-iduna",
@@ -5291,7 +5300,7 @@
      "beitraege": 1503.654
     },
     {
-     "platz": 41,
+     "platz": 42,
      "id": "vgh-landschaftliche-brandkasse-hannover",
      "name": "VGH Landschaftliche Brandkasse Hannover",
      "gruppe": "vgh",
@@ -5300,7 +5309,7 @@
      "beitraege": 1640.412
     },
     {
-     "platz": 42,
+     "platz": 43,
      "id": "hdi-versicherung",
      "name": "HDI Versicherung",
      "gruppe": "hdi-deutschland",
@@ -5309,7 +5318,7 @@
      "beitraege": 1559.843
     },
     {
-     "platz": 43,
+     "platz": 44,
      "id": "generali-deutschland",
      "name": "Generali Deutschland",
      "gruppe": "generali-deutschland",
@@ -5318,7 +5327,7 @@
      "beitraege": 3395.71
     },
     {
-     "platz": 44,
+     "platz": 45,
      "id": "wwk-allgemeine-versicherung",
      "name": "WWK Allgemeine Versicherung",
      "gruppe": null,
@@ -5327,7 +5336,7 @@
      "beitraege": 158.36
     },
     {
-     "platz": 45,
+     "platz": 46,
      "id": "provinzial-nord-brandkasse",
      "name": "Provinzial Nord Brandkasse",
      "gruppe": "provinzial",
@@ -5336,7 +5345,7 @@
      "beitraege": 725.471
     },
     {
-     "platz": 46,
+     "platz": 47,
      "id": "wurttembergische-versicherung",
      "name": "Württembergische Versicherung",
      "gruppe": "ww",
@@ -5345,7 +5354,7 @@
      "beitraege": 2911.198
     },
     {
-     "platz": 47,
+     "platz": 48,
      "id": "adac-versicherung",
      "name": "ADAC Versicherung",
      "gruppe": null,
@@ -5354,7 +5363,7 @@
      "beitraege": 1041.9
     },
     {
-     "platz": 48,
+     "platz": 49,
      "id": "baloise-sach-ag",
      "name": "Baloise Sach AG",
      "gruppe": null,
@@ -5363,7 +5372,7 @@
      "beitraege": 967.496
     },
     {
-     "platz": 49,
+     "platz": 50,
      "id": "axa-versicherung",
      "name": "AXA Versicherung",
      "gruppe": "axa-deutschland",
@@ -5372,7 +5381,7 @@
      "beitraege": 5029.289
     },
     {
-     "platz": 50,
+     "platz": 51,
      "id": "huk-coburg-allgemeine-versicherung",
      "name": "HUK-COBURG Allgemeine Versicherung",
      "gruppe": "huk-coburg",
@@ -5381,7 +5390,7 @@
      "beitraege": 3131.721
     },
     {
-     "platz": 51,
+     "platz": 52,
      "id": "interlloyd-versicherung-ag",
      "name": "Interlloyd Versicherung AG",
      "gruppe": null,
@@ -5390,7 +5399,7 @@
      "beitraege": 70.82
     },
     {
-     "platz": 52,
+     "platz": 53,
      "id": "axa-easy",
      "name": "AXA Easy",
      "gruppe": "axa-deutschland",
@@ -5399,7 +5408,7 @@
      "beitraege": 80.009
     },
     {
-     "platz": 53,
+     "platz": 54,
      "id": "arag-allgemeine-versicherung",
      "name": "ARAG Allgemeine Versicherung",
      "gruppe": "arag",
@@ -5408,7 +5417,7 @@
      "beitraege": 235.603
     },
     {
-     "platz": 54,
+     "platz": 55,
      "id": "huk-coburg-rechtsschutzversicherung",
      "name": "HUK-COBURG Rechtsschutzversicherung",
      "gruppe": "huk-coburg",
@@ -5417,7 +5426,7 @@
      "beitraege": 308.749
     },
     {
-     "platz": 55,
+     "platz": 56,
      "id": "hdi-global-se",
      "name": "HDI Global SE",
      "gruppe": "hdi-deutschland",
@@ -5426,7 +5435,7 @@
      "beitraege": 7163.477
     },
     {
-     "platz": 56,
+     "platz": 57,
      "id": "alte-leipziger-versicherung",
      "name": "Alte Leipziger Versicherung",
      "gruppe": "alh",
@@ -5435,7 +5444,7 @@
      "beitraege": 569.85
     },
     {
-     "platz": 57,
+     "platz": 58,
      "id": "allianz-global-se",
      "name": "Allianz Global SE",
      "gruppe": "allianz-deutschland",
@@ -5444,7 +5453,7 @@
      "beitraege": 6440.691
     },
     {
-     "platz": 58,
+     "platz": 59,
      "id": "allianz-direct",
      "name": "Allianz Direct",
      "gruppe": "allianz-deutschland",
@@ -5453,7 +5462,7 @@
      "beitraege": 1372.978
     },
     {
-     "platz": 59,
+     "platz": 60,
      "id": "uelzener-allgemeine-versicherung",
      "name": "Uelzener Allgemeine Versicherung",
      "gruppe": null,
@@ -5462,7 +5471,7 @@
      "beitraege": 204.017
     },
     {
-     "platz": 60,
+     "platz": 61,
      "id": "helvetia-versicherung-ch",
      "name": "Helvetia Versicherung (CH)",
      "gruppe": null,
@@ -5471,7 +5480,7 @@
      "beitraege": 612.543
     },
     {
-     "platz": 61,
+     "platz": 62,
      "id": "nurnberger-beamten-allgemeine-versicherung",
      "name": "Nürnberger Beamten Allgemeine Versicherung",
      "gruppe": "nuernberger",
@@ -5480,7 +5489,7 @@
      "beitraege": 51.601
     },
     {
-     "platz": 62,
+     "platz": 63,
      "id": "devk-allgemeine-versicherung",
      "name": "DEVK Allgemeine Versicherung",
      "gruppe": "devk",
@@ -5489,7 +5498,7 @@
      "beitraege": 2053.404
     },
     {
-     "platz": 63,
+     "platz": 64,
      "id": "volkswagen-auto-ag",
      "name": "Volkswagen Auto AG",
      "gruppe": null,
@@ -5498,7 +5507,7 @@
      "beitraege": 423.958
     },
     {
-     "platz": 64,
+     "platz": 65,
      "id": "gothaer-allgemeine-ag",
      "name": "Gothaer Allgemeine AG",
      "gruppe": "barmeniagothaer",
@@ -5507,7 +5516,7 @@
      "beitraege": 2866.021
     },
     {
-     "platz": 65,
+     "platz": 66,
      "id": "orag-rechtsschutz",
      "name": "ÖRAG Rechtsschutz",
      "gruppe": null,
@@ -5516,7 +5525,7 @@
      "beitraege": 471.986
     },
     {
-     "platz": 66,
+     "platz": 67,
      "id": "huk24-ag",
      "name": "HUK24 AG",
      "gruppe": "huk-coburg",
@@ -5525,7 +5534,7 @@
      "beitraege": 1726.978
     },
     {
-     "platz": 67,
+     "platz": 68,
      "id": "protect-versicherung",
      "name": "Protect Versicherung",
      "gruppe": null,
@@ -5534,7 +5543,7 @@
      "beitraege": 126.058
     },
     {
-     "platz": 68,
+     "platz": 69,
      "id": "europa-versicherung",
      "name": "EUROPA Versicherung",
      "gruppe": "continentale",
@@ -5543,7 +5552,7 @@
      "beitraege": 239.898
     },
     {
-     "platz": 69,
+     "platz": 70,
      "id": "continentale-sachversicherung",
      "name": "Continentale Sachversicherung",
      "gruppe": "continentale",
@@ -5552,7 +5561,7 @@
      "beitraege": 785.94
     },
     {
-     "platz": 70,
+     "platz": 71,
      "id": "wgv-versicherung",
      "name": "WGV-VERSICHERUNG",
      "gruppe": null,
@@ -5561,7 +5570,7 @@
      "beitraege": 662.786
     },
     {
-     "platz": 71,
+     "platz": 72,
      "id": "bayerischer-versicherungsverband-ag",
      "name": "Bayerischer Versicherungsverband AG",
      "gruppe": "versicherungskammer",
@@ -5570,7 +5579,7 @@
      "beitraege": 2577.877
     },
     {
-     "platz": 72,
+     "platz": 73,
      "id": "hansemerkur-reise",
      "name": "HanseMerkur Reise",
      "gruppe": "hansemerkur",
@@ -5579,7 +5588,7 @@
      "beitraege": 287.517
     },
     {
-     "platz": 73,
+     "platz": 74,
      "id": "garanta-versicherung",
      "name": "GARANTA Versicherung",
      "gruppe": null,
@@ -5588,7 +5597,7 @@
      "beitraege": 229.341
     },
     {
-     "platz": 74,
+     "platz": 75,
      "id": "adac-autoversicherung",
      "name": "ADAC Autoversicherung",
      "gruppe": null,
@@ -5597,7 +5606,7 @@
      "beitraege": 770.969
     },
     {
-     "platz": 75,
+     "platz": 76,
      "id": "mannheimer-versicherung",
      "name": "Mannheimer Versicherung",
      "gruppe": "continentale",
@@ -5606,7 +5615,7 @@
      "beitraege": 471.72
     },
     {
-     "platz": 76,
+     "platz": 77,
      "id": "zurich-insurance-europe-ag",
      "name": "Zurich Insurance Europe AG",
      "gruppe": "zurich-deutschland",
@@ -5615,7 +5624,7 @@
      "beitraege": 8385.379
     },
     {
-     "platz": 77,
+     "platz": 78,
      "id": "nurnberger-allgemeine",
      "name": "Nürnberger Allgemeine",
      "gruppe": "nuernberger",
@@ -5624,7 +5633,7 @@
      "beitraege": 679.934
     },
     {
-     "platz": 78,
+     "platz": 79,
      "id": "vpv-allgemeine-versicherung",
      "name": "VPV Allgemeine Versicherung",
      "gruppe": null,
@@ -5633,7 +5642,7 @@
      "beitraege": 81.289
     },
     {
-     "platz": 79,
+     "platz": 80,
      "id": "great-lakes-insurance-se",
      "name": "Great Lakes Insurance SE",
      "gruppe": null,
@@ -5642,7 +5651,7 @@
      "beitraege": 5381.442
     },
     {
-     "platz": 80,
+     "platz": 81,
      "id": "hansemerkur-allgemeine",
      "name": "HanseMerkur Allgemeine",
      "gruppe": "hansemerkur",
@@ -5651,7 +5660,7 @@
      "beitraege": 271.55
     },
     {
-     "platz": 81,
+     "platz": 82,
      "id": "vereinigte-tierversicherung",
      "name": "Vereinigte Tierversicherung",
      "gruppe": null,
@@ -5660,7 +5669,7 @@
      "beitraege": 116.201
     },
     {
-     "platz": 82,
+     "platz": 83,
      "id": "barmenia-allgemeine-versicherung",
      "name": "Barmenia Allgemeine Versicherung",
      "gruppe": "barmeniagothaer",
@@ -5993,6 +6002,15 @@
     },
     {
      "platz": 35,
+     "id": "debeka-leben",
+     "name": "Debeka Leben",
+     "gruppe": "debeka",
+     "wert": 321.4,
+     "vorjahr": null,
+     "beitraege": 3836.907
+    },
+    {
+     "platz": 36,
      "id": "inter-lebensversicherung-ag",
      "name": "INTER Lebensversicherung AG",
      "gruppe": null,
@@ -6001,7 +6019,7 @@
      "beitraege": 87.352
     },
     {
-     "platz": 36,
+     "platz": 37,
      "id": "signal-iduna-lebensversicherung-a-g",
      "name": "SIGNAL IDUNA Lebensversicherung a.G.",
      "gruppe": "signal-iduna",
@@ -6010,7 +6028,7 @@
      "beitraege": 893.503
     },
     {
-     "platz": 37,
+     "platz": 38,
      "id": "ager-leben",
      "name": "Ager Leben",
      "gruppe": null,
@@ -6019,7 +6037,7 @@
      "beitraege": 512.1
     },
     {
-     "platz": 38,
+     "platz": 39,
      "id": "r-und-v-lebensversicherung-ag",
      "name": "R+V Lebensversicherung AG",
      "gruppe": "r-und-v",
@@ -6028,7 +6046,7 @@
      "beitraege": 7777.062
     },
     {
-     "platz": 39,
+     "platz": 40,
      "id": "cosmos-leben",
      "name": "Cosmos Leben",
      "gruppe": "generali-deutschland",
@@ -6037,7 +6055,7 @@
      "beitraege": 1295.609
     },
     {
-     "platz": 40,
+     "platz": 41,
      "id": "gothaer-leben-ag",
      "name": "Gothaer Leben AG",
      "gruppe": "barmeniagothaer",
@@ -6046,7 +6064,7 @@
      "beitraege": 1448.736
     },
     {
-     "platz": 41,
+     "platz": 42,
      "id": "die-bayerische-lebensversicherung-ag",
      "name": "die Bayerische Lebensversicherung AG",
      "gruppe": null,
@@ -6055,7 +6073,7 @@
      "beitraege": 420.92
     },
     {
-     "platz": 42,
+     "platz": 43,
      "id": "zurich-life",
      "name": "Zurich Life",
      "gruppe": "zurich-deutschland",
@@ -6064,7 +6082,7 @@
      "beitraege": 553.857
     },
     {
-     "platz": 43,
+     "platz": 44,
      "id": "signal-iduna-lebensversicherung-ag",
      "name": "SIGNAL IDUNA Lebensversicherung AG",
      "gruppe": "signal-iduna",
@@ -6073,7 +6091,7 @@
      "beitraege": 258.442
     },
     {
-     "platz": 44,
+     "platz": 45,
      "id": "zurich-deutscher-herold-lebensversicherung",
      "name": "Zurich Deutscher Herold Lebensversicherung",
      "gruppe": "zurich-deutschland",
@@ -6082,7 +6100,7 @@
      "beitraege": 2184.036
     },
     {
-     "platz": 45,
+     "platz": 46,
      "id": "concordia-oeco-leben",
      "name": "Concordia Oeco Leben",
      "gruppe": null,
@@ -6091,7 +6109,7 @@
      "beitraege": 162.766
     },
     {
-     "platz": 46,
+     "platz": 47,
      "id": "proxalto-leben-ag",
      "name": "Proxalto Leben AG",
      "gruppe": null,
@@ -6100,7 +6118,7 @@
      "beitraege": 1796.196
     },
     {
-     "platz": 47,
+     "platz": 48,
      "id": "neue-leben-lebensversicherung",
      "name": "neue leben Lebensversicherung",
      "gruppe": "hdi-deutschland",
@@ -6109,7 +6127,7 @@
      "beitraege": 773.715
     },
     {
-     "platz": 48,
+     "platz": 49,
      "id": "heidelberger-lv",
      "name": "Heidelberger LV",
      "gruppe": null,
@@ -6118,7 +6136,7 @@
      "beitraege": 636.569
     },
     {
-     "platz": 49,
+     "platz": 50,
      "id": "lpv-lebensversicherung",
      "name": "LPV Lebensversicherung",
      "gruppe": null,
@@ -6127,7 +6145,7 @@
      "beitraege": 440.596
     },
     {
-     "platz": 50,
+     "platz": 51,
      "id": "skandia-leben",
      "name": "Skandia Leben",
      "gruppe": null,
@@ -9336,6 +9354,15 @@
      "wert": 244,
      "vorjahr": null,
      "beitraege": 1998.757
+    },
+    {
+     "platz": 29,
+     "id": "ottonova-kranken",
+     "name": "Ottonova Kranken",
+     "gruppe": null,
+     "wert": 212,
+     "vorjahr": null,
+     "beitraege": 53.977
     }
    ]
   },
