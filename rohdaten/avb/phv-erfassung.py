@@ -1111,6 +1111,115 @@ def neo(l):
     }
 
 
+NEOM_SRC = dict(url="https://makler.neodigital.de/app/uploads/sites/2/2025/07/Bedingungen_PHV_NEO_M.pdf",
+                dokument="Versicherungsbedingungen und Informationen zur Privathaftpflichtversicherung NEO M 2025 (V01)", stand="2025-07", abgerufen="2026-12-15")
+neo_m = neo(True)
+neo_m.update({
+ "gefaelligkeit": (True, "A1-20NEO-02", "bis 10.000 €, 150 € SB"),
+ "deliktunfaehige_erwachsene": (False, None, "nur minderjährige Kinder"),
+ "schluessel_privat": (True, "A1-20NEO-09", None),
+ "schluessel_beruflich": (False, "A1-20NEO-09 (4)", "berufliche Schlüssel ausgeschlossen"),
+ "schluessel_summe": (300000, "A1-20NEO-09", None),
+ "fremde_kfz": (O, None, None),
+ "drohnen": (True, "A1-6.11-01NEO", "mit Motor bis 250 g, auf Modellflugplätzen bis 5 kg"),
+})
+
+
+# ---- DEVK Privathaftpflicht Basis / Komfort / Premium (Kundeninfo 41064, 05/2025) ----
+DEVK_SRC = dict(url="https://medien.devk.de/assets/content/download/produkte/haftpflicht/devk-haftpflicht-kundeninfo-41064-2025-05.pdf?versionId=Ij7laGBNrekT7cvJyGk8bEe3M4rYBKWe",
+                dokument="DEVK Kundeninformation zur Haftpflichtversicherung (41064, 05/2025) mit Produktübersicht Privathaftpflicht", stand="2025-05", abgerufen="2026-12-15")
+DPU = "Produktübersicht"
+def devk(stufe):
+    i = ["basis", "komfort", "premium"].index(stufe)
+    nv = (False, DPU, "nicht versichert")
+    return {
+     "deckungssumme": ([20, 50, 100][i], DPU, ["Personenschäden je Fall max. 10 Mio. €", "Personenschäden je Fall max. 10 Mio. €", "Personenschäden je Fall max. 15 Mio. €"][i]),
+     "forderungsausfall": nv if i == 0 else (True, DPU, ["", "bis 5 Mio. €", "bis 10 Mio. €"][i]),
+     "forderungsausfall_mindestschaden": ("entfaellt", None, None) if i == 0 else (1000, DPU, "1.000 € Selbstbehalt"),
+     "forderungsausfall_vorsatz": (False, None, "keine Forderungsausfalldeckung") if i == 0 else (False, DPU + "?", "nur vorsätzliche Körperverletzung gedeckt, nicht vorsätzliche Sachbeschädigung"),
+     "mietsachen_beweglich": nv if i == 0 else (True, DPU, None),
+     "mietsachen_beweglich_summe": ("entfaellt", None, None) if i == 0 else ([0, 25000, 50000][i], DPU, None),
+     "mietsachen_immobilie": ("wohnraum+urlaub-inventar", DPU, None),
+     "gefaelligkeit": (True, DPU, ["bis 5.000 €", "bis 10.000 €", "bis 50.000 €"][i]),
+     "deliktunfaehige_kinder": (O, None, None),
+     "deliktunfaehige_erwachsene": (O, None, None),
+     "kinder_ausbildung": ("inkl-wartezeit-und-dienst", DPU + "?", "Arbeitslosigkeit nach Ausbildung bis 1 Jahr, längstens bis 30"),
+     "schluessel_privat": nv if i == 0 else (True, DPU, "150 € SB" if i == 1 else None),
+     "schluessel_beruflich": nv if i == 0 else (True, DPU, None),
+     "schluessel_summe": ("entfaellt", None, None) if i == 0 else ([0, 20000, 50000][i], DPU, None),
+     "internet": (True, DPU, [None, "bis 1 Mio. €", "bis 2 Mio. €"][i]),
+     "ehrenamt": (True, DPU, None),
+     "fremde_hunde_pferde": (True, DPU, "subsidiär"),
+     "immobilie_selbstgenutzt": (True, DPU, "Haus bis 4 Parteien"),
+     "vermietung": (i > 0, DPU, ["nur gewerbliche Räume und Garagen", "1 Eigentumswohnung", "3 Eigentumswohnungen"][i]),
+     "photovoltaik": nv if i == 0 else (True, DPU, "bis 50 kWp"),
+     "vermoegensschaeden": ([1, 1, 2][i] * 1000000, DPU, None),
+     "selbstbehalt": (0, DPU, "Selbstbehalt optional"),
+     "allmaehlichkeit": (True, DPU, None),
+     "gewaesser": ("kleingebinde+tank" if i == 2 else "kleingebinde", DPU, "Kleingebinde bis 50 l, insgesamt 500 l" + ("; Öltank bis 10.000 l" if i == 2 else "")),
+     "kfz_klein": (True, DPU, None),
+     "fremde_kfz": (O, None, None),
+     "drohnen": nv if i == 0 else (True, DPU, "bis 5 kg, EU"),
+     "wassersport": (True, DPU, "Motorboote bis 15 PS"),
+     "ausland": ([1, 2, 5][i], DPU, "EU, Schweiz und UK unbegrenzt"),
+     "regress_angehoerige": (False, None, "nicht geregelt?"),
+     "besserstellung_vorversicherer": (False, None, "im Bedingungswerk nicht geregelt"),
+     "innovationsklausel": (False, None, "im Bedingungswerk nicht geregelt"),
+     "mindeststandard_garantie": (False, None, "im Bedingungswerk nicht geregelt"),
+     "vorsorge": ("begrenzt", DPU, "5 Mio. € Personen- und Sachschäden, 1 Mio. € Vermögensschäden"),
+     "fortsetzung_tod": (True, DPU, "bis zur nächsten Beitragsfälligkeit"),
+     "kuendigungsverzicht": (False, None, "im Bedingungswerk nicht geregelt"),
+     "transparenz_ein_werk": (True, None, "alle Tarife in einer Kundeninformation"),
+     "transparenz_uebersicht": (True, DPU, None),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+# ---- Gothaer Privat Kompakt Privathaftpflicht Premium (Dok. 216990, Teil B Stand 07/2023) ----
+GOT_SRC = dict(url="https://www.gothaer.de/StreamingServlet/app/dvz/DocumentDownload/216990?scope=gothaer_scope",
+               dokument="Gothaer Kundeninformationen und Versicherungsbedingungen Privat Kompakt Privathaftpflicht Premium (216990; Teil B produktbezogene Bedingungen 07/2023)", stand="2026-06", abgerufen="2026-12-15")
+gothaer = {
+ "deckungssumme": (O, None, "steht im Versicherungsschein"),
+ "forderungsausfall": (True, "B1-6.22", "mit Spezial-Schadenersatz-Rechtsschutz bis 300.000 €"),
+ "forderungsausfall_mindestschaden": (0, "B1-6.22?", "kein Mindestschaden genannt"),
+ "forderungsausfall_vorsatz": (True, "B1-6.22", None),
+ "mietsachen_beweglich": (True, "B1-6.6.3", None),
+ "mietsachen_beweglich_summe": (O, None, None),
+ "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "B1-6.6.1", None),
+ "gefaelligkeit": (True, "B1-6.1.4", None),
+ "deliktunfaehige_kinder": (True, "B1-6.1.2", None),
+ "deliktunfaehige_erwachsene": (True, "B1-6.1.2?", None),
+ "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "B1-2.1.2", "Wartezeit bis 1 Jahr, Freiwilligendienst"),
+ "schluessel_privat": (True, "B1-6.1.1", None),
+ "schluessel_beruflich": (True, "B1-6.1.1", None),
+ "schluessel_summe": (100000, "B1-6.1.1", None),
+ "internet": (True, "B1-6.16", None),
+ "ehrenamt": (True, "B1-6.2.1", "auch verantwortliche Vereinstätigkeit bis 100.000 €"),
+ "fremde_hunde_pferde": (True, "B1-6.9.1 e, f", None),
+ "immobilie_selbstgenutzt": (True, "B1-6.3.1", None),
+ "vermietung": (True, "B1-6.3.2 b", "Wohnungen, Häuser, Garagen in Europa"),
+ "photovoltaik": (True, "B1-6.3.2 g", "inkl. Einspeisung"),
+ "vermoegensschaeden": (O, None, None),
+ "selbstbehalt": (0, "B1-5.4", "nur bei Vereinbarung"),
+ "allmaehlichkeit": (O, None, None),
+ "gewaesser": ("kleingebinde+tank", "B2-1", "Heizöltank ohne Mengengrenze"),
+ "kfz_klein": (True, "B1-6.10.1", None),
+ "fremde_kfz": (True, "B1-6.10.2", None),
+ "drohnen": (True, "B1-6.11.2", "bis 5 kg"),
+ "wassersport": (True, "B1-6.12.1", None),
+ "ausland": (99, "B1-6.14.1", "weltweit ohne zeitliche Begrenzung"),
+ "regress_angehoerige": (True, "B1-2.1.3 a", None),
+ "besserstellung_vorversicherer": (O, None, None),
+ "innovationsklausel": (True, "Garantie-Paket?", "Wortlaut noch prüfen"),
+ "mindeststandard_garantie": (O, None, None),
+ "vorsorge": (O, "B1-9", None),
+ "fortsetzung_tod": (True, "B1-10", None),
+ "kuendigungsverzicht": (O, None, None),
+ "transparenz_ein_werk": (False, None, "Teil A und Teil B getrennt"),
+ "transparenz_uebersicht": (O, None, None),
+ "transparenz_verstaendlich": ("mittel", None, None),
+}
+
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -1150,7 +1259,12 @@ TARIFE = [
  T(id="gev-phv-top", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Privathaftpflicht", tarif="Top", stufe="komfort", quelle=GEVT_SRC, k=gev_top),
  T(id="sparkassen-direkt-phv-basis", gesellschaft="s-direktversicherung", anbieter="Sparkassen DirektVersicherung", produkt="Privathaftpflichtversicherung", tarif="HaftpflichtBasis", stufe="basis", quelle=SDV_SRC, k=sdv_basis, hinweis="Tarif HaftpflichtPlusProtect noch nicht erfasst."),
  T(id="neodigital-phv-neo-s", gesellschaft="neodigital-versicherung", anbieter="Neodigital", produkt="Privathaftpflicht", tarif="NEO S", stufe="basis", quelle=NEOS_SRC, k=neo(False)),
- T(id="neodigital-phv-neo-l", gesellschaft="neodigital-versicherung", anbieter="Neodigital", produkt="Privathaftpflicht", tarif="NEO L", stufe="premium", quelle=NEOL_SRC, k=neo(True), hinweis="Tarif NEO M noch nicht erfasst."),
+ T(id="neodigital-phv-neo-m", gesellschaft="neodigital-versicherung", anbieter="Neodigital", produkt="Privathaftpflicht", tarif="NEO M", stufe="komfort", quelle=NEOM_SRC, k=neo_m),
+ T(id="neodigital-phv-neo-l", gesellschaft="neodigital-versicherung", anbieter="Neodigital", produkt="Privathaftpflicht", tarif="NEO L", stufe="premium", quelle=NEOL_SRC, k=neo(True)),
+ T(id="devk-phv-basis", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Privathaftpflichtversicherung", tarif="Basis", stufe="basis", quelle=DEVK_SRC, k=devk("basis"), hinweis="Werte aus der Produktübersicht der Kundeninformation."),
+ T(id="devk-phv-komfort", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Privathaftpflichtversicherung", tarif="Komfort", stufe="komfort", quelle=DEVK_SRC, k=devk("komfort"), hinweis="Werte aus der Produktübersicht der Kundeninformation."),
+ T(id="devk-phv-premium", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Privathaftpflichtversicherung", tarif="Premium", stufe="premium", quelle=DEVK_SRC, k=devk("premium"), hinweis="Werte aus der Produktübersicht der Kundeninformation."),
+ T(id="gothaer-phv-privat-kompakt-premium", gesellschaft="gothaer-allgemeine-ag", anbieter="Gothaer", produkt="Privat Kompakt Privathaftpflicht", tarif="Premium", stufe="premium", quelle=GOT_SRC, k=gothaer),
 ]
 
 def wandle(k):
