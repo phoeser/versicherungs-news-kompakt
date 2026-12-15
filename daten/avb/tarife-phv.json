@@ -6186,6 +6186,1121 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "lvm-phv-komfort",
+   "gesellschaft": "lvm-sach",
+   "anbieter": "LVM",
+   "produkt": "Privat-Haftpflichtversicherung",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.lvm.de/cms/359eadcd-f978-4424-9dfc-e3aa06a987e0/021-privathaftpflicht-h700.pdf",
+    "dokument": "LVM Privat-Haftpflichtversicherung Komfort, Vertragsgrundlagen (AVB LVM-PHV Komfort, H700)",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-15"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": null,
+     "fundstelle": "A1-5.1",
+     "hinweis": "steht im Versicherungsschein"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "A3",
+     "hinweis": "nur für Mietsachschäden"
+    },
+    "forderungsausfall_mindestschaden": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "hinweis": "keine allgemeine Forderungsausfalldeckung"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.6.3",
+     "hinweis": "Wertsachen und Einrichtung nur bis 1.000 €"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 100000,
+     "fundstelle": "A1-6.6.3"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.6.1",
+     "hinweis": "Wohnräume und Inventar je bis 500.000 €"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.18"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "A1-6.19"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "A1-6.20",
+     "hinweis": "Demenz"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.2",
+     "hinweis": "Überbrückung bis 12 Monate, Freiwilligendienste, längstens bis 30"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-6.23"
+    },
+    "schluessel_beruflich": {
+     "wert": false,
+     "fundstelle": "A1-6.23",
+     "hinweis": "nur ehrenamtliche Schlüssel"
+    },
+    "schluessel_summe": {
+     "wert": 100000,
+     "fundstelle": "A1-6.23"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2",
+     "hinweis": "ohne Vorstandstätigkeit"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.9.2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.3, A1-6.3.4",
+     "hinweis": "eine Wohnung im eigenen Haus und bis 3 Eigentumswohnungen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A1-6.24.1",
+     "hinweis": "inkl. Netzeinspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": null,
+     "fundstelle": "A1-6.15",
+     "hinweis": "versichert, eigener Höchstbetrag nicht genannt"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur bei Vereinbarung"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.30"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde",
+     "fundstelle": "A2-1.1",
+     "hinweis": "Kleingebinde bis 250 l, insgesamt 1.000 l; Öltank nicht geregelt"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.10.1"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "fundstelle": "A4-1.1.1",
+     "hinweis": "nur mit Zusatzbaustein"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "A1-6.11.1",
+     "hinweis": "bis 1 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.12.1"
+    },
+    "ausland": {
+     "wert": 2,
+     "fundstelle": "A1-6.14.1",
+     "hinweis": "EWR, Schweiz und UK unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-2.1.6"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": null
+    },
+    "innovationsklausel": {
+     "wert": null
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A1-6.31",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A1-9.2"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "A1-10",
+     "hinweis": "bis zur nächsten Beitragsfälligkeit"
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": true
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle im Bedingungswerk"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "lvm-phv-premium",
+   "gesellschaft": "lvm-sach",
+   "anbieter": "LVM",
+   "produkt": "Privat-Haftpflichtversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.lvm.de/dam/jcr:96eba700-8e33-42c9-9a52-42aff8dab146/021-privathaftpflicht-h700a.2025-12-11-15-49-41.pdf",
+    "dokument": "LVM Privat-Haftpflichtversicherung Premium, Vertragsgrundlagen (AVB LVM-PHV Premium, H700a)",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-15"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": null,
+     "fundstelle": "A1-5.1",
+     "hinweis": "steht im Versicherungsschein"
+    },
+    "forderungsausfall": {
+     "wert": null,
+     "fundstelle": "A3",
+     "hinweis": "nur bei besonderer Vereinbarung"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": null
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": null
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.6.3",
+     "hinweis": "Wertsachen und Einrichtung nur bis 1.000 €"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 100000,
+     "fundstelle": "A1-6.6.3"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.6.1"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.18",
+     "hinweis": "bis 3.000 €"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "A1-6.19",
+     "hinweis": "bis 3.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "A1-6.20",
+     "hinweis": "Demenz; bis 3.000 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.2",
+     "hinweis": "Überbrückung bis 12 Monate, Freiwilligendienste, längstens bis 30"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-6.23"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A1-6.23"
+    },
+    "schluessel_summe": {
+     "wert": 500000,
+     "fundstelle": "A1-6.23"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2",
+     "hinweis": "ohne Vorstandstätigkeit"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.9.2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.3, A1-6.3.4",
+     "hinweis": "eine Wohnung im eigenen Haus und bis 3 Eigentumswohnungen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A1-6.24.1",
+     "hinweis": "inkl. Netzeinspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": null,
+     "fundstelle": "A1-6.15",
+     "hinweis": "versichert, eigener Höchstbetrag nicht genannt"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur bei Vereinbarung"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.31"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde",
+     "fundstelle": "A2-1.1",
+     "hinweis": "Kleingebinde bis 250 l, insgesamt 1.000 l; Öltank nicht geregelt"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.10.1"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "hinweis": "nicht ausdrücklich geregelt"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "A1-6.11.1",
+     "hinweis": "bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.12.1"
+    },
+    "ausland": {
+     "wert": 2,
+     "fundstelle": "A1-6.14.1",
+     "hinweis": "EWR, Schweiz und UK unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-2.1.6"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "A1-6.38",
+     "hinweis": "Wechselgarantie"
+    },
+    "innovationsklausel": {
+     "wert": null
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A1-6.32",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A1-9.2"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "A1-10",
+     "hinweis": "bis zur nächsten Beitragsfälligkeit"
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": true
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle im Bedingungswerk"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "gev-phv-top",
+   "gesellschaft": "grundeigentumer-versicherung",
+   "anbieter": "GEV",
+   "produkt": "Privathaftpflicht",
+   "tarif": "Top",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.gev-versicherung.de/downloads/pdf/AB-PH-AVB-PHV-Top-2025.pdf",
+    "dokument": "Allgemeine Versicherungsbedingungen für die Privathaftpflichtversicherung (AVB PHV 2025 Top), AVB-PHV2025-Top-0325",
+    "stand": "2025-03",
+    "abgerufen": "2026-12-15"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": null,
+     "fundstelle": "A1-5.1",
+     "hinweis": "steht im Versicherungsschein; Personenschäden je Person max. 15 Mio. €"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A3"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 2000,
+     "fundstelle": "A3-3.1"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": true,
+     "fundstelle": "A3-1.2"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.6.3",
+     "hinweis": "ohne Schmuck und Bargeld"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 50000,
+     "fundstelle": "A1-6.6.3"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.6"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.22.2",
+     "hinweis": "bis 100.000 €"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "A1-6.22.1",
+     "hinweis": "bis 100.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "A1-6.22.1",
+     "hinweis": "bis 100.000 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.2, A1-2.1.3",
+     "hinweis": "Wartezeit bis 1 Jahr, Wehr- und Freiwilligendienst"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-6.20"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A1-6.20",
+     "hinweis": "vom Arbeitgeber überlassene Schlüssel"
+    },
+    "schluessel_summe": {
+     "wert": 100000,
+     "fundstelle": "A1-6.20.4"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2.1.1",
+     "hinweis": "nicht hoheitliche Ehrenämter"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.9.2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1",
+     "hinweis": "Europa"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.4.3",
+     "hinweis": "Eigentums- und Ferienwohnungen, nicht gewerblich"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A1-6.3.4.5"
+    },
+    "vermoegensschaeden": {
+     "wert": null,
+     "fundstelle": "A1-6.15",
+     "hinweis": "versichert, eigener Höchstbetrag nicht genannt"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur bei Vereinbarung"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.5"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "A2-1.1, A2-2.1",
+     "hinweis": "Heizöltank bis 10.000 l"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.10"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "A1-6.11.1",
+     "hinweis": "mit Motor nur bis 250 g"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.12.1",
+     "hinweis": "eigene Segelboote bis 20 m², Motor bis 11 kW"
+    },
+    "ausland": {
+     "wert": 3,
+     "fundstelle": "A1-6.14.1",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-2.5.2"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "A1-6.23.3",
+     "hinweis": "nur Vorleistung bei unklarer Zuständigkeit"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A1-6.23.3"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A1-6.23.1",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A1-9.2"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "A1-10",
+     "hinweis": "bis zur nächsten Hauptfälligkeit, mindestens 6 Monate"
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": true
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle im Bedingungswerk"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "sparkassen-direkt-phv-basis",
+   "gesellschaft": "s-direktversicherung",
+   "anbieter": "Sparkassen DirektVersicherung",
+   "produkt": "Privathaftpflichtversicherung",
+   "tarif": "HaftpflichtBasis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.sparkassen-direkt.de/pool/sdir/public/dokumente/produkte/privathaftpflichtversicherung/Privathaftpflichtversicherung_Kundeninformation.pdf",
+    "dokument": "Sparkassen DirektVersicherung: Kundeninformation Privathaftpflichtversicherung (AHB-Privat 20/SD, RBE-Privat PHV HB 20/SD)",
+    "stand": "2020-10",
+    "abgerufen": "2026-12-15"
+   },
+   "hinweis": "Tarif HaftpflichtPlusProtect noch nicht erfasst.",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 10,
+     "fundstelle": "Ziff. 7.1",
+     "hinweis": "Vermögensschäden 250.000 €"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "hinweis": "im Tarif nicht geregelt"
+    },
+    "forderungsausfall_mindestschaden": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "hinweis": "keine Forderungsausfalldeckung"
+    },
+    "mietsachen_beweglich": {
+     "wert": null,
+     "fundstelle": "Ziff. 12.3",
+     "hinweis": "Verweis auf geliehene Sachen, Text nicht ausgewertet"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": null
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum",
+     "fundstelle": "Ziff. 3.6",
+     "hinweis": "bis 550.000 €"
+    },
+    "gefaelligkeit": {
+     "wert": false,
+     "fundstelle": "Ziff. 2.2",
+     "hinweis": "nur Betreuung von Wohnung, Haus und Garten"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "Ziff. 1.6",
+     "hinweis": "bis 25.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kinder_ausbildung": {
+     "wert": "erstausbildung",
+     "fundstelle": "Ziff. 1.5",
+     "hinweis": "Anschlussausbildung binnen 12 Monaten, Wehrdienst und FSJ"
+    },
+    "schluessel_privat": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "schluessel_beruflich": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "schluessel_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "Ziff. 4.5",
+     "hinweis": "bis 75.000 €"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.3"
+    },
+    "fremde_hunde_pferde": {
+     "wert": false,
+     "fundstelle": "Ziff. 5.2, 5.3",
+     "hinweis": "fremde Hunde ja, Hüten fremder Pferde nicht"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "Ziff. 3.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "Ziff. 3.2 a",
+     "hinweis": "Einliegerwohnung, bis 3 Räume, Eigentumswohnungen im Inland"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vermoegensschaeden": {
+     "wert": 250000,
+     "fundstelle": "Ziff. 7.1"
+    },
+    "selbstbehalt": {
+     "wert": 150,
+     "fundstelle": "Ziff. 7.2",
+     "hinweis": "nach einer Leistung 250 € für 5 Jahre"
+    },
+    "allmaehlichkeit": {
+     "wert": null
+    },
+    "gewaesser": {
+     "wert": "nein",
+     "fundstelle": "Ziff. 9.1",
+     "hinweis": "Lagerung gewässerschädlicher Stoffe ausgeschlossen"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "Ziff. 6.2"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "drohnen": {
+     "wert": false,
+     "fundstelle": "Ziff. 6.2 e",
+     "hinweis": "nur Flugmodelle ohne Motor"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "Ziff. 6.2 f",
+     "hinweis": "Motor bis 3,7 kW"
+    },
+    "ausland": {
+     "wert": 1,
+     "fundstelle": "Ziff. 8",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "Ziff. 1.5"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": "begrenzt",
+     "fundstelle": "AHB Ziff. 4.2",
+     "hinweis": "bis 10 Mio. €"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "AHB, Besondere Bedingungen und Risikobeschreibung getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": false
+    },
+    "transparenz_verstaendlich": {
+     "wert": "schwach"
+    }
+   }
+  },
+  {
+   "id": "neodigital-phv-neo-s",
+   "gesellschaft": "neodigital-versicherung",
+   "anbieter": "Neodigital",
+   "produkt": "Privathaftpflicht",
+   "tarif": "NEO S",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://neodigital.de/app/uploads/2025/06/PHV_NEO_S_2025_D01.pdf",
+    "dokument": "Versicherungsbedingungen und Informationen zur Privathaftpflichtversicherung NEO S 2025 (V01)",
+    "stand": "2025-06",
+    "abgerufen": "2026-12-15"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": null,
+     "fundstelle": "A1-5.1",
+     "hinweis": "steht im Versicherungsschein"
+    },
+    "forderungsausfall": {
+     "wert": null,
+     "fundstelle": "A3",
+     "hinweis": "nur falls besonders vereinbart"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": null
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": null
+    },
+    "mietsachen_beweglich": {
+     "wert": false,
+     "fundstelle": "A1-7.5",
+     "hinweis": "geliehene und gemietete Sachen ausgeschlossen"
+    },
+    "mietsachen_beweglich_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum",
+     "fundstelle": "A1-6.6"
+    },
+    "gefaelligkeit": {
+     "wert": false,
+     "fundstelle": "A1-2.1.5",
+     "hinweis": "nur Betreuung von Wohnung, Haus und Garten"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.2, A1-2.1.2-01NEO",
+     "hinweis": "Wartezeit bis 1 Jahr"
+    },
+    "schluessel_privat": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "schluessel_beruflich": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "schluessel_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2",
+     "hinweis": "nur nicht verantwortliche Tätigkeit"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.9.2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1"
+    },
+    "vermietung": {
+     "wert": false,
+     "fundstelle": "A1-6.3.2 (2)",
+     "hinweis": "nur einzelne Wohnräume"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vermoegensschaeden": {
+     "wert": null,
+     "fundstelle": "A1-6.15",
+     "hinweis": "Summe steht im Versicherungsschein"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur bei Vereinbarung"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-20NEO-07"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde",
+     "fundstelle": "A2-1.1",
+     "hinweis": "bis 100 l, insgesamt 500 l"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.10"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "drohnen": {
+     "wert": false,
+     "fundstelle": "A1-6.11",
+     "hinweis": "nur nicht versicherungspflichtige Luftfahrzeuge"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.12.1"
+    },
+    "ausland": {
+     "wert": 5,
+     "fundstelle": "A1-6.14",
+     "hinweis": "EU unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-7.3-01NEO",
+     "hinweis": "nicht im Single-Tarif"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "A1-20NEO-08",
+     "hinweis": "nur Regel bei unklarem Schadenzeitpunkt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "B4-10NEO"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "pruefen": true,
+     "fundstelle": "B4-8NEO, B4-9NEO",
+     "hinweis": "Wortlaut noch prüfen"
+    },
+    "vorsorge": {
+     "wert": "begrenzt",
+     "fundstelle": "A1-9.2",
+     "hinweis": "Betrag laut Versicherungsschein"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "A1-10"
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": true
+    },
+    "transparenz_uebersicht": {
+     "wert": false
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "neodigital-phv-neo-l",
+   "gesellschaft": "neodigital-versicherung",
+   "anbieter": "Neodigital",
+   "produkt": "Privathaftpflicht",
+   "tarif": "NEO L",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://neodigital.de/app/uploads/2025/06/PHV_NEO_L_2025_D01.pdf",
+    "dokument": "Versicherungsbedingungen und Informationen zur Privathaftpflichtversicherung NEO L 2025 (V01)",
+    "stand": "2025-06",
+    "abgerufen": "2026-12-15"
+   },
+   "hinweis": "Tarif NEO M noch nicht erfasst.",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": null,
+     "fundstelle": "A1-5.1",
+     "hinweis": "steht im Versicherungsschein"
+    },
+    "forderungsausfall": {
+     "wert": null,
+     "fundstelle": "A3",
+     "hinweis": "nur falls besonders vereinbart"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": null
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "fundstelle": "A3-1.2"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.6-01NEO",
+     "hinweis": "150 € Selbstbeteiligung"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 10000,
+     "fundstelle": "A1-6.6-01NEO"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.6, A1-6.6-01NEO"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-20NEO-03"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "A1-2.1-06NEO",
+     "hinweis": "bis 50.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "A1-2.1-07NEO",
+     "hinweis": "bis 50.000 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.2, A1-2.1.2-01NEO",
+     "hinweis": "Wartezeit bis 1 Jahr"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-20NEO-06"
+    },
+    "schluessel_beruflich": {
+     "wert": null
+    },
+    "schluessel_summe": {
+     "wert": null
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2",
+     "hinweis": "nur nicht verantwortliche Tätigkeit"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.9.2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.2-08NEO",
+     "hinweis": "Wohnungen bis 30.000 € Jahresmietwert"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A1-6.3.2-05NEO"
+    },
+    "vermoegensschaeden": {
+     "wert": null,
+     "fundstelle": "A1-6.15",
+     "hinweis": "Summe steht im Versicherungsschein"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur bei Vereinbarung"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-20NEO-07"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "A2-1.1-01NEO",
+     "hinweis": "Heizöltank ohne Mengengrenze"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.10"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "pruefen": true,
+     "fundstelle": "A1-7.14-01NEO",
+     "hinweis": "Inhalt noch prüfen"
+    },
+    "drohnen": {
+     "wert": null,
+     "fundstelle": "A1-6.11-01NEO"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.12.1"
+    },
+    "ausland": {
+     "wert": 5,
+     "fundstelle": "A1-6.14",
+     "hinweis": "EU unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-7.3-01NEO",
+     "hinweis": "nicht im Single-Tarif"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "A1-20NEO-08",
+     "hinweis": "nur Regel bei unklarem Schadenzeitpunkt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "B4-10NEO"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "pruefen": true,
+     "fundstelle": "B4-8NEO, B4-9NEO",
+     "hinweis": "Wortlaut noch prüfen"
+    },
+    "vorsorge": {
+     "wert": "begrenzt",
+     "fundstelle": "A1-9.2",
+     "hinweis": "Betrag laut Versicherungsschein"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "A1-10"
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": true
+    },
+    "transparenz_uebersicht": {
+     "wert": false
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
