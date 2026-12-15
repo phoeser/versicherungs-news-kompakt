@@ -14,7 +14,7 @@ assert(init.result.protocolVersion === '2025-06-18' && init.result.capabilities.
 const notif = await worker.fetch(new Request('https://x/mcp', { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' }) }), env);
 assert(notif.status === 202, 'notification → 202');
 const list = await rpc('tools/list', {});
-assert(list.result.tools.length === 19, `tools/list: ${list.result.tools.length} Werkzeuge`);
+assert(list.result.tools.length === 25, `tools/list: ${list.result.tools.length} Werkzeuge`);
 const s = await call('vnk_versicherer_suche', { suche: 'köln' });
 assert(s.structuredContent.treffer >= 3, `Suche Köln: ${s.structuredContent.versicherer.map(v => v.name).join(', ')}`);
 const s2 = await call('vnk_versicherer_suche', { sparte: 'kranken', rechtsform: 'vvag' });
@@ -80,3 +80,17 @@ assert(us.isError === true, 'Unbekannte Sparte → isError');
 
 const get = await worker.fetch(new Request('https://x/mcp', { method: 'GET' }), env);
 assert(get.status === 405, 'GET /mcp → 405');
+
+// AVB-Check
+const a1 = await call('vnk_avb_sparten', {});
+assert(a1.structuredContent.sparten[0].id === 'phv' && a1.structuredContent.sparten[0].tarife >= 7, `AVB Sparten: ${a1.structuredContent.sparten.map(x => x.name + ' ' + x.tarife).join(', ')}`);
+const a2 = await call('vnk_avb_tarif', { tarif: 'ADAC Exklusiv' });
+assert(a2.structuredContent.id === 'adac-phv-exklusiv' && a2.structuredContent.kriterien.length === 39, `AVB Tarif ADAC: Score ${a2.structuredContent.score}`);
+const a3 = await call('vnk_avb_suche', { kriterien: ['forderungsausfall_vorsatz', 'fremde_kfz'] });
+assert(a3.structuredContent.treffer >= 1, `AVB Suche Vorsatz+Mallorca: ${a3.structuredContent.tarife.map(t => t.id).join(', ')}`);
+const a4 = await call('vnk_avb_vergleich', { tarife: ['HUK Classic', 'VPV Exklusiv'] });
+assert(a4.structuredContent.kriterien.length > 0 && !a4.structuredContent.fehler, `AVB Vergleich: ${a4.structuredContent.kriterien.length} Unterschiede`);
+const a5 = await call('vnk_avb_rangliste', { gruppe: 'summen' });
+assert(a5.structuredContent.rangliste.length > 0, `AVB Rangliste Summen: ${a5.structuredContent.rangliste[0].id}`);
+const a6 = await call('vnk_avb_kriterien', { sparte: 'hausrat' });
+assert(a6.isError === true, 'AVB unbekannte Sparte → isError');

@@ -16,3 +16,11 @@ Website zum Podcast von Paul Höser: Montag bis Freitag die Nachrichten der Vers
 - `node tools/build-versicherer.mjs` baut danach auch `versicherer/gesellschaften/`, `versicherer/gesellschaft/<id>/` und `versicherer/sparten/<sparte>/` (über `tools/build-gesellschaften.mjs`).
 - Solvenzquoten: je Gesellschaft eine Zeile in `rohdaten/sfcr/sfcr_2025.tsv` (id, Quote, Eigenmittel und SCR in TEUR, Link zum SFCR-PDF, Titel, Datum, Quote ohne VA). `python3 tools/build-sfcr.py` schreibt `daten/sfcr.json` und prüft Quote gegen Eigenmittel/SCR, danach `import-bafin.py` und `build-versicherer.mjs` laufen lassen.
 - Neue BaFin-Jahrgänge: Dateien nach `rohdaten/bafin/` legen, `DATEIEN` in `tools/bafin_lesen.py` und `JAHRE` in `tools/import-bafin.py` anpassen.
+
+## AVB-Check (Versicherungsbedingungen im Vergleich)
+
+- Kriterienkatalog je Sparte: `daten/avb/kriterien-<sparte>.json` (Gruppen, Gewichte, Punkteskalen, Mindeststandards, Klassen)
+- Erfassung je Tarif: `rohdaten/avb/<sparte>-erfassung.py` → `daten/avb/tarife-<sparte>.json` (Wert, Fundstelle, Hinweis; `pruefen` = Zweitprüfung offen; Wert `null` = noch nicht gefunden)
+- Score und Seiten: `node tools/build-avb.mjs` → `daten/avb.json` und `avb/` (danach `node tools/build-versicherer.mjs` für Navigation und Sitemap)
+- Keine AVB-Volltexte im Repo oder auf der Seite, nur Auswertung, Fundstelle und Link zum Original.
+- MCP-Werkzeuge: `vnk_avb_sparten`, `vnk_avb_kriterien`, `vnk_avb_tarif`, `vnk_avb_suche`, `vnk_avb_vergleich`, `vnk_avb_rangliste`

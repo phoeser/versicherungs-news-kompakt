@@ -2,12 +2,12 @@
 // Liest die öffentliche Versicherer-Datenbank (daten/versicherer.json) und stellt sie
 // über MCP (Streamable HTTP, zustandslos, JSON-Antworten) unter /mcp bereit.
 
-const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.3.0' };
+const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.4.0' };
 const PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const SITE = 'https://versicherungs-news-kompakt.de';
 const CACHE_MS = 10 * 60 * 1000;
 
-const INSTRUCTIONS = `Versicherer-Datenbank von Versicherungs News Kompakt (versicherungs-news-kompakt.de): Steckbriefe der Versicherungsgruppen in Deutschland mit Sitz, Rechtsform, Leitung, Sparten, Marken, Beitragseinnahmen, Wachstum, Kunden, Mitarbeitenden und Ergebnis. Jede Zahl hat ein Geschäftsjahr und eine Quelle. Beträge in Mio. Euro. Für Überblicke vnk_versicherer_suche oder vnk_ranking, für Details vnk_versicherer, für Gegenüberstellungen vnk_vergleich, für Marktzahlen (BaFin) vnk_markt. Fehlende Werte sind null und stehen unter "offen": nicht schätzen, sondern als offen benennen. Dazu die Kennzahlen aller rund 540 Einzelgesellschaften (Versicherer, Pensionskassen, Pensionsfonds) aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik: Beiträge, Wachstum, Combined Ratio, Schaden- und Kostenquoten, Abschluss- und Verwaltungskostenquoten, Storno, Verzinsung, Verträge und Durchschnittsbeitrag je Sparte (Kfz-Haftpflicht, Kasko, Haftpflicht, Unfall, Wohngebäude, Hausrat, Rechtsschutz u. a.), Beschwerden je 100.000 Verträge. Einzelgesellschaften: vnk_gesellschaft_suche und vnk_gesellschaft; Vergleiche innerhalb einer Sparte: vnk_spartenvergleich und vnk_kennzahl_ranking; Marktwerte: vnk_marktwerte; Beschwerden: vnk_beschwerden; Konzernstruktur: vnk_gruppe_gesellschaften; Definitionen: vnk_kennzahlen_definitionen; fertige Ranglisten (Combined Ratio je Sparte, Solvenz, Kosten, Beschwerden): vnk_rangliste; Entwicklung 2021 bis 2025: vnk_zeitreihe. Vergleiche nur innerhalb derselben Art bzw. Sparte ziehen. Vor dem Zitieren vnk_zitierregeln beachten.`;
+const INSTRUCTIONS = `Versicherer-Datenbank von Versicherungs News Kompakt (versicherungs-news-kompakt.de): Steckbriefe der Versicherungsgruppen in Deutschland mit Sitz, Rechtsform, Leitung, Sparten, Marken, Beitragseinnahmen, Wachstum, Kunden, Mitarbeitenden und Ergebnis. Jede Zahl hat ein Geschäftsjahr und eine Quelle. Beträge in Mio. Euro. Für Überblicke vnk_versicherer_suche oder vnk_ranking, für Details vnk_versicherer, für Gegenüberstellungen vnk_vergleich, für Marktzahlen (BaFin) vnk_markt. Fehlende Werte sind null und stehen unter "offen": nicht schätzen, sondern als offen benennen. Dazu die Kennzahlen aller rund 540 Einzelgesellschaften (Versicherer, Pensionskassen, Pensionsfonds) aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik: Beiträge, Wachstum, Combined Ratio, Schaden- und Kostenquoten, Abschluss- und Verwaltungskostenquoten, Storno, Verzinsung, Verträge und Durchschnittsbeitrag je Sparte (Kfz-Haftpflicht, Kasko, Haftpflicht, Unfall, Wohngebäude, Hausrat, Rechtsschutz u. a.), Beschwerden je 100.000 Verträge. Einzelgesellschaften: vnk_gesellschaft_suche und vnk_gesellschaft; Vergleiche innerhalb einer Sparte: vnk_spartenvergleich und vnk_kennzahl_ranking; Marktwerte: vnk_marktwerte; Beschwerden: vnk_beschwerden; Konzernstruktur: vnk_gruppe_gesellschaften; Definitionen: vnk_kennzahlen_definitionen; fertige Ranglisten (Combined Ratio je Sparte, Solvenz, Kosten, Beschwerden): vnk_rangliste; Entwicklung 2021 bis 2025: vnk_zeitreihe. Vergleiche nur innerhalb derselben Art bzw. Sparte ziehen. Neu: AVB-Check mit dem VNK-Bedingungsscore (0–100) je Tarif, aus den Versicherungsbedingungen ausgelesen, jede Regelung mit Fundstelle: vnk_avb_sparten (Überblick, Methode), vnk_avb_kriterien, vnk_avb_tarif, vnk_avb_suche (Tarife nach Leistungsmerkmalen filtern), vnk_avb_vergleich, vnk_avb_rangliste. Vor dem Zitieren vnk_zitierregeln beachten.`;
 
 let cache = { at: 0, data: null };
 let gcache = { at: 0, data: null };
@@ -244,6 +244,128 @@ const TOOLS_G = [
 for (const t of TOOLS_G) t.annotations = { readOnlyHint: true, openWorldHint: false };
 TOOLS.push(...TOOLS_G);
 
+// ---------- AVB-Check (Versicherungsbedingungen, VNK-Bedingungsscore) ----------
+let acache = { at: 0, data: null };
+async function loadAVB(env) {
+  if (acache.data && Date.now() - acache.at < CACHE_MS) return acache.data;
+  const u = env.AVB_URL || (env.DATA_URL ? env.DATA_URL.replace(/versicherer\.json$/, 'avb.json') : `${SITE}/daten/avb.json`);
+  const res = await fetch(u, { headers: { accept: 'application/json' } });
+  if (!res.ok) { if (acache.data) return acache.data; throw new Error(`AVB-Daten nicht erreichbar (HTTP ${res.status})`); }
+  acache = { at: Date.now(), data: await res.json() };
+  return acache.data;
+}
+const HINWEIS_A = 'VNK-Bedingungsscore (0–100) bewertet nur die Versicherungsbedingungen (AVB), nicht Preis, Service oder Finanzstärke; keine Beratung. "vorlaeufig" = noch nicht 90 % der gewichteten Kriterien erfasst, dann keine Klasse. Wert null = im Bedingungswerk noch nicht gefunden (nicht als "nicht versichert" ausgeben). pruefen = Zweitprüfung offen. Immer Bedingungsstand und Fundstelle nennen.';
+const TOOLS_A = [
+  { name: 'vnk_avb_sparten', title: 'AVB-Check: Sparten und Methode',
+    description: 'Überblick über den AVB-Check: welche Sparten bewertet sind, wie viele Tarife, Gruppen und Gewichte des VNK-Bedingungsscores, Klassen (Top, Stark, Gut, Solide, Basis) und die besten Tarife je Sparte.',
+    inputSchema: { type: 'object', properties: {} } },
+  { name: 'vnk_avb_kriterien', title: 'AVB-Check: Kriterienkatalog',
+    description: 'Kriterienkatalog einer Sparte (z. B. Privathaftpflicht = phv): jedes Kriterium mit Frage, Gruppe, Gewicht, Punkteskala und Mindeststandard.',
+    inputSchema: { type: 'object', properties: { sparte: { type: 'string', description: 'z. B. "phv" oder "Privathaftpflicht"' } }, required: ['sparte'] } },
+  { name: 'vnk_avb_tarif', title: 'AVB-Check: ein Tarif im Detail',
+    description: 'Ein Tarif mit Score, Klasse, Rang, Gruppenwerten und allen Kriterien: Regelung, Punkte, Fundstelle in den AVB, Hinweis, Bedingungsstand und Link zum Originaldokument. Suche über Tarif-ID oder Freitext wie "ADAC Exklusiv" oder "HUK Classic".',
+    inputSchema: { type: 'object', properties: { tarif: { type: 'string' } }, required: ['tarif'] } },
+  { name: 'vnk_avb_suche', title: 'AVB-Check: Tarife filtern',
+    description: 'Tarife einer Sparte nach Anbieter, Mindestscore, Klasse und erfüllten Kriterien filtern, z. B. alle Privathaftpflicht-Tarife mit Forderungsausfall auch bei Vorsatz und Mallorca-Deckung, oder alle Tarife der HUK. Kriterien als IDs (siehe vnk_avb_kriterien); erfüllt = Kriterium mit 100 Punkten bzw. bei Zahlen mindestens der angegebene Wert.',
+    inputSchema: { type: 'object', properties: {
+      sparte: { type: 'string', description: 'Standard phv' },
+      anbieter: { type: 'string', description: 'Optional, z. B. "HUK", "Allianz"' },
+      mindestscore: { type: 'number' },
+      klasse: { type: 'string', description: 'Optional: Top, Stark, Gut, Solide, Basis' },
+      kriterien: { type: 'array', items: { type: 'string' }, description: 'IDs, die voll erfüllt sein müssen, z. B. ["forderungsausfall_vorsatz","fremde_kfz"]' },
+      mindestwerte: { type: 'object', description: 'Zahlenkriterien mit Mindestwert, z. B. {"deckungssumme": 50, "schluessel_summe": 50000}' },
+      limit: { type: 'integer', minimum: 1, maximum: 200, default: 30 } } } },
+  { name: 'vnk_avb_vergleich', title: 'AVB-Check: Tarife vergleichen',
+    description: 'Stellt 2 bis 5 Tarife Kriterium für Kriterium nebeneinander (Regelung, Punkte, Fundstelle) und markiert, wo sie sich unterscheiden.',
+    inputSchema: { type: 'object', properties: { tarife: { type: 'array', items: { type: 'string' }, minItems: 2, maxItems: 5 }, nur_unterschiede: { type: 'boolean', default: true } }, required: ['tarife'] } },
+  { name: 'vnk_avb_rangliste', title: 'AVB-Check: Rangliste',
+    description: 'Beste Tarife einer Sparte nach VNK-Bedingungsscore oder nach einer Gruppe (umfang, summen, ausschluesse, kunde, transparenz). Vorläufige Bewertungen werden gekennzeichnet; mit nur_final=true nur Tarife mit Klasse.',
+    inputSchema: { type: 'object', properties: {
+      sparte: { type: 'string', description: 'Standard phv' },
+      gruppe: { type: 'string', description: 'Optional: nach Gruppenwert sortieren' },
+      stufe: { type: 'string', enum: ['basis', 'komfort', 'premium'], description: 'Optional: nur diese Tarifstufe' },
+      nur_final: { type: 'boolean', default: false },
+      limit: { type: 'integer', minimum: 1, maximum: 200, default: 10 } } } },
+];
+for (const t of TOOLS_A) t.annotations = { readOnlyHint: true, openWorldHint: false };
+TOOLS.push(...TOOLS_A);
+
+const avbSparte = (A, s) => { const q = norm(s || 'phv'); return A.sparten.find(x => x.id === q || norm(x.name) === q || norm(x.name).includes(q)); };
+const alleTarife = A => A.sparten.flatMap(s => s.tarife.map(t => ({ t, s })));
+function findeTarif(A, ref) {
+  const q = norm(ref), L = alleTarife(A);
+  const ex = L.find(x => x.t.id === ref); if (ex) return ex;
+  const words = q.split(/[\s\-]+/).filter(Boolean);
+  const score = x => { const h = norm(`${x.t.id} ${x.t.anbieter} ${x.t.produkt} ${x.t.tarif} ${x.s.name}`); return words.every(w => h.includes(w)) ? 100 - Math.abs(norm(x.t.tarif).length - q.length) * 0.01 : 0; };
+  return L.map(x => [score(x), x]).filter(([p]) => p > 0).sort((a, b) => b[0] - a[0])[0]?.[1] || null;
+}
+const wertA = (k, e) => {
+  if (!e) return null; if (e.entfaellt) return 'entfällt'; const w = e.wert; if (w == null) return null;
+  if (k.typ === 'janein') return w ? 'ja' : 'nein';
+  if (k.typ === 'stufen') return k.stufen.find(s => s.wert === w)?.text || w;
+  if (k.einheit === 'Jahre' && w >= 99) return 'unbegrenzt';
+  return `${w.toLocaleString('de-DE')} ${k.einheit}`;
+};
+const kurzA = (t, s) => ({ id: t.id, sparte: s.name, anbieter: t.anbieter, produkt: t.produkt, tarif: t.tarif, stufe: t.stufe, score: t.bewertung.score, klasse: t.bewertung.klasse, vorlaeufig: t.bewertung.vorlaeufig, erfasst_prozent: t.bewertung.abdeckung, rang: t.rang, von: t.rang_von, bedingungsstand: t.quelle.stand, seite: t.seite });
+const detailA = (t, s) => ({ ...kurzA(t, s), gesellschaft_id: t.gesellschaft, gruppen: Object.fromEntries(s.gruppen.map(g => [g.name, t.bewertung.gruppen[g.id]])),
+  mindeststandard_verfehlt: t.bewertung.mindest_verfehlt, hinweis_tarif: t.hinweis || null, quelle: t.quelle,
+  kriterien: s.kriterien.map(k => { const e = t.kriterien[k.id] || {}; return { id: k.id, gruppe: k.gruppe, frage: k.frage, regelung: wertA(k, e), punkte: t.bewertung.punkte[k.id], fundstelle: e.fundstelle || null, hinweis: e.hinweis || null, pruefen: Boolean(e.pruefen) }; }) });
+
+async function callToolA(name, args, env) {
+  const A = await loadAVB(env);
+  const lim = (d, max) => Math.min(Math.max(args.limit || d, 1), max);
+  const sparteOderFehler = () => { const s = avbSparte(A, args.sparte); if (!s) return [null, { fehler: `Sparte "${args.sparte}" ist noch nicht im AVB-Check.`, sparten: A.sparten.map(x => ({ id: x.id, name: x.name })) }]; return [s, null]; };
+  switch (name) {
+    case 'vnk_avb_sparten':
+      return { stand: A.stand, methode: A.methode, hinweis: HINWEIS_A, sparten: A.sparten.map(s => ({ id: s.id, name: s.name, tarife: s.tarife.length, kriterien: s.kriterien.length, katalog_version: s.katalog_version, gruppen: s.gruppen.map(g => ({ id: g.id, name: g.name, anteil_prozent: g.anteil })), klassen: s.klassen, beste: s.tarife.slice(0, 3).map(t => kurzA(t, s)), seite: s.seite })) };
+    case 'vnk_avb_kriterien': {
+      const [s, f] = sparteOderFehler(); if (f) return f;
+      return { sparte: s.name, katalog_version: s.katalog_version, beschreibung: s.beschreibung, regeln: s.regeln, gruppen: s.gruppen, kriterien: s.kriterien };
+    }
+    case 'vnk_avb_tarif': {
+      const x = findeTarif(A, args.tarif || '');
+      if (!x) return { fehler: `Kein Tarif zu "${args.tarif}" gefunden.`, tarife: alleTarife(A).map(({ t, s }) => `${t.id} (${t.anbieter} ${t.tarif}, ${s.name})`) };
+      return { ...detailA(x.t, x.s), hinweis: HINWEIS_A };
+    }
+    case 'vnk_avb_suche': {
+      const [s, f] = sparteOderFehler(); if (f) return f;
+      const ks = Object.fromEntries(s.kriterien.map(k => [k.id, k]));
+      const unbekannt = [...(args.kriterien || []), ...Object.keys(args.mindestwerte || {})].filter(id => !ks[id]);
+      if (unbekannt.length) return { fehler: `Unbekannte Kriterien: ${unbekannt.join(', ')}`, kriterien: Object.keys(ks) };
+      const L = s.tarife.filter(t => (!args.anbieter || norm(t.anbieter).includes(norm(args.anbieter)))
+        && (args.mindestscore == null || (t.bewertung.score ?? -1) >= args.mindestscore)
+        && (!args.klasse || norm(t.bewertung.klasse) === norm(args.klasse))
+        && (args.kriterien || []).every(id => t.bewertung.punkte[id] === 100)
+        && Object.entries(args.mindestwerte || {}).every(([id, m]) => typeof t.kriterien[id]?.wert === 'number' && t.kriterien[id].wert >= m));
+      return { sparte: s.name, treffer: L.length, filter: args, tarife: L.slice(0, lim(30, 200)).map(t => ({ ...kurzA(t, s), erfuellt: Object.fromEntries([...(args.kriterien || []), ...Object.keys(args.mindestwerte || {})].map(id => [id, { regelung: wertA(ks[id], t.kriterien[id]), fundstelle: t.kriterien[id]?.fundstelle || null }])) })), hinweis: HINWEIS_A };
+    }
+    case 'vnk_avb_vergleich': {
+      const xs = (args.tarife || []).map(r => [r, findeTarif(A, r)]);
+      const fehlt = xs.filter(([, x]) => !x).map(([r]) => r);
+      if (fehlt.length) return { fehler: `Nicht gefunden: ${fehlt.join(', ')}`, tarife: alleTarife(A).map(({ t }) => t.id) };
+      const sp = new Set(xs.map(([, x]) => x.s.id));
+      if (sp.size > 1) return { fehler: 'Nur Tarife derselben Sparte vergleichen.' };
+      const s = xs[0][1].s, T = xs.map(([, x]) => x.t), nur = args.nur_unterschiede !== false;
+      const zeilen = s.kriterien.map(k => {
+        const werte = T.map(t => ({ tarif: t.id, regelung: wertA(k, t.kriterien[k.id]), punkte: t.bewertung.punkte[k.id], fundstelle: t.kriterien[k.id]?.fundstelle || null }));
+        return { id: k.id, frage: k.frage, gewicht: k.gewicht, unterschied: new Set(werte.map(w => w.punkte)).size > 1, werte };
+      });
+      return { sparte: s.name, tarife: T.map(t => kurzA(t, s)), gruppen: s.gruppen.map(g => ({ gruppe: g.name, werte: Object.fromEntries(T.map(t => [t.id, t.bewertung.gruppen[g.id]])) })), kriterien: nur ? zeilen.filter(z => z.unterschied) : zeilen, hinweis: HINWEIS_A };
+    }
+    case 'vnk_avb_rangliste': {
+      const [s, f] = sparteOderFehler(); if (f) return f;
+      const g = args.gruppe ? s.gruppen.find(x => x.id === norm(args.gruppe) || norm(x.name).includes(norm(args.gruppe))) : null;
+      if (args.gruppe && !g) return { fehler: `Unbekannte Gruppe "${args.gruppe}"`, gruppen: s.gruppen.map(x => x.id) };
+      let L = s.tarife.filter(t => (!args.stufe || t.stufe === args.stufe) && (!args.nur_final || !t.bewertung.vorlaeufig));
+      const w = t => g ? t.bewertung.gruppen[g.id] ?? -1 : t.bewertung.score ?? -1;
+      L = [...L].sort((a, b) => w(b) - w(a));
+      return { sparte: s.name, sortiert_nach: g ? `Gruppe ${g.name}` : 'VNK-Bedingungsscore', treffer: L.length, rangliste: L.slice(0, lim(10, 200)).map((t, i) => ({ platz: i + 1, wert: w(t), ...kurzA(t, s) })), seite: s.seite, hinweis: HINWEIS_A };
+    }
+    default:
+      throw Object.assign(new Error(`Unbekanntes Werkzeug: ${name}`), { code: -32602 });
+  }
+}
+
 function spartenAuswahl(G, sparte) {
   const t = typKey(G, sparte);
   if (t && t !== '__unbekannt__') return { typ: t, zweig: null, label: G.typen[t] };
@@ -419,6 +541,7 @@ async function callToolG(name, args, env) {
 
 async function callTool(name, args, env) {
   if (TOOLS_G.some(t => t.name === name)) return callToolG(name, args, env);
+  if (TOOLS_A.some(t => t.name === name)) return callToolA(name, args, env);
   const db = await loadData(env);
   switch (name) {
     case 'vnk_versicherer_suche': {
