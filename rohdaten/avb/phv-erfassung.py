@@ -945,6 +945,172 @@ def al(stufe):
     }
 
 
+# ---- LVM Privat-Haftpflicht Komfort / Premium (AVB LVM-PHV, Stand 01/2026) ----
+LVMP_SRC = dict(url="https://www.lvm.de/dam/jcr:96eba700-8e33-42c9-9a52-42aff8dab146/021-privathaftpflicht-h700a.2025-12-11-15-49-41.pdf",
+                dokument="LVM Privat-Haftpflichtversicherung Premium, Vertragsgrundlagen (AVB LVM-PHV Premium, H700a)", stand="2026-01", abgerufen="2026-12-15")
+LVMK_SRC = dict(url="https://www.lvm.de/cms/359eadcd-f978-4424-9dfc-e3aa06a987e0/021-privathaftpflicht-h700.pdf",
+                dokument="LVM Privat-Haftpflichtversicherung Komfort, Vertragsgrundlagen (AVB LVM-PHV Komfort, H700)", stand="2026-01", abgerufen="2026-12-15")
+def lvm(premium):
+    return {
+     "deckungssumme": (O, "A1-5.1", "steht im Versicherungsschein"),
+     "forderungsausfall": (O, "A3", "nur bei besonderer Vereinbarung") if premium else (False, "A3", "nur für Mietsachschäden"),
+     "forderungsausfall_mindestschaden": (O, None, None) if premium else ("entfaellt", None, None),
+     "forderungsausfall_vorsatz": (O, None, None) if premium else (False, None, "keine allgemeine Forderungsausfalldeckung"),
+     "mietsachen_beweglich": (True, "A1-6.6.3", "Wertsachen und Einrichtung nur bis 1.000 €"),
+     "mietsachen_beweglich_summe": (100000, "A1-6.6.3", None),
+     "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "A1-6.6.1", None if premium else "Wohnräume und Inventar je bis 500.000 €"),
+     "gefaelligkeit": (True, "A1-6.18", "bis 3.000 €" if premium else None),
+     "deliktunfaehige_kinder": (True, "A1-6.19", "bis 3.000 €" if premium else None),
+     "deliktunfaehige_erwachsene": (True, "A1-6.20", "Demenz; bis 3.000 €" if premium else "Demenz"),
+     "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "A1-2.1.2", "Überbrückung bis 12 Monate, Freiwilligendienste, längstens bis 30"),
+     "schluessel_privat": (True, "A1-6.23", None),
+     "schluessel_beruflich": (premium, "A1-6.23", None if premium else "nur ehrenamtliche Schlüssel"),
+     "schluessel_summe": (500000 if premium else 100000, "A1-6.23", None),
+     "internet": (True, "A1-6.16", None),
+     "ehrenamt": (True, "A1-6.2", "ohne Vorstandstätigkeit"),
+     "fremde_hunde_pferde": (True, "A1-6.9.2", None),
+     "immobilie_selbstgenutzt": (True, "A1-6.3.1", None),
+     "vermietung": (True, "A1-6.3.3, A1-6.3.4", "eine Wohnung im eigenen Haus und bis 3 Eigentumswohnungen"),
+     "photovoltaik": (True, "A1-6.24.1", "inkl. Netzeinspeisung"),
+     "vermoegensschaeden": (O, "A1-6.15", "versichert, eigener Höchstbetrag nicht genannt"),
+     "selbstbehalt": (0, "A1-5.4", "nur bei Vereinbarung"),
+     "allmaehlichkeit": (True, "A1-6.31" if premium else "A1-6.30", None),
+     "gewaesser": ("kleingebinde", "A2-1.1", "Kleingebinde bis 250 l, insgesamt 1.000 l; Öltank nicht geregelt"),
+     "kfz_klein": (True, "A1-6.10.1", None),
+     "fremde_kfz": (False, "A4-1.1.1" if not premium else None, "nur mit Zusatzbaustein" if not premium else "nicht ausdrücklich geregelt"),
+     "drohnen": (True, "A1-6.11.1", "bis 5 kg" if premium else "bis 1 kg"),
+     "wassersport": (True, "A1-6.12.1", None),
+     "ausland": (2, "A1-6.14.1", "EWR, Schweiz und UK unbegrenzt"),
+     "regress_angehoerige": (True, "A1-2.1.6", None),
+     "besserstellung_vorversicherer": (True, "A1-6.38", "Wechselgarantie") if premium else (O, None, None),
+     "innovationsklausel": (O, None, None),
+     "mindeststandard_garantie": (True, "A1-6.32" if premium else "A1-6.31", "GDV-Musterbedingungen"),
+     "vorsorge": ("bis-deckungssumme", "A1-9.2", None),
+     "fortsetzung_tod": (True, "A1-10", "bis zur nächsten Beitragsfälligkeit"),
+     "kuendigungsverzicht": (O, None, None),
+     "transparenz_ein_werk": (True, None, None),
+     "transparenz_uebersicht": (False, None, "keine Summentabelle im Bedingungswerk"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+# ---- GEV Privathaftpflicht Top (AVB PHV 2025 Top, 03/25) ----
+GEVT_SRC = dict(url="https://www.gev-versicherung.de/downloads/pdf/AB-PH-AVB-PHV-Top-2025.pdf",
+                dokument="Allgemeine Versicherungsbedingungen für die Privathaftpflichtversicherung (AVB PHV 2025 Top), AVB-PHV2025-Top-0325", stand="2025-03", abgerufen="2026-12-15")
+gev_top = dict(gev_basis)
+gev_top.update({
+ "forderungsausfall_mindestschaden": (2000, "A3-3.1", None),
+ "forderungsausfall_vorsatz": (True, "A3-1.2", None),
+ "mietsachen_beweglich": (True, "A1-6.6.3", "ohne Schmuck und Bargeld"),
+ "mietsachen_beweglich_summe": (50000, "A1-6.6.3", None),
+ "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "A1-6.6", None),
+ "gefaelligkeit": (True, "A1-6.22.2", "bis 100.000 €"),
+ "deliktunfaehige_kinder": (True, "A1-6.22.1", "bis 100.000 €"),
+ "deliktunfaehige_erwachsene": (True, "A1-6.22.1", "bis 100.000 €"),
+ "schluessel_summe": (100000, "A1-6.20.4", None),
+ "vermietung": (True, "A1-6.3.4.3", "Eigentums- und Ferienwohnungen, nicht gewerblich"),
+ "gewaesser": ("kleingebinde+tank", "A2-1.1, A2-2.1", "Heizöltank bis 10.000 l"),
+ "wassersport": (True, "A1-6.12.1", "eigene Segelboote bis 20 m², Motor bis 11 kW"),
+ "ausland": (3, "A1-6.14.1", "Europa unbegrenzt"),
+ "besserstellung_vorversicherer": (False, "A1-6.23.3", "nur Vorleistung bei unklarer Zuständigkeit"),
+ "mindeststandard_garantie": (True, "A1-6.23.1", "GDV-Musterbedingungen"),
+})
+
+# ---- Sparkassen DirektVersicherung HaftpflichtBasis (RBE-Privat PHV HB 20/SD, 10.2020) ----
+SDV_SRC = dict(url="https://www.sparkassen-direkt.de/pool/sdir/public/dokumente/produkte/privathaftpflichtversicherung/Privathaftpflichtversicherung_Kundeninformation.pdf",
+               dokument="Sparkassen DirektVersicherung: Kundeninformation Privathaftpflichtversicherung (AHB-Privat 20/SD, RBE-Privat PHV HB 20/SD)", stand="2020-10", abgerufen="2026-12-15")
+sdv_basis = {
+ "deckungssumme": (10, "Ziff. 7.1", "Vermögensschäden 250.000 €"),
+ "forderungsausfall": (False, None, "im Tarif nicht geregelt"),
+ "forderungsausfall_mindestschaden": ("entfaellt", None, None),
+ "forderungsausfall_vorsatz": (False, None, "keine Forderungsausfalldeckung"),
+ "mietsachen_beweglich": (O, "Ziff. 12.3", "Verweis auf geliehene Sachen, Text nicht ausgewertet"),
+ "mietsachen_beweglich_summe": (O, None, None),
+ "mietsachen_immobilie": ("wohnraum", "Ziff. 3.6", "bis 550.000 €"),
+ "gefaelligkeit": (False, "Ziff. 2.2", "nur Betreuung von Wohnung, Haus und Garten"),
+ "deliktunfaehige_kinder": (True, "Ziff. 1.6", "bis 25.000 €"),
+ "deliktunfaehige_erwachsene": (False, None, "im Bedingungswerk nicht geregelt"),
+ "kinder_ausbildung": ("erstausbildung", "Ziff. 1.5", "Anschlussausbildung binnen 12 Monaten, Wehrdienst und FSJ"),
+ "schluessel_privat": (False, None, "im Bedingungswerk nicht geregelt"),
+ "schluessel_beruflich": (False, None, "im Bedingungswerk nicht geregelt"),
+ "schluessel_summe": ("entfaellt", None, None),
+ "internet": (True, "Ziff. 4.5", "bis 75.000 €"),
+ "ehrenamt": (True, "Ziff. 2.3", None),
+ "fremde_hunde_pferde": (False, "Ziff. 5.2, 5.3", "fremde Hunde ja, Hüten fremder Pferde nicht"),
+ "immobilie_selbstgenutzt": (True, "Ziff. 3.1", None),
+ "vermietung": (True, "Ziff. 3.2 a", "Einliegerwohnung, bis 3 Räume, Eigentumswohnungen im Inland"),
+ "photovoltaik": (False, None, "im Bedingungswerk nicht geregelt"),
+ "vermoegensschaeden": (250000, "Ziff. 7.1", None),
+ "selbstbehalt": (150, "Ziff. 7.2", "nach einer Leistung 250 € für 5 Jahre"),
+ "allmaehlichkeit": (O, None, None),
+ "gewaesser": ("nein", "Ziff. 9.1", "Lagerung gewässerschädlicher Stoffe ausgeschlossen"),
+ "kfz_klein": (True, "Ziff. 6.2", None),
+ "fremde_kfz": (False, None, "im Bedingungswerk nicht geregelt"),
+ "drohnen": (False, "Ziff. 6.2 e", "nur Flugmodelle ohne Motor"),
+ "wassersport": (True, "Ziff. 6.2 f", "Motor bis 3,7 kW"),
+ "ausland": (1, "Ziff. 8", "Europa unbegrenzt"),
+ "regress_angehoerige": (True, "Ziff. 1.5", None),
+ "besserstellung_vorversicherer": (False, None, "im Bedingungswerk nicht geregelt"),
+ "innovationsklausel": (False, None, "im Bedingungswerk nicht geregelt"),
+ "mindeststandard_garantie": (False, None, "im Bedingungswerk nicht geregelt"),
+ "vorsorge": ("begrenzt", "AHB Ziff. 4.2", "bis 10 Mio. €"),
+ "fortsetzung_tod": (False, None, "im Bedingungswerk nicht geregelt"),
+ "kuendigungsverzicht": (False, None, "im Bedingungswerk nicht geregelt"),
+ "transparenz_ein_werk": (False, None, "AHB, Besondere Bedingungen und Risikobeschreibung getrennt"),
+ "transparenz_uebersicht": (False, None, None),
+ "transparenz_verstaendlich": ("schwach", None, None),
+}
+
+
+# ---- Neodigital PHV NEO S / NEO L (2025, V01) ----
+NEOS_SRC = dict(url="https://neodigital.de/app/uploads/2025/06/PHV_NEO_S_2025_D01.pdf",
+                dokument="Versicherungsbedingungen und Informationen zur Privathaftpflichtversicherung NEO S 2025 (V01)", stand="2025-06", abgerufen="2026-12-15")
+NEOL_SRC = dict(url="https://neodigital.de/app/uploads/2025/06/PHV_NEO_L_2025_D01.pdf",
+                dokument="Versicherungsbedingungen und Informationen zur Privathaftpflichtversicherung NEO L 2025 (V01)", stand="2025-06", abgerufen="2026-12-15")
+def neo(l):
+    nicht = (False, None, "im Bedingungswerk nicht geregelt")
+    return {
+     "deckungssumme": (O, "A1-5.1", "steht im Versicherungsschein"),
+     "forderungsausfall": (O, "A3", "nur falls besonders vereinbart"),
+     "forderungsausfall_mindestschaden": (O, None, None),
+     "forderungsausfall_vorsatz": (False, "A3-1.2", None) if l else (O, None, None),
+     "mietsachen_beweglich": (True, "A1-6.6-01NEO", "150 € Selbstbeteiligung") if l else (False, "A1-7.5", "geliehene und gemietete Sachen ausgeschlossen"),
+     "mietsachen_beweglich_summe": (10000, "A1-6.6-01NEO", None) if l else ("entfaellt", None, None),
+     "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "A1-6.6, A1-6.6-01NEO", None) if l else ("wohnraum", "A1-6.6", None),
+     "gefaelligkeit": (True, "A1-20NEO-03", None) if l else (False, "A1-2.1.5", "nur Betreuung von Wohnung, Haus und Garten"),
+     "deliktunfaehige_kinder": (True, "A1-2.1-06NEO", "bis 50.000 €") if l else nicht,
+     "deliktunfaehige_erwachsene": (True, "A1-2.1-07NEO", "bis 50.000 €") if l else nicht,
+     "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "A1-2.1.2, A1-2.1.2-01NEO", "Wartezeit bis 1 Jahr"),
+     "schluessel_privat": (True, "A1-20NEO-06", None) if l else nicht,
+     "schluessel_beruflich": (O, None, None) if l else nicht,
+     "schluessel_summe": (O, None, None) if l else ("entfaellt", None, None),
+     "internet": (True, "A1-6.16", None),
+     "ehrenamt": (True, "A1-6.2", "nur nicht verantwortliche Tätigkeit"),
+     "fremde_hunde_pferde": (True, "A1-6.9.2", None),
+     "immobilie_selbstgenutzt": (True, "A1-6.3.1", None),
+     "vermietung": (True, "A1-6.3.2-08NEO", "Wohnungen bis 30.000 € Jahresmietwert") if l else (False, "A1-6.3.2 (2)", "nur einzelne Wohnräume"),
+     "photovoltaik": (True, "A1-6.3.2-05NEO", None) if l else nicht,
+     "vermoegensschaeden": (O, "A1-6.15", "Summe steht im Versicherungsschein"),
+     "selbstbehalt": (0, "A1-5.4", "nur bei Vereinbarung"),
+     "allmaehlichkeit": (True, "A1-20NEO-07", None),
+     "gewaesser": ("kleingebinde+tank", "A2-1.1-01NEO", "Heizöltank ohne Mengengrenze") if l else ("kleingebinde", "A2-1.1", "bis 100 l, insgesamt 500 l"),
+     "kfz_klein": (True, "A1-6.10", None),
+     "fremde_kfz": (True, "A1-7.14-01NEO?", "Inhalt noch prüfen") if l else nicht,
+     "drohnen": (O, "A1-6.11-01NEO", None) if l else (False, "A1-6.11", "nur nicht versicherungspflichtige Luftfahrzeuge"),
+     "wassersport": (True, "A1-6.12.1", None),
+     "ausland": (5, "A1-6.14", "EU unbegrenzt"),
+     "regress_angehoerige": (True, "A1-7.3-01NEO", "nicht im Single-Tarif"),
+     "besserstellung_vorversicherer": (False, "A1-20NEO-08", "nur Regel bei unklarem Schadenzeitpunkt"),
+     "innovationsklausel": (True, "B4-10NEO", None),
+     "mindeststandard_garantie": (True, "B4-8NEO, B4-9NEO?", "Wortlaut noch prüfen"),
+     "vorsorge": ("begrenzt", "A1-9.2", "Betrag laut Versicherungsschein"),
+     "fortsetzung_tod": (True, "A1-10", None),
+     "kuendigungsverzicht": (O, None, None),
+     "transparenz_ein_werk": (True, None, None),
+     "transparenz_uebersicht": (False, None, None),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -979,6 +1145,12 @@ TARIFE = [
  T(id="alte-leipziger-phv-compact", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Privathaftpflicht", tarif="compact", stufe="basis", quelle=AL_SRC, k=al("compact"), hinweis="Werte aus dem Deklarationsvergleich; Bedingungstext noch nicht ausgewertet."),
  T(id="alte-leipziger-phv-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Privathaftpflicht", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al("classic"), hinweis="Werte aus dem Deklarationsvergleich; Bedingungstext noch nicht ausgewertet."),
  T(id="alte-leipziger-phv-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Privathaftpflicht", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al("comfort"), hinweis="Werte aus dem Deklarationsvergleich; Bedingungstext noch nicht ausgewertet."),
+ T(id="lvm-phv-komfort", gesellschaft="lvm-sach", anbieter="LVM", produkt="Privat-Haftpflichtversicherung", tarif="Komfort", stufe="komfort", quelle=LVMK_SRC, k=lvm(False)),
+ T(id="lvm-phv-premium", gesellschaft="lvm-sach", anbieter="LVM", produkt="Privat-Haftpflichtversicherung", tarif="Premium", stufe="premium", quelle=LVMP_SRC, k=lvm(True)),
+ T(id="gev-phv-top", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Privathaftpflicht", tarif="Top", stufe="komfort", quelle=GEVT_SRC, k=gev_top),
+ T(id="sparkassen-direkt-phv-basis", gesellschaft="s-direktversicherung", anbieter="Sparkassen DirektVersicherung", produkt="Privathaftpflichtversicherung", tarif="HaftpflichtBasis", stufe="basis", quelle=SDV_SRC, k=sdv_basis, hinweis="Tarif HaftpflichtPlusProtect noch nicht erfasst."),
+ T(id="neodigital-phv-neo-s", gesellschaft="neodigital-versicherung", anbieter="Neodigital", produkt="Privathaftpflicht", tarif="NEO S", stufe="basis", quelle=NEOS_SRC, k=neo(False)),
+ T(id="neodigital-phv-neo-l", gesellschaft="neodigital-versicherung", anbieter="Neodigital", produkt="Privathaftpflicht", tarif="NEO L", stufe="premium", quelle=NEOL_SRC, k=neo(True), hinweis="Tarif NEO M noch nicht erfasst."),
 ]
 
 def wandle(k):
