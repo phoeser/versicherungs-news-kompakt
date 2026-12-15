@@ -82,7 +82,7 @@ const KL_CSS = { Top: 'k5', Stark: 'k4', Gut: 'k3', Solide: 'k2', Basis: 'k1' };
 const badge = b => b.klasse ? `<span class="avb-kl ${KL_CSS[b.klasse]}">${esc(b.klasse)}</span>` : `<span class="avb-kl k0" title="Noch nicht alle Kriterien erfasst">vorläufig</span>`;
 const bar = (p, label) => `<span class="avb-bar" role="img" aria-label="${esc(label)}: ${p ?? 'offen'} von 100"><i style="width:${p ?? 0}%"></i></span>`;
 const HINWEIS = 'Der VNK-Bedingungsscore bewertet nur die Versicherungsbedingungen, nicht Preis, Service oder Finanzstärke. Er ersetzt keine individuelle Beratung. Maßgeblich sind allein die Originalbedingungen des Versicherers.';
-const BETA = 'Beta: Die Rubrik startet mit den ersten Tarifen. Werte mit dem Zeichen ⚑ warten noch auf die Zweitprüfung, „noch offen“ heißt: im Bedingungswerk noch nicht gefunden.';
+const BETA = 'Beta: Die Rubrik startet mit den ersten Tarifen. Tarife mit Klasse stehen vor den vorläufig bewerteten; deren Score zählt nur die schon erfassten Kriterien und kann sich noch ändern. Werte mit dem Zeichen ⚑ warten noch auf die Zweitprüfung, „noch offen“ heißt: im Bedingungswerk noch nicht gefunden.';
 
 const tarifSeite = (sp, kat, t) => {
   const b = t.bewertung, g = GES[t.gesellschaft];
@@ -210,7 +210,7 @@ for (const sp of SPARTEN) {
     }
     if (!GES[t.gesellschaft]) throw new Error(`${t.id}: Gesellschaft ${t.gesellschaft} unbekannt`);
     return { ...t, bewertung: bewerte(kat, t) };
-  }).sort((a, b) => (b.bewertung.score ?? -1) - (a.bewertung.score ?? -1));
+  }).sort((a, b) => (a.bewertung.vorlaeufig - b.bewertung.vorlaeufig) || (b.bewertung.score ?? -1) - (a.bewertung.score ?? -1)); // Tarife mit Klasse zuerst, vorläufige danach
   tarife.forEach((t, i) => { t.rang = i + 1; t.rang_von = tarife.length; t.seite = `${SITE}/avb/tarif/${t.id}/`; });
   daten.stand = [daten.stand, T.stand].filter(Boolean).sort().at(-1);
   daten.sparten.push({ id: sp, name: kat.name, katalog_version: kat.version, beschreibung: kat.beschreibung, gruppen: kat.gruppen, klassen: kat.klassen, regeln: kat.regeln, kriterien: kat.kriterien, seite: `${SITE}/avb/${sp}/`, tarife });
