@@ -874,6 +874,77 @@ universa_easy = {
 }
 
 
+# ---- Württembergische Privat-Haftpflicht Komfort (Formular 3047, Stand 06/2026) ----
+WUEKO_SRC = dict(url="https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/haftpflicht/privat_haftpflichtversicherung/3047_AVB_PHV_Komfort.pdf",
+                 dokument="Allgemeine Bedingungen Privat-Haftpflichtversicherung Komfort (AVB PHV Komfort 2026), Formular 3047", stand="2026-06-01", abgerufen="2026-12-15")
+wue_komfort = dict(wue_kompakt)
+wue_komfort.update({
+ "forderungsausfall_mindestschaden": (2000, "A3-3.4", None),
+ "mietsachen_beweglich": (True, "A1-6.6.3", None),
+ "mietsachen_beweglich_summe": (500000, "A1-6.6.3", None),
+ "deliktunfaehige_kinder": (True, "A1-2.1.3", "bis 500.000 €"),
+ "deliktunfaehige_erwachsene": (True, "A1-2.1.10 (2)", "bis 500.000 €"),
+ "schluessel_summe": (500000, "A1-6.21", None),
+ "vermietung": (True, "A1-6.3.2 (3)", "bis 3 Eigentums- oder Ferienwohnungen im Inland"),
+ "fremde_kfz": (True, "A1-6.23", "gemietete Fahrzeuge in Europa, subsidiär"),
+ "wassersport": (True, "A1-6.12.1", "Segelboote bis 15 m², fremde Motorboote gelegentlich"),
+ "ausland": (5, "A1-6.14", "Europa unbegrenzt"),
+ "innovationsklausel": (True, "A1-6.27", "für fünf Jahre"),
+ "besserstellung_vorversicherer": (O, None, None),
+ "mindeststandard_garantie": (O, None, None),
+ "kuendigungsverzicht": (O, None, None),
+ "fremde_hunde_pferde": (True, "A1-6.9.2", None),
+})
+
+# ---- Alte Leipziger Privathaftpflicht compact / classic / comfort (Deklarationsvergleich pp 703, 04.2025) ----
+AL_SRC = dict(url="https://www.vermittlerportal.de/deklarationsvergleich-privathaftpflicht-pp703.pdf",
+              dokument="Alte Leipziger Deklarationsvergleich Privathaftpflicht (pp 703, 04.2025)", stand="2025-04", abgerufen="2026-12-15")
+ALU = "Deklarationsvergleich pp 703"
+def al(stufe):
+    i = ["compact", "classic", "comfort"].index(stufe)
+    return {
+     "deckungssumme": ([10, 30, 50][i], ALU, [None, "Personenschäden je Person max. 15 Mio. €", "50 oder 100 Mio. € wählbar, je Person max. 15 Mio. €"][i]),
+     "forderungsausfall": (True, ALU, None),
+     "forderungsausfall_mindestschaden": ([2500, 500, 0][i], ALU, None),
+     "forderungsausfall_vorsatz": (O, None, None),
+     "mietsachen_beweglich": (True, ALU, "gemietete und geliehene Sachen"),
+     "mietsachen_beweglich_summe": ([5000, 50000, 100000][i], ALU, None),
+     "mietsachen_immobilie": ("wohnraum+urlaub-inventar", ALU, None),
+     "gefaelligkeit": (True, ALU + "?", "Summe je Tarif noch prüfen"),
+     "deliktunfaehige_kinder": (True, ALU + "?", "Summe je Tarif noch prüfen"),
+     "deliktunfaehige_erwachsene": (True, ALU + "?", None),
+     "kinder_ausbildung": (O, None, None),
+     "schluessel_privat": (True, ALU, None),
+     "schluessel_beruflich": (True, ALU, None),
+     "schluessel_summe": ([5000, 200000, 200000][i], ALU + ("?" if i == 2 else ""), "comfort ohne Summenangabe" if i == 2 else None),
+     "internet": (True, ALU, None),
+     "ehrenamt": (True, ALU, None),
+     "fremde_hunde_pferde": (True, ALU, None),
+     "immobilie_selbstgenutzt": (True, ALU, ["nur Inland", "Europa", "Europa"][i]),
+     "vermietung": (True, ALU, ["Inland, max. 2 Wohnungen", "EU/EFTA/UK, 4 Wohnungen", "EU/EFTA/UK, 2 Wohngebäude, 4 Wohnungen"][i]),
+     "photovoltaik": (True, ALU + "?", ["bis 10 kWp", "bis 25 kWp", None][i]),
+     "vermoegensschaeden": ([10, 30, 50][i] * 1000000, ALU, "innerhalb der Deckungssumme"),
+     "selbstbehalt": (O, None, None),
+     "allmaehlichkeit": (True, ALU, None),
+     "gewaesser": ("kleingebinde", ALU, "Heizöltank je Tarif noch prüfen"),
+     "kfz_klein": (True, ALU, None),
+     "fremde_kfz": (True, ALU, None),
+     "drohnen": (True, ALU, "bis 5 kg"),
+     "wassersport": (True, ALU, None),
+     "ausland": ([2, 5, 7][i], ALU, "außerhalb Europas"),
+     "regress_angehoerige": (True, ALU, None),
+     "besserstellung_vorversicherer": (i > 0, ALU, "Vorversicherungs-Garantie" if i else "nicht enthalten"),
+     "innovationsklausel": (True, ALU, None),
+     "mindeststandard_garantie": (True, ALU, "GDV und Arbeitskreis"),
+     "vorsorge": ("bis-deckungssumme" if i != 1 else "begrenzt", ALU, [None, "20 Mio. €", None][i]),
+     "fortsetzung_tod": (O, None, None),
+     "kuendigungsverzicht": (O, None, None),
+     "transparenz_ein_werk": (O, None, None),
+     "transparenz_uebersicht": (True, ALU, "Deklarationsvergleich der Tarife"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -904,6 +975,10 @@ TARIFE = [
  T(id="interlloyd-phv-infinitus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Privathaftpflicht", tarif="Infinitus", stufe="premium", quelle=ILL_SRC, k=ill("infinitus"), hinweis="Werte aus der Leistungsübersicht; Zuordnung einzelner Spalten noch prüfen."),
  T(id="gev-phv-basis", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Privathaftpflicht", tarif="Basis", stufe="basis", quelle=GEVB_SRC, k=gev_basis),
  T(id="universa-phv-flexxprotect-easy", gesellschaft="universa-allgemeine-versicherung", anbieter="uniVersa", produkt="PHV FLEXXprotect", tarif="easy", stufe="basis", quelle=UNI_SRC, k=universa_easy),
+ T(id="wuerttembergische-phv-komfort", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Privat-Haftpflichtversicherung", tarif="Komfort", stufe="komfort", quelle=WUEKO_SRC, k=wue_komfort),
+ T(id="alte-leipziger-phv-compact", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Privathaftpflicht", tarif="compact", stufe="basis", quelle=AL_SRC, k=al("compact"), hinweis="Werte aus dem Deklarationsvergleich; Bedingungstext noch nicht ausgewertet."),
+ T(id="alte-leipziger-phv-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Privathaftpflicht", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al("classic"), hinweis="Werte aus dem Deklarationsvergleich; Bedingungstext noch nicht ausgewertet."),
+ T(id="alte-leipziger-phv-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Privathaftpflicht", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al("comfort"), hinweis="Werte aus dem Deklarationsvergleich; Bedingungstext noch nicht ausgewertet."),
 ]
 
 def wandle(k):
