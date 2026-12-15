@@ -210,9 +210,10 @@ console.log(`${db.versicherer.length} Steckbriefe, ${gs.gesellschaften} Gesellsc
     }
   };
   lauf(out, 'versicherer/');
+  if (existsSync(join(root, 'avb'))) lauf(join(root, 'avb'), 'avb/'); // vorher: node tools/build-avb.mjs
   const basis = ['', 'impressum/', 'datenschutz/'];
   const heute = db.stand;
-  const prio = u => u === '' ? '1.0' : u === 'versicherer/' ? '0.9' : /ranglisten|sparten/.test(u) ? '0.8' : '0.6';
+  const prio = u => u === '' ? '1.0' : u === 'versicherer/' ? '0.9' : /ranglisten|sparten|^avb\/(phv\/)?$/.test(u) ? '0.8' : '0.6';
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...basis, ...urls.sort()].map(u => `<url><loc>${SITE}/${u}</loc><lastmod>${heute}</lastmod><priority>${prio(u)}</priority></url>`).join('\n')}\n</urlset>\n`;
   writeFileSync(join(root, 'sitemap.xml'), xml);
   console.log(`Sitemap: ${basis.length + urls.length} Adressen.`);

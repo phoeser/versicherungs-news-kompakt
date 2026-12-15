@@ -8,7 +8,7 @@ const datum = iso => /^\d{4}-\d{2}-\d{2}$/.test(iso) ? new Date(iso + 'T12:00:00
   : /^\d{4}-\d{2}$/.test(iso) ? new Date(iso + '-15T12:00:00Z').toLocaleDateString('de-DE', { month: 'long', year: 'numeric' }) : esc(iso);
 const SITE = 'https://versicherungs-news-kompakt.de';
 const ICON = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%230c0a16%22/%3E%3Cpath d=%22M8 9.5a2.5 2.5 0 0 1 2.5-2.5h11a2.5 2.5 0 0 1 2.5 2.5v9a2.5 2.5 0 0 1-2.5 2.5H15l-4.6 3.8V21a2.4 2.4 0 0 1-2.4-2.5z%22 fill=%22none%22 stroke=%22%238f6bff%22 stroke-width=%222.3%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M12 12.4h8M12 16.2h5%22 stroke=%22%23c38bff%22 stroke-width=%222.1%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2224.4%22 cy=%2224.2%22 r=%222.7%22 fill=%22%238f6bff%22 stroke=%22%230c0a16%22 stroke-width=%221.4%22/%3E%3C/svg%3E';
-const kopf = (titel, beschreibung, tiefe, extra = '') => {
+const kopf = (titel, beschreibung, tiefe, extra = '', aktiv = 'versicherer') => {
   const up = '../'.repeat(tiefe);
   return `<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -18,7 +18,7 @@ const kopf = (titel, beschreibung, tiefe, extra = '') => {
 <link rel="stylesheet" href="${up}style.css"><link rel="stylesheet" href="${up}versicherer.css"><script>try{var t=localStorage.getItem('vnk-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 ${extra}</head><body>
 <header class="top"><div class="wrap"><a class="brand" href="${up}"><img src="${ICON}" alt=""><span>Versicherungs News <b>Kompakt</b></span></a>
-<nav class="links"><a href="${up}#meldungen">Nachrichten</a><a href="${up}#folgen">Folgen</a><a href="${up}versicherer/" aria-current="page">Versicherer</a><a href="${up}#weitere-podcasts" class=hide-s>Weitere Podcasts</a></nav>
+<nav class="links"><a href="${up}#meldungen">Nachrichten</a><a href="${up}#folgen">Folgen</a><a href="${up}versicherer/"${aktiv === 'versicherer' ? ' aria-current="page"' : ''}>Versicherer</a><a href="${up}avb/"${aktiv === 'avb' ? ' aria-current="page"' : ''}>AVB-Check</a><a href="${up}#weitere-podcasts" class=hide-s>Weitere Podcasts</a></nav>
 <button class="theme" onclick="vnkTheme()" aria-label="Hell/Dunkel umschalten" title="Hell/Dunkel"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button></div></header>
 `;
 };
@@ -26,7 +26,7 @@ const fuss = tiefe => {
   const up = '../'.repeat(tiefe);
   return `<footer><div class="wrap"><div class="cols">
 <div><a class="brand" href="${up}" style="margin-bottom:10px"><span>Versicherungs News <b>Kompakt</b></span></a><p style="margin:8px 0 0;max-width:38ch">Die Nachrichten der Versicherungswirtschaft, Montag bis Freitag als Podcast und Portal. Jede Meldung mit Quelle.</p></div>
-<div><h4>Entdecken</h4><ul><li><a href="${up}#meldungen">Nachrichten</a></li><li><a href="${up}#folgen">Folgen</a></li><li><a href="${up}versicherer/">Versicherer-Datenbank</a></li><li><a href="${up}daten/versicherer.json">Rohdaten als JSON</a></li></ul></div>
+<div><h4>Entdecken</h4><ul><li><a href="${up}#meldungen">Nachrichten</a></li><li><a href="${up}#folgen">Folgen</a></li><li><a href="${up}versicherer/">Versicherer-Datenbank</a></li><li><a href="${up}avb/">AVB-Check</a></li><li><a href="${up}daten/versicherer.json">Rohdaten als JSON</a></li></ul></div>
 <div><h4>Rechtliches</h4><ul><li><a href="${up}impressum/">Impressum</a></li><li><a href="${up}datenschutz/">Datenschutz</a></li></ul></div>
 </div><div class="copy">© 2026 Paul Höser · Versicherungs News Kompakt</div></div></footer>
 <script>function vnkTheme(){var r=document.documentElement,n=(r.getAttribute('data-theme')||'dark')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('vnk-theme',n)}catch(e){}}</script>
