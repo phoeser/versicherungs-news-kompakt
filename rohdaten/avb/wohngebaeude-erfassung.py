@@ -535,6 +535,85 @@ def gth(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+CON_SRC = dict(url="https://continentale.de/documents/39054/16670358/Vertragsinformation+ImmoGuard+%E2%80%93+die+Wohngeba%CC%88udeversicherung.pdf/Vertragsinformation%20ImmoGuard%20%E2%80%93%20die%20Wohngeba%CC%88udeversicherung.pdf",
+               dokument="Continentale Vertragsinformation ImmoGuard – die Wohngebäudeversicherung, Stand 01.10.2021 (Gegenüberstellung S. 4–5)", stand="2021-10", abgerufen="2026-12-16")
+def con(st):
+    i = ["xl", "xxl", "top"].index(st)
+    V = lambda *w: w[i]
+    x2 = i >= 1
+    return {
+     "ueberspannung": (True, "S. 4; A 3.3", None),
+     "ableitungsrohre": (x2, "S. 5; A 4.5.11", "bis 2.000 €, Erhöhung gegen Zuschlag" if x2 else "nur XXL und höher"),
+     "rohre_ausserhalb": (False, None, "Ableitungsrohre außerhalb des Grundstücks nicht ausgewiesen?"),
+     "photovoltaik": (True, "S. 4; A 7.5.1", None),
+     "waermepumpe": (x2, "S. 4", "inkl. Einhausung" if x2 else "nur XXL und höher"),
+     "nebengebaeude": (False, None, "in der Gegenüberstellung nicht genannt?"),
+     "verstopfung": (False, None, "in der Gegenüberstellung nicht genannt?"),
+     "regenfallrohre": (x2, "S. 5", None if x2 else "nur XXL und höher"),
+     "tierbiss": (x2, "S. 4", V(None, "an elektrischen Leitungen bis 5.000 €", "an elektrischen Leitungen bis 10.000 €")),
+     "graffiti": (x2, "S. 4", V(None, "bis 6.000 €", "bis 10.000 €")),
+     "sengschaeden": (x2, "S. 4; A 3.7.2", None if x2 else "nur XXL und höher"),
+     "rauch_russ": (x2, "S. 4", None if x2 else "nur XXL und höher"),
+     "anprall": (True, "S. 4", None),
+     "baeume": (True, "S. 4–5", V("bis 10.000 €", "bis 15.000 €", "bis 25.000 €")),
+     "elementar": (False, "A 5", "nur wenn vereinbart"),
+     "mietausfall": (V(12, 36, 60), "S. 4", None),
+     "aufraeumkosten": (V(pz(100000), 100, 100), "S. 4", V("bis 100.000 €", "ohne Betragsgrenze", "ohne Betragsgrenze")),
+     "mehrkosten_behoerde": (V(pz(60000), 100, 100), "S. 4", V("bis 60.000 €", "ohne Betragsgrenze", "ohne Betragsgrenze")),
+     "ableitungsrohre_summe": (2000 if x2 else "entfaellt", "S. 5" if x2 else None, None),
+     "ueberspannung_summe": (100, "S. 4", "keine eigene Grenze"),
+     "hotelkosten": (V(O, O, 365), "S. 4", V("100 € je Tag, Dauer nicht genannt", "150 € je Tag, Dauer nicht genannt", "200 € je Tag, bis 1 Jahr")),
+     "grobe_fahrlaessigkeit": (100, "S. 5", "Verzicht auf den Einwand"),
+     "unterversicherungsverzicht": (True, "A 16.2", "bei Wert 1914; zusätzlich genereller Verzicht bis 2.000 €"),
+     "selbstbehalt": (O, "A 9", "Höhe laut Versicherungsschein"),
+     "innovationsklausel": (x2, "S. 4", None if x2 else "nur XXL und höher"),
+     "mindeststandard_garantie": (True, "S. 4", "mindestens GDV-Musterbedingungen VGB 2010"),
+     "besserstellung_vorversicherer": (False, None, NG),
+     "vorsorge": (True, "S. 5", None),
+     "kuendigungsverzicht": (False, "B 2.2", "jede Partei kann nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "Vertragsinformation mit allen Tarifen und Bedingungen"),
+     "transparenz_uebersicht": (True, None, "Gegenüberstellung der Tarife"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+OEB_SRC = dict(url="https://www.oeffentliche.de/dam/jcr:805bd8b9-b792-4f3e-8732-b9f1d61847b6/Leistungs%C3%BCbersicht%20Geb%C3%A4udeSchutz%202025.pdf",
+               dokument="Öffentliche Braunschweig Leistungsübersicht GebäudeSchutz 2025 (HUS LWG 2025-04)", stand="2025-04", abgerufen="2026-12-16")
+def oeb():
+    return {
+     "ueberspannung": (True, "Leistungsübersicht", None),
+     "ableitungsrohre": (True, "Leistungsübersicht", "bis 10.000 € bzw. 5 % der Versicherungssumme"),
+     "rohre_ausserhalb": (True, "Leistungsübersicht", "bis 10.000 € bzw. 5 % der Versicherungssumme"),
+     "photovoltaik": (False, "Leistungsübersicht", "nur wenn vereinbart; Paket Photovoltaik+"),
+     "waermepumpe": (False, "Leistungsübersicht", "nur Diebstahl von Wärmepumpen und Ladestationen bis 10.000 € genannt?"),
+     "nebengebaeude": (False, "Leistungsübersicht", "Nebengebäude bis 30 m²; Garagen und Carports nicht genannt"),
+     "verstopfung": (False, "Leistungsübersicht", "nur wenn daraus ein Schaden entstanden ist"),
+     "regenfallrohre": (True, "Leistungsübersicht", None),
+     "tierbiss": (True, "Leistungsübersicht", "wildlebende Tiere bis 10.000 € bzw. 1 % der Versicherungssumme"),
+     "graffiti": (True, "Leistungsübersicht", "bis 10.000 € bzw. 1 % der Versicherungssumme"),
+     "sengschaeden": (True, "Leistungsübersicht", None),
+     "rauch_russ": (True, "Leistungsübersicht", None),
+     "anprall": (True, "Leistungsübersicht", None),
+     "baeume": (True, "Leistungsübersicht", "bis 10.000 € bzw. 5 % der Versicherungssumme"),
+     "elementar": (False, "Leistungsübersicht", "nur eindringende Niederschläge und Dachlawinen bis 10.000 €"),
+     "mietausfall": (36, "Leistungsübersicht", None),
+     "aufraeumkosten": (100, "Leistungsübersicht", "keine Grenze genannt?"),
+     "mehrkosten_behoerde": (O, None, "in der Übersicht nicht genannt"),
+     "ableitungsrohre_summe": (10000, "Leistungsübersicht", "bzw. 5 % der Versicherungssumme"),
+     "ueberspannung_summe": (100, "Leistungsübersicht", "keine Grenze genannt"),
+     "hotelkosten": (200, "Leistungsübersicht", "200 € je Tag"),
+     "grobe_fahrlaessigkeit": (100, "Leistungsübersicht", "ohne Obergrenze"),
+     "unterversicherungsverzicht": (O, None, "in der Übersicht nicht genannt"),
+     "selbstbehalt": (O, None, "in der Übersicht nicht genannt"),
+     "innovationsklausel": (True, "Leistungsübersicht", "Leistungsverbesserungs-Garantie"),
+     "mindeststandard_garantie": (O, None, "in der Übersicht nicht genannt"),
+     "besserstellung_vorversicherer": (False, "Leistungsübersicht", "BesserVersichert-Versprechen = Differenzdeckung"),
+     "vorsorge": (O, None, "in der Übersicht nicht genannt"),
+     "kuendigungsverzicht": (O, None, "in der Übersicht nicht genannt"),
+     "transparenz_ein_werk": (O, None, None),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="mecklenburgische-wohngebaeude-grunddeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Grunddeckung", stufe="basis", quelle=MVG_SRC, k=mvg(False)),
  T(id="mecklenburgische-wohngebaeude-komfortdeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Komfortdeckung", stufe="komfort", quelle=MVG_SRC, k=mvg(True)),
@@ -572,6 +651,10 @@ TARIFE = [
  T(id="gothaer-wohngebaeude-basis", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Gothaer Wohngebäudeversicherung", tarif="Basis", stufe="basis", quelle=GTH_SRC, k=gth("basis")),
  T(id="gothaer-wohngebaeude-plus", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Gothaer Wohngebäudeversicherung", tarif="Plus", stufe="komfort", quelle=GTH_SRC, k=gth("plus")),
  T(id="gothaer-wohngebaeude-premium", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Gothaer Wohngebäudeversicherung", tarif="Premium", stufe="premium", quelle=GTH_SRC, k=gth("premium")),
+ T(id="continentale-wohngebaeude-xl", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="ImmoGuard Wohngebäudeversicherung", tarif="XL", stufe="basis", quelle=CON_SRC, k=con("xl")),
+ T(id="continentale-wohngebaeude-xxl", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="ImmoGuard Wohngebäudeversicherung", tarif="XXL", stufe="komfort", quelle=CON_SRC, k=con("xxl")),
+ T(id="continentale-wohngebaeude-top", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="ImmoGuard Wohngebäudeversicherung", tarif="TOP", stufe="premium", quelle=CON_SRC, k=con("top")),
+ T(id="oeffentliche-braunschweig-wohngebaeude-gebaeudeschutz", gesellschaft="offentliche-sachversicherung-braunschweig", anbieter="Öffentliche Braunschweig", produkt="GebäudeSchutz 2025", tarif="GebäudeSchutz", stufe="komfort", quelle=OEB_SRC, k=oeb()),
 ]
 
 def wandle(k):
