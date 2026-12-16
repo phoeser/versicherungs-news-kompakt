@@ -852,6 +852,49 @@ def al(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+# ---- Interlloyd Hausrat Classic / Protect Plus / Eurosecure Plus / Infinitus (Konzeptvergleich Stand 01.2025) ----
+IL_SRC = dict(url="https://www.interlloyd.de/medien/pdf/service/leistungsvergleiche/konzeptvergleich_hausrat.pdf",
+              dokument="Interlloyd Konzeptvergleich Hausratversicherung Classic, Protect Plus, Eurosecure Plus, Infinitus (Stand 01.2025); Bedingungen IL115 Hausrat 01.2025", stand="2025-01", abgerufen="2026-12-16")
+def il(st):
+    i = ["classic", "protect-plus", "eurosecure-plus", "infinitus"].index(st)
+    L = lambda *a: a[i]; K = "Konzeptvergleich 01.2025"
+    return {
+     "ueberspannung": (True, K, None),
+     "fahrrad": (True, K, "einfacher Diebstahl außerhalb der Wohnung " + L("bis 1 % der VS", "bis 2 % der VS", "20 €/m² Wohnfläche, max. 5.000 €", "bis zur VS")),
+     "diebstahl_kfz": (True, K, L("1 % der VS, max. 2.500 €", "2 % der VS, max. 5.000 €", "20 €/m², max. 5.000 €", "5 % der VS, max. 10.000 €")),
+     "einfacher_diebstahl": (True, K, L("Gartenmöbel u. a. bis 1 % der VS", "bis 2 % der VS", "20 €/m², max. 5.000 €", None)),
+     "trickdiebstahl": (True, K, L("1 % der VS, max. 500 €", "2 % der VS, max. 1.000 €", "20 €/m², max. 1.000 €", "bis 10.000 €")),
+     "phishing": (i >= 1, K, L(NG, "1.000 € je Fall", "1.000 € je Fall", "5.000 € je Fall")),
+     "kartenmissbrauch": (i >= 1, K, L(NG, "2 % der VS, max. 1.000 €", None, None)),
+     "sengschaeden": (True, K, None),
+     "rauch_russ": (True, K, None),
+     "anprall": (True, K, None),
+     "aquarium_wasserbett": (True, K, None),
+     "gefriergut": (i >= 1, K, L(NG, "bis 1.000 €", "bis 1.000 €", "auch durch technisches Versagen")),
+     "rueckreise": (False, K, "im Konzeptvergleich nicht aufgeführt"),
+     "elementar": (False, K, "versicherbar"),
+     "wertsachen": (L(20, 30, pz(50000), 100), K, L(None, None, "bis 50.000 €", None)),
+     "bargeld": (L(1000, 1000, 1000, 5000), K, None),
+     "fahrrad_summe": (L(1, 2, pz(2000), 100), K, L(None, None, "20 €/m² (Referenz 100 m²)", "bis zur VS")),
+     "ueberspannung_summe": (100, K, "keine eigene Grenze"),
+     "aussenversicherung": (L(pz(20000), pz(20000), pz(20000), pz(50000)), K, L("max. 20.000 €", "max. 20.000 €", "max. 20.000 €", "max. 50.000 €")),
+     "aussen_dauer": (L(6, 6, 6, 24), K, None),
+     "hotelkosten": (L(200, 200, 200, 999), K, L("100 € je Tag", "100 € je Tag", "100 € je Tag", "250 € je Tag, ohne zeitliche Begrenzung")),
+     "diebstahl_kfz_summe": (L(650, 1300, 2000, 3250), K, "bei Referenz-VS 65.000 € bzw. 100 m²"),
+     "grobe_fahrlaessigkeit": (100, K, "keine Leistungskürzung bei grob fahrlässiger Herbeiführung"),
+     "unterversicherungsverzicht": (True, K, "bei 650 € VS je m² bzw. korrekter Wohnfläche"),
+     "fahrrad_nachtzeit": (O, None, None),
+     "selbstbehalt": (0, None, "keine Selbstbeteiligung im Standard"),
+     "innovationsklausel": (True, K, "Update-Garantie"),
+     "mindeststandard_garantie": (True, K, "Leistungsgarantie GDV-Musterbedingungen, Mindeststandard Arbeitskreis"),
+     "besserstellung_vorversicherer": (i == 3, K if i == 3 else None, L(NG, NG, NG, "Bestleistungs- und Besitzstandsgarantie")),
+     "umzug": (O, None, None),
+     "kuendigungsverzicht": (O, None, None),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk IL115 für alle Konzepte"),
+     "transparenz_uebersicht": (True, None, "Konzeptvergleich mit allen Grenzen"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -910,6 +953,10 @@ TARIFE = [
  T(id="alte-leipziger-hausrat-compact", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hausratversicherung", tarif="compact", stufe="basis", quelle=AL_SRC, k=al("compact")),
  T(id="alte-leipziger-hausrat-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hausratversicherung", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al("classic")),
  T(id="alte-leipziger-hausrat-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hausratversicherung", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al("comfort")),
+ T(id="interlloyd-hausrat-classic", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Hausratversicherung", tarif="Classic", stufe="basis", quelle=IL_SRC, k=il("classic")),
+ T(id="interlloyd-hausrat-protect-plus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Hausratversicherung", tarif="Protect Plus", stufe="komfort", quelle=IL_SRC, k=il("protect-plus")),
+ T(id="interlloyd-hausrat-eurosecure-plus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Hausratversicherung", tarif="Eurosecure Plus", stufe="komfort", quelle=IL_SRC, k=il("eurosecure-plus")),
+ T(id="interlloyd-hausrat-infinitus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Hausratversicherung", tarif="Infinitus", stufe="premium", quelle=IL_SRC, k=il("infinitus")),
 ]
 
 def wandle(k):

@@ -9683,6 +9683,671 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "interlloyd-hausrat-classic",
+   "gesellschaft": "interlloyd-versicherung-ag",
+   "anbieter": "Interlloyd",
+   "produkt": "Hausratversicherung",
+   "tarif": "Classic",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.interlloyd.de/medien/pdf/service/leistungsvergleiche/konzeptvergleich_hausrat.pdf",
+    "dokument": "Interlloyd Konzeptvergleich Hausratversicherung Classic, Protect Plus, Eurosecure Plus, Infinitus (Stand 01.2025); Bedingungen IL115 Hausrat 01.2025",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "fahrrad": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "einfacher Diebstahl außerhalb der Wohnung bis 1 % der VS"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "1 % der VS, max. 2.500 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "Gartenmöbel u. a. bis 1 % der VS"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "1 % der VS, max. 500 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "gefriergut": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "rueckreise": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "im Konzeptvergleich nicht aufgeführt"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "versicherbar"
+    },
+    "wertsachen": {
+     "wert": 20,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "bargeld": {
+     "wert": 1000,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "fahrrad_summe": {
+     "wert": 1,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 30.8,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "max. 20.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "100 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 650,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "bei Referenz-VS 65.000 € bzw. 100 m²"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "keine Leistungskürzung bei grob fahrlässiger Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "bei 650 € VS je m² bzw. korrekter Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "Leistungsgarantie GDV-Musterbedingungen, Mindeststandard Arbeitskreis"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": null
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk IL115 für alle Konzepte"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Konzeptvergleich mit allen Grenzen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "interlloyd-hausrat-protect-plus",
+   "gesellschaft": "interlloyd-versicherung-ag",
+   "anbieter": "Interlloyd",
+   "produkt": "Hausratversicherung",
+   "tarif": "Protect Plus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.interlloyd.de/medien/pdf/service/leistungsvergleiche/konzeptvergleich_hausrat.pdf",
+    "dokument": "Interlloyd Konzeptvergleich Hausratversicherung Classic, Protect Plus, Eurosecure Plus, Infinitus (Stand 01.2025); Bedingungen IL115 Hausrat 01.2025",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "fahrrad": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "einfacher Diebstahl außerhalb der Wohnung bis 2 % der VS"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "2 % der VS, max. 5.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "bis 2 % der VS"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "2 % der VS, max. 1.000 €"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "1.000 € je Fall"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "2 % der VS, max. 1.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "bis 1.000 €"
+    },
+    "rueckreise": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "im Konzeptvergleich nicht aufgeführt"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "versicherbar"
+    },
+    "wertsachen": {
+     "wert": 30,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "bargeld": {
+     "wert": 1000,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "fahrrad_summe": {
+     "wert": 2,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 30.8,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "max. 20.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "100 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 1300,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "bei Referenz-VS 65.000 € bzw. 100 m²"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "keine Leistungskürzung bei grob fahrlässiger Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "bei 650 € VS je m² bzw. korrekter Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "Leistungsgarantie GDV-Musterbedingungen, Mindeststandard Arbeitskreis"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": null
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk IL115 für alle Konzepte"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Konzeptvergleich mit allen Grenzen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "interlloyd-hausrat-eurosecure-plus",
+   "gesellschaft": "interlloyd-versicherung-ag",
+   "anbieter": "Interlloyd",
+   "produkt": "Hausratversicherung",
+   "tarif": "Eurosecure Plus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.interlloyd.de/medien/pdf/service/leistungsvergleiche/konzeptvergleich_hausrat.pdf",
+    "dokument": "Interlloyd Konzeptvergleich Hausratversicherung Classic, Protect Plus, Eurosecure Plus, Infinitus (Stand 01.2025); Bedingungen IL115 Hausrat 01.2025",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "fahrrad": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "einfacher Diebstahl außerhalb der Wohnung 20 €/m² Wohnfläche, max. 5.000 €"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "20 €/m², max. 5.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "20 €/m², max. 5.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "20 €/m², max. 1.000 €"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "1.000 € je Fall"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "bis 1.000 €"
+    },
+    "rueckreise": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "im Konzeptvergleich nicht aufgeführt"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "versicherbar"
+    },
+    "wertsachen": {
+     "wert": 76.9,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "bis 50.000 €"
+    },
+    "bargeld": {
+     "wert": 1000,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "fahrrad_summe": {
+     "wert": 3.1,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "20 €/m² (Referenz 100 m²)"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 30.8,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "max. 20.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "100 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 2000,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "bei Referenz-VS 65.000 € bzw. 100 m²"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "keine Leistungskürzung bei grob fahrlässiger Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "bei 650 € VS je m² bzw. korrekter Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "Leistungsgarantie GDV-Musterbedingungen, Mindeststandard Arbeitskreis"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": null
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk IL115 für alle Konzepte"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Konzeptvergleich mit allen Grenzen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "interlloyd-hausrat-infinitus",
+   "gesellschaft": "interlloyd-versicherung-ag",
+   "anbieter": "Interlloyd",
+   "produkt": "Hausratversicherung",
+   "tarif": "Infinitus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.interlloyd.de/medien/pdf/service/leistungsvergleiche/konzeptvergleich_hausrat.pdf",
+    "dokument": "Interlloyd Konzeptvergleich Hausratversicherung Classic, Protect Plus, Eurosecure Plus, Infinitus (Stand 01.2025); Bedingungen IL115 Hausrat 01.2025",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "fahrrad": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "einfacher Diebstahl außerhalb der Wohnung bis zur VS"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "5 % der VS, max. 10.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "bis 10.000 €"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "5.000 € je Fall"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "auch durch technisches Versagen"
+    },
+    "rueckreise": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "im Konzeptvergleich nicht aufgeführt"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "versicherbar"
+    },
+    "wertsachen": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "bargeld": {
+     "wert": 5000,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "fahrrad_summe": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "bis zur VS"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 76.9,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "max. 50.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 24,
+     "fundstelle": "Konzeptvergleich 01.2025"
+    },
+    "hotelkosten": {
+     "wert": 999,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "250 € je Tag, ohne zeitliche Begrenzung"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 3250,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "bei Referenz-VS 65.000 € bzw. 100 m²"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "keine Leistungskürzung bei grob fahrlässiger Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "bei 650 € VS je m² bzw. korrekter Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "Leistungsgarantie GDV-Musterbedingungen, Mindeststandard Arbeitskreis"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich 01.2025",
+     "hinweis": "Bestleistungs- und Besitzstandsgarantie"
+    },
+    "umzug": {
+     "wert": null
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk IL115 für alle Konzepte"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Konzeptvergleich mit allen Grenzen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
