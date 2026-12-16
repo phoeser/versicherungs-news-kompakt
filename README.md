@@ -1,6 +1,6 @@
 # Versicherungs News Kompakt
 
-Website zum Podcast von Paul Höser: Montag bis Freitag die Nachrichten der Versicherungswirtschaft, jede Meldung mit Quelle.
+Website zum Podcast von Paul Höser: dienstags und freitags die Nachrichten der Versicherungswirtschaft, jede Meldung mit Quelle.
 
 ## Versicherer-Datenbank
 

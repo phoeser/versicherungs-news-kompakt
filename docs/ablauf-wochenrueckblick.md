@@ -1,12 +1,14 @@
-# Ablauf: Wochenrückblick und Zahl der Woche
+# Ablauf: Podcastfolgen (Dienstag und Freitag) und Zahl der Woche
 
-Jede Woche entsteht automatisch eine Rückblick-Folge mit der „Zahl der Woche“. Paul gibt nur noch frei.
+Seit 16.12.2026 erscheinen zwei Folgen pro Woche (Wunsch Paul): **dienstags und freitags um 6:30 Uhr**. Die Dienstagsfolge bringt die Meldungen seit der letzten Folge (Fr bis Mo, Schwerpunkt Personalien, Produkte & Tarife, Aufsicht), die Freitagsfolge ist der Wochenrückblick mit der „Zahl der Woche“. Keine Meldung doppelt. Paul gibt nur noch frei.
 
 ## Zeitplan (Zeiten Europe/Berlin)
 
 | Wann | Was | Wer |
 |---|---|---|
-| Donnerstag 15:30 | Meldungen Mo–Do sammeln, Zahl der Woche erzeugen, Skript, Shownotes und LinkedIn-Post entwerfen, Paul zur Freigabe vorlegen | Claude (geplante Aufgabe) |
+| Montag 15:30 | Meldungen Fr–Mo sammeln, Skript, Shownotes und LinkedIn-Post entwerfen, Paul zur Freigabe vorlegen | Claude (geplante Aufgabe) |
+| Montag abends | Lesen, ändern oder freigeben; danach Produktion für Dienstag 6:30 | Paul / Claude |
+| Donnerstag 15:30 | Meldungen Di–Do sammeln, Zahl der Woche erzeugen, Skript, Shownotes und LinkedIn-Post entwerfen, Paul zur Freigabe vorlegen | Claude (geplante Aufgabe) |
 | Donnerstag abends | Lesen, ändern oder freigeben | Paul |
 | nach Freigabe | Vertonen, MP3 ins Repo, bei Spotify für Freitag 6:30 einplanen, Folge auf der Website eintragen | Claude |
 | Freitag 6:30 | Folge geht live; LinkedIn-Post veröffentlicht Paul selbst (oder gibt ihn ausdrücklich frei) | Spotify / Paul |

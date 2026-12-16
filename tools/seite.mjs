@@ -25,7 +25,7 @@ ${extra}</head><body>
 const fuss = tiefe => {
   const up = '../'.repeat(tiefe);
   return `<footer><div class="wrap"><div class="cols">
-<div><a class="brand" href="${up}" style="margin-bottom:10px"><span>Versicherungs News <b>Kompakt</b></span></a><p style="margin:8px 0 0;max-width:38ch">Die Nachrichten der Versicherungswirtschaft, Montag bis Freitag als Podcast und Portal. Jede Meldung mit Quelle.</p></div>
+<div><a class="brand" href="${up}" style="margin-bottom:10px"><span>Versicherungs News <b>Kompakt</b></span></a><p style="margin:8px 0 0;max-width:38ch">Die Nachrichten der Versicherungswirtschaft, dienstags und freitags als Podcast, dazu das Portal. Jede Meldung mit Quelle.</p></div>
 <div><h4>Entdecken</h4><ul><li><a href="${up}#meldungen">Nachrichten</a></li><li><a href="${up}#folgen">Folgen</a></li><li><a href="${up}versicherer/">Versicherer-Datenbank</a></li><li><a href="${up}avb/">AVB-Check</a></li><li><a href="${up}daten/versicherer.json">Rohdaten als JSON</a></li></ul></div>
 <div><h4>Rechtliches</h4><ul><li><a href="${up}impressum/">Impressum</a></li><li><a href="${up}datenschutz/">Datenschutz</a></li></ul></div>
 </div><div class="copy">© 2026 Paul Höser · Versicherungs News Kompakt</div></div></footer>
