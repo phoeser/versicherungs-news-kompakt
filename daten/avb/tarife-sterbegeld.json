@@ -1419,6 +1419,804 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "huk-sterbegeld",
+   "gesellschaft": "huk-coburg-leben",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Sterbegeldversicherung",
+   "tarif": "Sterbegeld",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_sterbegeld.pdf",
+    "dokument": "HUK-COBURG Allgemeine Versicherungsbedingungen Sterbegeld S 2021.01 V3 (AL7155)",
+    "stand": "2023-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "AVB S 2021.01 § 1"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "AVB S 2021.01 § 1",
+     "hinweis": "Summe der gezahlten Beiträge"
+    },
+    "unfall_doppelt": {
+     "wert": false,
+     "fundstelle": "AVB S 2021.01",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "AVB S 2021.01 § 1"
+    },
+    "ueberfuehrung": {
+     "wert": false,
+     "fundstelle": "AVB S 2021.01",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "bestattungsservice": {
+     "wert": false,
+     "fundstelle": "AVB S 2021.01",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "pflege_vorziehen": {
+     "wert": false,
+     "fundstelle": "AVB S 2021.01",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 36,
+     "fundstelle": "AVB S 2021.01 § 1"
+    },
+    "beitragsende_alter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mindestsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "AVB S 2021.01 § 1"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB S 2021.01 § 4",
+     "hinweis": "passiv außerhalb Deutschlands"
+    },
+    "terror": {
+     "wert": false,
+     "fundstelle": "AVB S 2021.01",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abtretung_bestatter": {
+     "wert": true,
+     "fundstelle": "AVB S 2021.01 § 13",
+     "pruefen": true,
+     "hinweis": "Bezugsrecht und Abtretung möglich, Bestatter nicht ausdrücklich"
+    },
+    "beitragspause": {
+     "wert": true,
+     "fundstelle": "AVB S 2021.01 § 6",
+     "hinweis": "Stundung bis 24 Monate zinsfrei"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": false,
+     "fundstelle": "AVB S 2021.01",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "AVB S 2021.01 § 2"
+    },
+    "schnelle_auszahlung": {
+     "wert": false,
+     "fundstelle": "AVB S 2021.01 § 10",
+     "hinweis": "keine Frist"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "bayerische-sterbegeld",
+   "gesellschaft": "die-bayerische-lebensversicherung-ag",
+   "anbieter": "Die Bayerische",
+   "produkt": "Sterbegeldversicherung",
+   "tarif": "ohne Gesundheitsfragen (25L00)",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:9d7559c3-1cae-492a-afdd-4639ea60a13b/660800_avb_sterbegeldversicherung.pdf",
+    "dokument": "die Bayerische Allgemeine Bedingungen lebenslange Todesfallversicherung ohne Gesundheitsfragen (Sterbegeld), B 660800, Tarif 25L00",
+    "stand": "2025-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "AVB B 660800 § 1",
+     "hinweis": "doppelte Summe ab Beginn, Einschränkungen nach § 5"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "AVB B 660800 § 1",
+     "hinweis": "eingezahlte Beiträge"
+    },
+    "unfall_doppelt": {
+     "wert": true,
+     "fundstelle": "AVB B 660800 § 1"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ueberfuehrung": {
+     "wert": false,
+     "fundstelle": "AVB B 660800",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "bestattungsservice": {
+     "wert": false,
+     "fundstelle": "AVB B 660800",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "AVB B 660800",
+     "hinweis": "ohne Gesundheitsfragen"
+    },
+    "pflege_vorziehen": {
+     "wert": false,
+     "fundstelle": "AVB B 660800",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 12,
+     "fundstelle": "AVB B 660800 § 1",
+     "hinweis": "36 Monate bis Eintrittsalter 49, 24 bei 50–59, 12 ab 60; Einmalbeitrag 6"
+    },
+    "beitragsende_alter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mindestsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "AVB B 660800 § 4"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB B 660800 § 6",
+     "hinweis": "passiver Aufenthalt im Ausland"
+    },
+    "terror": {
+     "wert": false,
+     "fundstelle": "AVB B 660800",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": true,
+     "fundstelle": "AVB B 660800",
+     "hinweis": "kein Ausschluss geregelt (ohne Gesundheitsfragen)"
+    },
+    "abtretung_bestatter": {
+     "wert": true,
+     "fundstelle": "AVB B 660800 § 9",
+     "pruefen": true,
+     "hinweis": "Bezugsrecht und Abtretung möglich"
+    },
+    "beitragspause": {
+     "wert": true,
+     "fundstelle": "AVB B 660800 § 10",
+     "hinweis": "zinslose Stundung bis 12 Monate"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": false,
+     "fundstelle": "AVB B 660800",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "AVB B 660800 § 2"
+    },
+    "schnelle_auszahlung": {
+     "wert": false,
+     "fundstelle": "AVB B 660800 § 7",
+     "hinweis": "keine Frist"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wgv-sterbegeld",
+   "gesellschaft": "wgv-leben",
+   "anbieter": "WGV",
+   "produkt": "Sterbegeldversicherung",
+   "tarif": "Sterbegeld",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/leben_sterbegeld.pdf",
+    "dokument": "WGV-Leben Allgemeine Bedingungen Sterbegeldversicherung ABS 01/2026 (7000-2075.0126)",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "ABS 01/2026 § 1",
+     "hinweis": "mit Ausnahmen bei bestimmten Unfallursachen"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "ABS 01/2026 § 1",
+     "hinweis": "eingezahlte Beiträge, unverzinst"
+    },
+    "unfall_doppelt": {
+     "wert": false,
+     "fundstelle": "ABS 01/2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "ABS 01/2026 § 4",
+     "hinweis": "Krieg im Ausland nur Rückkaufswert"
+    },
+    "ueberfuehrung": {
+     "wert": false,
+     "fundstelle": "ABS 01/2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "bestattungsservice": {
+     "wert": false,
+     "fundstelle": "ABS 01/2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "pflege_vorziehen": {
+     "wert": false,
+     "fundstelle": "ABS 01/2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 24,
+     "fundstelle": "ABS 01/2026 § 1"
+    },
+    "beitragsende_alter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mindestsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "ABS 01/2026 § 5"
+    },
+    "krieg_passiv": {
+     "wert": false,
+     "fundstelle": "ABS 01/2026 § 4",
+     "hinweis": "Krieg im Ausland nur Rückkaufswert (Ausnahme überraschend, bis 10. Tag)"
+    },
+    "terror": {
+     "wert": false,
+     "fundstelle": "ABS 01/2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abtretung_bestatter": {
+     "wert": true,
+     "fundstelle": "ABS 01/2026 § 9",
+     "pruefen": true,
+     "hinweis": "Bezugsrecht und Abtretung möglich"
+    },
+    "beitragspause": {
+     "wert": true,
+     "fundstelle": "ABS 01/2026 § 10",
+     "pruefen": true,
+     "hinweis": "Stundung nur nach Vereinbarung"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": false,
+     "fundstelle": "ABS 01/2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "ABS 01/2026 § 2"
+    },
+    "schnelle_auszahlung": {
+     "wert": false,
+     "fundstelle": "ABS 01/2026 § 7",
+     "hinweis": "keine Frist"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hannoversche-sterbegeld-basis",
+   "gesellschaft": "hannoversche-lv-ag",
+   "anbieter": "Hannoversche",
+   "produkt": "Sterbegeldversicherung",
+   "tarif": "L 6-Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://hannoversche.de/dam/stg/bedingungen/bedingungen-sterbegeldversicherung-2024-03.pdf",
+    "dokument": "Hannoversche Allgemeine Bedingungen Sterbegeldversicherung SG24 (700.0005.27, 03.2024), Tarife L 6-Basis/Plus/Exklusiv",
+    "stand": "2024-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "SG24 § 1"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "SG24 § 1",
+     "hinweis": "gezahlte Beiträge"
+    },
+    "unfall_doppelt": {
+     "wert": false,
+     "fundstelle": "SG24 § 1",
+     "hinweis": "nur optional"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "SG24 § 1",
+     "hinweis": "lebenslang und weltweit"
+    },
+    "ueberfuehrung": {
+     "wert": false,
+     "fundstelle": "SG24 § 2"
+    },
+    "bestattungsservice": {
+     "wert": false,
+     "fundstelle": "SG24",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "pflege_vorziehen": {
+     "wert": false,
+     "fundstelle": "SG24 § 3"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragsende_alter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mindestsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "SG24 § 17"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "SG24 § 16",
+     "hinweis": "im Ausland ohne aktive Beteiligung"
+    },
+    "terror": {
+     "wert": false,
+     "fundstelle": "SG24 § 16",
+     "hinweis": "ABC-Ereignisse nur Rückkaufswert"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abtretung_bestatter": {
+     "wert": true,
+     "fundstelle": "SG24 § 12",
+     "hinweis": "Bezugsrecht z. B. für den Bestatter"
+    },
+    "beitragspause": {
+     "wert": true,
+     "fundstelle": "SG24 § 9",
+     "hinweis": "zinslos bis 24 Monate"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "SG24 § 4",
+     "pruefen": true,
+     "hinweis": "Dynamik ohne neue Wartezeit"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "SG24 § 18"
+    },
+    "schnelle_auszahlung": {
+     "wert": false,
+     "fundstelle": "SG24 § 10",
+     "hinweis": "keine Frist"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hannoversche-sterbegeld-plus",
+   "gesellschaft": "hannoversche-lv-ag",
+   "anbieter": "Hannoversche",
+   "produkt": "Sterbegeldversicherung",
+   "tarif": "L 6-Plus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://hannoversche.de/dam/stg/bedingungen/bedingungen-sterbegeldversicherung-2024-03.pdf",
+    "dokument": "Hannoversche Allgemeine Bedingungen Sterbegeldversicherung SG24 (700.0005.27, 03.2024), Tarife L 6-Basis/Plus/Exklusiv",
+    "stand": "2024-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "SG24 § 1"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "SG24 § 1",
+     "hinweis": "gezahlte Beiträge"
+    },
+    "unfall_doppelt": {
+     "wert": false,
+     "fundstelle": "SG24 § 1",
+     "hinweis": "nur optional"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "SG24 § 1",
+     "hinweis": "lebenslang und weltweit"
+    },
+    "ueberfuehrung": {
+     "wert": true,
+     "fundstelle": "SG24 § 2",
+     "hinweis": "Aufenthalt max. 45 Tage, bis 20.000 €"
+    },
+    "bestattungsservice": {
+     "wert": false,
+     "fundstelle": "SG24",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "pflege_vorziehen": {
+     "wert": false,
+     "fundstelle": "SG24 § 3"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragsende_alter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mindestsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "SG24 § 17"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "SG24 § 16",
+     "hinweis": "im Ausland ohne aktive Beteiligung"
+    },
+    "terror": {
+     "wert": false,
+     "fundstelle": "SG24 § 16",
+     "hinweis": "ABC-Ereignisse nur Rückkaufswert"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abtretung_bestatter": {
+     "wert": true,
+     "fundstelle": "SG24 § 12",
+     "hinweis": "Bezugsrecht z. B. für den Bestatter"
+    },
+    "beitragspause": {
+     "wert": true,
+     "fundstelle": "SG24 § 9",
+     "hinweis": "zinslos bis 24 Monate"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "SG24 § 4",
+     "pruefen": true,
+     "hinweis": "Dynamik ohne neue Wartezeit"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "SG24 § 18"
+    },
+    "schnelle_auszahlung": {
+     "wert": false,
+     "fundstelle": "SG24 § 10",
+     "hinweis": "keine Frist"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hannoversche-sterbegeld-exklusiv",
+   "gesellschaft": "hannoversche-lv-ag",
+   "anbieter": "Hannoversche",
+   "produkt": "Sterbegeldversicherung",
+   "tarif": "L 6-Exklusiv",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://hannoversche.de/dam/stg/bedingungen/bedingungen-sterbegeldversicherung-2024-03.pdf",
+    "dokument": "Hannoversche Allgemeine Bedingungen Sterbegeldversicherung SG24 (700.0005.27, 03.2024), Tarife L 6-Basis/Plus/Exklusiv",
+    "stand": "2024-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "SG24 § 1"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "SG24 § 1",
+     "hinweis": "gezahlte Beiträge"
+    },
+    "unfall_doppelt": {
+     "wert": false,
+     "fundstelle": "SG24 § 1",
+     "hinweis": "nur optional"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "SG24 § 1",
+     "hinweis": "lebenslang und weltweit"
+    },
+    "ueberfuehrung": {
+     "wert": true,
+     "fundstelle": "SG24 § 2",
+     "hinweis": "Aufenthalt max. 45 Tage, bis 20.000 €"
+    },
+    "bestattungsservice": {
+     "wert": false,
+     "fundstelle": "SG24",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "pflege_vorziehen": {
+     "wert": true,
+     "fundstelle": "SG24 § 3",
+     "hinweis": "Beitragsbefreiung ab Pflegegrad 3, vorgezogene Leistung bei Lebenserwartung unter 12 Monaten"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragsende_alter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mindestsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "SG24 § 17"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "SG24 § 16",
+     "hinweis": "im Ausland ohne aktive Beteiligung"
+    },
+    "terror": {
+     "wert": false,
+     "fundstelle": "SG24 § 16",
+     "hinweis": "ABC-Ereignisse nur Rückkaufswert"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abtretung_bestatter": {
+     "wert": true,
+     "fundstelle": "SG24 § 12",
+     "hinweis": "Bezugsrecht z. B. für den Bestatter"
+    },
+    "beitragspause": {
+     "wert": true,
+     "fundstelle": "SG24 § 9",
+     "hinweis": "zinslos bis 24 Monate"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "SG24 § 4",
+     "pruefen": true,
+     "hinweis": "Dynamik ohne neue Wartezeit"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "SG24 § 18"
+    },
+    "schnelle_auszahlung": {
+     "wert": false,
+     "fundstelle": "SG24 § 10",
+     "hinweis": "keine Frist"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
