@@ -639,6 +639,48 @@ def ruv(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+SI_SRC = dict(url="https://signal-iduna.de/content/dam/si-documents/5/53/hausrat-avb/versicherungsbedingungen_hausrat_premium.pdf.coredownload.inline.pdf",
+              dokument="SIGNAL IDUNA Versicherungsbedingungen Hausrat VHR 2018 Pur (5312005), Basis (5312105), Premium (5312205), Stand 03/2025; Tariftabelle signal-iduna.de/produkte/hausratversicherung", stand="2025-03", abgerufen="2026-12-16")
+def si(st):
+    i = ["pur", "basis", "premium"].index(st)
+    L = lambda *a: a[i]; TT = "Tariftabelle"; V = "VHR 2018 " + L("Pur", "Basis", "Premium")
+    return {
+     "ueberspannung": (True, TT, L("bis 1.000 €", None, None)),
+     "fahrrad": (False, V, "einfacher Fahrraddiebstahl nicht geregelt, nur Einbruchdiebstahl"),
+     "diebstahl_kfz": (i >= 2, V + " § 5a Nr. 3" if i == 2 else None, L(NG, NG, "nach Aufbruch, bis 1.000 €")),
+     "einfacher_diebstahl": (i >= 2, TT if i == 2 else None, L("nicht versichert", "nicht versichert", "auf dem Grundstück bis 5.000 €, Arbeitsplatz 1.000 €")),
+     "trickdiebstahl": (i >= 2, TT if i == 2 else None, L(NG, NG, "Taschen- und Trickdiebstahl bis 1.000 €")),
+     "phishing": (i >= 1, V + " § 5a" if i else None, L(NG, "bis 500 €", "bis 1.000 €")),
+     "kartenmissbrauch": (i >= 1, V + " § 5a" if i else None, L("nur geladene Beträge als Wertsachen", "Skimming bis 500 €", "nach Diebstahl bis 1.000 €")),
+     "sengschaeden": (i >= 1, TT if i else None, L(NG, "bis 2.000 €", None)),
+     "rauch_russ": (i >= 1, TT if i else None, L(NG, "bis 2.000 €", None)),
+     "anprall": (True, V + " § 4", "Fahrzeuge und Luftfahrzeuge"),
+     "aquarium_wasserbett": (True, TT, None),
+     "gefriergut": (i >= 2, TT if i == 2 else None, L(NG, NG, None)),
+     "rueckreise": (i >= 2, V + " § 2 Nr. 1.10" if i == 2 else None, L(NG, NG, "ab 5.000 € Schaden")),
+     "elementar": (False, TT, "nur mit Zusatzbaustein"),
+     "wertsachen": (L(pz(7500), pz(15000), pz(50000)), TT, L("75 € je m² (Referenz 100 m²)", "150 € je m²", "500 € je m²")),
+     "bargeld": (L(500, 2000, 4000), TT, None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (L(pz(1000), 100, 100), TT, L("bis 1.000 €", "keine eigene Grenze", "keine eigene Grenze")),
+     "aussenversicherung": (L(pz(7500), pz(15000), pz(50000)), TT, L("75 € je m²", "150 € je m²", "500 € je m²")),
+     "aussen_dauer": (L(3, 6, 999), TT, L(None, None, "zeitlich unbegrenzt")),
+     "hotelkosten": (L(100, 100, 365), TT, L("75 € je Tag, 100 Tage", "150 € je Tag, 100 Tage", "500 € je Tag, 365 Tage")),
+     "diebstahl_kfz_summe": (L("entfaellt", "entfaellt", 1000), V + " § 5a" if i == 2 else None, None),
+     "grobe_fahrlaessigkeit": (L(pz(2500), pz(10000), 100), TT, L("bis 2.500 €", "bis 10.000 €", "unbegrenzt")),
+     "unterversicherungsverzicht": (True, TT, "bei korrekter Wohnfläche"),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, None, "keine Selbstbeteiligung im Standard"),
+     "innovationsklausel": (i >= 1, V + " § 18 Nr. 8" if i else None, L(NG, "Innovationsgarantie", "Innovationsgarantie")),
+     "mindeststandard_garantie": (True, V + " § 18 Nr. 7", "GDV-Garantie (VHB 2016)"),
+     "besserstellung_vorversicherer": (i >= 2, V + " § 18 Nr. 9" if i == 2 else None, L(NG, NG, "Mehrleistungen des direkten Vorvertrags")),
+     "umzug": (2, V + " § 11 Nr. 1", None),
+     "kuendigungsverzicht": (False, V + " § 25", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (False, None, "eigenes Bedingungswerk je Tarif"),
+     "transparenz_uebersicht": (True, None, "Tariftabelle auf der Produktseite"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -683,6 +725,9 @@ TARIFE = [
  T(id="ruv-hausrat-classic", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="PrivatPolice Hausrat", tarif="classic", stufe="basis", quelle=RUV_SRC, k=ruv("classic")),
  T(id="ruv-hausrat-comfort", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="PrivatPolice Hausrat", tarif="comfort", stufe="komfort", quelle=RUV_SRC, k=ruv("comfort")),
  T(id="ruv-hausrat-premium", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="PrivatPolice Hausrat", tarif="premium", stufe="premium", quelle=RUV_SRC, k=ruv("premium")),
+ T(id="signal-iduna-hausrat-pur", gesellschaft="signal-iduna-allgemeine", anbieter="SIGNAL IDUNA", produkt="Hausratversicherung", tarif="Pur", stufe="basis", quelle=SI_SRC, k=si("pur")),
+ T(id="signal-iduna-hausrat-basis", gesellschaft="signal-iduna-allgemeine", anbieter="SIGNAL IDUNA", produkt="Hausratversicherung", tarif="Basis", stufe="komfort", quelle=SI_SRC, k=si("basis")),
+ T(id="signal-iduna-hausrat-premium", gesellschaft="signal-iduna-allgemeine", anbieter="SIGNAL IDUNA", produkt="Hausratversicherung", tarif="Premium", stufe="premium", quelle=SI_SRC, k=si("premium")),
 ]
 
 def wandle(k):
