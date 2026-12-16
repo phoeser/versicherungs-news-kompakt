@@ -5239,6 +5239,875 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "bgv-hausrat-klassik",
+   "gesellschaft": "bgv-versicherung-ag",
+   "anbieter": "BGV",
+   "produkt": "Hausratversicherung",
+   "tarif": "Klassik",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/f9632-verbraucherinformation-hausrat.pdf",
+    "dokument": "BGV Verbraucherinformation Hausrat (VHB 2024, F 9632, Stand 09/2024) mit Tarifübersicht Klassik/Exklusiv",
+    "stand": "2024-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "VHB 3.4",
+     "hinweis": "bis 10.000 €"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "VHB 7",
+     "hinweis": "nur mit Zusatz Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "VHB 4.3",
+     "hinweis": "Wäsche bis 1.000 €, Krankenhaus 1.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "VHB 11",
+     "hinweis": "nur mit Zusatz Onlineschutz (bis 10.000 €)"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "VHB 4.2.5",
+     "hinweis": "bis 1.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "VHB 3.10",
+     "hinweis": "bis 2.500 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "VHB 3.11",
+     "hinweis": "bis 2.500 €"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHB 3.7/3.8",
+     "hinweis": "Luftfahrzeuge und Fahrzeuganprall"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "VHB 5.1.1"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "VHB 12.28",
+     "hinweis": "bis 1.000 €"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "VHB 12.15",
+     "hinweis": "bis 2.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "VHB 6",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "wertsachen": {
+     "wert": 20,
+     "fundstelle": "VHB 24.3"
+    },
+    "bargeld": {
+     "wert": 1500,
+     "fundstelle": "VHB 24.3"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 15.4,
+     "fundstelle": "VHB 3.4",
+     "hinweis": "bis 10.000 €"
+    },
+    "aussenversicherung": {
+     "wert": 30.8,
+     "fundstelle": "VHB 18.1",
+     "hinweis": "bis 20.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "VHB 18.1"
+    },
+    "hotelkosten": {
+     "wert": 180,
+     "fundstelle": "VHB 12.3",
+     "hinweis": "200 € je Tag, bis 180 Tage"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 7.7,
+     "fundstelle": "VHB 31.2",
+     "hinweis": "Verzicht bei Schäden bis 5.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "VHB 23.5"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "VHB 22",
+     "hinweis": "Selbstbeteiligung nur, wenn vereinbart"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "nur Exklusiv"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "VHB 34",
+     "hinweis": "GDV-Leistungsgarantie"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "nur Exklusiv"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "VHB 21.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 32.4",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Klassik und Exklusiv in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifübersicht Klassik/Exklusiv"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Fragen-Antwort-Gliederung in Sie-Form"
+    }
+   }
+  },
+  {
+   "id": "bgv-hausrat-exklusiv",
+   "gesellschaft": "bgv-versicherung-ag",
+   "anbieter": "BGV",
+   "produkt": "Hausratversicherung",
+   "tarif": "Exklusiv",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/f9632-verbraucherinformation-hausrat.pdf",
+    "dokument": "BGV Verbraucherinformation Hausrat (VHB 2024, F 9632, Stand 09/2024) mit Tarifübersicht Klassik/Exklusiv",
+    "stand": "2024-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "VHB 3.4",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "VHB 7",
+     "hinweis": "nur mit Zusatz Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "VHB 4.2.1",
+     "hinweis": "nach Aufbruch, Elektronik 5.000 €, Wertsachen 200 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "VHB 4.3",
+     "hinweis": "Wäsche bis zur Versicherungssumme, Krankenhaus 5.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "VHB 4.2.7",
+     "hinweis": "bis 5.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "VHB 11",
+     "hinweis": "nur mit Zusatz Onlineschutz (bis 10.000 €)"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "VHB 4.2.5",
+     "hinweis": "bis 5.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "VHB 3.10"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "VHB 3.11"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHB 3.7/3.8",
+     "hinweis": "Luftfahrzeuge und Fahrzeuganprall"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "VHB 5.1.1"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "VHB 12.28",
+     "hinweis": "bis 5.000 €, auch Medikamente"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "VHB 12.15"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "VHB 6",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "wertsachen": {
+     "wert": 50,
+     "fundstelle": "VHB 24.3"
+    },
+    "bargeld": {
+     "wert": 5000,
+     "fundstelle": "VHB 24.3"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "VHB 3.4",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "aussenversicherung": {
+     "wert": 46.2,
+     "fundstelle": "VHB 18.1",
+     "hinweis": "bis 30.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "VHB 18.1"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "VHB 12.3",
+     "hinweis": "300 € je Tag, bis 365 Tage"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 5000,
+     "fundstelle": "VHB 4.2.1",
+     "hinweis": "Elektronik bis 5.000 €"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 7.7,
+     "fundstelle": "VHB 31.2",
+     "hinweis": "Verzicht bei Schäden bis 5.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "VHB 23.5"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "VHB 22",
+     "hinweis": "Selbstbeteiligung nur, wenn vereinbart"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "VHB 35",
+     "hinweis": "Leistungs-Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "VHB 34",
+     "hinweis": "GDV-Leistungsgarantie"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "VHB 36",
+     "hinweis": "Vorversicherungsgarantie, 5 Jahre"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "VHB 21.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 32.4",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Klassik und Exklusiv in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifübersicht Klassik/Exklusiv"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Fragen-Antwort-Gliederung in Sie-Form"
+    }
+   }
+  },
+  {
+   "id": "allianz-hausrat-smart",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Hausratversicherung",
+   "tarif": "Smart",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://goa-eportale.allianz.de/PSV/--2/PSV--2510Z0.pdf.download.pdf",
+    "dokument": "Allianz Hausratversicherung, Versicherungsbedingungen Smart (PSV--2509Z0), Komfort (PSV--2510Z0) und Premium (PSV--2511Z0), jeweils 10/2026; Leistungsvergleich allianz.de",
+    "stand": "2026-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "PSV--2509Z0 2.2.1",
+     "hinweis": "Kurzschluss und Überspannung bei Gewitter"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "PSV--2509Z0",
+     "hinweis": "nur mit Zusatzbaustein Fahrradschutz"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "PSV--2509Z0 2.2.8",
+     "hinweis": "Wertsachen 500 €, Elektronik 1.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "PSV--2509Z0 2.2.7",
+     "hinweis": "bis 1.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "PSV--2509Z0 2.2.7",
+     "hinweis": "als einfacher Diebstahl bis 1.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "PSV--2509Z0",
+     "hinweis": "nur mit Zusatzbaustein Internetschutz (bis 10.000 €)"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "hinweis": "nur mit Zusatzbaustein Internetschutz"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "PSV--2509Z0 2.2.1"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "PSV--2509Z0 2.2.1"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "PSV--2509Z0 2.2.10",
+     "hinweis": "Straßen-, Schienen-, Wasser- und Luftfahrzeuge"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "PSV--2509Z0 2.2.2"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "PSV--2509Z0 2.2.6",
+     "hinweis": "bis 1.000 €"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "PSV--2509Z0 2.3.1",
+     "hinweis": "angemessene Fahrtmehrkosten ab 1.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "PSV--2509Z0",
+     "hinweis": "nur mit Zusatzbaustein Extremwetterschutz"
+    },
+    "wertsachen": {
+     "wert": 30,
+     "fundstelle": "PSV--2509Z0 2.4.2.2",
+     "hinweis": "max. 60.000 €"
+    },
+    "bargeld": {
+     "wert": 2000,
+     "fundstelle": "PSV--2509Z0 2.4.2.2"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "PSV--2509Z0 2.2.1",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 30,
+     "fundstelle": "PSV--2509Z0 3.2"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "PSV--2509Z0 3.2",
+     "hinweis": "weltweit"
+    },
+    "hotelkosten": {
+     "wert": 730,
+     "fundstelle": "PSV--2509Z0 2.3.1",
+     "hinweis": "bis 24 Monate"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 1000,
+     "fundstelle": "PSV--2509Z0 2.2.8",
+     "hinweis": "Grenze für Elektronik"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "PSV--2509Z0 2.4.3",
+     "hinweis": "volle Leistung bei grob fahrlässiger Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "PSV--2509Z0 4.4",
+     "hinweis": "ab 650 € je m²"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "PSV--2509Z0 4.7",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "PSV--2509Z0 8.4",
+     "hinweis": "nur Umstellung auf neue Bedingungen, keine automatische Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "PSV--2509Z0 4.11.3",
+     "hinweis": "nur Leistung bei unklarem Schadenzeitpunkt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "PSV--2509Z0 6.1.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "PSV--2509Z0 8.5",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "eigenes Bedingungswerk je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsvergleich auf allianz.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Du-/Sie-Form mit Beispielen und Hinweisen"
+    }
+   }
+  },
+  {
+   "id": "allianz-hausrat-komfort",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Hausratversicherung",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-eportale.allianz.de/PSV/--2/PSV--2510Z0.pdf.download.pdf",
+    "dokument": "Allianz Hausratversicherung, Versicherungsbedingungen Smart (PSV--2509Z0), Komfort (PSV--2510Z0) und Premium (PSV--2511Z0), jeweils 10/2026; Leistungsvergleich allianz.de",
+    "stand": "2026-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "PSV--2510Z0 2.2.1",
+     "hinweis": "Kurzschluss und Überspannung bei Gewitter"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "PSV--2510Z0",
+     "hinweis": "nur mit Zusatzbaustein Fahrradschutz"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "PSV--2510Z0 2.2.8",
+     "hinweis": "Wertsachen 1.000 €, Elektronik 2.500 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "PSV--2510Z0 2.2.7",
+     "hinweis": "bis 5.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "PSV--2510Z0 2.2.7",
+     "hinweis": "als einfacher Diebstahl bis 5.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "PSV--2510Z0",
+     "hinweis": "nur mit Zusatzbaustein Internetschutz (bis 10.000 €)"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "PSV--2510Z0 2.3.1",
+     "hinweis": "nach Einbruch oder Raub bis 5.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "PSV--2510Z0 2.2.1"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "PSV--2510Z0 2.2.1"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "PSV--2510Z0 2.2.10",
+     "hinweis": "Straßen-, Schienen-, Wasser- und Luftfahrzeuge"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "PSV--2510Z0 2.2.2"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "PSV--2510Z0 2.2.6",
+     "hinweis": "Stromausfall und Gerätedefekt"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "PSV--2510Z0 2.3.1",
+     "hinweis": "angemessene Fahrtmehrkosten ab 1.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "PSV--2510Z0",
+     "hinweis": "nur mit Zusatzbaustein Extremwetterschutz"
+    },
+    "wertsachen": {
+     "wert": 40,
+     "fundstelle": "PSV--2510Z0 2.4.2.2"
+    },
+    "bargeld": {
+     "wert": 2000,
+     "fundstelle": "PSV--2510Z0 2.4.2.2"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "PSV--2510Z0 2.2.1",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 40,
+     "fundstelle": "PSV--2510Z0 3.2"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "PSV--2510Z0 3.2",
+     "hinweis": "weltweit"
+    },
+    "hotelkosten": {
+     "wert": 730,
+     "fundstelle": "PSV--2510Z0 2.3.1",
+     "hinweis": "bis 24 Monate"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 2500,
+     "fundstelle": "PSV--2510Z0 2.2.8",
+     "hinweis": "Grenze für Elektronik"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "PSV--2510Z0 2.4.3",
+     "hinweis": "volle Leistung bei grob fahrlässiger Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "PSV--2510Z0 4.4",
+     "hinweis": "ab 650 € je m²"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "PSV--2510Z0 4.7",
+     "hinweis": "nur bei Beschädigungen aller Art 150 €"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "PSV--2510Z0 8.4",
+     "hinweis": "nur Umstellung auf neue Bedingungen, keine automatische Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "PSV--2510Z0 4.11.3",
+     "hinweis": "nur Leistung bei unklarem Schadenzeitpunkt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "PSV--2510Z0 6.1.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "PSV--2510Z0 8.5",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "eigenes Bedingungswerk je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsvergleich auf allianz.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Du-/Sie-Form mit Beispielen und Hinweisen"
+    }
+   }
+  },
+  {
+   "id": "allianz-hausrat-premium",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Hausratversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://goa-eportale.allianz.de/PSV/--2/PSV--2510Z0.pdf.download.pdf",
+    "dokument": "Allianz Hausratversicherung, Versicherungsbedingungen Smart (PSV--2509Z0), Komfort (PSV--2510Z0) und Premium (PSV--2511Z0), jeweils 10/2026; Leistungsvergleich allianz.de",
+    "stand": "2026-10",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Enthält eine Allgefahrendeckung (Beschädigungen aller Art bis zur Versicherungssumme); diese Leistung ist im Kriterienkatalog nicht eigens bewertet.",
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "PSV--2511Z0 2.2.1",
+     "hinweis": "Kurzschluss und Überspannung bei Gewitter"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "PSV--2511Z0",
+     "hinweis": "nur mit Zusatzbaustein Fahrradschutz"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "PSV--2511Z0 2.2.6",
+     "hinweis": "Wertsachen 1.000 €, Elektronik 30.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "PSV--2511Z0 2.2.7",
+     "hinweis": "bis 30.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "PSV--2511Z0 2.2.7",
+     "hinweis": "als einfacher Diebstahl bis 30.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "PSV--2511Z0",
+     "hinweis": "nur mit Zusatzbaustein Internetschutz (bis 10.000 €)"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "PSV--2511Z0 2.3.1",
+     "hinweis": "nach Einbruch oder Raub bis 30.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "PSV--2511Z0 2.2.1"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "PSV--2511Z0 2.2.1"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "PSV--2511Z0 2.2.8",
+     "hinweis": "über Allgefahrendeckung"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "PSV--2511Z0 2.2.2"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "PSV--2511Z0 2.2.8",
+     "hinweis": "über Allgefahrendeckung"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "PSV--2511Z0 2.3.1",
+     "hinweis": "angemessene Fahrtmehrkosten ab 1.000 € Schaden"
+    },
+    "elementar": {
+     "wert": true,
+     "fundstelle": "PSV--2511Z0 2.2.7",
+     "hinweis": "enthalten, 7 Tage Wartezeit für Überschwemmung"
+    },
+    "wertsachen": {
+     "wert": 50,
+     "fundstelle": "PSV--2511Z0 2.4.2.2",
+     "hinweis": "max. 200.000 €"
+    },
+    "bargeld": {
+     "wert": 5000,
+     "fundstelle": "PSV--2511Z0 2.4.2.2"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "PSV--2511Z0 2.2.1",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 50,
+     "fundstelle": "PSV--2511Z0 3.2",
+     "hinweis": "max. 150.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "PSV--2511Z0 3.2",
+     "hinweis": "weltweit"
+    },
+    "hotelkosten": {
+     "wert": 730,
+     "fundstelle": "PSV--2511Z0 2.3.1",
+     "hinweis": "bis 24 Monate"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 30000,
+     "fundstelle": "PSV--2511Z0 2.2.6",
+     "hinweis": "Grenze für Elektronik"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "PSV--2511Z0 2.4.5",
+     "hinweis": "volle Leistung bei grob fahrlässiger Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "PSV--2511Z0 4.4",
+     "hinweis": "ab 900 € je m²"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "PSV--2511Z0 4.7",
+     "hinweis": "nur bei Elektronik 150 €"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "PSV--2511Z0 8.4",
+     "hinweis": "nur Umstellung auf neue Bedingungen, keine automatische Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "PSV--2511Z0 4.11.3",
+     "hinweis": "nur Leistung bei unklarem Schadenzeitpunkt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "PSV--2511Z0 6.1.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "PSV--2511Z0 8.5",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "eigenes Bedingungswerk je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsvergleich auf allianz.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Du-/Sie-Form mit Beispielen und Hinweisen"
+    }
+   }
   }
  ]
 }
