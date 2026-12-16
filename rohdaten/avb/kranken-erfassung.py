@@ -1,0 +1,124 @@
+# Erfassung der Krankenvollversicherungs-Tarife für den AVB-Check.
+# Je Kriterium: (wert, fundstelle, hinweis) – wert None = offen. "?" am Ende = Zweitprüfung offen.
+# Quote in %, Beträge in €, Wartezeit in Monaten.
+# Erwachsenentarif ohne Zusatzbausteine.
+# Erzeugt daten/avb/tarife-kranken.json.
+import json, sys, os
+O = None
+def T(**k): return k
+NA = (O, None, "nicht angegeben")
+NG = "im Bedingungswerk nicht geregelt"
+
+def basis(**kw):
+    """Alle Kriterien offen, dann die angegebenen Werte setzen; Transparenz-Standard."""
+    root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    kat = json.load(open(os.path.join(root, "daten/avb/kriterien-kranken.json")))
+    k = {c["id"]: NA for c in kat["kriterien"]}
+    k["transparenz_ein_werk"] = (O, None, "AVB nicht gelesen")
+    k["transparenz_uebersicht"] = (O, None, "nicht geprüft")
+    k["transparenz_verstaendlich"] = ("mittel", None, None)
+    for i, v in kw.items():
+        if i not in k: sys.exit(f"unbekanntes Kriterium {i}")
+        k[i] = v
+    return k
+
+U = 999999999
+
+AZ_SRC = dict(url="https://goa-eportale.allianz.de/B5U/220/B5U220000Z0.pdf.download.pdf",
+              dokument="Allianz Private Krankenversicherungs-AG, Versicherungsbedingungen MeinGesundheitsschutz Plus 70, B5U220000Z0 (03) 10.25", stand="2025-10", abgerufen="2026-12-16")
+def az():
+    P = "B5U220 Ziff."
+    ZA = "keine Zahnleistungen im Tarif, eigener Zahntarif nötig?"
+    return basis(
+     ohne_primaerarzt=(True, P + " 2.1", "freie Arztwahl"),
+     ueber_hoechstsatz=(True, P + " 2.1", "auch über GOÄ-Höchstsatz, nicht bei unangemessener Vergütung"),
+     heilpraktiker=(True, P + " 2.2", "bis 1.000 € je Jahr inkl. Osteopathie"),
+     psychotherapie_unbegrenzt=(True, P + " 2.2", "100 %, keine Sitzungsgrenze"),
+     hilfsmittel_offen=(True, P + " 2.6", "offene Aufzählung"),
+     zimmer=("einbett", P + " 2.3", "Ein- und Zweibettzimmer"),
+     chefarzt=(True, P + " 2.3", "100 %"),
+     reha_ahb=(True, P + " 2.2/2.3", "einmal in 36 Monaten"),
+     sehhilfen=(True, P + " 2.5", "500 € in 36 Monaten, Augenlaser 1.500 € je Auge"),
+     ausland_weltweit=(True, P + " 2.10", "Europa, außereuropäisch 6 Monate"),
+     palliativ_hospiz=(True, P + " 2.3", "SAPV und Hospiz 100 %"),
+     zahnersatz_quote=(O, None, ZA),
+     zahnbehandlung_quote=(O, None, ZA),
+     zahnstaffel=(O, None, ZA),
+     selbstbehalt=(1500, P + " 2.12", "30 % Selbstbeteiligung, max. 1.500 € je Jahr"),
+     ambulant_quote=(100, P + " 2.1", "vor Selbstbeteiligung"),
+     wartezeit=(0, P + " 2.16.1", "keine Wartezeiten"),
+     keine_sonderausschluesse=(True, P + " 2.13", "Wehrdienstbeschädigung, Übermaß"),
+     kur_versichert=(True, P + " 2.2", "bis 1.500 € einmal in 36 Monaten"),
+     keine_kuerzung_heilmittel=(False, P + " 2.4", "bis 110 % der Beihilfesätze"),
+     beitragsrueckerstattung=(True, P + " 5.4", "10 % des Jahresbeitrags bei Leistungsfreiheit"),
+     beitragsentlastung=(True, "Tarif MeineBeitragsentlastung B5U260", "wählbar"),
+     optionsrecht=(False, P + " 7", "nur § 204 VVG"),
+     direktabrechnung=(False, P + " 2.10", "nur Kostengarantie im Ausland"),
+     online_einreichung=(True, P + " 2", "Rechnungs-App"),
+     transparenz_ein_werk=(True, None, "Versicherungsbedingungen in einem Werk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+
+UNI_SRC = dict(url="https://www.universa.de/site/assets/files/114790/bedingungen-private_krankenversicherung-classic.pdf",
+               dokument="uniVersa Krankenversicherung a.G., AVB KVB-085 05.25 mit Tarifen uni-A (KVB-045), uni-ST (KVB-047), uni-ZA (KVB-046), je 05.23", stand="2025-05", abgerufen="2026-12-16")
+def uni():
+    return basis(
+     ohne_primaerarzt=(True, "AVB § 4 (2)", "freie Arztwahl"),
+     ueber_hoechstsatz=(True, "AVB § 4 (1.2)", "bei begründeten Erschwernissen?"),
+     heilpraktiker=(True, "uni-A 1.1", None),
+     psychotherapie_unbegrenzt=(True, "uni-A 1.1", "keine Sitzungsgrenze genannt; 8 Monate Wartezeit"),
+     hilfsmittel_offen=(True, "uni-A 1.1", "weitere Hilfsmittel mit „z. B.“"),
+     zimmer=("einbett", "uni-ST 1.1.1", "Stufe uni-ST 1"),
+     chefarzt=(True, "uni-ST 1.1", "Arzthonorare und Wahlleistungen"),
+     reha_ahb=(True, "AVB § 5 (1.4)", "AHB, wenn kein gesetzlicher Träger zuständig"),
+     sehhilfen=(True, "uni-A 1.1", "inkl. Kontaktlinsen und Augen-OP"),
+     ausland_weltweit=(True, "AVB § 1 (4.1)", "Europa; außereuropäisch bis 3 bzw. 36 Monate"),
+     palliativ_hospiz=(True, "uni-A 1.1 / AVB § 4 (4.3)", None),
+     zahnersatz_quote=(80, "uni-ZA Tabelle 3", "Stufe uni-ZA 100"),
+     zahnbehandlung_quote=(100, "uni-ZA Tabelle 3", None),
+     zahnstaffel=(3100, "uni-ZA 2.3", "1.550 € Jahr 1, 3.100 € bis Jahr 3, 7.700 € bis Jahr 5; Unfall ohne Grenze"),
+     selbstbehalt=(155, "uni-A", "Stufen 155/310/620/1.360 €"),
+     ambulant_quote=(100, "uni-A 2.1", None),
+     wartezeit=(3, "AVB § 3 (2)", "8 Monate für Zahn, Psychotherapie; Erlass möglich"),
+     keine_sonderausschluesse=(True, "AVB § 5 (1)", "übliche Ausschlüsse"),
+     kur_versichert=(False, "AVB § 5 (1) d", "nur ambulant im Kurort, Vorsorgekur 500 € in 2 Jahren"),
+     keine_kuerzung_heilmittel=(True, "uni-A 1.1", "keine Preisverzeichnis-Höchstsätze genannt?"),
+     beitragsrueckerstattung=(True, "AVB § 4 (9)", "erfolgsabhängig"),
+     beitragsentlastung=(False, None, NG),
+     optionsrecht=(False, "AVB § 2 (4)", "nur bei Beihilfeänderung"),
+     direktabrechnung=(False, None, NG),
+     online_einreichung=(False, "AVB § 6 (1.1)", "Originalbelege"),
+     transparenz_ein_werk=(True, None, "AVB und Tarife in einem Heft"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+
+TARIFE = [
+ T(id="allianz-kranken-plus-70", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz", tarif="Plus 70", stufe="komfort", quelle=AZ_SRC, k=az()),
+ T(id="universa-kranken-classic", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="Classic", tarif="uni-A 155 + uni-ST 1 + uni-ZA 100", stufe="premium", quelle=UNI_SRC, k=uni()),
+]
+
+def wandle(k):
+    out = {}
+    for kid, (w, f, h) in k.items():
+        e = {}
+        if w == "entfaellt": e["entfaellt"] = True; w = None
+        e["wert"] = w
+        if f:
+            if f.endswith("?"): e["pruefen"] = True; f = f[:-1]
+            e["fundstelle"] = f
+        if h:
+            if h.endswith("?"): e["pruefen"] = True; h = h[:-1]
+            e["hinweis"] = h
+        out[kid] = e
+    return out
+
+root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+kat = json.load(open(os.path.join(root, "daten/avb/kriterien-kranken.json")))
+ids = {k["id"] for k in kat["kriterien"]}
+res = []
+for t in TARIFE:
+    miss = ids - set(t["k"]); extra = set(t["k"]) - ids
+    if miss or extra: sys.exit(f"{t['id']}: fehlt {miss} zuviel {extra}")
+    d = {k: v for k, v in t.items() if k != "k"}
+    d["sparte"] = "kranken"; d["kriterien"] = wandle(t["k"])
+    res.append(d)
+json.dump({"sparte": "kranken", "stand": "2026-12-16", "tarife": res}, open(os.path.join(root, "daten/avb/tarife-kranken.json"), "w"), ensure_ascii=False, indent=1)
+print(len(res), "Tarife")
