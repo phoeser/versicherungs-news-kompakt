@@ -472,6 +472,48 @@ def bgv(ex):
      "transparenz_verstaendlich": ("gut", None, "Fragen-Antwort-Gliederung in Sie-Form"),
     }
 
+ALZ_SRC = dict(url="https://goa-eportale.allianz.de/PSV/--2/PSV--2510Z0.pdf.download.pdf",
+               dokument="Allianz Hausratversicherung, Versicherungsbedingungen Smart (PSV--2509Z0), Komfort (PSV--2510Z0) und Premium (PSV--2511Z0), jeweils 10/2026; Leistungsvergleich allianz.de", stand="2026-10", abgerufen="2026-12-16")
+def alz(st):
+    i = ["smart", "komfort", "premium"].index(st)
+    L = lambda *a: a[i]; B = L("PSV--2509Z0", "PSV--2510Z0", "PSV--2511Z0")
+    return {
+     "ueberspannung": (True, B + " 2.2.1", "Kurzschluss und Überspannung bei Gewitter"),
+     "fahrrad": (False, B, "nur mit Zusatzbaustein Fahrradschutz"),
+     "diebstahl_kfz": (True, B + L(" 2.2.8", " 2.2.8", " 2.2.6"), L("Wertsachen 500 €, Elektronik 1.000 €", "Wertsachen 1.000 €, Elektronik 2.500 €", "Wertsachen 1.000 €, Elektronik 30.000 €")),
+     "einfacher_diebstahl": (True, B + " 2.2.7", L("bis 1.000 €", "bis 5.000 €", "bis 30.000 €")),
+     "trickdiebstahl": (True, B + " 2.2.7", L("als einfacher Diebstahl bis 1.000 €", "als einfacher Diebstahl bis 5.000 €", "als einfacher Diebstahl bis 30.000 €")),
+     "phishing": (False, B, "nur mit Zusatzbaustein Internetschutz (bis 10.000 €)"),
+     "kartenmissbrauch": (i >= 1, B + " 2.3.1" if i else None, L("nur mit Zusatzbaustein Internetschutz", "nach Einbruch oder Raub bis 5.000 €", "nach Einbruch oder Raub bis 30.000 €")),
+     "sengschaeden": (True, B + " 2.2.1", None),
+     "rauch_russ": (True, B + " 2.2.1", None),
+     "anprall": (True, B + L(" 2.2.10", " 2.2.10", " 2.2.8"), L("Straßen-, Schienen-, Wasser- und Luftfahrzeuge", "Straßen-, Schienen-, Wasser- und Luftfahrzeuge", "über Allgefahrendeckung")),
+     "aquarium_wasserbett": (True, B + " 2.2.2", None),
+     "gefriergut": (True, B + L(" 2.2.6", " 2.2.6", " 2.2.8"), L("bis 1.000 €", "Stromausfall und Gerätedefekt", "über Allgefahrendeckung")),
+     "rueckreise": (True, B + " 2.3.1", "angemessene Fahrtmehrkosten ab 1.000 € Schaden"),
+     "elementar": (i >= 2, B + L("", "", " 2.2.7"), L("nur mit Zusatzbaustein Extremwetterschutz", "nur mit Zusatzbaustein Extremwetterschutz", "enthalten, 7 Tage Wartezeit für Überschwemmung")),
+     "wertsachen": (L(30, 40, 50), B + " 2.4.2.2", L("max. 60.000 €", None, "max. 200.000 €")),
+     "bargeld": (L(2000, 2000, 5000), B + " 2.4.2.2", None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (100, B + " 2.2.1", "keine eigene Grenze"),
+     "aussenversicherung": (L(30, 40, 50), B + " 3.2", L(None, None, "max. 150.000 €")),
+     "aussen_dauer": (12, B + " 3.2", "weltweit"),
+     "hotelkosten": (730, B + " 2.3.1", "bis 24 Monate"),
+     "diebstahl_kfz_summe": (L(1000, 2500, 30000), B + L(" 2.2.8", " 2.2.8", " 2.2.6"), "Grenze für Elektronik"),
+     "grobe_fahrlaessigkeit": (100, B + L(" 2.4.3", " 2.4.3", " 2.4.5"), "volle Leistung bei grob fahrlässiger Herbeiführung"),
+     "unterversicherungsverzicht": (True, B + " 4.4", L("ab 650 € je m²", "ab 650 € je m²", "ab 900 € je m²")),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, B + " 4.7", L("nur wenn vereinbart", "nur bei Beschädigungen aller Art 150 €", "nur bei Elektronik 150 €")),
+     "innovationsklausel": (False, B + " 8.4", "nur Umstellung auf neue Bedingungen, keine automatische Update-Garantie"),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (False, B + " 4.11.3", "nur Leistung bei unklarem Schadenzeitpunkt"),
+     "umzug": (3, B + " 6.1.1", None),
+     "kuendigungsverzicht": (False, B + " 8.5", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (False, None, "eigenes Bedingungswerk je Tarif"),
+     "transparenz_uebersicht": (True, None, "Leistungsvergleich auf allianz.de"),
+     "transparenz_verstaendlich": ("gut", None, "Du-/Sie-Form mit Beispielen und Hinweisen"),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -506,6 +548,9 @@ TARIFE = [
  T(id="zurich-hausrat-privatschutz-top", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="Hausratversicherung PrivatSchutz", tarif="Top", stufe="premium", quelle=ZUR_SRC, k=zur(True)),
  T(id="bgv-hausrat-klassik", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Hausratversicherung", tarif="Klassik", stufe="komfort", quelle=BGV_SRC, k=bgv(False)),
  T(id="bgv-hausrat-exklusiv", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Hausratversicherung", tarif="Exklusiv", stufe="premium", quelle=BGV_SRC, k=bgv(True)),
+ T(id="allianz-hausrat-smart", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Hausratversicherung", tarif="Smart", stufe="basis", quelle=ALZ_SRC, k=alz("smart")),
+ T(id="allianz-hausrat-komfort", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Hausratversicherung", tarif="Komfort", stufe="komfort", quelle=ALZ_SRC, k=alz("komfort")),
+ T(id="allianz-hausrat-premium", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Hausratversicherung", tarif="Premium", stufe="premium", quelle=ALZ_SRC, k=alz("premium"), hinweis="Enthält eine Allgefahrendeckung (Beschädigungen aller Art bis zur Versicherungssumme); diese Leistung ist im Kriterienkatalog nicht eigens bewertet."),
 ]
 
 def wandle(k):
