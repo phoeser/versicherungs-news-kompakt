@@ -87,6 +87,34 @@ def arag(t):
      beitragsfrei_bei_kind=(False, "A899 § 8a Teil II", "Kinderbeitrag"),
      transparenz_ein_werk=(True, None, "ein Bedingungsheft"), transparenz_uebersicht=(True, None, "Leistungstabelle im Tarif"))
 
+VRK_SRC = dict(url="https://www.vrk.de/content/dam/vrk/pdfs/produkte/zahnzusatzversicherung-professional_avb.pdf",
+               dokument="VRK Krankenversicherung AG Zahn-Zusatzversicherung, Tarifbedingungen Teil III Tarif ZZ Professional", stand="2022-01", abgerufen="2026-12-16")
+def vrk():
+    P = "ZZ Professional Ziff."
+    return basis(
+     implantate=(True, P + " 4.5", "keine Anzahlbegrenzung"),
+     inlays=(True, P + " 4.3", "90 %"),
+     zahnbehandlung=(True, P + " 4.1", "max. 200 € je Jahr"),
+     prophylaxe=(True, P + " 4.2", None),
+     kfo_kinder=(False, P + " 4.6", "nur nach Unfall"),
+     kfo_erwachsene=(True, P + " 4.6", "nur nach Unfall, max. 1.500 €"),
+     funktionsanalyse=(True, P + " 4.5", "als Zahnersatz"),
+     knochenaufbau=(True, P + " 4.4/4.5", "Narkose max. 200 € je Jahr"),
+     goz_hoechstsatz=(False, P + " 3.1", "bis GOZ-Höchstsatz"),
+     ohne_gkv_vorleistung=(True, P + " 3.3/4.5", "ZE: 40 % fiktive GKV-Leistung abgezogen"),
+     ersatz_quote=(90, P + " 4.5", "90 % abzüglich GKV; Regelversorgung 100 %"),
+     behandlung_quote=(100, P + " 4.1", "max. 200 € je Jahr"),
+     prophylaxe_betrag=(200, P + " 4.2", None),
+     anfangsbegrenzung=(4000, P + " 5.5", "kumuliert, ab Jahr 6 unbegrenzt"),
+     wartezeit=(0, P + " 2", None),
+     unfall_ohne_grenze=(True, P + " 5.5", None),
+     fehlende_zaehne=(False, P + " 5.1", None),
+     laufende_behandlung_info=(True, P + " 5.2", None),
+     kein_hkp_zwang=(True, P + " 5.4", None),
+     altersrueckstellungen=(False, P + " 7", "Schadenversicherung, Altersgruppen"),
+     beitragsfrei_bei_kind=(False, P + " 7", "6,50 € bis 20 Jahre"),
+     transparenz_ein_werk=(False, None, "AVB Teil I/II plus Tarif Teil III"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
  T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
@@ -95,6 +123,7 @@ TARIFE = [
  T(id="arag-zahn-dent90", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Zahn-Zusatzversicherung", tarif="Dent90", stufe="komfort", quelle=ARAG_SRC, k=arag("Dent90")),
  T(id="arag-zahn-dent90plus", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Zahn-Zusatzversicherung", tarif="Dent90+", stufe="komfort", quelle=ARAG_SRC, k=arag("Dent90+")),
  T(id="arag-zahn-dent100", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Zahn-Zusatzversicherung", tarif="Dent100", stufe="premium", quelle=ARAG_SRC, k=arag("Dent100")),
+ T(id="vrk-zahn-professional", gesellschaft="vrk-krankenversicherung-ag", anbieter="VRK", produkt="Zahn-Zusatzversicherung", tarif="ZZ Professional", stufe="premium", quelle=VRK_SRC, k=vrk()),
 ]
 
 def wandle(k):
