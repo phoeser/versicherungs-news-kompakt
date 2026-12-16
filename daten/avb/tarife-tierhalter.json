@@ -886,6 +886,445 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "bayerische-tierhalter-komfort",
+   "gesellschaft": "die-bayerische-allgemeine-versicherung",
+   "anbieter": "Die Bayerische",
+   "produkt": "Hundehalterhaftpflicht THV 2025",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:a3206ec2-eed5-435d-877c-2f8df1fb08f0/B%20299353_THV2025_Hunde_Leistungs%C3%BCbersicht_bf.pdf",
+    "dokument": "Die Bayerische Hundehalterhaftpflicht THV 2025: Leistungsübersicht B 299353 (07.25) + Highlightblatt B 299347",
+    "stand": "2025-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "SB 250 €"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Inventar Ferienunterkünfte, geliehene Sachen bis 50.000 €"
+    },
+    "fremdhueter": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nicht gewerbsmäßige Hüter"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Highlightblatt",
+     "hinweis": "12 Monate"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "leinenzwang": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "auch ohne Leine und Maulkorb"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Veranstaltungen, Hundeschule"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ab 2.000 €"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierarzt_fremd": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 25,
+     "fundstelle": "Highlightblatt",
+     "hinweis": "max. 15 Mio. € je Person"
+    },
+    "mietsach_summe": {
+     "wert": 50000,
+     "fundstelle": "Highlightblatt",
+     "hinweis": "Gebäude und Wohnungen des Tierhüters"
+    },
+    "ausland": {
+     "wert": 0,
+     "fundstelle": "Highlightblatt",
+     "pruefen": true,
+     "hinweis": "nur Europa"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "allgemeine SB nicht zuordenbar (0/150/500 €)"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Ansprüche untereinander mitversichert"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Therapie- und Schulhunde"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Leistungsgarantie"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis zur vollen Deckungssumme"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht und Highlightblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "bayerische-tierhalter-prestige",
+   "gesellschaft": "die-bayerische-allgemeine-versicherung",
+   "anbieter": "Die Bayerische",
+   "produkt": "Hundehalterhaftpflicht THV 2025",
+   "tarif": "Prestige",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:a3206ec2-eed5-435d-877c-2f8df1fb08f0/B%20299353_THV2025_Hunde_Leistungs%C3%BCbersicht_bf.pdf",
+    "dokument": "Die Bayerische Hundehalterhaftpflicht THV 2025: Leistungsübersicht B 299353 (07.25) + Highlightblatt B 299347",
+    "stand": "2025-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "SB 250 €"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Inventar Ferienunterkünfte, geliehene Sachen bis 50.000 €"
+    },
+    "fremdhueter": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nicht gewerbsmäßige Hüter"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Highlightblatt",
+     "hinweis": "18 Monate"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "leinenzwang": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "auch ohne Leine und Maulkorb"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "plus unentgeltliches Hundetraining"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ab 2.000 €"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierarzt_fremd": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 50,
+     "fundstelle": "Highlightblatt",
+     "hinweis": "max. 15 Mio. € je Person"
+    },
+    "mietsach_summe": {
+     "wert": 50000,
+     "fundstelle": "Highlightblatt",
+     "hinweis": "Gebäude und Wohnungen des Tierhüters"
+    },
+    "ausland": {
+     "wert": 60,
+     "fundstelle": "Highlightblatt",
+     "pruefen": true,
+     "hinweis": "weltweit 5 Jahre"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "allgemeine SB nicht zuordenbar (0/150/500 €)"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Ansprüche untereinander mitversichert"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Therapie- und Schulhunde"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "plus Best-Leistungs- und Besitzstandsgarantie"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis zur vollen Deckungssumme"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht und Highlightblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vgh-tierhalter-hund",
+   "gesellschaft": "vgh-landschaftliche-brandkasse-hannover",
+   "anbieter": "VGH",
+   "produkt": "Hundehalterhaftpflicht",
+   "tarif": "Hundehalterhaftpflicht",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/VGH_Hundehalterhaftpflicht_Leistungsuebersicht.pdf",
+    "dokument": "VGH Hundehalterhaftpflicht Leistungsübersicht 1.571 (03.24), gültig ab 11.05.2024",
+    "stand": "2024-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "inkl. Tiertransporter/-anhänger"
+    },
+    "fremdhueter": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Familienmitglieder, Nachbarn"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis Ende 6. Lebensmonat"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "flurschaden": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "leinenzwang": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ohne Leine nur bei Einhaltung der Landesvorschriften"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierarzt_fremd": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 50,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "wählbar 5, 10 oder 50 Mio. €"
+    },
+    "mietsach_summe": {
+     "wert": null,
+     "hinweis": "keine Summe angegeben"
+    },
+    "ausland": {
+     "wert": 60,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "5 Jahre"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "wahlweise 0 oder 250 €"
+    },
+    "listenhunde": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "versicherbar, dann SB 250 €"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Therapie-, Assistenz-, Rettungs-, Suchhund"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "mit Beispielen"
+    }
+   }
   }
  ]
 }

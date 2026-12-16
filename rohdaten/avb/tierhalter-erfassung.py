@@ -117,6 +117,77 @@ def vpvt(e):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+BYT_SRC = dict(url="https://www.diebayerische.de/dam/jcr:a3206ec2-eed5-435d-877c-2f8df1fb08f0/B%20299353_THV2025_Hunde_Leistungs%C3%BCbersicht_bf.pdf",
+               dokument="Die Bayerische Hundehalterhaftpflicht THV 2025: Leistungsübersicht B 299353 (07.25) + Highlightblatt B 299347", stand="2025-07", abgerufen="2026-12-16")
+def byt(p):
+    L = lambda a, b: b if p else a
+    return {
+     "mietsach_immobilie": (True, "Leistungsübersicht", "SB 250 €"),
+     "mietsach_beweglich": (True, "Leistungsübersicht", "Inventar Ferienunterkünfte, geliehene Sachen bis 50.000 €?"),
+     "fremdhueter": (True, "Leistungsübersicht", "nicht gewerbsmäßige Hüter"),
+     "welpen": (True, "Highlightblatt", L("12 Monate", "18 Monate")),
+     "deckschaden_ungewollt": (True, "Leistungsübersicht", None),
+     "deckschaden_gewollt": (True, "Leistungsübersicht", None),
+     "flurschaden": (True, "Leistungsübersicht", None),
+     "leinenzwang": (True, "Leistungsübersicht", "auch ohne Leine und Maulkorb"),
+     "hundesport": (True, "Leistungsübersicht", L("Veranstaltungen, Hundeschule", "plus unentgeltliches Hundetraining")),
+     "forderungsausfall": (True, "Leistungsübersicht", "ab 2.000 €"),
+     "allmaehlichkeit": (True, "Leistungsübersicht", None),
+     "gefaelligkeit": (O, None, "nicht angegeben"),
+     "tierarzt_fremd": (O, None, "nicht angegeben"),
+     "deckungssumme": (L(25, 50), "Highlightblatt", "max. 15 Mio. € je Person"),
+     "mietsach_summe": (50000, "Highlightblatt", "Gebäude und Wohnungen des Tierhüters"),
+     "ausland": (L(0, 60), "Highlightblatt", L("nur Europa?", "weltweit 5 Jahre?")),
+     "selbstbeteiligung": (O, None, "allgemeine SB nicht zuordenbar (0/150/500 €)"),
+     "listenhunde": (O, None, "nicht angegeben"),
+     "vorsatz_dritter": (O, None, "nicht angegeben"),
+     "haftung_angehoerige": (True, "Leistungsübersicht", "Ansprüche untereinander mitversichert"),
+     "nutztier": (True, "Leistungsübersicht", "Therapie- und Schulhunde"),
+     "innovationsklausel": (True, "Leistungsübersicht", None),
+     "besserstellung": (True, "Leistungsübersicht", L("Leistungsgarantie", "plus Best-Leistungs- und Besitzstandsgarantie")),
+     "kuendigungsverzicht": (O, None, "nicht angegeben"),
+     "vorsorge": (True, "Leistungsübersicht", "bis zur vollen Deckungssumme"),
+     "mehrere_hunde": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AVB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht und Highlightblatt"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+VGHT_SRC = dict(url="https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/VGH_Hundehalterhaftpflicht_Leistungsuebersicht.pdf",
+               dokument="VGH Hundehalterhaftpflicht Leistungsübersicht 1.571 (03.24), gültig ab 11.05.2024", stand="2024-05", abgerufen="2026-12-16")
+def vght():
+    return {
+     "mietsach_immobilie": (True, "Leistungsübersicht", None),
+     "mietsach_beweglich": (True, "Leistungsübersicht", "inkl. Tiertransporter/-anhänger"),
+     "fremdhueter": (True, "Leistungsübersicht", "Familienmitglieder, Nachbarn"),
+     "welpen": (True, "Leistungsübersicht", "bis Ende 6. Lebensmonat"),
+     "deckschaden_ungewollt": (True, "Leistungsübersicht", None),
+     "deckschaden_gewollt": (True, "Leistungsübersicht", None),
+     "flurschaden": (O, None, "nicht angegeben"),
+     "leinenzwang": (False, "Leistungsübersicht", "ohne Leine nur bei Einhaltung der Landesvorschriften"),
+     "hundesport": (True, "Leistungsübersicht", None),
+     "forderungsausfall": (True, "Leistungsübersicht", None),
+     "allmaehlichkeit": (O, None, "nicht angegeben"),
+     "gefaelligkeit": (O, None, "nicht angegeben"),
+     "tierarzt_fremd": (O, None, "nicht angegeben"),
+     "deckungssumme": (50, "Leistungsübersicht", "wählbar 5, 10 oder 50 Mio. €"),
+     "mietsach_summe": (O, None, "keine Summe angegeben"),
+     "ausland": (60, "Leistungsübersicht", "5 Jahre?"),
+     "selbstbeteiligung": (0, "Leistungsübersicht", "wahlweise 0 oder 250 €"),
+     "listenhunde": (True, "Leistungsübersicht", "versicherbar, dann SB 250 €"),
+     "vorsatz_dritter": (O, None, "nicht angegeben"),
+     "haftung_angehoerige": (O, None, "nicht angegeben"),
+     "nutztier": (True, "Leistungsübersicht", "Therapie-, Assistenz-, Rettungs-, Suchhund"),
+     "innovationsklausel": (O, None, "nicht angegeben"),
+     "besserstellung": (O, None, "nicht angegeben"),
+     "kuendigungsverzicht": (O, None, "nicht angegeben"),
+     "vorsorge": (O, None, "nicht angegeben"),
+     "mehrere_hunde": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AVB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht"),
+     "transparenz_verstaendlich": ("gut", None, "mit Beispielen"),
+    }
+
 TARIFE = [
  T(id="alte-leipziger-tierhalter-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al(False)),
  T(id="alte-leipziger-tierhalter-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al(True)),
@@ -124,6 +195,9 @@ TARIFE = [
  T(id="hansemerkur-tierhalter-premium-plus", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Hundehalter-Haftpflicht", tarif="Premium plus", stufe="premium", quelle=HM_SRC, k=hm(True)),
  T(id="vpv-tierhalter-kompakt", gesellschaft="vpv-allgemeine-versicherung", anbieter="VPV", produkt="Tierhalterhaftpflicht (Hund)", tarif="Kompakt", stufe="basis", quelle=VPV_SRC, k=vpvt(False)),
  T(id="vpv-tierhalter-exklusiv", gesellschaft="vpv-allgemeine-versicherung", anbieter="VPV", produkt="Tierhalterhaftpflicht (Hund)", tarif="Exklusiv", stufe="premium", quelle=VPV_SRC, k=vpvt(True)),
+ T(id="bayerische-tierhalter-komfort", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="Die Bayerische", produkt="Hundehalterhaftpflicht THV 2025", tarif="Komfort", stufe="komfort", quelle=BYT_SRC, k=byt(False)),
+ T(id="bayerische-tierhalter-prestige", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="Die Bayerische", produkt="Hundehalterhaftpflicht THV 2025", tarif="Prestige", stufe="premium", quelle=BYT_SRC, k=byt(True)),
+ T(id="vgh-tierhalter-hund", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Hundehalterhaftpflicht", tarif="Hundehalterhaftpflicht", stufe="komfort", quelle=VGHT_SRC, k=vght()),
 ]
 
 def wandle(k):
