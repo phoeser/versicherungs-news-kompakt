@@ -327,19 +327,19 @@ gev = {
 VERTI_SRC = dict(url="https://www.verti.de/media/indoc/ahb_phv.pdf",
                  dokument="Allgemeine Versicherungsbedingungen für die Privathaftpflichtversicherung (AVB PHV) der Verti Versicherung AG", stand="2026-02", abgerufen="2026-12-15")
 verti = {
- "deckungssumme": (O, "A1-5.1", "steht im Versicherungsschein"),
+ "deckungssumme": (50, "Produktseite verti.de", "Personenschäden max. 15 Mio. € je Person"),
  "forderungsausfall": (True, "A3", None),
  "forderungsausfall_mindestschaden": (0, "A3", "kein Mindestschaden genannt"),
  "forderungsausfall_vorsatz": (True, "A3-1.2", None),
  "mietsachen_beweglich": (True, "A1-6.6.3", "Schmuck, Wertsachen, Fahrzeuge ausgeschlossen"),
- "mietsachen_beweglich_summe": (O, "A1-6.6.3", "E-Bikes/Fahrräder bis 5.000 €, sonst kein Höchstbetrag gefunden"),
+ "mietsachen_beweglich_summe": (50000000, "A1-6.6.3", "kein Sublimit, bis zur Deckungssumme; E-Bikes/Fahrräder bis 5.000 €"),
  "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "A1-6.6.1, A1-6.6.3", None),
  "gefaelligkeit": (True, "A1-6.21", None),
  "deliktunfaehige_kinder": (True, "A1-6.20", None),
  "deliktunfaehige_erwachsene": (False, None, "nicht geregelt"),
  "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "A1-2.1.2", "bis 27, Wartezeit bis ein Jahr"),
- "schluessel_privat": (False, None, "im Bedingungswerk nicht gefunden?"),
- "schluessel_beruflich": (False, None, "im Bedingungswerk nicht gefunden?"),
+ "schluessel_privat": (False, None, "nur in der Premium-Produktlinie (P3)"),
+ "schluessel_beruflich": (False, None, "nur in der Premium-Produktlinie (P3)"),
  "schluessel_summe": ("entfaellt", None, None),
  "internet": (True, "A1-6.24", None),
  "ehrenamt": (True, "A1-6.2", "subsidiär"),
@@ -347,9 +347,9 @@ verti = {
  "immobilie_selbstgenutzt": (True, "A1-6.3.1", None),
  "vermietung": (True, "A1-6.3.3 b", "bis 2 Wohneinheiten, 35.000 € Jahresmiete"),
  "photovoltaik": (True, "A1-6.3.3 h?", None),
- "vermoegensschaeden": (O, "A1-6.23", "bis zur Versicherungssumme"),
+ "vermoegensschaeden": (50000000, "A1-6.23", "kein Sublimit, bis zur Deckungssumme"),
  "selbstbehalt": (0, "A1-5.3", "nur wenn vereinbart"),
- "allmaehlichkeit": (False, None, "nicht ausdrücklich geregelt?"),
+ "allmaehlichkeit": (False, None, "im Bedingungswerk nicht ausdrücklich geregelt"),
  "gewaesser": ("kleingebinde+tank", "A2-1.1, A2-2", "Kleingebinde bis 100 l, gesamt 1.000 l"),
  "kfz_klein": (True, "A1-6.10", None),
  "fremde_kfz": (True, "A1-6.11.1", "europäisches Ausland, subsidiär"),
@@ -362,11 +362,22 @@ verti = {
  "mindeststandard_garantie": (True, "Garantie 1", "GDV-Empfehlungen"),
  "vorsorge": ("bis-deckungssumme", "A1-9", None),
  "fortsetzung_tod": (False, "A1-10", "bis zur nächsten Beitragsfälligkeit"),
- "kuendigungsverzicht": (O, None, None),
+ "kuendigungsverzicht": (False, "B2-2", "beide Seiten können nach Versicherungsfall kündigen"),
  "transparenz_ein_werk": (True, None, None),
  "transparenz_uebersicht": (False, None, None),
  "transparenz_verstaendlich": ("mittel", None, None),
 }
+
+verti_premium = dict(verti)
+verti_premium.update({
+ "deckungssumme": (100, "Produktseite verti.de", "Personenschäden max. 15 Mio. € je Person"),
+ "mietsachen_beweglich_summe": (100000000, "A1-6.6.3", "kein Sublimit, bis zur Deckungssumme; E-Bikes/Fahrräder bis 5.000 €"),
+ "vermoegensschaeden": (100000000, "A1-6.23", "kein Sublimit, bis zur Deckungssumme"),
+ "schluessel_privat": (True, "P3-1", "auch Kfz-, Tresor- und Möbelschlüssel"),
+ "schluessel_beruflich": (True, "P3-2", None),
+ "schluessel_summe": (100000000, "P3", "kein Sublimit, bis zur Deckungssumme; Folgeschäden bis 5.000 €"),
+ "besserstellung_vorversicherer": (True, "A1-6.27, P4", "zusätzlich Best-Leistungs-Garantie: Marktbedingungen anderer Versicherer"),
+})
 
 HK_SRC = dict(url="https://landingpage.vema-eg.de/MWY5Nnw%3D/hk-phv/prod/hk-phv/media/verbraucherinformationen.pdf",
               dokument="Die Haftpflichtkasse: Vertragsunterlagen und Verbraucherinformationen zur Privathaftpflicht-Versicherung (Einfach Gut, Einfach Besser, Einfach Komplett)", stand="2025-01", abgerufen="2026-12-16")
@@ -841,10 +852,10 @@ gev_basis = {
 }
 
 # ---- uniVersa PHV FLEXXprotect easy (SHB 994, Stand 06.26) ----
-UNI_SRC = dict(url="https://www.universa.de/site/assets/files/113015/shb-994-bedingungen-flexxprotect_08_2026.pdf",
+UNI_SRC = dict(url="https://www.universa.de/site/assets/files/113015/shb-994_09_26.pdf",
                dokument="Allgemeine Versicherungsbedingungen für die Privat-Haftpflichtversicherung, Tarif PHV FLEXXprotect easy (SHB 994)", stand="2026-06", abgerufen="2026-12-15")
 universa_easy = {
- "deckungssumme": (O, "A1-5.1", "steht im Versicherungsschein"),
+ "deckungssumme": (10, "Leistungsvergleich 076-108 (08.2026)", "Personenschäden max. 15 Mio. € je Person"),
  "forderungsausfall": (True, "A3-1", None),
  "forderungsausfall_mindestschaden": (0, "A3?", "kein Mindestschaden genannt"),
  "forderungsausfall_vorsatz": (False, "A3-1.2", None),
@@ -864,7 +875,7 @@ universa_easy = {
  "immobilie_selbstgenutzt": (True, "A1-6.5.1", None),
  "vermietung": (True, "A1-6.5.2", "Einliegerwohnung und 1 bis 2 Einheiten im Zwei- oder Dreifamilienhaus"),
  "photovoltaik": (True, "A1-6.5.4", None),
- "vermoegensschaeden": (O, "A1-6.19", "versichert, eigener Höchstbetrag nicht genannt"),
+ "vermoegensschaeden": (10000000, "A1-6.19; Leistungsvergleich 076-108 (08.2026)", "pauschal in der Versicherungssumme"),
  "selbstbehalt": (0, "A1-5.4", "nur bei Vereinbarung; 150 € bei Schlüsseln"),
  "allmaehlichkeit": (True, "A1-6.8", None),
  "gewaesser": ("kleingebinde+tank", "A2-1.1", "Heizöltank bis 5.000 l"),
@@ -879,7 +890,7 @@ universa_easy = {
  "mindeststandard_garantie": (True, "A4-1, A4-2", "GDV-Muster und Arbeitskreis (Stand 2015)"),
  "vorsorge": ("bis-deckungssumme", "A1-9", None),
  "fortsetzung_tod": (False, "A1-10", "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"),
- "kuendigungsverzicht": (O, None, None),
+ "kuendigungsverzicht": (False, "B2-2", "beide Seiten können nach Versicherungsfall kündigen"),
  "transparenz_ein_werk": (True, None, None),
  "transparenz_uebersicht": (False, None, "keine Summentabelle im Bedingungswerk"),
  "transparenz_verstaendlich": ("mittel", None, None),
@@ -1009,7 +1020,7 @@ def lvm(premium):
 
 # ---- GEV Privathaftpflicht Top (AVB PHV 2025 Top, 03/25) ----
 GEVT_SRC = dict(url="https://www.gev-versicherung.de/downloads/pdf/AB-PH-AVB-PHV-Top-2025.pdf",
-                dokument="Allgemeine Versicherungsbedingungen für die Privathaftpflichtversicherung (AVB PHV 2025 Top), AVB-PHV2025-Top-0325", stand="2025-03", abgerufen="2026-12-15")
+                dokument="Allgemeine Versicherungsbedingungen für die Privathaftpflichtversicherung CarePlus Top (AVB PHV 2025 Top), AVB-PHV2025-Top-0325", stand="2025-03", abgerufen="2026-12-15")
 gev_top = dict(gev_basis)
 gev_top.update({
  "forderungsausfall_mindestschaden": (2000, "A3-3.1", None),
@@ -1469,6 +1480,94 @@ interrisk_xxl.update({
  "ausland": (99, "Erläuterungen zu § 1", "ohne zeitliche Begrenzung"),
 })
 
+GEVS_SRC = dict(url="https://www.gev-versicherung.de/downloads/pdf/AB-PH-AVB-PHV-Smart-2025.pdf",
+                dokument="Allgemeine Versicherungsbedingungen für die Privathaftpflichtversicherung CarePlus Smart (AVB PHV 2025 Smart)", stand="2025-03", abgerufen="2026-12-16")
+GEVM_SRC = dict(url="https://www.gev-versicherung.de/downloads/pdf/AB-PH-AVB-PHV-Max-2025.pdf",
+                dokument="Allgemeine Versicherungsbedingungen für die Privathaftpflichtversicherung CarePlus Max (AVB PHV 2025 Max)", stand="2025-03", abgerufen="2026-12-16")
+GEV_KD = (False, "B2-2", "beide Seiten können nach Versicherungsfall kündigen")
+gev_smart = dict(gev_basis)
+gev_smart.update({
+ "forderungsausfall_mindestschaden": (5000, "A3-3.1", None),
+ "forderungsausfall_vorsatz": (False, "A3-1.2", None),
+ "mietsachen_immobilie": ("wohnraum", "A1-6.6.1", "Inventar in Ferienunterkünften nicht geregelt"),
+ "gefaelligkeit": (True, "A1-6.21.1", "bis 10.000 €"),
+ "deliktunfaehige_kinder": (False, None, "im Bedingungswerk nicht geregelt"),
+ "deliktunfaehige_erwachsene": (False, None, "im Bedingungswerk nicht geregelt"),
+ "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "A1-2.1.2", "Wartezeit/Arbeitslosigkeit bis 1 Jahr, Wehr- und Freiwilligendienst"),
+ "schluessel_beruflich": (True, "A1-6.20.1", None),
+ "schluessel_summe": (20000, "A1-6.20.4", None),
+ "vermietung": (True, "A1-6.3.4.2", "bis 3 einzelne Wohnräume, keine ganzen Wohnungen"),
+ "photovoltaik": (True, "A1-6.3.4.6", "inklusive Netzeinspeisung"),
+ "vermoegensschaeden": (O, "A1-6.15", "kein Sublimit, bis zur Deckungssumme (steht im Versicherungsschein)"),
+ "gewaesser": ("kleingebinde+tank", "A2-1.1, A2-2.1", "Kleingebinde bis 50 l, gesamt 500 l; Heizöltank bis 5.000 l"),
+ "drohnen": (True, "A1-6.11.1", "mit Motor nur bis 250 g"),
+ "wassersport": (True, "A1-6.12.1", "ohne Motor und Segel, Surf- und Kitebretter"),
+ "ausland": (1, "A1-6.14", "Europa bis 3 Jahre, sonst bis 1 Jahr"),
+ "besserstellung_vorversicherer": (False, "A1-6.22.3", "nur Vorleistung bei unklarer Zuständigkeit"),
+ "innovationsklausel": (True, "A1-6.22.2", None),
+ "mindeststandard_garantie": (True, "A1-6.22.1", "GDV-Muster 05/2024"),
+ "fortsetzung_tod": (False, "A1-10.1", "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"),
+ "kuendigungsverzicht": GEV_KD,
+})
+gev_top["kuendigungsverzicht"] = GEV_KD
+gev_top["vermoegensschaeden"] = (O, "A1-6.15", "kein Sublimit, bis zur Deckungssumme (steht im Versicherungsschein)")
+gev_max = dict(gev)
+gev_max.update({
+ "forderungsausfall": (True, "A3", None),
+ "forderungsausfall_mindestschaden": (0, "A3-3", "kein Mindestschaden genannt"),
+ "forderungsausfall_vorsatz": (True, "A3-1.2", "auch bei vorsätzlichem Handeln des Schädigers"),
+ "mietsachen_beweglich": (True, "A1-6.6.3", None),
+ "mietsachen_beweglich_summe": (200000, "A1-6.6.3", None),
+ "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "A1-6.6.1, A1-6.6.3", None),
+ "gefaelligkeit": (True, "A1-6.22.3", None),
+ "deliktunfaehige_kinder": (True, "A1-6.22.2", "§ 828 BGB, subsidiär"),
+ "deliktunfaehige_erwachsene": (True, "A1-6.22.2", "§ 827 BGB, subsidiär"),
+ "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "A1-2.1.2", "Wartezeit/Arbeitslosigkeit bis 2 Jahre, Wehr- und Freiwilligendienst"),
+ "schluessel_privat": (True, "A1-6.20.1", None),
+ "schluessel_beruflich": (True, "A1-6.20.1", "auch Dienst-Kfz-Schlüssel"),
+ "schluessel_summe": (O, "A1-6.20", "kein Sublimit, bis zur Deckungssumme (steht im Versicherungsschein)"),
+ "vermietung": (True, "A1-6.3.4.2, A1-6.3.4.3", "bis 6 Wohnräume, Eigentums- und Ferienwohnungen"),
+ "photovoltaik": (True, "A1-6.3.4.6", None),
+ "vermoegensschaeden": (O, "A1-6.15", "kein Sublimit, bis zur Deckungssumme (steht im Versicherungsschein)"),
+ "gewaesser": ("kleingebinde+tank", "A2-1.1, A2-2.1", "Kleingebinde bis 100 l, gesamt 1.000 l; Heizöltank ohne Grenze"),
+ "fremde_kfz": (True, "A1-6.14.3", "Europa, subsidiär"),
+ "drohnen": (True, "A1-6.11.1", "mit Motor bis 5 kg"),
+ "wassersport": (True, "A1-6.12.1", "Segelboote bis 25 m², Motorboote bis 15 PS"),
+ "ausland": (5, "A1-6.14.1", "Europa unbegrenzt"),
+ "regress_angehoerige": (True, "A1-2.5.3", None),
+ "besserstellung_vorversicherer": (False, "A1-6.23.3, A1-6.23.5", "nur Summen-/Bedingungsdifferenzdeckung bis 12 Monate und Vorleistung"),
+ "innovationsklausel": (True, "A1-6.23.2", None),
+ "mindeststandard_garantie": (True, "A1-6.23.1", "GDV-Muster 05/2024"),
+ "vorsorge": ("bis-deckungssumme", "A1-9.2", None),
+ "fortsetzung_tod": (False, "A1-10.1", "bis zur nächsten Hauptfälligkeit, mindestens 6 Monate (kein volles Jahr)"),
+ "kuendigungsverzicht": GEV_KD,
+})
+
+UNIA_SRC = dict(url="https://www.universa.de/site/assets/files/113015/shb-994_09_26.pdf",
+                dokument="Allgemeine Versicherungsbedingungen für die Privat-Haftpflichtversicherung, Tarif PHV FLEXXprotect allround (SHB-996, im Sammelwerk SHB 994 09.26)", stand="2024-06", abgerufen="2026-12-16")
+UNIB_SRC = dict(url="https://www.universa.de/site/assets/files/113015/shb-994_09_26.pdf",
+                dokument="Allgemeine Versicherungsbedingungen für die Privat-Haftpflichtversicherung, Tarif PHV FLEXXprotect best (SHB-997, im Sammelwerk SHB 994 09.26)", stand="2024-06", abgerufen="2026-12-16")
+UNI_DS = (20, "Leistungsvergleich 076-108 (08.2026)", "20 oder 50 Mio. € wählbar; Personenschäden max. 15 Mio. € je Person")
+universa_allround = dict(universa_easy)
+universa_allround.update({
+ "deckungssumme": UNI_DS,
+ "mietsachen_beweglich": (True, "A1-6.29", "Schmuck, Wertsachen, Fahrzeuge ausgeschlossen"),
+ "mietsachen_beweglich_summe": (10000, "A1-6.29.3", None),
+ "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "A1-6.9", "Inventar in Ferienunterkünften bis 100.000 €"),
+ "schluessel_summe": (50000, "A1-6.22.5", None),
+ "vermoegensschaeden": (20000000, "A1-6.19; Leistungsvergleich 076-108 (08.2026)", "pauschal in der Versicherungssumme"),
+ "drohnen": (True, "A1-6.15.1", "mit Motor unter 2 kg, ohne Motor bis 5 kg"),
+})
+universa_best = dict(universa_allround)
+universa_best.update({
+ "forderungsausfall_vorsatz": (True, "A1-6.35", "Opferschutz bei vorsätzlichen Taten bis 50.000 €"),
+ "mietsachen_beweglich_summe": (20000000, "A1-6.29", "kein Sublimit, bis zur Deckungssumme"),
+ "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "A1-6.9", "Inventar in Ferienunterkünften ohne Sublimit"),
+ "schluessel_summe": (20000000, "A1-6.22", "kein Sublimit, bis zur Deckungssumme; 150 € Selbstbeteiligung"),
+ "drohnen": (True, "A1-6.15.1", "mit Motor unter 5 kg"),
+ "besserstellung_vorversicherer": (True, "A4-7", "Besitzstandsgarantie; zusätzlich Best-Leistungs-Garantie A4-10"),
+})
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -1478,8 +1577,9 @@ TARIFE = [
  T(id="allianz-phv-smart", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Privat-Haftpflichtversicherung", tarif="Smart", stufe="basis", quelle=ALLIANZ_SMART_SRC, k=allianz_smart, hinweis="Bedingungsfassung 10/2019; Deckungssumme steht im Versicherungsschein."),
  T(id="wuerttembergische-phv-premiumschutz", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Privat-Haftpflichtversicherung", tarif="PremiumSchutz", stufe="premium", quelle=WUE_SRC, k=wue),
  T(id="wuerttembergische-phv-kompakt", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Privat-Haftpflichtversicherung", tarif="Kompakt", stufe="basis", quelle=WUEK_SRC, k=wue_kompakt),
- T(id="gev-phv-protect-premium", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Privathaftpflicht Protect+", tarif="Premium", stufe="premium", quelle=GEV_SRC, k=gev),
+ T(id="gev-phv-careplus-max", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Privathaftpflicht CarePlus", tarif="Max", stufe="premium", quelle=GEVM_SRC, k=gev_max, hinweis="Löst den früheren Tarif Protect+ Premium ab; Deckungssumme bis 100 Mio. € wählbar."),
  T(id="verti-phv-klassik", gesellschaft="verti-versicherung", anbieter="Verti", produkt="Privathaftpflicht", tarif="Klassik", stufe="komfort", quelle=VERTI_SRC, k=verti),
+ T(id="verti-phv-premium", gesellschaft="verti-versicherung", anbieter="Verti", produkt="Privathaftpflicht", tarif="Premium", stufe="premium", quelle=VERTI_SRC, k=verti_premium, hinweis="Klassik-Bedingungen plus Leistungserweiterungen P1–P4 der Premium-Produktlinie."),
  T(id="haftpflichtkasse-phv-einfach-gut", gesellschaft="haftpflichtkasse", anbieter="Die Haftpflichtkasse", produkt="Privathaftpflicht", tarif="Einfach Gut", stufe="basis", quelle=HK_SRC, k=hk_gut),
  T(id="haftpflichtkasse-phv-einfach-besser", gesellschaft="haftpflichtkasse", anbieter="Die Haftpflichtkasse", produkt="Privathaftpflicht", tarif="Einfach Besser", stufe="komfort", quelle=HK_SRC, k=hk("besser")),
  T(id="haftpflichtkasse-phv-einfach-komplett", gesellschaft="haftpflichtkasse", anbieter="Die Haftpflichtkasse", produkt="Privathaftpflicht", tarif="Einfach Komplett", stufe="premium", quelle=HK_SRC, k=hk("komplett")),
@@ -1501,15 +1601,17 @@ TARIFE = [
  T(id="interlloyd-phv-classic", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Privathaftpflicht", tarif="Classic", stufe="komfort", quelle=ILL_SRC, k=ill("classic"), hinweis="Werte aus der Leistungsübersicht; Zuordnung einzelner Spalten noch prüfen."),
  T(id="interlloyd-phv-eurosecure-plus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Privathaftpflicht", tarif="Eurosecure Plus", stufe="premium", quelle=ILL_SRC, k=ill("eurosecure-plus"), hinweis="Werte aus der Leistungsübersicht; Zuordnung einzelner Spalten noch prüfen."),
  T(id="interlloyd-phv-infinitus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Privathaftpflicht", tarif="Infinitus", stufe="premium", quelle=ILL_SRC, k=ill("infinitus"), hinweis="Werte aus der Leistungsübersicht; Zuordnung einzelner Spalten noch prüfen."),
- T(id="gev-phv-basis", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Privathaftpflicht", tarif="Basis", stufe="basis", quelle=GEVB_SRC, k=gev_basis),
+ T(id="gev-phv-careplus-smart", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Privathaftpflicht CarePlus", tarif="Smart", stufe="basis", quelle=GEVS_SRC, k=gev_smart, hinweis="Löst den früheren Tarif Protect Basis ab; Deckungssumme wählbar."),
  T(id="universa-phv-flexxprotect-easy", gesellschaft="universa-allgemeine-versicherung", anbieter="uniVersa", produkt="PHV FLEXXprotect", tarif="easy", stufe="basis", quelle=UNI_SRC, k=universa_easy),
+ T(id="universa-phv-flexxprotect-allround", gesellschaft="universa-allgemeine-versicherung", anbieter="uniVersa", produkt="PHV FLEXXprotect", tarif="allround", stufe="komfort", quelle=UNIA_SRC, k=universa_allround),
+ T(id="universa-phv-flexxprotect-best", gesellschaft="universa-allgemeine-versicherung", anbieter="uniVersa", produkt="PHV FLEXXprotect", tarif="best", stufe="premium", quelle=UNIB_SRC, k=universa_best),
  T(id="wuerttembergische-phv-komfort", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Privat-Haftpflichtversicherung", tarif="Komfort", stufe="komfort", quelle=WUEKO_SRC, k=wue_komfort),
  T(id="alte-leipziger-phv-compact", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Privathaftpflicht", tarif="compact", stufe="basis", quelle=AL_SRC, k=al("compact"), hinweis="Werte aus dem Deklarationsvergleich; Bedingungstext noch nicht ausgewertet."),
  T(id="alte-leipziger-phv-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Privathaftpflicht", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al("classic"), hinweis="Werte aus dem Deklarationsvergleich; Bedingungstext noch nicht ausgewertet."),
  T(id="alte-leipziger-phv-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Privathaftpflicht", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al("comfort"), hinweis="Werte aus dem Deklarationsvergleich; Bedingungstext noch nicht ausgewertet."),
  T(id="lvm-phv-komfort", gesellschaft="lvm-sach", anbieter="LVM", produkt="Privat-Haftpflichtversicherung", tarif="Komfort", stufe="komfort", quelle=LVMK_SRC, k=lvm(False)),
  T(id="lvm-phv-premium", gesellschaft="lvm-sach", anbieter="LVM", produkt="Privat-Haftpflichtversicherung", tarif="Premium", stufe="premium", quelle=LVMP_SRC, k=lvm(True)),
- T(id="gev-phv-top", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Privathaftpflicht", tarif="Top", stufe="komfort", quelle=GEVT_SRC, k=gev_top),
+ T(id="gev-phv-top", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Privathaftpflicht CarePlus", tarif="Top", stufe="komfort", quelle=GEVT_SRC, k=gev_top),
  T(id="sparkassen-direkt-phv-basis", gesellschaft="s-direktversicherung", anbieter="Sparkassen DirektVersicherung", produkt="Privathaftpflichtversicherung", tarif="HaftpflichtBasis", stufe="basis", quelle=SDV_SRC, k=sdv_basis, hinweis="Tarif HaftpflichtPlusProtect noch nicht erfasst."),
  T(id="neodigital-phv-neo-s", gesellschaft="neodigital-versicherung", anbieter="Neodigital", produkt="Privathaftpflicht", tarif="NEO S", stufe="basis", quelle=NEOS_SRC, k=neo(False)),
  T(id="neodigital-phv-neo-m", gesellschaft="neodigital-versicherung", anbieter="Neodigital", produkt="Privathaftpflicht", tarif="NEO M", stufe="komfort", quelle=NEOM_SRC, k=neo_m),
