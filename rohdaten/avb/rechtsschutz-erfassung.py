@@ -199,6 +199,44 @@ def adac(p):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+WGV_SRC = dict(url="https://www.wgv.de/docs/vertragsunterlagen/rechtsschutz_pbv.pdf",
+               dokument="WGV Vertragsunterlagen Privat-, Berufs- und Verkehrs-Rechtsschutz, ARB 2026 (BASIS, OPTIMAL) mit Informationsblatt und Leistungsübersicht", stand="2026", abgerufen="2026-12-16")
+def wgvr(o):
+    L = lambda a, b: b if o else a
+    return {
+     "arbeitsrecht": (True, "2.2.2", None),
+     "aufhebungsvertrag": (o, "2.2.2 a", L("nicht versichert", "bis 2.500 €")),
+     "sozialrecht_widerspruch": (o, "2.2.6", L("nur verkehrsrechtlich", None)),
+     "steuerrecht_vorgericht": (o, "2.2.5", L("nur verkehrsrechtlich", None)),
+     "verwaltungsrecht": (True, "2.2.7.2", L("ohne Widerspruchsverfahren", "mit Widerspruchsverfahren")),
+     "vorsatz_straf": (o, "2.2.9.2", L(None, "für fünf benannte Delikte")),
+     "opferschutz": (True, "2.2.12", None),
+     "familie_erbe": (True, "2.2.11", L("Beratung bis 250 €", "bis 500 €, erweitert bis 1.000 €")),
+     "internet": (o, "2.2.14.1.1", None),
+     "urheberrecht": (o, "2.2.14.1.2", L(None, "bis 5.000 €/Jahr")),
+     "mediation": (True, "2.3.1.1", None),
+     "weltweit": (True, "Informationsblatt", None),
+     "deckungssumme": (L(5000000, 999999999), "Informationsblatt", None),
+     "strafkaution": (L(300000, 999999999), "2.3.3.5; Informationsblatt", L(None, "unbegrenzt in Europa")),
+     "ausland_summe": (L(300000, 500000), "Informationsblatt", None),
+     "selbstbeteiligung": (O, None, "nicht gelesen"),
+     "wartezeit": (3, "3.1.5", L(None, "ohne Wartezeit für Steuer und Sozial")),
+     "baurisiko": (o, "3.2.2", L("ausgeschlossen", "nur Erstberatung bis 500 €/Jahr")),
+     "kapitalanlage": (o, "Leistungsübersicht", L("ausgeschlossen", "bis 10.000 €")),
+     "vorvertraglich": (True, "3.1.8", "nach drei Jahren ununterbrochener Versicherung"),
+     "kostenminderung": (O, None, "nicht gelesen"),
+     "scheidung": (False, "2.2.11", "nur Beratung"),
+     "telefonberatung": (True, "2.2.13", "ohne Selbstbeteiligung"),
+     "innovationsklausel": (O, None, "nicht gelesen"),
+     "wartezeit_verzicht": (True, "3.1.5", None),
+     "stichentscheid": (True, "3.4", "?"),
+     "sb_rueckstufung": (o, "Leistungsübersicht", L(None, "fallende SB bei Schadenfreiheit")),
+     "kuendigungsverzicht": (O, None, "nicht gelesen"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk mit Tarifvarianten"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-rechtsschutz-basis", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Grundschutz", stufe="komfort", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-rechtsschutz-plus", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="mit Rechtsschutz PLUS", stufe="premium", quelle=HUK_SRC, k=huk(True)),
@@ -210,6 +248,8 @@ TARIFE = [
  T(id="verti-rechtsschutz", gesellschaft="verti-versicherung", anbieter="Verti", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Rechtsschutz", stufe="basis", quelle=VERTI_SRC, k=verti()),
  T(id="adac-rechtsschutz-grundschutz", gesellschaft="adac-versicherung", anbieter="ADAC", produkt="Rechtsschutz Privat, Beruf, Verkehr", tarif="Grundschutz", stufe="komfort", quelle=ADAC_SRC, k=adac(False)),
  T(id="adac-rechtsschutz-premium", gesellschaft="adac-versicherung", anbieter="ADAC", produkt="Rechtsschutz Privat, Beruf, Verkehr", tarif="Premium", stufe="premium", quelle=ADAC_SRC, k=adac(True)),
+ T(id="wgv-rechtsschutz-basis", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="BASIS", stufe="basis", quelle=WGV_SRC, k=wgvr(False)),
+ T(id="wgv-rechtsschutz-optimal", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="OPTIMAL", stufe="komfort", quelle=WGV_SRC, k=wgvr(True)),
 ]
 
 def wandle(k):
