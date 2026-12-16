@@ -1,0 +1,87 @@
+# Erfassung der stationären Krankenzusatz-Tarife für den AVB-Check.
+# Je Kriterium: (wert, fundstelle, hinweis) – wert None = offen. "?" am Ende = Zweitprüfung offen.
+# Quote in %, Beträge in €, Wartezeit in Monaten.
+# Erwachsenentarif ohne Zusatzbausteine.
+# Erzeugt daten/avb/tarife-stationaer.json.
+import json, sys, os
+O = None
+def T(**k): return k
+NA = (O, None, "nicht angegeben")
+NG = "im Bedingungswerk nicht geregelt"
+
+def basis(**kw):
+    """Alle Kriterien offen, dann die angegebenen Werte setzen; Transparenz-Standard."""
+    root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    kat = json.load(open(os.path.join(root, "daten/avb/kriterien-stationaer.json")))
+    k = {c["id"]: NA for c in kat["kriterien"]}
+    k["transparenz_ein_werk"] = (O, None, "AVB nicht gelesen")
+    k["transparenz_uebersicht"] = (O, None, "nicht geprüft")
+    k["transparenz_verstaendlich"] = ("mittel", None, None)
+    for i, v in kw.items():
+        if i not in k: sys.exit(f"unbekanntes Kriterium {i}")
+        k[i] = v
+    return k
+
+U = 999999999
+
+ARAG_SRC = dict(url="https://www.arag.de/assets/document/arag-bedingungen-kv-zusatz.pdf",
+                dokument="ARAG Krankenversicherungs-AG, Bedingungsheft Kranken-Zusatzversicherung Unisex A842 04.2026, Tarif MedKlinik 1-Bett S / 2-Bett S (MB/KK 2009, TB/KK 2019)", stand="2026-04", abgerufen="2026-12-16")
+def arag(bett):
+    P = "MedKlinik Ziff."
+    return basis(
+     zimmer=("einbett" if bett == 1 else "zweibett", P + " 2 b", "inkl. Komfortelemente, Familienzimmer bei Entbindung"),
+     chefarzt=(True, P + " 2 a", "Wahlarzt, Belegarzt"),
+     ueber_hoechstsatz=(True, P + " 2 a", "bei wirksamer Honorarvereinbarung"),
+     freie_krankenhauswahl=(True, P + " 2 g", "nur Krankenhäuser nach KHEntgG/BPflV"),
+     privatklinik=(False, P + " 2 g", "keine Allgemeinen KH-Leistungen in Privatkliniken"),
+     ambulante_op=(True, P + " 2 d/e", "AOP-Kategorie 2, vor- und nachstationär"),
+     rooming_in=(True, P + " 2 c", "Kinder unter 12"),
+     anschlussheilbehandlung=(True, P + " 2", "nur wenn GKV Kostenträger und AVB-Voraussetzungen"),
+     psychiatrie=(True, None, "keine gesonderte Begrenzung gefunden?"),
+     weltweit=(True, "AVB § 1 Abs. 4", "Europa, außereuropäisch erster Monat"),
+     transport=(False, P + " 2 i", "nur gesetzliche Zuzahlung; Wunschverlegung einmalig"),
+     erstattung_quote=(100, P + " 2", None),
+     ersatztagegeld=(50, P + " 2 j", ("je 50 € für Zimmer und Arzt" if bett == 1 else "30 € Zimmer, 50 € Arzt")),
+     selbstbehalt=(0, P + " 2", None),
+     ohne_jahreshoechstbetrag=(True, P + " 2", "keine Höchstbeträge genannt"),
+     wartezeit=(3, "AVB § 3 Teil I Abs. 2", "allgemeine Wartezeit, entfällt bei Unfall"),
+     unfall_ohne_wartezeit=(True, "AVB § 3 Teil I Abs. 2 a", None),
+     kein_gkv_vorleistungszwang=(False, P + " 2", "GKV vorrangig"),
+     keine_sonderausschluesse=(True, P + " 2", "Reha anderer Kostenträger und Kuren ausgeschlossen"),
+     kuendigungsverzicht=(False, "AVB § 13 Teil II", "Kündigung nach 24 Monaten möglich"),
+     altersrueckstellungen=(False, P + " 3", "S-Tarif ohne; ab 45 Umstellung in L-Tarif mit Alterungsrückstellungen"),
+     optionsrecht=(True, P + " 5" if bett == 2 else P + " 4", "Wechsel 2-Bett → 1-Bett im 3. und 6. Jahr ohne Prüfung" if bett == 2 else "bereits höchste Zimmerstufe; Umstellung S → L ohne Prüfung"),
+     transparenz_ein_werk=(False, None, "Sammelheft mit über 20 Tarifen"), transparenz_uebersicht=(False, None, "nur Tabelle Ersatztagegeld"))
+
+TARIFE = [
+ T(id="arag-stationaer-medklinik-1bett", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedKlinik", tarif="MedKlinik 1-Bett S", stufe="premium", quelle=ARAG_SRC, k=arag(1)),
+ T(id="arag-stationaer-medklinik-2bett", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedKlinik", tarif="MedKlinik 2-Bett S", stufe="komfort", quelle=ARAG_SRC, k=arag(2)),
+]
+
+def wandle(k):
+    out = {}
+    for kid, (w, f, h) in k.items():
+        e = {}
+        if w == "entfaellt": e["entfaellt"] = True; w = None
+        e["wert"] = w
+        if f:
+            if f.endswith("?"): e["pruefen"] = True; f = f[:-1]
+            e["fundstelle"] = f
+        if h:
+            if h.endswith("?"): e["pruefen"] = True; h = h[:-1]
+            e["hinweis"] = h
+        out[kid] = e
+    return out
+
+root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+kat = json.load(open(os.path.join(root, "daten/avb/kriterien-stationaer.json")))
+ids = {k["id"] for k in kat["kriterien"]}
+res = []
+for t in TARIFE:
+    miss = ids - set(t["k"]); extra = set(t["k"]) - ids
+    if miss or extra: sys.exit(f"{t['id']}: fehlt {miss} zuviel {extra}")
+    d = {k: v for k, v in t.items() if k != "k"}
+    d["sparte"] = "stationaer"; d["kriterien"] = wandle(t["k"])
+    res.append(d)
+json.dump({"sparte": "stationaer", "stand": "2026-12-16", "tarife": res}, open(os.path.join(root, "daten/avb/tarife-stationaer.json"), "w"), ensure_ascii=False, indent=1)
+print(len(res), "Tarife")

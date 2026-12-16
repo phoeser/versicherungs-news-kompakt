@@ -10,7 +10,7 @@ const lies = p => JSON.parse(readFileSync(ROOT + p, 'utf8'));
 const schreib = (p, s) => { mkdirSync(ROOT + p.replace(/[^/]+$/, ''), { recursive: true }); writeFileSync(ROOT + p, s); };
 
 const GES = Object.fromEntries(lies('daten/gesellschaften.json').gesellschaften.map(g => [g.id, g]));
-const REIHE = ['phv', 'hausrat', 'wohngebaeude', 'unfall', 'rechtsschutz', 'tierhalter', 'kfz', 'sterbegeld', 'risikoleben', 'bu', 'zahn', 'kranken']; // Anzeigereihenfolge
+const REIHE = ['phv', 'hausrat', 'wohngebaeude', 'unfall', 'rechtsschutz', 'tierhalter', 'kfz', 'sterbegeld', 'risikoleben', 'bu', 'zahn', 'stationaer', 'kranken']; // Anzeigereihenfolge
 const SPARTEN = readdirSync(ROOT + 'daten/avb').filter(f => /^kriterien-.+\.json$/.test(f)).map(f => f.slice(10, -5))
   .sort((a, b) => (REIHE.indexOf(a) + 1 || 99) - (REIHE.indexOf(b) + 1 || 99) || a.localeCompare(b));
 const ABDECKUNG_MIN = 0.9; // ab diesem Anteil erfasster Gewichte gibt es eine Klasse
@@ -210,7 +210,7 @@ const startSeite = (daten) => {
 <div class="vsp-grid">
 ${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Bester Score: ${s.tarife[0]?.bewertung.score ?? '–'} (${esc(s.tarife[0] ? `${s.tarife[0].anbieter} ${s.tarife[0].tarif}` : '–')})</p></a>`).join('\n')}
 <a class="scard" href="anbieter/"><h2>Anbieter-Score</h2><p>Welcher Versicherer hat über alle Sparten die stärksten Bedingungen?</p><p class="meta">Platz 1: ${esc(daten.anbieter?.[0] ? `${daten.anbieter[0].name} (${daten.anbieter[0].score})` : '–')}</p></a>
-<div class="scard"><h2>Als Nächstes</h2><p>Neu: Berufsunfähigkeit und Zahnzusatz. Weitere Zahn- und BU-Tarife; danach Krankenzusatz und Krankenvollversicherung.</p></div>
+<div class="scard"><h2>Als Nächstes</h2><p>Neu: Zahnzusatz (21 Tarife) und Krankenhauszusatz. Weitere Krankenhaus-Tarife; danach ambulante Zusatzversicherung und Krankenvollversicherung.</p></div>
 </div>
 <h2 id="methode">So bewerten wir</h2>
 <p>Jede Sparte hat einen Katalog von rund 30 bis 40 Kriterien in fünf Gruppen. Jedes Kriterium bekommt 0 bis 100 Punkte, gemessen an der besten Regelung im Markt; Referenz für den Marktstandard sind die GDV-Musterbedingungen. Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert.</p>

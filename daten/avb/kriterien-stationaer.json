@@ -1,0 +1,365 @@
+{
+ "sparte": "stationaer",
+ "name": "Krankenhauszusatz",
+ "version": "2026-12-16 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für stationäre Krankenzusatzversicherungen (Wahlleistungen im Krankenhaus für gesetzlich Versicherte). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "typen": {
+  "janein": "true = mitversichert/erfüllt (100 Punkte), false = nicht (0 Punkte)",
+  "stufen": "eine der genannten Stufen; Punkte laut Stufe",
+  "zahl": "Betrag oder Dauer; Punkte laut Schwellen (Wert >= ab) bzw. bei weniger_besser (Wert <= bis)"
+ },
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Tarif für Erwachsene ohne Zusatzbausteine.",
+  "Ersatz-Krankenhaustagegeld: Betrag bei Verzicht auf Zimmer bzw. Chefarzt (höchster genannter Tagessatz ohne Doppelung)."
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "kriterien": [
+  {
+   "id": "zimmer",
+   "gruppe": "umfang",
+   "frage": "Unterbringung im Krankenhaus",
+   "typ": "stufen",
+   "gewicht": 6,
+   "stufen": [
+    {
+     "wert": "einbett",
+     "punkte": 100,
+     "text": "Einbettzimmer"
+    },
+    {
+     "wert": "zweibett",
+     "punkte": 60,
+     "text": "Zweibettzimmer"
+    },
+    {
+     "wert": "keins",
+     "punkte": 0,
+     "text": "Mehrbettzimmer (keine Zimmerleistung)"
+    }
+   ]
+  },
+  {
+   "id": "chefarzt",
+   "gruppe": "umfang",
+   "frage": "Privatärztliche Behandlung (Chefarzt/Wahlarzt) erstattet",
+   "typ": "janein",
+   "gewicht": 6
+  },
+  {
+   "id": "ueber_hoechstsatz",
+   "gruppe": "umfang",
+   "frage": "Erstattung über den Höchstsätzen der GOÄ (über 3,5-fach) hinaus",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "freie_krankenhauswahl",
+   "gruppe": "umfang",
+   "frage": "Mehrkosten eines anderen als des eingewiesenen Krankenhauses erstattet",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "privatklinik",
+   "gruppe": "umfang",
+   "frage": "Leistung auch in reinen Privatkliniken (ohne Kassenzulassung)",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "ambulante_op",
+   "gruppe": "umfang",
+   "frage": "Ambulante Operationen im Krankenhaus bzw. vor-/nachstationäre Behandlung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "rooming_in",
+   "gruppe": "umfang",
+   "frage": "Unterbringung einer Begleitperson (z. B. bei Kindern) erstattet",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "anschlussheilbehandlung",
+   "gruppe": "umfang",
+   "frage": "Anschlussheilbehandlung bzw. Reha nach Krankenhausaufenthalt mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "psychiatrie",
+   "gruppe": "umfang",
+   "frage": "Stationäre Psychotherapie/Psychiatrie ohne gesonderte Begrenzung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "weltweit",
+   "gruppe": "umfang",
+   "frage": "Stationäre Behandlung weltweit (mindestens Europa) versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "transport",
+   "gruppe": "umfang",
+   "frage": "Transportkosten bzw. Krankenrücktransport erstattet",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "erstattung_quote",
+   "gruppe": "summen",
+   "frage": "Erstattung der Wahlleistungskosten (%)",
+   "typ": "zahl",
+   "einheit": "%",
+   "gewicht": 6,
+   "schwellen": [
+    {
+     "ab": 100,
+     "punkte": 100
+    },
+    {
+     "ab": 90,
+     "punkte": 70
+    },
+    {
+     "ab": 80,
+     "punkte": 50
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "ersatztagegeld",
+   "gruppe": "summen",
+   "frage": "Ersatz-Krankenhaustagegeld bei Verzicht auf Wahlleistungen (€ je Tag)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 50,
+     "punkte": 100
+    },
+    {
+     "ab": 30,
+     "punkte": 70
+    },
+    {
+     "ab": 15,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "selbstbehalt",
+   "gruppe": "summen",
+   "frage": "Selbstbehalt je Kalenderjahr (€)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 150,
+     "punkte": 60
+    },
+    {
+     "bis": 500,
+     "punkte": 30
+    }
+   ],
+   "weniger_besser": true
+  },
+  {
+   "id": "ohne_jahreshoechstbetrag",
+   "gruppe": "summen",
+   "frage": "Keine Jahres- oder Gesamthöchstbeträge für die Wahlleistungen",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "wartezeit",
+   "gruppe": "ausschluesse",
+   "frage": "Wartezeit für Krankenhausleistungen (Monate; 0 = keine)",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 3,
+     "punkte": 60
+    },
+    {
+     "bis": 8,
+     "punkte": 20
+    }
+   ],
+   "weniger_besser": true
+  },
+  {
+   "id": "unfall_ohne_wartezeit",
+   "gruppe": "ausschluesse",
+   "frage": "Unfälle ohne Wartezeit versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "kein_gkv_vorleistungszwang",
+   "gruppe": "ausschluesse",
+   "frage": "Leistung auch, wenn die GKV nicht vorleistet (z. B. Privatklinik)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "keine_sonderausschluesse",
+   "gruppe": "ausschluesse",
+   "frage": "Keine Ausschlüsse über die üblichen (Vorsatz, Sucht, Kur) hinaus",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "kuendigungsverzicht",
+   "gruppe": "kunde",
+   "frage": "Verzicht auf das ordentliche Kündigungsrecht des Versicherers",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "altersrueckstellungen",
+   "gruppe": "kunde",
+   "frage": "Kalkulation mit Alterungsrückstellungen (Beitrag steigt nicht mit dem Alter)",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "optionsrecht",
+   "gruppe": "kunde",
+   "frage": "Option auf Wechsel in die private Vollversicherung bzw. Höherversicherung ohne Gesundheitsprüfung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "direktabrechnung",
+   "gruppe": "kunde",
+   "frage": "Direktabrechnung mit dem Krankenhaus (Klinikkarte)",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "beitragsrueckerstattung",
+   "gruppe": "kunde",
+   "frage": "Beitragsrückerstattung oder Leistungsfreiheitsbonus",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}

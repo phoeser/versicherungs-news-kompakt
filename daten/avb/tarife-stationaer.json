@@ -1,0 +1,292 @@
+{
+ "sparte": "stationaer",
+ "stand": "2026-12-16",
+ "tarife": [
+  {
+   "id": "arag-stationaer-medklinik-1bett",
+   "gesellschaft": "arag-kranken",
+   "anbieter": "ARAG",
+   "produkt": "MedKlinik",
+   "tarif": "MedKlinik 1-Bett S",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.arag.de/assets/document/arag-bedingungen-kv-zusatz.pdf",
+    "dokument": "ARAG Krankenversicherungs-AG, Bedingungsheft Kranken-Zusatzversicherung Unisex A842 04.2026, Tarif MedKlinik 1-Bett S / 2-Bett S (MB/KK 2009, TB/KK 2019)",
+    "stand": "2026-04",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "stationaer",
+   "kriterien": {
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "MedKlinik Ziff. 2 b",
+     "hinweis": "inkl. Komfortelemente, Familienzimmer bei Entbindung"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2 a",
+     "hinweis": "Wahlarzt, Belegarzt"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2 a",
+     "hinweis": "bei wirksamer Honorarvereinbarung"
+    },
+    "freie_krankenhauswahl": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2 g",
+     "hinweis": "nur Krankenhäuser nach KHEntgG/BPflV"
+    },
+    "privatklinik": {
+     "wert": false,
+     "fundstelle": "MedKlinik Ziff. 2 g",
+     "hinweis": "keine Allgemeinen KH-Leistungen in Privatkliniken"
+    },
+    "ambulante_op": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2 d/e",
+     "hinweis": "AOP-Kategorie 2, vor- und nachstationär"
+    },
+    "rooming_in": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2 c",
+     "hinweis": "Kinder unter 12"
+    },
+    "anschlussheilbehandlung": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2",
+     "hinweis": "nur wenn GKV Kostenträger und AVB-Voraussetzungen"
+    },
+    "psychiatrie": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine gesonderte Begrenzung gefunden"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "AVB § 1 Abs. 4",
+     "hinweis": "Europa, außereuropäisch erster Monat"
+    },
+    "transport": {
+     "wert": false,
+     "fundstelle": "MedKlinik Ziff. 2 i",
+     "hinweis": "nur gesetzliche Zuzahlung; Wunschverlegung einmalig"
+    },
+    "erstattung_quote": {
+     "wert": 100,
+     "fundstelle": "MedKlinik Ziff. 2"
+    },
+    "ersatztagegeld": {
+     "wert": 50,
+     "fundstelle": "MedKlinik Ziff. 2 j",
+     "hinweis": "je 50 € für Zimmer und Arzt"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "MedKlinik Ziff. 2"
+    },
+    "ohne_jahreshoechstbetrag": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2",
+     "hinweis": "keine Höchstbeträge genannt"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "AVB § 3 Teil I Abs. 2",
+     "hinweis": "allgemeine Wartezeit, entfällt bei Unfall"
+    },
+    "unfall_ohne_wartezeit": {
+     "wert": true,
+     "fundstelle": "AVB § 3 Teil I Abs. 2 a"
+    },
+    "kein_gkv_vorleistungszwang": {
+     "wert": false,
+     "fundstelle": "MedKlinik Ziff. 2",
+     "hinweis": "GKV vorrangig"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2",
+     "hinweis": "Reha anderer Kostenträger und Kuren ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AVB § 13 Teil II",
+     "hinweis": "Kündigung nach 24 Monaten möglich"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "MedKlinik Ziff. 3",
+     "hinweis": "S-Tarif ohne; ab 45 Umstellung in L-Tarif mit Alterungsrückstellungen"
+    },
+    "optionsrecht": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 4",
+     "hinweis": "bereits höchste Zimmerstufe; Umstellung S → L ohne Prüfung"
+    },
+    "direktabrechnung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragsrueckerstattung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Sammelheft mit über 20 Tarifen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "nur Tabelle Ersatztagegeld"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "arag-stationaer-medklinik-2bett",
+   "gesellschaft": "arag-kranken",
+   "anbieter": "ARAG",
+   "produkt": "MedKlinik",
+   "tarif": "MedKlinik 2-Bett S",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.arag.de/assets/document/arag-bedingungen-kv-zusatz.pdf",
+    "dokument": "ARAG Krankenversicherungs-AG, Bedingungsheft Kranken-Zusatzversicherung Unisex A842 04.2026, Tarif MedKlinik 1-Bett S / 2-Bett S (MB/KK 2009, TB/KK 2019)",
+    "stand": "2026-04",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "stationaer",
+   "kriterien": {
+    "zimmer": {
+     "wert": "zweibett",
+     "fundstelle": "MedKlinik Ziff. 2 b",
+     "hinweis": "inkl. Komfortelemente, Familienzimmer bei Entbindung"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2 a",
+     "hinweis": "Wahlarzt, Belegarzt"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2 a",
+     "hinweis": "bei wirksamer Honorarvereinbarung"
+    },
+    "freie_krankenhauswahl": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2 g",
+     "hinweis": "nur Krankenhäuser nach KHEntgG/BPflV"
+    },
+    "privatklinik": {
+     "wert": false,
+     "fundstelle": "MedKlinik Ziff. 2 g",
+     "hinweis": "keine Allgemeinen KH-Leistungen in Privatkliniken"
+    },
+    "ambulante_op": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2 d/e",
+     "hinweis": "AOP-Kategorie 2, vor- und nachstationär"
+    },
+    "rooming_in": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2 c",
+     "hinweis": "Kinder unter 12"
+    },
+    "anschlussheilbehandlung": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2",
+     "hinweis": "nur wenn GKV Kostenträger und AVB-Voraussetzungen"
+    },
+    "psychiatrie": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine gesonderte Begrenzung gefunden"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "AVB § 1 Abs. 4",
+     "hinweis": "Europa, außereuropäisch erster Monat"
+    },
+    "transport": {
+     "wert": false,
+     "fundstelle": "MedKlinik Ziff. 2 i",
+     "hinweis": "nur gesetzliche Zuzahlung; Wunschverlegung einmalig"
+    },
+    "erstattung_quote": {
+     "wert": 100,
+     "fundstelle": "MedKlinik Ziff. 2"
+    },
+    "ersatztagegeld": {
+     "wert": 50,
+     "fundstelle": "MedKlinik Ziff. 2 j",
+     "hinweis": "30 € Zimmer, 50 € Arzt"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "MedKlinik Ziff. 2"
+    },
+    "ohne_jahreshoechstbetrag": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2",
+     "hinweis": "keine Höchstbeträge genannt"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "AVB § 3 Teil I Abs. 2",
+     "hinweis": "allgemeine Wartezeit, entfällt bei Unfall"
+    },
+    "unfall_ohne_wartezeit": {
+     "wert": true,
+     "fundstelle": "AVB § 3 Teil I Abs. 2 a"
+    },
+    "kein_gkv_vorleistungszwang": {
+     "wert": false,
+     "fundstelle": "MedKlinik Ziff. 2",
+     "hinweis": "GKV vorrangig"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 2",
+     "hinweis": "Reha anderer Kostenträger und Kuren ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AVB § 13 Teil II",
+     "hinweis": "Kündigung nach 24 Monaten möglich"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "MedKlinik Ziff. 3",
+     "hinweis": "S-Tarif ohne; ab 45 Umstellung in L-Tarif mit Alterungsrückstellungen"
+    },
+    "optionsrecht": {
+     "wert": true,
+     "fundstelle": "MedKlinik Ziff. 5",
+     "hinweis": "Wechsel 2-Bett → 1-Bett im 3. und 6. Jahr ohne Prüfung"
+    },
+    "direktabrechnung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragsrueckerstattung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Sammelheft mit über 20 Tarifen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "nur Tabelle Ersatztagegeld"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
