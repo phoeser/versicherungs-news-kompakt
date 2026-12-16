@@ -3854,6 +3854,424 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "da-direkt-kfz-basis",
+   "gesellschaft": "da-deutsche-allgemeine-versicherung",
+   "anbieter": "DA Direkt",
+   "produkt": "Autoversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.da-direkt.de/autoversicherung/",
+    "dokument": "DA Direkt Autoversicherung Basis/Komfort/Komfort Plus: Tariftabelle auf da-direkt.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "pruefen": true,
+     "hinweis": "Zusammenstoß mit Tieren (Umfang nicht genannt)"
+    },
+    "elementar_erweitert": {
+     "wert": false,
+     "fundstelle": "Tariftabelle"
+    },
+    "kurzschluss_folge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "akku_allgefahren": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schluesselverlust": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gap": {
+     "wert": false,
+     "fundstelle": "Tariftabelle"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Tariftabelle"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "100 Mio. € pauschal"
+    },
+    "neuwert": {
+     "wert": 0,
+     "fundstelle": "Tariftabelle"
+    },
+    "kaufpreis": {
+     "wert": 0,
+     "fundstelle": "Tariftabelle"
+    },
+    "marder": {
+     "wert": 0,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Tierbiss nicht versichert"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "werkstattfrei": {
+     "wert": false,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Werkstattbindung Standard, abwählbar gegen Mehrbeitrag"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tariftabelle auf da-direkt.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "da-direkt-kfz-komfort",
+   "gesellschaft": "da-deutsche-allgemeine-versicherung",
+   "anbieter": "DA Direkt",
+   "produkt": "Autoversicherung",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.da-direkt.de/autoversicherung/",
+    "dokument": "DA Direkt Autoversicherung Basis/Komfort/Komfort Plus: Tariftabelle auf da-direkt.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "pruefen": true,
+     "hinweis": "Zusammenstoß mit Tieren (Umfang nicht genannt)"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Schnee-/Dachlawinen, Erdrutsch, Erdbeben, Erdsenkung, Vulkanausbruch"
+    },
+    "kurzschluss_folge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "akku_allgefahren": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schluesselverlust": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gap": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Tariftabelle"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "100 Mio. € pauschal"
+    },
+    "neuwert": {
+     "wert": 24,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Neupreis innerhalb 24 Monaten nach Erstzulassung"
+    },
+    "kaufpreis": {
+     "wert": 24,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Kaufpreis innerhalb 24 Monaten nach Zulassung"
+    },
+    "marder": {
+     "wert": 20000,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Tierbiss inkl. Folgeschäden bis 20.000 €"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "werkstattfrei": {
+     "wert": false,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Werkstattbindung Standard, abwählbar gegen Mehrbeitrag"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tariftabelle auf da-direkt.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "da-direkt-kfz-komfortplus",
+   "gesellschaft": "da-deutsche-allgemeine-versicherung",
+   "anbieter": "DA Direkt",
+   "produkt": "Autoversicherung",
+   "tarif": "Komfort Plus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.da-direkt.de/autoversicherung/",
+    "dokument": "DA Direkt Autoversicherung Basis/Komfort/Komfort Plus: Tariftabelle auf da-direkt.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "pruefen": true,
+     "hinweis": "Zusammenstoß mit Tieren (Umfang nicht genannt)"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Schnee-/Dachlawinen, Erdrutsch, Erdbeben, Erdsenkung, Vulkanausbruch"
+    },
+    "kurzschluss_folge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "akku_allgefahren": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schluesselverlust": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gap": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrerschutz": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "100 Mio. € pauschal"
+    },
+    "neuwert": {
+     "wert": 24,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Neupreis innerhalb 24 Monaten nach Erstzulassung"
+    },
+    "kaufpreis": {
+     "wert": 24,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Kaufpreis innerhalb 24 Monaten nach Zulassung"
+    },
+    "marder": {
+     "wert": 20000,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Tierbiss inkl. Folgeschäden bis 20.000 €"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "pruefen": true,
+     "hinweis": "freie Werkstattwahl in Komfort Plus"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tariftabelle auf da-direkt.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
