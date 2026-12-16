@@ -161,7 +161,7 @@
    "anbieter": "uniVersa",
    "produkt": "Classic",
    "tarif": "uni-A 155 + uni-ST 1 + uni-ZA 100",
-   "stufe": "premium",
+   "stufe": "komfort",
    "quelle": {
     "url": "https://www.universa.de/site/assets/files/114790/bedingungen-private_krankenversicherung-classic.pdf",
     "dokument": "uniVersa Krankenversicherung a.G., AVB KVB-085 05.25 mit Tarifen uni-A (KVB-045), uni-ST (KVB-047), uni-ZA (KVB-046), je 05.23",
@@ -442,6 +442,156 @@
     "transparenz_ein_werk": {
      "wert": true,
      "hinweis": "Bedingungen in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "universa-kranken-top-privat",
+   "gesellschaft": "universa-kranken",
+   "anbieter": "uniVersa",
+   "produkt": "uni-Top|Privat",
+   "tarif": "uni-Top|Privat 300",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.universa.de/site/assets/files/121599/bedingungen-private_krankenversicherung-top_privat-1.pdf",
+    "dokument": "uniVersa Krankenversicherung a.G., Tarif uni-Top|Privat (uni-TP) KVB-123 10.25 mit MB/KK 2009 und AVB KVB-085",
+    "stand": "2025-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "AVB § 4 (2)",
+     "hinweis": "freie Arztwahl"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "uni-TP III.1.1",
+     "hinweis": "bei begründeten Erschwernissen"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "uni-TP I.1.2.1 b",
+     "hinweis": "100 %, max. 2.000 € je Jahr"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "uni-TP I.1.2.1 c",
+     "hinweis": "ab 21. Sitzung 90 %"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "uni-TP I.1.2.1 f",
+     "hinweis": "„z. B.“"
+    },
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "uni-TP I.1.4.1 c",
+     "pruefen": true,
+     "hinweis": "Wahlleistung Unterkunft, Ersatztagegeld 50 €"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "uni-TP I.1.4.1 d"
+    },
+    "reha_ahb": {
+     "wert": true,
+     "fundstelle": "uni-TP I.1.2.1 r / I.1.4.4",
+     "hinweis": "Reha erstmals nach 2 Jahren"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "uni-TP I.1.2.1 g",
+     "hinweis": "600 € je 24 Monate"
+    },
+    "ausland_weltweit": {
+     "wert": true,
+     "fundstelle": "AVB § 1 (4.1)",
+     "hinweis": "bis 3 bzw. 36 Monate"
+    },
+    "palliativ_hospiz": {
+     "wert": true,
+     "fundstelle": "uni-TP I.1.2.1 m / AVB § 4 (4.3)"
+    },
+    "zahnersatz_quote": {
+     "wert": 90,
+     "fundstelle": "uni-TP I.1.3.1 c"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "uni-TP I.1.3.1 b"
+    },
+    "zahnstaffel": {
+     "wert": 6000,
+     "fundstelle": "uni-TP I.1.3.2 a",
+     "hinweis": "1.500/3.000/4.500/6.000 € kumuliert"
+    },
+    "selbstbehalt": {
+     "wert": 300,
+     "fundstelle": "uni-TP I.1.1",
+     "hinweis": "Stufen 300/1.000 €"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "uni-TP I.1.2.1 a",
+     "pruefen": true,
+     "hinweis": "keine Prozentangabe, volle Erstattung"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "AVB § 3 (2)",
+     "hinweis": "8 Monate für Zahnersatz, Psychotherapie"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "AVB § 5 (1)",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kur_versichert": {
+     "wert": true,
+     "fundstelle": "uni-TP I.1.4.5",
+     "hinweis": "55 € je Tag, max. 28 Tage"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": true,
+     "fundstelle": "uni-TP I.1.2.1 e",
+     "hinweis": "keine Preisverzeichnis-Höchstsätze"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "uni-TP II",
+     "hinweis": "garantiert 600 € bei Leistungsfreiheit (Stufe 300)"
+    },
+    "beitragsentlastung": {
+     "wert": false,
+     "fundstelle": "uni-TP IV",
+     "hinweis": "nur Beitragsfreiheit bei Elterngeld"
+    },
+    "optionsrecht": {
+     "wert": true,
+     "fundstelle": "uni-TP V",
+     "hinweis": "zu Beginn des 6. Jahres in höherwertige Tarife"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "fundstelle": "AVB § 6 (1.1)",
+     "hinweis": "Originalbelege"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarif plus MB/KK und AVB"
     },
     "transparenz_uebersicht": {
      "wert": false,
