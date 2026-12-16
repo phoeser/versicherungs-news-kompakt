@@ -445,6 +445,36 @@ def cont():
      beitragsfrei_bei_kind=(False, P + " C 1", "Kinder- und Jugendbeitrag"),
      transparenz_ein_werk=(True, None, "MB/KK und Tarif in einem Heft"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+DKV_SRC = dict(url="https://www.waizmanntabelle.de/download/419_1730132661.pdf",
+               dokument="DKV Deutsche Krankenversicherung AG, KombiMed Zahn Tarif Z90, AVB für GKV-Versicherte, Formular 50080720 B 583 (10.24)", stand="2024-10", abgerufen="2026-12-16")
+def dkv():
+    P = "KombiMed Z90 Nr."
+    return basis(
+     implantate=(True, P + " 2.1", "90 %, keine Anzahlbegrenzung"),
+     inlays=(True, P + " 2.1", "Inlays 100 % (Füllungstherapie), Keramik 90 %"),
+     zahnbehandlung=(True, P + " 2.1/2.3", "Kunststofffüllungen 100 %; Wurzel/Paro 100 %, soweit keine GKV-Pflicht"),
+     prophylaxe=(True, P + " 2.8", "eine Behandlung je Kalenderjahr, nach GKV-Vorleistung"),
+     kfo_kinder=(True, P + " 2.6", "KIG 1–5 100 %, max. 2.000 € je Versicherungsfall"),
+     kfo_erwachsene=(True, P + " 2.7", "nur nach Unfall"),
+     funktionsanalyse=(True, P + " 2.1/2.2", "90 %, Aufbissschienen 90 %"),
+     knochenaufbau=(True, P + " 2.1", "Knochenaufbau als Implantatleistung; Narkose nicht genannt"),
+     goz_hoechstsatz=(True, P + " 2.10", "bis 5,0-fach mit Honorarvereinbarung"),
+     ohne_gkv_vorleistung=(True, P + " 2.1", "bei nachgewiesener GKV-Ablehnung nur 50 %"),
+     ersatz_quote=(90, P + " 2.1", "90 % abzüglich GKV; Regelversorgung und Unfall 100 %"),
+     behandlung_quote=(100, P + " 2.1/2.3", None),
+     prophylaxe_betrag=(O, P + " 2.8", "kein Eurobetrag, eine PZR je Jahr"),
+     anfangsbegrenzung=(3000, P + " 2.5", "kumuliert 1.000/2.000/3.000 € (Jahre 1–3), Jahr 4 nicht begrenzt"),
+     wartezeit=(0, None, "keine Wartezeit genannt"),
+     unfall_ohne_grenze=(True, P + " 2.5", None),
+     fehlende_zaehne=(O, P + " 5.1", "nur bei laufender/angeratener Versorgung ausgeschlossen"),
+     laufende_behandlung_info=(True, P + " 5.1", None),
+     kuendigungsverzicht=(True, P + " 9.6", "Verzicht auf ordentliches Kündigungsrecht"),
+     kein_hkp_zwang=(True, P + " 2.1", "Heil- und Kostenplan nur empfohlen"),
+     ausland=(True, P + " 7.1", "EU, EWR, Schweiz"),
+     altersrueckstellungen=(False, P + " 4.1", "Schadenversicherung, Altersgruppen"),
+     beitragsfrei_bei_kind=(False, None, NG),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
  T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
@@ -472,6 +502,7 @@ TARIFE = [
  T(id="vrk-zahn-start", gesellschaft="vrk-krankenversicherung-ag", anbieter="VRK", produkt="Zahn-Zusatzversicherung", tarif="ZZ Start", stufe="basis", quelle=VRKS_SRC, k=vrks()),
  T(id="huk-zahn-zz-pro90", gesellschaft="huk-coburg-kranken", anbieter="HUK-COBURG", produkt="Zahn-Zusatzversicherung", tarif="ZZ Pro90", stufe="premium", quelle=HUKZ_SRC, k=hukz()),
  T(id="continentale-zahn-cezp", gesellschaft="continentale-kranken", anbieter="Continentale", produkt="Zahnzusatz CEZP", tarif="CEZP-U", stufe="premium", quelle=CONT_SRC, k=cont()),
+ T(id="dkv-zahn-kombimed-z90", gesellschaft="dkv-deutsche-krankenversicherung", anbieter="DKV", produkt="KombiMed Zahn", tarif="Z90", stufe="premium", quelle=DKV_SRC, k=dkv()),
 ]
 
 def wandle(k):
