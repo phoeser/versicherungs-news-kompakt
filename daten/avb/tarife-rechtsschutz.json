@@ -3464,6 +3464,159 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "auxilia-rechtsschutz-jurprivat",
+   "gesellschaft": "auxilia-rs",
+   "anbieter": "AUXILIA",
+   "produkt": "JURPRIVAT",
+   "tarif": "JURPRIVAT",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.ks-auxilia.de/fileadmin/Dokumente/Produktblaetter/I-100_GK_JURPRIVAT.pdf",
+    "dokument": "AUXILIA Produktblatt I-100 JURPRIVAT (ARB 01.10.2023)",
+    "stand": "2023-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "Produktblatt"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "Produktblatt",
+     "hinweis": "bis 1.000 €"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "Produktblatt",
+     "hinweis": "auch Widerspruchsverfahren"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "Produktblatt",
+     "hinweis": "auch Einspruchsverfahren"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "Produktblatt",
+     "hinweis": "auch Widerspruchsverfahren, privat"
+    },
+    "vorsatz_straf": {
+     "wert": true,
+     "fundstelle": "Produktblatt",
+     "hinweis": "Spezial-Straf-RS enthalten"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "Produktblatt"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "Produktblatt",
+     "hinweis": "erweiterter Beratungs-RS bis 1.500 €"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "Produktblatt",
+     "hinweis": "Identitäts- und Zahlungsmittelmissbrauch"
+    },
+    "urheberrecht": {
+     "wert": true,
+     "fundstelle": "Produktblatt",
+     "hinweis": "Abmahnungen mitversichert"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "Produktblatt",
+     "hinweis": "MediationXL"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Produktblatt",
+     "hinweis": "Reisen, Auslandsstudium bis 1 Jahr"
+    },
+    "deckungssumme": {
+     "wert": 999999999,
+     "fundstelle": "Produktblatt",
+     "hinweis": "unbegrenzt weltweit"
+    },
+    "strafkaution": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "ausland_summe": {
+     "wert": 999999999,
+     "fundstelle": "Produktblatt",
+     "hinweis": "unbegrenzt weltweit"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "baurisiko": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "kapitalanlage": {
+     "wert": null,
+     "hinweis": "nur Altersvorsorge-/Sparer-RS genannt"
+    },
+    "vorvertraglich": {
+     "wert": null,
+     "hinweis": "nur: nach 5 Jahren kein Einwand der Vorvertraglichkeit"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "scheidung": {
+     "wert": null,
+     "hinweis": "nicht gesondert genannt"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "Produktblatt",
+     "hinweis": "unabhängige Anwälte"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "stichentscheid": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "sb_rueckstufung": {
+     "wert": null,
+     "hinweis": "nur: keine Hochstufung bei Serviceleistungen"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "ARB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produktblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
