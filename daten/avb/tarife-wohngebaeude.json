@@ -8574,6 +8574,336 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "lvm-wohngebaeude-basis",
+   "gesellschaft": "lvm-sach",
+   "anbieter": "LVM",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Basisschutz",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.lvm.de/dam/jcr:5d0b7dc5-717f-49c7-9eaf-2ef6ab6a5a3b/051-vertragsgrundlagen-wohngebaeude-s230.6e5aeacce37183e58f30ebab13a9a1c3.pdf",
+    "dokument": "LVM Vertragsgrundlagen Wohngebäude S230 (VGB 2022 mit Klauseln, u. a. 6600 Wohngebäude Plus)",
+    "stand": "2025",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Teil A § 2 Nr. 3"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "Klausel 7550",
+     "hinweis": "nur mit Wohngebäude Plus"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "Klausel 7550",
+     "hinweis": "außerhalb des Grundstücks nicht ausdrücklich genannt"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "Teil A § 5 Nr. 3a; Klausel 6690",
+     "hinweis": "nur wenn gesondert vereinbart"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "Teil A § 3 Nr. 4b; § 9 Nr. 22",
+     "hinweis": "Diebstahl/Vandalismus an Außengeräten bis 5.000 €"
+    },
+    "nebengebaeude": {
+     "wert": null,
+     "hinweis": "laut Versicherungsschein"
+    },
+    "verstopfung": {
+     "wert": false,
+     "fundstelle": "Teil A § 9 Nr. 25",
+     "hinweis": "nur bei ersatzpflichtigem Leitungswasserschaden"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "Teil A § 3 Nr. 3a dd",
+     "hinweis": "innenliegende Regenentwässerungsrohre"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "Teil A § 9 Nr. 18",
+     "hinweis": "Marder/Waschbären an Kabeln, Dämmung, Unterspannbahnen bis 10.000 €"
+    },
+    "graffiti": {
+     "wert": false,
+     "fundstelle": "Klausel 7366",
+     "hinweis": "nur mit Wohngebäude Plus"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Teil A § 2 Nr. 9",
+     "hinweis": "ohne versicherte Gefahr bis 5.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Teil A § 9 Nr. 24"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Teil A § 2 Nr. 8",
+     "hinweis": "nicht durch eigene Fahrzeuge"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "Teil A § 9 Nr. 13",
+     "hinweis": "Wiederaufforstung bis 10.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Teil A § 4",
+     "hinweis": "Elementar nur als Einschluss"
+    },
+    "mietausfall": {
+     "wert": 24,
+     "fundstelle": "Teil A § 10 Nr. 3a"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "Teil A § 9 Nr. 1b",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "Teil A § 11 Nr. 1a",
+     "hinweis": "im Gleitenden Neuwert enthalten"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Teil A § 2 Nr. 3",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Teil A § 9 Nr. 9e",
+     "hinweis": "150 € je Tag, max. 200 Tage"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Teil B, Herbeiführung des Versicherungsfalls Nr. 1b",
+     "hinweis": "voller Verzicht bei Herbeiführung; Obliegenheiten bis 3.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Teil A § 12 Nr. 2a",
+     "hinweis": "Wert 1914 nach zutreffenden Angaben"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "Teil A § 7",
+     "hinweis": "laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Teil A § 11 Nr. 1a",
+     "hinweis": "wertsteigernde Maßnahmen bis Jahresende"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Teil B",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "VGB und Klauseln in einem Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "lvm-wohngebaeude-plus",
+   "gesellschaft": "lvm-sach",
+   "anbieter": "LVM",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Wohngebäude Plus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.lvm.de/dam/jcr:5d0b7dc5-717f-49c7-9eaf-2ef6ab6a5a3b/051-vertragsgrundlagen-wohngebaeude-s230.6e5aeacce37183e58f30ebab13a9a1c3.pdf",
+    "dokument": "LVM Vertragsgrundlagen Wohngebäude S230 (VGB 2022 mit Klauseln, u. a. 6600 Wohngebäude Plus)",
+    "stand": "2025",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Teil A § 2 Nr. 3"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "Klausel 7550",
+     "hinweis": "außerhalb versicherter Gebäude bis 10.000 €"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "Klausel 7550",
+     "hinweis": "außerhalb des Grundstücks nicht ausdrücklich genannt"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "Teil A § 5 Nr. 3a; Klausel 6690",
+     "hinweis": "nur wenn gesondert vereinbart"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "Teil A § 3 Nr. 4b; § 9 Nr. 22",
+     "hinweis": "Diebstahl/Vandalismus an Außengeräten bis 5.000 €"
+    },
+    "nebengebaeude": {
+     "wert": null,
+     "hinweis": "laut Versicherungsschein"
+    },
+    "verstopfung": {
+     "wert": false,
+     "fundstelle": "Teil A § 9 Nr. 25",
+     "hinweis": "nur bei ersatzpflichtigem Leitungswasserschaden"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "Teil A § 3 Nr. 3a dd",
+     "hinweis": "innenliegende Regenentwässerungsrohre"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "Teil A § 9 Nr. 18",
+     "hinweis": "Marder/Waschbären an Kabeln, Dämmung, Unterspannbahnen bis 10.000 €"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "Klausel 7366",
+     "hinweis": "bis 10.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Teil A § 2 Nr. 9",
+     "hinweis": "ohne versicherte Gefahr bis 5.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Teil A § 9 Nr. 24"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Teil A § 2 Nr. 8",
+     "hinweis": "nicht durch eigene Fahrzeuge"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "Teil A § 9 Nr. 13",
+     "hinweis": "Wiederaufforstung bis 10.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Teil A § 4",
+     "hinweis": "Elementar nur als Einschluss"
+    },
+    "mietausfall": {
+     "wert": 24,
+     "fundstelle": "Teil A § 10 Nr. 3a"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "Teil A § 9 Nr. 1b",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "Teil A § 11 Nr. 1a",
+     "hinweis": "im Gleitenden Neuwert enthalten"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 10000,
+     "fundstelle": "Klausel 7550"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Teil A § 2 Nr. 3",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Teil A § 9 Nr. 9e",
+     "hinweis": "150 € je Tag, max. 200 Tage"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Teil B, Herbeiführung des Versicherungsfalls Nr. 1b",
+     "hinweis": "voller Verzicht bei Herbeiführung; Obliegenheiten bis 3.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Teil A § 12 Nr. 2a",
+     "hinweis": "Wert 1914 nach zutreffenden Angaben"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "Teil A § 7",
+     "hinweis": "laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Teil A § 11 Nr. 1a",
+     "hinweis": "wertsteigernde Maßnahmen bis Jahresende"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Teil B",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "VGB und Klauseln in einem Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
