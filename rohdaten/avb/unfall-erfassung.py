@@ -368,6 +368,46 @@ def go(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+WU_SRC = dict(url="https://www.wuerttembergische.de/gesundheit/unfallversicherung/",
+              dokument="Württembergische AUB Kompakt 4042, Komfort 4043, Premium 4044 (Stand 01.06.2026) + Tarifvergleich wuerttembergische.de", stand="2026-06", abgerufen="2026-12-16")
+def wu(st):
+    a, k = st == "kompakt", st == "komfort"
+    S = lambda x, y, z: x if a else (y if k else z)
+    return {
+     "zecken": (True, "5.2.4", "Borreliose und FSME ausdrücklich"),
+     "infektion_haut": (False, "5.2.4", "nur bei nicht nur geringfügigen Verletzungen"),
+     "kraftanstrengung": (True, "1.4.2", S("ohne Menisken und Bandscheiben", "ohne Menisken und Bandscheiben", "inkl. Menisken, ohne Bandscheiben")),
+     "bandscheibe": (True, "5.2.1", "wenn ein Unfall zu mehr als 50 % Ursache ist"),
+     "herzinfarkt": (not a, "5.1.1", S("Unfälle durch Schlaganfall ausgeschlossen (Produktseite abweichend)", None, None)),
+     "bewusstsein": (not a, "5.1.1", S("Bewusstseinsstörungen und Krampfanfälle ausgeschlossen", "inkl. Epilepsie", "inkl. Epilepsie")),
+     "vergiftung": (not a, "1.4.6; 5.2.5", S("nur Kinder unter 14", "Gase und Nahrungsmittel", "Gase und Nahrungsmittel")),
+     "ertrinken": (True, "1.4.1; 1.4.4", "inkl. tauchtypischer Schäden"),
+     "psyche": (False, "5.2.6", "nur organisch bedingt"),
+     "organe": (not a, "2.2.1.2.2.1", S("innere Organe nicht in der Gliedertaxe", "Niere, Milz", "Niere, Milz, Lunge, Magen, Darm")),
+     "sofortleistung": (True, "2.2.5", "bei Schwerstverletzungen"),
+     "luftsport": (not (a or k), S("5.1.4", "5.1.4", "1.4.9"), S("Piloten ausgeschlossen", "Piloten ausgeschlossen", "auch als Führer von Luftfahrzeugen")),
+     "kriegsausland": (True, "5.1.3", S("14 Tage", "21 Tage", "28 Tage")),
+     "leistung_ab_grad": (1, "2.2.1", None),
+     "gliedertaxe_hand": (S(55, 70, 80), "2.2.1.2.2.1", None),
+     "gliedertaxe_auge": (S(50, 55, 70), "2.2.1.2.2.1", None),
+     "invaliditaet_eintritt": (S(18, 21, 30), "2.2.1.1.2", None),
+     "invaliditaet_feststellung": (S(18, 21, 30), "2.2.1.1.3", None),
+     "bergungskosten": (S(75000, 100000, 250000), "Tarifvergleich", None),
+     "kosmetik": (S(75000, 100000, 250000), "Tarifvergleich", "inkl. Tattoos"),
+     "reha": (S(0, 5000, 20000), "Tarifvergleich", S("nicht versichert", None, None)),
+     "mitwirkung": (S(25, 50, 75), "3.2", None),
+     "alkohol": (S(0, 2, 9), "5.1.1", S("Bewusstseinsstörung durch Alkohol nicht versichert", "2,0 ‰, am Steuer 1,1 ‰", "Grenze nur am Steuer (1,5 ‰)")),
+     "innovationsklausel": (not a, S(None, "2.3.1", "2.3.1"), S(NG, "Update-Garantie", "Update-Garantie")),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (not (a or k), S(None, None, "2.3.2"), S(NG, NG, "bis 5 Jahre nach Vertragsbeginn")),
+     "kuendigungsverzicht": (False, "10.2", "Kündigungsrechte nach Leistungsfall"),
+     "vorsorge": (True, "2.4.1", "neue Kinder und Ehepartner für 1 Jahr"),
+     "beitragsfreiheit_kinder": (True, "11.6.1", "bis 18. Lebensjahr"),
+     "transparenz_ein_werk": (True, None, "eigenes vollständiges Bedingungswerk je Tarif"),
+     "transparenz_uebersicht": (True, None, "Tarifvergleich auf wuerttembergische.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-unfall-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-unfall-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk(True)),
@@ -395,6 +435,9 @@ TARIFE = [
  T(id="gothaer-unfall-basis", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Privat Kompakt Unfallversicherung", tarif="Basis", stufe="basis", quelle=GO_SRC, k=go("basis")),
  T(id="gothaer-unfall-klassik", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Privat Kompakt Unfallversicherung", tarif="Klassik", stufe="komfort", quelle=GO_SRC, k=go("klassik")),
  T(id="gothaer-unfall-premium", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Privat Kompakt Unfallversicherung", tarif="Premium", stufe="premium", quelle=GO_SRC, k=go("premium")),
+ T(id="wuerttembergische-unfall-kompakt", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Unfallversicherung", tarif="Kompakt", stufe="basis", quelle=WU_SRC, k=wu("kompakt")),
+ T(id="wuerttembergische-unfall-komfort", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Unfallversicherung", tarif="Komfort", stufe="komfort", quelle=WU_SRC, k=wu("komfort")),
+ T(id="wuerttembergische-unfall-premium", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Unfallversicherung", tarif="Premium", stufe="premium", quelle=WU_SRC, k=wu("premium")),
 ]
 
 def wandle(k):
