@@ -576,6 +576,153 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "universa-stationaer-uni-sz-e",
+   "gesellschaft": "universa-kranken",
+   "anbieter": "uniVersa",
+   "produkt": "uni-SZ",
+   "tarif": "uni-SZ-E",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://universa.de/site/assets/files/133733/bedingungen-private_zusatzversicherung-stationaer-uni_sz_e-uni_opti.pdf",
+    "dokument": "uniVersa Krankenversicherung a.G., Tarif uni-SZ-E (Teil III) mit AVB KVB-085 05.25 (MB/KK 2009, TB/KK)",
+    "stand": "2025-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "stationaer",
+   "kriterien": {
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "uni-SZ-E Ziff. 3.1.1 a",
+     "hinweis": "Ein- oder Zweibettzimmer"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "uni-SZ-E Ziff. 3.1.1 b",
+     "hinweis": "Arzthonorare"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "AVB § 4 (1.2)",
+     "pruefen": true,
+     "hinweis": "bei Erschwernissen"
+    },
+    "freie_krankenhauswahl": {
+     "wert": true,
+     "fundstelle": "uni-SZ-E Ziff. 3.1.4",
+     "hinweis": "100 % der Mehrkosten bei GKV-Abzug"
+    },
+    "privatklinik": {
+     "wert": true,
+     "fundstelle": "uni-SZ-E Ziff. 3.1.2",
+     "hinweis": "Mehrkosten bessere Unterbringung"
+    },
+    "ambulante_op": {
+     "wert": true,
+     "fundstelle": "uni-SZ-E Ziff. 3.1.1",
+     "hinweis": "vor- und nachstationär; ambulante OP nicht versichert"
+    },
+    "rooming_in": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "anschlussheilbehandlung": {
+     "wert": false,
+     "fundstelle": "AVB § 5 (1) d",
+     "hinweis": "Reha ausgeschlossen"
+    },
+    "psychiatrie": {
+     "wert": true,
+     "fundstelle": "uni-SZ-E Ziff. 3.1.1",
+     "hinweis": "stationäre Psychotherapie, 8 Monate Wartezeit"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "AVB § 1 (4)",
+     "hinweis": "Europa"
+    },
+    "transport": {
+     "wert": true,
+     "fundstelle": "uni-SZ-E Ziff. 3.1.1 c",
+     "hinweis": "zum nächsten geeigneten Krankenhaus"
+    },
+    "erstattung_quote": {
+     "wert": 100,
+     "fundstelle": "uni-SZ-E Ziff. 3.1.1",
+     "pruefen": true,
+     "hinweis": "Restkosten nach GKV"
+    },
+    "ersatztagegeld": {
+     "wert": 60,
+     "fundstelle": "uni-SZ-E Ziff. 3.2",
+     "hinweis": "40 € ohne Zimmer, 60 € ohne Wahlarzt; 100 € statt Kostenersatz"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "AVB § 4 (1.1)"
+    },
+    "ohne_jahreshoechstbetrag": {
+     "wert": true,
+     "fundstelle": "uni-SZ-E Ziff. 3",
+     "hinweis": "keine Höchstbeträge genannt"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "AVB § 3 (2)",
+     "hinweis": "allgemeine Wartezeit"
+    },
+    "unfall_ohne_wartezeit": {
+     "wert": true,
+     "fundstelle": "AVB § 3 (2)"
+    },
+    "kein_gkv_vorleistungszwang": {
+     "wert": false,
+     "fundstelle": "uni-SZ-E Ziff. 3.1",
+     "hinweis": "nur Kosten über GKV-Umfang"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "AVB § 5 (1)",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "fundstelle": "AVB § 14 (1)",
+     "pruefen": true,
+     "hinweis": "Verzicht nur für KHT neben Vollversicherung genannt"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "AVB § 8 a (2)",
+     "hinweis": "Tarif bis 40, danach uni-SZ"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "fundstelle": "uni-SZ-E Ziff. 5.1",
+     "hinweis": "nur Wechsel in uni-SZ"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "AVB § 4 (9)",
+     "hinweis": "erfolgsabhängig"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarif plus MB/KK und TB/KK"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
