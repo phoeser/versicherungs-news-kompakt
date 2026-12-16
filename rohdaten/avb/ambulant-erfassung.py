@@ -205,6 +205,34 @@ def bar2():
     return k
 
 
+CONTA_SRC = dict(url="https://www.continentale.de/documents/39054/16670191/continentale-kv-avb-zusatzversicherte-versicherungsbedingungen-2106.pdf/33481af8-ae36-c93f-1793-e8a73ddad364",
+               dokument="Continentale Krankenversicherung a.G., Musterbedingungen und Tarife für Zusatzversicherte, Tarif CEK-PLUS-U (Teil II)", stand="2026-11", abgerufen="2026-12-16")
+def conta():
+    P = "CEK-PLUS-U"
+    return basis(
+     heilpraktiker=(True, P + " B I 1", "Naturheilverfahren nach GebüH-Mindestsätzen und Leistungsverzeichnis"),
+     osteopathie=(O, None, "nur soweit im Leistungsverzeichnis Naturheilverfahren?"),
+     sehhilfen=(True, P + " B I 5", "150 € nach GKV-Leistung, sonst 80 % bis 200 € je Kalenderjahr"),
+     lasik=(False, None, NG),
+     vorsorge=(True, P + " B I 8", "80 % laut Verzeichnis"),
+     impfungen=(False, None, NG),
+     hoergeraete=(False, P + " B I 4", "nur gesetzliche Zuzahlung zu Hilfsmitteln"),
+     zuzahlungen=(True, P + " B I 2-7 / B II", "Arznei, Heil-, Hilfsmittel, Fahrkosten, Krankenhaus 100 %"),
+     auslandsreise=(True, P + " B III", "42 Tage je Reise, Rücktransport"),
+     heilpraktiker_betrag=(999999999, P + " B I 1", "keine Jahresgrenze; nur Mindestsätze GebüH bzw. Höchsterstattungsbeträge, Arzneimittel 150 €"),
+     heilpraktiker_quote=(80, P + " B I 1", "100 % abzüglich GKV, ohne GKV-Leistung 80 %"),
+     sehhilfe_betrag=(400, P + " B I 5", "bis 200 € je Kalenderjahr, umgerechnet auf 2 Jahre"),
+     lasik_betrag=(0, None, NG),
+     vorsorge_betrag=(150, P + " B I 8", None),
+     wartezeit=(3, "MB/KK § 3 / " + P + " A 5", "allgemeine Wartezeit; entfällt bei Unfall und Auslandsschutz"),
+     ohne_gkv_vorleistung=(True, P + " B I 1/5", "80 % ohne GKV-Leistung"),
+     keine_sonderausschluesse=(True, P, "übliche Ausschlüsse; Ausland ohne Psychotherapie"),
+     kuendigungsverzicht=(True, P + " A 1 i", "Verzicht auf ordentliches Kündigungsrecht"),
+     altersrueckstellungen=(True, P + " C 1", "Beitrag nach Eintrittsalter (§ 8a MB/KK)?"),
+     beitragsrueckerstattung=(True, P + " B", "Pauschalleistung 3/12 bis 6/12 Beitrag bei Leistungsfreiheit"),
+     online_einreichung=(False, None, NG),
+     transparenz_ein_werk=(True, None, "MB/KK und Tarif in einem Heft"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="universa-ambulant-uni-med-a-komfort", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-med|A", tarif="uni-med|A Komfort", stufe="basis", quelle=UNI_SRC, k=uni("Komfort")),
  T(id="universa-ambulant-uni-med-a-premium", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-med|A", tarif="uni-med|A Premium", stufe="komfort", quelle=UNI_SRC, k=uni("Premium")),
@@ -215,6 +243,7 @@ TARIFE = [
  T(id="muenchener-verein-ambulant-172-173-178", gesellschaft="munchener-verein-krankenversicherung", anbieter="Münchener Verein", produkt="Deutsche AmbulantVersicherung", tarif="172 + 173 + 178", stufe="premium", quelle=MV_SRC, k=mv()),
  T(id="barmenia-ambulant-mehr-gesundheit-500", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="Mehr Gesundheit", tarif="Mehr Gesundheit 500", stufe="basis", quelle=BAR_SRC, k=bar()),
  T(id="barmenia-ambulant-mehr-gesundheit-2000", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="Mehr Gesundheit", tarif="Mehr Gesundheit 2.000", stufe="komfort", quelle=BAR2_SRC, k=bar2()),
+ T(id="continentale-ambulant-cek-plus", gesellschaft="continentale-kranken", anbieter="Continentale", produkt="Ergänzungstarif CEK-PLUS", tarif="CEK-PLUS-U", stufe="komfort", quelle=CONTA_SRC, k=conta()),
 ]
 
 def wandle(k):

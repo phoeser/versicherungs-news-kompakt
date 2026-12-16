@@ -1142,6 +1142,135 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "continentale-ambulant-cek-plus",
+   "gesellschaft": "continentale-kranken",
+   "anbieter": "Continentale",
+   "produkt": "Ergänzungstarif CEK-PLUS",
+   "tarif": "CEK-PLUS-U",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.continentale.de/documents/39054/16670191/continentale-kv-avb-zusatzversicherte-versicherungsbedingungen-2106.pdf/33481af8-ae36-c93f-1793-e8a73ddad364",
+    "dokument": "Continentale Krankenversicherung a.G., Musterbedingungen und Tarife für Zusatzversicherte, Tarif CEK-PLUS-U (Teil II)",
+    "stand": "2026-11",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "ambulant",
+   "kriterien": {
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "CEK-PLUS-U B I 1",
+     "hinweis": "Naturheilverfahren nach GebüH-Mindestsätzen und Leistungsverzeichnis"
+    },
+    "osteopathie": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nur soweit im Leistungsverzeichnis Naturheilverfahren"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "CEK-PLUS-U B I 5",
+     "hinweis": "150 € nach GKV-Leistung, sonst 80 % bis 200 € je Kalenderjahr"
+    },
+    "lasik": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "CEK-PLUS-U B I 8",
+     "hinweis": "80 % laut Verzeichnis"
+    },
+    "impfungen": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "hoergeraete": {
+     "wert": false,
+     "fundstelle": "CEK-PLUS-U B I 4",
+     "hinweis": "nur gesetzliche Zuzahlung zu Hilfsmitteln"
+    },
+    "zuzahlungen": {
+     "wert": true,
+     "fundstelle": "CEK-PLUS-U B I 2-7 / B II",
+     "hinweis": "Arznei, Heil-, Hilfsmittel, Fahrkosten, Krankenhaus 100 %"
+    },
+    "auslandsreise": {
+     "wert": true,
+     "fundstelle": "CEK-PLUS-U B III",
+     "hinweis": "42 Tage je Reise, Rücktransport"
+    },
+    "heilpraktiker_betrag": {
+     "wert": 999999999,
+     "fundstelle": "CEK-PLUS-U B I 1",
+     "hinweis": "keine Jahresgrenze; nur Mindestsätze GebüH bzw. Höchsterstattungsbeträge, Arzneimittel 150 €"
+    },
+    "heilpraktiker_quote": {
+     "wert": 80,
+     "fundstelle": "CEK-PLUS-U B I 1",
+     "hinweis": "100 % abzüglich GKV, ohne GKV-Leistung 80 %"
+    },
+    "sehhilfe_betrag": {
+     "wert": 400,
+     "fundstelle": "CEK-PLUS-U B I 5",
+     "hinweis": "bis 200 € je Kalenderjahr, umgerechnet auf 2 Jahre"
+    },
+    "lasik_betrag": {
+     "wert": 0,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge_betrag": {
+     "wert": 150,
+     "fundstelle": "CEK-PLUS-U B I 8"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "MB/KK § 3 / CEK-PLUS-U A 5",
+     "hinweis": "allgemeine Wartezeit; entfällt bei Unfall und Auslandsschutz"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "CEK-PLUS-U B I 1/5",
+     "hinweis": "80 % ohne GKV-Leistung"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "CEK-PLUS-U",
+     "hinweis": "übliche Ausschlüsse; Ausland ohne Psychotherapie"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "CEK-PLUS-U A 1 i",
+     "hinweis": "Verzicht auf ordentliches Kündigungsrecht"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "CEK-PLUS-U C 1",
+     "pruefen": true,
+     "hinweis": "Beitrag nach Eintrittsalter (§ 8a MB/KK)"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "CEK-PLUS-U B",
+     "hinweis": "Pauschalleistung 3/12 bis 6/12 Beitrag bei Leistungsfreiheit"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "MB/KK und Tarif in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
