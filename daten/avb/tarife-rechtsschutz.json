@@ -3150,6 +3150,320 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "ruv-rechtsschutz-classic",
+   "gesellschaft": "r-und-v-allgemeine-versicherung",
+   "anbieter": "R+V",
+   "produkt": "Privat-Rechtsschutz",
+   "tarif": "classic",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.ruv.de/rechtsschutzversicherung/privatrechtsschutz",
+    "dokument": "R+V Privat-Rechtsschutz: Tariftabelle classic/comfort auf ruv.de + R+V Rechtsschutz Kundeninformation 01/2023 (Leistungsübersicht 01/2021)",
+    "stand": "2023-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "abwählbar"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 500 €"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "auch außergerichtlich"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "auch außergerichtlich"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "auch außergerichtlich, Privatbereich"
+    },
+    "vorsatz_straf": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Baustein Spezial-Straf-RS"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 500 €, mit Baustein (nur comfort) 1.000 €"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "ruv.de Tariftabelle",
+     "hinweis": "weltweiter Internetvertrags-RS bis 30.000 €"
+    },
+    "urheberrecht": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Baustein (comfort)"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ohne SB"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "6 Monate"
+    },
+    "deckungssumme": {
+     "wert": 1000000,
+     "fundstelle": "ruv.de Tariftabelle"
+    },
+    "strafkaution": {
+     "wert": 100000,
+     "fundstelle": "ruv.de Tariftabelle",
+     "hinweis": "zinsloses Darlehen"
+    },
+    "ausland_summe": {
+     "wert": 30000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "baurisiko": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kapitalanlage": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur per Baustein (comfort)"
+    },
+    "vorvertraglich": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "scheidung": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "nur Familienrecht bis 500 €"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "R+V-Anwaltstelefon"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Innovationsgarantie"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "stichentscheid": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "sb_rueckstufung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht öffentlich verlinkt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tariftabelle auf ruv.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ruv-rechtsschutz-comfort",
+   "gesellschaft": "r-und-v-allgemeine-versicherung",
+   "anbieter": "R+V",
+   "produkt": "Privat-Rechtsschutz",
+   "tarif": "comfort",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.ruv.de/rechtsschutzversicherung/privatrechtsschutz",
+    "dokument": "R+V Privat-Rechtsschutz: Tariftabelle classic/comfort auf ruv.de + R+V Rechtsschutz Kundeninformation 01/2023 (Leistungsübersicht 01/2021)",
+    "stand": "2023-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "abwählbar"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 500 €"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "auch außergerichtlich"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "auch außergerichtlich"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "auch außergerichtlich, Privatbereich"
+    },
+    "vorsatz_straf": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Baustein Spezial-Straf-RS"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 500 €, mit Baustein (nur comfort) 1.000 €"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "ruv.de Tariftabelle",
+     "hinweis": "bis 300.000 €"
+    },
+    "urheberrecht": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Baustein (comfort)"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ohne SB"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "3 Jahre"
+    },
+    "deckungssumme": {
+     "wert": 4000000,
+     "fundstelle": "ruv.de Tariftabelle"
+    },
+    "strafkaution": {
+     "wert": 300000,
+     "fundstelle": "ruv.de Tariftabelle",
+     "hinweis": "zinsloses Darlehen"
+    },
+    "ausland_summe": {
+     "wert": 300000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "baurisiko": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kapitalanlage": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur per Baustein (comfort)"
+    },
+    "vorvertraglich": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "scheidung": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "nur Familienrecht bis 500 €"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "R+V-Anwaltstelefon"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Innovationsgarantie"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "stichentscheid": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "sb_rueckstufung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht öffentlich verlinkt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tariftabelle auf ruv.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
