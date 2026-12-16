@@ -6036,6 +6036,176 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "lvm-unfall-basis",
+   "gesellschaft": "lvm-sach",
+   "anbieter": "LVM",
+   "produkt": "Unfallversicherung",
+   "tarif": "Basis",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.lvm.de/dam/jcr:c96cbc31-77ef-4415-969d-78f6eb71a3cc/031-unfall-vertragsunterlagen-u-528.2024-05-06-13-32-30.pdf",
+    "dokument": "LVM Unfallversicherung Vertragsgrundlagen U 528 (LVM AUB 2024 + Besondere Bedingungen) + Broschüre W 3112 (03.2026)",
+    "stand": "2024-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "BB erweiterter Unfallschutz 20",
+     "hinweis": "FSME und Borreliose"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "AUB 5.2.4",
+     "hinweis": "nur nicht geringfügige Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "BB erweiterter Unfallschutz 8",
+     "hinweis": "Eigenbewegung inkl. Knochenbrüche, ohne Menisken/Bandscheiben"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "AUB 5.2.1",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "BB 13"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "BB 13",
+     "hinweis": "Epilepsie, Schwindel, Ohnmacht, Diabetes, Medikamente"
+    },
+    "vergiftung": {
+     "wert": false,
+     "fundstelle": "BB 6; AUB 5.2.5",
+     "hinweis": "Gase ja, Nahrungsmittel nur unter 18 Jahren"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "BB 4; BB 9",
+     "hinweis": "inkl. Tauchunfälle"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "AUB 5.2.6"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "Gliedertaxe Standard",
+     "hinweis": "Niere 25 %, Milz 10 %"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "BB Sofortleistung 3",
+     "hinweis": "in Höhe der vereinbarten Summe"
+    },
+    "luftsport": {
+     "wert": true,
+     "fundstelle": "BB 15",
+     "hinweis": "auch als Pilot von Flugzeugen und Segelflugzeugen, ohne Kunstflug"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "AUB 5.1.3",
+     "hinweis": "7 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "AUB 2.1"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "AUB 2.1.2.2.1",
+     "hinweis": "verbesserte Gliedertaxe 70 % wählbar"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "AUB 2.1.2.2.1",
+     "hinweis": "verbesserte Gliedertaxe 60 % wählbar"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "BB 19",
+     "hinweis": "bei Infektionen 39 Monate"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "BB 19"
+    },
+    "bergungskosten": {
+     "wert": 100000,
+     "fundstelle": "Broschüre",
+     "hinweis": "bis 100.000 €"
+    },
+    "kosmetik": {
+     "wert": 100000,
+     "fundstelle": "Broschüre",
+     "hinweis": "bis 100.000 €"
+    },
+    "reha": {
+     "wert": 100000,
+     "fundstelle": "Broschüre",
+     "pruefen": true,
+     "hinweis": "Reha bis 100.000 €"
+    },
+    "mitwirkung": {
+     "wert": 40,
+     "fundstelle": "AUB 3"
+    },
+    "alkohol": {
+     "wert": 1.6,
+     "fundstelle": "BB 14",
+     "hinweis": "nicht beim Führen von Kraftfahrzeugen"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "BB Vorsorge",
+     "pruefen": true,
+     "hinweis": "Familien-Vorsorge-Versicherung"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "AUB 11.6",
+     "hinweis": "bis 18. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AUB und Besondere Bedingungen in einem Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "nur Broschüre"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

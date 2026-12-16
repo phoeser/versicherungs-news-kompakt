@@ -527,6 +527,44 @@ def sv(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+LVMU_SRC = dict(url="https://www.lvm.de/dam/jcr:c96cbc31-77ef-4415-969d-78f6eb71a3cc/031-unfall-vertragsunterlagen-u-528.2024-05-06-13-32-30.pdf",
+                dokument="LVM Unfallversicherung Vertragsgrundlagen U 528 (LVM AUB 2024 + Besondere Bedingungen) + Broschüre W 3112 (03.2026)", stand="2024-05", abgerufen="2026-12-16")
+def lvmu():
+    return {
+     "zecken": (True, "BB erweiterter Unfallschutz 20", "FSME und Borreliose"),
+     "infektion_haut": (False, "AUB 5.2.4", "nur nicht geringfügige Verletzungen"),
+     "kraftanstrengung": (True, "BB erweiterter Unfallschutz 8", "Eigenbewegung inkl. Knochenbrüche, ohne Menisken/Bandscheiben"),
+     "bandscheibe": (True, "AUB 5.2.1", "wenn ein Unfall zu mehr als 50 % Ursache ist"),
+     "herzinfarkt": (True, "BB 13", None),
+     "bewusstsein": (True, "BB 13", "Epilepsie, Schwindel, Ohnmacht, Diabetes, Medikamente"),
+     "vergiftung": (False, "BB 6; AUB 5.2.5", "Gase ja, Nahrungsmittel nur unter 18 Jahren"),
+     "ertrinken": (True, "BB 4; BB 9", "inkl. Tauchunfälle"),
+     "psyche": (False, "AUB 5.2.6", None),
+     "organe": (True, "Gliedertaxe Standard", "Niere 25 %, Milz 10 %"),
+     "sofortleistung": (True, "BB Sofortleistung 3", "in Höhe der vereinbarten Summe"),
+     "luftsport": (True, "BB 15", "auch als Pilot von Flugzeugen und Segelflugzeugen, ohne Kunstflug"),
+     "kriegsausland": (True, "AUB 5.1.3", "7 Tage"),
+     "leistung_ab_grad": (1, "AUB 2.1", None),
+     "gliedertaxe_hand": (55, "AUB 2.1.2.2.1", "verbesserte Gliedertaxe 70 % wählbar"),
+     "gliedertaxe_auge": (50, "AUB 2.1.2.2.1", "verbesserte Gliedertaxe 60 % wählbar"),
+     "invaliditaet_eintritt": (24, "BB 19", "bei Infektionen 39 Monate"),
+     "invaliditaet_feststellung": (24, "BB 19", None),
+     "bergungskosten": (100000, "Broschüre", "bis 100.000 €"),
+     "kosmetik": (100000, "Broschüre", "bis 100.000 €"),
+     "reha": (100000, "Broschüre", "Reha bis 100.000 €?"),
+     "mitwirkung": (40, "AUB 3", None),
+     "alkohol": (1.6, "BB 14", "nicht beim Führen von Kraftfahrzeugen"),
+     "innovationsklausel": (False, None, NG + "?"),
+     "mindeststandard_garantie": (False, None, NG + "?"),
+     "besserstellung_vorversicherer": (False, None, NG + "?"),
+     "kuendigungsverzicht": (False, None, NG + "?"),
+     "vorsorge": (True, "BB Vorsorge", "Familien-Vorsorge-Versicherung?"),
+     "beitragsfreiheit_kinder": (True, "AUB 11.6", "bis 18. Lebensjahr"),
+     "transparenz_ein_werk": (True, None, "AUB und Besondere Bedingungen in einem Dokument"),
+     "transparenz_uebersicht": (False, None, "nur Broschüre"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-unfall-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-unfall-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk(True)),
@@ -565,6 +603,7 @@ TARIFE = [
  T(id="sv-unfall-basis", gesellschaft="sv-sparkassenversicherung-gebaudeversicherung", anbieter="SV SparkassenVersicherung", produkt="SV PrivatSchutz Unfall", tarif="Basis", stufe="basis", quelle=SV_SRC, k=sv("basis")),
  T(id="sv-unfall-komfort", gesellschaft="sv-sparkassenversicherung-gebaudeversicherung", anbieter="SV SparkassenVersicherung", produkt="SV PrivatSchutz Unfall", tarif="Komfort", stufe="komfort", quelle=SV_SRC, k=sv("komfort")),
  T(id="sv-unfall-top", gesellschaft="sv-sparkassenversicherung-gebaudeversicherung", anbieter="SV SparkassenVersicherung", produkt="SV PrivatSchutz Unfall", tarif="Top", stufe="premium", quelle=SV_SRC, k=sv("top")),
+ T(id="lvm-unfall-basis", gesellschaft="lvm-sach", anbieter="LVM", produkt="Unfallversicherung", tarif="Basis", stufe="komfort", quelle=LVMU_SRC, k=lvmu()),
 ]
 
 def wandle(k):
