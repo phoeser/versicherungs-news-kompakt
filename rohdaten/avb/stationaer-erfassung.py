@@ -145,6 +145,69 @@ def uni():
      direktabrechnung=(False, None, NG),
      beitragsrueckerstattung=(True, "AVB § 4 (9)", "erfolgsabhängig"),
      transparenz_ein_werk=(False, None, "Tarif plus MB/KK und TB/KK"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+OTT_SRC = dict(url="https://assets.ottonova.de/root/TVB_Zusatzversicherung_Stationaer_1Bett-v3.pdf",
+               dokument="ottonova Krankenversicherung AG, Tarif- und Versicherungsbedingungen ottonova Klinik Einbett, Ausgabe 12/2021", stand="2021-12", abgerufen="2026-12-16")
+def ott():
+    P = "Klinik Einbett Ziff."
+    return basis(
+     zimmer=("einbett", P + " 3.1.1", "Ersatz 35 € je Tag ohne Einbettzimmer"),
+     chefarzt=(True, P + " 3.1.1/5.1.1", None),
+     ueber_hoechstsatz=(True, P + " 2.3.2", "mit Honorarvereinbarung bis 5,0-fach"),
+     freie_krankenhauswahl=(True, P + " 3.1.1", "§ 39 Abs. 2 SGB V"),
+     privatklinik=(False, P + " 3.1.2", "ohne GKV-Übernahme nur nach Zusage"),
+     ambulante_op=(True, P + " 3.3/3.4", "§ 115b und § 115a SGB V"),
+     rooming_in=(True, P + " 3.1.1", "Kinder unter 12"),
+     anschlussheilbehandlung=(True, P + " 3.2", "stationäre Reha erstattungsfähig"),
+     psychiatrie=(True, P + " 6.1.2", "keine Begrenzung, 8 Monate Wartezeit"),
+     weltweit=(False, P + " 2.3.3", "nur Deutschland"),
+     transport=(False, None, NG),
+     erstattung_quote=(100, P + " 3.1", "keine Quote genannt?"),
+     ersatztagegeld=(35, P + " 3.1.1", "ohne Einbettzimmer; 100 € ohne GKV-Leistung"),
+     selbstbehalt=(0, P + " 3.6", None),
+     ohne_jahreshoechstbetrag=(True, None, "kein Jahreshöchstbetrag genannt"),
+     wartezeit=(3, P + " 6.1.1", "8 Monate Entbindung/Psychotherapie"),
+     unfall_ohne_wartezeit=(True, P + " 6.1.1", None),
+     kein_gkv_vorleistungszwang=(True, P + " 3.1.2", "100 € Tagegeld bis 1.000 € je Fall ohne GKV-Leistung"),
+     keine_sonderausschluesse=(True, P + " 4.1", "übliche Ausschlüsse"),
+     kuendigungsverzicht=(True, P + " 15.1", None),
+     altersrueckstellungen=(O, P + " 9.1.4", "„soweit gebildet“?"),
+     optionsrecht=(False, P + " 12", "Tarifwechsel, Risikozuschlag möglich"),
+     direktabrechnung=(False, None, NG),
+     beitragsrueckerstattung=(False, None, NG),
+     transparenz_ein_werk=(True, None, "Tarif- und Versicherungsbedingungen in einem Dokument"), transparenz_uebersicht=(False, None, None))
+
+ENV_SRC = dict(url="https://tk.de/resource/blob/2172184/21421b792abc4c3abf4f783717cb4ea6/envivas-vertragsunterlagen-klinikflex-data-data.pdf",
+               dokument="Envivas Krankenversicherung AG, Tarif KlinikFlex (EV 308) mit AVB/KK 2024 (EV 100), Stand 04.24", stand="2024-04", abgerufen="2026-12-16")
+def env(stufe):
+    P = "KlinikFlex"
+    mx = stufe == "MAX"
+    return basis(
+     zimmer=("einbett" if mx else "zweibett", P + " B 1/B 2", None if mx else "Einbettzimmer nur 50 %"),
+     chefarzt=(True, P + " B 4/B 5", None),
+     ueber_hoechstsatz=(mx, P + " A 7", "mit Honorarvereinbarung" if mx else "bis GOÄ-Höchstsatz"),
+     freie_krankenhauswahl=(True, P + " B 9.1", "zugelassene Krankenhäuser mit GKV-Beteiligung"),
+     privatklinik=(mx, P + " B 9.2", "nur mit GKV- oder Kostenträgerbeteiligung" if mx else "nur in MAX"),
+     ambulante_op=(True, P + " B 7/B 15", "vor-/nachstationär 100 %, ambulante OP-Pauschale 300 €"),
+     rooming_in=(True, P + " B 14", None),
+     anschlussheilbehandlung=(True, P + " B", "AHB ohne Zusage" + (", Reha-Zuzahlung 10 € je Tag" if mx else "")),
+     psychiatrie=(True, "AVB § 4", "keine Begrenzung, 8 Monate Wartezeit"),
+     weltweit=(False, "AVB § 6", "EU/EWR/Schweiz, außerhalb Europas vorübergehend 12 Monate"),
+     transport=(mx, P + " B 11/B 13", "Zuzahlung und Wunschverlegung" if mx else "nur in MAX"),
+     erstattung_quote=(100, P + " B", None),
+     ersatztagegeld=(50, P + " B 8", "je 50 € bei Verzicht auf Wahlarzt oder Einzelzimmer"),
+     selbstbehalt=(0, P, None),
+     ohne_jahreshoechstbetrag=(True, P, "nur Grenzen je Fall für Pauschalen"),
+     wartezeit=(3, "AVB § 4", "8 Monate Entbindung/Psychotherapie"),
+     unfall_ohne_wartezeit=(True, "AVB § 4", None),
+     kein_gkv_vorleistungszwang=(False, P + " A 9 / B 9", "GKV-Beteiligung vorausgesetzt"),
+     keine_sonderausschluesse=(True, P + " A 2/A 13", "übliche Ausschlüsse"),
+     kuendigungsverzicht=(True, "AVB § 26 Abs. 1", None),
+     altersrueckstellungen=(True, "AVB §§ 12, 18", None),
+     optionsrecht=(True, P + " C", "bereits höchste Stufe; Ausbau bei GKV-Kürzungen" if mx else "Upgrade alle 3 Jahre und mit 49 ohne Prüfung"),
+     direktabrechnung=(True, "Kundeninformation Nr. 6", "Envivas Card"),
+     beitragsrueckerstattung=(True, "AVB § 10", "erfolgsabhängig"),
+     transparenz_ein_werk=(True, None, "Tarif, AVB und Kundeninformation in einem Heft"), transparenz_uebersicht=(True, None, "Informationsblatt"))
+
 
 TARIFE = [
  T(id="arag-stationaer-medklinik-1bett", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedKlinik", tarif="MedKlinik 1-Bett S", stufe="premium", quelle=ARAG_SRC, k=arag(1)),
@@ -152,6 +215,9 @@ TARIFE = [
  T(id="hallesche-stationaer-giga-clinic", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="GIGA.Clinic", tarif="GIGA.ClinicRi", stufe="premium", quelle=HAL_SRC, k=hal()),
  T(id="wgv-stationaer", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Krankenzusatzversicherung", tarif="Stationär", stufe="premium", quelle=WGV_SRC, k=wgv()),
  T(id="universa-stationaer-uni-sz-e", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-SZ", tarif="uni-SZ-E", stufe="premium", quelle=UNI_SRC, k=uni()),
+ T(id="ottonova-stationaer-klinik-einbett", gesellschaft="ottonova-kranken", anbieter="ottonova", produkt="Klinik", tarif="Klinik Einbett", stufe="premium", quelle=OTT_SRC, k=ott()),
+ T(id="envivas-stationaer-klinikflex-max", gesellschaft="envivas-kranken", anbieter="Envivas", produkt="KlinikFlex", tarif="KlinikFlex.MAX", stufe="premium", quelle=ENV_SRC, k=env("MAX")),
+ T(id="envivas-stationaer-klinikflex-m", gesellschaft="envivas-kranken", anbieter="Envivas", produkt="KlinikFlex", tarif="KlinikFlex.M", stufe="komfort", quelle=ENV_SRC, k=env("M")),
 ]
 
 def wandle(k):
