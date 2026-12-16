@@ -2949,6 +2949,278 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "envivas-zahn-zahnflex-max",
+   "gesellschaft": "envivas-kranken",
+   "anbieter": "Envivas",
+   "produkt": "ZahnFlex",
+   "tarif": "ZahnFlex.MAX",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://envivas.de/resource/blob/10484/03d636091bf9a8c5d0b9dfd45170e4e7/digitale-broschuere-zahnflex-data.pdf",
+    "dokument": "Envivas Krankenversicherung AG, Broschüre ZahnFlex mit Tarif ZahnFlex (EV 297 03.23), Informationsblatt (EV 298 03.23) und AVB (RB/KK 09, TB/KK 09)",
+    "stand": "2023-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 2.1",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 2.1",
+     "hinweis": "Inlays, Onlays, Verblendungen"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 2.2",
+     "hinweis": "100 % inkl. Wurzel- und Parodontalbehandlung"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 2.3"
+    },
+    "kfo_kinder": {
+     "wert": false,
+     "fundstelle": "ZahnFlex Nr. 2.4",
+     "hinweis": "nur im Kindertarif ZahnFlex.Kind"
+    },
+    "kfo_erwachsene": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 2.1/2.2",
+     "hinweis": "Gnathologie, Aufbissschienen"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 2.1",
+     "hinweis": "Narkose nur bei Angststörung"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "Informationsblatt",
+     "hinweis": "bis GOZ-Höchstsätze"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 2.1/2.2",
+     "hinweis": "50 %"
+    },
+    "ersatz_quote": {
+     "wert": 100,
+     "fundstelle": "ZahnFlex Nr. 2.1",
+     "hinweis": "inkl. GKV"
+    },
+    "behandlung_quote": {
+     "wert": 100,
+     "fundstelle": "ZahnFlex Nr. 2.2"
+    },
+    "prophylaxe_betrag": {
+     "wert": 175,
+     "fundstelle": "ZahnFlex Nr. 2.3"
+    },
+    "anfangsbegrenzung": {
+     "wert": 999999999,
+     "fundstelle": "Informationsblatt",
+     "hinweis": "keine Jahresgrenze"
+    },
+    "wartezeit": {
+     "wert": 8,
+     "fundstelle": "AVB Teil II § 3 Abs. 3"
+    },
+    "unfall_ohne_grenze": {
+     "wert": false,
+     "fundstelle": "AVB Teil II § 4 Abs. 1",
+     "pruefen": true,
+     "hinweis": "nur ohne Wartezeit, Jahresgrenze gilt"
+    },
+    "fehlende_zaehne": {
+     "wert": true,
+     "fundstelle": "Broschüre S. 12",
+     "hinweis": "bis 3 fehlende Zähne gegen Zuschlag"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "AVB § 5",
+     "hinweis": "begonnene/angeratene Behandlungen"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB Teil II § 12"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "AVB § 4 Abs. 7",
+     "hinweis": "nur Auskunft ab 2.000 €"
+    },
+    "ausland": {
+     "wert": false,
+     "fundstelle": "AVB Teil II § 2",
+     "hinweis": "Europa, außereuropäisch 3 Monate"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 3 / AVB Teil II § 10"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarif plus AVB"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Informationsblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "envivas-zahn-zahnflex-l",
+   "gesellschaft": "envivas-kranken",
+   "anbieter": "Envivas",
+   "produkt": "ZahnFlex",
+   "tarif": "ZahnFlex.L",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://envivas.de/resource/blob/10484/03d636091bf9a8c5d0b9dfd45170e4e7/digitale-broschuere-zahnflex-data.pdf",
+    "dokument": "Envivas Krankenversicherung AG, Broschüre ZahnFlex mit Tarif ZahnFlex (EV 297 03.23), Informationsblatt (EV 298 03.23) und AVB (RB/KK 09, TB/KK 09)",
+    "stand": "2023-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 2.1",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 2.1",
+     "hinweis": "Inlays, Onlays, Verblendungen"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 2.2",
+     "hinweis": "100 % inkl. Wurzel- und Parodontalbehandlung"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 2.3"
+    },
+    "kfo_kinder": {
+     "wert": false,
+     "fundstelle": "ZahnFlex Nr. 2.4",
+     "hinweis": "nur im Kindertarif ZahnFlex.Kind"
+    },
+    "kfo_erwachsene": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 2.1/2.2",
+     "hinweis": "Gnathologie, Aufbissschienen"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 2.1",
+     "hinweis": "Narkose nur bei Angststörung"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "Informationsblatt",
+     "hinweis": "bis GOZ-Höchstsätze"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 2.1/2.2",
+     "hinweis": "50 %"
+    },
+    "ersatz_quote": {
+     "wert": 100,
+     "fundstelle": "ZahnFlex Nr. 2.1",
+     "hinweis": "inkl. GKV"
+    },
+    "behandlung_quote": {
+     "wert": 100,
+     "fundstelle": "ZahnFlex Nr. 2.2"
+    },
+    "prophylaxe_betrag": {
+     "wert": 125,
+     "fundstelle": "ZahnFlex Nr. 2.3"
+    },
+    "anfangsbegrenzung": {
+     "wert": 8000,
+     "fundstelle": "Informationsblatt",
+     "hinweis": "2.000 € je Jahr dauerhaft"
+    },
+    "wartezeit": {
+     "wert": 8,
+     "fundstelle": "AVB Teil II § 3 Abs. 3"
+    },
+    "unfall_ohne_grenze": {
+     "wert": false,
+     "fundstelle": "AVB Teil II § 4 Abs. 1",
+     "pruefen": true,
+     "hinweis": "nur ohne Wartezeit, Jahresgrenze gilt"
+    },
+    "fehlende_zaehne": {
+     "wert": true,
+     "fundstelle": "Broschüre S. 12",
+     "hinweis": "bis 3 fehlende Zähne gegen Zuschlag"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "AVB § 5",
+     "hinweis": "begonnene/angeratene Behandlungen"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB Teil II § 12"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "AVB § 4 Abs. 7",
+     "hinweis": "nur Auskunft ab 2.000 €"
+    },
+    "ausland": {
+     "wert": false,
+     "fundstelle": "AVB Teil II § 2",
+     "hinweis": "Europa, außereuropäisch 3 Monate"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "ZahnFlex Nr. 3 / AVB Teil II § 10"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarif plus AVB"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Informationsblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

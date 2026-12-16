@@ -325,6 +325,39 @@ def sdk(q):
      altersrueckstellungen=(False, P + " III.1", "Schadenversicherung, Altersgruppen"),
      beitragsfrei_bei_kind=(False, P + " III.1 Abs. 3", "Kinderbeitrag"),
      transparenz_ein_werk=(True, None, "AVB Teil I und II in einem Heft"), transparenz_uebersicht=(True, None, "Leistungsübersicht"))
+ENV_SRC = dict(url="https://envivas.de/resource/blob/10484/03d636091bf9a8c5d0b9dfd45170e4e7/digitale-broschuere-zahnflex-data.pdf",
+               dokument="Envivas Krankenversicherung AG, Broschüre ZahnFlex mit Tarif ZahnFlex (EV 297 03.23), Informationsblatt (EV 298 03.23) und AVB (RB/KK 09, TB/KK 09)", stand="2023-03", abgerufen="2026-12-16")
+def env(stufe):
+    P = "ZahnFlex Nr."
+    jahr = {"MAX": U, "XL": 4000, "L": 2000}[stufe]
+    pzr = {"MAX": 175, "XL": 150, "L": 125}[stufe]
+    return basis(
+     implantate=(True, P + " 2.1", "keine Anzahlbegrenzung"),
+     inlays=(True, P + " 2.1", "Inlays, Onlays, Verblendungen"),
+     zahnbehandlung=(True, P + " 2.2", "100 % inkl. Wurzel- und Parodontalbehandlung"),
+     prophylaxe=(True, P + " 2.3", None),
+     kfo_kinder=(False, P + " 2.4", "nur im Kindertarif ZahnFlex.Kind"),
+     kfo_erwachsene=(False, None, NG),
+     funktionsanalyse=(True, P + " 2.1/2.2", "Gnathologie, Aufbissschienen"),
+     knochenaufbau=(True, P + " 2.1", "Narkose nur bei Angststörung"),
+     goz_hoechstsatz=(False, "Informationsblatt", "bis GOZ-Höchstsätze"),
+     ohne_gkv_vorleistung=(True, P + " 2.1/2.2", "50 %"),
+     ersatz_quote=(100, P + " 2.1", "inkl. GKV"),
+     behandlung_quote=(100, P + " 2.2", None),
+     prophylaxe_betrag=(pzr, P + " 2.3", None),
+     anfangsbegrenzung=(U if jahr == U else jahr * 4, "Informationsblatt",
+                        "keine Jahresgrenze" if jahr == U else f"{jahr:,} € je Jahr dauerhaft".replace(",", ".")),
+     wartezeit=(8, "AVB Teil II § 3 Abs. 3", None),
+     unfall_ohne_grenze=(False, "AVB Teil II § 4 Abs. 1", "nur ohne Wartezeit, Jahresgrenze gilt?"),
+     fehlende_zaehne=(True, "Broschüre S. 12", "bis 3 fehlende Zähne gegen Zuschlag"),
+     laufende_behandlung_info=(True, "AVB § 5", "begonnene/angeratene Behandlungen"),
+     kuendigungsverzicht=(True, "AVB Teil II § 12", None),
+     kein_hkp_zwang=(True, "AVB § 4 Abs. 7", "nur Auskunft ab 2.000 €"),
+     ausland=(False, "AVB Teil II § 2", "Europa, außereuropäisch 3 Monate"),
+     altersrueckstellungen=(True, P + " 3 / AVB Teil II § 10", None),
+     beitragsfrei_bei_kind=(False, None, NG),
+     transparenz_ein_werk=(False, None, "Tarif plus AVB"), transparenz_uebersicht=(True, None, "Informationsblatt"))
+
 
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
@@ -348,6 +381,8 @@ TARIFE = [
  T(id="sdk-zahn-zp7", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="Zahn-Zusatzversicherung ZP", tarif="ZP7", stufe="basis", quelle=SDK_SRC, k=sdk(70)),
  T(id="sdk-zahn-zp9", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="Zahn-Zusatzversicherung ZP", tarif="ZP9", stufe="komfort", quelle=SDK_SRC, k=sdk(90)),
  T(id="sdk-zahn-zp1", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="Zahn-Zusatzversicherung ZP", tarif="ZP1", stufe="premium", quelle=SDK_SRC, k=sdk(100)),
+ T(id="envivas-zahn-zahnflex-max", gesellschaft="envivas-kranken", anbieter="Envivas", produkt="ZahnFlex", tarif="ZahnFlex.MAX", stufe="premium", quelle=ENV_SRC, k=env("MAX")),
+ T(id="envivas-zahn-zahnflex-l", gesellschaft="envivas-kranken", anbieter="Envivas", produkt="ZahnFlex", tarif="ZahnFlex.L", stufe="komfort", quelle=ENV_SRC, k=env("L")),
 ]
 
 def wandle(k):
