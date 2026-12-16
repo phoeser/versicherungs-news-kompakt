@@ -3136,6 +3136,724 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "lvm-kfz",
+   "gesellschaft": "lvm-sach",
+   "anbieter": "LVM",
+   "produkt": "Kfz-Versicherung",
+   "tarif": "Kasko",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.lvm.de/dam/jcr:7ab82ff3-4f1f-45f8-a27b-38e37011a494/041-kfz-w4141.75e2b068f13384de49ef5e98c1942463.pdf",
+    "dokument": "LVM Kraftfahrtversicherung, Broschüre W 4141 (11/2026)",
+    "stand": "2026-11",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "W 4141 Kasko",
+     "hinweis": "außer bei Diebstahl oder Alkohol"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "W 4141 Teilkasko",
+     "hinweis": "Tiere aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "W 4141 Teilkasko",
+     "hinweis": "Lawinen, Dachlawinen, Muren"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "W 4141 Teilkasko",
+     "hinweis": "Verkabelung unbegrenzt, Folgeschäden bis 10.000 € (E-Auto 20.000 €)"
+    },
+    "akku_allgefahren": {
+     "wert": true,
+     "fundstelle": "W 4141 E-Auto",
+     "hinweis": "Vollkasko für E-Autos, außer Alterung/Materialfehler"
+    },
+    "ladekabel_wallbox": {
+     "wert": true,
+     "fundstelle": "W 4141 E-Auto",
+     "hinweis": "Ladekabel mitversichert, Wallbox bis 3.000 €"
+    },
+    "schluesselverlust": {
+     "wert": null,
+     "hinweis": "nur Direkthilfe im Schutzbrief genannt"
+    },
+    "gap": {
+     "wert": true,
+     "fundstelle": "W 4141 Vollkasko",
+     "hinweis": "Ergänzungskasko für Leasing/Finanzierung"
+    },
+    "mallorca": {
+     "wert": false,
+     "fundstelle": "W 4141 AutoPlus",
+     "hinweis": "nur mit AutoPlus"
+    },
+    "auslandsschadenschutz": {
+     "wert": false,
+     "fundstelle": "W 4141",
+     "hinweis": "Baustein AuslandPlus"
+    },
+    "eigenschaden": {
+     "wert": false,
+     "fundstelle": "W 4141 AutoPlus",
+     "hinweis": "nur mit AutoPlus"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "W 4141",
+     "hinweis": "Baustein FahrerKasko"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "W 4141",
+     "hinweis": "100 Mio. €, Personenschäden 15 Mio. € je Person"
+    },
+    "neuwert": {
+     "wert": 36,
+     "fundstelle": "W 4141 Kasko",
+     "hinweis": "Neupreiserstattung bei Totalschaden/Diebstahl, Ersterwerber"
+    },
+    "kaufpreis": {
+     "wert": 24,
+     "fundstelle": "W 4141 Vollkasko",
+     "hinweis": "Kaufwertentschädigung"
+    },
+    "marder": {
+     "wert": 10000,
+     "fundstelle": "W 4141 Teilkasko",
+     "hinweis": "Tierbiss unbegrenzt, Folgeschäden bis 10.000 € (E-Auto 20.000 €)"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "W 4141",
+     "pruefen": true,
+     "hinweis": "keine Werkstattbindung genannt"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "W 4141",
+     "hinweis": "Baustein RabattSchutz"
+    },
+    "schutzbrief": {
+     "wert": false,
+     "fundstelle": "W 4141 AutoPlus",
+     "hinweis": "nur mit AutoPlus"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "W 4141",
+     "hinweis": "LVM-Update-Garantie"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": false,
+     "fundstelle": "W 4141",
+     "pruefen": true,
+     "hinweis": "nur über SchadenService-Werkstatt"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB K 050 nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Broschüre W 4141 mit Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "lvm-kfz-autoplus",
+   "gesellschaft": "lvm-sach",
+   "anbieter": "LVM",
+   "produkt": "Kfz-Versicherung",
+   "tarif": "Kasko mit AutoPlus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.lvm.de/dam/jcr:7ab82ff3-4f1f-45f8-a27b-38e37011a494/041-kfz-w4141.75e2b068f13384de49ef5e98c1942463.pdf",
+    "dokument": "LVM Kraftfahrtversicherung, Broschüre W 4141 (11/2026)",
+    "stand": "2026-11",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "W 4141 Kasko",
+     "hinweis": "außer bei Diebstahl oder Alkohol"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "W 4141 Teilkasko",
+     "hinweis": "Tiere aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "W 4141 Teilkasko",
+     "hinweis": "Lawinen, Dachlawinen, Muren"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "W 4141 Teilkasko",
+     "hinweis": "Verkabelung unbegrenzt, Folgeschäden bis 10.000 € (E-Auto 20.000 €)"
+    },
+    "akku_allgefahren": {
+     "wert": true,
+     "fundstelle": "W 4141 E-Auto",
+     "hinweis": "Vollkasko für E-Autos, außer Alterung/Materialfehler"
+    },
+    "ladekabel_wallbox": {
+     "wert": true,
+     "fundstelle": "W 4141 E-Auto",
+     "hinweis": "Ladekabel mitversichert, Wallbox bis 3.000 €"
+    },
+    "schluesselverlust": {
+     "wert": null,
+     "hinweis": "nur Direkthilfe im Schutzbrief genannt"
+    },
+    "gap": {
+     "wert": true,
+     "fundstelle": "W 4141 Vollkasko",
+     "hinweis": "Ergänzungskasko für Leasing/Finanzierung"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "W 4141 AutoPlus"
+    },
+    "auslandsschadenschutz": {
+     "wert": false,
+     "fundstelle": "W 4141",
+     "hinweis": "Baustein AuslandPlus"
+    },
+    "eigenschaden": {
+     "wert": true,
+     "fundstelle": "W 4141 AutoPlus",
+     "hinweis": "bis 100.000 €, 500 € SB"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "W 4141",
+     "hinweis": "Baustein FahrerKasko"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "W 4141",
+     "hinweis": "100 Mio. €, Personenschäden 15 Mio. € je Person"
+    },
+    "neuwert": {
+     "wert": 36,
+     "fundstelle": "W 4141 Kasko",
+     "hinweis": "Neupreiserstattung bei Totalschaden/Diebstahl, Ersterwerber"
+    },
+    "kaufpreis": {
+     "wert": 24,
+     "fundstelle": "W 4141 Vollkasko",
+     "hinweis": "Kaufwertentschädigung"
+    },
+    "marder": {
+     "wert": 10000,
+     "fundstelle": "W 4141 Teilkasko",
+     "hinweis": "Tierbiss unbegrenzt, Folgeschäden bis 10.000 € (E-Auto 20.000 €)"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "W 4141",
+     "pruefen": true,
+     "hinweis": "keine Werkstattbindung genannt"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "W 4141",
+     "hinweis": "Baustein RabattSchutz"
+    },
+    "schutzbrief": {
+     "wert": true,
+     "fundstelle": "W 4141 AutoPlus"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "W 4141",
+     "hinweis": "LVM-Update-Garantie"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": true,
+     "fundstelle": "W 4141",
+     "hinweis": "Mietwagen im Schutzbrief"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB K 050 nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Broschüre W 4141 mit Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "verti-kfz-basis",
+   "gesellschaft": "verti-versicherung",
+   "anbieter": "Verti",
+   "produkt": "Autoversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.verti.de/autoversicherung/",
+    "dokument": "Verti Autoversicherung Basis/Klassik/Premium: Leistungstabelle auf verti.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "tierkollision": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nur Haarwild"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Lawinen"
+    },
+    "kurzschluss_folge": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "akku_allgefahren": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schluesselverlust": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "gap": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mallorca": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "fahrerschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "100 Mio. € pauschal, Personenschäden 15 Mio. €"
+    },
+    "neuwert": {
+     "wert": 12,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kaufpreis": {
+     "wert": 0,
+     "fundstelle": "Leistungstabelle"
+    },
+    "marder": {
+     "wert": 0,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Folgeschäden nach Tierbiss"
+    },
+    "zubehoer": {
+     "wert": 1000,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "fest verbaute Fahrzeugteile"
+    },
+    "werkstattfrei": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle Basis/Klassik/Premium auf verti.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "verti-kfz-klassik",
+   "gesellschaft": "verti-versicherung",
+   "anbieter": "Verti",
+   "produkt": "Autoversicherung",
+   "tarif": "Klassik",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.verti.de/autoversicherung/",
+    "dokument": "Verti Autoversicherung Basis/Klassik/Premium: Leistungstabelle auf verti.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tiere aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Lawinen"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "akku_allgefahren": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schluesselverlust": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "gap": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "fahrerschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "100 Mio. € pauschal, Personenschäden 15 Mio. €"
+    },
+    "neuwert": {
+     "wert": 18,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kaufpreis": {
+     "wert": 18,
+     "fundstelle": "Leistungstabelle"
+    },
+    "marder": {
+     "wert": 10000,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Folgeschäden nach Tierbiss"
+    },
+    "zubehoer": {
+     "wert": 999999999,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "fest verbaute Fahrzeugteile"
+    },
+    "werkstattfrei": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle Basis/Klassik/Premium auf verti.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "verti-kfz-premium",
+   "gesellschaft": "verti-versicherung",
+   "anbieter": "Verti",
+   "produkt": "Autoversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.verti.de/autoversicherung/",
+    "dokument": "Verti Autoversicherung Basis/Klassik/Premium: Leistungstabelle auf verti.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tiere aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Lawinen"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "akku_allgefahren": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Schlossänderungskosten bei Entwendung"
+    },
+    "gap": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "fahrerschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "100 Mio. € pauschal, Personenschäden 15 Mio. €"
+    },
+    "neuwert": {
+     "wert": 36,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kaufpreis": {
+     "wert": 36,
+     "fundstelle": "Leistungstabelle"
+    },
+    "marder": {
+     "wert": 25000,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Folgeschäden nach Tierbiss"
+    },
+    "zubehoer": {
+     "wert": 999999999,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "fest verbaute Fahrzeugteile"
+    },
+    "werkstattfrei": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Leihwagen nach Unfall"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle Basis/Klassik/Premium auf verti.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
