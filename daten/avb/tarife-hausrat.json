@@ -10690,6 +10690,513 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "concordia-hausrat-basis",
+   "gesellschaft": "concordia-versicherung",
+   "anbieter": "Concordia",
+   "produkt": "Hausratversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.concordia.de/fileadmin/user_upload/Website/Unternehmen/Dateien/Umwelt-Nachhaltigkeit/VH-210-2023-07.pdf",
+    "dokument": "Concordia Kundeninformation zu Ihrer Hausratversicherung (VH-210-2023-07): Pauschaldeklaration Sorglos/Basis-Plus/Basis, VHB 2021, Besondere Bedingungen",
+    "stand": "2023-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration II.2",
+     "hinweis": "nur soweit vereinbart"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration III.35",
+     "hinweis": "nur soweit vereinbart"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration III.34",
+     "hinweis": "nicht versichert"
+    },
+    "einfacher_diebstahl": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration III.41",
+     "hinweis": "nicht versichert"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration III.32",
+     "hinweis": "nicht versichert"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration III.70",
+     "hinweis": "nur mit Baustein Internet"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration III.22",
+     "hinweis": "nicht versichert"
+    },
+    "sengschaeden": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration III.29",
+     "hinweis": "nicht versichert"
+    },
+    "rauch_russ": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration II.7",
+     "hinweis": "nicht versichert"
+    },
+    "anprall": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration II.7",
+     "hinweis": "nicht versichert"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration II.4"
+    },
+    "gefriergut": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration III.21",
+     "hinweis": "nicht versichert"
+    },
+    "rueckreise": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration III.14",
+     "hinweis": "nicht versichert"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration II.6",
+     "hinweis": "nur soweit vereinbart"
+    },
+    "wertsachen": {
+     "wert": 20,
+     "fundstelle": "Pauschaldeklaration III.61"
+    },
+    "bargeld": {
+     "wert": 1200,
+     "fundstelle": "Pauschaldeklaration III.61"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "aussenversicherung": {
+     "wert": 10,
+     "fundstelle": "Pauschaldeklaration III.53"
+    },
+    "aussen_dauer": {
+     "wert": 3,
+     "fundstelle": "Pauschaldeklaration III.54"
+    },
+    "hotelkosten": {
+     "wert": 100,
+     "fundstelle": "Pauschaldeklaration III.2",
+     "hinweis": "1 ‰ der VS je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 0,
+     "fundstelle": "Pauschaldeklaration II.8",
+     "hinweis": "nicht versichert"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.58",
+     "hinweis": "soweit vereinbart"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "Pauschaldeklaration III.60"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 2021 B 14",
+     "hinweis": "Kündigung nach Versicherungsfall nicht abbedungen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB plus Besondere Bedingungen je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Pauschaldeklaration mit allen Grenzen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "concordia-hausrat-basis-plus",
+   "gesellschaft": "concordia-versicherung",
+   "anbieter": "Concordia",
+   "produkt": "Hausratversicherung",
+   "tarif": "Basis-Plus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.concordia.de/fileadmin/user_upload/Website/Unternehmen/Dateien/Umwelt-Nachhaltigkeit/VH-210-2023-07.pdf",
+    "dokument": "Concordia Kundeninformation zu Ihrer Hausratversicherung (VH-210-2023-07): Pauschaldeklaration Sorglos/Basis-Plus/Basis, VHB 2021, Besondere Bedingungen",
+    "stand": "2023-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration II.2",
+     "hinweis": "nur soweit vereinbart"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration III.35",
+     "hinweis": "nur soweit vereinbart"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.34",
+     "hinweis": "bis 2.000 €, ohne Wertsachen"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.41",
+     "hinweis": "Gartenmöbel u. a. bis 2.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration III.32",
+     "hinweis": "nicht versichert"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration III.70",
+     "hinweis": "nur mit Baustein Internet"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.22",
+     "hinweis": "bis 1.500 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.29",
+     "hinweis": "bis 1.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration II.7"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration II.7"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration II.4"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.21",
+     "hinweis": "bis 2.000 €, öffentliche Stromversorgung"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.14",
+     "hinweis": "ab 5.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration II.6",
+     "hinweis": "nur soweit vereinbart"
+    },
+    "wertsachen": {
+     "wert": 20,
+     "fundstelle": "Pauschaldeklaration III.61"
+    },
+    "bargeld": {
+     "wert": 1500,
+     "fundstelle": "Pauschaldeklaration III.61"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "aussenversicherung": {
+     "wert": 30.8,
+     "fundstelle": "Pauschaldeklaration III.53",
+     "hinweis": "bis 20.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "Pauschaldeklaration III.54"
+    },
+    "hotelkosten": {
+     "wert": 150,
+     "fundstelle": "Pauschaldeklaration III.2",
+     "hinweis": "2 ‰ der VS je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 2000,
+     "fundstelle": "Pauschaldeklaration III.34"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 7.7,
+     "fundstelle": "Pauschaldeklaration II.8",
+     "hinweis": "bis 5.000 € Gesamtschaden"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.58",
+     "hinweis": "soweit vereinbart"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.65",
+     "hinweis": "Leistungsverbesserungs-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "Pauschaldeklaration III.60"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 2021 B 14",
+     "hinweis": "Kündigung nach Versicherungsfall nicht abbedungen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB plus Besondere Bedingungen je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Pauschaldeklaration mit allen Grenzen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "concordia-hausrat-sorglos",
+   "gesellschaft": "concordia-versicherung",
+   "anbieter": "Concordia",
+   "produkt": "Hausratversicherung",
+   "tarif": "Sorglos",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.concordia.de/fileadmin/user_upload/Website/Unternehmen/Dateien/Umwelt-Nachhaltigkeit/VH-210-2023-07.pdf",
+    "dokument": "Concordia Kundeninformation zu Ihrer Hausratversicherung (VH-210-2023-07): Pauschaldeklaration Sorglos/Basis-Plus/Basis, VHB 2021, Besondere Bedingungen",
+    "stand": "2023-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration II.2"
+    },
+    "fahrrad": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.35",
+     "hinweis": "je Fahrrad bis 1 % der VS"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.34",
+     "hinweis": "weltweit bis 3.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.41",
+     "hinweis": "bis 5.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.32",
+     "hinweis": "in der Wohnung bis 5.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration III.70",
+     "hinweis": "nur mit Baustein Internet"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.22",
+     "hinweis": "bis 2.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.29"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration II.7"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration II.7"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration II.4"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.21",
+     "hinweis": "bis 2.000 €, auch technisches Versagen"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.14",
+     "hinweis": "ab 5.000 € Schaden, auch Dienstreisen"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Pauschaldeklaration II.6",
+     "hinweis": "nur soweit vereinbart"
+    },
+    "wertsachen": {
+     "wert": 40,
+     "fundstelle": "Pauschaldeklaration III.61"
+    },
+    "bargeld": {
+     "wert": 2000,
+     "fundstelle": "Pauschaldeklaration III.61"
+    },
+    "fahrrad_summe": {
+     "wert": 1,
+     "fundstelle": "Pauschaldeklaration III.35",
+     "hinweis": "je Fahrrad"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Pauschaldeklaration",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 46.2,
+     "fundstelle": "Pauschaldeklaration III.53",
+     "hinweis": "bis 30.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Pauschaldeklaration III.54"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "Pauschaldeklaration III.2",
+     "hinweis": "2 ‰ der VS je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 3000,
+     "fundstelle": "Pauschaldeklaration III.34"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Pauschaldeklaration II.8",
+     "hinweis": "ohne Begrenzung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.58"
+    },
+    "fahrrad_nachtzeit": {
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.65",
+     "hinweis": "Leistungsverbesserungs-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.66",
+     "hinweis": "Leistungs-Garantie gegenüber GDV-Musterbedingungen"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "Pauschaldeklaration III.68",
+     "hinweis": "Besserstellungs-Garantie"
+    },
+    "umzug": {
+     "wert": 6,
+     "fundstelle": "Pauschaldeklaration III.60"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 2021 B 14",
+     "hinweis": "Kündigung nach Versicherungsfall nicht abbedungen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB plus Besondere Bedingungen je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Pauschaldeklaration mit allen Grenzen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
