@@ -713,6 +713,857 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "ruv-kfz-classic",
+   "gesellschaft": "r-und-v-allgemeine-versicherung",
+   "anbieter": "R+V",
+   "produkt": "KfzPolice",
+   "tarif": "classic",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.ruv.de/kfz-versicherung/versicherungsvergleich",
+    "dokument": "R+V KfzPolice classic/comfort/premium: Leistungstabelle auf ruv.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "tierkollision": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nur Haarwild"
+    },
+    "elementar_erweitert": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kurzschluss_folge": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "akku_allgefahren": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schluesselverlust": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "gap": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrerschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Personenschäden max. 12 Mio. €"
+    },
+    "neuwert": {
+     "wert": 0,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kaufpreis": {
+     "wert": 0,
+     "fundstelle": "Leistungstabelle"
+    },
+    "marder": {
+     "wert": 0,
+     "fundstelle": "Leistungstabelle"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "werkstattfrei": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle auf ruv.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ruv-kfz-comfort",
+   "gesellschaft": "r-und-v-allgemeine-versicherung",
+   "anbieter": "R+V",
+   "produkt": "KfzPolice",
+   "tarif": "comfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.ruv.de/kfz-versicherung/versicherungsvergleich",
+    "dokument": "R+V KfzPolice classic/comfort/premium: Leistungstabelle auf ruv.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "elementar_erweitert": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 500 €"
+    },
+    "akku_allgefahren": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schluesselverlust": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "gap": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrerschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Personenschäden max. 15 Mio. €"
+    },
+    "neuwert": {
+     "wert": 12,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kaufpreis": {
+     "wert": 12,
+     "fundstelle": "Leistungstabelle"
+    },
+    "marder": {
+     "wert": 3000,
+     "fundstelle": "Leistungstabelle"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "werkstattfrei": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle auf ruv.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ruv-kfz-premium",
+   "gesellschaft": "r-und-v-allgemeine-versicherung",
+   "anbieter": "R+V",
+   "produkt": "KfzPolice",
+   "tarif": "premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.ruv.de/kfz-versicherung/versicherungsvergleich",
+    "dokument": "R+V KfzPolice classic/comfort/premium: Leistungstabelle auf ruv.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Vulkan, Erdbeben, Erdsenkung, Muren"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 3.000 €"
+    },
+    "akku_allgefahren": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "gap": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrerschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Personenschäden max. 16 Mio. €"
+    },
+    "neuwert": {
+     "wert": 30,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kaufpreis": {
+     "wert": 24,
+     "fundstelle": "Leistungstabelle"
+    },
+    "marder": {
+     "wert": 5000,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "unmittelbare Schäden unbegrenzt, Folgeschäden bis 5.000 €"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "werkstattfrei": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Mobilitätspauschale"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle auf ruv.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "adac-kfz-basis",
+   "gesellschaft": "adac-autoversicherung",
+   "anbieter": "ADAC",
+   "produkt": "Autoversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.adac.de/produkte/versicherungen/autoversicherung/tarife-und-leistungen/",
+    "dokument": "ADAC Autoversicherung Basis/Komfort/Premium: Leistungstabellen auf adac.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tiere aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "pruefen": true,
+     "hinweis": "Elementarschäden und Naturkatastrophen"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "zzgl. Folgeschaden"
+    },
+    "akku_allgefahren": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "pruefen": true,
+     "hinweis": "Elektro-Hybrid-Leistungen"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht einzeln angegeben"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Diebstahl inkl. Schlossaustausch"
+    },
+    "gap": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Leasing-Differenzdeckung"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nicht buchbar"
+    },
+    "eigenschaden": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nicht buchbar"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Personenschäden max. 15 Mio. €"
+    },
+    "neuwert": {
+     "wert": 12,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Neu-/Kaufpreisentschädigung"
+    },
+    "kaufpreis": {
+     "wert": 12,
+     "fundstelle": "Leistungstabelle"
+    },
+    "marder": {
+     "wert": null,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tierbiss zzgl. Folgeschäden, Summe nicht angegeben"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Werkstattbonus optional"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nicht buchbar"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabellen auf adac.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "mit Erläuterungen je Leistung"
+    }
+   }
+  },
+  {
+   "id": "adac-kfz-komfort",
+   "gesellschaft": "adac-autoversicherung",
+   "anbieter": "ADAC",
+   "produkt": "Autoversicherung",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.adac.de/produkte/versicherungen/autoversicherung/tarife-und-leistungen/",
+    "dokument": "ADAC Autoversicherung Basis/Komfort/Premium: Leistungstabellen auf adac.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tiere aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "pruefen": true,
+     "hinweis": "Elementarschäden und Naturkatastrophen"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "zzgl. Folgeschaden"
+    },
+    "akku_allgefahren": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "pruefen": true,
+     "hinweis": "Elektro-Hybrid-Leistungen"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht einzeln angegeben"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Diebstahl inkl. Schlossaustausch"
+    },
+    "gap": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Leasing-Differenzdeckung"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Baustein"
+    },
+    "eigenschaden": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 100.000 €"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Baustein"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Personenschäden max. 15 Mio. €"
+    },
+    "neuwert": {
+     "wert": 24,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Neu-/Kaufpreisentschädigung"
+    },
+    "kaufpreis": {
+     "wert": 24,
+     "fundstelle": "Leistungstabelle"
+    },
+    "marder": {
+     "wert": null,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tierbiss zzgl. Folgeschäden, Summe nicht angegeben"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Werkstattbonus optional"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Baustein"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabellen auf adac.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "mit Erläuterungen je Leistung"
+    }
+   }
+  },
+  {
+   "id": "adac-kfz-premium",
+   "gesellschaft": "adac-autoversicherung",
+   "anbieter": "ADAC",
+   "produkt": "Autoversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.adac.de/produkte/versicherungen/autoversicherung/tarife-und-leistungen/",
+    "dokument": "ADAC Autoversicherung Basis/Komfort/Premium: Leistungstabellen auf adac.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tiere aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "pruefen": true,
+     "hinweis": "Elementarschäden und Naturkatastrophen"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "zzgl. Folgeschaden"
+    },
+    "akku_allgefahren": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "pruefen": true,
+     "hinweis": "Elektro-Hybrid-Leistungen"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht einzeln angegeben"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Diebstahl inkl. Schlossaustausch"
+    },
+    "gap": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Leasing-Differenzdeckung"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Baustein"
+    },
+    "eigenschaden": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 200.000 €"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Baustein"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Personenschäden max. 15 Mio. €"
+    },
+    "neuwert": {
+     "wert": 36,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Neu-/Kaufpreisentschädigung"
+    },
+    "kaufpreis": {
+     "wert": 36,
+     "fundstelle": "Leistungstabelle"
+    },
+    "marder": {
+     "wert": null,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tierbiss zzgl. Folgeschäden, Summe nicht angegeben"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Werkstattbonus optional"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Baustein"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabellen auf adac.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "mit Erläuterungen je Leistung"
+    }
+   }
   }
  ]
 }

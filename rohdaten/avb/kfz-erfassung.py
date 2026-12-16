@@ -82,12 +82,92 @@ def vghk(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+RUVK_SRC = dict(url="https://www.ruv.de/kfz-versicherung/versicherungsvergleich",
+                dokument="R+V KfzPolice classic/comfort/premium: Leistungstabelle auf ruv.de", stand="2026", abgerufen="2026-12-16")
+def ruvk(st):
+    c, k = st == "classic", st == "comfort"
+    S = lambda x, y, z: x if c else (y if k else z)
+    return {
+     "grobe_fahrlaessigkeit": (not c, "Leistungstabelle", None),
+     "tierkollision": (not c, "Leistungstabelle", S("nur Haarwild", None, None)),
+     "elementar_erweitert": (S(False, False, True), "Leistungstabelle", S(None, None, "Vulkan, Erdbeben, Erdsenkung, Muren")),
+     "kurzschluss_folge": (not c, "Leistungstabelle", S(None, "bis 500 €", "bis 3.000 €")),
+     "akku_allgefahren": (O, None, "nicht angegeben"),
+     "ladekabel_wallbox": (O, None, "nicht angegeben"),
+     "schluesselverlust": (S(False, False, True), "Leistungstabelle", None),
+     "gap": (O, None, "nicht angegeben"),
+     "mallorca": (True, "Leistungstabelle", None),
+     "auslandsschadenschutz": (O, None, "nicht angegeben"),
+     "eigenschaden": (O, None, "nicht angegeben"),
+     "fahrerschutz": (O, None, "nicht angegeben"),
+     "deckungssumme": (100, "Leistungstabelle", S("Personenschäden max. 12 Mio. €", "Personenschäden max. 15 Mio. €", "Personenschäden max. 16 Mio. €")),
+     "neuwert": (S(0, 12, 30), "Leistungstabelle", None),
+     "kaufpreis": (S(0, 12, 24), "Leistungstabelle", None),
+     "marder": (S(0, 3000, 5000), "Leistungstabelle", S(None, None, "unmittelbare Schäden unbegrenzt, Folgeschäden bis 5.000 €")),
+     "zubehoer": (O, None, "nicht angegeben"),
+     "werkstattfrei": (O, None, "nicht angegeben"),
+     "abschlepp_verzicht": (O, None, "nicht angegeben"),
+     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
+     "fremdfahrer": (O, None, "nicht angegeben"),
+     "rabattschutz": (O, None, "nicht angegeben"),
+     "schutzbrief": (O, None, "nicht angegeben"),
+     "innovationsklausel": (O, None, "nicht angegeben"),
+     "besserstellung": (O, None, "nicht angegeben"),
+     "ersatzfahrzeug": (S(False, False, True), "Leistungstabelle", S(None, None, "Mobilitätspauschale")),
+     "transparenz_ein_werk": (O, None, "AKB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Leistungstabelle auf ruv.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+ADACK_SRC = dict(url="https://www.adac.de/produkte/versicherungen/autoversicherung/tarife-und-leistungen/",
+                dokument="ADAC Autoversicherung Basis/Komfort/Premium: Leistungstabellen auf adac.de", stand="2026", abgerufen="2026-12-16")
+def adack(st):
+    b, k = st == "basis", st == "komfort"
+    S = lambda x, y, z: x if b else (y if k else z)
+    return {
+     "grobe_fahrlaessigkeit": (True, "Leistungstabelle", None),
+     "tierkollision": (True, "Leistungstabelle", "Tiere aller Art"),
+     "elementar_erweitert": (True, "Leistungstabelle", "Elementarschäden und Naturkatastrophen?"),
+     "kurzschluss_folge": (True, "Leistungstabelle", "zzgl. Folgeschaden"),
+     "akku_allgefahren": (not b, "Leistungstabelle", "Elektro-Hybrid-Leistungen?"),
+     "ladekabel_wallbox": (O, None, "nicht einzeln angegeben"),
+     "schluesselverlust": (True, "Leistungstabelle", "Diebstahl inkl. Schlossaustausch"),
+     "gap": (not b, "Leistungstabelle", "Leasing-Differenzdeckung"),
+     "mallorca": (True, "Leistungstabelle", None),
+     "auslandsschadenschutz": (False, "Leistungstabelle", S("nicht buchbar", "Baustein", "Baustein")),
+     "eigenschaden": (not b, "Leistungstabelle", S(None, "bis 100.000 €", "bis 200.000 €")),
+     "fahrerschutz": (False, "Leistungstabelle", S("nicht buchbar", "Baustein", "Baustein")),
+     "deckungssumme": (100, "Leistungstabelle", "Personenschäden max. 15 Mio. €"),
+     "neuwert": (S(12, 24, 36), "Leistungstabelle", "Neu-/Kaufpreisentschädigung"),
+     "kaufpreis": (S(12, 24, 36), "Leistungstabelle", None),
+     "marder": (O, "Leistungstabelle", "Tierbiss zzgl. Folgeschäden, Summe nicht angegeben"),
+     "zubehoer": (O, None, "nicht angegeben"),
+     "werkstattfrei": (True, "Leistungstabelle", "Werkstattbonus optional"),
+     "abschlepp_verzicht": (O, None, "nicht angegeben"),
+     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
+     "fremdfahrer": (O, None, "nicht angegeben"),
+     "rabattschutz": (False, "Leistungstabelle", S("nicht buchbar", "Baustein", "Baustein")),
+     "schutzbrief": (O, None, "nicht angegeben"),
+     "innovationsklausel": (O, None, "nicht angegeben"),
+     "besserstellung": (O, None, "nicht angegeben"),
+     "ersatzfahrzeug": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AKB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Leistungstabellen auf adac.de"),
+     "transparenz_verstaendlich": ("gut", None, "mit Erläuterungen je Leistung"),
+    }
+
 TARIFE = [
  T(id="arcd-kfz-basis", gesellschaft="signal-iduna-allgemeine", anbieter="ARCD (SIGNAL IDUNA)", produkt="Kfz-Versicherung", tarif="Basis", stufe="basis", quelle=ARCD_SRC, k=arcd(False)),
  T(id="arcd-kfz-premium", gesellschaft="signal-iduna-allgemeine", anbieter="ARCD (SIGNAL IDUNA)", produkt="Kfz-Versicherung", tarif="Premium", stufe="premium", quelle=ARCD_SRC, k=arcd(True)),
  T(id="vgh-kfz-basis", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Kfz-Versicherung", tarif="Basis", stufe="basis", quelle=VGHK_SRC, k=vghk("basis")),
  T(id="vgh-kfz-komfort", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Kfz-Versicherung", tarif="Komfort", stufe="komfort", quelle=VGHK_SRC, k=vghk("komfort")),
  T(id="vgh-kfz-premium", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Kfz-Versicherung", tarif="Premium", stufe="premium", quelle=VGHK_SRC, k=vghk("premium")),
+ T(id="ruv-kfz-classic", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="KfzPolice", tarif="classic", stufe="basis", quelle=RUVK_SRC, k=ruvk("classic")),
+ T(id="ruv-kfz-comfort", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="KfzPolice", tarif="comfort", stufe="komfort", quelle=RUVK_SRC, k=ruvk("comfort")),
+ T(id="ruv-kfz-premium", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="KfzPolice", tarif="premium", stufe="premium", quelle=RUVK_SRC, k=ruvk("premium")),
+ T(id="adac-kfz-basis", gesellschaft="adac-autoversicherung", anbieter="ADAC", produkt="Autoversicherung", tarif="Basis", stufe="basis", quelle=ADACK_SRC, k=adack("basis")),
+ T(id="adac-kfz-komfort", gesellschaft="adac-autoversicherung", anbieter="ADAC", produkt="Autoversicherung", tarif="Komfort", stufe="komfort", quelle=ADACK_SRC, k=adack("komfort")),
+ T(id="adac-kfz-premium", gesellschaft="adac-autoversicherung", anbieter="ADAC", produkt="Autoversicherung", tarif="Premium", stufe="premium", quelle=ADACK_SRC, k=adack("premium")),
 ]
 
 def wandle(k):
