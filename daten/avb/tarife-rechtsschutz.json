@@ -1,0 +1,327 @@
+{
+ "sparte": "rechtsschutz",
+ "stand": "2026-12-16",
+ "tarife": [
+  {
+   "id": "huk-rechtsschutz-basis",
+   "gesellschaft": "huk-coburg-rechtsschutzversicherung",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Privat-, Berufs- und Verkehrs-Rechtsschutz",
+   "tarif": "Grundschutz",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_rechtsschutz.pdf",
+    "dokument": "HUK-COBURG Rechtsschutz ARB 2026 (RARB26PBV, Stand 01.10.2026), Privat-, Berufs- und Verkehrs-Rechtsschutz, optional Rechtsschutz PLUS",
+    "stand": "2026-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "B.3.9"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "B.5.1.7",
+     "hinweis": "Angebot eines Aufhebungsvertrags löst den Rechtsschutzfall aus"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "B.3.10"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "B.3.3"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "B.3.4.2",
+     "hinweis": "erweiterter Verwaltungs-Rechtsschutz"
+    },
+    "vorsatz_straf": {
+     "wert": false,
+     "fundstelle": "B.3.5",
+     "hinweis": "nur Fahrlässigkeit"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "B.3.7",
+     "hinweis": "Nebenklage bei Gewaltstraftaten"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "B.3.12",
+     "hinweis": "nur Beratung"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "B.3.1a; B.3.8.6"
+    },
+    "urheberrecht": {
+     "wert": true,
+     "fundstelle": "B.3.16",
+     "hinweis": "Internet-Urheberrecht bis 5.000 €/Jahr außergerichtlich"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "B.4.1.2"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "D.1; D.2",
+     "hinweis": "außerhalb Europas bis 1 Mio. €"
+    },
+    "deckungssumme": {
+     "wert": 5000000,
+     "fundstelle": "B.4"
+    },
+    "strafkaution": {
+     "wert": 2000000,
+     "fundstelle": "B.4.3.6",
+     "hinweis": "zinsloses Darlehen"
+    },
+    "ausland_summe": {
+     "wert": 1000000,
+     "fundstelle": "D.2"
+    },
+    "selbstbeteiligung": {
+     "wert": 150,
+     "fundstelle": "G.6.1",
+     "hinweis": "Einstieg 150 € oder 300 €, sinkt bei Schadenfreiheit bis 0 €"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "C.1.1.1",
+     "hinweis": "keine Wartezeit für Verkehr, Straf, Schadenersatz, Steuer"
+    },
+    "baurisiko": {
+     "wert": false,
+     "fundstelle": "C.2.2.4"
+    },
+    "kapitalanlage": {
+     "wert": false,
+     "fundstelle": "C.2.2.9",
+     "hinweis": "ausgeschlossen"
+    },
+    "vorvertraglich": {
+     "wert": true,
+     "fundstelle": "B.5.4; C.1.2",
+     "pruefen": true,
+     "hinweis": "frühere Verstöße über 1 Jahr vor Beginn bleiben unberücksichtigt"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "scheidung": {
+     "wert": false,
+     "fundstelle": "C.2.2.10",
+     "hinweis": "ausgeschlossen, nur Beratung"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "B.4.1.1",
+     "hinweis": "ohne Selbstbeteiligung"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "wartezeit_verzicht": {
+     "wert": true,
+     "fundstelle": "C.1.1.1",
+     "hinweis": "Anrechnung bei unmittelbarer Vorversicherung"
+    },
+    "stichentscheid": {
+     "wert": true,
+     "fundstelle": "C.4"
+    },
+    "sb_rueckstufung": {
+     "wert": true,
+     "fundstelle": "G.3; G.6",
+     "hinweis": "Schadenfreiheitssystem bis 0 €"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "F.3.2",
+     "hinweis": "Versicherer kündigt erst ab drei Fällen in 12 Monaten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk inkl. PLUS"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "huk-rechtsschutz-plus",
+   "gesellschaft": "huk-coburg-rechtsschutzversicherung",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Privat-, Berufs- und Verkehrs-Rechtsschutz",
+   "tarif": "mit Rechtsschutz PLUS",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_rechtsschutz.pdf",
+    "dokument": "HUK-COBURG Rechtsschutz ARB 2026 (RARB26PBV, Stand 01.10.2026), Privat-, Berufs- und Verkehrs-Rechtsschutz, optional Rechtsschutz PLUS",
+    "stand": "2026-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "B.3.9"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "B.5.1.7",
+     "hinweis": "Angebot eines Aufhebungsvertrags löst den Rechtsschutzfall aus"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "B.3.10"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "B.3.3"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "B.3.4.2",
+     "hinweis": "erweiterter Verwaltungs-Rechtsschutz"
+    },
+    "vorsatz_straf": {
+     "wert": true,
+     "fundstelle": "B.3.18.6",
+     "hinweis": "auch nur vorsätzlich begehbare Vergehen"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "B.3.7",
+     "hinweis": "Nebenklage bei Gewaltstraftaten"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "B.3.12; B.3.18.4",
+     "hinweis": "Beratung plus Vertretung bis 1.500 €"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "B.3.1a; B.3.8.6",
+     "hinweis": "plus Strafanzeigen bis 1.000 €/Jahr"
+    },
+    "urheberrecht": {
+     "wert": true,
+     "fundstelle": "B.3.16",
+     "hinweis": "Internet-Urheberrecht bis 5.000 €/Jahr außergerichtlich"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "B.4.1.2"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "D.1; D.2",
+     "hinweis": "außerhalb Europas bis 1 Mio. €"
+    },
+    "deckungssumme": {
+     "wert": 999999999,
+     "fundstelle": "B.4",
+     "hinweis": "unbegrenzt mit PLUS"
+    },
+    "strafkaution": {
+     "wert": 2000000,
+     "fundstelle": "B.4.3.6",
+     "hinweis": "zinsloses Darlehen"
+    },
+    "ausland_summe": {
+     "wert": 1000000,
+     "fundstelle": "D.2"
+    },
+    "selbstbeteiligung": {
+     "wert": 150,
+     "fundstelle": "G.6.1",
+     "hinweis": "Einstieg 150 € oder 300 €, sinkt bei Schadenfreiheit bis 0 €"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "C.1.1.1",
+     "hinweis": "keine Wartezeit für Verkehr, Straf, Schadenersatz, Steuer"
+    },
+    "baurisiko": {
+     "wert": false,
+     "fundstelle": "C.2.2.4",
+     "hinweis": "PLUS nur Mediation in Bausachen"
+    },
+    "kapitalanlage": {
+     "wert": true,
+     "fundstelle": "B.3.18.1",
+     "hinweis": "bis 20.000 € je Fall"
+    },
+    "vorvertraglich": {
+     "wert": true,
+     "fundstelle": "B.5.4; C.1.2",
+     "pruefen": true,
+     "hinweis": "frühere Verstöße über 1 Jahr vor Beginn bleiben unberücksichtigt"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "scheidung": {
+     "wert": true,
+     "fundstelle": "B.3.18.5",
+     "hinweis": "eine Mediation je Fall"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "B.4.1.1",
+     "hinweis": "ohne Selbstbeteiligung"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "wartezeit_verzicht": {
+     "wert": true,
+     "fundstelle": "C.1.1.1",
+     "hinweis": "Anrechnung bei unmittelbarer Vorversicherung"
+    },
+    "stichentscheid": {
+     "wert": true,
+     "fundstelle": "C.4"
+    },
+    "sb_rueckstufung": {
+     "wert": true,
+     "fundstelle": "G.3; G.6",
+     "hinweis": "Schadenfreiheitssystem bis 0 €"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "F.3.2",
+     "hinweis": "Versicherer kündigt erst ab drei Fällen in 12 Monaten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk inkl. PLUS"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}

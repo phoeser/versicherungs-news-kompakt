@@ -1,0 +1,424 @@
+{
+ "sparte": "rechtsschutz",
+ "name": "Rechtsschutz",
+ "version": "2026-12-16 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die Privat-Rechtsschutzversicherung im Paket Privat, Beruf und Verkehr (ohne Wohnungs- und Grundstücks-Rechtsschutz). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt. Referenz für den Marktstandard sind die GDV-Musterbedingungen (ARB 2019).",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "typen": {
+  "janein": "true = mitversichert/erfüllt (100 Punkte), false = nicht (0 Punkte)",
+  "stufen": "eine der genannten Stufen; Punkte laut Stufe",
+  "zahl": "Betrag oder Dauer; Punkte laut Schwellen (Wert >= ab) bzw. bei weniger_besser (Wert <= bis)"
+ },
+ "regeln": [
+  "Was die ARB nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird das Paket Privat, Beruf und Verkehr für Singles bzw. Familien ohne Zusatzbausteine; Wohnen/Miete und optionale Bausteine stehen im Hinweis.",
+  "Selbstbeteiligung: Standardvariante des Tarifs; ist ein Tarif auch ohne SB wählbar, zählt 0 €.",
+  "Wartezeit: allgemeine Wartezeit für Arbeits- und Vertragsrecht; Sonderwartezeiten (z. B. Bau, Scheidung) stehen im Hinweis."
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "kriterien": [
+  {
+   "id": "arbeitsrecht",
+   "gruppe": "umfang",
+   "frage": "Arbeits-Rechtsschutz für Streit aus dem Arbeitsverhältnis",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "aufhebungsvertrag",
+   "gruppe": "umfang",
+   "frage": "Beratung bzw. Vertretung beim Aufhebungsvertrag ohne vorherige Kündigung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "sozialrecht_widerspruch",
+   "gruppe": "umfang",
+   "frage": "Sozial-Rechtsschutz schon im Widerspruchsverfahren (nicht erst vor Gericht)",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "steuerrecht_vorgericht",
+   "gruppe": "umfang",
+   "frage": "Steuer-Rechtsschutz schon im Einspruchsverfahren vor dem Finanzamt",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "verwaltungsrecht",
+   "gruppe": "umfang",
+   "frage": "Verwaltungs-Rechtsschutz in nicht verkehrsrechtlichen Angelegenheiten (z. B. Schule, Studienplatz, Behörden)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "vorsatz_straf",
+   "gruppe": "umfang",
+   "frage": "Spezial-Straf-Rechtsschutz bei Vorwurf eines Vorsatzdelikts (Kostenerstattung nach Freispruch nicht nur Fahrlässigkeit)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "opferschutz",
+   "gruppe": "umfang",
+   "frage": "Opfer-Rechtsschutz (Nebenklage, Beistand für Gewaltopfer)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "familie_erbe",
+   "gruppe": "umfang",
+   "frage": "Beratungs-Rechtsschutz im Familien-, Lebenspartnerschafts- und Erbrecht",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "internet",
+   "gruppe": "umfang",
+   "frage": "Rechtsschutz bei Verletzung des Persönlichkeitsrechts im Internet (Cybermobbing, Identitätsmissbrauch)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "urheberrecht",
+   "gruppe": "umfang",
+   "frage": "Abwehr von Abmahnungen wegen Urheberrechtsverletzung (z. B. Filesharing)",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "mediation",
+   "gruppe": "umfang",
+   "frage": "Mediation mitversichert",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "weltweit",
+   "gruppe": "umfang",
+   "frage": "Weltweiter Rechtsschutz bei vorübergehendem Auslandsaufenthalt",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "deckungssumme",
+   "gruppe": "summen",
+   "frage": "Versicherungssumme je Rechtsschutzfall (999999999 = unbegrenzt)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 5,
+   "schwellen": [
+    {
+     "ab": 3000000,
+     "punkte": 100
+    },
+    {
+     "ab": 2000000,
+     "punkte": 80
+    },
+    {
+     "ab": 1000000,
+     "punkte": 60
+    },
+    {
+     "ab": 500000,
+     "punkte": 40
+    },
+    {
+     "ab": 300000,
+     "punkte": 20
+    }
+   ],
+   "mindest": {
+    "ab": 300000,
+    "text": "mindestens 300.000 € Versicherungssumme"
+   }
+  },
+  {
+   "id": "strafkaution",
+   "gruppe": "summen",
+   "frage": "Darlehen für eine Strafkaution bis …",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 300000,
+     "punkte": 100
+    },
+    {
+     "ab": 200000,
+     "punkte": 80
+    },
+    {
+     "ab": 100000,
+     "punkte": 60
+    },
+    {
+     "ab": 50000,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "ausland_summe",
+   "gruppe": "summen",
+   "frage": "Versicherungssumme für Fälle im außereuropäischen Ausland",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 1000000,
+     "punkte": 100
+    },
+    {
+     "ab": 300000,
+     "punkte": 80
+    },
+    {
+     "ab": 100000,
+     "punkte": 60
+    },
+    {
+     "ab": 50000,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "selbstbeteiligung",
+   "gruppe": "summen",
+   "frage": "Selbstbeteiligung je Rechtsschutzfall im Standard (0 = ohne SB wählbar)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 150,
+     "punkte": 70
+    },
+    {
+     "bis": 250,
+     "punkte": 40
+    },
+    {
+     "bis": 500,
+     "punkte": 20
+    }
+   ],
+   "weniger_besser": true
+  },
+  {
+   "id": "wartezeit",
+   "gruppe": "summen",
+   "frage": "Allgemeine Wartezeit in Monaten (z. B. Arbeits- und Vertragsrecht)",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 1,
+     "punkte": 80
+    },
+    {
+     "bis": 2,
+     "punkte": 60
+    },
+    {
+     "bis": 3,
+     "punkte": 40
+    },
+    {
+     "bis": 6,
+     "punkte": 20
+    }
+   ],
+   "weniger_besser": true
+  },
+  {
+   "id": "baurisiko",
+   "gruppe": "ausschluesse",
+   "frage": "Streit rund um Bau oder Kauf des selbst genutzten Eigenheims nicht vollständig ausgeschlossen",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "kapitalanlage",
+   "gruppe": "ausschluesse",
+   "frage": "Streit aus Kapitalanlagen nicht vollständig ausgeschlossen",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "vorvertraglich",
+   "gruppe": "ausschluesse",
+   "frage": "Verzicht auf den Einwand der Vorvertraglichkeit bei lückenlosem Wechsel vom Vorversicherer",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "kostenminderung",
+   "gruppe": "ausschluesse",
+   "frage": "Keine verschärften Kostenminderungsobliegenheiten (z. B. Pflicht zu Musterverfahren)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "scheidung",
+   "gruppe": "ausschluesse",
+   "frage": "Scheidungs- bzw. Unterhaltsverfahren zumindest teilweise versichert",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "telefonberatung",
+   "gruppe": "kunde",
+   "frage": "Telefonische anwaltliche Erstberatung unabhängig von einem Rechtsschutzfall",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "innovationsklausel",
+   "gruppe": "kunde",
+   "frage": "Künftige beitragsfreie Leistungsverbesserungen gelten automatisch (Innovationsklausel)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "wartezeit_verzicht",
+   "gruppe": "kunde",
+   "frage": "Verzicht auf Wartezeiten bei lückenloser Vorversicherung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "stichentscheid",
+   "gruppe": "kunde",
+   "frage": "Stichentscheid des eigenen Anwalts bei Ablehnung wegen fehlender Erfolgsaussicht",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "sb_rueckstufung",
+   "gruppe": "kunde",
+   "frage": "Selbstbeteiligung entfällt oder sinkt bei schadenfreiem Verlauf bzw. bei Erstberatung",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "kuendigungsverzicht",
+   "gruppe": "kunde",
+   "frage": "Versicherer verzichtet auf Kündigung nach einem Rechtsschutzfall (oder erst ab mehreren Fällen)",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}
