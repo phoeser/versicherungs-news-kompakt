@@ -2016,6 +2016,755 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "swisslife-risikoleben",
+   "gesellschaft": "swiss-life-se",
+   "anbieter": "Swiss Life",
+   "produkt": "Risikoversicherung",
+   "tarif": "Tarif 940",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.swisslife.de/content/dam/de/documents/0f/4975.pdf",
+    "dokument": "Swiss Life Allgemeine Bedingungen für die Risikoversicherung (Tarif 940), AVB_EV_RIS_2022_01",
+    "stand": "2022-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "risikoleben",
+   "kriterien": {
+    "vorgezogene_leistung": {
+     "wert": false,
+     "fundstelle": "AVB_EV_RIS_2022_01",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "AVB_EV_RIS_2022_01 Ziff. 6.2",
+     "hinweis": "Heirat, Geburt/Adoption, Scheidung, Gehaltssprung; Restlaufzeit mind. 20 Jahre"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "AVB_EV_RIS_2022_01 Ziff. 6.2.2",
+     "hinweis": "zu Beginn des 6. Versicherungsjahres"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": false,
+     "fundstelle": "AVB_EV_RIS_2022_01",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umtausch": {
+     "wert": true,
+     "fundstelle": "AVB_EV_RIS_2022_01 Ziff. 6.3",
+     "hinweis": "in kapitalbildende Versicherung bis Ende 10. Jahr ohne neue Gesundheitsprüfung"
+    },
+    "sofortschutz": {
+     "wert": false,
+     "fundstelle": "AVB_EV_RIS_2022_01 Ziff. 1.1",
+     "hinweis": "Schutz ab Vertragsschluss, kein vorläufiger Schutz"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "AVB_EV_RIS_2022_01 Ziff. 8.1",
+     "pruefen": true,
+     "hinweis": "keine räumliche Begrenzung"
+    },
+    "summe_fallend_waehlbar": {
+     "wert": false,
+     "fundstelle": "AVB_EV_RIS_2022_01",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "verbundene_leben": {
+     "wert": false,
+     "fundstelle": "AVB_EV_RIS_2022_01",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "hoechstsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachversicherung_summe": {
+     "wert": null,
+     "fundstelle": "AVB_EV_RIS_2022_01 Ziff. 6.2.3",
+     "pruefen": true,
+     "hinweis": "insgesamt max. 100 % der Anfangssumme, Todesfallsumme höchstens 300.000 €; kein Betrag je Ereignis"
+    },
+    "laufzeit_max": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "AVB_EV_RIS_2022_01 Ziff. 8.2.1"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB_EV_RIS_2022_01 Ziff. 8.1.2",
+     "hinweis": "Tod im Ausland ohne aktive Beteiligung"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "AVB_EV_RIS_2022_01 Ziff. 8.1.3",
+     "pruefen": true,
+     "hinweis": "Ausschluss nur ABC-Einsatz mit Massenwirkung"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "AVB_EV_RIS_2022_01 Ziff. 7.1.13",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": false,
+     "fundstelle": "AVB_EV_RIS_2022_01 Ziff. 7.1.17",
+     "hinweis": "Rauchbeginn anzeigepflichtig; Verzicht auf Kündigung, aber Zusatzbeitrag möglich"
+    },
+    "beitragsstundung": {
+     "wert": false,
+     "fundstelle": "AVB_EV_RIS_2022_01 Ziff. 2.1.6",
+     "hinweis": "nur nach Vereinbarung und mit Rückkaufswert"
+    },
+    "verzicht_163": {
+     "wert": false,
+     "fundstelle": "AVB_EV_RIS_2022_01",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "raucher_umstellung": {
+     "wert": true,
+     "fundstelle": "AVB_EV_RIS_2022_01 Ziff. 7.1.21",
+     "hinweis": "nach 12 Monaten Nichtrauchen, mit Prüfung"
+    },
+    "auszahlung_schnell": {
+     "wert": false,
+     "fundstelle": "AVB_EV_RIS_2022_01",
+     "hinweis": "keine Frist für Todesfallleistung"
+    },
+    "beitragsdynamik": {
+     "wert": false,
+     "fundstelle": "AVB_EV_RIS_2022_01",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kinder_option": {
+     "wert": false,
+     "fundstelle": "AVB_EV_RIS_2022_01",
+     "hinweis": "Geburt nur als Nachversicherungsanlass"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "mecklenburgische-risikoleben",
+   "gesellschaft": "mecklenburgische-leben",
+   "anbieter": "Mecklenburgische",
+   "produkt": "Risikolebensversicherung",
+   "tarif": "RLV",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/Vertragsinformationen-zu-Leben/risikoleben-vertragsinformationen.pdf",
+    "dokument": "Mecklenburgische Vertragsinformationen Risikolebensversicherung, Bedingungen B RLV",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "risikoleben",
+   "kriterien": {
+    "vorgezogene_leistung": {
+     "wert": false,
+     "fundstelle": "B RLV 01.2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "B RLV 01.2025 § 23",
+     "hinweis": "Heirat, Geburt, Immobilie ab 100.000 €, Einkommen +10 %; max. 3 Erhöhungen; nicht bei fallender Summe"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": false,
+     "fundstelle": "B RLV 01.2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": false,
+     "fundstelle": "B RLV 01.2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umtausch": {
+     "wert": true,
+     "fundstelle": "B RLV 01.2025 § 22",
+     "hinweis": "in aufgeschobene Rente bis Ende 10. Jahr"
+    },
+    "sofortschutz": {
+     "wert": false,
+     "fundstelle": "B RLV 01.2025 § 3",
+     "hinweis": "Schutz ab Annahme"
+    },
+    "weltweit": {
+     "wert": false,
+     "fundstelle": "B RLV 01.2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "summe_fallend_waehlbar": {
+     "wert": true,
+     "fundstelle": "B RLV 01.2025 § 1",
+     "hinweis": "Tarif RLV fallend"
+    },
+    "verbundene_leben": {
+     "wert": false,
+     "fundstelle": "B RLV 01.2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "hoechstsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachversicherung_summe": {
+     "wert": null,
+     "fundstelle": "B RLV 01.2025 § 23",
+     "pruefen": true,
+     "hinweis": "insgesamt Verdopplung der Anfangssumme, Risikoprüfung über 300.000 €"
+    },
+    "laufzeit_max": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "B RLV 01.2025 § 5"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "B RLV 01.2025 § 4 Abs. 3",
+     "hinweis": "Ausland ohne aktive Beteiligung"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "B RLV 01.2025 § 4 Abs. 4",
+     "pruefen": true,
+     "hinweis": "Ausschluss nur ABC-Einsatz mit Massenwirkung"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "B RLV 01.2025 § 6 Abs. 16",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": false,
+     "fundstelle": "B RLV 01.2025 § 24 Abs. 3",
+     "hinweis": "Rauchbeginn anzeigepflichtig, Raucherbeitrag"
+    },
+    "beitragsstundung": {
+     "wert": false,
+     "fundstelle": "B RLV 01.2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "verzicht_163": {
+     "wert": false,
+     "fundstelle": "B RLV 01.2025 § 19",
+     "hinweis": "kein Verzicht"
+    },
+    "raucher_umstellung": {
+     "wert": false,
+     "fundstelle": "B RLV 01.2025 § 24 Abs. 8",
+     "hinweis": "Wechsel zum Nichtrauchertarif ausgeschlossen"
+    },
+    "auszahlung_schnell": {
+     "wert": false,
+     "fundstelle": "B RLV 01.2025 § 7",
+     "hinweis": "keine Frist"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "B RLV 01.2025 § 21",
+     "hinweis": "3 % jährlich bis Alter 65"
+    },
+    "kinder_option": {
+     "wert": false,
+     "fundstelle": "B RLV 01.2025",
+     "hinweis": "Geburt nur als Nachversicherungsanlass"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "interrisk-risikoleben-xxl-plus",
+   "gesellschaft": "interrisk-lebensversicherung",
+   "anbieter": "InterRisk",
+   "produkt": "Risikolebensversicherung",
+   "tarif": "XXL plus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://interrisk.de/wMedia/docs/risikoleben-downloads/versicherungsbedingungen/B932_pdf-12.25.9.pdf",
+    "dokument": "InterRisk Bedingungen zur Risikolebensversicherung XXL plus (B932)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "risikoleben",
+   "kriterien": {
+    "vorgezogene_leistung": {
+     "wert": true,
+     "fundstelle": "B932 Teil B IV",
+     "hinweis": "Lebenserwartung höchstens 12 Monate"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "B932 Anhang IV Nr. 2a",
+     "hinweis": "Geburt, Heirat, Immobilie, Gehalt; bis Alter 49"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "B932 Anhang IV Nr. 1a",
+     "hinweis": "in den ersten 5 Jahren, insgesamt bis 250.000 €"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "B932 Teil B II",
+     "hinweis": "einmal bis 15 Jahre, Gesamtdauer 45, Endalter 70"
+    },
+    "umtausch": {
+     "wert": true,
+     "fundstelle": "B932 § 22",
+     "hinweis": "in kapitalbildende Versicherung in den ersten 10 Jahren"
+    },
+    "sofortschutz": {
+     "wert": false,
+     "fundstelle": "B932 § 3 Nr. 2",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "B932 § 4",
+     "pruefen": true,
+     "hinweis": "keine räumliche Begrenzung der Hauptversicherung"
+    },
+    "summe_fallend_waehlbar": {
+     "wert": true,
+     "fundstelle": "B932 Teil A Nr. 1.2/1.3",
+     "hinweis": "linear oder annuitätisch fallend"
+    },
+    "verbundene_leben": {
+     "wert": true,
+     "fundstelle": "B932 Teil A Nr. 1.5–1.8"
+    },
+    "hoechstsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": 70,
+     "fundstelle": "B932 Teil B II",
+     "hinweis": "bei Verlängerung"
+    },
+    "nachversicherung_summe": {
+     "wert": 50000,
+     "fundstelle": "B932 Anhang IV Nr. 2a",
+     "hinweis": "insgesamt 100.000 €"
+    },
+    "laufzeit_max": {
+     "wert": 45,
+     "fundstelle": "B932 Teil B II",
+     "hinweis": "inkl. Verlängerung"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "B932 § 5"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "B932 § 4 Nr. 2",
+     "hinweis": "Ausland ohne aktive Beteiligung, auch NATO/UN-Einsätze"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "B932 § 4 Nr. 3",
+     "pruefen": true,
+     "hinweis": "Ausschluss nur ABC-Einsatz mit Massenwirkung"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "B932 § 6 Nr. 14",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": false,
+     "fundstelle": "B932 Abschnitt I",
+     "hinweis": "Rauchbeginn anzeigepflichtig"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "B932 § 7 Nr. 7–10",
+     "hinweis": "zinslos bis 24 Monate"
+    },
+    "verzicht_163": {
+     "wert": false,
+     "fundstelle": "B932",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "raucher_umstellung": {
+     "wert": true,
+     "fundstelle": "B932 Abschnitt I",
+     "hinweis": "nach 1 Jahr Nichtrauchen"
+    },
+    "auszahlung_schnell": {
+     "wert": false,
+     "fundstelle": "B932",
+     "pruefen": true,
+     "hinweis": "keine Frist"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "B932 Abschnitt VII",
+     "pruefen": true,
+     "hinweis": "planmäßige Erhöhung ohne Gesundheitsprüfung"
+    },
+    "kinder_option": {
+     "wert": true,
+     "fundstelle": "B932 Teil B IX",
+     "hinweis": "Kinder-Bonus +50 % für 6 Monate nach Geburt, max. 100.000 €"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hannoversche-risikoleben-basis",
+   "gesellschaft": "hannoversche-lv-ag",
+   "anbieter": "Hannoversche",
+   "produkt": "Risikolebensversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.hannoversche.de/dam/risiko/bedingungen/bedingungen-risikolebensversicherung-2023-09.pdf",
+    "dokument": "Hannoversche Allgemeine Bedingungen für die Risikoversicherung T23 (BEDR23); neuere Fassung möglich",
+    "stand": "2023-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "risikoleben",
+   "kriterien": {
+    "vorgezogene_leistung": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 1 Abs. 11",
+     "hinweis": "100 % bei Lebenserwartung unter 12 Monaten"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 1 Abs. 8–9",
+     "hinweis": "Heirat, Geburt, Immobilie; bis Alter 50"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 1 Abs. 7",
+     "hinweis": "einmal in den ersten 3 Jahren, bis 20 %"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": false,
+     "fundstelle": "BEDR23 § 2 Abs. 8"
+    },
+    "umtausch": {
+     "wert": false,
+     "fundstelle": "BEDR23 § 1 Abs. 6",
+     "hinweis": "nur Wechsel fallend → konstant, kein Umtausch in Kapital-/Rentenversicherung"
+    },
+    "sofortschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 5"
+    },
+    "summe_fallend_waehlbar": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 1 Abs. 2–5",
+     "hinweis": "T3/T4/T7/T8"
+    },
+    "verbundene_leben": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 1 Abs. 1",
+     "hinweis": "Partner-Tarif TP1"
+    },
+    "hoechstsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": 75,
+     "fundstelle": "BEDR23 § 2 Abs. 8",
+     "pruefen": true,
+     "hinweis": "bei Verlängerung"
+    },
+    "nachversicherung_summe": {
+     "wert": 50000,
+     "fundstelle": "BEDR23 § 1 Abs. 8",
+     "hinweis": "je Ereignis bis 20 %, insgesamt 150.000 €"
+    },
+    "laufzeit_max": {
+     "wert": 45,
+     "fundstelle": "BEDR23 § 2 Abs. 8",
+     "pruefen": true,
+     "hinweis": "inkl. Verlängerung"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "BEDR23 § 19"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 18 Abs. 2"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 18 Abs. 3",
+     "hinweis": "Ausnahme für begrenzte Ereignisse"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "BEDR23 § 7 Abs. 12",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": false,
+     "fundstelle": "BEDR23 § 8 Abs. 2",
+     "hinweis": "Rauchbeginn anzeigepflichtig"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 16 Abs. 4",
+     "hinweis": "bis 12 Monate, bis 24 bei Elternzeit/Pflege"
+    },
+    "verzicht_163": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "raucher_umstellung": {
+     "wert": false,
+     "fundstelle": "BEDR23 § 2 Abs. 12",
+     "hinweis": "nur Plus/Exklusiv"
+    },
+    "auszahlung_schnell": {
+     "wert": false,
+     "fundstelle": "BEDR23 § 2 Abs. 10",
+     "hinweis": "keine Frist"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 4",
+     "hinweis": "3 % jährlich bis 55"
+    },
+    "kinder_option": {
+     "wert": false,
+     "fundstelle": "BEDR23 § 2 Abs. 4",
+     "hinweis": "Geburt nur als Nachversicherungsanlass"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Linien"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produktübersicht Basis/Plus/Exklusiv"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hannoversche-risikoleben-plus",
+   "gesellschaft": "hannoversche-lv-ag",
+   "anbieter": "Hannoversche",
+   "produkt": "Risikolebensversicherung",
+   "tarif": "Plus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.hannoversche.de/dam/risiko/bedingungen/bedingungen-risikolebensversicherung-2023-09.pdf",
+    "dokument": "Hannoversche Allgemeine Bedingungen für die Risikoversicherung T23 (BEDR23); neuere Fassung möglich",
+    "stand": "2023-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "risikoleben",
+   "kriterien": {
+    "vorgezogene_leistung": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 1 Abs. 11",
+     "hinweis": "100 % bei Lebenserwartung unter 12 Monaten"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 1 Abs. 8–9",
+     "hinweis": "Heirat, Geburt, Immobilie; bis Alter 50"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 1 Abs. 7",
+     "hinweis": "einmal in den ersten 3 Jahren, bis 20 %"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 2 Abs. 8",
+     "hinweis": "bis 15 Jahre, Endalter 75, Gesamtdauer 45"
+    },
+    "umtausch": {
+     "wert": false,
+     "fundstelle": "BEDR23 § 1 Abs. 6",
+     "hinweis": "nur Wechsel fallend → konstant, kein Umtausch in Kapital-/Rentenversicherung"
+    },
+    "sofortschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 5"
+    },
+    "summe_fallend_waehlbar": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 1 Abs. 2–5",
+     "hinweis": "T3/T4/T7/T8"
+    },
+    "verbundene_leben": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 1 Abs. 1",
+     "hinweis": "Partner-Tarif TP1"
+    },
+    "hoechstsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": 75,
+     "fundstelle": "BEDR23 § 2 Abs. 8",
+     "pruefen": true,
+     "hinweis": "bei Verlängerung"
+    },
+    "nachversicherung_summe": {
+     "wert": 50000,
+     "fundstelle": "BEDR23 § 1 Abs. 8",
+     "hinweis": "je Ereignis bis 20 %, insgesamt 150.000 €"
+    },
+    "laufzeit_max": {
+     "wert": 45,
+     "fundstelle": "BEDR23 § 2 Abs. 8",
+     "pruefen": true,
+     "hinweis": "inkl. Verlängerung"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "BEDR23 § 19"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 18 Abs. 2"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 18 Abs. 3",
+     "hinweis": "Ausnahme für begrenzte Ereignisse"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "BEDR23 § 7 Abs. 12",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": false,
+     "fundstelle": "BEDR23 § 8 Abs. 2",
+     "hinweis": "Rauchbeginn anzeigepflichtig"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 16 Abs. 4",
+     "hinweis": "bis 12 Monate, bis 24 bei Elternzeit/Pflege"
+    },
+    "verzicht_163": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "raucher_umstellung": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 2 Abs. 12",
+     "hinweis": "einmalig auf Tarif N"
+    },
+    "auszahlung_schnell": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 2 Abs. 10",
+     "hinweis": "Sofortauszahlung 10 %, max. 10.000 €, nach Sterbeurkunde"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 4",
+     "hinweis": "3 % jährlich bis 55"
+    },
+    "kinder_option": {
+     "wert": true,
+     "fundstelle": "BEDR23 § 2 Abs. 4",
+     "hinweis": "Kinder-Bonus 20 %, max. 100.000 €, plus Extra-Kindergeld"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Linien"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produktübersicht Basis/Plus/Exklusiv"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

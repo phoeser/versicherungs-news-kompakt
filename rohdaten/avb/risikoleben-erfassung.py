@@ -180,6 +180,116 @@ def wuer(p):
      kinder_option=(p, P + " § 1 Abs. 4", "+25.000 € bei Geburt" if p else None),
      transparenz_ein_werk=(True, None, "ein Bedingungswerk für Kompakt und Premium"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+SL_SRC = dict(url="https://www.swisslife.de/content/dam/de/documents/0f/4975.pdf", dokument="Swiss Life Allgemeine Bedingungen für die Risikoversicherung (Tarif 940), AVB_EV_RIS_2022_01", stand="2022-01", abgerufen="2026-12-16")
+
+def sl():
+    P = "AVB_EV_RIS_2022_01"
+    return basis(
+     vorgezogene_leistung=(False, P, NG),
+     nachversicherung_ereignis=(True, P + " Ziff. 6.2", "Heirat, Geburt/Adoption, Scheidung, Gehaltssprung; Restlaufzeit mind. 20 Jahre"),
+     nachversicherung_summe=(O, P + " Ziff. 6.2.3", "insgesamt max. 100 % der Anfangssumme, Todesfallsumme höchstens 300.000 €; kein Betrag je Ereignis?"),
+     nachversicherung_ohne_anlass=(True, P + " Ziff. 6.2.2", "zu Beginn des 6. Versicherungsjahres"),
+     verlaengerung_ohne_gp=(False, P, NG),
+     umtausch=(True, P + " Ziff. 6.3", "in kapitalbildende Versicherung bis Ende 10. Jahr ohne neue Gesundheitsprüfung"),
+     sofortschutz=(False, P + " Ziff. 1.1", "Schutz ab Vertragsschluss, kein vorläufiger Schutz"),
+     weltweit=(True, P + " Ziff. 8.1", "keine räumliche Begrenzung?"),
+     summe_fallend_waehlbar=(False, P, NG), verbundene_leben=(False, P, NG),
+     suizid_karenz=(36, P + " Ziff. 8.2.1", None),
+     krieg_passiv=(True, P + " Ziff. 8.1.2", "Tod im Ausland ohne aktive Beteiligung"),
+     terror=(True, P + " Ziff. 8.1.3", "Ausschluss nur ABC-Einsatz mit Massenwirkung?"),
+     ruecktritt_frist=(5, P + " Ziff. 7.1.13", "10 Jahre bei Vorsatz/Arglist"),
+     keine_gefahrerhoehung=(False, P + " Ziff. 7.1.17", "Rauchbeginn anzeigepflichtig; Verzicht auf Kündigung, aber Zusatzbeitrag möglich"),
+     beitragsstundung=(False, P + " Ziff. 2.1.6", "nur nach Vereinbarung und mit Rückkaufswert"),
+     verzicht_163=(False, P, NG),
+     raucher_umstellung=(True, P + " Ziff. 7.1.21", "nach 12 Monaten Nichtrauchen, mit Prüfung"),
+     auszahlung_schnell=(False, P, "keine Frist für Todesfallleistung"),
+     beitragsdynamik=(False, P, NG),
+     kinder_option=(False, P, "Geburt nur als Nachversicherungsanlass"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+MEC_SRC = dict(url="https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/Vertragsinformationen-zu-Leben/risikoleben-vertragsinformationen.pdf", dokument="Mecklenburgische Vertragsinformationen Risikolebensversicherung, Bedingungen B RLV", stand="2025-01", abgerufen="2026-12-16")
+
+def mec():
+    P = "B RLV 01.2025"
+    return basis(
+     vorgezogene_leistung=(False, P, NG),
+     nachversicherung_ereignis=(True, P + " § 23", "Heirat, Geburt, Immobilie ab 100.000 €, Einkommen +10 %; max. 3 Erhöhungen; nicht bei fallender Summe"),
+     nachversicherung_summe=(O, P + " § 23", "insgesamt Verdopplung der Anfangssumme, Risikoprüfung über 300.000 €?"),
+     nachversicherung_ohne_anlass=(False, P, NG),
+     verlaengerung_ohne_gp=(False, P, NG),
+     umtausch=(True, P + " § 22", "in aufgeschobene Rente bis Ende 10. Jahr"),
+     sofortschutz=(False, P + " § 3", "Schutz ab Annahme"),
+     weltweit=(False, P, NG),
+     summe_fallend_waehlbar=(True, P + " § 1", "Tarif RLV fallend"), verbundene_leben=(False, P, NG),
+     suizid_karenz=(36, P + " § 5", None),
+     krieg_passiv=(True, P + " § 4 Abs. 3", "Ausland ohne aktive Beteiligung"),
+     terror=(True, P + " § 4 Abs. 4", "Ausschluss nur ABC-Einsatz mit Massenwirkung?"),
+     ruecktritt_frist=(5, P + " § 6 Abs. 16", "10 Jahre bei Vorsatz/Arglist"),
+     keine_gefahrerhoehung=(False, P + " § 24 Abs. 3", "Rauchbeginn anzeigepflichtig, Raucherbeitrag"),
+     beitragsstundung=(False, P, NG),
+     verzicht_163=(False, P + " § 19", "kein Verzicht"),
+     raucher_umstellung=(False, P + " § 24 Abs. 8", "Wechsel zum Nichtrauchertarif ausgeschlossen"),
+     auszahlung_schnell=(False, P + " § 7", "keine Frist"),
+     beitragsdynamik=(True, P + " § 21", "3 % jährlich bis Alter 65"),
+     kinder_option=(False, P, "Geburt nur als Nachversicherungsanlass"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+IR_SRC = dict(url="https://interrisk.de/wMedia/docs/risikoleben-downloads/versicherungsbedingungen/B932_pdf-12.25.9.pdf", dokument="InterRisk Bedingungen zur Risikolebensversicherung XXL plus (B932)", stand="2026-06", abgerufen="2026-12-16")
+
+def ir():
+    P = "B932"
+    return basis(
+     vorgezogene_leistung=(True, P + " Teil B IV", "Lebenserwartung höchstens 12 Monate"),
+     nachversicherung_ereignis=(True, P + " Anhang IV Nr. 2a", "Geburt, Heirat, Immobilie, Gehalt; bis Alter 49"),
+     nachversicherung_summe=(50000, P + " Anhang IV Nr. 2a", "insgesamt 100.000 €"),
+     nachversicherung_ohne_anlass=(True, P + " Anhang IV Nr. 1a", "in den ersten 5 Jahren, insgesamt bis 250.000 €"),
+     verlaengerung_ohne_gp=(True, P + " Teil B II", "einmal bis 15 Jahre, Gesamtdauer 45, Endalter 70"),
+     umtausch=(True, P + " § 22", "in kapitalbildende Versicherung in den ersten 10 Jahren"),
+     sofortschutz=(False, P + " § 3 Nr. 2", "nur wenn vereinbart"),
+     weltweit=(True, P + " § 4", "keine räumliche Begrenzung der Hauptversicherung?"),
+     summe_fallend_waehlbar=(True, P + " Teil A Nr. 1.2/1.3", "linear oder annuitätisch fallend"),
+     verbundene_leben=(True, P + " Teil A Nr. 1.5–1.8", None),
+     laufzeit_max=(45, P + " Teil B II", "inkl. Verlängerung"), endalter=(70, P + " Teil B II", "bei Verlängerung"),
+     suizid_karenz=(36, P + " § 5", None),
+     krieg_passiv=(True, P + " § 4 Nr. 2", "Ausland ohne aktive Beteiligung, auch NATO/UN-Einsätze"),
+     terror=(True, P + " § 4 Nr. 3", "Ausschluss nur ABC-Einsatz mit Massenwirkung?"),
+     ruecktritt_frist=(5, P + " § 6 Nr. 14", "10 Jahre bei Vorsatz/Arglist"),
+     keine_gefahrerhoehung=(False, P + " Abschnitt I", "Rauchbeginn anzeigepflichtig"),
+     beitragsstundung=(True, P + " § 7 Nr. 7–10", "zinslos bis 24 Monate"),
+     verzicht_163=(False, P, NG),
+     raucher_umstellung=(True, P + " Abschnitt I", "nach 1 Jahr Nichtrauchen"),
+     auszahlung_schnell=(False, P, "keine Frist?"),
+     beitragsdynamik=(True, P + " Abschnitt VII", "planmäßige Erhöhung ohne Gesundheitsprüfung?"),
+     kinder_option=(True, P + " Teil B IX", "Kinder-Bonus +50 % für 6 Monate nach Geburt, max. 100.000 €"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+HAN_SRC = dict(url="https://www.hannoversche.de/dam/risiko/bedingungen/bedingungen-risikolebensversicherung-2023-09.pdf", dokument="Hannoversche Allgemeine Bedingungen für die Risikoversicherung T23 (BEDR23); neuere Fassung möglich", stand="2023-09", abgerufen="2026-12-16")
+
+def han(plus):
+    P = "BEDR23"
+    return basis(
+     vorgezogene_leistung=(True, P + " § 1 Abs. 11", "100 % bei Lebenserwartung unter 12 Monaten"),
+     nachversicherung_ereignis=(True, P + " § 1 Abs. 8–9", "Heirat, Geburt, Immobilie; bis Alter 50"),
+     nachversicherung_summe=(50000, P + " § 1 Abs. 8", "je Ereignis bis 20 %, insgesamt 150.000 €"),
+     nachversicherung_ohne_anlass=(True, P + " § 1 Abs. 7", "einmal in den ersten 3 Jahren, bis 20 %"),
+     verlaengerung_ohne_gp=(plus, P + " § 2 Abs. 8", "bis 15 Jahre, Endalter 75, Gesamtdauer 45" if plus else None),
+     umtausch=(False, P + " § 1 Abs. 6", "nur Wechsel fallend → konstant, kein Umtausch in Kapital-/Rentenversicherung"),
+     weltweit=(True, P + " § 5", None),
+     summe_fallend_waehlbar=(True, P + " § 1 Abs. 2–5", "T3/T4/T7/T8"),
+     verbundene_leben=(True, P + " § 1 Abs. 1", "Partner-Tarif TP1"),
+     laufzeit_max=(45, P + " § 2 Abs. 8", "inkl. Verlängerung?"), endalter=(75, P + " § 2 Abs. 8", "bei Verlängerung?"),
+     suizid_karenz=(36, P + " § 19", None),
+     krieg_passiv=(True, P + " § 18 Abs. 2", None),
+     terror=(True, P + " § 18 Abs. 3", "Ausnahme für begrenzte Ereignisse"),
+     ruecktritt_frist=(5, P + " § 7 Abs. 12", "10 Jahre bei Vorsatz/Arglist"),
+     keine_gefahrerhoehung=(False, P + " § 8 Abs. 2", "Rauchbeginn anzeigepflichtig"),
+     beitragsstundung=(True, P + " § 16 Abs. 4", "bis 12 Monate, bis 24 bei Elternzeit/Pflege"),
+     raucher_umstellung=(plus, P + " § 2 Abs. 12", "einmalig auf Tarif N" if plus else "nur Plus/Exklusiv"),
+     auszahlung_schnell=(plus, P + " § 2 Abs. 10", "Sofortauszahlung 10 %, max. 10.000 €, nach Sterbeurkunde" if plus else "keine Frist"),
+     beitragsdynamik=(True, P + " § 4", "3 % jährlich bis 55"),
+     kinder_option=(plus, P + " § 2 Abs. 4", "Kinder-Bonus 20 %, max. 100.000 €, plus Extra-Kindergeld" if plus else "Geburt nur als Nachversicherungsanlass"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk für alle Linien"), transparenz_uebersicht=(True, None, "Produktübersicht Basis/Plus/Exklusiv"))
+
 TARIFE = [
  T(id="cosmosdirekt-risikoleben-basis", gesellschaft="cosmos-leben", anbieter="CosmosDirekt", produkt="Risikolebensversicherung", tarif="Basis", stufe="basis", quelle=COS_SRC, k=cos("basis")),
  T(id="cosmosdirekt-risikoleben-comfort", gesellschaft="cosmos-leben", anbieter="CosmosDirekt", produkt="Risikolebensversicherung", tarif="Comfort", stufe="komfort", quelle=COS_SRC, k=cos("comfort")),
@@ -195,6 +305,11 @@ TARIFE = [
  T(id="gothaer-risikoleben-premium", gesellschaft="gothaer-leben-ag", anbieter="BarmeniaGothaer", produkt="Gothaer Risikolebensversicherung", tarif="Premium", stufe="premium", quelle=GOR_SRC, k=gor("premium")),
  T(id="wuerttembergische-risikoleben-kompakt", gesellschaft="wurttembergische-leben", anbieter="Württembergische", produkt="Risikoversicherung", tarif="Kompakt", stufe="basis", quelle=WUER_SRC, k=wuer(False)),
  T(id="wuerttembergische-risikoleben-premium", gesellschaft="wurttembergische-leben", anbieter="Württembergische", produkt="Risikoversicherung", tarif="Premium", stufe="premium", quelle=WUER_SRC, k=wuer(True)),
+ T(id="swisslife-risikoleben", gesellschaft="swiss-life-se", anbieter="Swiss Life", produkt="Risikoversicherung", tarif="Tarif 940", stufe="basis", quelle=SL_SRC, k=sl()),
+ T(id="mecklenburgische-risikoleben", gesellschaft="mecklenburgische-leben", anbieter="Mecklenburgische", produkt="Risikolebensversicherung", tarif="RLV", stufe="basis", quelle=MEC_SRC, k=mec()),
+ T(id="interrisk-risikoleben-xxl-plus", gesellschaft="interrisk-lebensversicherung", anbieter="InterRisk", produkt="Risikolebensversicherung", tarif="XXL plus", stufe="premium", quelle=IR_SRC, k=ir()),
+ T(id="hannoversche-risikoleben-basis", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Risikolebensversicherung", tarif="Basis", stufe="basis", quelle=HAN_SRC, k=han(False)),
+ T(id="hannoversche-risikoleben-plus", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Risikolebensversicherung", tarif="Plus", stufe="komfort", quelle=HAN_SRC, k=han(True)),
 ]
 
 def wandle(k):
