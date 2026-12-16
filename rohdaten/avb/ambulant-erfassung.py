@@ -82,11 +82,41 @@ def wgv():
      transparenz_ein_werk=(True, None, "Vertragsunterlagen in einem Heft"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
 
+ARAG_SRC = dict(url="https://www.arag.de/assets/document/arag-bedingungen-kv-zusatz.pdf",
+                dokument="ARAG Krankenversicherungs-AG, Bedingungsheft Kranken-Zusatzversicherung Unisex A842 04.2026, Tarif 483 (Ergänzungstarif für GKV-Versicherte, MB/KK 2009, TB/KK 2013)", stand="2026-04", abgerufen="2026-12-16")
+def arag():
+    P = "Tarif 483 Ziff."
+    return basis(
+     heilpraktiker=(True, P + " 3", "Heilpraktiker und Ärzte für Naturheilverfahren"),
+     osteopathie=(False, None, NG),
+     sehhilfen=(True, P + " 2", None),
+     lasik=(True, P + " 2", "einmalig nach 36 Monaten"),
+     vorsorge=(False, None, NG),
+     impfungen=(False, None, NG),
+     hoergeraete=(False, None, NG),
+     zuzahlungen=(True, P + " 1", "100 % der GKV-Zuzahlungen"),
+     auslandsreise=(True, P + " 5", "Reisen bis 56 Tage, Rücktransport"),
+     heilpraktiker_betrag=(1250, P + " 3", "2.500 € Rechnungsbetrag in zwei Kalenderjahren"),
+     heilpraktiker_quote=(90, P + " 3", None),
+     sehhilfe_betrag=(330, P + " 2", "330 € je 36 Monate"),
+     lasik_betrag=(1000, P + " 2", None),
+     vorsorge_betrag=(0, None, "keine Vorsorgeleistung"),
+     wartezeit=(3, "AVB § 3 Teil I", "allgemeine Wartezeit; entfällt bei Auslandsreisen und Unfall"),
+     ohne_gkv_vorleistung=(False, P + " A Allgemeines", "GKV zuerst in Anspruch nehmen"),
+     keine_sonderausschluesse=(True, "AVB § 5", "übliche Ausschlüsse"),
+     kuendigungsverzicht=(False, "AVB § 13 Teil II", "Kündigung nach 24 Monaten möglich"),
+     altersrueckstellungen=(True, "AVB § 8a", "kein Hinweis auf Schadenversicherung im Tarif?"),
+     beitragsrueckerstattung=(True, P + " 6", "Pauschalerstattung 50 € bei Leistungsfreiheit"),
+     online_einreichung=(False, None, NG),
+     transparenz_ein_werk=(False, None, "Sammelheft mit über 20 Tarifen"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+
 TARIFE = [
  T(id="universa-ambulant-uni-med-a-komfort", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-med|A", tarif="uni-med|A Komfort", stufe="basis", quelle=UNI_SRC, k=uni("Komfort")),
  T(id="universa-ambulant-uni-med-a-premium", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-med|A", tarif="uni-med|A Premium", stufe="komfort", quelle=UNI_SRC, k=uni("Premium")),
  T(id="universa-ambulant-uni-med-a-exklusiv", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-med|A", tarif="uni-med|A Exklusiv", stufe="premium", quelle=UNI_SRC, k=uni("Exklusiv")),
  T(id="wgv-ambulant", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Krankenzusatzversicherung", tarif="Ambulant", stufe="premium", quelle=WGV_SRC, k=wgv()),
+ T(id="arag-ambulant-483", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Ergänzungstarif für GKV-Versicherte", tarif="Tarif 483", stufe="premium", quelle=ARAG_SRC, k=arag()),
 ]
 
 def wandle(k):
