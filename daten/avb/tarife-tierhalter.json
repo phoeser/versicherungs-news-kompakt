@@ -1471,6 +1471,567 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "sv-tierhalter-basis",
+   "gesellschaft": "sv-sparkassenversicherung-gebaudeversicherung",
+   "anbieter": "SV SparkassenVersicherung",
+   "produkt": "Tierhalterhaftpflicht (Hund)",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.sparkassenversicherung.de/export/sites/svag/_resources/download_galerien/haftpflicht/tierhalterhaftpflicht-leistungsuebersicht.pdf",
+    "dokument": "SV SparkassenVersicherung Tierhalterhaftpflicht Leistungsübersicht 3453-02101 (01/2022?), Hunde Basis/Komfort/Top",
+    "stand": "2022-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "mietsach_beweglich": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Ferienunterkunft, Hundeschlitten/Anhänger"
+    },
+    "fremdhueter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "mind. 12 Monate"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "deckschaden_gewollt": {
+     "wert": null,
+     "hinweis": "nicht zuordenbar"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "leinenzwang": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "inkl. Figuranten"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierarzt_fremd": {
+     "wert": null
+    },
+    "deckungssumme": {
+     "wert": 3,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "mietsach_summe": {
+     "wert": 0,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nicht versichert"
+    },
+    "ausland": {
+     "wert": 12,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "gelegentlich Therapie-, Besuchs-, Rettungshund"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht Basis/Komfort/Top"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "sv-tierhalter-komfort",
+   "gesellschaft": "sv-sparkassenversicherung-gebaudeversicherung",
+   "anbieter": "SV SparkassenVersicherung",
+   "produkt": "Tierhalterhaftpflicht (Hund)",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.sparkassenversicherung.de/export/sites/svag/_resources/download_galerien/haftpflicht/tierhalterhaftpflicht-leistungsuebersicht.pdf",
+    "dokument": "SV SparkassenVersicherung Tierhalterhaftpflicht Leistungsübersicht 3453-02101 (01/2022?), Hunde Basis/Komfort/Top",
+    "stand": "2022-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Ferienunterkunft, Hundeschlitten/Anhänger"
+    },
+    "fremdhueter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "mind. 12 Monate"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "deckschaden_gewollt": {
+     "wert": null,
+     "hinweis": "nicht zuordenbar"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "leinenzwang": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "inkl. Figuranten"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierarzt_fremd": {
+     "wert": null
+    },
+    "deckungssumme": {
+     "wert": 5,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "mietsach_summe": {
+     "wert": null,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "keine Summe angegeben"
+    },
+    "ausland": {
+     "wert": 60,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "gelegentlich Therapie-, Besuchs-, Rettungshund"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht Basis/Komfort/Top"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "sv-tierhalter-top",
+   "gesellschaft": "sv-sparkassenversicherung-gebaudeversicherung",
+   "anbieter": "SV SparkassenVersicherung",
+   "produkt": "Tierhalterhaftpflicht (Hund)",
+   "tarif": "Top",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.sparkassenversicherung.de/export/sites/svag/_resources/download_galerien/haftpflicht/tierhalterhaftpflicht-leistungsuebersicht.pdf",
+    "dokument": "SV SparkassenVersicherung Tierhalterhaftpflicht Leistungsübersicht 3453-02101 (01/2022?), Hunde Basis/Komfort/Top",
+    "stand": "2022-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Ferienunterkunft, Hundeschlitten/Anhänger"
+    },
+    "fremdhueter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "mind. 12 Monate"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "deckschaden_gewollt": {
+     "wert": null,
+     "hinweis": "nicht zuordenbar"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "leinenzwang": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "inkl. Figuranten"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierarzt_fremd": {
+     "wert": null,
+     "hinweis": "nur eigener Hund bis 1.500 €"
+    },
+    "deckungssumme": {
+     "wert": 10,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "mietsach_summe": {
+     "wert": null,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "keine Summe angegeben"
+    },
+    "ausland": {
+     "wert": 60,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "gelegentlich Therapie-, Besuchs-, Rettungshund"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Updategarantie 5 Jahre"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht Basis/Komfort/Top"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "uelzener-tierhalter-hund",
+   "gesellschaft": "uelzener-allgemeine-versicherung",
+   "anbieter": "Uelzener",
+   "produkt": "Hundehalter-Haftpflicht",
+   "tarif": "Hundehalter-Haftpflicht",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://mas.uelzener.de/frontend/uelzener/assets/dokumente/Hundehalter-Haftpflicht_Leistungs%C3%BCbersicht.pdf",
+    "dokument": "Uelzener Hundehalter-Haftpflicht Leistungsübersicht DOC-20_0224_V04 + Bedingungen BHAFHu 2024 (gültig ab 01.02.2026)",
+    "stand": "2026-02",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Inventar Ferienwohnung bis 100.000 €"
+    },
+    "fremdhueter": {
+     "wert": true,
+     "fundstelle": "A1-2.1",
+     "hinweis": "auch Schäden am Hüter (Sachschäden bis 7.500 €, SB 250 €)"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "A1-6.7",
+     "hinweis": "bis 24. Lebensmonat"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "A1-1"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "A1-1"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "A1-1"
+    },
+    "leinenzwang": {
+     "wert": true,
+     "fundstelle": "A1-1",
+     "hinweis": "Führen ohne Leine/Maulkorb versichert"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "A1-1"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A3",
+     "hinweis": "ab 2.500 €"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht eindeutig"
+    },
+    "gefaelligkeit": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "tierarzt_fremd": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "deckungssumme": {
+     "wert": 50,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "wählbar 3, 10 oder 50 Mio. €"
+    },
+    "mietsach_summe": {
+     "wert": 999999999,
+     "fundstelle": "A1-6.3.1 a",
+     "pruefen": true,
+     "hinweis": "Räume ohne eigene Summe"
+    },
+    "ausland": {
+     "wert": 999,
+     "fundstelle": "A1-6.5",
+     "hinweis": "zeitlich unbegrenzt, außer USA/Kanada"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ohne, 150 € oder 300 € wählbar"
+    },
+    "listenhunde": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "alle Rassen versicherbar"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "haftung_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-2.5",
+     "hinweis": "Personenschäden zwischen Angehörigen im Haushalt"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "A1-6.9",
+     "hinweis": "ehrenamtlicher Einsatz"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Präambel",
+     "hinweis": "Innovationsgarantie"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Präambel",
+     "hinweis": "mindestens GDV-Musterbedingungen; Best-Leistung nur als Baustein"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A1-9"
+    },
+    "mehrere_hunde": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Nachlass je Hund"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

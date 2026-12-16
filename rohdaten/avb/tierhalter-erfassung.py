@@ -223,6 +223,78 @@ def hukt():
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+SVT_SRC = dict(url="https://www.sparkassenversicherung.de/export/sites/svag/_resources/download_galerien/haftpflicht/tierhalterhaftpflicht-leistungsuebersicht.pdf",
+               dokument="SV SparkassenVersicherung Tierhalterhaftpflicht Leistungsübersicht 3453-02101 (01/2022?), Hunde Basis/Komfort/Top", stand="2022-01", abgerufen="2026-12-16")
+def svt(st):
+    b, k = st == "basis", st == "komfort"
+    S = lambda x, y, z: x if b else (y if k else z)
+    return {
+     "mietsach_immobilie": (not b, "Leistungsübersicht", None),
+     "mietsach_beweglich": (not b, "Leistungsübersicht", "Ferienunterkunft, Hundeschlitten/Anhänger"),
+     "fremdhueter": (O, None, "nicht angegeben"),
+     "welpen": (True, "Leistungsübersicht", "mind. 12 Monate"),
+     "deckschaden_ungewollt": (True, "Leistungsübersicht", None),
+     "deckschaden_gewollt": (O, None, "nicht zuordenbar"),
+     "flurschaden": (True, "Leistungsübersicht", None),
+     "leinenzwang": (O, None, "nicht angegeben"),
+     "hundesport": (True, "Leistungsübersicht", "inkl. Figuranten"),
+     "forderungsausfall": (not b, "Leistungsübersicht", None),
+     "allmaehlichkeit": (O, None, "nicht angegeben"),
+     "gefaelligkeit": (O, None, "nicht angegeben"),
+     "tierarzt_fremd": (O, None, S(None, None, "nur eigener Hund bis 1.500 €")),
+     "deckungssumme": (S(3, 5, 10), "Leistungsübersicht", None),
+     "mietsach_summe": (S(0, O, O), "Leistungsübersicht", S("nicht versichert", "keine Summe angegeben", "keine Summe angegeben")),
+     "ausland": (S(12, 60, 60), "Leistungsübersicht", "Europa unbegrenzt"),
+     "selbstbeteiligung": (O, None, "nicht angegeben"),
+     "listenhunde": (O, None, "nicht angegeben"),
+     "vorsatz_dritter": (O, None, "nicht angegeben"),
+     "haftung_angehoerige": (O, None, "nicht angegeben"),
+     "nutztier": (True, "Leistungsübersicht", "gelegentlich Therapie-, Besuchs-, Rettungshund"),
+     "innovationsklausel": (S(False, False, True), "Leistungsübersicht", S(None, None, "Updategarantie 5 Jahre")),
+     "besserstellung": (O, None, "nicht angegeben"),
+     "kuendigungsverzicht": (O, None, "nicht angegeben"),
+     "vorsorge": (True, "Leistungsübersicht", None),
+     "mehrere_hunde": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AVB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht Basis/Komfort/Top"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+UEL_SRC = dict(url="https://mas.uelzener.de/frontend/uelzener/assets/dokumente/Hundehalter-Haftpflicht_Leistungs%C3%BCbersicht.pdf",
+               dokument="Uelzener Hundehalter-Haftpflicht Leistungsübersicht DOC-20_0224_V04 + Bedingungen BHAFHu 2024 (gültig ab 01.02.2026)", stand="2026-02", abgerufen="2026-12-16")
+def uelt():
+    return {
+     "mietsach_immobilie": (True, "A1-6.3.1", None),
+     "mietsach_beweglich": (True, "Leistungsübersicht", "Inventar Ferienwohnung bis 100.000 €"),
+     "fremdhueter": (True, "A1-2.1", "auch Schäden am Hüter (Sachschäden bis 7.500 €, SB 250 €)"),
+     "welpen": (True, "A1-6.7", "bis 24. Lebensmonat"),
+     "deckschaden_ungewollt": (True, "A1-1", None),
+     "deckschaden_gewollt": (True, "A1-1", None),
+     "flurschaden": (True, "A1-1", None),
+     "leinenzwang": (True, "A1-1", "Führen ohne Leine/Maulkorb versichert"),
+     "hundesport": (True, "A1-1", None),
+     "forderungsausfall": (True, "A3", "ab 2.500 €"),
+     "allmaehlichkeit": (O, None, "nicht eindeutig"),
+     "gefaelligkeit": (False, None, NG),
+     "tierarzt_fremd": (False, None, NG),
+     "deckungssumme": (50, "Leistungsübersicht", "wählbar 3, 10 oder 50 Mio. €"),
+     "mietsach_summe": (U, "A1-6.3.1 a", "Räume ohne eigene Summe?"),
+     "ausland": (999, "A1-6.5", "zeitlich unbegrenzt, außer USA/Kanada"),
+     "selbstbeteiligung": (0, "Leistungsübersicht", "ohne, 150 € oder 300 € wählbar"),
+     "listenhunde": (True, "Leistungsübersicht", "alle Rassen versicherbar"),
+     "vorsatz_dritter": (O, None, "nicht geprüft"),
+     "haftung_angehoerige": (True, "A1-2.5", "Personenschäden zwischen Angehörigen im Haushalt"),
+     "nutztier": (True, "A1-6.9", "ehrenamtlicher Einsatz"),
+     "innovationsklausel": (True, "Präambel", "Innovationsgarantie"),
+     "besserstellung": (True, "Präambel", "mindestens GDV-Musterbedingungen; Best-Leistung nur als Baustein"),
+     "kuendigungsverzicht": (False, None, NG),
+     "vorsorge": (True, "A1-9", None),
+     "mehrere_hunde": (True, "Leistungsübersicht", "Nachlass je Hund"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="alte-leipziger-tierhalter-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al(False)),
  T(id="alte-leipziger-tierhalter-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al(True)),
@@ -234,6 +306,10 @@ TARIFE = [
  T(id="bayerische-tierhalter-prestige", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="Die Bayerische", produkt="Hundehalterhaftpflicht THV 2025", tarif="Prestige", stufe="premium", quelle=BYT_SRC, k=byt(True)),
  T(id="vgh-tierhalter-hund", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Hundehalterhaftpflicht", tarif="Hundehalterhaftpflicht", stufe="komfort", quelle=VGHT_SRC, k=vght()),
  T(id="huk-tierhalter-hund", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Tierhalterhaftpflicht (Hund)", tarif="THV 2020", stufe="komfort", quelle=HUKT_SRC, k=hukt()),
+ T(id="sv-tierhalter-basis", gesellschaft="sv-sparkassenversicherung-gebaudeversicherung", anbieter="SV SparkassenVersicherung", produkt="Tierhalterhaftpflicht (Hund)", tarif="Basis", stufe="basis", quelle=SVT_SRC, k=svt("basis")),
+ T(id="sv-tierhalter-komfort", gesellschaft="sv-sparkassenversicherung-gebaudeversicherung", anbieter="SV SparkassenVersicherung", produkt="Tierhalterhaftpflicht (Hund)", tarif="Komfort", stufe="komfort", quelle=SVT_SRC, k=svt("komfort")),
+ T(id="sv-tierhalter-top", gesellschaft="sv-sparkassenversicherung-gebaudeversicherung", anbieter="SV SparkassenVersicherung", produkt="Tierhalterhaftpflicht (Hund)", tarif="Top", stufe="premium", quelle=SVT_SRC, k=svt("top")),
+ T(id="uelzener-tierhalter-hund", gesellschaft="uelzener-allgemeine-versicherung", anbieter="Uelzener", produkt="Hundehalter-Haftpflicht", tarif="Hundehalter-Haftpflicht", stufe="premium", quelle=UEL_SRC, k=uelt()),
 ]
 
 def wandle(k):
