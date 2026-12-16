@@ -1683,6 +1683,435 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "wuerttembergische-zahn-zz75",
+   "gesellschaft": "wurttembergische-kranken",
+   "anbieter": "Württembergische",
+   "produkt": "Zahn-Zusatzversicherung",
+   "tarif": "Zahnersatz75 + Zahnbehandlung",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/krankenversicherung/40254-Bedingungen_Zahnzusatz_3-2022.pdf",
+    "dokument": "Württembergische Krankenversicherung AG, Grundlagen Ihres Krankenversicherungsvertrages Zahn-Zusatzversicherung (40254, Stand 03.2022, AVB/S 01.2022) mit Tarifen ZZ75/ZZ90/ZZ100 und ZZB",
+    "stand": "2022-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ75",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ75",
+     "hinweis": "Keramikverblendungen bis zum letzten Zahn"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "Tarif ZZB",
+     "pruefen": true,
+     "hinweis": "ergänzende Zahnbehandlung; Einzelregeln nicht gelesen"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "Tarif ZZB"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "Tarif ZZB",
+     "hinweis": "KIG 1–5, max. 1.000 € gesamt"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "Tarif ZZB",
+     "hinweis": "nur nach Unfall, max. 2.000 €"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ75",
+     "hinweis": "bei Zahnersatz"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ75",
+     "hinweis": "bei Implantaten; Narkose nicht genannt"
+    },
+    "goz_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ75",
+     "hinweis": "über Höchstsatz bei Honorarvereinbarung"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ75",
+     "hinweis": "Quote sinkt auf 45 %"
+    },
+    "ersatz_quote": {
+     "wert": 75,
+     "fundstelle": "Tarif ZZ75",
+     "hinweis": "inkl. GKV-Vorleistung; 80 % mit Partnerlabor"
+    },
+    "behandlung_quote": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "prophylaxe_betrag": {
+     "wert": 80,
+     "fundstelle": "Tarif ZZB",
+     "hinweis": "100 %, max. 80 € je Jahr"
+    },
+    "anfangsbegrenzung": {
+     "wert": 3200,
+     "fundstelle": "Tarif ZZ75",
+     "hinweis": "kumuliert bis Jahr 4, danach unbegrenzt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "Tarif ZZ75",
+     "hinweis": "Wartezeiten bestehen nicht"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ75",
+     "hinweis": "Unfall nach Vertragsbeginn"
+    },
+    "fehlende_zaehne": {
+     "wert": null,
+     "fundstelle": "Tarif ZZ75",
+     "pruefen": true,
+     "hinweis": "nur Lückenschluss bei Nichtanlage ausgeschlossen"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "AVB/S § 5",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ75",
+     "hinweis": "Verzicht auf § 14 Abs. 1 AVB/S"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "AVB/S § 4 Abs. 8",
+     "hinweis": "Auskunft über 2.000 € auf Verlangen"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "AVB/S § 1 Abs. 4",
+     "pruefen": true,
+     "hinweis": "Europa, außerhalb 3 Monate; Infoblatt weltweit"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "AVB/S § 8a",
+     "hinweis": "Schadenversicherung, Altersgruppen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Broschüre mit AVB und Tarifen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Informationsblätter je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wuerttembergische-zahn-zz90",
+   "gesellschaft": "wurttembergische-kranken",
+   "anbieter": "Württembergische",
+   "produkt": "Zahn-Zusatzversicherung",
+   "tarif": "Zahnersatz90 + Zahnbehandlung",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/krankenversicherung/40254-Bedingungen_Zahnzusatz_3-2022.pdf",
+    "dokument": "Württembergische Krankenversicherung AG, Grundlagen Ihres Krankenversicherungsvertrages Zahn-Zusatzversicherung (40254, Stand 03.2022, AVB/S 01.2022) mit Tarifen ZZ75/ZZ90/ZZ100 und ZZB",
+    "stand": "2022-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ90",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ90",
+     "hinweis": "Keramikverblendungen bis zum letzten Zahn"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "Tarif ZZB",
+     "pruefen": true,
+     "hinweis": "ergänzende Zahnbehandlung; Einzelregeln nicht gelesen"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "Tarif ZZB"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "Tarif ZZB",
+     "hinweis": "KIG 1–5, max. 1.000 € gesamt"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "Tarif ZZB",
+     "hinweis": "nur nach Unfall, max. 2.000 €"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ90",
+     "hinweis": "bei Zahnersatz"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ90",
+     "hinweis": "bei Implantaten; Narkose nicht genannt"
+    },
+    "goz_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ90",
+     "hinweis": "über Höchstsatz bei Honorarvereinbarung"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ90",
+     "hinweis": "Quote sinkt auf 60 %"
+    },
+    "ersatz_quote": {
+     "wert": 90,
+     "fundstelle": "Tarif ZZ90",
+     "hinweis": "inkl. GKV-Vorleistung; 95 % mit Partnerlabor"
+    },
+    "behandlung_quote": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "prophylaxe_betrag": {
+     "wert": 80,
+     "fundstelle": "Tarif ZZB",
+     "hinweis": "100 %, max. 80 € je Jahr"
+    },
+    "anfangsbegrenzung": {
+     "wert": 6000,
+     "fundstelle": "Tarif ZZ90",
+     "hinweis": "kumuliert bis Jahr 4, danach unbegrenzt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "Tarif ZZ90",
+     "hinweis": "Wartezeiten bestehen nicht"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ90",
+     "hinweis": "Unfall nach Vertragsbeginn"
+    },
+    "fehlende_zaehne": {
+     "wert": null,
+     "fundstelle": "Tarif ZZ90",
+     "pruefen": true,
+     "hinweis": "nur Lückenschluss bei Nichtanlage ausgeschlossen"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "AVB/S § 5",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ90",
+     "hinweis": "Verzicht auf § 14 Abs. 1 AVB/S"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "AVB/S § 4 Abs. 8",
+     "hinweis": "Auskunft über 2.000 € auf Verlangen"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "AVB/S § 1 Abs. 4",
+     "pruefen": true,
+     "hinweis": "Europa, außerhalb 3 Monate; Infoblatt weltweit"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "AVB/S § 8a",
+     "hinweis": "Schadenversicherung, Altersgruppen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Broschüre mit AVB und Tarifen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Informationsblätter je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wuerttembergische-zahn-zz100",
+   "gesellschaft": "wurttembergische-kranken",
+   "anbieter": "Württembergische",
+   "produkt": "Zahn-Zusatzversicherung",
+   "tarif": "Zahnersatz100 + Zahnbehandlung",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/krankenversicherung/40254-Bedingungen_Zahnzusatz_3-2022.pdf",
+    "dokument": "Württembergische Krankenversicherung AG, Grundlagen Ihres Krankenversicherungsvertrages Zahn-Zusatzversicherung (40254, Stand 03.2022, AVB/S 01.2022) mit Tarifen ZZ75/ZZ90/ZZ100 und ZZB",
+    "stand": "2022-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ100",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ100",
+     "hinweis": "Keramikverblendungen bis zum letzten Zahn"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "Tarif ZZB",
+     "pruefen": true,
+     "hinweis": "ergänzende Zahnbehandlung; Einzelregeln nicht gelesen"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "Tarif ZZB"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "Tarif ZZB",
+     "hinweis": "KIG 1–5, max. 1.000 € gesamt"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "Tarif ZZB",
+     "hinweis": "nur nach Unfall, max. 2.000 €"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ100",
+     "hinweis": "bei Zahnersatz"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ100",
+     "hinweis": "bei Implantaten; Narkose nicht genannt"
+    },
+    "goz_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ100",
+     "hinweis": "über Höchstsatz bei Honorarvereinbarung"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ100",
+     "hinweis": "Quote sinkt auf 75 %"
+    },
+    "ersatz_quote": {
+     "wert": 100,
+     "fundstelle": "Tarif ZZ100",
+     "hinweis": "inkl. GKV-Vorleistung"
+    },
+    "behandlung_quote": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "prophylaxe_betrag": {
+     "wert": 80,
+     "fundstelle": "Tarif ZZB",
+     "hinweis": "100 %, max. 80 € je Jahr"
+    },
+    "anfangsbegrenzung": {
+     "wert": 6000,
+     "fundstelle": "Tarif ZZ100",
+     "hinweis": "kumuliert bis Jahr 4, danach unbegrenzt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "Tarif ZZ100",
+     "hinweis": "Wartezeiten bestehen nicht"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ100",
+     "hinweis": "Unfall nach Vertragsbeginn"
+    },
+    "fehlende_zaehne": {
+     "wert": null,
+     "fundstelle": "Tarif ZZ100",
+     "pruefen": true,
+     "hinweis": "nur Lückenschluss bei Nichtanlage ausgeschlossen"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "AVB/S § 5",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "Tarif ZZ100",
+     "hinweis": "Verzicht auf § 14 Abs. 1 AVB/S"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "AVB/S § 4 Abs. 8",
+     "hinweis": "Auskunft über 2.000 € auf Verlangen"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "AVB/S § 1 Abs. 4",
+     "pruefen": true,
+     "hinweis": "Europa, außerhalb 3 Monate; Infoblatt weltweit"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "AVB/S § 8a",
+     "hinweis": "Schadenversicherung, Altersgruppen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Broschüre mit AVB und Tarifen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Informationsblätter je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

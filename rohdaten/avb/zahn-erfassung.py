@@ -205,6 +205,37 @@ def hal(ze):
      beitragsfrei_bei_kind=(False, "AVB/ZV", "Kinder nach Altersgruppe"),
      transparenz_ein_werk=(True, None, "AVB und Tarife in einem Heft"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+WUE_SRC = dict(url="https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/krankenversicherung/40254-Bedingungen_Zahnzusatz_3-2022.pdf",
+               dokument="Württembergische Krankenversicherung AG, Grundlagen Ihres Krankenversicherungsvertrages Zahn-Zusatzversicherung (40254, Stand 03.2022, AVB/S 01.2022) mit Tarifen ZZ75/ZZ90/ZZ100 und ZZB", stand="2022-03", abgerufen="2026-12-16")
+def wue(q):
+    P = "Tarif ZZ%d" % q
+    lim = {75: 3200, 90: 6000, 100: 6000}[q]
+    ohne = {75: 45, 90: 60, 100: 75}[q]
+    return basis(
+     implantate=(True, P, "keine Anzahlbegrenzung"),
+     inlays=(True, P, "Keramikverblendungen bis zum letzten Zahn"),
+     zahnbehandlung=(True, "Tarif ZZB", "ergänzende Zahnbehandlung; Einzelregeln nicht gelesen?"),
+     prophylaxe=(True, "Tarif ZZB", None),
+     kfo_kinder=(True, "Tarif ZZB", "KIG 1–5, max. 1.000 € gesamt"),
+     kfo_erwachsene=(True, "Tarif ZZB", "nur nach Unfall, max. 2.000 €"),
+     funktionsanalyse=(True, P, "bei Zahnersatz"),
+     knochenaufbau=(True, P, "bei Implantaten; Narkose nicht genannt"),
+     goz_hoechstsatz=(True, P, "über Höchstsatz bei Honorarvereinbarung"),
+     ohne_gkv_vorleistung=(True, P, "Quote sinkt auf %d %%" % ohne),
+     ersatz_quote=(q, P, "inkl. GKV-Vorleistung" + ("; 80 % mit Partnerlabor" if q == 75 else "; 95 % mit Partnerlabor" if q == 90 else "")),
+     prophylaxe_betrag=(80, "Tarif ZZB", "100 %, max. 80 € je Jahr"),
+     anfangsbegrenzung=(lim, P, "kumuliert bis Jahr 4, danach unbegrenzt"),
+     wartezeit=(0, P, "Wartezeiten bestehen nicht"),
+     unfall_ohne_grenze=(True, P, "Unfall nach Vertragsbeginn"),
+     fehlende_zaehne=(O, P, "nur Lückenschluss bei Nichtanlage ausgeschlossen?"),
+     laufende_behandlung_info=(True, "AVB/S § 5", "übliche Ausschlüsse"),
+     kuendigungsverzicht=(True, P, "Verzicht auf § 14 Abs. 1 AVB/S"),
+     kein_hkp_zwang=(True, "AVB/S § 4 Abs. 8", "Auskunft über 2.000 € auf Verlangen"),
+     ausland=(True, "AVB/S § 1 Abs. 4", "Europa, außerhalb 3 Monate; Infoblatt weltweit?"),
+     altersrueckstellungen=(False, "AVB/S § 8a", "Schadenversicherung, Altersgruppen"),
+     beitragsfrei_bei_kind=(False, None, NG),
+     transparenz_ein_werk=(True, None, "Broschüre mit AVB und Tarifen"), transparenz_uebersicht=(True, None, "Informationsblätter je Tarif"))
+
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
  T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
@@ -218,6 +249,9 @@ TARIFE = [
  T(id="gothaer-zahn-mediz-duo-100", gesellschaft="gothaer-kv-ag", anbieter="Gothaer", produkt="MediZ Duo", tarif="MediZ Duo 100", stufe="premium", quelle=GO_SRC, k=go()),
  T(id="hallesche-zahn-dentze100", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="dent-Bausteine", tarif="dentZE.100 + dentZB.100 + dentPRO.80", stufe="premium", quelle=HAL_SRC, k=hal(100)),
  T(id="hallesche-zahn-dentze90", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="dent-Bausteine", tarif="dentZE.90 + dentZB.100 + dentPRO.80", stufe="komfort", quelle=HAL_SRC, k=hal(90)),
+ T(id="wuerttembergische-zahn-zz75", gesellschaft="wurttembergische-kranken", anbieter="Württembergische", produkt="Zahn-Zusatzversicherung", tarif="Zahnersatz75 + Zahnbehandlung", stufe="basis", quelle=WUE_SRC, k=wue(75)),
+ T(id="wuerttembergische-zahn-zz90", gesellschaft="wurttembergische-kranken", anbieter="Württembergische", produkt="Zahn-Zusatzversicherung", tarif="Zahnersatz90 + Zahnbehandlung", stufe="komfort", quelle=WUE_SRC, k=wue(90)),
+ T(id="wuerttembergische-zahn-zz100", gesellschaft="wurttembergische-kranken", anbieter="Württembergische", produkt="Zahn-Zusatzversicherung", tarif="Zahnersatz100 + Zahnbehandlung", stufe="premium", quelle=WUE_SRC, k=wue(100)),
 ]
 
 def wandle(k):
