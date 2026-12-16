@@ -1,0 +1,658 @@
+{
+ "sparte": "unfall",
+ "stand": "2026-12-16",
+ "tarife": [
+  {
+   "id": "huk-unfall-basis",
+   "gesellschaft": "huk-coburg-allgemeine-versicherung",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Unfallversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_unfall_kinderunfall.pdf",
+    "dokument": "Versicherungsbedingungen für die HUK-Unfallversicherung, AUB 2024 (HS41124, Stand 06.2026)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": false,
+     "fundstelle": "A 2.4.2",
+     "hinweis": "nur Classic"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "A 2.5.7",
+     "hinweis": "nur durch nicht geringfügige Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "A 2.2.1",
+     "hinweis": "ohne Bandscheibe, Meniskus, Rotatorenmanschette"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "A 2.5.5",
+     "hinweis": "wenn der Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "A 2.3.8",
+     "hinweis": "Unfallfolgen versichert, nicht die Erkrankung selbst"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "A 2.3.8",
+     "hinweis": "Schlaganfall, Herzinfarkt, Kreislaufstörungen, Zuckerschock, Medikamente, epileptische Anfälle"
+    },
+    "vergiftung": {
+     "wert": false,
+     "fundstelle": "A 2.5.8",
+     "hinweis": "nicht versichert"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "A 2.2.4; A 2.2.5"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "A 2.5.9",
+     "hinweis": "nur organisch bedingte Störungen"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "Niere, Milz in der Gliedertaxe; weitere Organe mit verbesserter Gliedertaxe (optional)"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "A 3.4",
+     "hinweis": "20 % der Summe, mind. 10.000 €, max. 20.000 €"
+    },
+    "luftsport": {
+     "wert": true,
+     "fundstelle": "A 2.3.6"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "A 2.5.10 b",
+     "hinweis": "21 Tage nach Kriegsbeginn"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "70 % mit verbesserter Gliedertaxe (optional)"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "60 % mit verbesserter Gliedertaxe (optional)"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 21,
+     "fundstelle": "A 3.2.1 b"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "A 3.2.1 b",
+     "hinweis": "ärztliche Feststellung und Geltendmachung je 24 Monate"
+    },
+    "bergungskosten": {
+     "wert": 50000,
+     "fundstelle": "A 4.1.3",
+     "hinweis": "Serviceleistungen insgesamt; 100.000 € mit Unfall PLUS"
+    },
+    "kosmetik": {
+     "wert": 0,
+     "fundstelle": "A 4.1.2",
+     "hinweis": "nicht versichert"
+    },
+    "reha": {
+     "wert": 0,
+     "fundstelle": "A 4.2.2",
+     "hinweis": "nicht versichert"
+    },
+    "mitwirkung": {
+     "wert": 50,
+     "fundstelle": "A 5 b",
+     "hinweis": "unter 50 % keine Minderung"
+    },
+    "alkohol": {
+     "wert": 0,
+     "fundstelle": "A 2.5.1",
+     "hinweis": "nicht versichert"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 4.2.9"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "C 1.4",
+     "hinweis": "beide Seiten können nach Leistung kündigen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A 4.2.1",
+     "hinweis": "1 Jahr für Kinder, Ehe- und Lebenspartner"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": false,
+     "fundstelle": "A 4.2.5",
+     "hinweis": "nur Classic"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis, Classic und Bausteine in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Frage-Antwort-Aufbau mit Beispielen"
+    }
+   }
+  },
+  {
+   "id": "huk-unfall-classic",
+   "gesellschaft": "huk-coburg-allgemeine-versicherung",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Unfallversicherung",
+   "tarif": "Classic",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_unfall_kinderunfall.pdf",
+    "dokument": "Versicherungsbedingungen für die HUK-Unfallversicherung, AUB 2024 (HS41124, Stand 06.2026)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "A 2.4.2",
+     "hinweis": "Borreliose, FSME u. a."
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "A 2.4.3",
+     "hinweis": "auch Wundinfektionen und Blutvergiftung"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "A 2.2.1",
+     "hinweis": "ohne Bandscheibe, Meniskus, Rotatorenmanschette"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "A 2.5.5",
+     "hinweis": "wenn der Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "A 2.3.8",
+     "hinweis": "Unfallfolgen versichert, nicht die Erkrankung selbst"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "A 2.3.8",
+     "hinweis": "Schlaganfall, Herzinfarkt, Kreislaufstörungen, Zuckerschock, Medikamente, epileptische Anfälle"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "A 2.4.6; A 2.4.7",
+     "hinweis": "Gase/Dämpfe und Einnahme fester oder flüssiger Stoffe"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "A 2.2.4; A 2.2.5"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "A 2.5.9",
+     "hinweis": "nur organisch bedingte Störungen; psychologische Soforthilfe bis 500 €"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "Niere, Milz in der Gliedertaxe; weitere Organe mit verbesserter Gliedertaxe (optional)"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "A 3.4",
+     "hinweis": "20 % der Summe, mind. 10.000 €, max. 20.000 €"
+    },
+    "luftsport": {
+     "wert": true,
+     "fundstelle": "A 2.3.6"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "A 2.5.10 b",
+     "hinweis": "21 Tage nach Kriegsbeginn"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "70 % mit verbesserter Gliedertaxe (optional)"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "60 % mit verbesserter Gliedertaxe (optional)"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 21,
+     "fundstelle": "A 3.2.1 b"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "A 3.2.1 b",
+     "hinweis": "ärztliche Feststellung und Geltendmachung je 24 Monate"
+    },
+    "bergungskosten": {
+     "wert": 50000,
+     "fundstelle": "A 4.1.3",
+     "hinweis": "Serviceleistungen insgesamt; 100.000 € mit Unfall PLUS"
+    },
+    "kosmetik": {
+     "wert": 50000,
+     "fundstelle": "A 4.1.2",
+     "hinweis": "100.000 € mit Unfall PLUS"
+    },
+    "reha": {
+     "wert": 2500,
+     "fundstelle": "A 4.2.2",
+     "hinweis": "Reha-Beihilfe; Kur-Beihilfe 1.000 €"
+    },
+    "mitwirkung": {
+     "wert": 50,
+     "fundstelle": "A 5 b",
+     "hinweis": "unter 50 % keine Minderung"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "A 2.4.1",
+     "hinweis": "ohne Grenze; Kfz-Führer 1,1 ‰, Radfahrer 1,6 ‰"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 4.2.9"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "C 1.4",
+     "hinweis": "beide Seiten können nach Leistung kündigen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A 4.2.1",
+     "hinweis": "1 Jahr für Kinder, Ehe- und Lebenspartner"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "A 4.2.5"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis, Classic und Bausteine in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Frage-Antwort-Aufbau mit Beispielen"
+    }
+   }
+  },
+  {
+   "id": "vrk-unfall-basis",
+   "gesellschaft": "vrk-sachversicherung-ag",
+   "anbieter": "VRK",
+   "produkt": "Unfallversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/HSV41124_10-24.pdf",
+    "dokument": "Versicherungsbedingungen für die Unfallversicherung, AUB 2024 (HSV4 11 24), Versicherer im Raum der Kirchen",
+    "stand": "2024-10",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Gleicher Bedingungsaufbau wie HUK-COBURG (AUB 2024).",
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": false,
+     "fundstelle": "A 2.4.2",
+     "hinweis": "nur Classic"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "A 2.5.7",
+     "hinweis": "nur durch nicht geringfügige Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "A 2.2.1",
+     "hinweis": "ohne Bandscheibe, Meniskus, Rotatorenmanschette"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "A 2.5.5",
+     "hinweis": "wenn der Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "A 2.3.8",
+     "hinweis": "Unfallfolgen versichert, nicht die Erkrankung selbst"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "A 2.3.8",
+     "hinweis": "Schlaganfall, Herzinfarkt, Kreislaufstörungen, Zuckerschock, Medikamente, epileptische Anfälle"
+    },
+    "vergiftung": {
+     "wert": false,
+     "fundstelle": "A 2.5.8",
+     "hinweis": "nicht versichert"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "A 2.2.4; A 2.2.5"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "A 2.5.9",
+     "hinweis": "nur organisch bedingte Störungen"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "Niere, Milz in der Gliedertaxe; weitere Organe mit verbesserter Gliedertaxe (optional)"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "A 3.4",
+     "hinweis": "20 % der Summe, mind. 10.000 €, max. 20.000 €"
+    },
+    "luftsport": {
+     "wert": true,
+     "fundstelle": "A 2.3.6"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "A 2.5.10 b",
+     "hinweis": "21 Tage nach Kriegsbeginn"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "70 % mit verbesserter Gliedertaxe (optional)"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "60 % mit verbesserter Gliedertaxe (optional)"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 21,
+     "fundstelle": "A 3.2.1 b"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "A 3.2.1 b",
+     "hinweis": "ärztliche Feststellung und Geltendmachung je 24 Monate"
+    },
+    "bergungskosten": {
+     "wert": 50000,
+     "fundstelle": "A 4.1.3",
+     "hinweis": "Serviceleistungen insgesamt; 100.000 € mit Unfall PLUS"
+    },
+    "kosmetik": {
+     "wert": 0,
+     "fundstelle": "A 4.1.2",
+     "hinweis": "nicht versichert"
+    },
+    "reha": {
+     "wert": 0,
+     "fundstelle": "A 4.2.2",
+     "hinweis": "nicht versichert"
+    },
+    "mitwirkung": {
+     "wert": 50,
+     "fundstelle": "A 5 b",
+     "hinweis": "unter 50 % keine Minderung"
+    },
+    "alkohol": {
+     "wert": 0,
+     "fundstelle": "A 2.5.1",
+     "hinweis": "nicht versichert"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 4.2.9"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "C 1.4",
+     "hinweis": "beide Seiten können nach Leistung kündigen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A 4.2.1",
+     "hinweis": "1 Jahr für Kinder, Ehe- und Lebenspartner"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": false,
+     "fundstelle": "A 4.2.5",
+     "hinweis": "nur Classic"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis, Classic und Bausteine in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Frage-Antwort-Aufbau mit Beispielen"
+    }
+   }
+  },
+  {
+   "id": "vrk-unfall-classic",
+   "gesellschaft": "vrk-sachversicherung-ag",
+   "anbieter": "VRK",
+   "produkt": "Unfallversicherung",
+   "tarif": "Classic",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/HSV41124_10-24.pdf",
+    "dokument": "Versicherungsbedingungen für die Unfallversicherung, AUB 2024 (HSV4 11 24), Versicherer im Raum der Kirchen",
+    "stand": "2024-10",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Gleicher Bedingungsaufbau wie HUK-COBURG (AUB 2024).",
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "A 2.4.2",
+     "hinweis": "Borreliose, FSME u. a."
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "A 2.4.3",
+     "hinweis": "auch Wundinfektionen und Blutvergiftung"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "A 2.2.1",
+     "hinweis": "ohne Bandscheibe, Meniskus, Rotatorenmanschette"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "A 2.5.5",
+     "hinweis": "wenn der Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "A 2.3.8",
+     "hinweis": "Unfallfolgen versichert, nicht die Erkrankung selbst"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "A 2.3.8",
+     "hinweis": "Schlaganfall, Herzinfarkt, Kreislaufstörungen, Zuckerschock, Medikamente, epileptische Anfälle"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "A 2.4.6; A 2.4.7",
+     "hinweis": "Gase/Dämpfe und Einnahme fester oder flüssiger Stoffe"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "A 2.2.4; A 2.2.5"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "A 2.5.9",
+     "hinweis": "nur organisch bedingte Störungen; psychologische Soforthilfe bis 500 €"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "Niere, Milz in der Gliedertaxe; weitere Organe mit verbesserter Gliedertaxe (optional)"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "A 3.4",
+     "hinweis": "20 % der Summe, mind. 10.000 €, max. 20.000 €"
+    },
+    "luftsport": {
+     "wert": true,
+     "fundstelle": "A 2.3.6"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "A 2.5.10 b",
+     "hinweis": "21 Tage nach Kriegsbeginn"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "70 % mit verbesserter Gliedertaxe (optional)"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "60 % mit verbesserter Gliedertaxe (optional)"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 21,
+     "fundstelle": "A 3.2.1 b"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "A 3.2.1 b",
+     "hinweis": "ärztliche Feststellung und Geltendmachung je 24 Monate"
+    },
+    "bergungskosten": {
+     "wert": 50000,
+     "fundstelle": "A 4.1.3",
+     "hinweis": "Serviceleistungen insgesamt; 100.000 € mit Unfall PLUS"
+    },
+    "kosmetik": {
+     "wert": 50000,
+     "fundstelle": "A 4.1.2",
+     "hinweis": "100.000 € mit Unfall PLUS"
+    },
+    "reha": {
+     "wert": 2500,
+     "fundstelle": "A 4.2.2",
+     "hinweis": "Reha-Beihilfe; Kur-Beihilfe 1.000 €"
+    },
+    "mitwirkung": {
+     "wert": 50,
+     "fundstelle": "A 5 b",
+     "hinweis": "unter 50 % keine Minderung"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "A 2.4.1",
+     "hinweis": "ohne Grenze; Kfz-Führer 1,1 ‰, Radfahrer 1,6 ‰"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 4.2.9"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "C 1.4",
+     "hinweis": "beide Seiten können nach Leistung kündigen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A 4.2.1",
+     "hinweis": "1 Jahr für Kinder, Ehe- und Lebenspartner"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "A 4.2.5"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis, Classic und Bausteine in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Frage-Antwort-Aufbau mit Beispielen"
+    }
+   }
+  }
+ ]
+}
