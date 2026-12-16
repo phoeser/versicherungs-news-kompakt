@@ -287,6 +287,150 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "hallesche-stationaer-giga-clinic",
+   "gesellschaft": "hallesche-kranken",
+   "anbieter": "Hallesche",
+   "produkt": "GIGA.Clinic",
+   "tarif": "GIGA.ClinicRi",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.hallesche.de/-/media/druckstuecke/tarif/pm/244/tarifgigaclinicpm244updf/tarifgigaclinicpm244u.pdf",
+    "dokument": "Hallesche Krankenversicherung a.G., Tarif GIGA.Clinic (Krankenhaus-Zusatzversicherung für GKV-Mitglieder), PM 244u, Stand 04.25, Fassung 02.2019",
+    "stand": "2025-04",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "stationaer",
+   "kriterien": {
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "GIGA.Clinic IV.2.1",
+     "hinweis": "100 % des Zuschlags"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "GIGA.Clinic IV.2.2/IV.3",
+     "hinweis": "privat- und belegärztlich"
+    },
+    "ueber_hoechstsatz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_krankenhauswahl": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "privatklinik": {
+     "wert": false,
+     "fundstelle": "GIGA.Clinic III",
+     "hinweis": "GKV-Leistung muss vorab in Anspruch genommen werden"
+    },
+    "ambulante_op": {
+     "wert": true,
+     "fundstelle": "GIGA.Clinic V.3",
+     "hinweis": "AOP-Katalog, Vor-/Nachuntersuchung 4/2 Wochen"
+    },
+    "rooming_in": {
+     "wert": true,
+     "fundstelle": "GIGA.Clinic IV.8",
+     "hinweis": "Kinder unter 16"
+    },
+    "anschlussheilbehandlung": {
+     "wert": false,
+     "fundstelle": "GIGA.Clinic IV.4.3",
+     "hinweis": "Reha-Erstattung nicht genannt"
+    },
+    "psychiatrie": {
+     "wert": true,
+     "hinweis": "keine gesonderte Begrenzung"
+    },
+    "weltweit": {
+     "wert": false,
+     "fundstelle": "GIGA.Clinic II",
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transport": {
+     "wert": true,
+     "fundstelle": "GIGA.Clinic IV.7/V.4",
+     "hinweis": "zum nächsten geeigneten Krankenhaus"
+    },
+    "erstattung_quote": {
+     "wert": 100,
+     "fundstelle": "GIGA.Clinic IV.2.2"
+    },
+    "ersatztagegeld": {
+     "wert": 60,
+     "fundstelle": "GIGA.Clinic IV.4",
+     "hinweis": "20 € Zweibett, 50 € Mehrbett, 60 € ohne Wahlarzt; dazu Haushaltsgeld 50 €"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "GIGA.Clinic IV.6"
+    },
+    "ohne_jahreshoechstbetrag": {
+     "wert": true,
+     "fundstelle": "GIGA.Clinic",
+     "hinweis": "keine Höchstbeträge genannt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "GIGA.Clinic IX",
+     "hinweis": "keine Wartezeit"
+    },
+    "unfall_ohne_wartezeit": {
+     "wert": true,
+     "fundstelle": "GIGA.Clinic IX",
+     "hinweis": "keine Wartezeit"
+    },
+    "kein_gkv_vorleistungszwang": {
+     "wert": false,
+     "fundstelle": "GIGA.Clinic III/IV.6",
+     "hinweis": "GKV vorrangig, Nachweis nötig"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "GIGA.Clinic VI",
+     "hinweis": "bekannte Schwangerschaft, Zahnbehandlung"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "GIGA.Clinic XIII",
+     "pruefen": true,
+     "hinweis": "kein Verzicht genannt"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "GIGA.Clinic I/XII",
+     "hinweis": "Stufe Ri (ab 21) ohne, Stufe AR (bis 21) mit Alterungsrückstellungen"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "fundstelle": "GIGA.Clinic XI.2",
+     "hinweis": "nur Wechsel AR/Ri ohne Prüfung"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "GIGA.Clinic VII/VIII",
+     "hinweis": "Gesundheitsbonus (AR), Beitragsgutschrift nach 8 Wochen KH"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "eigenständiges Tarifwerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

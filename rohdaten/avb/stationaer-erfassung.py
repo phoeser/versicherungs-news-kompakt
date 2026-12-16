@@ -53,9 +53,41 @@ def arag(bett):
      optionsrecht=(True, P + " 5" if bett == 2 else P + " 4", "Wechsel 2-Bett → 1-Bett im 3. und 6. Jahr ohne Prüfung" if bett == 2 else "bereits höchste Zimmerstufe; Umstellung S → L ohne Prüfung"),
      transparenz_ein_werk=(False, None, "Sammelheft mit über 20 Tarifen"), transparenz_uebersicht=(False, None, "nur Tabelle Ersatztagegeld"))
 
+HAL_SRC = dict(url="https://www.hallesche.de/-/media/druckstuecke/tarif/pm/244/tarifgigaclinicpm244updf/tarifgigaclinicpm244u.pdf",
+               dokument="Hallesche Krankenversicherung a.G., Tarif GIGA.Clinic (Krankenhaus-Zusatzversicherung für GKV-Mitglieder), PM 244u, Stand 04.25, Fassung 02.2019", stand="2025-04", abgerufen="2026-12-16")
+def hal():
+    P = "GIGA.Clinic"
+    return basis(
+     zimmer=("einbett", P + " IV.2.1", "100 % des Zuschlags"),
+     chefarzt=(True, P + " IV.2.2/IV.3", "privat- und belegärztlich"),
+     ueber_hoechstsatz=(False, None, NG),
+     freie_krankenhauswahl=(False, None, NG),
+     privatklinik=(False, P + " III", "GKV-Leistung muss vorab in Anspruch genommen werden"),
+     ambulante_op=(True, P + " V.3", "AOP-Katalog, Vor-/Nachuntersuchung 4/2 Wochen"),
+     rooming_in=(True, P + " IV.8", "Kinder unter 16"),
+     anschlussheilbehandlung=(False, P + " IV.4.3", "Reha-Erstattung nicht genannt"),
+     psychiatrie=(True, None, "keine gesonderte Begrenzung"),
+     weltweit=(False, P + " II", NG + "?"),
+     transport=(True, P + " IV.7/V.4", "zum nächsten geeigneten Krankenhaus"),
+     erstattung_quote=(100, P + " IV.2.2", None),
+     ersatztagegeld=(60, P + " IV.4", "20 € Zweibett, 50 € Mehrbett, 60 € ohne Wahlarzt; dazu Haushaltsgeld 50 €"),
+     selbstbehalt=(0, P + " IV.6", None),
+     ohne_jahreshoechstbetrag=(True, P, "keine Höchstbeträge genannt"),
+     wartezeit=(0, P + " IX", "keine Wartezeit"),
+     unfall_ohne_wartezeit=(True, P + " IX", "keine Wartezeit"),
+     kein_gkv_vorleistungszwang=(False, P + " III/IV.6", "GKV vorrangig, Nachweis nötig"),
+     keine_sonderausschluesse=(True, P + " VI", "bekannte Schwangerschaft, Zahnbehandlung"),
+     kuendigungsverzicht=(False, P + " XIII", "kein Verzicht genannt?"),
+     altersrueckstellungen=(False, P + " I/XII", "Stufe Ri (ab 21) ohne, Stufe AR (bis 21) mit Alterungsrückstellungen"),
+     optionsrecht=(False, P + " XI.2", "nur Wechsel AR/Ri ohne Prüfung"),
+     direktabrechnung=(False, None, NG),
+     beitragsrueckerstattung=(True, P + " VII/VIII", "Gesundheitsbonus (AR), Beitragsgutschrift nach 8 Wochen KH"),
+     transparenz_ein_werk=(True, None, "eigenständiges Tarifwerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="arag-stationaer-medklinik-1bett", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedKlinik", tarif="MedKlinik 1-Bett S", stufe="premium", quelle=ARAG_SRC, k=arag(1)),
  T(id="arag-stationaer-medklinik-2bett", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedKlinik", tarif="MedKlinik 2-Bett S", stufe="komfort", quelle=ARAG_SRC, k=arag(2)),
+ T(id="hallesche-stationaer-giga-clinic", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="GIGA.Clinic", tarif="GIGA.ClinicRi", stufe="premium", quelle=HAL_SRC, k=hal()),
 ]
 
 def wandle(k):
