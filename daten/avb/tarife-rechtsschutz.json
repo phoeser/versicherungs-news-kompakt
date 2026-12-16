@@ -2366,6 +2366,164 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "advocard-rechtsschutz-360-privat",
+   "gesellschaft": "advocard-rs",
+   "anbieter": "ADVOCARD",
+   "produkt": "ADVOCARD-360°-PRIVAT",
+   "tarif": "Privat, Beruf, Verkehr",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.advocard.de/files/userdata/content/pdf/arb/advocard_allgemeine-rechtsschutzbedingungen.pdf",
+    "dokument": "ADVOCARD Allgemeine Rechtsschutzbedingungen (ARB 2026) + Produktseite advocard.de/360-grad/",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "§ 2 b"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "§ 2 b",
+     "hinweis": "bis 1.000 €"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "§ 2 f"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "§ 2 e"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "§ 2 g bb"
+    },
+    "vorsatz_straf": {
+     "wert": false,
+     "fundstelle": "Produktseite",
+     "hinweis": "Spezial-Straf-RS nur im Gewerbeprodukt"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "§ 2 l"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "§ 2 k",
+     "hinweis": "Beratung bis 1.000 €"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "Identitätsmissbrauch, Rufschädigung im Netz"
+    },
+    "urheberrecht": {
+     "wert": false,
+     "fundstelle": "§ 3 (2) d",
+     "hinweis": "ausgeschlossen"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "§ 5 a"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "weltweit ohne zeitliche Begrenzung"
+    },
+    "deckungssumme": {
+     "wert": 999999999,
+     "fundstelle": "Produktseite",
+     "hinweis": "unbegrenzt in Europa, sonst 1 Mio. €"
+    },
+    "strafkaution": {
+     "wert": 999999999,
+     "fundstelle": "Produktseite",
+     "hinweis": "unbegrenzt in Europa"
+    },
+    "ausland_summe": {
+     "wert": 1000000,
+     "fundstelle": "Produktseite"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "im Antrag wählbar, Höhe nicht veröffentlicht"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "Produktseite",
+     "hinweis": "Verkehr ohne Wartezeit"
+    },
+    "baurisiko": {
+     "wert": false,
+     "fundstelle": "§ 3",
+     "hinweis": "ausgeschlossen"
+    },
+    "kapitalanlage": {
+     "wert": false,
+     "fundstelle": "§ 3",
+     "hinweis": "nur Standard-Ausnahmen"
+    },
+    "vorvertraglich": {
+     "wert": true,
+     "fundstelle": "§ 4 a",
+     "hinweis": "bei lückenlosem Wechsel"
+    },
+    "kostenminderung": {
+     "wert": true,
+     "fundstelle": "§ 5 (3) b aa",
+     "pruefen": true,
+     "hinweis": "nur übliche Quote bei Vergleich"
+    },
+    "scheidung": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "Scheidungsverfahren bis 2.000 €, 1 Jahr Wartezeit"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "§ 2 n",
+     "hinweis": "telefonisch und online"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "stichentscheid": {
+     "wert": true,
+     "fundstelle": "§ 3 a (2)"
+    },
+    "sb_rueckstufung": {
+     "wert": true,
+     "fundstelle": "§ 9 G",
+     "hinweis": "150 € sinkt bis 0 € nach 7 Jahren"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "§ 13",
+     "hinweis": "erst nach 2 Fällen in 12 Monaten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Bausteine"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungsübersicht als PDF"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
