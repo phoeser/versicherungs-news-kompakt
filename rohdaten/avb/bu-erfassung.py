@@ -364,6 +364,43 @@ def si():
      gutachten_kosten=(True, P + " § 10 Abs. 2", None),
      transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+VB_SRC = dict(url="https://bav.volkswohl-bund.de/wp-content/uploads/2025/08/BED.SBU_.0625.pdf",
+              dokument="VOLKSWOHL BUND Allgemeine Bedingungen für die Selbstständige Berufsunfähigkeits-Versicherung BED.SBU.0625 (Tarife SBU, SBUJ, SBU+, SBUJ+)", stand="2025-06", abgerufen="2026-12-16")
+def vb(plus):
+    P = "BED.SBU.0625"
+    return basis(
+     verzicht_abstrakte_verweisung=(True, P + " § 1 Abs. 8", None),
+     prognose_6_monate=(True, P + " § 1 Abs. 1", None),
+     rueckwirkend=(True, P + " § 8 Abs. 1", "keine Meldefrist"),
+     au_klausel=(True, P + " § 3", "max. 36 Monate?"),
+     pflege_bu=(True, P + " § 1 Abs. 10", "2 Verrichtungen" + ("; zusätzlich Pflegerente" if plus else "?")),
+     ausscheiden_beruf=(True, P + " § 1 Abs. 1", None),
+     nachversicherung_ereignis=(True, P + " § 17", "bis Alter 50"),
+     nachversicherung_rente=(500, P + " § 17", "Einkommenssprung +500 €, besondere Ereignisse +50 %, gesamt 3.000 €"),
+     nachversicherung_ohne_anlass=(True, P + " § 17 Abs. 6–8", "in den ersten 5 Jahren bis zur doppelten Rente"),
+     verlaengerung_ohne_gp=(True, P + " § 19", None),
+     weltweit=(True, P + " § 2 Abs. 14", None),
+     wiedereingliederung=(True, P + " § 15 Abs. 1", "6 Monatsrenten, max. 6.000 €"),
+     infektionsklausel=(True, P + " § 1 Abs. 13", None),
+     bu_grad=(50, P + " § 1 Abs. 1", None),
+     endalter=(O, None, "Annahmegrenze, nicht in den AVB"),
+     umorganisation_ma=(5, P + " § 1 Abs. 2", "Prüfung erst ab 5 Mitarbeitern"),
+     rente_max=(3000, P + " § 17", "Gesamtgrenze für Nachversicherung?"),
+     keine_arztanordnung=(True, P + " § 8 Abs. 7", "keine Operation nötig"),
+     krieg_passiv=(True, P + " § 6 Abs. 2 c", None),
+     terror=(True, P + " § 6 Abs. 2 d/f", "bis 1.000 Betroffene gedeckt"),
+     ruecktritt_frist=(5, P + " § 7 Abs. 16", "10 Jahre bei Vorsatz"),
+     keine_gefahrerhoehung=(True, P + " § 1 Abs. 7", "Berufswechsel nicht anzeigepflichtig"),
+     nachpruefung_fair=(True, P + " § 14", "nur Tätigkeiten, die der Lebensstellung entsprechen"),
+     stundung_pruefung=(True, P + " § 8 Abs. 3", "Nachzahlung bis 24 Raten"),
+     beitragsstundung=(True, P + " § 21 Abs. 6", "bis 24 Monate, zinslos bei Elternzeit/Arbeitslosigkeit"),
+     befristung_anerkenntnis=(12, P + " § 11 Abs. 2", "einmalig ausnahmsweise"),
+     entscheidung_frist=(True, P + " § 11 Abs. 1", "5 Arbeitstage"),
+     leistungsdynamik=(True, P + " § 2 Abs. 2", "wählbar"),
+     beitragsdynamik=(True, P + " § 2 Abs. 11", None),
+     gutachten_kosten=(True, P + " § 8 Abs. 5", "auch Reise- und Unterbringungskosten"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="huk-bu-classic", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Berufsunfähigkeitsversicherung", tarif="Classic", stufe="basis", quelle=HUK_SRC, k=huk("classic")),
  T(id="huk-bu-premium", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Berufsunfähigkeitsversicherung", tarif="Premium Schutz", stufe="komfort", quelle=HUK_SRC, k=huk("premium")),
@@ -379,6 +416,8 @@ TARIFE = [
  T(id="allianz-bu", gesellschaft="allianz-leben", anbieter="Allianz", produkt="Selbstständige BerufsunfähigkeitsPolice", tarif="SBU (E356)", stufe="komfort", quelle=AZ_SRC, k=az()),
  T(id="alteleipziger-bu-bv10", gesellschaft="alte-leipziger-leben", anbieter="Alte Leipziger", produkt="Berufsunfähigkeitsversicherung", tarif="BV10", stufe="premium", quelle=AL_SRC, k=al()),
  T(id="signal-bu-worklife-exklusiv-plus", gesellschaft="signal-iduna-lebensversicherung-a-g", anbieter="SIGNAL IDUNA", produkt="SI WorkLife", tarif="EXKLUSIV-PLUS", stufe="premium", quelle=SI_SRC, k=si()),
+ T(id="volkswohl-bu-sbu", gesellschaft="volkswohl-bund-leben", anbieter="VOLKSWOHL BUND", produkt="Selbstständige Berufsunfähigkeits-Versicherung", tarif="SBU", stufe="komfort", quelle=VB_SRC, k=vb(False)),
+ T(id="volkswohl-bu-sbu-plus", gesellschaft="volkswohl-bund-leben", anbieter="VOLKSWOHL BUND", produkt="Selbstständige Berufsunfähigkeits-Versicherung", tarif="SBU+ (BU PLUS)", stufe="premium", quelle=VB_SRC, k=vb(True)),
 ]
 
 def wandle(k):
