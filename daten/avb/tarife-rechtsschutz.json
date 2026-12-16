@@ -2837,6 +2837,319 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "zurich-rechtsschutz-basis",
+   "gesellschaft": "zurich-insurance-europe-ag",
+   "anbieter": "Zurich",
+   "produkt": "PrivatSchutz Rechtsschutz",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://edge.sitecorecloud.io/zurichinsur2cd7-zwpde6f08-prodd5db-4bb2/media/project/zurich-headless/germany/br/documents/prospekte-broschueren/deckungskonzept_rechtsschutz_2024_10.pdf",
+    "dokument": "Zurich Deckungskonzept Rechtsschutz PrivatSchutz Basis/Top 10/2024",
+    "stand": "2024-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "abwählbar"
+    },
+    "aufhebungsvertrag": {
+     "wert": false,
+     "fundstelle": "Deckungskonzept"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "pruefen": true,
+     "hinweis": "ab Widerspruch"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "pruefen": true,
+     "hinweis": "ab Einspruch"
+    },
+    "verwaltungsrecht": {
+     "wert": false,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "nur Verkehr"
+    },
+    "vorsatz_straf": {
+     "wert": false,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "nur mit Erweitertem Straf-RS"
+    },
+    "opferschutz": {
+     "wert": false,
+     "fundstelle": "Deckungskonzept"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "Beratungs-RS"
+    },
+    "internet": {
+     "wert": false,
+     "fundstelle": "Deckungskonzept"
+    },
+    "urheberrecht": {
+     "wert": false,
+     "fundstelle": "Deckungskonzept"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "6 Wochen, privat"
+    },
+    "deckungssumme": {
+     "wert": 1000000,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "Europa"
+    },
+    "strafkaution": {
+     "wert": 60000,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "als Darlehen"
+    },
+    "ausland_summe": {
+     "wert": 100000,
+     "fundstelle": "Deckungskonzept"
+    },
+    "selbstbeteiligung": {
+     "wert": 150,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "150/250/500 € wählbar, mit vermitteltem Anwalt 0/150/250 €"
+    },
+    "wartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "baurisiko": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "kapitalanlage": {
+     "wert": false,
+     "fundstelle": "Deckungskonzept"
+    },
+    "vorvertraglich": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "scheidung": {
+     "wert": false,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "nur Beratung"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "Anwaltshotline ohne SB"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "Innovationsversprechen"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nur bei Neuwagen genannt"
+    },
+    "stichentscheid": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "sb_rueckstufung": {
+     "wert": false,
+     "fundstelle": "Deckungskonzept"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Deckungskonzept Basis/Top"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "zurich-rechtsschutz-top",
+   "gesellschaft": "zurich-insurance-europe-ag",
+   "anbieter": "Zurich",
+   "produkt": "PrivatSchutz Rechtsschutz",
+   "tarif": "Top",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://edge.sitecorecloud.io/zurichinsur2cd7-zwpde6f08-prodd5db-4bb2/media/project/zurich-headless/germany/br/documents/prospekte-broschueren/deckungskonzept_rechtsschutz_2024_10.pdf",
+    "dokument": "Zurich Deckungskonzept Rechtsschutz PrivatSchutz Basis/Top 10/2024",
+    "stand": "2024-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "abwählbar"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "Beratung bis 1.000 €"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "pruefen": true,
+     "hinweis": "ab Widerspruch"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "pruefen": true,
+     "hinweis": "ab Einspruch"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept"
+    },
+    "vorsatz_straf": {
+     "wert": false,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "nur mit Erweitertem Straf-RS"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "erweitert bis 1.000 €/Jahr"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept"
+    },
+    "urheberrecht": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "Beratung bis 1.000 €/Jahr"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "2 Jahre"
+    },
+    "deckungssumme": {
+     "wert": 1000000,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "Europa"
+    },
+    "strafkaution": {
+     "wert": 500000,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "als Darlehen"
+    },
+    "ausland_summe": {
+     "wert": 1000000,
+     "fundstelle": "Deckungskonzept"
+    },
+    "selbstbeteiligung": {
+     "wert": 150,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "150/250/500 € wählbar, mit vermitteltem Anwalt 0/150/250 €"
+    },
+    "wartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "baurisiko": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "kapitalanlage": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "bis 20.000 €"
+    },
+    "vorvertraglich": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "scheidung": {
+     "wert": false,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "nur Beratung"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "Anwaltshotline ohne SB"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "Innovationsversprechen"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nur bei Neuwagen genannt"
+    },
+    "stichentscheid": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "sb_rueckstufung": {
+     "wert": true,
+     "fundstelle": "Deckungskonzept",
+     "hinweis": "SB-Verzicht nach Mediation; SB 0 € mit vermitteltem Anwalt"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Deckungskonzept Basis/Top"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

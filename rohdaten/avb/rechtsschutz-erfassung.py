@@ -387,6 +387,44 @@ def devk(p):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+ZU_SRC = dict(url="https://edge.sitecorecloud.io/zurichinsur2cd7-zwpde6f08-prodd5db-4bb2/media/project/zurich-headless/germany/br/documents/prospekte-broschueren/deckungskonzept_rechtsschutz_2024_10.pdf",
+               dokument="Zurich Deckungskonzept Rechtsschutz PrivatSchutz Basis/Top 10/2024", stand="2024-10", abgerufen="2026-12-16")
+def zur(top):
+    L = lambda a, b: b if top else a
+    return {
+     "arbeitsrecht": (True, "Deckungskonzept", "abwählbar"),
+     "aufhebungsvertrag": (L(False, True), "Deckungskonzept", L(None, "Beratung bis 1.000 €")),
+     "sozialrecht_widerspruch": (True, "Deckungskonzept", "ab Widerspruch?"),
+     "steuerrecht_vorgericht": (True, "Deckungskonzept", "ab Einspruch?"),
+     "verwaltungsrecht": (L(False, True), "Deckungskonzept", L("nur Verkehr", None)),
+     "vorsatz_straf": (False, "Deckungskonzept", "nur mit Erweitertem Straf-RS"),
+     "opferschutz": (L(False, True), "Deckungskonzept", None),
+     "familie_erbe": (True, "Deckungskonzept", L("Beratungs-RS", "erweitert bis 1.000 €/Jahr")),
+     "internet": (L(False, True), "Deckungskonzept", None),
+     "urheberrecht": (L(False, True), "Deckungskonzept", L(None, "Beratung bis 1.000 €/Jahr")),
+     "mediation": (True, "Deckungskonzept", None),
+     "weltweit": (True, "Deckungskonzept", L("6 Wochen, privat", "2 Jahre")),
+     "deckungssumme": (1000000, "Deckungskonzept", "Europa"),
+     "strafkaution": (L(60000, 500000), "Deckungskonzept", "als Darlehen"),
+     "ausland_summe": (L(100000, 1000000), "Deckungskonzept", None),
+     "selbstbeteiligung": (150, "Deckungskonzept", "150/250/500 € wählbar, mit vermitteltem Anwalt 0/150/250 €"),
+     "wartezeit": (O, None, "nicht angegeben"),
+     "baurisiko": (O, None, "nicht genannt"),
+     "kapitalanlage": (L(False, True), "Deckungskonzept", L(None, "bis 20.000 €")),
+     "vorvertraglich": (O, None, "nicht genannt"),
+     "kostenminderung": (O, None, "nicht genannt"),
+     "scheidung": (False, "Deckungskonzept", "nur Beratung"),
+     "telefonberatung": (True, "Deckungskonzept", "Anwaltshotline ohne SB"),
+     "innovationsklausel": (True, "Deckungskonzept", "Innovationsversprechen"),
+     "wartezeit_verzicht": (O, None, "nur bei Neuwagen genannt"),
+     "stichentscheid": (O, None, "nicht genannt"),
+     "sb_rueckstufung": (L(False, True), "Deckungskonzept", L(None, "SB-Verzicht nach Mediation; SB 0 € mit vermitteltem Anwalt")),
+     "kuendigungsverzicht": (O, None, "nicht genannt"),
+     "transparenz_ein_werk": (O, None, "AVB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Deckungskonzept Basis/Top"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-rechtsschutz-basis", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Grundschutz", stufe="komfort", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-rechtsschutz-plus", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="mit Rechtsschutz PLUS", stufe="premium", quelle=HUK_SRC, k=huk(True)),
@@ -406,6 +444,8 @@ TARIFE = [
  T(id="advocard-rechtsschutz-360-privat", gesellschaft="advocard-rs", anbieter="ADVOCARD", produkt="ADVOCARD-360°-PRIVAT", tarif="Privat, Beruf, Verkehr", stufe="premium", quelle=ADV_SRC, k=advocard()),
  T(id="devk-rechtsschutz-komfort", gesellschaft="devk-rechtsschutz", anbieter="DEVK", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Komfort-Schutz", stufe="komfort", quelle=DEVK_SRC, k=devk(False)),
  T(id="devk-rechtsschutz-premium", gesellschaft="devk-rechtsschutz", anbieter="DEVK", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Premium-Schutz", stufe="premium", quelle=DEVK_SRC, k=devk(True)),
+ T(id="zurich-rechtsschutz-basis", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="PrivatSchutz Rechtsschutz", tarif="Basis", stufe="basis", quelle=ZU_SRC, k=zur(False)),
+ T(id="zurich-rechtsschutz-top", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="PrivatSchutz Rechtsschutz", tarif="Top", stufe="premium", quelle=ZU_SRC, k=zur(True)),
 ]
 
 def wandle(k):
