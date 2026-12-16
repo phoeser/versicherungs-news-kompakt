@@ -1568,6 +1568,40 @@ universa_best.update({
  "besserstellung_vorversicherer": (True, "A4-7", "Besitzstandsgarantie; zusätzlich Best-Leistungs-Garantie A4-10"),
 })
 
+# ---- Deckungssummen aus Produktseiten/Leistungsübersichten (16.12.2026) ----
+NEO_LU = "Leistungsübersicht PHV 2025 (PHV_NEO_2025_V02), neodigital.de"
+_neo_ds = {"s": 10, "m": 30, "l": 50}
+def _neo_fix(k, t):
+    ds = _neo_ds[t]
+    k["deckungssumme"] = (ds, NEO_LU, "pauschal Personen-, Sach- und Vermögensschäden" + ("" if t == "s" else "; je Person max. 15 Mio. €"))
+    k["vermoegensschaeden"] = (ds * 1000000, NEO_LU, "eigene Summe für Vermögensschäden")
+    return k
+neo_s_k = _neo_fix(neo(False), "s")
+neo_l_k = _neo_fix(neo(True), "l")
+_neo_fix(neo_m, "m")
+
+GEV_LU = "Broschüre Privathaftpflicht 03/2025 (PHV-2025-Direkt), gev-versicherung.de"
+for _k in (gev_smart, gev_top, gev_max):
+    _k["deckungssumme"] = (10, GEV_LU, "wählbar 10, 20, 50 oder 100 Mio. € (kleinste Stufe eingetragen)")
+    _k["vermoegensschaeden"] = (10000000, "A1-6.15", "kein Sublimit, bis zur gewählten Deckungssumme (wählbar bis 100 Mio. €)")
+gev_max["schluessel_summe"] = (10000000, "A1-6.20", "kein Sublimit, bis zur gewählten Deckungssumme (wählbar bis 100 Mio. €)")
+
+HK_WEB = "Produktseite haftpflichtkasse.de/versicherungen/privatkunden/privathaftpflicht"
+hk_gut["deckungssumme"] = (25, HK_WEB + "/Einfach-Gut/", "pauschal Personen-, Sach- und Vermögensschäden")
+hk_gut["vermoegensschaeden"] = (25000000, "A1-6.23", "kein Sublimit, bis zur Versicherungssumme")
+hk_besser = hk("besser")
+hk_besser["deckungssumme"] = (50, HK_WEB + "/Einfach-Besser/", "pauschal Personen-, Sach- und Vermögensschäden")
+hk_besser["vermoegensschaeden"] = (50000000, "A4-6.25", "kein Sublimit, bis zur Versicherungssumme")
+hk_komplett = hk("komplett")
+hk_komplett["deckungssumme"] = (70, HK_WEB + "/Einfach-Komplett/", "pauschal Personen-, Sach- und Vermögensschäden")
+for _c, _f in (("vermoegensschaeden", "A5-6.25"), ("mietsachen_beweglich_summe", "A5-6.6.3"), ("schluessel_summe", "A5-6.23")):
+    hk_komplett[_c] = (70000000, _f, "kein Sublimit, bis zur Versicherungssumme" + ("; Folgeschäden privat bis 5.000 €" if _c == "schluessel_summe" else ""))
+
+UEL_WEB = "Produktseite uelzener.de/mensch/private-haftpflichtversicherung/"
+uelzener["deckungssumme"] = (10, UEL_WEB, "wählbar ab 10 Mio. € (kleinste Stufe eingetragen)")
+uelzener["vermoegensschaeden"] = (10000000, UEL_WEB, "pauschal in der gewählten Deckungssumme")
+uelzener["kuendigungsverzicht"] = (False, "B2-2", "beide Seiten können nach Versicherungsfall kündigen")
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -1581,8 +1615,8 @@ TARIFE = [
  T(id="verti-phv-klassik", gesellschaft="verti-versicherung", anbieter="Verti", produkt="Privathaftpflicht", tarif="Klassik", stufe="komfort", quelle=VERTI_SRC, k=verti),
  T(id="verti-phv-premium", gesellschaft="verti-versicherung", anbieter="Verti", produkt="Privathaftpflicht", tarif="Premium", stufe="premium", quelle=VERTI_SRC, k=verti_premium, hinweis="Klassik-Bedingungen plus Leistungserweiterungen P1–P4 der Premium-Produktlinie."),
  T(id="haftpflichtkasse-phv-einfach-gut", gesellschaft="haftpflichtkasse", anbieter="Die Haftpflichtkasse", produkt="Privathaftpflicht", tarif="Einfach Gut", stufe="basis", quelle=HK_SRC, k=hk_gut),
- T(id="haftpflichtkasse-phv-einfach-besser", gesellschaft="haftpflichtkasse", anbieter="Die Haftpflichtkasse", produkt="Privathaftpflicht", tarif="Einfach Besser", stufe="komfort", quelle=HK_SRC, k=hk("besser")),
- T(id="haftpflichtkasse-phv-einfach-komplett", gesellschaft="haftpflichtkasse", anbieter="Die Haftpflichtkasse", produkt="Privathaftpflicht", tarif="Einfach Komplett", stufe="premium", quelle=HK_SRC, k=hk("komplett")),
+ T(id="haftpflichtkasse-phv-einfach-besser", gesellschaft="haftpflichtkasse", anbieter="Die Haftpflichtkasse", produkt="Privathaftpflicht", tarif="Einfach Besser", stufe="komfort", quelle=HK_SRC, k=hk_besser),
+ T(id="haftpflichtkasse-phv-einfach-komplett", gesellschaft="haftpflichtkasse", anbieter="Die Haftpflichtkasse", produkt="Privathaftpflicht", tarif="Einfach Komplett", stufe="premium", quelle=HK_SRC, k=hk_komplett),
  T(id="bayerische-phv-smart", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Private Haftpflichtversicherung", tarif="Smart", stufe="basis", quelle=BAY_SRC, k=bay("smart")),
  T(id="bayerische-phv-komfort", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Private Haftpflichtversicherung", tarif="Komfort", stufe="komfort", quelle=BAY_SRC, k=bay("komfort")),
  T(id="bayerische-phv-prestige", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Private Haftpflichtversicherung", tarif="Prestige", stufe="premium", quelle=BAY_SRC, k=bay("prestige")),
@@ -1613,9 +1647,9 @@ TARIFE = [
  T(id="lvm-phv-premium", gesellschaft="lvm-sach", anbieter="LVM", produkt="Privat-Haftpflichtversicherung", tarif="Premium", stufe="premium", quelle=LVMP_SRC, k=lvm(True)),
  T(id="gev-phv-top", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Privathaftpflicht CarePlus", tarif="Top", stufe="komfort", quelle=GEVT_SRC, k=gev_top),
  T(id="sparkassen-direkt-phv-basis", gesellschaft="s-direktversicherung", anbieter="Sparkassen DirektVersicherung", produkt="Privathaftpflichtversicherung", tarif="HaftpflichtBasis", stufe="basis", quelle=SDV_SRC, k=sdv_basis, hinweis="Tarif HaftpflichtPlusProtect noch nicht erfasst."),
- T(id="neodigital-phv-neo-s", gesellschaft="neodigital-versicherung", anbieter="Neodigital", produkt="Privathaftpflicht", tarif="NEO S", stufe="basis", quelle=NEOS_SRC, k=neo(False)),
+ T(id="neodigital-phv-neo-s", gesellschaft="neodigital-versicherung", anbieter="Neodigital", produkt="Privathaftpflicht", tarif="NEO S", stufe="basis", quelle=NEOS_SRC, k=neo_s_k),
  T(id="neodigital-phv-neo-m", gesellschaft="neodigital-versicherung", anbieter="Neodigital", produkt="Privathaftpflicht", tarif="NEO M", stufe="komfort", quelle=NEOM_SRC, k=neo_m),
- T(id="neodigital-phv-neo-l", gesellschaft="neodigital-versicherung", anbieter="Neodigital", produkt="Privathaftpflicht", tarif="NEO L", stufe="premium", quelle=NEOL_SRC, k=neo(True)),
+ T(id="neodigital-phv-neo-l", gesellschaft="neodigital-versicherung", anbieter="Neodigital", produkt="Privathaftpflicht", tarif="NEO L", stufe="premium", quelle=NEOL_SRC, k=neo_l_k),
  T(id="devk-phv-basis", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Privathaftpflichtversicherung", tarif="Basis", stufe="basis", quelle=DEVK_SRC, k=devk("basis"), hinweis="Werte aus der Produktübersicht der Kundeninformation."),
  T(id="devk-phv-komfort", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Privathaftpflichtversicherung", tarif="Komfort", stufe="komfort", quelle=DEVK_SRC, k=devk("komfort"), hinweis="Werte aus der Produktübersicht der Kundeninformation."),
  T(id="devk-phv-premium", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Privathaftpflichtversicherung", tarif="Premium", stufe="premium", quelle=DEVK_SRC, k=devk("premium"), hinweis="Werte aus der Produktübersicht der Kundeninformation."),

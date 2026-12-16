@@ -1554,9 +1554,9 @@
    "sparte": "phv",
    "kriterien": {
     "deckungssumme": {
-     "wert": null,
-     "fundstelle": "A1-5.1",
-     "hinweis": "steht im Versicherungsschein"
+     "wert": 10,
+     "fundstelle": "Broschüre Privathaftpflicht 03/2025 (PHV-2025-Direkt), gev-versicherung.de",
+     "hinweis": "wählbar 10, 20, 50 oder 100 Mio. € (kleinste Stufe eingetragen)"
     },
     "forderungsausfall": {
      "wert": true,
@@ -1613,9 +1613,9 @@
      "hinweis": "auch Dienst-Kfz-Schlüssel"
     },
     "schluessel_summe": {
-     "wert": null,
+     "wert": 10000000,
      "fundstelle": "A1-6.20",
-     "hinweis": "kein Sublimit, bis zur Deckungssumme (steht im Versicherungsschein)"
+     "hinweis": "kein Sublimit, bis zur gewählten Deckungssumme (wählbar bis 100 Mio. €)"
     },
     "internet": {
      "wert": true,
@@ -1644,9 +1644,9 @@
      "fundstelle": "A1-6.3.4.6"
     },
     "vermoegensschaeden": {
-     "wert": null,
+     "wert": 10000000,
      "fundstelle": "A1-6.15",
-     "hinweis": "kein Sublimit, bis zur Deckungssumme (steht im Versicherungsschein)"
+     "hinweis": "kein Sublimit, bis zur gewählten Deckungssumme (wählbar bis 100 Mio. €)"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -2126,9 +2126,9 @@
    "sparte": "phv",
    "kriterien": {
     "deckungssumme": {
-     "wert": null,
-     "fundstelle": "A1-5.1",
-     "hinweis": "steht im Versicherungsschein"
+     "wert": 25,
+     "fundstelle": "Produktseite haftpflichtkasse.de/versicherungen/privatkunden/privathaftpflicht/Einfach-Gut/",
+     "hinweis": "pauschal Personen-, Sach- und Vermögensschäden"
     },
     "forderungsausfall": {
      "wert": true,
@@ -2216,9 +2216,9 @@
      "fundstelle": "A1-6.3.2 (10)"
     },
     "vermoegensschaeden": {
-     "wert": null,
+     "wert": 25000000,
      "fundstelle": "A1-6.23",
-     "hinweis": "kein Sublimit, bis zur Versicherungssumme (steht im Versicherungsschein)"
+     "hinweis": "kein Sublimit, bis zur Versicherungssumme"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -2315,9 +2315,9 @@
    "sparte": "phv",
    "kriterien": {
     "deckungssumme": {
-     "wert": null,
-     "fundstelle": "A1-5.1",
-     "hinweis": "steht im Versicherungsschein"
+     "wert": 50,
+     "fundstelle": "Produktseite haftpflichtkasse.de/versicherungen/privatkunden/privathaftpflicht/Einfach-Besser/",
+     "hinweis": "pauschal Personen-, Sach- und Vermögensschäden"
     },
     "forderungsausfall": {
      "wert": true,
@@ -2403,9 +2403,9 @@
      "fundstelle": "A4-6.3.2"
     },
     "vermoegensschaeden": {
-     "wert": null,
+     "wert": 50000000,
      "fundstelle": "A4-6.25",
-     "hinweis": "kein Sublimit, bis zur Versicherungssumme (steht im Versicherungsschein)"
+     "hinweis": "kein Sublimit, bis zur Versicherungssumme"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -2503,9 +2503,9 @@
    "sparte": "phv",
    "kriterien": {
     "deckungssumme": {
-     "wert": null,
-     "fundstelle": "A1-5.1",
-     "hinweis": "steht im Versicherungsschein"
+     "wert": 70,
+     "fundstelle": "Produktseite haftpflichtkasse.de/versicherungen/privatkunden/privathaftpflicht/Einfach-Komplett/",
+     "hinweis": "pauschal Personen-, Sach- und Vermögensschäden"
     },
     "forderungsausfall": {
      "wert": true,
@@ -2526,9 +2526,9 @@
      "fundstelle": "A5-6.6.3"
     },
     "mietsachen_beweglich_summe": {
-     "wert": null,
+     "wert": 70000000,
      "fundstelle": "A5-6.6.3",
-     "hinweis": "bis zur Versicherungssumme (steht im Versicherungsschein)"
+     "hinweis": "kein Sublimit, bis zur Versicherungssumme"
     },
     "mietsachen_immobilie": {
      "wert": "wohnraum+urlaub-inventar",
@@ -2561,9 +2561,9 @@
      "fundstelle": "A5-6.23.2"
     },
     "schluessel_summe": {
-     "wert": null,
+     "wert": 70000000,
      "fundstelle": "A5-6.23",
-     "hinweis": "bis zur Versicherungssumme (steht im Versicherungsschein); Folgeschäden privat bis 5.000 €"
+     "hinweis": "kein Sublimit, bis zur Versicherungssumme; Folgeschäden privat bis 5.000 €"
     },
     "internet": {
      "wert": true,
@@ -2590,9 +2590,9 @@
      "fundstelle": "A5-6.3.2"
     },
     "vermoegensschaeden": {
-     "wert": null,
+     "wert": 70000000,
      "fundstelle": "A5-6.25",
-     "hinweis": "kein Sublimit, bis zur Versicherungssumme (steht im Versicherungsschein)"
+     "hinweis": "kein Sublimit, bis zur Versicherungssumme"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -5321,9 +5321,9 @@
    "sparte": "phv",
    "kriterien": {
     "deckungssumme": {
-     "wert": null,
-     "fundstelle": "A1-5.1",
-     "hinweis": "steht im Versicherungsschein"
+     "wert": 10,
+     "fundstelle": "Produktseite uelzener.de/mensch/private-haftpflichtversicherung/",
+     "hinweis": "wählbar ab 10 Mio. € (kleinste Stufe eingetragen)"
     },
     "forderungsausfall": {
      "wert": true,
@@ -5412,9 +5412,9 @@
      "fundstelle": "A1-6.3.2 f"
     },
     "vermoegensschaeden": {
-     "wert": null,
-     "fundstelle": "A1-6.15",
-     "hinweis": "versichert, eigener Höchstbetrag nicht genannt"
+     "wert": 10000000,
+     "fundstelle": "Produktseite uelzener.de/mensch/private-haftpflichtversicherung/",
+     "hinweis": "pauschal in der gewählten Deckungssumme"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -5481,7 +5481,9 @@
      "hinweis": "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "B2-2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
     },
     "transparenz_ein_werk": {
      "wert": true
@@ -6106,9 +6108,9 @@
    "sparte": "phv",
    "kriterien": {
     "deckungssumme": {
-     "wert": null,
-     "fundstelle": "A1-5.1",
-     "hinweis": "steht im Versicherungsschein; Personenschäden je Person max. 15 Mio. €"
+     "wert": 10,
+     "fundstelle": "Broschüre Privathaftpflicht 03/2025 (PHV-2025-Direkt), gev-versicherung.de",
+     "hinweis": "wählbar 10, 20, 50 oder 100 Mio. € (kleinste Stufe eingetragen)"
     },
     "forderungsausfall": {
      "wert": true,
@@ -6195,9 +6197,9 @@
      "hinweis": "inklusive Netzeinspeisung"
     },
     "vermoegensschaeden": {
-     "wert": null,
+     "wert": 10000000,
      "fundstelle": "A1-6.15",
-     "hinweis": "kein Sublimit, bis zur Deckungssumme (steht im Versicherungsschein)"
+     "hinweis": "kein Sublimit, bis zur gewählten Deckungssumme (wählbar bis 100 Mio. €)"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -8027,9 +8029,9 @@
    "sparte": "phv",
    "kriterien": {
     "deckungssumme": {
-     "wert": null,
-     "fundstelle": "A1-5.1",
-     "hinweis": "steht im Versicherungsschein; Personenschäden je Person max. 15 Mio. €"
+     "wert": 10,
+     "fundstelle": "Broschüre Privathaftpflicht 03/2025 (PHV-2025-Direkt), gev-versicherung.de",
+     "hinweis": "wählbar 10, 20, 50 oder 100 Mio. € (kleinste Stufe eingetragen)"
     },
     "forderungsausfall": {
      "wert": true,
@@ -8117,9 +8119,9 @@
      "fundstelle": "A1-6.3.4.5"
     },
     "vermoegensschaeden": {
-     "wert": null,
+     "wert": 10000000,
      "fundstelle": "A1-6.15",
-     "hinweis": "kein Sublimit, bis zur Deckungssumme (steht im Versicherungsschein)"
+     "hinweis": "kein Sublimit, bis zur gewählten Deckungssumme (wählbar bis 100 Mio. €)"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -8403,9 +8405,9 @@
    "sparte": "phv",
    "kriterien": {
     "deckungssumme": {
-     "wert": null,
-     "fundstelle": "A1-5.1",
-     "hinweis": "steht im Versicherungsschein"
+     "wert": 10,
+     "fundstelle": "Leistungsübersicht PHV 2025 (PHV_NEO_2025_V02), neodigital.de",
+     "hinweis": "pauschal Personen-, Sach- und Vermögensschäden"
     },
     "forderungsausfall": {
      "wert": false,
@@ -8491,9 +8493,9 @@
      "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "vermoegensschaeden": {
-     "wert": null,
-     "fundstelle": "A1-6.15",
-     "hinweis": "Summe steht im Versicherungsschein"
+     "wert": 10000000,
+     "fundstelle": "Leistungsübersicht PHV 2025 (PHV_NEO_2025_V02), neodigital.de",
+     "hinweis": "eigene Summe für Vermögensschäden"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -8592,9 +8594,9 @@
    "sparte": "phv",
    "kriterien": {
     "deckungssumme": {
-     "wert": null,
-     "fundstelle": "A1-5.1",
-     "hinweis": "steht im Versicherungsschein"
+     "wert": 30,
+     "fundstelle": "Leistungsübersicht PHV 2025 (PHV_NEO_2025_V02), neodigital.de",
+     "hinweis": "pauschal Personen-, Sach- und Vermögensschäden; je Person max. 15 Mio. €"
     },
     "forderungsausfall": {
      "wert": false,
@@ -8682,9 +8684,9 @@
      "fundstelle": "A1-6.3.2-05NEO"
     },
     "vermoegensschaeden": {
-     "wert": null,
-     "fundstelle": "A1-6.15",
-     "hinweis": "Summe steht im Versicherungsschein"
+     "wert": 30000000,
+     "fundstelle": "Leistungsübersicht PHV 2025 (PHV_NEO_2025_V02), neodigital.de",
+     "hinweis": "eigene Summe für Vermögensschäden"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -8784,9 +8786,9 @@
    "sparte": "phv",
    "kriterien": {
     "deckungssumme": {
-     "wert": null,
-     "fundstelle": "A1-5.1",
-     "hinweis": "steht im Versicherungsschein"
+     "wert": 50,
+     "fundstelle": "Leistungsübersicht PHV 2025 (PHV_NEO_2025_V02), neodigital.de",
+     "hinweis": "pauschal Personen-, Sach- und Vermögensschäden; je Person max. 15 Mio. €"
     },
     "forderungsausfall": {
      "wert": false,
@@ -8874,9 +8876,9 @@
      "fundstelle": "A1-6.3.2-05NEO"
     },
     "vermoegensschaeden": {
-     "wert": null,
-     "fundstelle": "A1-6.15",
-     "hinweis": "Summe steht im Versicherungsschein"
+     "wert": 50000000,
+     "fundstelle": "Leistungsübersicht PHV 2025 (PHV_NEO_2025_V02), neodigital.de",
+     "hinweis": "eigene Summe für Vermögensschäden"
     },
     "selbstbehalt": {
      "wert": 0,
