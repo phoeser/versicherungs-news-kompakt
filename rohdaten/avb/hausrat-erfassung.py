@@ -724,6 +724,49 @@ def gth(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+# ---- Continentale CasaSecura XL/XXL/TOP (Vertragsinformation 01.10.2022, VHB 2022 + Besondere Bedingungen je Tarif) ----
+CON_SRC = dict(url="https://www.continentale.de/hausratversicherung",
+               dokument="Continentale Vertragsinformation CasaSecura – die Hausratversicherung (01.10.2022): Gegenüberstellung XL/XXL/TOP, VHB 2022 der Continentale, Besondere Bedingungen CasaSecura XL/XXL/TOP", stand="2022-10", abgerufen="2026-12-16")
+def con(st):
+    i = ["xl", "xxl", "top"].index(st)
+    L = lambda *a: a[i]; G = "Gegenüberstellung des Deckungsumfangs"; BB = "BB CasaSecura " + L("XL", "XXL", "TOP")
+    return {
+     "ueberspannung": (True, G, "Überspannung durch Blitz; Stromschwankungen im Netz " + L("nicht versichert", "bis 500 €", "bis 500 €")),
+     "fahrrad": (False, "VHB 2022", "einfacher Fahrraddiebstahl nur mit Baustein Fahrradkasko"),
+     "diebstahl_kfz": (i >= 1, G, L("nicht versichert", "bis 1.000 € innerhalb Europas", "bis 5.000 € weltweit")),
+     "einfacher_diebstahl": (i >= 1, G, L("nicht versichert", "auf dem Grundstück bis 2.000 €", "auf dem Grundstück bis 5.000 €")),
+     "trickdiebstahl": (i >= 1, G, L("nicht versichert", "bis 1.000 €", "bis 1.000 €")),
+     "phishing": (False, "Vertragsinformation", "nur mit Zusatzbaustein"),
+     "kartenmissbrauch": (i >= 1, G, L("nicht versichert", "nach Einbruchdiebstahl/Raub bis 500 €", "nach Einbruchdiebstahl/Raub bis 1.000 €")),
+     "sengschaeden": (i >= 1, G, L("nicht versichert", "bis 1.000 €", None)),
+     "rauch_russ": (i >= 1, G, None),
+     "anprall": (True, G, "Kraft-, Schienen- und Wasserfahrzeuge"),
+     "aquarium_wasserbett": (True, G, None),
+     "gefriergut": (i >= 1, G, L("nicht versichert", "bis 1.000 €", "bis 1.000 €, auch nach technischem Defekt")),
+     "rueckreise": (i >= 1, G, L("nicht versichert", "Fahrtmehrkosten bis 6.000 €", "Fahrtmehrkosten bis 10.000 €")),
+     "elementar": (False, "VHB 2022 A 1.4", "weitere Elementargefahren nur mit Zusatzbaustein"),
+     "wertsachen": (L(20, 30, 30), G + ", " + BB, None),
+     "bargeld": (L(1000, 2000, 2000), G, None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (100, G, "keine eigene Grenze für Überspannung durch Blitz"),
+     "aussenversicherung": (20, G, "20 %, max. 20.000 €"),
+     "aussen_dauer": (L(3, 12, 12), G, None),
+     "hotelkosten": (365, G, L("100 €", "150 €", "200 €") + " je Tag, längstens 1 Jahr"),
+     "diebstahl_kfz_summe": (L("entfaellt", 1000, 5000), G if i else None, None),
+     "grobe_fahrlaessigkeit": (100, BB, "Verzicht auf Kürzung bei grob fahrlässiger Herbeiführung"),
+     "unterversicherungsverzicht": (True, "VHB 2022 A 14.4", "bei korrekter Wohnfläche"),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, None, "keine Selbstbeteiligung im Standard"),
+     "innovationsklausel": (i >= 1, BB if i else None, L(NG, "Innovationsklausel (18 Monate)", "Innovationsklausel (18 Monate)")),
+     "mindeststandard_garantie": (True, G, "Garantie GDV-Musterbedingungen (VHB 2016)"),
+     "besserstellung_vorversicherer": (False, None, NG),
+     "umzug": (3, "VHB 2022 A 16.1", None),
+     "kuendigungsverzicht": (False, "VHB 2022 B 2.2.1", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (False, None, "VHB plus Besondere Bedingungen je Tarif"),
+     "transparenz_uebersicht": (True, None, "Gegenüberstellung XL/XXL/TOP in der Vertragsinformation"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -774,6 +817,9 @@ TARIFE = [
  T(id="gothaer-hausrat-klassik", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Privat Kompakt Hausratversicherung", tarif="Klassik", stufe="basis", quelle=GTH_SRC, k=gth("klassik")),
  T(id="gothaer-hausrat-plus", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Privat Kompakt Hausratversicherung", tarif="Plus", stufe="komfort", quelle=GTH_SRC, k=gth("plus")),
  T(id="gothaer-hausrat-premium", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Privat Kompakt Hausratversicherung", tarif="Premium", stufe="premium", quelle=GTH_SRC, k=gth("premium")),
+ T(id="continentale-hausrat-xl", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="CasaSecura Hausratversicherung", tarif="XL", stufe="basis", quelle=CON_SRC, k=con("xl")),
+ T(id="continentale-hausrat-xxl", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="CasaSecura Hausratversicherung", tarif="XXL", stufe="komfort", quelle=CON_SRC, k=con("xxl")),
+ T(id="continentale-hausrat-top", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="CasaSecura Hausratversicherung", tarif="TOP", stufe="premium", quelle=CON_SRC, k=con("top")),
 ]
 
 def wandle(k):

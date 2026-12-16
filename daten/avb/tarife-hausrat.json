@@ -8314,6 +8314,520 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "continentale-hausrat-xl",
+   "gesellschaft": "continentale-sachversicherung",
+   "anbieter": "Continentale",
+   "produkt": "CasaSecura Hausratversicherung",
+   "tarif": "XL",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.continentale.de/hausratversicherung",
+    "dokument": "Continentale Vertragsinformation CasaSecura – die Hausratversicherung (01.10.2022): Gegenüberstellung XL/XXL/TOP, VHB 2022 der Continentale, Besondere Bedingungen CasaSecura XL/XXL/TOP",
+    "stand": "2022-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "Überspannung durch Blitz; Stromschwankungen im Netz nicht versichert"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "VHB 2022",
+     "hinweis": "einfacher Fahrraddiebstahl nur mit Baustein Fahrradkasko"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "nicht versichert"
+    },
+    "einfacher_diebstahl": {
+     "wert": false,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "nicht versichert"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "nicht versichert"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Vertragsinformation",
+     "hinweis": "nur mit Zusatzbaustein"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "nicht versichert"
+    },
+    "sengschaeden": {
+     "wert": false,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "nicht versichert"
+    },
+    "rauch_russ": {
+     "wert": false,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "Kraft-, Schienen- und Wasserfahrzeuge"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "gefriergut": {
+     "wert": false,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "nicht versichert"
+    },
+    "rueckreise": {
+     "wert": false,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "nicht versichert"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "VHB 2022 A 1.4",
+     "hinweis": "weitere Elementargefahren nur mit Zusatzbaustein"
+    },
+    "wertsachen": {
+     "wert": 20,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs, BB CasaSecura XL"
+    },
+    "bargeld": {
+     "wert": 1000,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "keine eigene Grenze für Überspannung durch Blitz"
+    },
+    "aussenversicherung": {
+     "wert": 20,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "20 %, max. 20.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 3,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "100 € je Tag, längstens 1 Jahr"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "BB CasaSecura XL",
+     "hinweis": "Verzicht auf Kürzung bei grob fahrlässiger Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "VHB 2022 A 14.4",
+     "hinweis": "bei korrekter Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "Garantie GDV-Musterbedingungen (VHB 2016)"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "VHB 2022 A 16.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 2022 B 2.2.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB plus Besondere Bedingungen je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Gegenüberstellung XL/XXL/TOP in der Vertragsinformation"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "continentale-hausrat-xxl",
+   "gesellschaft": "continentale-sachversicherung",
+   "anbieter": "Continentale",
+   "produkt": "CasaSecura Hausratversicherung",
+   "tarif": "XXL",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.continentale.de/hausratversicherung",
+    "dokument": "Continentale Vertragsinformation CasaSecura – die Hausratversicherung (01.10.2022): Gegenüberstellung XL/XXL/TOP, VHB 2022 der Continentale, Besondere Bedingungen CasaSecura XL/XXL/TOP",
+    "stand": "2022-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "Überspannung durch Blitz; Stromschwankungen im Netz bis 500 €"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "VHB 2022",
+     "hinweis": "einfacher Fahrraddiebstahl nur mit Baustein Fahrradkasko"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "bis 1.000 € innerhalb Europas"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "auf dem Grundstück bis 2.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "bis 1.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Vertragsinformation",
+     "hinweis": "nur mit Zusatzbaustein"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "nach Einbruchdiebstahl/Raub bis 500 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "bis 1.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "Kraft-, Schienen- und Wasserfahrzeuge"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "bis 1.000 €"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "Fahrtmehrkosten bis 6.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "VHB 2022 A 1.4",
+     "hinweis": "weitere Elementargefahren nur mit Zusatzbaustein"
+    },
+    "wertsachen": {
+     "wert": 30,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs, BB CasaSecura XXL"
+    },
+    "bargeld": {
+     "wert": 2000,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "keine eigene Grenze für Überspannung durch Blitz"
+    },
+    "aussenversicherung": {
+     "wert": 20,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "20 %, max. 20.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "150 € je Tag, längstens 1 Jahr"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 1000,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "BB CasaSecura XXL",
+     "hinweis": "Verzicht auf Kürzung bei grob fahrlässiger Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "VHB 2022 A 14.4",
+     "hinweis": "bei korrekter Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "BB CasaSecura XXL",
+     "hinweis": "Innovationsklausel (18 Monate)"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "Garantie GDV-Musterbedingungen (VHB 2016)"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "VHB 2022 A 16.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 2022 B 2.2.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB plus Besondere Bedingungen je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Gegenüberstellung XL/XXL/TOP in der Vertragsinformation"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "continentale-hausrat-top",
+   "gesellschaft": "continentale-sachversicherung",
+   "anbieter": "Continentale",
+   "produkt": "CasaSecura Hausratversicherung",
+   "tarif": "TOP",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.continentale.de/hausratversicherung",
+    "dokument": "Continentale Vertragsinformation CasaSecura – die Hausratversicherung (01.10.2022): Gegenüberstellung XL/XXL/TOP, VHB 2022 der Continentale, Besondere Bedingungen CasaSecura XL/XXL/TOP",
+    "stand": "2022-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "Überspannung durch Blitz; Stromschwankungen im Netz bis 500 €"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "VHB 2022",
+     "hinweis": "einfacher Fahrraddiebstahl nur mit Baustein Fahrradkasko"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "bis 5.000 € weltweit"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "auf dem Grundstück bis 5.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "bis 1.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Vertragsinformation",
+     "hinweis": "nur mit Zusatzbaustein"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "nach Einbruchdiebstahl/Raub bis 1.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "Kraft-, Schienen- und Wasserfahrzeuge"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "bis 1.000 €, auch nach technischem Defekt"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "Fahrtmehrkosten bis 10.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "VHB 2022 A 1.4",
+     "hinweis": "weitere Elementargefahren nur mit Zusatzbaustein"
+    },
+    "wertsachen": {
+     "wert": 30,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs, BB CasaSecura TOP"
+    },
+    "bargeld": {
+     "wert": 2000,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "keine eigene Grenze für Überspannung durch Blitz"
+    },
+    "aussenversicherung": {
+     "wert": 20,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "20 %, max. 20.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "200 € je Tag, längstens 1 Jahr"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 5000,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "BB CasaSecura TOP",
+     "hinweis": "Verzicht auf Kürzung bei grob fahrlässiger Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "VHB 2022 A 14.4",
+     "hinweis": "bei korrekter Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "BB CasaSecura TOP",
+     "hinweis": "Innovationsklausel (18 Monate)"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Gegenüberstellung des Deckungsumfangs",
+     "hinweis": "Garantie GDV-Musterbedingungen (VHB 2016)"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "VHB 2022 A 16.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 2022 B 2.2.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB plus Besondere Bedingungen je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Gegenüberstellung XL/XXL/TOP in der Vertragsinformation"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
