@@ -2526,6 +2526,305 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "ottonova-kranken-first-class-pro",
+   "gesellschaft": "ottonova-kranken",
+   "anbieter": "ottonova",
+   "produkt": "First Class",
+   "tarif": "First Class Pro+",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://assets.ottonova.de/root/TB_ottonova_FirstClassPro-v2.pdf",
+    "dokument": "ottonova Krankenversicherung AG, Tarif ottonova First Class Pro+ (Krankheitskostenvollversicherung), Ausgabe 02/2024, mit AVB/KKV on-avbkkv-0006 10/2019",
+    "stand": "2024-02",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ II C",
+     "hinweis": "Concierge hilft, keine Primärarzt-Kürzung"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ II B",
+     "hinweis": "mit Honorarvereinbarung bis 5,0-fach ambulant"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ F1/F3",
+     "hinweis": "GebüH, mit Osteopathie bis 2.000 € je Jahr"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ II C 3",
+     "hinweis": "50 Stunden 100 %, danach 80 %"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ II D 3 d",
+     "hinweis": "bis 500 € 100 %, darüber über Concierge 100 %, sonst 75 %"
+    },
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "First Class Pro+ II H 1 b"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ II H 1 c",
+     "hinweis": "Ersatztagegeld 60 €"
+    },
+    "reha_ahb": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ II I 1",
+     "hinweis": "AHB innerhalb 4 Wochen ohne Zusage"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ II D 3 a",
+     "hinweis": "500 € je 2 Jahre"
+    },
+    "ausland_weltweit": {
+     "wert": true,
+     "fundstelle": "AVB/KKV § 3 Abs. 1b",
+     "pruefen": true,
+     "hinweis": "Reisen bis 6 Monate, Rücktransport II L 1"
+    },
+    "palliativ_hospiz": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ II G 2 / II J"
+    },
+    "zahnersatz_quote": {
+     "wert": 90,
+     "fundstelle": "First Class Pro+ II M 4",
+     "hinweis": "100 % im Zahnärztenetzwerk"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "First Class Pro+ II M 2"
+    },
+    "zahnstaffel": {
+     "wert": 4000,
+     "fundstelle": "First Class Pro+ II M 8",
+     "hinweis": "1.000/2.000/4.000 € bis Jahr 3, Jahr 4 nicht genannt"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "First Class Pro+",
+     "hinweis": "keine Selbstbehaltsstufen genannt"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "First Class Pro+ II A",
+     "pruefen": true,
+     "hinweis": "keine pauschale Quote, Sätze je Leistung"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "AVB/KKV § 2 Abs. 1",
+     "hinweis": "keine Wartezeiten"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "First Class Pro+",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kur_versichert": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ II I 3 b",
+     "hinweis": "bis 5.000 € in 5 Jahren"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": false,
+     "fundstelle": "First Class Pro+ II D 2 a",
+     "hinweis": "BBhV-Höchstbeträge plus 20 %"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ I E",
+     "hinweis": "garantiert 1/12 der Jahresbeiträge"
+    },
+    "beitragsentlastung": {
+     "wert": false,
+     "fundstelle": "First Class Pro+ I D",
+     "hinweis": "nur Beitragsfreiheit beim Elterngeld"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": true,
+     "fundstelle": "AVB/KKV § 7 Abs. 2",
+     "hinweis": "elektronische Nachweise (App)"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "AVB/KKV plus Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": false
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ottonova-kranken-business-class-pro",
+   "gesellschaft": "ottonova-kranken",
+   "anbieter": "ottonova",
+   "produkt": "Business Class",
+   "tarif": "Business Class Pro",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://assets.ottonova.de/root/TB_ottonova_BusinessClassPro-v2.pdf",
+    "dokument": "ottonova Krankenversicherung AG, Tarif ottonova Business Class Pro (Krankheitskostenvollversicherung), Ausgabe 02/2024, mit AVB/KKV on-avbkkv-0006 10/2019",
+    "stand": "2024-02",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ II C",
+     "hinweis": "Concierge hilft, keine Primärarzt-Kürzung"
+    },
+    "ueber_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "Business Class Pro",
+     "hinweis": "ambulant nur bis Höchstsatz, stationär bis 5,0-fach"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "Business Class Pro",
+     "hinweis": "mit Osteopathie bis 1.000 € je Jahr"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "Business Class Pro",
+     "hinweis": "25 Stunden 90 %, danach 75 %, Zusage nötig"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ II D 3 d",
+     "hinweis": "bis 500 € 100 %, darüber über Concierge 100 %, sonst 75 %"
+    },
+    "zimmer": {
+     "wert": "zweibett",
+     "fundstelle": "Business Class Pro",
+     "hinweis": "bis Zweibettzuschlag"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ II H 1 c",
+     "hinweis": "Ersatztagegeld 60 €"
+    },
+    "reha_ahb": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ II I 1",
+     "hinweis": "AHB innerhalb 4 Wochen ohne Zusage"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "Business Class Pro",
+     "hinweis": "300 € je 2 Jahre"
+    },
+    "ausland_weltweit": {
+     "wert": true,
+     "fundstelle": "AVB/KKV § 3 Abs. 1b",
+     "pruefen": true,
+     "hinweis": "Reisen bis 6 Monate, Rücktransport II L 1"
+    },
+    "palliativ_hospiz": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ II G 2 / II J"
+    },
+    "zahnersatz_quote": {
+     "wert": 80,
+     "fundstelle": "Business Class Pro",
+     "hinweis": "90 % im Zahnärztenetzwerk"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "First Class Pro+ II M 2"
+    },
+    "zahnstaffel": {
+     "wert": 4000,
+     "fundstelle": "Business Class Pro",
+     "hinweis": "500/1.000/2.000/4.000 € kumuliert"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "First Class Pro+",
+     "hinweis": "keine Selbstbehaltsstufen genannt"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "Business Class Pro",
+     "pruefen": true,
+     "hinweis": "nicht pauschal genannt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "AVB/KKV § 2 Abs. 1",
+     "hinweis": "keine Wartezeiten"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "First Class Pro+",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kur_versichert": {
+     "wert": true,
+     "fundstelle": "Business Class Pro",
+     "hinweis": "Reha und Kur bis 5.000 € in 10 Jahren"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": false,
+     "fundstelle": "First Class Pro+ II D 2 a",
+     "hinweis": "BBhV-Höchstbeträge plus 20 %"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "First Class Pro+ I E",
+     "hinweis": "garantiert 1/12 der Jahresbeiträge"
+    },
+    "beitragsentlastung": {
+     "wert": false,
+     "fundstelle": "First Class Pro+ I D",
+     "hinweis": "nur Beitragsfreiheit beim Elterngeld"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": true,
+     "fundstelle": "AVB/KKV § 7 Abs. 2",
+     "hinweis": "elektronische Nachweise (App)"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "AVB/KKV plus Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": false
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

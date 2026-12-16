@@ -556,6 +556,55 @@ def sig():
      online_einreichung=(True, P + " C 3", "Einreichung über die SIGNAL-IDUNA-App"),
      transparenz_ein_werk=(False, None, "Teil I bis III"), transparenz_uebersicht=(True, None, "Kurzübersicht"))
 
+OTT_SRC = dict(url="https://assets.ottonova.de/root/TB_ottonova_FirstClassPro-v2.pdf",
+               dokument="ottonova Krankenversicherung AG, Tarif ottonova First Class Pro+ (Krankheitskostenvollversicherung), Ausgabe 02/2024, mit AVB/KKV on-avbkkv-0006 10/2019", stand="2024-02", abgerufen="2026-12-16")
+def ott():
+    P = "First Class Pro+"
+    return basis(
+     ohne_primaerarzt=(True, P + " II C", "Concierge hilft, keine Primärarzt-Kürzung"),
+     ueber_hoechstsatz=(True, P + " II B", "mit Honorarvereinbarung bis 5,0-fach ambulant"),
+     heilpraktiker=(True, P + " F1/F3", "GebüH, mit Osteopathie bis 2.000 € je Jahr"),
+     psychotherapie_unbegrenzt=(True, P + " II C 3", "50 Stunden 100 %, danach 80 %"),
+     hilfsmittel_offen=(True, P + " II D 3 d", "bis 500 € 100 %, darüber über Concierge 100 %, sonst 75 %"),
+     zimmer=("einbett", P + " II H 1 b", None),
+     chefarzt=(True, P + " II H 1 c", "Ersatztagegeld 60 €"),
+     reha_ahb=(True, P + " II I 1", "AHB innerhalb 4 Wochen ohne Zusage"),
+     sehhilfen=(True, P + " II D 3 a", "500 € je 2 Jahre"),
+     ausland_weltweit=(True, "AVB/KKV § 3 Abs. 1b", "Reisen bis 6 Monate, Rücktransport II L 1?"),
+     palliativ_hospiz=(True, P + " II G 2 / II J", None),
+     zahnersatz_quote=(90, P + " II M 4", "100 % im Zahnärztenetzwerk"),
+     zahnbehandlung_quote=(100, P + " II M 2", None),
+     zahnstaffel=(4000, P + " II M 8", "1.000/2.000/4.000 € bis Jahr 3, Jahr 4 nicht genannt"),
+     selbstbehalt=(0, P, "keine Selbstbehaltsstufen genannt"),
+     ambulant_quote=(100, P + " II A", "keine pauschale Quote, Sätze je Leistung?"),
+     wartezeit=(0, "AVB/KKV § 2 Abs. 1", "keine Wartezeiten"),
+     keine_sonderausschluesse=(True, P, "übliche Ausschlüsse"),
+     kur_versichert=(True, P + " II I 3 b", "bis 5.000 € in 5 Jahren"),
+     keine_kuerzung_heilmittel=(False, P + " II D 2 a", "BBhV-Höchstbeträge plus 20 %"),
+     beitragsrueckerstattung=(True, P + " I E", "garantiert 1/12 der Jahresbeiträge"),
+     beitragsentlastung=(False, P + " I D", "nur Beitragsfreiheit beim Elterngeld"),
+     optionsrecht=(False, None, NG),
+     direktabrechnung=(False, None, NG),
+     online_einreichung=(True, "AVB/KKV § 7 Abs. 2", "elektronische Nachweise (App)"),
+     transparenz_ein_werk=(False, None, "AVB/KKV plus Tarif"), transparenz_uebersicht=(False, None, None))
+
+OTB_SRC = dict(url="https://assets.ottonova.de/root/TB_ottonova_BusinessClassPro-v2.pdf",
+               dokument="ottonova Krankenversicherung AG, Tarif ottonova Business Class Pro (Krankheitskostenvollversicherung), Ausgabe 02/2024, mit AVB/KKV on-avbkkv-0006 10/2019", stand="2024-02", abgerufen="2026-12-16")
+def otb():
+    k = ott()
+    P = "Business Class Pro"
+    k.update(
+     ueber_hoechstsatz=(False, P, "ambulant nur bis Höchstsatz, stationär bis 5,0-fach"),
+     heilpraktiker=(True, P, "mit Osteopathie bis 1.000 € je Jahr"),
+     psychotherapie_unbegrenzt=(True, P, "25 Stunden 90 %, danach 75 %, Zusage nötig"),
+     zimmer=("zweibett", P, "bis Zweibettzuschlag"),
+     sehhilfen=(True, P, "300 € je 2 Jahre"),
+     kur_versichert=(True, P, "Reha und Kur bis 5.000 € in 10 Jahren"),
+     zahnersatz_quote=(80, P, "90 % im Zahnärztenetzwerk"),
+     zahnstaffel=(4000, P, "500/1.000/2.000/4.000 € kumuliert"),
+     ambulant_quote=(100, P, "nicht pauschal genannt?"))
+    return k
+
 
 TARIFE = [
  T(id="allianz-kranken-plus-70", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz", tarif="Plus 70", stufe="komfort", quelle=AZ_SRC, k=az()),
@@ -575,6 +624,8 @@ TARIFE = [
  T(id="inter-kranken-qualimed-basis", gesellschaft="inter-kv-ag", anbieter="INTER", produkt="QualiMed", tarif="QualiMed Basis 300", stufe="basis", quelle=INT_SRC, k=inter()),
  T(id="barmenia-kranken-einsa-prima", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="einsA", tarif="einsA prima 300", stufe="basis", quelle=BPR_SRC, k=bpr()),
  T(id="signal-iduna-kranken-exklusiv-si", gesellschaft="signal-iduna-kranken", anbieter="SIGNAL IDUNA", produkt="privat-SI", tarif="EXKLUSIV-SI 0", stufe="premium", quelle=SIG_SRC, k=sig()),
+ T(id="ottonova-kranken-first-class-pro", gesellschaft="ottonova-kranken", anbieter="ottonova", produkt="First Class", tarif="First Class Pro+", stufe="premium", quelle=OTT_SRC, k=ott()),
+ T(id="ottonova-kranken-business-class-pro", gesellschaft="ottonova-kranken", anbieter="ottonova", produkt="Business Class", tarif="Business Class Pro", stufe="komfort", quelle=OTB_SRC, k=otb()),
 ]
 
 def wandle(k):
