@@ -2020,6 +2020,51 @@ def hm(st):
      "transparenz_verstaendlich": ("gut", None, "persönliche Ansprache (Sie/wir)"),
     }
 
+ITZ_SRC = dict(url="https://www.itzehoer.de/dokumente/produkte/haftpflicht-und-recht/fuer-privatpersonen/h-500-verbraucherinformationen-fuer-hafpflichtversicherungen_01-2024_mit_schutz.pdf", dokument="Itzehoer H 500 Verbraucherinformationen für private Haftpflichtversicherungen (AHB 2024, Besondere Bedingungen Teil C), Ausgabe 11.25; Folder A-05-000 11/2025", stand="11/2025", abgerufen="2026-12-16")
+def itz(top):
+    ds = 100 if top else 25
+    return {
+     "deckungssumme": (ds, "Folder A-05-000", "pauschal für Personen-, Sach- und Vermögensschäden"),
+     "forderungsausfall": (True, "C 9.10", "Versicherungssumme 15 Mio. €"),
+     "forderungsausfall_mindestschaden": (0, "C 9.10", "keine Mindestschadenhöhe"),
+     "forderungsausfall_vorsatz": (False, "C 9.10.1", "bei Vorsatz nur Gewaltopferschutz für Personenschäden bis 50.000 €"),
+     "mietsachen_beweglich": (True, "C 9.2, Folder", "150 € Selbstbeteiligung"),
+     "mietsachen_beweglich_summe": (100000 if top else 50000, "Folder A-05-000", None),
+     "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "C 9.1, C 9.2", None),
+     "gefaelligkeit": (True, "C 9.7.1", None),
+     "deliktunfaehige_kinder": (True, "C 9.7.2", "bis 100.000 €" if top else "bis 50.000 €"),
+     "deliktunfaehige_erwachsene": (True, "C 9.7.2", "§§ 827, 828 BGB, alle mitversicherten Personen"),
+     "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "C 2.1.4", "Wartezeit bis 15 Monate, Freiwilligendienste"),
+     "schluessel_privat": (True, "C 9.6.1", None),
+     "schluessel_beruflich": (True, "C 9.6", None),
+     "schluessel_summe": (100000 if top else 50000, "C 9.6, Folder", None),
+     "internet": (True, "C 3.8", None),
+     "ehrenamt": (True, "C 3", None),
+     "fremde_hunde_pferde": (True, "C 6.1.5", "Versicherungssumme 15 Mio. €"),
+     "immobilie_selbstgenutzt": (True, "C 4.1.2", None),
+     "vermietung": (True, "C 4.1", "Einliegerwohnung im selbstbewohnten Einfamilienhaus und eine weitere Wohnung"),
+     "photovoltaik": (True, "C 4.1", "bis 30 kWp, Versicherungssumme 15 Mio. €"),
+     "vermoegensschaeden": (ds * 1000000, "Folder A-05-000", "Deckungssumme pauschal auch für Vermögensschäden"),
+     "selbstbehalt": (0, None, "keine allgemeine Selbstbeteiligung; 150 € bei geliehenen beweglichen Sachen"),
+     "allmaehlichkeit": (True, "AHB 2024", "kein Ausschluss allmählicher Einwirkungen in AHB 2024"),
+     "gewaesser": ("kleingebinde+tank", "C 5.3", "Kleingebinde bis 250 l (gesamt 2.000 l); Heizöltank bis " + ("10.000 l" if top else "3.000 l")),
+     "kfz_klein": (True, "C 7", None),
+     "fremde_kfz": (top, "C 9.12.4", "Mallorca-Deckung" if top else "nur TOP-Deckung"),
+     "drohnen": (True, "C 7", "bis 5 kg" if top else "bis 500 g"),
+     "wassersport": (True, "C 7.2.9", "eigene Paddel-, Ruder-, Surfboote; keine eigenen Segelboote"),
+     "ausland": (1, "C 8.1", "Europa unbegrenzt"),
+     "regress_angehoerige": (True, "C 2.3", "Regress von Sozialversicherungs-, Sozialhilfeträgern und Arbeitgebern" + ("; Personenschäden untereinander bis 100.000 €" if top else "")),
+     "besserstellung_vorversicherer": (False, None, "im Bedingungswerk nicht geregelt"),
+     "innovationsklausel": (False, None, "im Bedingungswerk nicht geregelt"),
+     "mindeststandard_garantie": (False, None, "im Bedingungswerk nicht geregelt"),
+     "vorsorge": ("begrenzt", "AHB § 4 Ziff. 2", "200.000 € Personen-/Sachschäden, 5.000 € Vermögensschäden"),
+     "fortsetzung_tod": (True, "C 2.4.1", "12 Monate"),
+     "kuendigungsverzicht": (False, "C 23, AHB § 19", "Kündigung nach Versicherungsfall möglich"),
+     "transparenz_ein_werk": (True, None, "AHB und Besondere Bedingungen in einer Verbraucherinformation"),
+     "transparenz_uebersicht": (True, "Folder A-05-000", None),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -2103,6 +2148,8 @@ TARIFE = [
  T(id="hansemerkur-phv-komfort", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Privat-Haftpflichtversicherung", tarif="Komfort", stufe="basis", quelle=HM_SRC("komfort"), k=hm("komfort")),
  T(id="hansemerkur-phv-premium", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Privat-Haftpflichtversicherung", tarif="Premium", stufe="komfort", quelle=HM_SRC("premium"), k=hm("premium")),
  T(id="hansemerkur-phv-premium-plus", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Privat-Haftpflichtversicherung", tarif="Premium plus", stufe="premium", quelle=HM_SRC("premium-plus"), k=hm("premium-plus")),
+ T(id="itzehoer-phv-komfort", gesellschaft="itzehoer-versicherung", anbieter="Itzehoer", produkt="Privat-Haftpflichtversicherung", tarif="KOMFORT", stufe="komfort", quelle=ITZ_SRC, k=itz(False)),
+ T(id="itzehoer-phv-top", gesellschaft="itzehoer-versicherung", anbieter="Itzehoer", produkt="Privat-Haftpflichtversicherung", tarif="TOP", stufe="premium", quelle=ITZ_SRC, k=itz(True)),
  T(id="mecklenburgische-phv", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Privat-Haftpflichtversicherung", tarif="Grunddeckung", stufe="komfort", quelle=MECK_SRC, k=meck, hinweis="Ohne Zusatzbausteine Eigenschäden (Forderungsausfall) und Kraftfahrzeuge."),
 ]
 

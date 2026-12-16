@@ -15780,6 +15780,394 @@
    }
   },
   {
+   "id": "itzehoer-phv-komfort",
+   "gesellschaft": "itzehoer-versicherung",
+   "anbieter": "Itzehoer",
+   "produkt": "Privat-Haftpflichtversicherung",
+   "tarif": "KOMFORT",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.itzehoer.de/dokumente/produkte/haftpflicht-und-recht/fuer-privatpersonen/h-500-verbraucherinformationen-fuer-hafpflichtversicherungen_01-2024_mit_schutz.pdf",
+    "dokument": "Itzehoer H 500 Verbraucherinformationen für private Haftpflichtversicherungen (AHB 2024, Besondere Bedingungen Teil C), Ausgabe 11.25; Folder A-05-000 11/2025",
+    "stand": "11/2025",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 25,
+     "fundstelle": "Folder A-05-000",
+     "hinweis": "pauschal für Personen-, Sach- und Vermögensschäden"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "C 9.10",
+     "hinweis": "Versicherungssumme 15 Mio. €"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "C 9.10",
+     "hinweis": "keine Mindestschadenhöhe"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "fundstelle": "C 9.10.1",
+     "hinweis": "bei Vorsatz nur Gewaltopferschutz für Personenschäden bis 50.000 €"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "C 9.2, Folder",
+     "hinweis": "150 € Selbstbeteiligung"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 50000,
+     "fundstelle": "Folder A-05-000"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "C 9.1, C 9.2"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "C 9.7.1"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "C 9.7.2",
+     "hinweis": "bis 50.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "C 9.7.2",
+     "hinweis": "§§ 827, 828 BGB, alle mitversicherten Personen"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "C 2.1.4",
+     "hinweis": "Wartezeit bis 15 Monate, Freiwilligendienste"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "C 9.6.1"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "C 9.6"
+    },
+    "schluessel_summe": {
+     "wert": 50000,
+     "fundstelle": "C 9.6, Folder"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "C 3.8"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "C 3"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "C 6.1.5",
+     "hinweis": "Versicherungssumme 15 Mio. €"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "C 4.1.2"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "C 4.1",
+     "hinweis": "Einliegerwohnung im selbstbewohnten Einfamilienhaus und eine weitere Wohnung"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "C 4.1",
+     "hinweis": "bis 30 kWp, Versicherungssumme 15 Mio. €"
+    },
+    "vermoegensschaeden": {
+     "wert": 25000000,
+     "fundstelle": "Folder A-05-000",
+     "hinweis": "Deckungssumme pauschal auch für Vermögensschäden"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine allgemeine Selbstbeteiligung; 150 € bei geliehenen beweglichen Sachen"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "AHB 2024",
+     "hinweis": "kein Ausschluss allmählicher Einwirkungen in AHB 2024"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "C 5.3",
+     "hinweis": "Kleingebinde bis 250 l (gesamt 2.000 l); Heizöltank bis 3.000 l"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "C 7"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "fundstelle": "C 9.12.4",
+     "hinweis": "nur TOP-Deckung"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "C 7",
+     "hinweis": "bis 500 g"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "C 7.2.9",
+     "hinweis": "eigene Paddel-, Ruder-, Surfboote; keine eigenen Segelboote"
+    },
+    "ausland": {
+     "wert": 1,
+     "fundstelle": "C 8.1",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "C 2.3",
+     "hinweis": "Regress von Sozialversicherungs-, Sozialhilfeträgern und Arbeitgebern"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": "begrenzt",
+     "fundstelle": "AHB § 4 Ziff. 2",
+     "hinweis": "200.000 € Personen-/Sachschäden, 5.000 € Vermögensschäden"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "C 2.4.1",
+     "hinweis": "12 Monate"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "C 23, AHB § 19",
+     "hinweis": "Kündigung nach Versicherungsfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AHB und Besondere Bedingungen in einer Verbraucherinformation"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Folder A-05-000"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "itzehoer-phv-top",
+   "gesellschaft": "itzehoer-versicherung",
+   "anbieter": "Itzehoer",
+   "produkt": "Privat-Haftpflichtversicherung",
+   "tarif": "TOP",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.itzehoer.de/dokumente/produkte/haftpflicht-und-recht/fuer-privatpersonen/h-500-verbraucherinformationen-fuer-hafpflichtversicherungen_01-2024_mit_schutz.pdf",
+    "dokument": "Itzehoer H 500 Verbraucherinformationen für private Haftpflichtversicherungen (AHB 2024, Besondere Bedingungen Teil C), Ausgabe 11.25; Folder A-05-000 11/2025",
+    "stand": "11/2025",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Folder A-05-000",
+     "hinweis": "pauschal für Personen-, Sach- und Vermögensschäden"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "C 9.10",
+     "hinweis": "Versicherungssumme 15 Mio. €"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "C 9.10",
+     "hinweis": "keine Mindestschadenhöhe"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "fundstelle": "C 9.10.1",
+     "hinweis": "bei Vorsatz nur Gewaltopferschutz für Personenschäden bis 50.000 €"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "C 9.2, Folder",
+     "hinweis": "150 € Selbstbeteiligung"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 100000,
+     "fundstelle": "Folder A-05-000"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "C 9.1, C 9.2"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "C 9.7.1"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "C 9.7.2",
+     "hinweis": "bis 100.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "C 9.7.2",
+     "hinweis": "§§ 827, 828 BGB, alle mitversicherten Personen"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "C 2.1.4",
+     "hinweis": "Wartezeit bis 15 Monate, Freiwilligendienste"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "C 9.6.1"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "C 9.6"
+    },
+    "schluessel_summe": {
+     "wert": 100000,
+     "fundstelle": "C 9.6, Folder"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "C 3.8"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "C 3"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "C 6.1.5",
+     "hinweis": "Versicherungssumme 15 Mio. €"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "C 4.1.2"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "C 4.1",
+     "hinweis": "Einliegerwohnung im selbstbewohnten Einfamilienhaus und eine weitere Wohnung"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "C 4.1",
+     "hinweis": "bis 30 kWp, Versicherungssumme 15 Mio. €"
+    },
+    "vermoegensschaeden": {
+     "wert": 100000000,
+     "fundstelle": "Folder A-05-000",
+     "hinweis": "Deckungssumme pauschal auch für Vermögensschäden"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine allgemeine Selbstbeteiligung; 150 € bei geliehenen beweglichen Sachen"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "AHB 2024",
+     "hinweis": "kein Ausschluss allmählicher Einwirkungen in AHB 2024"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "C 5.3",
+     "hinweis": "Kleingebinde bis 250 l (gesamt 2.000 l); Heizöltank bis 10.000 l"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "C 7"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "fundstelle": "C 9.12.4",
+     "hinweis": "Mallorca-Deckung"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "C 7",
+     "hinweis": "bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "C 7.2.9",
+     "hinweis": "eigene Paddel-, Ruder-, Surfboote; keine eigenen Segelboote"
+    },
+    "ausland": {
+     "wert": 1,
+     "fundstelle": "C 8.1",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "C 2.3",
+     "hinweis": "Regress von Sozialversicherungs-, Sozialhilfeträgern und Arbeitgebern; Personenschäden untereinander bis 100.000 €"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": "begrenzt",
+     "fundstelle": "AHB § 4 Ziff. 2",
+     "hinweis": "200.000 € Personen-/Sachschäden, 5.000 € Vermögensschäden"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "C 2.4.1",
+     "hinweis": "12 Monate"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "C 23, AHB § 19",
+     "hinweis": "Kündigung nach Versicherungsfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AHB und Besondere Bedingungen in einer Verbraucherinformation"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Folder A-05-000"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "mecklenburgische-phv",
    "gesellschaft": "mecklenburgische-versicherung",
    "anbieter": "Mecklenburgische",
