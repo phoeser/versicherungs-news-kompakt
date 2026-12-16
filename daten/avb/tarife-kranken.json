@@ -1190,6 +1190,304 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "hallesche-kranken-nk",
+   "gesellschaft": "hallesche-kranken",
+   "anbieter": "Hallesche",
+   "produkt": "NK",
+   "tarif": "NK.3 (300 € SB)",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.alte-leipziger.de/tarif-nk-pm19.pdf",
+    "dokument": "Hallesche Krankenversicherung a.G., Tarif NK (Krankheitskosten-Vollversicherung), PM 19u 09.26, Fassung 01.2027 (mit MB/KK 2009, TB/KK 2013)",
+    "stand": "2026-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "NK.select L",
+     "hinweis": "keine Primärarzt-Regel"
+    },
+    "ueber_hoechstsatz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "NK II.2",
+     "hinweis": "80 %, bis 2.600 € Rechnungsbetrag je Jahr"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "NK II.1.9",
+     "hinweis": "80 %, keine Sitzungsgrenze genannt"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "NK II.1.7",
+     "hinweis": "Kategorien mit z. B.-Beispielen"
+    },
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "NK II.6.1/6.2",
+     "hinweis": "Ein-, Zwei- oder Mehrbettzimmer"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "NK II.6.2",
+     "hinweis": "gesondert vereinbarte privatärztliche Behandlung"
+    },
+    "reha_ahb": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "NK II.1.6",
+     "hinweis": "325 € je 2 Jahre, LASIK 1.500 € je Auge"
+    },
+    "ausland_weltweit": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "keine Dauer genannt"
+    },
+    "palliativ_hospiz": {
+     "wert": true,
+     "fundstelle": "NK II.1.14 / II.6.5",
+     "hinweis": "bis GKV-Höhe"
+    },
+    "zahnersatz_quote": {
+     "wert": 75,
+     "fundstelle": "NK II.5.1",
+     "hinweis": "100 % bis 550 € je Jahr, darüber 75 %"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 75,
+     "fundstelle": "NK II.5.1",
+     "hinweis": "100 % bis 550 € je Jahr, darüber 75 %"
+    },
+    "zahnstaffel": {
+     "wert": 4400,
+     "fundstelle": "NK II.5.3",
+     "hinweis": "1.800 € Jahr 1–2, 2.600 € Jahr 3–4, unbegrenzt ab Jahr 11"
+    },
+    "selbstbehalt": {
+     "wert": 300,
+     "fundstelle": "NK III.2",
+     "hinweis": "Stufen NK.3 300/NK.2 600/NK.1 1.200/NK.4 3.000 €"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "NK II.1.1",
+     "hinweis": "Heilmittel, Psychotherapie, Heilpraktiker 80 %"
+    },
+    "wartezeit": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "Verweis auf MB/KK 2009"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "NK",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kur_versichert": {
+     "wert": true,
+     "fundstelle": "NK II.3/II.4",
+     "hinweis": "Kur nach Ambulant-Sätzen, Kurtagegeld 11 € bis 28 Tage"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": false,
+     "fundstelle": "NK Anhang 1",
+     "hinweis": "80 %, Höchstbeträge je Heilmittel"
+    },
+    "beitragsrueckerstattung": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht im Tarif, ggf. TB/KK"
+    },
+    "beitragsentlastung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarif plus MB/KK und TB/KK"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "Anhang mit Heilmittelbeträgen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "sdk-kranken-gesundheitsfair",
+   "gesellschaft": "suddeutsche-kranken",
+   "anbieter": "SDK",
+   "produkt": "GesundheitsFAIR",
+   "tarif": "AM10 + S1 + Z9",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.sdk.de/downloads/Bedingungen/AVB-Krankheitskosten-Vollversicherung-AM1x-Reihe-1.567b.pdf",
+    "dokument": "Süddeutsche Krankenversicherung a.G., GesundheitsFAIR: AVB Teil IIa Tarife AM10–AM13 (1.567b 01.24); Teil IIs Tarif S1 (1.567e 02.17) und Teil IIz Tarif Z9 (02.17), Fassungen von kvoptimal.de",
+    "stand": "2024-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "AM10 A.1 (1)",
+     "hinweis": "freie Arztwahl"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "AM10 A.1 (4) / S1 A.1 (4)",
+     "hinweis": "auch Honorarvereinbarungen abweichend von der GOÄ"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "AM10 A.1 (6)",
+     "hinweis": "nach GebüH/Hufeland, max. 1.000 € je Jahr"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "AM10 A.10",
+     "hinweis": "keine Sitzungsgrenze"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "AM10 A.4",
+     "hinweis": "Kriterien statt Katalog"
+    },
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "S1 A.1 (4)"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "S1 A.1 (4)",
+     "hinweis": "Ersatztagegeld 60 € bei Verzicht"
+    },
+    "reha_ahb": {
+     "wert": true,
+     "fundstelle": "S1 A.4",
+     "hinweis": "AHB innerhalb 28 Tagen, Reha versichert"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "AM10 A.5 (2)",
+     "hinweis": "1.000 € je 3 Jahre, LASIK 3.000 € je Auge"
+    },
+    "ausland_weltweit": {
+     "wert": null,
+     "fundstelle": "AM10 B",
+     "pruefen": true,
+     "hinweis": "keine Höchstdauer genannt"
+    },
+    "palliativ_hospiz": {
+     "wert": true,
+     "fundstelle": "AM10 A.13 / S1 A.11",
+     "hinweis": "SAPV und Hospiz"
+    },
+    "zahnersatz_quote": {
+     "wert": 90,
+     "fundstelle": "Z9 A.3 (1)",
+     "hinweis": "inkl. Implantate"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "Z9 A.2 (1)"
+    },
+    "zahnstaffel": {
+     "wert": 7500,
+     "fundstelle": "Z9 Leistungsübersicht",
+     "hinweis": "3.000/5.000/7.500 € kumuliert bis Jahr 4, danach unbegrenzt"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "AM10 Selbstbeteiligung",
+     "hinweis": "AM10 0 %, AM11–AM13 10–30 %"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "AM10 Versicherungsleistungen"
+    },
+    "wartezeit": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "Teil I nicht gelesen"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "AM10 A.11 / A.16",
+     "hinweis": "übliche Ausschlüsse (z. B. Nikotinentwöhnung, prädiktive Gentests)"
+    },
+    "kur_versichert": {
+     "wert": true,
+     "fundstelle": "AM10 A.8 (3)",
+     "hinweis": "ambulant und stationär bis 2.000 € in 3 Jahren"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": true,
+     "fundstelle": "AM10 A.3 (2)",
+     "hinweis": "tatsächliche Kosten, keine Höchstsätze"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "AM10 A.7",
+     "pruefen": true,
+     "hinweis": "Verweis auf Teil I B.4"
+    },
+    "beitragsentlastung": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "Ergänzungstarif BE nicht gelesen"
+    },
+    "optionsrecht": {
+     "wert": true,
+     "fundstelle": "AM10 C.1",
+     "hinweis": "mit 30/35/40/45/50 und bei Ereignissen"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "fundstelle": "AM10",
+     "hinweis": "Textform (Brief, E-Mail, Fax)"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Teil I plus drei Tarifteile"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

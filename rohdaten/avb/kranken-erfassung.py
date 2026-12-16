@@ -272,6 +272,66 @@ def hxl():
      keine_kuerzung_heilmittel=(False, P + " Anhang 1", "Höchstbeträge je Heilmittel"))
     return k
 
+HNK_SRC = dict(url="https://www.alte-leipziger.de/tarif-nk-pm19.pdf",
+               dokument="Hallesche Krankenversicherung a.G., Tarif NK (Krankheitskosten-Vollversicherung), PM 19u 09.26, Fassung 01.2027 (mit MB/KK 2009, TB/KK 2013)", stand="2026-09", abgerufen="2026-12-16")
+def hnk():
+    k = hal()
+    P = "NK"
+    k.update(
+     ueber_hoechstsatz=(False, None, NG),
+     heilpraktiker=(True, P + " II.2", "80 %, bis 2.600 € Rechnungsbetrag je Jahr"),
+     psychotherapie_unbegrenzt=(True, P + " II.1.9", "80 %, keine Sitzungsgrenze genannt"),
+     hilfsmittel_offen=(True, P + " II.1.7", "Kategorien mit z. B.-Beispielen"),
+     zimmer=("einbett", P + " II.6.1/6.2", "Ein-, Zwei- oder Mehrbettzimmer"),
+     chefarzt=(True, P + " II.6.2", "gesondert vereinbarte privatärztliche Behandlung"),
+     reha_ahb=(False, None, NG),
+     sehhilfen=(True, P + " II.1.6", "325 € je 2 Jahre, LASIK 1.500 € je Auge"),
+     palliativ_hospiz=(True, P + " II.1.14 / II.6.5", "bis GKV-Höhe"),
+     zahnersatz_quote=(75, P + " II.5.1", "100 % bis 550 € je Jahr, darüber 75 %"),
+     zahnbehandlung_quote=(75, P + " II.5.1", "100 % bis 550 € je Jahr, darüber 75 %"),
+     zahnstaffel=(4400, P + " II.5.3", "1.800 € Jahr 1–2, 2.600 € Jahr 3–4, unbegrenzt ab Jahr 11"),
+     selbstbehalt=(300, P + " III.2", "Stufen NK.3 300/NK.2 600/NK.1 1.200/NK.4 3.000 €"),
+     ambulant_quote=(100, P + " II.1.1", "Heilmittel, Psychotherapie, Heilpraktiker 80 %"),
+     keine_sonderausschluesse=(True, P, "übliche Ausschlüsse"),
+     kur_versichert=(True, P + " II.3/II.4", "Kur nach Ambulant-Sätzen, Kurtagegeld 11 € bis 28 Tage"),
+     keine_kuerzung_heilmittel=(False, P + " Anhang 1", "80 %, Höchstbeträge je Heilmittel"),
+     beitragsrueckerstattung=(O, None, "nicht im Tarif, ggf. TB/KK?"),
+     beitragsentlastung=(False, None, NG),
+     transparenz_ein_werk=(False, None, "Tarif plus MB/KK und TB/KK"), transparenz_uebersicht=(False, None, "Anhang mit Heilmittelbeträgen"))
+    return k
+
+SDK_SRC = dict(url="https://www.sdk.de/downloads/Bedingungen/AVB-Krankheitskosten-Vollversicherung-AM1x-Reihe-1.567b.pdf",
+               dokument="Süddeutsche Krankenversicherung a.G., GesundheitsFAIR: AVB Teil IIa Tarife AM10–AM13 (1.567b 01.24); Teil IIs Tarif S1 (1.567e 02.17) und Teil IIz Tarif Z9 (02.17), Fassungen von kvoptimal.de", stand="2024-01", abgerufen="2026-12-16")
+def sdk():
+    A, S, Z = "AM10", "S1", "Z9"
+    return basis(
+     ohne_primaerarzt=(True, A + " A.1 (1)", "freie Arztwahl"),
+     ueber_hoechstsatz=(True, A + " A.1 (4) / " + S + " A.1 (4)", "auch Honorarvereinbarungen abweichend von der GOÄ"),
+     heilpraktiker=(True, A + " A.1 (6)", "nach GebüH/Hufeland, max. 1.000 € je Jahr"),
+     psychotherapie_unbegrenzt=(True, A + " A.10", "keine Sitzungsgrenze"),
+     hilfsmittel_offen=(True, A + " A.4", "Kriterien statt Katalog"),
+     zimmer=("einbett", S + " A.1 (4)", None),
+     chefarzt=(True, S + " A.1 (4)", "Ersatztagegeld 60 € bei Verzicht"),
+     reha_ahb=(True, S + " A.4", "AHB innerhalb 28 Tagen, Reha versichert"),
+     sehhilfen=(True, A + " A.5 (2)", "1.000 € je 3 Jahre, LASIK 3.000 € je Auge"),
+     ausland_weltweit=(O, A + " B", "keine Höchstdauer genannt?"),
+     palliativ_hospiz=(True, A + " A.13 / " + S + " A.11", "SAPV und Hospiz"),
+     zahnersatz_quote=(90, Z + " A.3 (1)", "inkl. Implantate"),
+     zahnbehandlung_quote=(100, Z + " A.2 (1)", None),
+     zahnstaffel=(7500, Z + " Leistungsübersicht", "3.000/5.000/7.500 € kumuliert bis Jahr 4, danach unbegrenzt"),
+     selbstbehalt=(0, A + " Selbstbeteiligung", "AM10 0 %, AM11–AM13 10–30 %"),
+     ambulant_quote=(100, A + " Versicherungsleistungen", None),
+     wartezeit=(O, None, "Teil I nicht gelesen?"),
+     keine_sonderausschluesse=(True, A + " A.11 / A.16", "übliche Ausschlüsse (z. B. Nikotinentwöhnung, prädiktive Gentests)"),
+     kur_versichert=(True, A + " A.8 (3)", "ambulant und stationär bis 2.000 € in 3 Jahren"),
+     keine_kuerzung_heilmittel=(True, A + " A.3 (2)", "tatsächliche Kosten, keine Höchstsätze"),
+     beitragsrueckerstattung=(True, A + " A.7", "Verweis auf Teil I B.4?"),
+     beitragsentlastung=(O, None, "Ergänzungstarif BE nicht gelesen?"),
+     optionsrecht=(True, A + " C.1", "mit 30/35/40/45/50 und bei Ereignissen"),
+     direktabrechnung=(False, None, NG),
+     online_einreichung=(False, A, "Textform (Brief, E-Mail, Fax)"),
+     transparenz_ein_werk=(False, None, "Teil I plus drei Tarifteile"), transparenz_uebersicht=(True, None, "Leistungsübersicht je Tarif"))
+
 
 TARIFE = [
  T(id="allianz-kranken-plus-70", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz", tarif="Plus 70", stufe="komfort", quelle=AZ_SRC, k=az()),
@@ -282,6 +342,8 @@ TARIFE = [
  T(id="hallesche-kranken-nk-select-l", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="NK.select", tarif="NK.select L 600", stufe="komfort", quelle=HAL_SRC, k=hal()),
  T(id="barmenia-kranken-einsa-expert-plus", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="einsA", tarif="einsA expert+ Stufe 1", stufe="premium", quelle=BAR_SRC, k=bar()),
  T(id="hallesche-kranken-nk-select-xl", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="NK.select", tarif="NK.select XL 600", stufe="premium", quelle=HXL_SRC, k=hxl()),
+ T(id="hallesche-kranken-nk", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="NK", tarif="NK.3 (300 € SB)", stufe="komfort", quelle=HNK_SRC, k=hnk()),
+ T(id="sdk-kranken-gesundheitsfair", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="GesundheitsFAIR", tarif="AM10 + S1 + Z9", stufe="premium", quelle=SDK_SRC, k=sdk()),
 ]
 
 def wandle(k):
