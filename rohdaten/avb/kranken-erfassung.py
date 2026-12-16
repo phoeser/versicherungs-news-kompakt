@@ -396,6 +396,70 @@ def vrkp():
      online_einreichung=(False, None, NG),
      transparenz_ein_werk=(False, None, "Tarif plus MB/KK"), transparenz_uebersicht=(False, None, None))
 
+GOT_SRC = dict(url="https://www.krankenkassen.de/download/tarif-vollversicherung-versicherungsbedingungen/18/216867_medicompactplus.pdf",
+               dokument="Gothaer Krankenversicherung AG, Tarifbedingungen MediCompact Premium (216868 07.2022) und MediCompact Plus (216867 04.2023), Fassung von krankenkassen.de", stand="2022-07", abgerufen="2026-12-16")
+def got():
+    P = "MediCompact Premium"
+    return basis(
+     ohne_primaerarzt=(True, P + " A.1", "100 % auch ohne Überweisung"),
+     ueber_hoechstsatz=(True, P + " A.1", "mit Honorarvereinbarung"),
+     heilpraktiker=(True, P + " A.12", "90 %, bis 1.000 €"),
+     psychotherapie_unbegrenzt=(True, P + " A.10", "100/90/80 % gestaffelt, keine Sitzungsgrenze genannt?"),
+     hilfsmittel_offen=(True, P + " A.5", "100 % über Versicherer, sonst 90 % über 1.000 €?"),
+     zimmer=("einbett", P + " B.1", "auch Familienzimmer"),
+     chefarzt=(True, P + " B.1", "Privatkliniken bis 2-fach"),
+     reha_ahb=(True, P + " A.19 / B.5 / F.3", "AHB innerhalb 28 Tagen"),
+     sehhilfen=(True, P + " A.7", "500 € je 3 Jahre"),
+     ausland_weltweit=(False, P + " F.4", "außereuropäisch bis Ende 6. Monat"),
+     palliativ_hospiz=(True, P + " A.21 / B.6", None),
+     zahnersatz_quote=(90, P + " C.3", "75–90 % je nach Vorsorge?"),
+     zahnbehandlung_quote=(100, P + " C.2", None),
+     zahnstaffel=(6000, P + " C.5", "1.500/3.000/4.500/6.000 € kumuliert"),
+     selbstbehalt=(240, P + " G", "Stufen 240/480/960/1.440 €"),
+     ambulant_quote=(100, P + " A.1", None),
+     wartezeit=(O, None, "nicht im Tarif genannt?"),
+     keine_sonderausschluesse=(True, P + " A.12 / A.19", "übliche Ausschlüsse (Nikotinentwöhnung)"),
+     kur_versichert=(True, P + " A.18 / B.4", "ohne Unterkunft und Verpflegung"),
+     keine_kuerzung_heilmittel=(False, P + " A.4", "90 %, Leistungsverzeichnis BBhV"),
+     beitragsrueckerstattung=(True, P + " K", "erfolgsabhängig"),
+     beitragsentlastung=(True, P + " E.1/E.2", None),
+     optionsrecht=(True, P + " J", "niedrigerer Selbstbehalt bei Angestelltentätigkeit ohne Prüfung"),
+     direktabrechnung=(False, None, NG),
+     online_einreichung=(False, None, NG),
+     transparenz_ein_werk=(False, None, "Tarif plus MB/KK"), transparenz_uebersicht=(False, None, None))
+
+DEVK_SRC = dict(url="https://medien.devk.de/assets/content/download/produkte/kranken/devk-krankenvoll-kundeninfo-90038-2024-07.pdf",
+                dokument="DEVK Krankenversicherungs-AG, Kundeninformation zur Krankheitskostenvollversicherung (Unisex) mit AVB, Tarife AM-V, ZE-V, ST-V, 90038 07.2024", stand="2024-07", abgerufen="2026-12-16")
+def devk():
+    A, S = "AM-V Nr.", "ST-V2 Nr."
+    return basis(
+     ohne_primaerarzt=(True, "§ 4 I Abs. 2", "freie Arztwahl"),
+     ueber_hoechstsatz=(False, "§ 5 Teil II Abs. 1", "nur bis GOÄ-Höchstsätze"),
+     heilpraktiker=(True, A + " 2.1 f", "nach GebüH, ohne Psychotherapie"),
+     psychotherapie_unbegrenzt=(False, A + " 2.1 g", "bis 52 Sitzungen je Jahr"),
+     hilfsmittel_offen=(False, A + " 2.1 e", "nur in einfacher Ausführung"),
+     zimmer=("zweibett", S + " 3.3", "Einbettzimmer mit 35 € Selbstbehalt je Tag"),
+     chefarzt=(True, S, "privatärztliche Leistungen 100 %"),
+     reha_ahb=(False, "§ 5 I Abs. 1 d", "Reha ausgeschlossen, sofern Tarif nichts anderes vorsieht"),
+     sehhilfen=(False, None, NG),
+     ausland_weltweit=(False, "§ 1 I Abs. 4", "außerhalb Europas 1–2 Monate"),
+     palliativ_hospiz=(O, None, "nicht im Tarif genannt?"),
+     zahnersatz_quote=(50, A + " 2.2 b", "mit Heil- und Kostenplan, sonst 30 %"),
+     zahnbehandlung_quote=(100, A + " 2.2 a", None),
+     zahnstaffel=(O, None, "keine Staffel genannt?"),
+     selbstbehalt=(0, A + " 2.1 h", "Stufen 0/360/650/1.250 €"),
+     ambulant_quote=(O, None, "nicht genannt?"),
+     wartezeit=(3, "§ 3 I Abs. 2–3", "8 Monate für Zahn, Entbindung, Psychotherapie"),
+     keine_sonderausschluesse=(True, "§ 5 I Abs. 1", "übliche Ausschlüsse"),
+     kur_versichert=(False, "§ 5 I Abs. 1 d/e", None),
+     keine_kuerzung_heilmittel=(True, A + " 2.1 d", "keine Höchstsätze genannt"),
+     beitragsrueckerstattung=(True, "§ 4 Teil II Abs. 1 a", "erfolgsabhängig"),
+     beitragsentlastung=(False, None, "nur gesetzlicher Zuschlag nach § 150 VAG"),
+     optionsrecht=(False, None, NG),
+     direktabrechnung=(False, None, NG),
+     online_einreichung=(False, "§ 6 Teil II Abs. 1", "Originalrechnungen"),
+     transparenz_ein_werk=(True, None, "AVB und Tarife in einem Heft"), transparenz_uebersicht=(False, None, None))
+
 
 TARIFE = [
  T(id="allianz-kranken-plus-70", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz", tarif="Plus 70", stufe="komfort", quelle=AZ_SRC, k=az()),
@@ -410,6 +474,8 @@ TARIFE = [
  T(id="sdk-kranken-gesundheitsfair", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="GesundheitsFAIR", tarif="AM10 + S1 + Z9", stufe="premium", quelle=SDK_SRC, k=sdk()),
  T(id="vrk-kranken-eco1", gesellschaft="vrk-krankenversicherung-ag", anbieter="VRK", produkt="ECO", tarif="ECO1 (300 € SB)", stufe="basis", quelle=VRK_SRC, k=vrk()),
  T(id="vrk-kranken-premium0", gesellschaft="vrk-krankenversicherung-ag", anbieter="VRK", produkt="Premium", tarif="Premium0 (0 € SB)", stufe="premium", quelle=VRKP_SRC, k=vrkp()),
+ T(id="gothaer-kranken-medicompact-premium", gesellschaft="gothaer-kv-ag", anbieter="Gothaer", produkt="MediCompact", tarif="MediCompact Premium 240", stufe="premium", quelle=GOT_SRC, k=got()),
+ T(id="devk-kranken-am-v0", gesellschaft="devk-krankenversicherung-ag", anbieter="DEVK", produkt="Krankenvoll", tarif="AM-V0 + ZE-V + ST-V2", stufe="basis", quelle=DEVK_SRC, k=devk()),
 ]
 
 def wandle(k):
