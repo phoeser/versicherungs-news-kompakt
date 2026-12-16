@@ -331,6 +331,47 @@ def wwk(p):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+WGV_SRC = dict(url="https://www.wgv.de/docs/vertragsunterlagen/gebaeude.pdf",
+               dokument="WGV Vertragsunterlagen Wohngebäudeversicherung, VGB 2026 (4000-1502.0626), Tarife BASIS/OPTIMAL/PLUS", stand="2026-06", abgerufen="2026-12-16")
+def wgv(st):
+    i = ["basis", "optimal", "plus"].index(st)
+    V = lambda *w: w[i]
+    op = i >= 1; pl = i == 2
+    return {
+     "ueberspannung": (True, "A.3.4", None),
+     "ableitungsrohre": (pl, "A.4.6.3", "bis 20.000 €" if pl else "nur PLUS"),
+     "rohre_ausserhalb": (False, "A.4.6.3", "nur Ableitungsrohre auf dem Grundstück geregelt"),
+     "photovoltaik": (False, "A.7.5.1", "nur wenn im Antrag aufgeführt; Baustein Erweiterter Schutz A.27"),
+     "waermepumpe": (True, "A.7.2.3; A.7.4.1.17", "Wärmepumpe als Gebäudebestandteil; Wallbox " + V("bis 5.000 €", "bis 30.000 €", "ohne eigene Grenze")),
+     "nebengebaeude": (False, "A.7.5.6", "nur wenn im Antrag angegeben"),
+     "verstopfung": (False, None, NG + " (nur im Schutzbrief)"),
+     "regenfallrohre": (op, "A.4.5.3", None if op else "nur OPTIMAL und PLUS"),
+     "tierbiss": (pl, "A.3.10.2", "Marder und Kleinnager an elektrischen Anlagen" if pl else "nur PLUS"),
+     "graffiti": (op, "A.3.9.4", None if op else "nur OPTIMAL und PLUS"),
+     "sengschaeden": (op, "A.3.9.3" if op else "A.3.11.2", None if op else "ausgeschlossen"),
+     "rauch_russ": (op, "A.3.9.2" if op else "A.3.11.2", None if op else "ausgeschlossen"),
+     "anprall": (op, "A.3.9.1", None if op else "Fahrzeuganprall nur OPTIMAL und PLUS"),
+     "baeume": (op, "A.12.7.2", None if op else "nur OPTIMAL und PLUS"),
+     "elementar": (False, "Erläuterungen Ziff. 2", "nur wenn vereinbart, 1.000 € Selbstbeteiligung"),
+     "mietausfall": (V(12, 24, 36), "A.13.2.1", None),
+     "aufraeumkosten": (V(pz(100000), 100, 100), "A.12.4.3", V("bis 100.000 €", "ohne eigene Grenze", "ohne eigene Grenze")),
+     "mehrkosten_behoerde": (100, "A.14?", "im gleitenden Neuwert enthalten, keine eigene Grenze gefunden?"),
+     "ableitungsrohre_summe": (20000 if pl else "entfaellt", "A.4.6.3" if pl else None, None),
+     "ueberspannung_summe": (100, "A.3.4", "keine eigene Grenze"),
+     "hotelkosten": (V(50, 70, 365), "A.13.1.4", V("100 € je Tag", "150 € je Tag", "200 € je Tag")),
+     "grobe_fahrlaessigkeit": (V(0, 100, 100), "B.4.13.1.2", None if op else "Kürzung nach Schwere des Verschuldens"),
+     "unterversicherungsverzicht": (True, "A.15.2; Erläuterungen Ziff. 5", "bei Wert 1914 aus zutreffenden Antragsangaben"),
+     "selbstbehalt": (250, "Erläuterungen Ziff. 7", "wählbar 250, 500 oder 1.000 €"),
+     "innovationsklausel": (pl, "A.25.1", "Leistungs-Update-Garantie für 5 Jahre" if pl else "nur PLUS"),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (True, "A.25.2", "Regulierung nach den Bedingungen des Vorvertrags?"),
+     "vorsorge": (True, "A.15.2.2.1", "kein Unterversicherungsabzug für Baumaßnahmen der laufenden Versicherungsperiode"),
+     "kuendigungsverzicht": (False, "B.2.2", "jede Vertragspartei kann nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "alle Tarife in den VGB 2026"),
+     "transparenz_uebersicht": (False, None, "keine Summentabelle"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="mecklenburgische-wohngebaeude-grunddeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Grunddeckung", stufe="basis", quelle=MVG_SRC, k=mvg(False)),
  T(id="mecklenburgische-wohngebaeude-komfortdeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Komfortdeckung", stufe="komfort", quelle=MVG_SRC, k=mvg(True)),
@@ -354,6 +395,9 @@ TARIFE = [
  T(id="vhv-wohngebaeude-klassik-garant-exklusiv", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="Wohngebäudeversicherung", tarif="KLASSIK-GARANT mit EXKLUSIV", stufe="premium", quelle=VHV_SRC, k=vhv(True)),
  T(id="wwk-wohngebaeude-standard", gesellschaft="wwk-allgemeine-versicherung", anbieter="WWK", produkt="Wohngebäudeversicherung", tarif="Wohngebäudeversicherung", stufe="basis", quelle=WWK_SRC, k=wwk(False)),
  T(id="wwk-wohngebaeude-plus", gesellschaft="wwk-allgemeine-versicherung", anbieter="WWK", produkt="Wohngebäudeversicherung", tarif="Wohngebäudeversicherung plus", stufe="premium", quelle=WWK_SRC, k=wwk(True)),
+ T(id="wgv-wohngebaeude-basis", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Wohngebäudeversicherung", tarif="BASIS", stufe="basis", quelle=WGV_SRC, k=wgv("basis")),
+ T(id="wgv-wohngebaeude-optimal", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Wohngebäudeversicherung", tarif="OPTIMAL", stufe="komfort", quelle=WGV_SRC, k=wgv("optimal")),
+ T(id="wgv-wohngebaeude-plus", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Wohngebäudeversicherung", tarif="PLUS", stufe="premium", quelle=WGV_SRC, k=wgv("plus")),
 ]
 
 def wandle(k):

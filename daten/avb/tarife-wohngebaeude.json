@@ -3619,6 +3619,502 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "wgv-wohngebaeude-basis",
+   "gesellschaft": "wgv-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "BASIS",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/gebaeude.pdf",
+    "dokument": "WGV Vertragsunterlagen Wohngebäudeversicherung, VGB 2026 (4000-1502.0626), Tarife BASIS/OPTIMAL/PLUS",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A.3.4"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "A.4.6.3",
+     "hinweis": "nur PLUS"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "A.4.6.3",
+     "hinweis": "nur Ableitungsrohre auf dem Grundstück geregelt"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "A.7.5.1",
+     "hinweis": "nur wenn im Antrag aufgeführt; Baustein Erweiterter Schutz A.27"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "A.7.2.3; A.7.4.1.17",
+     "hinweis": "Wärmepumpe als Gebäudebestandteil; Wallbox bis 5.000 €"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "A.7.5.6",
+     "hinweis": "nur wenn im Antrag angegeben"
+    },
+    "verstopfung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt (nur im Schutzbrief)"
+    },
+    "regenfallrohre": {
+     "wert": false,
+     "fundstelle": "A.4.5.3",
+     "hinweis": "nur OPTIMAL und PLUS"
+    },
+    "tierbiss": {
+     "wert": false,
+     "fundstelle": "A.3.10.2",
+     "hinweis": "nur PLUS"
+    },
+    "graffiti": {
+     "wert": false,
+     "fundstelle": "A.3.9.4",
+     "hinweis": "nur OPTIMAL und PLUS"
+    },
+    "sengschaeden": {
+     "wert": false,
+     "fundstelle": "A.3.11.2",
+     "hinweis": "ausgeschlossen"
+    },
+    "rauch_russ": {
+     "wert": false,
+     "fundstelle": "A.3.11.2",
+     "hinweis": "ausgeschlossen"
+    },
+    "anprall": {
+     "wert": false,
+     "fundstelle": "A.3.9.1",
+     "hinweis": "Fahrzeuganprall nur OPTIMAL und PLUS"
+    },
+    "baeume": {
+     "wert": false,
+     "fundstelle": "A.12.7.2",
+     "hinweis": "nur OPTIMAL und PLUS"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Erläuterungen Ziff. 2",
+     "hinweis": "nur wenn vereinbart, 1.000 € Selbstbeteiligung"
+    },
+    "mietausfall": {
+     "wert": 12,
+     "fundstelle": "A.13.2.1"
+    },
+    "aufraeumkosten": {
+     "wert": 25.0,
+     "fundstelle": "A.12.4.3",
+     "hinweis": "bis 100.000 €"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "pruefen": true,
+     "fundstelle": "A.14",
+     "hinweis": "im gleitenden Neuwert enthalten, keine eigene Grenze gefunden"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A.3.4",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 50,
+     "fundstelle": "A.13.1.4",
+     "hinweis": "100 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 0,
+     "fundstelle": "B.4.13.1.2",
+     "hinweis": "Kürzung nach Schwere des Verschuldens"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A.15.2; Erläuterungen Ziff. 5",
+     "hinweis": "bei Wert 1914 aus zutreffenden Antragsangaben"
+    },
+    "selbstbehalt": {
+     "wert": 250,
+     "fundstelle": "Erläuterungen Ziff. 7",
+     "hinweis": "wählbar 250, 500 oder 1.000 €"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "A.25.1",
+     "hinweis": "nur PLUS"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "A.25.2",
+     "pruefen": true,
+     "hinweis": "Regulierung nach den Bedingungen des Vorvertrags"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A.15.2.2.1",
+     "hinweis": "kein Unterversicherungsabzug für Baumaßnahmen der laufenden Versicherungsperiode"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B.2.2",
+     "hinweis": "jede Vertragspartei kann nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "alle Tarife in den VGB 2026"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wgv-wohngebaeude-optimal",
+   "gesellschaft": "wgv-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "OPTIMAL",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/gebaeude.pdf",
+    "dokument": "WGV Vertragsunterlagen Wohngebäudeversicherung, VGB 2026 (4000-1502.0626), Tarife BASIS/OPTIMAL/PLUS",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A.3.4"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "A.4.6.3",
+     "hinweis": "nur PLUS"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "A.4.6.3",
+     "hinweis": "nur Ableitungsrohre auf dem Grundstück geregelt"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "A.7.5.1",
+     "hinweis": "nur wenn im Antrag aufgeführt; Baustein Erweiterter Schutz A.27"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "A.7.2.3; A.7.4.1.17",
+     "hinweis": "Wärmepumpe als Gebäudebestandteil; Wallbox bis 30.000 €"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "A.7.5.6",
+     "hinweis": "nur wenn im Antrag angegeben"
+    },
+    "verstopfung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt (nur im Schutzbrief)"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "A.4.5.3"
+    },
+    "tierbiss": {
+     "wert": false,
+     "fundstelle": "A.3.10.2",
+     "hinweis": "nur PLUS"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "A.3.9.4"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A.3.9.3"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A.3.9.2"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A.3.9.1"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "A.12.7.2"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Erläuterungen Ziff. 2",
+     "hinweis": "nur wenn vereinbart, 1.000 € Selbstbeteiligung"
+    },
+    "mietausfall": {
+     "wert": 24,
+     "fundstelle": "A.13.2.1"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "A.12.4.3",
+     "hinweis": "ohne eigene Grenze"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "pruefen": true,
+     "fundstelle": "A.14",
+     "hinweis": "im gleitenden Neuwert enthalten, keine eigene Grenze gefunden"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A.3.4",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 70,
+     "fundstelle": "A.13.1.4",
+     "hinweis": "150 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "B.4.13.1.2"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A.15.2; Erläuterungen Ziff. 5",
+     "hinweis": "bei Wert 1914 aus zutreffenden Antragsangaben"
+    },
+    "selbstbehalt": {
+     "wert": 250,
+     "fundstelle": "Erläuterungen Ziff. 7",
+     "hinweis": "wählbar 250, 500 oder 1.000 €"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "A.25.1",
+     "hinweis": "nur PLUS"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "A.25.2",
+     "pruefen": true,
+     "hinweis": "Regulierung nach den Bedingungen des Vorvertrags"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A.15.2.2.1",
+     "hinweis": "kein Unterversicherungsabzug für Baumaßnahmen der laufenden Versicherungsperiode"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B.2.2",
+     "hinweis": "jede Vertragspartei kann nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "alle Tarife in den VGB 2026"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wgv-wohngebaeude-plus",
+   "gesellschaft": "wgv-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "PLUS",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/gebaeude.pdf",
+    "dokument": "WGV Vertragsunterlagen Wohngebäudeversicherung, VGB 2026 (4000-1502.0626), Tarife BASIS/OPTIMAL/PLUS",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A.3.4"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "A.4.6.3",
+     "hinweis": "bis 20.000 €"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "A.4.6.3",
+     "hinweis": "nur Ableitungsrohre auf dem Grundstück geregelt"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "A.7.5.1",
+     "hinweis": "nur wenn im Antrag aufgeführt; Baustein Erweiterter Schutz A.27"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "A.7.2.3; A.7.4.1.17",
+     "hinweis": "Wärmepumpe als Gebäudebestandteil; Wallbox ohne eigene Grenze"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "A.7.5.6",
+     "hinweis": "nur wenn im Antrag angegeben"
+    },
+    "verstopfung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt (nur im Schutzbrief)"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "A.4.5.3"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "A.3.10.2",
+     "hinweis": "Marder und Kleinnager an elektrischen Anlagen"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "A.3.9.4"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A.3.9.3"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A.3.9.2"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A.3.9.1"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "A.12.7.2"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Erläuterungen Ziff. 2",
+     "hinweis": "nur wenn vereinbart, 1.000 € Selbstbeteiligung"
+    },
+    "mietausfall": {
+     "wert": 36,
+     "fundstelle": "A.13.2.1"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "A.12.4.3",
+     "hinweis": "ohne eigene Grenze"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "pruefen": true,
+     "fundstelle": "A.14",
+     "hinweis": "im gleitenden Neuwert enthalten, keine eigene Grenze gefunden"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 20000,
+     "fundstelle": "A.4.6.3"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A.3.4",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "A.13.1.4",
+     "hinweis": "200 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "B.4.13.1.2"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A.15.2; Erläuterungen Ziff. 5",
+     "hinweis": "bei Wert 1914 aus zutreffenden Antragsangaben"
+    },
+    "selbstbehalt": {
+     "wert": 250,
+     "fundstelle": "Erläuterungen Ziff. 7",
+     "hinweis": "wählbar 250, 500 oder 1.000 €"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A.25.1",
+     "hinweis": "Leistungs-Update-Garantie für 5 Jahre"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "A.25.2",
+     "pruefen": true,
+     "hinweis": "Regulierung nach den Bedingungen des Vorvertrags"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A.15.2.2.1",
+     "hinweis": "kein Unterversicherungsabzug für Baumaßnahmen der laufenden Versicherungsperiode"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B.2.2",
+     "hinweis": "jede Vertragspartei kann nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "alle Tarife in den VGB 2026"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
