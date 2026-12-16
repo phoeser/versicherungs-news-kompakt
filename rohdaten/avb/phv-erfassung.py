@@ -1220,6 +1220,43 @@ gothaer = {
 }
 
 
+# ---- Gothaer Privat Kompakt Klassik (216988) und Spar (216986), Teil B Stand 07/2023 ----
+GOTK_SRC = dict(url="https://www.gothaer.de/StreamingServlet/app/dvz/DocumentDownload/216988?scope=gothaer_scope",
+                dokument="Gothaer Kundeninformationen und Versicherungsbedingungen Privat Kompakt Privathaftpflicht Klassik (216988; Teil B 216978, 07/2023)", stand="2026-09", abgerufen="2026-12-16")
+GOTS_SRC = dict(url="https://www.gothaer.de/StreamingServlet/app/dvz/DocumentDownload/216986?scope=gothaer_scope",
+                dokument="Gothaer Kundeninformationen und Versicherungsbedingungen Privat Kompakt Privathaftpflicht Spar (216986; Teil B 216975, 07/2023)", stand="2026-09", abgerufen="2026-12-16")
+gothaer_klassik = dict(gothaer)
+gothaer_klassik.update({
+ "forderungsausfall_mindestschaden": (1000, "B1-6.22", None),
+ "mietsachen_beweglich_summe": (200000, "B1-6.6.3", None),
+ "deliktunfaehige_kinder": (True, "B1-6.1.2", "Sach- und Vermögensschäden bis 1 Mio. €"),
+ "deliktunfaehige_erwachsene": (True, "B1-6.1.2", "bis 1 Mio. €"),
+ "ehrenamt": (True, "B1-6.2", "verantwortliche Vereinstätigkeit bis 10.000 €"),
+ "drohnen": (True, "B1-6.11.2", "bis 5 kg"),
+})
+gothaer_spar = dict(gothaer)
+gothaer_spar.update({
+ "forderungsausfall": (O, None, None),
+ "forderungsausfall_mindestschaden": (O, None, None),
+ "forderungsausfall_vorsatz": (O, None, None),
+ "mietsachen_beweglich": (False, "B1-6.6", "nur Inventar in Ferienunterkünften"),
+ "mietsachen_beweglich_summe": ("entfaellt", None, None),
+ "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "B1-6.6", "bis 1 Mio. €, 250 € SB"),
+ "gefaelligkeit": (True, "B1-6.1.4", "250 € SB"),
+ "deliktunfaehige_kinder": (True, "B1-6.1.2", "bis 10.000 €, 250 € SB"),
+ "deliktunfaehige_erwachsene": (True, "B1-6.1.2", "bis 10.000 €"),
+ "schluessel_beruflich": (False, "B1-6.1.1", "nur private Schlüssel"),
+ "schluessel_summe": (50000, "B1-6.1.1", "250 € SB"),
+ "vermietung": (False, "B1-6.3.2", "nur einzelne Wohnräume in Deutschland"),
+ "selbstbehalt": (250, None, "250 € bei Schlüsseln, Gefälligkeit, Mietsachen u. a."),
+ "gewaesser": ("kleingebinde", "B2-1", "Öltank nicht geregelt"),
+ "fremde_kfz": (False, None, "im Bedingungswerk nicht geregelt"),
+ "drohnen": (True, "B1-6.11.2", "bis 250 g"),
+ "ausland": (1, "B1-6.14", None),
+ "ehrenamt": (True, "B1-6.2", None),
+})
+
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -1264,6 +1301,8 @@ TARIFE = [
  T(id="devk-phv-basis", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Privathaftpflichtversicherung", tarif="Basis", stufe="basis", quelle=DEVK_SRC, k=devk("basis"), hinweis="Werte aus der Produktübersicht der Kundeninformation."),
  T(id="devk-phv-komfort", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Privathaftpflichtversicherung", tarif="Komfort", stufe="komfort", quelle=DEVK_SRC, k=devk("komfort"), hinweis="Werte aus der Produktübersicht der Kundeninformation."),
  T(id="devk-phv-premium", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Privathaftpflichtversicherung", tarif="Premium", stufe="premium", quelle=DEVK_SRC, k=devk("premium"), hinweis="Werte aus der Produktübersicht der Kundeninformation."),
+ T(id="gothaer-phv-privat-kompakt-spar", gesellschaft="gothaer-allgemeine-ag", anbieter="Gothaer", produkt="Privat Kompakt Privathaftpflicht", tarif="Spar", stufe="basis", quelle=GOTS_SRC, k=gothaer_spar),
+ T(id="gothaer-phv-privat-kompakt-klassik", gesellschaft="gothaer-allgemeine-ag", anbieter="Gothaer", produkt="Privat Kompakt Privathaftpflicht", tarif="Klassik", stufe="komfort", quelle=GOTK_SRC, k=gothaer_klassik),
  T(id="gothaer-phv-privat-kompakt-premium", gesellschaft="gothaer-allgemeine-ag", anbieter="Gothaer", produkt="Privat Kompakt Privathaftpflicht", tarif="Premium", stufe="premium", quelle=GOT_SRC, k=gothaer),
 ]
 
