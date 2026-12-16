@@ -504,6 +504,131 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "arag-ambulant-483",
+   "gesellschaft": "arag-kranken",
+   "anbieter": "ARAG",
+   "produkt": "Ergänzungstarif für GKV-Versicherte",
+   "tarif": "Tarif 483",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.arag.de/assets/document/arag-bedingungen-kv-zusatz.pdf",
+    "dokument": "ARAG Krankenversicherungs-AG, Bedingungsheft Kranken-Zusatzversicherung Unisex A842 04.2026, Tarif 483 (Ergänzungstarif für GKV-Versicherte, MB/KK 2009, TB/KK 2013)",
+    "stand": "2026-04",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "ambulant",
+   "kriterien": {
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "Tarif 483 Ziff. 3",
+     "hinweis": "Heilpraktiker und Ärzte für Naturheilverfahren"
+    },
+    "osteopathie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "Tarif 483 Ziff. 2"
+    },
+    "lasik": {
+     "wert": true,
+     "fundstelle": "Tarif 483 Ziff. 2",
+     "hinweis": "einmalig nach 36 Monaten"
+    },
+    "vorsorge": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "impfungen": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "hoergeraete": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "zuzahlungen": {
+     "wert": true,
+     "fundstelle": "Tarif 483 Ziff. 1",
+     "hinweis": "100 % der GKV-Zuzahlungen"
+    },
+    "auslandsreise": {
+     "wert": true,
+     "fundstelle": "Tarif 483 Ziff. 5",
+     "hinweis": "Reisen bis 56 Tage, Rücktransport"
+    },
+    "heilpraktiker_betrag": {
+     "wert": 1250,
+     "fundstelle": "Tarif 483 Ziff. 3",
+     "hinweis": "2.500 € Rechnungsbetrag in zwei Kalenderjahren"
+    },
+    "heilpraktiker_quote": {
+     "wert": 90,
+     "fundstelle": "Tarif 483 Ziff. 3"
+    },
+    "sehhilfe_betrag": {
+     "wert": 330,
+     "fundstelle": "Tarif 483 Ziff. 2",
+     "hinweis": "330 € je 36 Monate"
+    },
+    "lasik_betrag": {
+     "wert": 1000,
+     "fundstelle": "Tarif 483 Ziff. 2"
+    },
+    "vorsorge_betrag": {
+     "wert": 0,
+     "hinweis": "keine Vorsorgeleistung"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "AVB § 3 Teil I",
+     "hinweis": "allgemeine Wartezeit; entfällt bei Auslandsreisen und Unfall"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": false,
+     "fundstelle": "Tarif 483 Ziff. A Allgemeines",
+     "hinweis": "GKV zuerst in Anspruch nehmen"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "AVB § 5",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AVB § 13 Teil II",
+     "hinweis": "Kündigung nach 24 Monaten möglich"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "AVB § 8a",
+     "pruefen": true,
+     "hinweis": "kein Hinweis auf Schadenversicherung im Tarif"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "Tarif 483 Ziff. 6",
+     "hinweis": "Pauschalerstattung 50 € bei Leistungsfreiheit"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Sammelheft mit über 20 Tarifen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
