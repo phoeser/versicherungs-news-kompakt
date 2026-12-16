@@ -115,6 +115,36 @@ def vrk():
      beitragsfrei_bei_kind=(False, P + " 7", "6,50 € bis 20 Jahre"),
      transparenz_ein_werk=(False, None, "AVB Teil I/II plus Tarif Teil III"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+AZ_SRC = dict(url="https://goa-eportale.allianz.de/B5U/232/B5U232000Z0.pdf.download.pdf",
+              dokument="Allianz Private Krankenversicherungs-AG MeinGesundheitsschutz Zahn 75, Versicherungsbedingungen B5U232000Z0 (03) 10.25", stand="2025-10", abgerufen="2026-12-16")
+def az():
+    P = "B5U232 Ziff."
+    return basis(
+     implantate=(True, P + " 2.5", "keine Anzahlbegrenzung"),
+     inlays=(True, P + " 2.4", "75 %, auch Keramik"),
+     zahnbehandlung=(True, P + " 2.3", "100 % inkl. Parodontal"),
+     prophylaxe=(True, P + " 10", "Vorsorgeprogramm"),
+     kfo_kinder=(True, P + " 2.6", "75 %, bis 21"),
+     kfo_erwachsene=(True, P + " 2.6", "bei Unfall oder schwerer Erkrankung"),
+     funktionsanalyse=(True, P + " 2.4", "75 %"),
+     knochenaufbau=(True, P + " 2.3/2.9", "inkl. Narkose"),
+     goz_hoechstsatz=(True, P + " 2.1", "auch über GOZ-Höchstsatz"),
+     ohne_gkv_vorleistung=(True, P + " 3.5", "keine GKV-Vorleistung verlangt?"),
+     ersatz_quote=(75, P + " 2.5", "75 % der Kosten, Anrechnung GKV unklar?"),
+     behandlung_quote=(100, P + " 2.3", None),
+     prophylaxe_betrag=(130, P + " 10", "plus 2 × 60 € Kontrolle"),
+     anfangsbegrenzung=(2000, P + " 2.2", "bis Ende Jahr 3 kumuliert 2.000 €, danach unbegrenzt"),
+     wartezeit=(0, P + " 2.14.1", None),
+     unfall_ohne_grenze=(True, P + " 2.2", "auch Zahnschaden beim Essen"),
+     fehlende_zaehne=(O, None, "nicht eigens geregelt"),
+     laufende_behandlung_info=(True, P + " 2.11", None),
+     kuendigungsverzicht=(True, P + " 8.1", "kein ordentliches Kündigungsrecht des Versicherers"),
+     kein_hkp_zwang=(True, P + " 2.1", "Heil- und Kostenplan nur empfohlen"),
+     ausland=(True, P + " 2.10", "Europa unbegrenzt, sonst 12 Monate"),
+     altersrueckstellungen=(True, P + " 8.2", "Übertragungswert vorhanden?"),
+     beitragsfrei_bei_kind=(False, P + " 6.2.1", "Kinderbeitrag"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
  T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
@@ -124,6 +154,7 @@ TARIFE = [
  T(id="arag-zahn-dent90plus", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Zahn-Zusatzversicherung", tarif="Dent90+", stufe="komfort", quelle=ARAG_SRC, k=arag("Dent90+")),
  T(id="arag-zahn-dent100", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Zahn-Zusatzversicherung", tarif="Dent100", stufe="premium", quelle=ARAG_SRC, k=arag("Dent100")),
  T(id="vrk-zahn-professional", gesellschaft="vrk-krankenversicherung-ag", anbieter="VRK", produkt="Zahn-Zusatzversicherung", tarif="ZZ Professional", stufe="premium", quelle=VRK_SRC, k=vrk()),
+ T(id="allianz-zahn-75", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz Zahn", tarif="Zahn 75", stufe="komfort", quelle=AZ_SRC, k=az()),
 ]
 
 def wandle(k):
