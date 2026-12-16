@@ -1561,6 +1561,288 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "continentale-stationaer-sg1",
+   "gesellschaft": "continentale-kranken",
+   "anbieter": "Continentale",
+   "produkt": "Wahlleistungen stationär",
+   "tarif": "SG1",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.continentale.de/documents/39054/16670191/continentale-kv-avb-zusatzversicherte-versicherungsbedingungen-2106.pdf/33481af8-ae36-c93f-1793-e8a73ddad364",
+    "dokument": "Continentale Krankenversicherung a.G., Musterbedingungen und Tarife für Zusatzversicherte, Tarif SG (SG1/SG2, Teil II)",
+    "stand": "2026-11",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "stationaer",
+   "kriterien": {
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "Tarif SG1 B I/III 1"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "Tarif SG1 B III 2"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "Tarif SG1 B III 2",
+     "hinweis": "auch Honorarvereinbarungen über den Höchstsätzen"
+    },
+    "freie_krankenhauswahl": {
+     "wert": true,
+     "fundstelle": "Tarif SG1 B III 5",
+     "hinweis": "Mehrkosten nur, soweit GKV leistet"
+    },
+    "privatklinik": {
+     "wert": false,
+     "fundstelle": "MB/KK § 4 Abs. 5",
+     "hinweis": "gemischte Anstalten nur mit Zusage (Ausnahmen Notfall, einziges Krankenhaus)"
+    },
+    "ambulante_op": {
+     "wert": true,
+     "fundstelle": "Tarif SG1 B III 2/3",
+     "hinweis": "ambulante OP im Krankenhaus, vor- und nachstationär"
+    },
+    "rooming_in": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "anschlussheilbehandlung": {
+     "wert": true,
+     "fundstelle": "Tarif SG1 B III 4",
+     "hinweis": "Anschlussrehabilitation unter Bedingungen"
+    },
+    "psychiatrie": {
+     "wert": true,
+     "hinweis": "keine Begrenzung genannt"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Tarif SG1 A 1 a",
+     "hinweis": "Europa, außereuropäisch 3 Monate"
+    },
+    "transport": {
+     "wert": true,
+     "fundstelle": "Tarif SG1 B III 6",
+     "hinweis": "zum nächstgelegenen geeigneten Krankenhaus inkl. Zuzahlungen"
+    },
+    "erstattung_quote": {
+     "wert": 100,
+     "fundstelle": "Tarif SG1 B I"
+    },
+    "ersatztagegeld": {
+     "wert": 90,
+     "fundstelle": "Tarif SG1 B II",
+     "hinweis": "Zimmer 40 € + privatärztlich 50 €"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Tarif SG1",
+     "hinweis": "kein Selbstbehalt genannt"
+    },
+    "ohne_jahreshoechstbetrag": {
+     "wert": true,
+     "fundstelle": "Tarif SG1",
+     "hinweis": "keine Höchstbeträge genannt"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "MB/KK § 3 / Tarif SG1 A 5",
+     "hinweis": "allgemeine Wartezeit, Erlass mit ärztlichem Zeugnis"
+    },
+    "unfall_ohne_wartezeit": {
+     "wert": true,
+     "fundstelle": "Tarif SG1 A 5"
+    },
+    "kein_gkv_vorleistungszwang": {
+     "wert": true,
+     "fundstelle": "Tarif SG1 B",
+     "hinweis": "außer Mehrkosten anderes Krankenhaus"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "Tarif SG1",
+     "hinweis": "übliche Ausschlüsse nach MB/KK"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "Tarif SG1 A 1 e",
+     "hinweis": "Verzicht auf ordentliches Kündigungsrecht"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "Tarif SG1 C 1",
+     "pruefen": true,
+     "hinweis": "Beitrag nach Eintrittsalter (§ 8a MB/KK)"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "hinweis": "nur über separaten Optionstarif OPTION-P/G"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckerstattung": {
+     "wert": false,
+     "fundstelle": "Tarif SG1 D",
+     "hinweis": "Überschussverwendung laut Satzung"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "MB/KK und Tarif in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "continentale-stationaer-sg2",
+   "gesellschaft": "continentale-kranken",
+   "anbieter": "Continentale",
+   "produkt": "Wahlleistungen stationär",
+   "tarif": "SG2",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.continentale.de/documents/39054/16670191/continentale-kv-avb-zusatzversicherte-versicherungsbedingungen-2106.pdf/33481af8-ae36-c93f-1793-e8a73ddad364",
+    "dokument": "Continentale Krankenversicherung a.G., Musterbedingungen und Tarife für Zusatzversicherte, Tarif SG (SG1/SG2, Teil II)",
+    "stand": "2026-11",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "stationaer",
+   "kriterien": {
+    "zimmer": {
+     "wert": "zweibett",
+     "fundstelle": "Tarif SG2 B I/III 1"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "Tarif SG2 B III 2"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "Tarif SG2 B III 2",
+     "hinweis": "auch Honorarvereinbarungen über den Höchstsätzen"
+    },
+    "freie_krankenhauswahl": {
+     "wert": true,
+     "fundstelle": "Tarif SG2 B III 5",
+     "hinweis": "Mehrkosten nur, soweit GKV leistet"
+    },
+    "privatklinik": {
+     "wert": false,
+     "fundstelle": "MB/KK § 4 Abs. 5",
+     "hinweis": "gemischte Anstalten nur mit Zusage (Ausnahmen Notfall, einziges Krankenhaus)"
+    },
+    "ambulante_op": {
+     "wert": true,
+     "fundstelle": "Tarif SG2 B III 2/3",
+     "hinweis": "ambulante OP im Krankenhaus, vor- und nachstationär"
+    },
+    "rooming_in": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "anschlussheilbehandlung": {
+     "wert": true,
+     "fundstelle": "Tarif SG2 B III 4",
+     "hinweis": "Anschlussrehabilitation unter Bedingungen"
+    },
+    "psychiatrie": {
+     "wert": true,
+     "hinweis": "keine Begrenzung genannt"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Tarif SG2 A 1 a",
+     "hinweis": "Europa, außereuropäisch 3 Monate"
+    },
+    "transport": {
+     "wert": true,
+     "fundstelle": "Tarif SG2 B III 6",
+     "hinweis": "zum nächstgelegenen geeigneten Krankenhaus inkl. Zuzahlungen"
+    },
+    "erstattung_quote": {
+     "wert": 100,
+     "fundstelle": "Tarif SG2 B I"
+    },
+    "ersatztagegeld": {
+     "wert": 70,
+     "fundstelle": "Tarif SG2 B II",
+     "hinweis": "Zimmer 20 € + privatärztlich 50 €"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Tarif SG2",
+     "hinweis": "kein Selbstbehalt genannt"
+    },
+    "ohne_jahreshoechstbetrag": {
+     "wert": true,
+     "fundstelle": "Tarif SG2",
+     "hinweis": "keine Höchstbeträge genannt"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "MB/KK § 3 / Tarif SG2 A 5",
+     "hinweis": "allgemeine Wartezeit, Erlass mit ärztlichem Zeugnis"
+    },
+    "unfall_ohne_wartezeit": {
+     "wert": true,
+     "fundstelle": "Tarif SG2 A 5"
+    },
+    "kein_gkv_vorleistungszwang": {
+     "wert": true,
+     "fundstelle": "Tarif SG2 B",
+     "hinweis": "außer Mehrkosten anderes Krankenhaus"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "Tarif SG2",
+     "hinweis": "übliche Ausschlüsse nach MB/KK"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "Tarif SG2 A 1 e",
+     "hinweis": "Verzicht auf ordentliches Kündigungsrecht"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "Tarif SG2 C 1",
+     "pruefen": true,
+     "hinweis": "Beitrag nach Eintrittsalter (§ 8a MB/KK)"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "hinweis": "nur über separaten Optionstarif OPTION-P/G"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckerstattung": {
+     "wert": false,
+     "fundstelle": "Tarif SG2 D",
+     "hinweis": "Überschussverwendung laut Satzung"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "MB/KK und Tarif in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

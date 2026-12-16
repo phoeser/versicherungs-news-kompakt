@@ -272,6 +272,38 @@ def bar(bett):
      transparenz_ein_werk=(False, None, "Teil III plus MB/KK"), transparenz_uebersicht=(True, None, "Leistungsübersicht"))
 
 
+CONTS_SRC = dict(url="https://www.continentale.de/documents/39054/16670191/continentale-kv-avb-zusatzversicherte-versicherungsbedingungen-2106.pdf/33481af8-ae36-c93f-1793-e8a73ddad364",
+               dokument="Continentale Krankenversicherung a.G., Musterbedingungen und Tarife für Zusatzversicherte, Tarif SG (SG1/SG2, Teil II)", stand="2026-11", abgerufen="2026-12-16")
+def conts(n):
+    P = "Tarif SG%d" % n
+    e = n == 1
+    return basis(
+     zimmer=("einbett" if e else "zweibett", P + " B I/III 1", None),
+     chefarzt=(True, P + " B III 2", None),
+     ueber_hoechstsatz=(True, P + " B III 2", "auch Honorarvereinbarungen über den Höchstsätzen"),
+     freie_krankenhauswahl=(True, P + " B III 5", "Mehrkosten nur, soweit GKV leistet"),
+     privatklinik=(False, "MB/KK § 4 Abs. 5", "gemischte Anstalten nur mit Zusage (Ausnahmen Notfall, einziges Krankenhaus)"),
+     ambulante_op=(True, P + " B III 2/3", "ambulante OP im Krankenhaus, vor- und nachstationär"),
+     rooming_in=(False, None, NG),
+     anschlussheilbehandlung=(True, P + " B III 4", "Anschlussrehabilitation unter Bedingungen"),
+     psychiatrie=(True, None, "keine Begrenzung genannt"),
+     weltweit=(True, P + " A 1 a", "Europa, außereuropäisch 3 Monate"),
+     transport=(True, P + " B III 6", "zum nächstgelegenen geeigneten Krankenhaus inkl. Zuzahlungen"),
+     erstattung_quote=(100, P + " B I", None),
+     ersatztagegeld=(90 if e else 70, P + " B II", "Zimmer " + ("40" if e else "20") + " € + privatärztlich 50 €"),
+     selbstbehalt=(0, P, "kein Selbstbehalt genannt"),
+     ohne_jahreshoechstbetrag=(True, P, "keine Höchstbeträge genannt"),
+     wartezeit=(3, "MB/KK § 3 / " + P + " A 5", "allgemeine Wartezeit, Erlass mit ärztlichem Zeugnis"),
+     unfall_ohne_wartezeit=(True, P + " A 5", None),
+     kein_gkv_vorleistungszwang=(True, P + " B", "außer Mehrkosten anderes Krankenhaus"),
+     keine_sonderausschluesse=(True, P, "übliche Ausschlüsse nach MB/KK"),
+     kuendigungsverzicht=(True, P + " A 1 e", "Verzicht auf ordentliches Kündigungsrecht"),
+     altersrueckstellungen=(True, P + " C 1", "Beitrag nach Eintrittsalter (§ 8a MB/KK)?"),
+     optionsrecht=(False, None, "nur über separaten Optionstarif OPTION-P/G"),
+     direktabrechnung=(False, None, NG),
+     beitragsrueckerstattung=(False, P + " D", "Überschussverwendung laut Satzung"),
+     transparenz_ein_werk=(True, None, "MB/KK und Tarif in einem Heft"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="arag-stationaer-medklinik-1bett", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedKlinik", tarif="MedKlinik 1-Bett S", stufe="premium", quelle=ARAG_SRC, k=arag(1)),
  T(id="arag-stationaer-medklinik-2bett", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedKlinik", tarif="MedKlinik 2-Bett S", stufe="komfort", quelle=ARAG_SRC, k=arag(2)),
@@ -284,6 +316,8 @@ TARIFE = [
  T(id="devk-stationaer-st-g1", gesellschaft="devk-krankenversicherung-ag", anbieter="DEVK", produkt="Krankenzusatz", tarif="ST-G1", stufe="komfort", quelle=DEVK_SRC, k=devk()),
  T(id="barmenia-stationaer-mehr-komfort-1bett", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="Mehr Komfort", tarif="Mehr Komfort 1-Bett", stufe="premium", quelle=BAR_SRC, k=bar(1)),
  T(id="barmenia-stationaer-mehr-komfort-2bett", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="Mehr Komfort", tarif="Mehr Komfort 2-Bett", stufe="komfort", quelle=BAR_SRC, k=bar(2)),
+ T(id="continentale-stationaer-sg1", gesellschaft="continentale-kranken", anbieter="Continentale", produkt="Wahlleistungen stationär", tarif="SG1", stufe="premium", quelle=CONTS_SRC, k=conts(1)),
+ T(id="continentale-stationaer-sg2", gesellschaft="continentale-kranken", anbieter="Continentale", produkt="Wahlleistungen stationär", tarif="SG2", stufe="komfort", quelle=CONTS_SRC, k=conts(2)),
 ]
 
 def wandle(k):
