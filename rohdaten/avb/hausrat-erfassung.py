@@ -348,6 +348,89 @@ def wgv(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+GEV_SRC = dict(url="https://www.gev-versicherung.de/downloads/pdf/TI-TIB-HR-Direkt-2024.pdf",
+               dokument="GEV Tarifinformation Hausrat Direkt (VHB 2024 Home, Stand 03/24) mit AB-HR-VHB Top/Max 2024", stand="2024-03", abgerufen="2026-12-16")
+def gev(st):
+    i = ["smart", "top", "max"].index(st)
+    L = lambda *a: a[i]; TI = "Tarifinformation"
+    return {
+     "ueberspannung": (True, TI, None),
+     "fahrrad": (False, TI, "nur mit Modul Fahrraddiebstahl (bis 20.000 €)"),
+     "diebstahl_kfz": (True, TI, L("bis 300 €", "aus verschlossenen Fahrzeugen, Wertsachen 500 €", "aus verschlossenen Fahrzeugen, Wertsachen 500 €")),
+     "einfacher_diebstahl": (i >= 1, TI if i else None, L("nicht versichert", "Sachen auf dem Versicherungsgrundstück bis 5.000 €", "Grundstück, Kinderwagen, Rollstühle, Gehhilfen")),
+     "trickdiebstahl": (i >= 1, TI if i else None, L(NG, "bis 3.000 €", "bis 5.000 €")),
+     "phishing": (i >= 2, TI if i == 2 else None, L(NG, NG, "bis 3.000 €")),
+     "kartenmissbrauch": (i >= 1, TI if i else None, L(NG, "bis 2.000 €", "bis 5.000 €")),
+     "sengschaeden": (True, TI, L("bis 2.000 €", None, None)),
+     "rauch_russ": (True, TI, L("bis 2.000 €", None, None)),
+     "anprall": (True, TI, "Anprall von Luftfahrzeugen"),
+     "aquarium_wasserbett": (True, TI, None),
+     "gefriergut": (True, TI, "Stromausfall und Geräteversagen"),
+     "rueckreise": (i >= 1, TI if i else None, L(NG, "bis 5.000 €", "bis 10.000 €")),
+     "elementar": (False, TI, "nur mit Modul Elementar (10 % SB, mind. 500 €)"),
+     "wertsachen": (L(20, 30, 40), TI, None),
+     "bargeld": (L(500, 1000, 3000), TI, None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (100, TI, "keine eigene Grenze"),
+     "aussenversicherung": (L(10, 50, 100), TI, None),
+     "aussen_dauer": (L(3, 6, 12), TI, None),
+     "hotelkosten": (L(100, 200, 999), TI, L("75 € je Tag, max. 100 Tage", "100 € je Tag, max. 200 Tage", "ohne Tages- und Zeitgrenze")),
+     "diebstahl_kfz_summe": (L(300, O, O), TI if i == 0 else None, L(None, "Spaltenzuordnung in der Übersicht unklar", "Spaltenzuordnung in der Übersicht unklar")),
+     "grobe_fahrlaessigkeit": (pz(1000), TI, L("Herbeiführung bis 1.000 €", "Herbeiführung bis 1.000 €; Obliegenheiten bis 3.000 €", "Herbeiführung bis 1.000 €; Obliegenheiten bis 5.000 €")),
+     "unterversicherungsverzicht": (True, TI, "bei 650 € je m² Wohnfläche"),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, TI, "Selbstbeteiligung wählbar gegen Rabatt"),
+     "innovationsklausel": (True, TI, None),
+     "mindeststandard_garantie": (i >= 1, TI if i else None, L(NG, "GDV-Mindeststandard", "GDV-Mindeststandard")),
+     "besserstellung_vorversicherer": (i >= 2, TI if i == 2 else None, L(NG, NG, "Besitzstandsgarantie")),
+     "umzug": (L(2, 3, 3), TI, None),
+     "kuendigungsverzicht": (False, TI, "Versicherer kann nach Schadenfall kündigen"),
+     "transparenz_ein_werk": (False, None, "VHB 2024 Home mit eigenen Bedingungen je Linie"),
+     "transparenz_uebersicht": (True, None, "Tarifinformation mit Vergleich Smart/Top/Max"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+ZUR_SRC = dict(url="https://www.zurich.de/-/media-assets/project/zurich-headless/germany/br/documents/prospekte-broschueren/hausratversicherung_leistungsuebersicht_2026_04.pdf",
+               dokument="Zurich Leistungsübersicht Hausratversicherung PrivatSchutz Basis/Top (04/2026)", stand="2026-04", abgerufen="2026-12-16")
+def zur(top):
+    E = lambda a, b: a if top else b; LU = "Leistungsübersicht"
+    return {
+     "ueberspannung": (True, LU, "ohne Grenze"),
+     "fahrrad": (False, LU, "nur mit Baustein Fahrraddiebstahl"),
+     "diebstahl_kfz": (top, LU if top else None, E("bis 5.000 €", NG)),
+     "einfacher_diebstahl": (top, LU if top else None, E("Wäsche und Kleidung auf dem Grundstück", "nicht versichert")),
+     "trickdiebstahl": (top, LU if top else None, E("bis 2.000 €", NG)),
+     "phishing": (top, LU if top else None, E("bis 1.000 €", NG)),
+     "kartenmissbrauch": (top, LU if top else None, E("bis 1.000 €", NG)),
+     "sengschaeden": (True, LU, None),
+     "rauch_russ": (True, LU, None),
+     "anprall": (True, LU, "auch Drohnen"),
+     "aquarium_wasserbett": (True, LU, E(None, "bis 500 €")),
+     "gefriergut": (True, LU, None),
+     "rueckreise": (top, LU if top else None, E(None, NG)),
+     "elementar": (False, LU, "einschließbar"),
+     "wertsachen": (E(pz(50000), pz(15000)), LU, E("50.000 € summarisch, erhöhbar", "15.000 € summarisch, erhöhbar")),
+     "bargeld": (E(2000, 1000), LU, None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (100, LU, "keine eigene Grenze"),
+     "aussenversicherung": (E(pz(40000), pz(7500)), LU, E("bis 40.000 €", "bis 7.500 €")),
+     "aussen_dauer": (E(6, 3), LU, E("180 Tage", "90 Tage")),
+     "hotelkosten": (E(730, 100), LU, E("bis 2 Jahre, 250 € je Tag", "bis 100 Tage, 100 € je Tag")),
+     "diebstahl_kfz_summe": (E(5000, "entfaellt"), LU if top else None, None),
+     "grobe_fahrlaessigkeit": (E(100, 0), LU, E("voller Verzicht", "kein Verzicht")),
+     "unterversicherungsverzicht": (O, None, None),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, LU, "Selbstbeteiligung wählbar"),
+     "innovationsklausel": (True, LU, None),
+     "mindeststandard_garantie": (top, LU if top else None, E("GDV-Mindeststandard", NG)),
+     "besserstellung_vorversicherer": (top, LU if top else None, E("Besitzstand", NG)),
+     "umzug": (3, LU, None),
+     "kuendigungsverzicht": (O, None, None),
+     "transparenz_ein_werk": (True, None, "Basis und Top in einem Deckungskonzept"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht Basis/Top"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -375,6 +458,11 @@ TARIFE = [
  T(id="wgv-hausrat-basis", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Hausratversicherung", tarif="BASIS", stufe="basis", quelle=WGV_SRC, k=wgv("basis")),
  T(id="wgv-hausrat-optimal", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Hausratversicherung", tarif="OPTIMAL", stufe="komfort", quelle=WGV_SRC, k=wgv("optimal")),
  T(id="wgv-hausrat-plus", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Hausratversicherung", tarif="PLUS", stufe="premium", quelle=WGV_SRC, k=wgv("plus")),
+ T(id="gev-hausrat-smart", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Hausratversicherung Home", tarif="Smart", stufe="basis", quelle=GEV_SRC, k=gev("smart")),
+ T(id="gev-hausrat-top", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Hausratversicherung Home", tarif="Top", stufe="komfort", quelle=GEV_SRC, k=gev("top")),
+ T(id="gev-hausrat-max", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Hausratversicherung Home", tarif="Max", stufe="premium", quelle=GEV_SRC, k=gev("max")),
+ T(id="zurich-hausrat-privatschutz-basis", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="Hausratversicherung PrivatSchutz", tarif="Basis", stufe="basis", quelle=ZUR_SRC, k=zur(False)),
+ T(id="zurich-hausrat-privatschutz-top", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="Hausratversicherung PrivatSchutz", tarif="Top", stufe="premium", quelle=ZUR_SRC, k=zur(True)),
 ]
 
 def wandle(k):
