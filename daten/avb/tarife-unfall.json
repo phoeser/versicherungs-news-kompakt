@@ -80,6 +80,11 @@
      "fundstelle": "A 2.5.10 b",
      "hinweis": "21 Tage nach Kriegsbeginn"
     },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "A 3.2",
+     "hinweis": "Invaliditätsleistung ab dem ersten Prozent"
+    },
     "gliedertaxe_hand": {
      "wert": 55,
      "fundstelle": "A 3.2.2",
@@ -243,6 +248,11 @@
      "fundstelle": "A 2.5.10 b",
      "hinweis": "21 Tage nach Kriegsbeginn"
     },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "A 3.2",
+     "hinweis": "Invaliditätsleistung ab dem ersten Prozent"
+    },
     "gliedertaxe_hand": {
      "wert": 55,
      "fundstelle": "A 3.2.2",
@@ -405,6 +415,11 @@
      "wert": true,
      "fundstelle": "A 2.5.10 b",
      "hinweis": "21 Tage nach Kriegsbeginn"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "A 3.2",
+     "hinweis": "Invaliditätsleistung ab dem ersten Prozent"
     },
     "gliedertaxe_hand": {
      "wert": 55,
@@ -570,6 +585,11 @@
      "fundstelle": "A 2.5.10 b",
      "hinweis": "21 Tage nach Kriegsbeginn"
     },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "A 3.2",
+     "hinweis": "Invaliditätsleistung ab dem ersten Prozent"
+    },
     "gliedertaxe_hand": {
      "wert": 55,
      "fundstelle": "A 3.2.2",
@@ -651,6 +671,1147 @@
     "transparenz_verstaendlich": {
      "wert": "gut",
      "hinweis": "Frage-Antwort-Aufbau mit Beispielen"
+    }
+   }
+  },
+  {
+   "id": "allianz-unfall-basis",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Unfallversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://goa-eportale.allianz.de/PU-/--7/PU---7050Z0.pdf.download.pdf",
+    "dokument": "Allianz Versicherungsbedingungen Unfallversicherung Basis (7050Z0, 01/2023) und Produktvergleich allianz.de",
+    "stand": "2023-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "2.1.3",
+     "hinweis": "Fristen ab ärztlicher Erstdiagnose"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "2.2.2",
+     "hinweis": "nur bei nicht nur geringfügigen Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "2.1.3",
+     "hinweis": "ohne Meniskus und Bandscheiben"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "2.2.2",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "2.2.1",
+     "hinweis": "Ausschluss nur für Bewusstseinsstörungen durch Alkohol am Steuer und Drogen"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "2.2.1",
+     "hinweis": "Ausschluss nur für Bewusstseinsstörungen durch Alkohol am Steuer und Drogen"
+    },
+    "vergiftung": {
+     "wert": false,
+     "fundstelle": "2.1.3; 2.2.2",
+     "hinweis": "Gase und Dämpfe versichert, Nahrungsmittelvergiftungen ausgeschlossen"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "2.1.3",
+     "hinweis": "inkl. Caissonkrankheit"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "2.2.2",
+     "hinweis": "nur bei hirnorganischer Verletzung"
+    },
+    "organe": {
+     "wert": false,
+     "fundstelle": "4.1.1.2",
+     "hinweis": "Gliedertaxe nur Gliedmaßen und Sinnesorgane"
+    },
+    "sofortleistung": {
+     "wert": false,
+     "hinweis": "erst ab Tarif Smart"
+    },
+    "luftsport": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "2.2.1",
+     "hinweis": "bis 7 Tage nach Kriegsbeginn"
+    },
+    "leistung_ab_grad": {
+     "wert": 50,
+     "fundstelle": "Produktvergleich",
+     "hinweis": "Invaliditätsleistung erst ab 50 % Invalidität"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "4.1.1.2 a"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "4.1.1.2 a"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "4.1.1.1",
+     "hinweis": "bei Infektionen 39 Monate"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "4.1.1.1"
+    },
+    "bergungskosten": {
+     "wert": 100000,
+     "fundstelle": "4.1.3; Produktvergleich"
+    },
+    "kosmetik": {
+     "wert": 100000,
+     "fundstelle": "4.1.4; Produktvergleich"
+    },
+    "reha": {
+     "wert": 10000,
+     "fundstelle": "4.2.2.2; Produktvergleich",
+     "hinweis": "Wieder-Fit-Leistung, zusätzliche Behandlungen bis 10.000 €"
+    },
+    "mitwirkung": {
+     "wert": 50,
+     "fundstelle": "4.4.2",
+     "hinweis": "unter 50 % keine Minderung"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "2.2.1",
+     "hinweis": "Grenze nur beim Führen von Kraftfahrzeugen (1,1 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "8.4",
+     "hinweis": "nur vereinfachte Umstellung mit Widerspruchsrecht"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "8.5",
+     "hinweis": "beide Seiten können nach Leistung kündigen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "4.3.1",
+     "hinweis": "Familien-Vorsorge für neue Ehepartner und Kinder"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "4.3.2",
+     "hinweis": "bis zur Volljährigkeit"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "eigenes Bedingungswerk je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produktvergleich auf allianz.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-unfall-komfort",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Unfallversicherung",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-eportale.allianz.de/PU-/--7/PU---7052Z0.pdf.download.pdf",
+    "dokument": "Allianz Versicherungsbedingungen Unfallversicherung Komfort (7052Z0, 01/2023) und Produktvergleich allianz.de",
+    "stand": "2023-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "2.1.3",
+     "hinweis": "Fristen ab ärztlicher Erstdiagnose"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "2.2.2",
+     "hinweis": "nur bei nicht nur geringfügigen Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "2.1.3",
+     "hinweis": "ohne Meniskus und Bandscheiben"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "2.2.2",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "2.2.1",
+     "hinweis": "Ausschluss nur für Bewusstseinsstörungen durch Alkohol am Steuer und Drogen"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "2.2.1",
+     "hinweis": "Ausschluss nur für Bewusstseinsstörungen durch Alkohol am Steuer und Drogen"
+    },
+    "vergiftung": {
+     "wert": false,
+     "fundstelle": "2.1.3; 2.2.2",
+     "hinweis": "Gase und Dämpfe versichert, Nahrungsmittelvergiftungen ausgeschlossen"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "2.1.3",
+     "hinweis": "inkl. Caissonkrankheit"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "2.2.2",
+     "hinweis": "nur bei hirnorganischer Verletzung"
+    },
+    "organe": {
+     "wert": false,
+     "fundstelle": "4.1.1.2",
+     "hinweis": "Gliedertaxe nur Gliedmaßen und Sinnesorgane"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "4.1.2",
+     "hinweis": "10 % der Summe, max. 25.000 €"
+    },
+    "luftsport": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "2.2.1",
+     "hinweis": "bis 7 Tage nach Kriegsbeginn"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "Produktvergleich",
+     "hinweis": "ab dem ersten Prozent"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "4.1.1.2 a"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "4.1.1.2 a"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "4.1.1.1",
+     "hinweis": "bei Infektionen 39 Monate"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "4.1.1.1"
+    },
+    "bergungskosten": {
+     "wert": 100000,
+     "fundstelle": "4.1.3; Produktvergleich"
+    },
+    "kosmetik": {
+     "wert": 100000,
+     "fundstelle": "4.1.4; Produktvergleich"
+    },
+    "reha": {
+     "wert": 10000,
+     "fundstelle": "4.2.2.2; Produktvergleich",
+     "hinweis": "Wieder-Fit-Leistung, zusätzliche Behandlungen bis 10.000 €"
+    },
+    "mitwirkung": {
+     "wert": 50,
+     "fundstelle": "4.4.2",
+     "hinweis": "unter 50 % keine Minderung"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "2.2.1",
+     "hinweis": "Grenze nur beim Führen von Kraftfahrzeugen (1,1 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "8.4",
+     "hinweis": "nur vereinfachte Umstellung mit Widerspruchsrecht"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "8.5",
+     "hinweis": "beide Seiten können nach Leistung kündigen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "4.3.1",
+     "hinweis": "Familien-Vorsorge für neue Ehepartner und Kinder"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "4.3.2",
+     "hinweis": "bis zur Volljährigkeit"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "eigenes Bedingungswerk je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produktvergleich auf allianz.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vhv-unfall-klassik-garant",
+   "gesellschaft": "vhv-allgemeine-versicherung",
+   "anbieter": "VHV",
+   "produkt": "Unfallversicherung",
+   "tarif": "KLASSIK-GARANT",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vhv.de/ds/300.0005.41.pdf",
+    "dokument": "VHV Verbraucherinformation Unfall UVN 0726 (AUB 2026, BB KLASSIK-GARANT und EXKLUSIV, Produktübersicht)",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "BB KLASSIK-GARANT; AUB 5.2.4",
+     "hinweis": "verbesserte Infektionsklausel"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "AUB 5.2.4",
+     "hinweis": "Tollwut und Wundstarrkrampf auch bei geringfügigen Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "AUB 1.4.1; BB 1.5",
+     "hinweis": "auch Brüche durch Eigenbewegung; ohne Bandscheiben"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "AUB 5.2.1",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "BB KLASSIK-GARANT",
+     "hinweis": "Herzinfarkt, Schlaganfall, Herz-Kreislauf-Störungen"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "BB KLASSIK-GARANT",
+     "hinweis": "Alkohol, Medikamente, Krampfanfälle, Zuckerschock"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "BB KLASSIK-GARANT",
+     "hinweis": "Gase und Dämpfe; Vergiftungen bei Kindern bis 18"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "AUB 1.4.3; BB KLASSIK-GARANT",
+     "hinweis": "auch Erfrieren und Höhenkrankheit"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "AUB 5.2.6"
+    },
+    "organe": {
+     "wert": false,
+     "fundstelle": "AUB 2.1.2.2.1",
+     "hinweis": "Organe nur in den wählbaren verbesserten Gliedertaxen"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis 10.000 €"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "AUB 5.1.4",
+     "hinweis": "Luftfahrtrisiko nur als Baustein"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "AUB 5.1.3",
+     "hinweis": "bis 7 Tage nach Kriegsbeginn"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "AUB 2.1"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "AUB 2.1.2.2.1",
+     "hinweis": "verbesserte Gliedertaxen KLASSIK/EXKLUSIV wählbar"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "AUB 2.1.2.2.1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 18,
+     "fundstelle": "BB KLASSIK-GARANT 2.1.1"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "BB KLASSIK-GARANT 2.1.1"
+    },
+    "bergungskosten": {
+     "wert": 75000,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis 75.000 €"
+    },
+    "kosmetik": {
+     "wert": 75000,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis 75.000 € ohne Implantate"
+    },
+    "reha": {
+     "wert": 17500,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Reha-Tagegeld 50 € je Tag bis 17.500 €; Physiotherapie bis 30.000 €"
+    },
+    "mitwirkung": {
+     "wert": 75,
+     "fundstelle": "Produktübersicht; BB Mitwirkung",
+     "hinweis": "Kürzung erst ab 75 %"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "BB KLASSIK-GARANT",
+     "hinweis": "Kfz-Führer bis 1,5 ‰"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "BB 11.1",
+     "hinweis": "Leistungs-Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "BB 11.2"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "nur Summen- und Konditionendifferenzdeckung"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AUB 10.3"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "BB 10.1; 10.2",
+     "hinweis": "Kinder und Eheschließung"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "AUB 11.6",
+     "hinweis": "bis zum 21. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AUB, Besondere Bedingungen und Übersicht in einem Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produktübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vhv-unfall-exklusiv",
+   "gesellschaft": "vhv-allgemeine-versicherung",
+   "anbieter": "VHV",
+   "produkt": "Unfallversicherung",
+   "tarif": "EXKLUSIV",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.vhv.de/ds/300.0005.41.pdf",
+    "dokument": "VHV Verbraucherinformation Unfall UVN 0726 (AUB 2026, BB KLASSIK-GARANT und EXKLUSIV, Produktübersicht)",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "BB KLASSIK-GARANT; AUB 5.2.4",
+     "hinweis": "verbesserte Infektionsklausel"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "AUB 5.2.4",
+     "hinweis": "Tollwut und Wundstarrkrampf auch bei geringfügigen Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "AUB 1.4.1; BB 1.5",
+     "hinweis": "auch Brüche durch Eigenbewegung; ohne Bandscheiben"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "AUB 5.2.1",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "BB KLASSIK-GARANT",
+     "hinweis": "Herzinfarkt, Schlaganfall, Herz-Kreislauf-Störungen"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "BB KLASSIK-GARANT",
+     "hinweis": "Alkohol, Medikamente, Krampfanfälle, Zuckerschock"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "BB KLASSIK-GARANT",
+     "hinweis": "Gase und Dämpfe; Vergiftungen bei Kindern bis 18"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "AUB 1.4.3; BB KLASSIK-GARANT",
+     "hinweis": "auch Erfrieren und Höhenkrankheit"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "AUB 5.2.6"
+    },
+    "organe": {
+     "wert": false,
+     "fundstelle": "AUB 2.1.2.2.1",
+     "hinweis": "Organe nur in den wählbaren verbesserten Gliedertaxen"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis 20.000 €"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "AUB 5.1.4",
+     "hinweis": "Luftfahrtrisiko nur als Baustein"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "AUB 5.1.3",
+     "hinweis": "bis 7 Tage nach Kriegsbeginn"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "AUB 2.1"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "AUB 2.1.2.2.1",
+     "hinweis": "verbesserte Gliedertaxen KLASSIK/EXKLUSIV wählbar"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "AUB 2.1.2.2.1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "BB EXKLUSIV 2"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 36,
+     "fundstelle": "BB EXKLUSIV 2"
+    },
+    "bergungskosten": {
+     "wert": 999999,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "in voller Höhe"
+    },
+    "kosmetik": {
+     "wert": 999999,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "in voller Höhe"
+    },
+    "reha": {
+     "wert": 17500,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Reha-Tagegeld 50 € je Tag bis 17.500 €; Physiotherapie bis 30.000 €"
+    },
+    "mitwirkung": {
+     "wert": 100,
+     "fundstelle": "Produktübersicht; BB Mitwirkung",
+     "hinweis": "keine Anrechnung"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "BB KLASSIK-GARANT",
+     "hinweis": "Kfz-Führer bis 1,5 ‰"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "BB 11.1",
+     "hinweis": "Leistungs-Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "BB 11.2"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "nur Summen- und Konditionendifferenzdeckung"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AUB 10.3"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "BB 10.1; 10.2",
+     "hinweis": "Kinder und Eheschließung"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "AUB 11.6",
+     "hinweis": "bis zum 21. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AUB, Besondere Bedingungen und Übersicht in einem Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produktübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wgv-unfall-basis",
+   "gesellschaft": "wgv-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Unfallversicherung",
+   "tarif": "BASIS",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/unfall.pdf",
+    "dokument": "WGV Vertragsunterlagen Unfallversicherung 4000-2302.0626 (AUB 2023)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "5.2.3",
+     "hinweis": "FSME und Borreliose, Frist 3 Jahre"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "5.2.3",
+     "hinweis": "Standard (Tollwut, Wundstarrkrampf)"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "1.4.1; 1.4.2"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "5.2.1",
+     "hinweis": "wenn ein Unfallereignis überwiegende Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "5.1.1",
+     "hinweis": "Unfälle infolge Herzinfarkt/Schlaganfall versichert, nicht die Erkrankung selbst"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "5.1.1",
+     "hinweis": "Medikamente, Übermüdung, Zuckerschock, Herzinfarkt"
+    },
+    "vergiftung": {
+     "wert": false,
+     "fundstelle": "5.2.5; 5.2.6",
+     "hinweis": "Nahrungsmittelvergiftungen und Kinder, Gase nur eingeschränkt"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "1.4.3"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "5.2.7",
+     "hinweis": "nicht versichert"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "2.1.2.2.1",
+     "hinweis": "Milz, Magen, Darm, Lunge in der Gliedertaxe"
+    },
+    "sofortleistung": {
+     "wert": false,
+     "fundstelle": "3.7",
+     "hinweis": "nicht versichert"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "5.1.4",
+     "hinweis": "als erlaubnispflichtiger Führer ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "5.1.3",
+     "hinweis": "passives Kriegsrisiko"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "2.1"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "2.1.2.2.1"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "2.1.2.2.1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 18,
+     "fundstelle": "2.1.1.2"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "2.1.1.2; 2.1.1.3"
+    },
+    "bergungskosten": {
+     "wert": 10000,
+     "fundstelle": "3.3.2.1"
+    },
+    "kosmetik": {
+     "wert": 10000,
+     "fundstelle": "3.2"
+    },
+    "reha": {
+     "wert": 0,
+     "fundstelle": "3.5.2",
+     "hinweis": "nicht versichert"
+    },
+    "mitwirkung": {
+     "wert": 25,
+     "fundstelle": "4.2.2"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "5.1.1",
+     "hinweis": "Grenze nur für Kfz-Führer (1,3 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "3.11",
+     "hinweis": "nur PLUS"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "10.3"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "3.1",
+     "hinweis": "1 Jahr für Ehepartner und Neugeborene"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "drei Tarife in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "mit Beispielen"
+    }
+   }
+  },
+  {
+   "id": "wgv-unfall-optimal",
+   "gesellschaft": "wgv-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Unfallversicherung",
+   "tarif": "OPTIMAL",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/unfall.pdf",
+    "dokument": "WGV Vertragsunterlagen Unfallversicherung 4000-2302.0626 (AUB 2023)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "5.2.3",
+     "hinweis": "FSME und Borreliose, Frist 3 Jahre"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "5.2.3",
+     "hinweis": "erweitert, z. B. Tierbisse, Insektenstiche"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "1.4.1; 1.4.2",
+     "hinweis": "auch Bauch- und Unterleibsbrüche"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "5.2.1",
+     "hinweis": "wenn ein Unfallereignis überwiegende Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "5.1.1",
+     "hinweis": "Unfälle infolge Herzinfarkt/Schlaganfall versichert, nicht die Erkrankung selbst"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "5.1.1",
+     "hinweis": "Medikamente, Übermüdung, Zuckerschock, Herzinfarkt; auch Krampfanfälle"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "5.2.5; 5.2.6",
+     "hinweis": "Ausschluss Vergiftungen gilt nicht"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "1.4.3"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "5.2.7",
+     "hinweis": "nicht versichert"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "2.1.2.2.1",
+     "hinweis": "Milz, Magen, Darm, Lunge in der Gliedertaxe"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "3.7",
+     "hinweis": "10.000 €"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "5.1.4",
+     "hinweis": "als erlaubnispflichtiger Führer ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "5.1.3",
+     "hinweis": "passives Kriegsrisiko"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "2.1"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "2.1.2.2.1"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "2.1.2.2.1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "2.1.1.2"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 30,
+     "fundstelle": "2.1.1.2; 2.1.1.3"
+    },
+    "bergungskosten": {
+     "wert": 75000,
+     "fundstelle": "3.3.2.1"
+    },
+    "kosmetik": {
+     "wert": 50000,
+     "fundstelle": "3.2"
+    },
+    "reha": {
+     "wert": 1500,
+     "fundstelle": "3.5.2"
+    },
+    "mitwirkung": {
+     "wert": 50,
+     "fundstelle": "4.2.2"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "5.1.1",
+     "hinweis": "Grenze nur für Kfz-Führer (1,3 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "3.11",
+     "hinweis": "nur PLUS"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "10.3"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "3.1",
+     "hinweis": "1 Jahr für Ehepartner und Neugeborene"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "drei Tarife in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "mit Beispielen"
+    }
+   }
+  },
+  {
+   "id": "wgv-unfall-plus",
+   "gesellschaft": "wgv-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Unfallversicherung",
+   "tarif": "PLUS",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/unfall.pdf",
+    "dokument": "WGV Vertragsunterlagen Unfallversicherung 4000-2302.0626 (AUB 2023)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "5.2.3",
+     "hinweis": "FSME und Borreliose, Frist 3 Jahre"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "5.2.3",
+     "hinweis": "erweitert, z. B. Tierbisse, Insektenstiche"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "1.4.1; 1.4.2",
+     "hinweis": "auch Bauch- und Unterleibsbrüche"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "5.2.1",
+     "hinweis": "wenn ein Unfallereignis überwiegende Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "5.1.1",
+     "hinweis": "Unfälle infolge Herzinfarkt/Schlaganfall versichert, nicht die Erkrankung selbst"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "5.1.1",
+     "hinweis": "Medikamente, Übermüdung, Zuckerschock, Herzinfarkt; auch Krampfanfälle"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "5.2.5; 5.2.6",
+     "hinweis": "Ausschluss Vergiftungen gilt nicht"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "1.4.3"
+    },
+    "psyche": {
+     "wert": true,
+     "fundstelle": "5.2.7; 3.10",
+     "hinweis": "psychologische Beratung bis 10 Sitzungen"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "2.1.2.2.1",
+     "hinweis": "Milz, Magen, Darm, Lunge in der Gliedertaxe"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "3.7",
+     "hinweis": "20.000 €"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "5.1.4",
+     "hinweis": "als erlaubnispflichtiger Führer ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "5.1.3",
+     "hinweis": "passives Kriegsrisiko"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "2.1"
+    },
+    "gliedertaxe_hand": {
+     "wert": 75,
+     "fundstelle": "2.1.2.2.1"
+    },
+    "gliedertaxe_auge": {
+     "wert": 70,
+     "fundstelle": "2.1.2.2.1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "2.1.1.2"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 36,
+     "fundstelle": "2.1.1.2; 2.1.1.3"
+    },
+    "bergungskosten": {
+     "wert": 100000,
+     "fundstelle": "3.3.2.1"
+    },
+    "kosmetik": {
+     "wert": 100000,
+     "fundstelle": "3.2"
+    },
+    "reha": {
+     "wert": 5000,
+     "fundstelle": "3.5.2"
+    },
+    "mitwirkung": {
+     "wert": 75,
+     "fundstelle": "4.2.2"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "5.1.1",
+     "hinweis": "Grenze nur für Kfz-Führer (1,3 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "3.11",
+     "hinweis": "Leistungs-Update-Garantie für 5 Jahre"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "10.3"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "3.1",
+     "hinweis": "1 Jahr für Ehepartner und Neugeborene"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "drei Tarife in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "mit Beispielen"
     }
    }
   }

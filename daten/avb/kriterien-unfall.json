@@ -161,6 +161,33 @@
    "gewicht": 1
   },
   {
+   "id": "leistung_ab_grad",
+   "gruppe": "summen",
+   "frage": "Invaliditätsleistung ab einem Invaliditätsgrad von … % (1 = ab dem ersten Prozent)",
+   "typ": "zahl",
+   "einheit": "%",
+   "gewicht": 4,
+   "schwellen": [
+    {
+     "bis": 1,
+     "punkte": 100
+    },
+    {
+     "bis": 10,
+     "punkte": 60
+    },
+    {
+     "bis": 20,
+     "punkte": 40
+    },
+    {
+     "bis": 25,
+     "punkte": 20
+    }
+   ],
+   "weniger_besser": true
+  },
+  {
    "id": "gliedertaxe_hand",
    "gruppe": "summen",
    "frage": "Gliedertaxe: Invaliditätsgrad bei Verlust einer Hand im Handgelenk",
