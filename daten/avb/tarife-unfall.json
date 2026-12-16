@@ -6537,6 +6537,489 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "nuernberger-unfall-kompakt",
+   "gesellschaft": "nurnberger-allgemeine",
+   "anbieter": "Nürnberger",
+   "produkt": "Unfallversicherung Private Line",
+   "tarif": "Kompakt",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.nuernberger.de/pdf/AU692_p.pdf",
+    "dokument": "Nürnberger Unfallversicherung Private Line, Produktübersicht AU692 (Fassung 2026.07)",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "FSME durch Zeckenbiss"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Infektionen durch Insektenstiche/Tierbisse ausgeschlossen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Verrenkungen/Zerrungen durch Kraftanstrengung; Eigenbewegung ausgeschlossen"
+    },
+    "bandscheibe": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Krampfanfälle ausgeschlossen"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Einatmen und Einnehmen"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "inkl. Tauchunfälle"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "nicht versichert"
+    },
+    "organe": {
+     "wert": null,
+     "hinweis": "Gliedertaxe nicht in der Übersicht"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "2.500 €"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "pruefen": true,
+     "hinweis": "nur als Fluggast"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "21 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Rente ab 50 %"
+    },
+    "gliedertaxe_hand": {
+     "wert": null,
+     "hinweis": "nicht in der Übersicht"
+    },
+    "gliedertaxe_auge": {
+     "wert": null,
+     "hinweis": "nicht in der Übersicht"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 15,
+     "fundstelle": "Produktübersicht"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 21,
+     "fundstelle": "Produktübersicht"
+    },
+    "bergungskosten": {
+     "wert": 30000,
+     "fundstelle": "Produktübersicht"
+    },
+    "kosmetik": {
+     "wert": 25000,
+     "fundstelle": "Produktübersicht"
+    },
+    "reha": {
+     "wert": 2500,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Kurbehandlung 2.500 €, Physiotherapie 1.500 €, Reha-Manager bis 20.000 €"
+    },
+    "mitwirkung": {
+     "wert": 40,
+     "fundstelle": "Produktübersicht"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "Produktübersicht",
+     "pruefen": true,
+     "hinweis": "Alkoholeinfluss bei Volljährigen ohne Grenzwert genannt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Innovationsgarantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis 56.250 € für 12 Monate"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht öffentlich"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produktübersicht mit allen Tarifen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "nuernberger-unfall-komfort",
+   "gesellschaft": "nurnberger-allgemeine",
+   "anbieter": "Nürnberger",
+   "produkt": "Unfallversicherung Private Line",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.nuernberger.de/pdf/AU692_p.pdf",
+    "dokument": "Nürnberger Unfallversicherung Private Line, Produktübersicht AU692 (Fassung 2026.07)",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "FSME durch Zeckenbiss"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Infektionen durch Insektenstiche/Tierbisse ausgeschlossen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Verrenkungen/Zerrungen durch Kraftanstrengung; Eigenbewegung ausgeschlossen"
+    },
+    "bandscheibe": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Krampfanfälle ausgeschlossen"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Einatmen und Einnehmen"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "inkl. Tauchunfälle"
+    },
+    "psyche": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Pauschale 1.000 € bei psychischer Störung nach schwerem Unfall"
+    },
+    "organe": {
+     "wert": null,
+     "hinweis": "Gliedertaxe nicht in der Übersicht"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "10.000 €"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "pruefen": true,
+     "hinweis": "nur als Fluggast"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "21 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Rente ab 50 %"
+    },
+    "gliedertaxe_hand": {
+     "wert": null,
+     "hinweis": "nicht in der Übersicht"
+    },
+    "gliedertaxe_auge": {
+     "wert": null,
+     "hinweis": "nicht in der Übersicht"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 18,
+     "fundstelle": "Produktübersicht"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "Produktübersicht"
+    },
+    "bergungskosten": {
+     "wert": 75000,
+     "fundstelle": "Produktübersicht"
+    },
+    "kosmetik": {
+     "wert": 50000,
+     "fundstelle": "Produktübersicht"
+    },
+    "reha": {
+     "wert": 2500,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Kurbehandlung 2.500 €, Physiotherapie 1.500 €, Reha-Manager bis 20.000 €"
+    },
+    "mitwirkung": {
+     "wert": 50,
+     "fundstelle": "Produktübersicht"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "Produktübersicht",
+     "pruefen": true,
+     "hinweis": "Alkoholeinfluss bei Volljährigen ohne Grenzwert genannt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Innovationsgarantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis 87.500 €"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht öffentlich"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produktübersicht mit allen Tarifen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "nuernberger-unfall-premium",
+   "gesellschaft": "nurnberger-allgemeine",
+   "anbieter": "Nürnberger",
+   "produkt": "Unfallversicherung Private Line",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.nuernberger.de/pdf/AU692_p.pdf",
+    "dokument": "Nürnberger Unfallversicherung Private Line, Produktübersicht AU692 (Fassung 2026.07)",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "FSME durch Zeckenbiss"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Infektionen durch Insektenstiche/Tierbisse ausgeschlossen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Verrenkungen/Zerrungen durch Kraftanstrengung; Eigenbewegung ausgeschlossen"
+    },
+    "bandscheibe": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "inkl. Krampfanfälle"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Einatmen und Einnehmen"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "inkl. Tauchunfälle"
+    },
+    "psyche": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Pauschale 2.000 €"
+    },
+    "organe": {
+     "wert": null,
+     "hinweis": "Gliedertaxe nicht in der Übersicht"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "20.000 €"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "pruefen": true,
+     "hinweis": "nur als Fluggast"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "21 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Rente ab 50 %"
+    },
+    "gliedertaxe_hand": {
+     "wert": null,
+     "hinweis": "nicht in der Übersicht"
+    },
+    "gliedertaxe_auge": {
+     "wert": null,
+     "hinweis": "nicht in der Übersicht"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "Produktübersicht"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 30,
+     "fundstelle": "Produktübersicht"
+    },
+    "bergungskosten": {
+     "wert": 100000,
+     "fundstelle": "Produktübersicht"
+    },
+    "kosmetik": {
+     "wert": 100000,
+     "fundstelle": "Produktübersicht"
+    },
+    "reha": {
+     "wert": 2500,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Kurbehandlung 2.500 €, Physiotherapie 1.500 €, Reha-Manager bis 20.000 €"
+    },
+    "mitwirkung": {
+     "wert": 60,
+     "fundstelle": "Produktübersicht"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "Produktübersicht",
+     "pruefen": true,
+     "hinweis": "Alkoholeinfluss bei Volljährigen ohne Grenzwert genannt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Innovationsgarantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis 105.000 €"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht öffentlich"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produktübersicht mit allen Tarifen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
