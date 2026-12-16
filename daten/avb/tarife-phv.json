@@ -16555,6 +16555,595 @@
    }
   },
   {
+   "id": "rhion-phv-standard",
+   "gesellschaft": "rhion-versicherung",
+   "anbieter": "Rhion",
+   "produkt": "Privathaftpflichtversicherung",
+   "tarif": "Standard",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://rhion.digital/fileadmin/redaktion/DOWNLOADS/Bedingungen/1_Privatkunden/4-1_Haftpflicht/1_Allgemeine_Bedingungen_und_Informationen/HP2901_2026_10_AVB_PHV2026.pdf",
+    "dokument": "Rhion Versicherung AG: Allgemeine Versicherungsbedingungen Privathaftpflicht (AVB PHV 2026, HP 2901); Versicherungssummen aus Vertriebspartner-Info VF0517",
+    "stand": "10/2026",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Bewertet mit der kleinsten wählbaren Versicherungssumme 10 Mio. €.",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 10,
+     "fundstelle": "VF0517 Leistungsübersicht",
+     "hinweis": "Vermögensschäden 50.000 €"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "A3",
+     "hinweis": "nur Plus und Premium"
+    },
+    "forderungsausfall_mindestschaden": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "forderungsausfall_vorsatz": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "mietsachen_beweglich": {
+     "wert": false,
+     "fundstelle": "A1-6.6.1.4",
+     "hinweis": "nur Plus und Premium"
+    },
+    "mietsachen_beweglich_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.6.1.1, A1-6.6.1.2",
+     "hinweis": "Wohnräume bis 500.000 €"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.24.1"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": false,
+     "fundstelle": "A1-6.24.2",
+     "hinweis": "nur Plus und Premium"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": false,
+     "fundstelle": "A1-6.24.2",
+     "hinweis": "nur Plus und Premium"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.1.2",
+     "hinweis": "bis 12 Monate nach erstem Einkommen, max. 29 Jahre"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-6.19"
+    },
+    "schluessel_beruflich": {
+     "wert": false,
+     "fundstelle": "A1-6.19.4",
+     "hinweis": "nur Plus und Premium"
+    },
+    "schluessel_summe": {
+     "wert": 5000,
+     "fundstelle": "A1-6.19.5",
+     "hinweis": "nur private Schlüssel, 10.000 € je Jahr"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.16",
+     "hinweis": "bis 50.000 €"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.9.2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.3",
+     "hinweis": "bis 5 Einzelräume, 3 Wohnungen, 1 Haus"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A1-6.3.4",
+     "hinweis": "inklusive Einspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": 50000,
+     "fundstelle": "A1-6.15.3"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur falls vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.5"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde",
+     "fundstelle": "A2-1",
+     "hinweis": "Kleingebinde bis 100 l"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.10.1"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "drohnen": {
+     "wert": false,
+     "fundstelle": "A1-6.11.2",
+     "hinweis": "nur unmotorisierte Flugmodelle"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.12.1",
+     "hinweis": "ohne Segel und Motor"
+    },
+    "ausland": {
+     "wert": 2,
+     "fundstelle": "A1-6.14.1.3",
+     "hinweis": "Europa bis 5 Jahre"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-2.1",
+     "hinweis": "Regress von Sozialversicherungs-, Kranken- und Sozialhilfeträgern"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A1-11.4.3",
+     "hinweis": "Updategarantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A1-11.4.1, A1-11.4.2",
+     "hinweis": "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"
+    },
+    "vorsorge": {
+     "wert": "begrenzt",
+     "fundstelle": "A1-9.2",
+     "hinweis": "3 Mio. € Personen-/Sachschäden, 50.000 € Vermögensschäden"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "A1-10",
+     "hinweis": "bis zum nächsten Beitragsfälligkeitstermin"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Teil B",
+     "hinweis": "Kündigung nach Versicherungsfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "alle Leistungsvarianten in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "VF0517",
+     "hinweis": "Vertriebspartner-Info mit Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "rhion-phv-plus",
+   "gesellschaft": "rhion-versicherung",
+   "anbieter": "Rhion",
+   "produkt": "Privathaftpflichtversicherung",
+   "tarif": "Plus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://rhion.digital/fileadmin/redaktion/DOWNLOADS/Bedingungen/1_Privatkunden/4-1_Haftpflicht/1_Allgemeine_Bedingungen_und_Informationen/HP2901_2026_10_AVB_PHV2026.pdf",
+    "dokument": "Rhion Versicherung AG: Allgemeine Versicherungsbedingungen Privathaftpflicht (AVB PHV 2026, HP 2901); Versicherungssummen aus Vertriebspartner-Info VF0517",
+    "stand": "10/2026",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Bewertet mit der kleinsten wählbaren Versicherungssumme 10 Mio. €.",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 10,
+     "fundstelle": "VF0517 Leistungsübersicht",
+     "hinweis": "10 oder 20 Mio. € wählbar"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A3"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "A3",
+     "hinweis": "keine Mindestschadenhöhe"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "fundstelle": "A3-1.2",
+     "hinweis": "bei Vorsatz des Schädigers nur bis 2.500 €"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.6.1.4",
+     "hinweis": "150 € Selbstbeteiligung"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 10000,
+     "fundstelle": "A1-6.6.1.4",
+     "hinweis": "20.000 € je Jahr"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.6.1.1, A1-6.6.1.2"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.24.1"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "A1-6.24.2",
+     "hinweis": "Personenschäden unbegrenzt, Sach-/Vermögensschäden bis 100.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "A1-6.24.2",
+     "hinweis": "alle versicherten Personen"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.1.2",
+     "hinweis": "bis 12 Monate nach erstem Einkommen, max. 29 Jahre"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-6.19"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A1-6.19.4"
+    },
+    "schluessel_summe": {
+     "wert": 50000,
+     "fundstelle": "A1-6.19.5",
+     "hinweis": "private bis Sachschadensumme, berufliche bis 50.000 €"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.9.2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.3",
+     "hinweis": "bis 5 Einzelräume, 3 Wohnungen, 1 Haus"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A1-6.3.4",
+     "hinweis": "inklusive Einspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": 10000000,
+     "fundstelle": "A1-6.15.3",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur falls vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.5"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "A2-1",
+     "hinweis": "Kleingebinde bis 100 l; Heizöltanks in selbst genutzter Immobilie"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.10.1"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "drohnen": {
+     "wert": false,
+     "fundstelle": "A1-6.11.2",
+     "hinweis": "nur unmotorisierte Flugmodelle"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.12.1",
+     "hinweis": "eigene Segelboote bis 20 m²"
+    },
+    "ausland": {
+     "wert": 5,
+     "fundstelle": "A1-6.14.1.3",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-2.1",
+     "hinweis": "Regress von Sozialversicherungs-, Kranken- und Sozialhilfeträgern"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "nur Summen- und Konditionsdifferenzdeckung"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A1-11.4.3",
+     "hinweis": "Updategarantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A1-11.4.1, A1-11.4.2",
+     "hinweis": "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A1-9.2"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "A1-10",
+     "hinweis": "bis zum nächsten Beitragsfälligkeitstermin"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Teil B",
+     "hinweis": "Kündigung nach Versicherungsfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "alle Leistungsvarianten in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "VF0517",
+     "hinweis": "Vertriebspartner-Info mit Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "rhion-phv-premium",
+   "gesellschaft": "rhion-versicherung",
+   "anbieter": "Rhion",
+   "produkt": "Privathaftpflichtversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://rhion.digital/fileadmin/redaktion/DOWNLOADS/Bedingungen/1_Privatkunden/4-1_Haftpflicht/1_Allgemeine_Bedingungen_und_Informationen/HP2901_2026_10_AVB_PHV2026.pdf",
+    "dokument": "Rhion Versicherung AG: Allgemeine Versicherungsbedingungen Privathaftpflicht (AVB PHV 2026, HP 2901); Versicherungssummen aus Vertriebspartner-Info VF0517",
+    "stand": "10/2026",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Bewertet mit der kleinsten wählbaren Versicherungssumme 10 Mio. €.",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 10,
+     "fundstelle": "VF0517 Leistungsübersicht",
+     "hinweis": "10, 20 oder 50 Mio. € wählbar"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A3"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "A3",
+     "hinweis": "keine Mindestschadenhöhe"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "fundstelle": "A3-1.2",
+     "hinweis": "bei Vorsatz des Schädigers nur bis 2.500 €"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.6.1.4"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 10000000,
+     "fundstelle": "A1-6.6.1.4",
+     "hinweis": "bis zur Versicherungssumme für Sachschäden"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.6.1.1, A1-6.6.1.2"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.24.1"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "A1-6.24.2",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "A1-6.24.2",
+     "hinweis": "alle versicherten Personen"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.1.2",
+     "hinweis": "bis 12 Monate nach erstem Einkommen, max. 29 Jahre; Premium ohne Altersgrenze im Haushalt"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-6.19"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A1-6.19.4"
+    },
+    "schluessel_summe": {
+     "wert": 10000000,
+     "fundstelle": "A1-6.19.5",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.9.2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.3",
+     "hinweis": "ohne Begrenzung der Raumzahl"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A1-6.3.4",
+     "hinweis": "inklusive Einspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": 10000000,
+     "fundstelle": "A1-6.15.3",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur falls vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.5"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "A2-1",
+     "hinweis": "Kleingebinde bis 100 l; Heizöltanks in selbst genutzter Immobilie"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.10.1"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "A1-6.11.2",
+     "hinweis": "motorisierte Drohnen bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.12.1",
+     "hinweis": "Segelboote bis 25 m², Motorboote bis 15 PS"
+    },
+    "ausland": {
+     "wert": 99,
+     "fundstelle": "A1-6.14.1.3",
+     "hinweis": "weltweit unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-2.1",
+     "hinweis": "Regress von Sozialversicherungs-, Kranken- und Sozialhilfeträgern"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "A1-11.4.4",
+     "hinweis": "Besitzstandsgarantie"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A1-11.4.3",
+     "hinweis": "Updategarantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A1-11.4.1, A1-11.4.2",
+     "hinweis": "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A1-9.2"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "A1-10",
+     "hinweis": "bis zum nächsten Beitragsfälligkeitstermin"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Teil B",
+     "hinweis": "Kündigung nach Versicherungsfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "alle Leistungsvarianten in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "VF0517",
+     "hinweis": "Vertriebspartner-Info mit Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "mecklenburgische-phv",
    "gesellschaft": "mecklenburgische-versicherung",
    "anbieter": "Mecklenburgische",
