@@ -349,6 +349,44 @@ def advocard():
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+DEVK_SRC = dict(url="https://www.devk.de/media/content/download/produkte/rechtsschutz/DEVK-RS-Produktinfo-08505-500-2024-01.pdf",
+               dokument="DEVK Rechtsschutz Produktinfo 08505-500 01/2024 (Leistungsübersicht) + Kundeninformation 50080 05/2024 (ARB)", stand="2024-05", abgerufen="2026-12-16")
+def devk(p):
+    L = lambda a, b: b if p else a
+    return {
+     "arbeitsrecht": (True, "Leistungsübersicht", None),
+     "aufhebungsvertrag": (True, "Leistungsübersicht", "bis 1.500 €"),
+     "sozialrecht_widerspruch": (True, "Leistungsübersicht", None),
+     "steuerrecht_vorgericht": (True, "Leistungsübersicht", None),
+     "verwaltungsrecht": (True, "Leistungsübersicht", "ab Widerspruchsverfahren"),
+     "vorsatz_straf": (O, None, "nicht genannt"),
+     "opferschutz": (True, "Leistungsübersicht", None),
+     "familie_erbe": (True, "Leistungsübersicht", "Beratung bis 250 €/Jahr"),
+     "internet": (True, "Leistungsübersicht", L("weltweiter Internet-Vertrags-RS, Daten-RS", "zusätzlich Identitätsschutz und Entfernung rufschädigender Inhalte")),
+     "urheberrecht": (L(False, True), "Leistungsübersicht", L(None, "Beratung bei Urheberrechtsverstößen im Internet bis 300 €")),
+     "mediation": (True, "Leistungsübersicht", None),
+     "weltweit": (True, "Leistungsübersicht", "bis 1 Jahr"),
+     "deckungssumme": (999999999, "Leistungsübersicht", None),
+     "strafkaution": (2000000, "Leistungsübersicht", None),
+     "ausland_summe": (300000, "Leistungsübersicht", None),
+     "selbstbeteiligung": (150, "Leistungsübersicht", "clever-Variante 150 €, ohne Vorabmeldung 300 €?"),
+     "wartezeit": (1, "Leistungsübersicht", "Arbeits-RS 3 Monate, Verkehr ohne Wartezeit"),
+     "baurisiko": (False, "Leistungsübersicht", "Bauherr nur Mediation bis 250 €"),
+     "kapitalanlage": (False, "ARB Ausschlüsse", None),
+     "vorvertraglich": (True, "ARB", "bei lückenlosem Wechsel"),
+     "kostenminderung": (O, None, "nicht geprüft"),
+     "scheidung": (False, "Leistungsübersicht", "nur Beratung"),
+     "telefonberatung": (True, "Leistungsübersicht", "auch in nicht versicherten Angelegenheiten"),
+     "innovationsklausel": (True, "Leistungsübersicht", "Aktualisierungs-Service"),
+     "wartezeit_verzicht": (O, None, "nicht gefunden"),
+     "stichentscheid": (False, "ARB 3.4", "Schiedsgutachter"),
+     "sb_rueckstufung": (True, "Leistungsübersicht", "SB entfällt, wenn Fall nach Beratung erledigt"),
+     "kuendigungsverzicht": (True, "Kundeninformation", "erst nach 2 Fällen in 12 Monaten"),
+     "transparenz_ein_werk": (True, None, "Kundeninformation mit ARB"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht Komfort/Premium"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-rechtsschutz-basis", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Grundschutz", stufe="komfort", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-rechtsschutz-plus", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="mit Rechtsschutz PLUS", stufe="premium", quelle=HUK_SRC, k=huk(True)),
@@ -366,6 +404,8 @@ TARIFE = [
  T(id="vgh-rechtsschutz-pbv", gesellschaft="orag-rechtsschutz", anbieter="VGH", produkt="Rechtsschutz Privat, Beruf und Verkehr", tarif="Privat, Beruf und Verkehr", stufe="komfort", quelle=VGH_SRC, k=vghr(False)),
  T(id="vgh-rechtsschutz-plus", gesellschaft="orag-rechtsschutz", anbieter="VGH", produkt="Rechtsschutz Privat, Beruf und Verkehr", tarif="mit RechtsschutzPlus", stufe="premium", quelle=VGH_SRC, k=vghr(True)),
  T(id="advocard-rechtsschutz-360-privat", gesellschaft="advocard-rs", anbieter="ADVOCARD", produkt="ADVOCARD-360°-PRIVAT", tarif="Privat, Beruf, Verkehr", stufe="premium", quelle=ADV_SRC, k=advocard()),
+ T(id="devk-rechtsschutz-komfort", gesellschaft="devk-rechtsschutz", anbieter="DEVK", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Komfort-Schutz", stufe="komfort", quelle=DEVK_SRC, k=devk(False)),
+ T(id="devk-rechtsschutz-premium", gesellschaft="devk-rechtsschutz", anbieter="DEVK", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Premium-Schutz", stufe="premium", quelle=DEVK_SRC, k=devk(True)),
 ]
 
 def wandle(k):
