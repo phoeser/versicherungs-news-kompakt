@@ -1814,6 +1814,985 @@
      "hinweis": "mit Beispielen"
     }
    }
+  },
+  {
+   "id": "alte-leipziger-unfall-compact",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Unfallversicherung",
+   "tarif": "compact",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.hallesche.de/deklarationsvergleich-unfall-pp141.pdf",
+    "dokument": "Alte Leipziger Unfallversicherung, Deklarationsvergleich pp141 (10.2024); ergänzend Bedingungen S 80 (AL-AUB 2014)",
+    "stand": "2024-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "pp141"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "pp141"
+    },
+    "kraftanstrengung": {
+     "wert": false,
+     "fundstelle": "pp141; S 80 Leistungsübersicht Nr. 5",
+     "hinweis": "nur Grunddeckung"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "AL-AUB 4.2.1",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": false,
+     "fundstelle": "pp141"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "pp141"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "Einnahme fester/flüssiger Stoffe und Nahrungsmittel"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "tauchtypische Schäden"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "pp141",
+     "hinweis": "nur nach organischer Nervenerkrankung"
+    },
+    "organe": {
+     "wert": false,
+     "fundstelle": "S 80 Besondere Gliedertaxe Nr. 2"
+    },
+    "sofortleistung": {
+     "wert": false,
+     "fundstelle": "pp141",
+     "hinweis": "nicht versichert"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "AL-AUB 4.1.4",
+     "hinweis": "erlaubnispflichtige Luftsportgeräte ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "7 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "AL-AUB 2.1"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "AL-AUB 2.1.2.2.1"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "AL-AUB 2.1.2.2.1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 15,
+     "fundstelle": "pp141"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 18,
+     "fundstelle": "pp141"
+    },
+    "bergungskosten": {
+     "wert": 10000,
+     "fundstelle": "pp141"
+    },
+    "kosmetik": {
+     "wert": 10000,
+     "fundstelle": "pp141"
+    },
+    "reha": {
+     "wert": 0,
+     "fundstelle": "pp141",
+     "hinweis": "nicht versichert"
+    },
+    "mitwirkung": {
+     "wert": 25,
+     "fundstelle": "pp141"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "pp141",
+     "hinweis": "Kfz-Führer bis 1,3 ‰"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "pp141"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "fundstelle": "pp141",
+     "hinweis": "nur comfort"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "pp141",
+     "hinweis": "nur comfort"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AL-AUB 9.3"
+    },
+    "vorsorge": {
+     "wert": false,
+     "fundstelle": "S 80 Leistungsübersicht Nr. 5",
+     "hinweis": "nicht enthalten"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "bis 18 Jahre"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "drei Tarife in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Deklarationsvergleich"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "alte-leipziger-unfall-classic",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Unfallversicherung",
+   "tarif": "classic",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.hallesche.de/deklarationsvergleich-unfall-pp141.pdf",
+    "dokument": "Alte Leipziger Unfallversicherung, Deklarationsvergleich pp141 (10.2024); ergänzend Bedingungen S 80 (AL-AUB 2014)",
+    "stand": "2024-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "pp141"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "pp141"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "pp141; S 80 Leistungsübersicht Nr. 5",
+     "hinweis": "Brüche und Schäden an Gliedmaßen/Wirbelsäule"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "AL-AUB 4.2.1",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "pp141"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "Schlaganfall, Herzinfarkt, Krampfanfälle"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "Einnahme fester/flüssiger Stoffe und Nahrungsmittel"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "tauchtypische Schäden"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "pp141",
+     "hinweis": "nur nach organischer Nervenerkrankung"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "S 80 Besondere Gliedertaxe Nr. 2"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "10.000 €"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "AL-AUB 4.1.4",
+     "hinweis": "erlaubnispflichtige Luftsportgeräte ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "14 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "AL-AUB 2.1"
+    },
+    "gliedertaxe_hand": {
+     "wert": null,
+     "fundstelle": "AL-AUB 2.1.2.2.1",
+     "hinweis": "verbesserte Gliedertaxe, Wert offen"
+    },
+    "gliedertaxe_auge": {
+     "wert": null,
+     "fundstelle": "AL-AUB 2.1.2.2.1",
+     "hinweis": "verbesserte Gliedertaxe, Wert offen"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 18,
+     "fundstelle": "pp141"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "pp141"
+    },
+    "bergungskosten": {
+     "wert": 75000,
+     "fundstelle": "pp141"
+    },
+    "kosmetik": {
+     "wert": 75000,
+     "fundstelle": "pp141"
+    },
+    "reha": {
+     "wert": 15000,
+     "fundstelle": "pp141"
+    },
+    "mitwirkung": {
+     "wert": 75,
+     "fundstelle": "pp141",
+     "hinweis": "Anrechnung erst ab 75 %"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "pp141",
+     "hinweis": "Kfz-Führer bis 1,5 ‰"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "pp141"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "fundstelle": "pp141",
+     "hinweis": "nur comfort"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "pp141",
+     "hinweis": "nur comfort"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AL-AUB 9.3"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "S 80 Leistungsübersicht Nr. 5",
+     "hinweis": "Familienvorsorge Neugeborene und Ehepartner"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "bis 18 Jahre"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "drei Tarife in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Deklarationsvergleich"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "alte-leipziger-unfall-comfort",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Unfallversicherung",
+   "tarif": "comfort",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.hallesche.de/deklarationsvergleich-unfall-pp141.pdf",
+    "dokument": "Alte Leipziger Unfallversicherung, Deklarationsvergleich pp141 (10.2024); ergänzend Bedingungen S 80 (AL-AUB 2014)",
+    "stand": "2024-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "pp141"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "pp141"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "pp141; S 80 Leistungsübersicht Nr. 5",
+     "hinweis": "Brüche und Schäden an Gliedmaßen/Wirbelsäule"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "AL-AUB 4.2.1",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "pp141"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "auch Diabetes"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "Einnahme fester/flüssiger Stoffe und Nahrungsmittel"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "tauchtypische Schäden"
+    },
+    "psyche": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "psychologische Betreuung 10 Sitzungen"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "S 80 Besondere Gliedertaxe Nr. 2"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "25.000 €"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "AL-AUB 4.1.4",
+     "hinweis": "erlaubnispflichtige Luftsportgeräte ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "21 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "AL-AUB 2.1"
+    },
+    "gliedertaxe_hand": {
+     "wert": null,
+     "fundstelle": "AL-AUB 2.1.2.2.1",
+     "hinweis": "verbesserte Gliedertaxe, Wert offen"
+    },
+    "gliedertaxe_auge": {
+     "wert": null,
+     "fundstelle": "AL-AUB 2.1.2.2.1",
+     "hinweis": "verbesserte Gliedertaxe, Wert offen"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "pp141"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 36,
+     "fundstelle": "pp141"
+    },
+    "bergungskosten": {
+     "wert": 1000000,
+     "fundstelle": "pp141"
+    },
+    "kosmetik": {
+     "wert": 1000000,
+     "fundstelle": "pp141"
+    },
+    "reha": {
+     "wert": 30000,
+     "fundstelle": "pp141"
+    },
+    "mitwirkung": {
+     "wert": 100,
+     "fundstelle": "pp141",
+     "hinweis": "keine Anrechnung"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "pp141",
+     "hinweis": "Kfz-Führer bis 1,7 ‰"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "pp141"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "Best-Leistungs-Garantie"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "Vorversicherungsgarantie"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AL-AUB 9.3"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "S 80 Leistungsübersicht Nr. 5",
+     "hinweis": "Familienvorsorge Neugeborene und Ehepartner"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "pp141",
+     "hinweis": "bis 18 Jahre"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "drei Tarife in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Deklarationsvergleich"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "interlloyd-unfall-protect-plus",
+   "gesellschaft": "interlloyd-versicherung-ag",
+   "anbieter": "Interlloyd",
+   "produkt": "Unfallversicherung",
+   "tarif": "Protect Plus",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.interlloyd.de/medien/pdf/service/produkthandbuch/handbuch_unfall.pdf",
+    "dokument": "Interlloyd Produkthandbuch Unfallversicherung (Leistungsübersicht Protect Plus, Eurosecure Plus, Infinitus)",
+    "stand": "2025",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "Übersicht Infektionen",
+     "hinweis": "Infektionen durch Tierbisse und -stiche"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "Übersicht Infektionen",
+     "hinweis": "nur Tetanus/Tollwut und Tierbisse"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "Übersicht Erweiterter Unfallbegriff",
+     "hinweis": "Gesundheitsschäden durch Eigenbewegung"
+    },
+    "bandscheibe": {
+     "wert": false,
+     "fundstelle": "Übersicht Erweiterter Unfallbegriff",
+     "hinweis": "Schäden an Bandscheiben ausgeschlossen"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "Übersicht Bewusstseinsstörungen",
+     "hinweis": "Herzinfarkt und Schlaganfall"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "Übersicht Bewusstseinsstörungen",
+     "hinweis": "Alkohol, Medikamente, Herzinfarkt; Epilepsie, Zuckerschock, Ohnmacht nicht"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "Übersicht Erweiterter Unfallbegriff",
+     "hinweis": "Gase/Stäube; Nahrungsmittel bis 14 Jahre"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "Übersicht",
+     "hinweis": "inkl. tauchtypischer Schäden"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "Übersicht",
+     "hinweis": "nur hirnorganisch bedingt"
+    },
+    "organe": {
+     "wert": false,
+     "fundstelle": "Übersicht Gliedertaxe",
+     "hinweis": "Organe nur individuell bemessen"
+    },
+    "sofortleistung": {
+     "wert": false,
+     "fundstelle": "Übersicht",
+     "hinweis": "Kapitalsofortleistung nur soweit vereinbart"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "Übersicht",
+     "hinweis": "nur als Passagier/Flugschüler, Piloten ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "Übersicht",
+     "hinweis": "14 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "Übersicht Progression"
+    },
+    "gliedertaxe_hand": {
+     "wert": 70,
+     "fundstelle": "Übersicht Gliedertaxe"
+    },
+    "gliedertaxe_auge": {
+     "wert": 65,
+     "fundstelle": "Übersicht Gliedertaxe"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "Übersicht Fristen"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 36,
+     "fundstelle": "Übersicht Fristen"
+    },
+    "bergungskosten": {
+     "wert": 25000,
+     "fundstelle": "Übersicht Bergungskosten",
+     "pruefen": true,
+     "hinweis": "im Rahmen der Höchstentschädigung 25.000 €"
+    },
+    "kosmetik": {
+     "wert": 25000,
+     "fundstelle": "Übersicht Kosten infolge eines Unfalls",
+     "hinweis": "Höchstentschädigung beitragsfrei mitversicherter Kosten"
+    },
+    "reha": {
+     "wert": 0,
+     "fundstelle": "Übersicht Kur- und Reha-Beihilfe",
+     "hinweis": "nicht versichert"
+    },
+    "mitwirkung": {
+     "wert": 75,
+     "fundstelle": "Übersicht Mitwirkung",
+     "hinweis": "Anrechnung erst ab 75 %"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "Übersicht Bewusstseinsstörungen",
+     "hinweis": "Grenze nur am Steuer (1,3 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Übersicht Garantien",
+     "hinweis": "Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Übersicht Garantien",
+     "hinweis": "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "Übersicht Garantien",
+     "hinweis": "Besitzstandsgarantie bis 5 Jahre nur Infinitus"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Übersicht Kündigung",
+     "hinweis": "Versicherer kann nach Leistung mit 1 Monat kündigen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Übersicht",
+     "hinweis": "50.000 € Invalidität / 10.000 € Tod für neue Kinder und Partner"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": false,
+     "fundstelle": "Übersicht Sonstiges",
+     "hinweis": "nicht versichert"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produkthandbuch mit Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "interlloyd-unfall-eurosecure-plus",
+   "gesellschaft": "interlloyd-versicherung-ag",
+   "anbieter": "Interlloyd",
+   "produkt": "Unfallversicherung",
+   "tarif": "Eurosecure Plus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.interlloyd.de/medien/pdf/service/produkthandbuch/handbuch_unfall.pdf",
+    "dokument": "Interlloyd Produkthandbuch Unfallversicherung (Leistungsübersicht Protect Plus, Eurosecure Plus, Infinitus)",
+    "stand": "2025",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "Übersicht Infektionen",
+     "hinweis": "Infektionen durch Tierbisse und -stiche"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "Übersicht Infektionen",
+     "hinweis": "auch sonstige geringfügige Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "Übersicht Erweiterter Unfallbegriff",
+     "hinweis": "Gesundheitsschäden durch Eigenbewegung"
+    },
+    "bandscheibe": {
+     "wert": false,
+     "fundstelle": "Übersicht Erweiterter Unfallbegriff",
+     "hinweis": "Schäden an Bandscheiben ausgeschlossen"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "Übersicht Bewusstseinsstörungen",
+     "hinweis": "Herzinfarkt und Schlaganfall"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "Übersicht Bewusstseinsstörungen",
+     "hinweis": "inkl. Epilepsie, Zuckerschock, Ohnmacht"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "Übersicht Erweiterter Unfallbegriff",
+     "hinweis": "Gase/Stäube; Nahrungsmittel bis 18 Jahre"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "Übersicht",
+     "hinweis": "inkl. tauchtypischer Schäden"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "Übersicht",
+     "hinweis": "nur hirnorganisch bedingt"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "Übersicht Gliedertaxe"
+    },
+    "sofortleistung": {
+     "wert": false,
+     "fundstelle": "Übersicht",
+     "hinweis": "Kapitalsofortleistung nur soweit vereinbart"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "Übersicht",
+     "hinweis": "nur als Passagier/Flugschüler, Piloten ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "Übersicht",
+     "hinweis": "14 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "Übersicht Progression"
+    },
+    "gliedertaxe_hand": {
+     "wert": 70,
+     "fundstelle": "Übersicht Gliedertaxe"
+    },
+    "gliedertaxe_auge": {
+     "wert": 70,
+     "fundstelle": "Übersicht Gliedertaxe"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "Übersicht Fristen"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 36,
+     "fundstelle": "Übersicht Fristen"
+    },
+    "bergungskosten": {
+     "wert": 500000,
+     "fundstelle": "Übersicht Bergungskosten"
+    },
+    "kosmetik": {
+     "wert": 50000,
+     "fundstelle": "Übersicht Kosten infolge eines Unfalls",
+     "hinweis": "Höchstentschädigung beitragsfrei mitversicherter Kosten"
+    },
+    "reha": {
+     "wert": 5000,
+     "fundstelle": "Übersicht Kur- und Reha-Beihilfe"
+    },
+    "mitwirkung": {
+     "wert": 100,
+     "fundstelle": "Übersicht Mitwirkung",
+     "hinweis": "Verzicht auf Anrechnung"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "Übersicht Bewusstseinsstörungen",
+     "hinweis": "Grenze nur am Steuer (1,3 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Übersicht Garantien",
+     "hinweis": "Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Übersicht Garantien",
+     "hinweis": "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "Übersicht Garantien",
+     "hinweis": "Besitzstandsgarantie bis 5 Jahre nur Infinitus"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Übersicht Kündigung",
+     "hinweis": "Versicherer kann nach Leistung mit 1 Monat kündigen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Übersicht",
+     "hinweis": "50.000 € Invalidität / 10.000 € Tod für neue Kinder und Partner"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "Übersicht Sonstiges",
+     "hinweis": "bis 18. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produkthandbuch mit Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "interlloyd-unfall-infinitus",
+   "gesellschaft": "interlloyd-versicherung-ag",
+   "anbieter": "Interlloyd",
+   "produkt": "Unfallversicherung",
+   "tarif": "Infinitus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.interlloyd.de/medien/pdf/service/produkthandbuch/handbuch_unfall.pdf",
+    "dokument": "Interlloyd Produkthandbuch Unfallversicherung (Leistungsübersicht Protect Plus, Eurosecure Plus, Infinitus)",
+    "stand": "2025",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "Übersicht Infektionen",
+     "hinweis": "Infektionen durch Tierbisse und -stiche"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "Übersicht Infektionen",
+     "hinweis": "auch sonstige geringfügige Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "Übersicht Erweiterter Unfallbegriff",
+     "hinweis": "Gesundheitsschäden durch Eigenbewegung"
+    },
+    "bandscheibe": {
+     "wert": false,
+     "fundstelle": "Übersicht Erweiterter Unfallbegriff",
+     "hinweis": "Schäden an Bandscheiben ausgeschlossen"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "Übersicht Bewusstseinsstörungen",
+     "hinweis": "Herzinfarkt und Schlaganfall"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "Übersicht Bewusstseinsstörungen",
+     "hinweis": "inkl. Epilepsie, Zuckerschock, Ohnmacht"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "Übersicht Erweiterter Unfallbegriff",
+     "hinweis": "Gase/Stäube; Nahrungsmittel bis 18 Jahre"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "Übersicht",
+     "hinweis": "inkl. tauchtypischer Schäden"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "Übersicht",
+     "hinweis": "nur hirnorganisch bedingt"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "Übersicht Gliedertaxe"
+    },
+    "sofortleistung": {
+     "wert": false,
+     "fundstelle": "Übersicht",
+     "hinweis": "Kapitalsofortleistung nur soweit vereinbart"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "Übersicht",
+     "hinweis": "nur als Passagier/Flugschüler, Piloten ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "Übersicht",
+     "hinweis": "14 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "Übersicht Progression"
+    },
+    "gliedertaxe_hand": {
+     "wert": 75,
+     "fundstelle": "Übersicht Gliedertaxe"
+    },
+    "gliedertaxe_auge": {
+     "wert": 75,
+     "fundstelle": "Übersicht Gliedertaxe"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "Übersicht Fristen"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 36,
+     "fundstelle": "Übersicht Fristen"
+    },
+    "bergungskosten": {
+     "wert": 1000000,
+     "fundstelle": "Übersicht Bergungskosten"
+    },
+    "kosmetik": {
+     "wert": 75000,
+     "fundstelle": "Übersicht Kosten infolge eines Unfalls",
+     "hinweis": "Höchstentschädigung beitragsfrei mitversicherter Kosten"
+    },
+    "reha": {
+     "wert": 5000,
+     "fundstelle": "Übersicht Kur- und Reha-Beihilfe"
+    },
+    "mitwirkung": {
+     "wert": 100,
+     "fundstelle": "Übersicht Mitwirkung",
+     "hinweis": "Verzicht auf Anrechnung"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "Übersicht Bewusstseinsstörungen",
+     "hinweis": "Grenze nur am Steuer (1,6 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Übersicht Garantien",
+     "hinweis": "Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Übersicht Garantien",
+     "hinweis": "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "Übersicht Garantien",
+     "hinweis": "Besitzstandsgarantie bis 5 Jahre nur Infinitus"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Übersicht Kündigung",
+     "hinweis": "Versicherer kann nach Leistung mit 1 Monat kündigen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Übersicht",
+     "hinweis": "50.000 € Invalidität / 10.000 € Tod für neue Kinder und Partner"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "Übersicht Sonstiges",
+     "hinweis": "bis 21. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produkthandbuch mit Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

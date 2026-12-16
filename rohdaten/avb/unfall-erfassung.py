@@ -168,6 +168,86 @@ def wgv(st):
      "transparenz_verstaendlich": ("gut", None, "mit Beispielen"),
     }
 
+AL_SRC = dict(url="https://www.hallesche.de/deklarationsvergleich-unfall-pp141.pdf",
+              dokument="Alte Leipziger Unfallversicherung, Deklarationsvergleich pp141 (10.2024); ergänzend Bedingungen S 80 (AL-AUB 2014)", stand="2024-10", abgerufen="2026-12-16")
+def al(st):
+    c0, c1, c2 = st == "compact", st == "classic", st == "comfort"
+    S = lambda x, y, z: x if c0 else (y if c1 else z)
+    return {
+     "zecken": (True, "pp141", None),
+     "infektion_haut": (not c0, "pp141", None),
+     "kraftanstrengung": (not c0, "pp141; S 80 Leistungsübersicht Nr. 5", S("nur Grunddeckung", "Brüche und Schäden an Gliedmaßen/Wirbelsäule", "Brüche und Schäden an Gliedmaßen/Wirbelsäule")),
+     "bandscheibe": (True, "AL-AUB 4.2.1", "wenn ein Unfall zu mehr als 50 % Ursache ist"),
+     "herzinfarkt": (not c0, "pp141", None),
+     "bewusstsein": (not c0, "pp141", S(None, "Schlaganfall, Herzinfarkt, Krampfanfälle", "auch Diabetes")),
+     "vergiftung": (True, "pp141", "Einnahme fester/flüssiger Stoffe und Nahrungsmittel"),
+     "ertrinken": (True, "pp141", "tauchtypische Schäden"),
+     "psyche": (c2, "pp141", S("nur nach organischer Nervenerkrankung", "nur nach organischer Nervenerkrankung", "psychologische Betreuung 10 Sitzungen")),
+     "organe": (not c0, "S 80 Besondere Gliedertaxe Nr. 2", None),
+     "sofortleistung": (not c0, "pp141", S("nicht versichert", "10.000 €", "25.000 €")),
+     "luftsport": (False, "AL-AUB 4.1.4", "erlaubnispflichtige Luftsportgeräte ausgeschlossen"),
+     "kriegsausland": (True, "pp141", S("7 Tage", "14 Tage", "21 Tage")),
+     "leistung_ab_grad": (1, "AL-AUB 2.1", None),
+     "gliedertaxe_hand": (S(55, O, O), "AL-AUB 2.1.2.2.1", S(None, "verbesserte Gliedertaxe, Wert offen", "verbesserte Gliedertaxe, Wert offen")),
+     "gliedertaxe_auge": (S(50, O, O), "AL-AUB 2.1.2.2.1", S(None, "verbesserte Gliedertaxe, Wert offen", "verbesserte Gliedertaxe, Wert offen")),
+     "invaliditaet_eintritt": (S(15, 18, 24), "pp141", None),
+     "invaliditaet_feststellung": (S(18, 24, 36), "pp141", None),
+     "bergungskosten": (S(10000, 75000, 1000000), "pp141", None),
+     "kosmetik": (S(10000, 75000, 1000000), "pp141", None),
+     "reha": (S(0, 15000, 30000), "pp141", S("nicht versichert", None, None)),
+     "mitwirkung": (S(25, 75, 100), "pp141", S(None, "Anrechnung erst ab 75 %", "keine Anrechnung")),
+     "alkohol": (9, "pp141", S("Kfz-Führer bis 1,3 ‰", "Kfz-Führer bis 1,5 ‰", "Kfz-Führer bis 1,7 ‰")),
+     "innovationsklausel": (True, "pp141", None),
+     "mindeststandard_garantie": (c2, "pp141", S("nur comfort", "nur comfort", "Best-Leistungs-Garantie")),
+     "besserstellung_vorversicherer": (c2, "pp141", S("nur comfort", "nur comfort", "Vorversicherungsgarantie")),
+     "kuendigungsverzicht": (False, "AL-AUB 9.3", None),
+     "vorsorge": (not c0, "S 80 Leistungsübersicht Nr. 5", "Familienvorsorge Neugeborene und Ehepartner" if not c0 else "nicht enthalten"),
+     "beitragsfreiheit_kinder": (True, "pp141", "bis 18 Jahre"),
+     "transparenz_ein_werk": (True, None, "drei Tarife in einem Bedingungswerk"),
+     "transparenz_uebersicht": (True, None, "Deklarationsvergleich"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+IL_SRC = dict(url="https://www.interlloyd.de/medien/pdf/service/produkthandbuch/handbuch_unfall.pdf",
+              dokument="Interlloyd Produkthandbuch Unfallversicherung (Leistungsübersicht Protect Plus, Eurosecure Plus, Infinitus)", stand="2025", abgerufen="2026-12-16")
+def il(st):
+    pp, ep = st == "protect-plus", st == "eurosecure-plus"
+    S = lambda x, y, z: x if pp else (y if ep else z)
+    return {
+     "zecken": (True, "Übersicht Infektionen", "Infektionen durch Tierbisse und -stiche"),
+     "infektion_haut": (not pp, "Übersicht Infektionen", S("nur Tetanus/Tollwut und Tierbisse", "auch sonstige geringfügige Verletzungen", "auch sonstige geringfügige Verletzungen")),
+     "kraftanstrengung": (True, "Übersicht Erweiterter Unfallbegriff", "Gesundheitsschäden durch Eigenbewegung"),
+     "bandscheibe": (False, "Übersicht Erweiterter Unfallbegriff", "Schäden an Bandscheiben ausgeschlossen"),
+     "herzinfarkt": (True, "Übersicht Bewusstseinsstörungen", "Herzinfarkt und Schlaganfall"),
+     "bewusstsein": (not pp, "Übersicht Bewusstseinsstörungen", S("Alkohol, Medikamente, Herzinfarkt; Epilepsie, Zuckerschock, Ohnmacht nicht", "inkl. Epilepsie, Zuckerschock, Ohnmacht", "inkl. Epilepsie, Zuckerschock, Ohnmacht")),
+     "vergiftung": (True, "Übersicht Erweiterter Unfallbegriff", S("Gase/Stäube; Nahrungsmittel bis 14 Jahre", "Gase/Stäube; Nahrungsmittel bis 18 Jahre", "Gase/Stäube; Nahrungsmittel bis 18 Jahre")),
+     "ertrinken": (True, "Übersicht", "inkl. tauchtypischer Schäden"),
+     "psyche": (False, "Übersicht", "nur hirnorganisch bedingt"),
+     "organe": (not pp, "Übersicht Gliedertaxe", S("Organe nur individuell bemessen", None, None)),
+     "sofortleistung": (False, "Übersicht", "Kapitalsofortleistung nur soweit vereinbart"),
+     "luftsport": (False, "Übersicht", "nur als Passagier/Flugschüler, Piloten ausgeschlossen"),
+     "kriegsausland": (True, "Übersicht", "14 Tage"),
+     "leistung_ab_grad": (1, "Übersicht Progression", None),
+     "gliedertaxe_hand": (S(70, 70, 75), "Übersicht Gliedertaxe", None),
+     "gliedertaxe_auge": (S(65, 70, 75), "Übersicht Gliedertaxe", None),
+     "invaliditaet_eintritt": (24, "Übersicht Fristen", None),
+     "invaliditaet_feststellung": (36, "Übersicht Fristen", None),
+     "bergungskosten": (S(25000, 500000, 1000000), "Übersicht Bergungskosten", S("im Rahmen der Höchstentschädigung 25.000 €?", None, None)),
+     "kosmetik": (S(25000, 50000, 75000), "Übersicht Kosten infolge eines Unfalls", "Höchstentschädigung beitragsfrei mitversicherter Kosten"),
+     "reha": (S(0, 5000, 5000), "Übersicht Kur- und Reha-Beihilfe", S("nicht versichert", None, None)),
+     "mitwirkung": (S(75, 100, 100), "Übersicht Mitwirkung", S("Anrechnung erst ab 75 %", "Verzicht auf Anrechnung", "Verzicht auf Anrechnung")),
+     "alkohol": (9, "Übersicht Bewusstseinsstörungen", S("Grenze nur am Steuer (1,3 ‰)", "Grenze nur am Steuer (1,3 ‰)", "Grenze nur am Steuer (1,6 ‰)")),
+     "innovationsklausel": (True, "Übersicht Garantien", "Update-Garantie"),
+     "mindeststandard_garantie": (True, "Übersicht Garantien", "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"),
+     "besserstellung_vorversicherer": (not (pp or ep), "Übersicht Garantien", "Besitzstandsgarantie bis 5 Jahre nur Infinitus"),
+     "kuendigungsverzicht": (False, "Übersicht Kündigung", "Versicherer kann nach Leistung mit 1 Monat kündigen"),
+     "vorsorge": (True, "Übersicht", "50.000 € Invalidität / 10.000 € Tod für neue Kinder und Partner"),
+     "beitragsfreiheit_kinder": (not pp, "Übersicht Sonstiges", S("nicht versichert", "bis 18. Lebensjahr", "bis 21. Lebensjahr")),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk für alle Tarife"),
+     "transparenz_uebersicht": (True, None, "Produkthandbuch mit Leistungsübersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-unfall-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-unfall-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk(True)),
@@ -180,6 +260,12 @@ TARIFE = [
  T(id="wgv-unfall-basis", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Unfallversicherung", tarif="BASIS", stufe="basis", quelle=WGV_SRC, k=wgv("basis")),
  T(id="wgv-unfall-optimal", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Unfallversicherung", tarif="OPTIMAL", stufe="komfort", quelle=WGV_SRC, k=wgv("optimal")),
  T(id="wgv-unfall-plus", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Unfallversicherung", tarif="PLUS", stufe="premium", quelle=WGV_SRC, k=wgv("plus")),
+ T(id="alte-leipziger-unfall-compact", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Unfallversicherung", tarif="compact", stufe="basis", quelle=AL_SRC, k=al("compact")),
+ T(id="alte-leipziger-unfall-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Unfallversicherung", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al("classic")),
+ T(id="alte-leipziger-unfall-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Unfallversicherung", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al("comfort")),
+ T(id="interlloyd-unfall-protect-plus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Unfallversicherung", tarif="Protect Plus", stufe="basis", quelle=IL_SRC, k=il("protect-plus")),
+ T(id="interlloyd-unfall-eurosecure-plus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Unfallversicherung", tarif="Eurosecure Plus", stufe="komfort", quelle=IL_SRC, k=il("eurosecure-plus")),
+ T(id="interlloyd-unfall-infinitus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Unfallversicherung", tarif="Infinitus", stufe="premium", quelle=IL_SRC, k=il("infinitus")),
 ]
 
 def wandle(k):
