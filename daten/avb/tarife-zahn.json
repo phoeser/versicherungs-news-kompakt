@@ -2393,6 +2393,562 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "sdk-zahn-zp5",
+   "gesellschaft": "suddeutsche-kranken",
+   "anbieter": "SDK",
+   "produkt": "Zahn-Zusatzversicherung ZP",
+   "tarif": "ZP5",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.sdk.de/downloads/sdk/Tarifbeschreibung_ZP_1.671a_12.20.pdf",
+    "dokument": "Süddeutsche Krankenversicherung a.G., AVB Kranken-Zusatzversicherung Teil I (1.751/01.22) und Teil II Tarife ZP5/ZP7/ZP9/ZP1 (1.752a/12.20)",
+    "stand": "2022-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.1",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.2",
+     "hinweis": "auch Cerec, Onlays"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.2",
+     "hinweis": "Füllungen, Wurzel-, Parodontalbehandlung"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.3"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.4",
+     "hinweis": "50 %, max. 1.500 €, inkl. Mehrleistungen"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.4 Abs. 2",
+     "hinweis": "nur nach Unfall"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.1/I.2",
+     "hinweis": "inkl. Aufbissschiene"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.1/I.6",
+     "hinweis": "Narkose max. 200 € je Jahr"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "ZP Teil II I.8",
+     "hinweis": "bis GOZ-Höchstsatz"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.7",
+     "hinweis": "voll, wenn GKV nicht leistungspflichtig; ohne Kassenzulassung 35 % fiktiv"
+    },
+    "ersatz_quote": {
+     "wert": 50,
+     "fundstelle": "ZP Teil II I.1",
+     "hinweis": "inkl. GKV-Vorleistung"
+    },
+    "behandlung_quote": {
+     "wert": 50,
+     "fundstelle": "ZP Teil II I.2",
+     "hinweis": "inkl. GKV-Vorleistung"
+    },
+    "prophylaxe_betrag": {
+     "wert": 50,
+     "fundstelle": "ZP Teil II I.3"
+    },
+    "anfangsbegrenzung": {
+     "wert": 2000,
+     "fundstelle": "ZP Teil II Leistungsübersicht",
+     "hinweis": "kumuliert bis Jahr 4, danach unbegrenzt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "ZP Teil II II",
+     "hinweis": "keine Wartezeiten"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "ZP Teil II Leistungsübersicht"
+    },
+    "fehlende_zaehne": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht ausdrücklich geregelt"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "AVB Teil I I.8",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB Teil I D.2"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.9",
+     "hinweis": "fehlender HKP ohne Auswirkung"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.10",
+     "hinweis": "Europa, bis deutsche Sätze"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "ZP Teil II III.1",
+     "hinweis": "Schadenversicherung, Altersgruppen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "ZP Teil II III.1 Abs. 3",
+     "hinweis": "Kinderbeitrag"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AVB Teil I und II in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "sdk-zahn-zp7",
+   "gesellschaft": "suddeutsche-kranken",
+   "anbieter": "SDK",
+   "produkt": "Zahn-Zusatzversicherung ZP",
+   "tarif": "ZP7",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.sdk.de/downloads/sdk/Tarifbeschreibung_ZP_1.671a_12.20.pdf",
+    "dokument": "Süddeutsche Krankenversicherung a.G., AVB Kranken-Zusatzversicherung Teil I (1.751/01.22) und Teil II Tarife ZP5/ZP7/ZP9/ZP1 (1.752a/12.20)",
+    "stand": "2022-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.1",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.2",
+     "hinweis": "auch Cerec, Onlays"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.2",
+     "hinweis": "Füllungen, Wurzel-, Parodontalbehandlung"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.3"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.4",
+     "hinweis": "70 %, max. 2.100 €, inkl. Mehrleistungen"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.4 Abs. 2",
+     "hinweis": "nur nach Unfall"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.1/I.2",
+     "hinweis": "inkl. Aufbissschiene"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.1/I.6",
+     "hinweis": "Narkose max. 200 € je Jahr"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "ZP Teil II I.8",
+     "hinweis": "bis GOZ-Höchstsatz"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.7",
+     "hinweis": "voll, wenn GKV nicht leistungspflichtig; ohne Kassenzulassung 35 % fiktiv"
+    },
+    "ersatz_quote": {
+     "wert": 70,
+     "fundstelle": "ZP Teil II I.1",
+     "hinweis": "inkl. GKV-Vorleistung"
+    },
+    "behandlung_quote": {
+     "wert": 70,
+     "fundstelle": "ZP Teil II I.2",
+     "hinweis": "inkl. GKV-Vorleistung"
+    },
+    "prophylaxe_betrag": {
+     "wert": 100,
+     "fundstelle": "ZP Teil II I.3"
+    },
+    "anfangsbegrenzung": {
+     "wert": 2800,
+     "fundstelle": "ZP Teil II Leistungsübersicht",
+     "hinweis": "kumuliert bis Jahr 4, danach unbegrenzt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "ZP Teil II II",
+     "hinweis": "keine Wartezeiten"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "ZP Teil II Leistungsübersicht"
+    },
+    "fehlende_zaehne": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht ausdrücklich geregelt"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "AVB Teil I I.8",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB Teil I D.2"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.9",
+     "hinweis": "fehlender HKP ohne Auswirkung"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.10",
+     "hinweis": "Europa, bis deutsche Sätze"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "ZP Teil II III.1",
+     "hinweis": "Schadenversicherung, Altersgruppen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "ZP Teil II III.1 Abs. 3",
+     "hinweis": "Kinderbeitrag"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AVB Teil I und II in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "sdk-zahn-zp9",
+   "gesellschaft": "suddeutsche-kranken",
+   "anbieter": "SDK",
+   "produkt": "Zahn-Zusatzversicherung ZP",
+   "tarif": "ZP9",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.sdk.de/downloads/sdk/Tarifbeschreibung_ZP_1.671a_12.20.pdf",
+    "dokument": "Süddeutsche Krankenversicherung a.G., AVB Kranken-Zusatzversicherung Teil I (1.751/01.22) und Teil II Tarife ZP5/ZP7/ZP9/ZP1 (1.752a/12.20)",
+    "stand": "2022-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.1",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.2",
+     "hinweis": "auch Cerec, Onlays"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.2",
+     "hinweis": "Füllungen, Wurzel-, Parodontalbehandlung"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.3"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.4",
+     "hinweis": "90 %, max. 2.700 €, inkl. Mehrleistungen"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.4 Abs. 2",
+     "hinweis": "nur nach Unfall"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.1/I.2",
+     "hinweis": "inkl. Aufbissschiene"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.1/I.6",
+     "hinweis": "Narkose max. 200 € je Jahr"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "ZP Teil II I.8",
+     "hinweis": "bis GOZ-Höchstsatz"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.7",
+     "hinweis": "voll, wenn GKV nicht leistungspflichtig; ohne Kassenzulassung 35 % fiktiv"
+    },
+    "ersatz_quote": {
+     "wert": 90,
+     "fundstelle": "ZP Teil II I.1",
+     "hinweis": "inkl. GKV-Vorleistung"
+    },
+    "behandlung_quote": {
+     "wert": 90,
+     "fundstelle": "ZP Teil II I.2",
+     "hinweis": "inkl. GKV-Vorleistung"
+    },
+    "prophylaxe_betrag": {
+     "wert": 150,
+     "fundstelle": "ZP Teil II I.3"
+    },
+    "anfangsbegrenzung": {
+     "wert": 3600,
+     "fundstelle": "ZP Teil II Leistungsübersicht",
+     "hinweis": "kumuliert bis Jahr 4, danach unbegrenzt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "ZP Teil II II",
+     "hinweis": "keine Wartezeiten"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "ZP Teil II Leistungsübersicht"
+    },
+    "fehlende_zaehne": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht ausdrücklich geregelt"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "AVB Teil I I.8",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB Teil I D.2"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.9",
+     "hinweis": "fehlender HKP ohne Auswirkung"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.10",
+     "hinweis": "Europa, bis deutsche Sätze"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "ZP Teil II III.1",
+     "hinweis": "Schadenversicherung, Altersgruppen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "ZP Teil II III.1 Abs. 3",
+     "hinweis": "Kinderbeitrag"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AVB Teil I und II in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "sdk-zahn-zp1",
+   "gesellschaft": "suddeutsche-kranken",
+   "anbieter": "SDK",
+   "produkt": "Zahn-Zusatzversicherung ZP",
+   "tarif": "ZP1",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.sdk.de/downloads/sdk/Tarifbeschreibung_ZP_1.671a_12.20.pdf",
+    "dokument": "Süddeutsche Krankenversicherung a.G., AVB Kranken-Zusatzversicherung Teil I (1.751/01.22) und Teil II Tarife ZP5/ZP7/ZP9/ZP1 (1.752a/12.20)",
+    "stand": "2022-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.1",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.2",
+     "hinweis": "auch Cerec, Onlays"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.2",
+     "hinweis": "Füllungen, Wurzel-, Parodontalbehandlung"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.3"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.4",
+     "hinweis": "100 %, max. 3.000 €, inkl. Mehrleistungen"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.4 Abs. 2",
+     "hinweis": "nur nach Unfall"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.1/I.2",
+     "hinweis": "inkl. Aufbissschiene"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.1/I.6",
+     "hinweis": "Narkose max. 200 € je Jahr"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "ZP Teil II I.8",
+     "hinweis": "bis GOZ-Höchstsatz"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.7",
+     "hinweis": "voll, wenn GKV nicht leistungspflichtig; ohne Kassenzulassung 35 % fiktiv"
+    },
+    "ersatz_quote": {
+     "wert": 100,
+     "fundstelle": "ZP Teil II I.1",
+     "hinweis": "inkl. GKV-Vorleistung"
+    },
+    "behandlung_quote": {
+     "wert": 100,
+     "fundstelle": "ZP Teil II I.2",
+     "hinweis": "inkl. GKV-Vorleistung"
+    },
+    "prophylaxe_betrag": {
+     "wert": 200,
+     "fundstelle": "ZP Teil II I.3"
+    },
+    "anfangsbegrenzung": {
+     "wert": 4000,
+     "fundstelle": "ZP Teil II Leistungsübersicht",
+     "hinweis": "kumuliert bis Jahr 4, danach unbegrenzt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "ZP Teil II II",
+     "hinweis": "keine Wartezeiten"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "ZP Teil II Leistungsübersicht"
+    },
+    "fehlende_zaehne": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht ausdrücklich geregelt"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "AVB Teil I I.8",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB Teil I D.2"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.9",
+     "hinweis": "fehlender HKP ohne Auswirkung"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "ZP Teil II I.10",
+     "hinweis": "Europa, bis deutsche Sätze"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "ZP Teil II III.1",
+     "hinweis": "Schadenversicherung, Altersgruppen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "ZP Teil II III.1 Abs. 3",
+     "hinweis": "Kinderbeitrag"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AVB Teil I und II in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
