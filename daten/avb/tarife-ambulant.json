@@ -629,6 +629,265 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "huk-ambulant-azplus",
+   "gesellschaft": "huk-coburg-kranken",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Ambulanter Zusatzschutz",
+   "tarif": "AZplus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_ambulanterzusatz_tarifazplus.pdf",
+    "dokument": "HUK-COBURG-Krankenversicherung AG, Krankheitskostenteilversicherung Teil III: Ambulanter Zusatzschutz Tarif AZplus, AP00342U 07.2026",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "ambulant",
+   "kriterien": {
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "AZplus Ziff. 2.4",
+     "hinweis": "inkl. Naturheilverfahren nach Hufeland"
+    },
+    "osteopathie": {
+     "wert": true,
+     "fundstelle": "AZplus Ziff. 2.4",
+     "hinweis": "im Heilpraktiker-Budget"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "AZplus Ziff. 2.3",
+     "hinweis": "100 € je Jahr, wachsend bis 1.000 €"
+    },
+    "lasik": {
+     "wert": true,
+     "fundstelle": "AZplus Ziff. 2.3 b",
+     "hinweis": "aus dem Sehhilfen-Topf, doppelter Betrag"
+    },
+    "vorsorge": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "impfungen": {
+     "wert": true,
+     "fundstelle": "AZplus Ziff. 2.7",
+     "hinweis": "inkl. Reiseimpfungen, max. 100 € je Jahr"
+    },
+    "hoergeraete": {
+     "wert": false,
+     "fundstelle": "AZplus Ziff. 2.6",
+     "hinweis": "nur Zuzahlungen"
+    },
+    "zuzahlungen": {
+     "wert": true,
+     "fundstelle": "AZplus Ziff. 2.6",
+     "hinweis": "100 %, max. 500 € je Jahr"
+    },
+    "auslandsreise": {
+     "wert": true,
+     "fundstelle": "AZplus Ziff. 2.8",
+     "hinweis": "weltweit bis 42 Tage je Reise"
+    },
+    "heilpraktiker_betrag": {
+     "wert": 800,
+     "fundstelle": "AZplus Ziff. 2.4",
+     "hinweis": "je Jahr"
+    },
+    "heilpraktiker_quote": {
+     "wert": 80,
+     "fundstelle": "AZplus Ziff. 2.4"
+    },
+    "sehhilfe_betrag": {
+     "wert": 200,
+     "fundstelle": "AZplus Ziff. 2.3",
+     "hinweis": "100 € je Jahr, nach leistungsfreien Jahren bis 1.000 €"
+    },
+    "lasik_betrag": {
+     "wert": 2000,
+     "fundstelle": "AZplus Ziff. 2.3",
+     "hinweis": "Endstufe nach 9 leistungsfreien Jahren, Start 200 €"
+    },
+    "vorsorge_betrag": {
+     "wert": 0,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "AZplus Ziff. 3",
+     "hinweis": "entfällt bei Unfall und Auslandsreise"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AZplus Ziff. 2.1",
+     "pruefen": true,
+     "hinweis": "GKV-Leistung wird angerechnet, Zuzahlungen nur mit GKV"
+    },
+    "keine_sonderausschluesse": {
+     "wert": false,
+     "fundstelle": "AZplus Ziff. 2.4",
+     "hinweis": "Psychotherapie beim Heilpraktiker ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht im Tarifteil"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "AZplus Ziff. 5",
+     "hinweis": "Schadenversicherung"
+    },
+    "beitragsrueckerstattung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": true,
+     "fundstelle": "AZplus Ziff. 4.1",
+     "hinweis": "Leistungsscheck, Einreichung über huk.de"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Teil III plus Teil I/II"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tabelle Sehhilfen/LASIK"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "muenchener-verein-ambulant-172-173-178",
+   "gesellschaft": "munchener-verein-krankenversicherung",
+   "anbieter": "Münchener Verein",
+   "produkt": "Deutsche AmbulantVersicherung",
+   "tarif": "172 + 173 + 178",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://direkt.muenchener-verein.de/Ambulant_T172_20260717_Bedingungen_MuenchenerVerein_PKV-Zusatz_DeutscheAmbulantV.pdf",
+    "dokument": "Münchener Verein Krankenversicherung a.G., Deutsche AmbulantVersicherung: Tarifbedingungen 172 (06/2015), Informationsblatt Tarife 172/173/177/178, AVB/KK 2013 (06/2024)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "ambulant",
+   "kriterien": {
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "Informationsblatt Tarif 178",
+     "hinweis": "Naturheilkunde durch Ärzte und Heilpraktiker"
+    },
+    "osteopathie": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "Informationsblatt Tarif 173",
+     "hinweis": "anfangs 240 € im 1. Jahr"
+    },
+    "lasik": {
+     "wert": true,
+     "fundstelle": "Informationsblatt Tarif 173",
+     "hinweis": "erneut nach 5 Jahren"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Tarif 172 B.2"
+    },
+    "impfungen": {
+     "wert": true,
+     "fundstelle": "Tarif 172 B.1",
+     "hinweis": "inkl. Malariaprophylaxe"
+    },
+    "hoergeraete": {
+     "wert": true,
+     "fundstelle": "Informationsblatt Tarif 173",
+     "hinweis": "Hilfsmittel nach GKV-Vorleistung bis 800 € je 2 Jahre"
+    },
+    "zuzahlungen": {
+     "wert": false,
+     "fundstelle": "Tarif 172 B.3",
+     "hinweis": "nicht erstattungsfähig"
+    },
+    "auslandsreise": {
+     "wert": true,
+     "fundstelle": "AVB § 1 Teil II Abs. 1",
+     "hinweis": "weltweit in den ersten 6 Monaten"
+    },
+    "heilpraktiker_betrag": {
+     "wert": 1000,
+     "fundstelle": "Informationsblatt Tarif 178",
+     "hinweis": "je Jahr"
+    },
+    "heilpraktiker_quote": {
+     "wert": 85,
+     "fundstelle": "Informationsblatt Tarif 178"
+    },
+    "sehhilfe_betrag": {
+     "wert": 400,
+     "fundstelle": "Informationsblatt Tarif 173",
+     "hinweis": "100 % je 2 Jahre"
+    },
+    "lasik_betrag": {
+     "wert": 1600,
+     "fundstelle": "Informationsblatt Tarif 173",
+     "hinweis": "800 € je Auge"
+    },
+    "vorsorge_betrag": {
+     "wert": 500,
+     "fundstelle": "Tarif 172 B.2",
+     "hinweis": "1.000 € je 2 Jahre, inkl. Impfungen"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "AVB § 3 Teil I",
+     "hinweis": "Tarif 172 ohne Wartezeit"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": false,
+     "fundstelle": "Informationsblatt",
+     "hinweis": "Hilfsmittel und Prävention nach GKV-Vorleistung"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "AVB § 5",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB § 14 Teil II"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "AVB § 8a"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "AVB § 8 Teil II Nr. 3",
+     "hinweis": "erfolgsabhängige Barausschüttung"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "fundstelle": "AVB § 6 Teil II Nr. 1",
+     "hinweis": "Belege in Urschrift"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "alle Unterlagen in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Informationsblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
