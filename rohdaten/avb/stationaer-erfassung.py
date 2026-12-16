@@ -115,11 +115,43 @@ def wgv():
      beitragsrueckerstattung=(False, None, NG),
      transparenz_ein_werk=(True, None, "Vertragsunterlagen in einem Heft"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+UNI_SRC = dict(url="https://universa.de/site/assets/files/133733/bedingungen-private_zusatzversicherung-stationaer-uni_sz_e-uni_opti.pdf",
+               dokument="uniVersa Krankenversicherung a.G., Tarif uni-SZ-E (Teil III) mit AVB KVB-085 05.25 (MB/KK 2009, TB/KK)", stand="2025-05", abgerufen="2026-12-16")
+def uni():
+    P = "uni-SZ-E Ziff."
+    return basis(
+     zimmer=("einbett", P + " 3.1.1 a", "Ein- oder Zweibettzimmer"),
+     chefarzt=(True, P + " 3.1.1 b", "Arzthonorare"),
+     ueber_hoechstsatz=(True, "AVB § 4 (1.2)", "bei Erschwernissen?"),
+     freie_krankenhauswahl=(True, P + " 3.1.4", "100 % der Mehrkosten bei GKV-Abzug"),
+     privatklinik=(True, P + " 3.1.2", "Mehrkosten bessere Unterbringung"),
+     ambulante_op=(True, P + " 3.1.1", "vor- und nachstationär; ambulante OP nicht versichert"),
+     rooming_in=(False, None, NG),
+     anschlussheilbehandlung=(False, "AVB § 5 (1) d", "Reha ausgeschlossen"),
+     psychiatrie=(True, P + " 3.1.1", "stationäre Psychotherapie, 8 Monate Wartezeit"),
+     weltweit=(True, "AVB § 1 (4)", "Europa"),
+     transport=(True, P + " 3.1.1 c", "zum nächsten geeigneten Krankenhaus"),
+     erstattung_quote=(100, P + " 3.1.1", "Restkosten nach GKV?"),
+     ersatztagegeld=(60, P + " 3.2", "40 € ohne Zimmer, 60 € ohne Wahlarzt; 100 € statt Kostenersatz"),
+     selbstbehalt=(0, "AVB § 4 (1.1)", None),
+     ohne_jahreshoechstbetrag=(True, P + " 3", "keine Höchstbeträge genannt"),
+     wartezeit=(3, "AVB § 3 (2)", "allgemeine Wartezeit"),
+     unfall_ohne_wartezeit=(True, "AVB § 3 (2)", None),
+     kein_gkv_vorleistungszwang=(False, P + " 3.1", "nur Kosten über GKV-Umfang"),
+     keine_sonderausschluesse=(True, "AVB § 5 (1)", "übliche Ausschlüsse"),
+     kuendigungsverzicht=(O, "AVB § 14 (1)", "Verzicht nur für KHT neben Vollversicherung genannt?"),
+     altersrueckstellungen=(True, "AVB § 8 a (2)", "Tarif bis 40, danach uni-SZ"),
+     optionsrecht=(False, P + " 5.1", "nur Wechsel in uni-SZ"),
+     direktabrechnung=(False, None, NG),
+     beitragsrueckerstattung=(True, "AVB § 4 (9)", "erfolgsabhängig"),
+     transparenz_ein_werk=(False, None, "Tarif plus MB/KK und TB/KK"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="arag-stationaer-medklinik-1bett", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedKlinik", tarif="MedKlinik 1-Bett S", stufe="premium", quelle=ARAG_SRC, k=arag(1)),
  T(id="arag-stationaer-medklinik-2bett", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedKlinik", tarif="MedKlinik 2-Bett S", stufe="komfort", quelle=ARAG_SRC, k=arag(2)),
  T(id="hallesche-stationaer-giga-clinic", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="GIGA.Clinic", tarif="GIGA.ClinicRi", stufe="premium", quelle=HAL_SRC, k=hal()),
  T(id="wgv-stationaer", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Krankenzusatzversicherung", tarif="Stationär", stufe="premium", quelle=WGV_SRC, k=wgv()),
+ T(id="universa-stationaer-uni-sz-e", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-SZ", tarif="uni-SZ-E", stufe="premium", quelle=UNI_SRC, k=uni()),
 ]
 
 def wandle(k):
