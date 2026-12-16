@@ -145,6 +145,36 @@ def az():
      beitragsfrei_bei_kind=(False, P + " 6.2.1", "Kinderbeitrag"),
      transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+GO_SRC = dict(url="https://www.waizmanntabelle.de/download/358_1622034742.pdf",
+              dokument="Gothaer Krankenversicherung AG, Tarif MediZ Duo 100, AVB Teil II Formular 117752 04.2021; Teil I AB/KK 2009 Formular 212660 01.2022 (medigroup.gothaer.de/media/dtd/medigroup_a__s__z__zb/AB_KK_2009.pdf)", stand="2021-04", abgerufen="2026-12-16")
+def go():
+    P = "MediZ Duo 100"
+    return basis(
+     implantate=(True, P + " C.1", "keine Anzahlbegrenzung"),
+     inlays=(True, P + " C.1", "als Zahnersatz 100 %; Keramik bis Zahn 8"),
+     zahnbehandlung=(True, P + " B.2", "100 % inkl. Wurzel- und Parodontalbehandlung"),
+     prophylaxe=(True, P + " B.4", "auch Bleaching"),
+     kfo_kinder=(True, P + " B.5.1", "80 % KIG 1–5, max. 2.000 €, bis 21"),
+     kfo_erwachsene=(True, P + " B.5.2", "nur nach Unfall, max. 5.000 €"),
+     funktionsanalyse=(True, P + " C.1", "als Zahnersatz"),
+     knochenaufbau=(True, P + " C.1/B.6", "Narkose max. 250 € je Jahr"),
+     goz_hoechstsatz=(False, P + " C.4", "bis Gebührenrahmen GOZ"),
+     ohne_gkv_vorleistung=(True, P + " B.1", "pauschal 20 % Abzug"),
+     ersatz_quote=(100, P + " B.1", "100 % inkl. GKV-Vorleistung"),
+     behandlung_quote=(100, P + " B.2", None),
+     prophylaxe_betrag=(200, P + " B.4", None),
+     anfangsbegrenzung=(5000, P + " B.3", "kumuliert 1.000/2.000/3.000/5.000 €"),
+     wartezeit=(0, P + " C.15", "Verzicht auf Wartezeiten"),
+     unfall_ohne_grenze=(True, P + " B.3.1", "Unfall nach Versicherungsbeginn"),
+     fehlende_zaehne=(O, P + " C.1", "nicht ausdrücklich geregelt?"),
+     laufende_behandlung_info=(True, "AB/KK 2009 § 2 Abs. 1", "nur Versicherungsfälle vor Beginn"),
+     kuendigungsverzicht=(True, "AB/KK 2009 § 14 Abs. 1", None),
+     kein_hkp_zwang=(True, P + " C.2", "HKP nur empfohlen"),
+     ausland=(True, "AB/KK 2009 § 1 Abs. 5", "Europa; außerhalb erste Monate"),
+     altersrueckstellungen=(False, P + " E", "keine Alterungsrückstellungen, Altersgruppen"),
+     beitragsfrei_bei_kind=(False, P + " E", "altersabhängige Beiträge"),
+     transparenz_ein_werk=(False, None, "Teil I AB/KK 2009 plus Teil II"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
  T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
@@ -155,6 +185,7 @@ TARIFE = [
  T(id="arag-zahn-dent100", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Zahn-Zusatzversicherung", tarif="Dent100", stufe="premium", quelle=ARAG_SRC, k=arag("Dent100")),
  T(id="vrk-zahn-professional", gesellschaft="vrk-krankenversicherung-ag", anbieter="VRK", produkt="Zahn-Zusatzversicherung", tarif="ZZ Professional", stufe="premium", quelle=VRK_SRC, k=vrk()),
  T(id="allianz-zahn-75", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz Zahn", tarif="Zahn 75", stufe="komfort", quelle=AZ_SRC, k=az()),
+ T(id="gothaer-zahn-mediz-duo-100", gesellschaft="gothaer-kv-ag", anbieter="Gothaer", produkt="MediZ Duo", tarif="MediZ Duo 100", stufe="premium", quelle=GO_SRC, k=go()),
 ]
 
 def wandle(k):
