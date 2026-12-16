@@ -1614,10 +1614,31 @@ for _k in (interrisk_xl, interrisk_xxl):
     if _k["vermoegensschaeden"][0] is None:
         _k["vermoegensschaeden"] = (50000000, "§ 13 Nr. 1", "kein Sublimit, bis zur Deckungssumme")
 
+# ---- VRK Privat-Haftpflicht Basis / Classic / Classic mit PLUS (HSV21325, Bedingungen 01.05.2025, Dokument 11.2026) ----
+# Gleicher Aufbau wie HUK-COBURG HS21325 (Konzern), Abweichungen am Dokument geprüft.
+VRK_SRC = dict(url="https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_privat-haftpflicht.pdf",
+               dokument="VRK Kundeninformation und Allgemeine Versicherungsbedingungen Privat-Haftpflichtversicherung (HSV21325, Bedingungen Stand 01.05.2025)", stand="2025-05-01", abgerufen="2026-12-16")
+_vrk_diff = {
+ "forderungsausfall": (True, "A 1.5.31", "Classic und Basis; höchstens 50 Mio. € je Versicherungsfall, Schadenort EU/Schweiz/Norwegen/Island/Liechtenstein"),
+ "forderungsausfall_mindestschaden": (0, "A 1.5.31", "kein Mindestschaden genannt"),
+ "forderungsausfall_vorsatz": (False, "A 1.5.31 b?", "spiegelbildliche Anwendung des Vertrags, keine ausdrückliche Vorsatzdeckung"),
+ "fortsetzung_tod": (False, None, "im Bedingungswerk nicht geregelt; versichertes Interesse entfällt mit dem Tod"),
+ "kuendigungsverzicht": (False, None, "kein Verzicht geregelt, gesetzliches Kündigungsrecht nach § 111 VVG bleibt"),
+ "transparenz_ein_werk": (True, None, "Basis, Classic und PLUS in einem Bedingungswerk"),
+}
+vrk_basis = dict(huk_basis); vrk_basis.update(_vrk_diff)
+vrk_classic = dict(huk_classic); vrk_classic.update(_vrk_diff)
+vrk_classic["deliktunfaehige_erwachsene"] = (True, "A 1.6.4 c, d", "Demenz ohne Sublimit, sonstige Gründe bis 50.000 €")
+vrk_plus = dict(huk_plus); vrk_plus.update(_vrk_diff)
+vrk_plus["deliktunfaehige_erwachsene"] = vrk_classic["deliktunfaehige_erwachsene"]
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
  T(id="huk-coburg-phv-classic-plus", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic mit PLUS", stufe="premium", quelle=HUK_SRC, k=huk_plus),
+ T(id="vrk-phv-basis", gesellschaft="vrk-sachversicherung-ag", anbieter="VRK", produkt="Privat-Haftpflichtversicherung", tarif="Basis", stufe="basis", quelle=VRK_SRC, k=vrk_basis, hinweis="Versicherer im Raum der Kirchen (HUK-COBURG-Gruppe); Abschluss für Mitarbeitende in Kirche, Diakonie und Caritas."),
+ T(id="vrk-phv-classic", gesellschaft="vrk-sachversicherung-ag", anbieter="VRK", produkt="Privat-Haftpflichtversicherung", tarif="Classic", stufe="komfort", quelle=VRK_SRC, k=vrk_classic, hinweis="Versicherer im Raum der Kirchen (HUK-COBURG-Gruppe); Abschluss für Mitarbeitende in Kirche, Diakonie und Caritas."),
+ T(id="vrk-phv-classic-plus", gesellschaft="vrk-sachversicherung-ag", anbieter="VRK", produkt="Privat-Haftpflichtversicherung", tarif="Classic mit PH PLUS", stufe="premium", quelle=VRK_SRC, k=vrk_plus, hinweis="Versicherer im Raum der Kirchen (HUK-COBURG-Gruppe); Abschluss für Mitarbeitende in Kirche, Diakonie und Caritas."),
  T(id="adac-phv-exklusiv", gesellschaft="adac-versicherung", anbieter="ADAC", produkt="Privathaftpflicht-Versicherung", tarif="Exklusiv", stufe="premium", quelle=ADAC_SRC, k=adac),
  T(id="allianz-phv-komfort", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Privat-Haftpflichtversicherung", tarif="Komfort", stufe="komfort", quelle=ALLIANZ_SRC, k=allianz, hinweis="Bedingungsfassung 10/2019; aktuelle Tarife Premium noch nicht erfasst."),
  T(id="allianz-phv-smart", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Privat-Haftpflichtversicherung", tarif="Smart", stufe="basis", quelle=ALLIANZ_SMART_SRC, k=allianz_smart, hinweis="Bedingungsfassung 10/2019; Deckungssumme steht im Versicherungsschein."),

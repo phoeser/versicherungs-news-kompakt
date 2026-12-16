@@ -589,6 +589,592 @@
    }
   },
   {
+   "id": "vrk-phv-basis",
+   "gesellschaft": "vrk-sachversicherung-ag",
+   "anbieter": "VRK",
+   "produkt": "Privat-Haftpflichtversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_privat-haftpflicht.pdf",
+    "dokument": "VRK Kundeninformation und Allgemeine Versicherungsbedingungen Privat-Haftpflichtversicherung (HSV21325, Bedingungen Stand 01.05.2025)",
+    "stand": "2025-05-01",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Versicherer im Raum der Kirchen (HUK-COBURG-Gruppe); Abschluss für Mitarbeitende in Kirche, Diakonie und Caritas.",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 10,
+     "fundstelle": "A 1.2 a"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A 1.5.31",
+     "hinweis": "Classic und Basis; höchstens 50 Mio. € je Versicherungsfall, Schadenort EU/Schweiz/Norwegen/Island/Liechtenstein"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "A 1.5.31",
+     "hinweis": "kein Mindestschaden genannt"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "pruefen": true,
+     "fundstelle": "A 1.5.31 b",
+     "hinweis": "spiegelbildliche Anwendung des Vertrags, keine ausdrückliche Vorsatzdeckung"
+    },
+    "mietsachen_beweglich": {
+     "wert": false,
+     "fundstelle": "A 1.6.2 (nur Classic)"
+    },
+    "mietsachen_beweglich_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum",
+     "fundstelle": "A 1.5.23",
+     "hinweis": "Inventar in Ferienunterkünften nur Classic (A 1.6.2)"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A 1.5.30"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": false,
+     "fundstelle": "A 1.6.3 (nur Classic)"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": false,
+     "fundstelle": "A 1.6.4 (nur Classic)"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A 1.3.3",
+     "hinweis": "Wartezeit/Auszeit bis 2 Jahre nach der Schule, längstens bis 30"
+    },
+    "schluessel_privat": {
+     "wert": false,
+     "fundstelle": "A 1.6.5 (nur Classic)"
+    },
+    "schluessel_beruflich": {
+     "wert": false,
+     "fundstelle": "A 1.6.5 (nur Classic)"
+    },
+    "schluessel_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A 1.5.29"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A 1.5.6"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A 1.5.9"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A 1.5.11"
+    },
+    "vermietung": {
+     "wert": false,
+     "fundstelle": "A 1.8.2 (nur Baustein PLUS)"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A 1.5.13",
+     "hinweis": "Anlagen zur Energieerzeugung auf versichertem Grundstück"
+    },
+    "vermoegensschaeden": {
+     "wert": 10000000,
+     "fundstelle": "A 1.1.3 a, A 1.2 a",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme; Ausschlüsse A 3.2.8"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A 1.1.4",
+     "hinweis": "Selbstbeteiligung wählbar"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A 1.5.1"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "A 1.5.8",
+     "hinweis": "Kleingebinde bis 100 l, insgesamt 1.000 l; Öltank versichert"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A 1.5.18, A 1.5.22",
+     "hinweis": "z. B. Pedelecs bis 25 km/h"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "fundstelle": "A 1.8.8 (nur Baustein PLUS)",
+     "hinweis": "keine Mallorca-Deckung"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "A 1.5.21",
+     "hinweis": "rein elektrisch bis 250 g, ohne Motor bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A 1.5.28"
+    },
+    "ausland": {
+     "wert": 99,
+     "fundstelle": "A 1.5.3 a",
+     "hinweis": "weltweit ohne Höchstdauer, solange Hauptwohnsitz in Deutschland"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "pruefen": true,
+     "fundstelle": "A 3.1.5",
+     "hinweis": "Regress aus gesetzlichem Forderungsübergang versichert"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 1.5.32"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A 1.5.33",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A 1.7.2",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt; versichertes Interesse entfällt mit dem Tod"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "kein Verzicht geregelt, gesetzliches Kündigungsrecht nach § 111 VVG bleibt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis, Classic und PLUS in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle im Bedingungswerk"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vrk-phv-classic",
+   "gesellschaft": "vrk-sachversicherung-ag",
+   "anbieter": "VRK",
+   "produkt": "Privat-Haftpflichtversicherung",
+   "tarif": "Classic",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_privat-haftpflicht.pdf",
+    "dokument": "VRK Kundeninformation und Allgemeine Versicherungsbedingungen Privat-Haftpflichtversicherung (HSV21325, Bedingungen Stand 01.05.2025)",
+    "stand": "2025-05-01",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Versicherer im Raum der Kirchen (HUK-COBURG-Gruppe); Abschluss für Mitarbeitende in Kirche, Diakonie und Caritas.",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "A 1.2 a",
+     "hinweis": "Personenschäden max. 15 Mio. € je Person"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A 1.5.31",
+     "hinweis": "Classic und Basis; höchstens 50 Mio. € je Versicherungsfall, Schadenort EU/Schweiz/Norwegen/Island/Liechtenstein"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "A 1.5.31",
+     "hinweis": "kein Mindestschaden genannt"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "pruefen": true,
+     "fundstelle": "A 1.5.31 b",
+     "hinweis": "spiegelbildliche Anwendung des Vertrags, keine ausdrückliche Vorsatzdeckung"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A 1.6.2",
+     "hinweis": "250 € Selbstbeteiligung, Wertsachen ausgeschlossen"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 100000000,
+     "fundstelle": "A 1.6.2",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A 1.5.23, A 1.6.2 b"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A 1.5.30"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "A 1.6.3"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "A 1.6.4 c, d",
+     "hinweis": "Demenz ohne Sublimit, sonstige Gründe bis 50.000 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A 1.3.3",
+     "hinweis": "Wartezeit/Auszeit bis 2 Jahre nach der Schule, längstens bis 30"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A 1.6.5"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A 1.6.5",
+     "hinweis": "auch ehrenamtlich; keine Fahrzeugschlüssel"
+    },
+    "schluessel_summe": {
+     "wert": 100000000,
+     "fundstelle": "A 1.6.5",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A 1.6.1",
+     "hinweis": "bis 50 Mio. €"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A 1.5.6"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A 1.5.9"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A 1.5.11"
+    },
+    "vermietung": {
+     "wert": false,
+     "fundstelle": "A 1.8.2 (nur Baustein PLUS)"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A 1.5.13",
+     "hinweis": "Anlagen zur Energieerzeugung auf versichertem Grundstück"
+    },
+    "vermoegensschaeden": {
+     "wert": 100000000,
+     "fundstelle": "A 1.1.3 a, A 1.2 a",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme; Ausschlüsse A 3.2.8"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A 1.1.4",
+     "hinweis": "Selbstbeteiligung wählbar"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A 1.5.1"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "A 1.5.8",
+     "hinweis": "Kleingebinde bis 100 l, insgesamt 1.000 l; Öltank versichert"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A 1.5.18, A 1.5.22",
+     "hinweis": "z. B. Pedelecs bis 25 km/h"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "fundstelle": "A 1.8.8 (nur Baustein PLUS)",
+     "hinweis": "keine Mallorca-Deckung"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "A 1.5.21",
+     "hinweis": "rein elektrisch bis 250 g, ohne Motor bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A 1.5.28"
+    },
+    "ausland": {
+     "wert": 99,
+     "fundstelle": "A 1.5.3 a",
+     "hinweis": "weltweit ohne Höchstdauer, solange Hauptwohnsitz in Deutschland"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "pruefen": true,
+     "fundstelle": "A 3.1.5",
+     "hinweis": "Regress aus gesetzlichem Forderungsübergang versichert"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 1.5.32"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A 1.5.33",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A 1.7.2",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt; versichertes Interesse entfällt mit dem Tod"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "kein Verzicht geregelt, gesetzliches Kündigungsrecht nach § 111 VVG bleibt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis, Classic und PLUS in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle im Bedingungswerk"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vrk-phv-classic-plus",
+   "gesellschaft": "vrk-sachversicherung-ag",
+   "anbieter": "VRK",
+   "produkt": "Privat-Haftpflichtversicherung",
+   "tarif": "Classic mit PH PLUS",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_privat-haftpflicht.pdf",
+    "dokument": "VRK Kundeninformation und Allgemeine Versicherungsbedingungen Privat-Haftpflichtversicherung (HSV21325, Bedingungen Stand 01.05.2025)",
+    "stand": "2025-05-01",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Versicherer im Raum der Kirchen (HUK-COBURG-Gruppe); Abschluss für Mitarbeitende in Kirche, Diakonie und Caritas.",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "A 1.2 a",
+     "hinweis": "Personenschäden max. 15 Mio. € je Person"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A 1.5.31",
+     "hinweis": "Classic und Basis; höchstens 50 Mio. € je Versicherungsfall, Schadenort EU/Schweiz/Norwegen/Island/Liechtenstein"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "A 1.5.31",
+     "hinweis": "kein Mindestschaden genannt"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "pruefen": true,
+     "fundstelle": "A 1.5.31 b",
+     "hinweis": "spiegelbildliche Anwendung des Vertrags, keine ausdrückliche Vorsatzdeckung"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A 1.6.2",
+     "hinweis": "250 € Selbstbeteiligung, Wertsachen ausgeschlossen"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 100000000,
+     "fundstelle": "A 1.6.2",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A 1.5.23, A 1.6.2 b"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A 1.5.30"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "A 1.6.3"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "A 1.6.4 c, d",
+     "hinweis": "Demenz ohne Sublimit, sonstige Gründe bis 50.000 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A 1.3.3",
+     "hinweis": "Wartezeit/Auszeit bis 2 Jahre nach der Schule, längstens bis 30"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A 1.6.5"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A 1.6.5",
+     "hinweis": "auch ehrenamtlich; keine Fahrzeugschlüssel"
+    },
+    "schluessel_summe": {
+     "wert": 100000000,
+     "fundstelle": "A 1.6.5",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A 1.6.1",
+     "hinweis": "bis 50 Mio. €"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A 1.5.6"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A 1.5.9"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A 1.5.11"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A 1.8.2",
+     "hinweis": "Vermietung von Immobilien"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A 1.5.13",
+     "hinweis": "Anlagen zur Energieerzeugung auf versichertem Grundstück"
+    },
+    "vermoegensschaeden": {
+     "wert": 100000000,
+     "fundstelle": "A 1.1.3 a, A 1.2 a",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme; Ausschlüsse A 3.2.8"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A 1.1.4",
+     "hinweis": "Selbstbeteiligung wählbar"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A 1.5.1"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "A 1.5.8",
+     "hinweis": "Kleingebinde bis 100 l, insgesamt 1.000 l; Öltank versichert"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A 1.5.18, A 1.5.22",
+     "hinweis": "z. B. Pedelecs bis 25 km/h"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "fundstelle": "A 1.8.8",
+     "hinweis": "Mallorca-Police: gemietete Kfz im europäischen Ausland, subsidiär"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "A 1.8.4",
+     "hinweis": "rein elektrisch bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A 1.5.28"
+    },
+    "ausland": {
+     "wert": 99,
+     "fundstelle": "A 1.5.3 a",
+     "hinweis": "weltweit ohne Höchstdauer, solange Hauptwohnsitz in Deutschland"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "pruefen": true,
+     "fundstelle": "A 3.1.5",
+     "hinweis": "Regress aus gesetzlichem Forderungsübergang versichert"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 1.5.32"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A 1.5.33",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A 1.7.2",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt; versichertes Interesse entfällt mit dem Tod"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "kein Verzicht geregelt, gesetzliches Kündigungsrecht nach § 111 VVG bleibt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis, Classic und PLUS in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle im Bedingungswerk"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "adac-phv-exklusiv",
    "gesellschaft": "adac-versicherung",
    "anbieter": "ADAC",
