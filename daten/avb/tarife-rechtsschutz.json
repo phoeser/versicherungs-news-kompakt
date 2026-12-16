@@ -1132,6 +1132,482 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "verti-rechtsschutz",
+   "gesellschaft": "verti-versicherung",
+   "anbieter": "Verti",
+   "produkt": "Privat-, Berufs- und Verkehrs-Rechtsschutz",
+   "tarif": "Rechtsschutz",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.verti.de/info/legal/arb_prs.pdf",
+    "dokument": "Verti Allgemeine Bedingungen für die Rechtsschutzversicherung (ARB, Stand 05/2021) mit Tarifbestimmungen",
+    "stand": "2021-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "§ 2 b",
+     "hinweis": "Wartezeit 6 Monate"
+    },
+    "aufhebungsvertrag": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": false,
+     "fundstelle": "§ 2 f",
+     "hinweis": "erst ab Sozialgericht"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": false,
+     "fundstelle": "§ 2 e",
+     "hinweis": "erst ab Gericht"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "§ 2 g bb, cc"
+    },
+    "vorsatz_straf": {
+     "wert": false,
+     "fundstelle": "§ 2 i",
+     "hinweis": "reine Vorsatzdelikte nicht gedeckt"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "§ 2 l"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "§ 2 k",
+     "hinweis": "Beratung"
+    },
+    "internet": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "urheberrecht": {
+     "wert": true,
+     "fundstelle": "§ 2 n",
+     "hinweis": "Beratung bei Abmahnung bis 200 €/Jahr"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "§ 5 a",
+     "hinweis": "bis 1.000 €"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "§ 6",
+     "hinweis": "außerhalb Europas bis 3 Monate Aufenthalt"
+    },
+    "deckungssumme": {
+     "wert": 1000000,
+     "fundstelle": "Tarifbestimmungen"
+    },
+    "strafkaution": {
+     "wert": 100000,
+     "fundstelle": "Tarifbestimmungen"
+    },
+    "ausland_summe": {
+     "wert": 50000,
+     "fundstelle": "§ 6 (2)"
+    },
+    "selbstbeteiligung": {
+     "wert": 150,
+     "fundstelle": "Tarifbestimmungen",
+     "hinweis": "150, 300 oder 600 € wählbar"
+    },
+    "wartezeit": {
+     "wert": 6,
+     "fundstelle": "§ 4",
+     "hinweis": "Arbeitsrecht 6 Monate, sonst 3 Monate"
+    },
+    "baurisiko": {
+     "wert": false,
+     "fundstelle": "§ 3 (1) d"
+    },
+    "kapitalanlage": {
+     "wert": false,
+     "fundstelle": "§ 3 (2) f",
+     "hinweis": "ausgeschlossen außer Lebens-, Renten- und Sparverträgen"
+    },
+    "vorvertraglich": {
+     "wert": true,
+     "fundstelle": "§ 4 a",
+     "hinweis": "Versichererwechsel bei lückenlosem Schutz"
+    },
+    "kostenminderung": {
+     "wert": false,
+     "fundstelle": "§ 17 (1) c bb",
+     "hinweis": "Kosten möglichst gering halten"
+    },
+    "scheidung": {
+     "wert": false,
+     "fundstelle": "§ 3 (2) g",
+     "hinweis": "Familienrecht außer Beratung ausgeschlossen"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "§ 2 m",
+     "hinweis": "JurLine"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "wartezeit_verzicht": {
+     "wert": true,
+     "fundstelle": "Tarifbestimmungen",
+     "hinweis": "bei nahtloser Vorversicherung mit Nachweis"
+    },
+    "stichentscheid": {
+     "wert": true,
+     "fundstelle": "§ 3 a"
+    },
+    "sb_rueckstufung": {
+     "wert": true,
+     "fundstelle": "§ 5 (3) c",
+     "hinweis": "keine SB bei Familien-, JurLine- und Internetberatung"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "§ 13",
+     "hinweis": "Kündigung erst ab zwei Fällen in 12 Monaten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ARB mit Tarifbestimmungen in einem Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "adac-rechtsschutz-grundschutz",
+   "gesellschaft": "adac-versicherung",
+   "anbieter": "ADAC",
+   "produkt": "Rechtsschutz Privat, Beruf, Verkehr",
+   "tarif": "Grundschutz",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.adac.de/-/media/pdf/versicherungen/brs/verbraucherinfo_rechtschutzversicherung.pdf",
+    "dokument": "ADAC Rechtsschutz Verbraucherinformation, ADAC RB 2018 (Stand 01.03.2022), Grundschutz und Premium + Tarifseite adac.de",
+    "stand": "2022-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 2"
+    },
+    "aufhebungsvertrag": {
+     "wert": false,
+     "fundstelle": "Teil B Nr. 2a",
+     "hinweis": "nicht versichert"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": false,
+     "fundstelle": "Teil B Nr. 6",
+     "hinweis": "erst ab Gericht"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": false,
+     "fundstelle": "Teil B Nr. 5",
+     "hinweis": "erst ab Gericht"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 7",
+     "hinweis": "erst ab Gericht"
+    },
+    "vorsatz_straf": {
+     "wert": false,
+     "fundstelle": "Teil B Nr. 8",
+     "hinweis": "nur vorsätzlich begehbare Vergehen nicht versichert"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 12"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 11a",
+     "hinweis": "Erstberatung bis 250 €"
+    },
+    "internet": {
+     "wert": false,
+     "fundstelle": "Tarifseite",
+     "hinweis": "nicht versichert"
+    },
+    "urheberrecht": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 11d",
+     "hinweis": "Erstberatung bis 250 €"
+    },
+    "mediation": {
+     "wert": false,
+     "fundstelle": "Tarifseite; Teil B Nr. 11a",
+     "pruefen": true,
+     "hinweis": "nur Premium"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Tarifseite",
+     "hinweis": "außerhalb Europas bis 300.000 €"
+    },
+    "deckungssumme": {
+     "wert": 999999999,
+     "fundstelle": "Tarifseite",
+     "hinweis": "unbegrenzt in Europa"
+    },
+    "strafkaution": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "ausland_summe": {
+     "wert": 300000,
+     "fundstelle": "Tarifseite"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Tarifseite",
+     "hinweis": "ohne, 150 € oder 250 € wählbar"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "Teil A",
+     "hinweis": "Verkehr ohne Wartezeit"
+    },
+    "baurisiko": {
+     "wert": false,
+     "fundstelle": "Teil B Nr. 2 (2)"
+    },
+    "kapitalanlage": {
+     "wert": false,
+     "fundstelle": "Teil B Nr. 3 (1) bb",
+     "hinweis": "ausgeschlossen"
+    },
+    "vorvertraglich": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "scheidung": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "nur Beratung Familienrecht"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 1 (2)",
+     "hinweis": "telefonische oder Online-Erstberatung"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "stichentscheid": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "sb_rueckstufung": {
+     "wert": true,
+     "fundstelle": "Teil A",
+     "hinweis": "SB sinkt bis zum Wegfall bei schadenfreiem Verlauf"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "Teil A",
+     "hinweis": "Kündigung erst ab zwei Fällen in 12 Monaten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "Tarifseite ohne vollständige Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "adac-rechtsschutz-premium",
+   "gesellschaft": "adac-versicherung",
+   "anbieter": "ADAC",
+   "produkt": "Rechtsschutz Privat, Beruf, Verkehr",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.adac.de/-/media/pdf/versicherungen/brs/verbraucherinfo_rechtschutzversicherung.pdf",
+    "dokument": "ADAC Rechtsschutz Verbraucherinformation, ADAC RB 2018 (Stand 01.03.2022), Grundschutz und Premium + Tarifseite adac.de",
+    "stand": "2022-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 2"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 2a",
+     "hinweis": "bis 1.000 € ohne Rechtsschutzfall"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 6",
+     "hinweis": "ab außergerichtlichem Verfahren"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 5",
+     "hinweis": "ab außergerichtlichem Verfahren"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 7",
+     "hinweis": "ab außergerichtlichem Verfahren"
+    },
+    "vorsatz_straf": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 8",
+     "hinweis": "bis zur rechtskräftigen Vorsatzverurteilung"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 12"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 11a",
+     "hinweis": "bis 1.000 €"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "Tarifseite",
+     "pruefen": true,
+     "hinweis": "Premiumleistung"
+    },
+    "urheberrecht": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 11d",
+     "hinweis": "bis 1.000 €"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "Tarifseite; Teil B Nr. 11a",
+     "hinweis": "bis 1.000 € je Fall"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Tarifseite",
+     "hinweis": "außerhalb Europas bis 300.000 €"
+    },
+    "deckungssumme": {
+     "wert": 999999999,
+     "fundstelle": "Tarifseite",
+     "hinweis": "unbegrenzt in Europa"
+    },
+    "strafkaution": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "ausland_summe": {
+     "wert": 300000,
+     "fundstelle": "Tarifseite"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Tarifseite",
+     "hinweis": "ohne, 150 € oder 250 € wählbar"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "Teil A",
+     "hinweis": "Verkehr ohne Wartezeit"
+    },
+    "baurisiko": {
+     "wert": false,
+     "fundstelle": "Teil B Nr. 2 (2)"
+    },
+    "kapitalanlage": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 3 (1) bb",
+     "hinweis": "bis 10.000 € je Fall"
+    },
+    "vorvertraglich": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "scheidung": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "nur Beratung Familienrecht"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "Teil B Nr. 1 (2)",
+     "hinweis": "telefonische oder Online-Erstberatung"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "stichentscheid": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "sb_rueckstufung": {
+     "wert": true,
+     "fundstelle": "Teil A",
+     "hinweis": "SB sinkt bis zum Wegfall bei schadenfreiem Verlauf"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "Teil A",
+     "hinweis": "Kündigung erst ab zwei Fällen in 12 Monaten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "Tarifseite ohne vollständige Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
