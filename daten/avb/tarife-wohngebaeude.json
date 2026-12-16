@@ -1,0 +1,1463 @@
+{
+ "sparte": "wohngebaeude",
+ "stand": "2026-12-16",
+ "tarife": [
+  {
+   "id": "mecklenburgische-wohngebaeude-grunddeckung",
+   "gesellschaft": "mecklenburgische-versicherung",
+   "anbieter": "Mecklenburgische",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Grunddeckung",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/wohngebaeudeversicherung_vertragsinformationen.pdf",
+    "dokument": "Mecklenburgische Wohngebäudeversicherung, Vertragsinformationen 84-VG1-0725 (VGB 2023, Leistungsübersicht S. 10–11)",
+    "stand": "2025-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Nr. 8; A 3.3",
+     "hinweis": "bis 5.000 €"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "Nr. 50",
+     "hinweis": "nur Komfortdeckung"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "Nr. 52",
+     "hinweis": "nur Komfortdeckung"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "Nr. 47; A 7.6.1.3",
+     "hinweis": "nur wenn beantragt; Baustein Photovoltaikanlagen plus"
+    },
+    "waermepumpe": {
+     "wert": false,
+     "fundstelle": "Nr. 2",
+     "hinweis": "Wärmepumpe nicht versichert, Wallbox in Sammelposition 10.000 €"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "Nr. 45–46; A 7.6.1",
+     "hinweis": "Garagen, Carports und Nebengebäude über 20 m² nur wenn beantragt; kleine Nebengebäude in Sammelposition 10.000 €"
+    },
+    "verstopfung": {
+     "wert": false,
+     "fundstelle": "Nr. 37; A 12.6",
+     "hinweis": "nur bei ersatzpflichtigem Leitungswasserschaden"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "Nr. 12; A 4.2",
+     "hinweis": "innenliegende Regenrohre"
+    },
+    "tierbiss": {
+     "wert": false,
+     "fundstelle": "Nr. 34",
+     "hinweis": "nur Komfortdeckung"
+    },
+    "graffiti": {
+     "wert": false,
+     "fundstelle": "Nr. 32",
+     "hinweis": "nur Komfortdeckung"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Nr. 10; A 3.10.2",
+     "hinweis": "bis 250 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Nr. 7; A 3.11"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Nr. 7; A 3.7",
+     "hinweis": "nicht durch Fahrzeuge des Versicherungsnehmers oder Bewohners"
+    },
+    "baeume": {
+     "wert": false,
+     "fundstelle": "Nr. 39",
+     "hinweis": "nur Komfortdeckung"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Nr. 44; A 5.4",
+     "hinweis": "nur wenn beantragt"
+    },
+    "mietausfall": {
+     "wert": 12,
+     "fundstelle": "Nr. 43; A 13.1"
+    },
+    "aufraeumkosten": {
+     "wert": 10,
+     "fundstelle": "Nr. 22; A 12.1"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "Nr. 5; A 14.1.1.2",
+     "hinweis": "ohne Betragsgrenze"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 1.25,
+     "fundstelle": "Nr. 8; A 3.3",
+     "hinweis": "5.000 €"
+    },
+    "hotelkosten": {
+     "wert": 100,
+     "fundstelle": "Nr. 24; A 12.3",
+     "hinweis": "100 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 0,
+     "fundstelle": "Nr. 41",
+     "hinweis": "kein Verzicht"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A 15.2.1",
+     "hinweis": "bei Wert 1914 bzw. Gleitendem Neuwert Plus"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A 19.10",
+     "hinweis": "Höhe laut Antrag/Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt (nur Mehrkosten durch Technologiefortschritt, A 14.1.1.1)"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "A 19.12",
+     "hinweis": "nur Regelung bei unklarer Zuständigkeit"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Nr. 6; A 14.1.1.4"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B 2.2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen teils in Klauseln (PK)"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht Grund-/Komfortdeckung"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "mecklenburgische-wohngebaeude-komfortdeckung",
+   "gesellschaft": "mecklenburgische-versicherung",
+   "anbieter": "Mecklenburgische",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Komfortdeckung",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/wohngebaeudeversicherung_vertragsinformationen.pdf",
+    "dokument": "Mecklenburgische Wohngebäudeversicherung, Vertragsinformationen 84-VG1-0725 (VGB 2023, Leistungsübersicht S. 10–11)",
+    "stand": "2025-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Nr. 8; A 3.3"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "Nr. 50; PK 7262",
+     "hinweis": "bis 5.000 €"
+    },
+    "rohre_ausserhalb": {
+     "wert": true,
+     "fundstelle": "Nr. 52; PK 7623",
+     "hinweis": "bis 5.000 €"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "Nr. 47; A 7.6.1.3",
+     "hinweis": "nur wenn beantragt; Baustein Photovoltaikanlagen plus"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "Nr. 2; PK 7267",
+     "hinweis": "Wärmepumpe bis 25.000 €, Wallbox in Sammelposition 50.000 €"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "Nr. 45–46; A 7.6.1",
+     "hinweis": "Garagen, Carports und Nebengebäude über 20 m² nur wenn beantragt; kleine Nebengebäude in Sammelposition 50.000 €"
+    },
+    "verstopfung": {
+     "wert": true,
+     "fundstelle": "Nr. 51; PK 7167",
+     "hinweis": "Ableitungsrohre auf dem Grundstück bis 500 €"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "Nr. 12; A 4.2",
+     "hinweis": "innenliegende Regenrohre"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "Nr. 34; PK 7768",
+     "hinweis": "Marder und Waschbären bis 5.000 €"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "Nr. 32; PK 7366",
+     "hinweis": "bis 2.500 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Nr. 10; A 3.10.2",
+     "hinweis": "bis 2.500 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Nr. 7; A 3.11"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Nr. 7; A 3.7",
+     "hinweis": "nicht durch Fahrzeuge des Versicherungsnehmers oder Bewohners"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "Nr. 39; PK 7363",
+     "hinweis": "bis 5.000 €, Wiederbepflanzung bis 5.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Nr. 44; A 5.4",
+     "hinweis": "nur wenn beantragt"
+    },
+    "mietausfall": {
+     "wert": 24,
+     "fundstelle": "Nr. 43; A 13.1"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "Nr. 22; A 12.1"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "Nr. 5; A 14.1.1.2",
+     "hinweis": "ohne Betragsgrenze"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 5000,
+     "fundstelle": "Nr. 50; PK 7262"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Nr. 8; A 3.3",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Nr. 24; A 12.3",
+     "hinweis": "200 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Nr. 41; PK 7850",
+     "hinweis": "Obliegenheitsverletzungen nur bis 2.500 € Schaden (PK 7851)"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A 15.2.1",
+     "hinweis": "bei Wert 1914 bzw. Gleitendem Neuwert Plus"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A 19.10",
+     "hinweis": "Höhe laut Antrag/Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt (nur Mehrkosten durch Technologiefortschritt, A 14.1.1.1)"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "A 19.12",
+     "hinweis": "nur Regelung bei unklarer Zuständigkeit"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Nr. 6; A 14.1.1.4"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B 2.2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen teils in Klauseln (PK)"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht Grund-/Komfortdeckung"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "interlloyd-wohngebaeude-classic",
+   "gesellschaft": "interlloyd-versicherung-ag",
+   "anbieter": "Interlloyd",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Classic",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.interlloyd.de/medien/pdf/service/leistungsvergleiche/interlloyd_wohngebäude_leistungsübersicht_konzeptvergleich_02.2025.pdf",
+    "dokument": "Interlloyd Wohngebäude Leistungsübersicht Konzeptvergleich 02.2025 (Bedingungen IL118 01.2025)",
+    "stand": "2025-02",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "nicht versichert"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "nur soweit beantragt und in der Versicherungssumme enthalten"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Wärmepumpen, Wallboxen, Balkonkraftwerke"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "nur soweit beantragt"
+    },
+    "verstopfung": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "regenfallrohre": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "tierbiss": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "graffiti": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "baeume": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "nur als Baustein"
+    },
+    "mietausfall": {
+     "wert": 12,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "aufraeumkosten": {
+     "wert": null,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "versichert, Grenze in der Übersicht nicht genannt"
+    },
+    "mehrkosten_behoerde": {
+     "wert": null,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "versichert, Grenze in der Übersicht nicht genannt"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "keine eigene Grenze genannt"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "100 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "keine Kürzung bei Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Summenmodell"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "ohne Selbstbehalt wählbar, sonst 500/1.000 € oder flexibel"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "GDV-Musterbedingungen 05/2022, Arbeitskreis 10/2022"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "bis 3 % Wert 1914"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "IL118 A2-2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Bedingungswerk IL118 für alle Konzepte"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Konzeptvergleich mit allen Konzepten"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "interlloyd-wohngebaeude-protect",
+   "gesellschaft": "interlloyd-versicherung-ag",
+   "anbieter": "Interlloyd",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Protect Plus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.interlloyd.de/medien/pdf/service/leistungsvergleiche/interlloyd_wohngebäude_leistungsübersicht_konzeptvergleich_02.2025.pdf",
+    "dokument": "Interlloyd Wohngebäude Leistungsübersicht Konzeptvergleich 02.2025 (Bedingungen IL118 01.2025)",
+    "stand": "2025-02",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "nach Dichtheitsprüfung"
+    },
+    "rohre_ausserhalb": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "nur soweit beantragt und in der Versicherungssumme enthalten"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Wärmepumpen, Wallboxen, Balkonkraftwerke"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "nur soweit beantragt"
+    },
+    "verstopfung": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "bis 1.000 €"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Marderbiss"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Selbstbehalt 250 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "nur nach Blitz und Sturm, bis 5.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "nur als Baustein"
+    },
+    "mietausfall": {
+     "wert": 24,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "aufraeumkosten": {
+     "wert": null,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "versichert, Grenze in der Übersicht nicht genannt"
+    },
+    "mehrkosten_behoerde": {
+     "wert": null,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "versichert, Grenze in der Übersicht nicht genannt"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 400000,
+     "fundstelle": "Konzeptvergleich",
+     "pruefen": true,
+     "hinweis": "keine Grenze in der Übersicht genannt"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "keine eigene Grenze genannt"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "100 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "keine Kürzung bei Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Summenmodell"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "ohne Selbstbehalt wählbar, sonst 500/1.000 € oder flexibel"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "GDV-Musterbedingungen 05/2022, Arbeitskreis 10/2022"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "bis 3 % Wert 1914"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "IL118 A2-2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Bedingungswerk IL118 für alle Konzepte"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Konzeptvergleich mit allen Konzepten"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "interlloyd-wohngebaeude-eurosecure",
+   "gesellschaft": "interlloyd-versicherung-ag",
+   "anbieter": "Interlloyd",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Eurosecure Plus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.interlloyd.de/medien/pdf/service/leistungsvergleiche/interlloyd_wohngebäude_leistungsübersicht_konzeptvergleich_02.2025.pdf",
+    "dokument": "Interlloyd Wohngebäude Leistungsübersicht Konzeptvergleich 02.2025 (Bedingungen IL118 01.2025)",
+    "stand": "2025-02",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Gebäude bis 30 Jahre oder nach Dichtheitsprüfung"
+    },
+    "rohre_ausserhalb": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "bis 50.000 €"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Wärmepumpen, Wallboxen, Balkonkraftwerke"
+    },
+    "nebengebaeude": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "bis 25.000 €"
+    },
+    "verstopfung": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Marderbiss, Wildsäuger bis 5.000 €"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "nur als Baustein"
+    },
+    "mietausfall": {
+     "wert": 36,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "aufraeumkosten": {
+     "wert": null,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "versichert, Grenze in der Übersicht nicht genannt"
+    },
+    "mehrkosten_behoerde": {
+     "wert": null,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "versichert, Grenze in der Übersicht nicht genannt"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 400000,
+     "fundstelle": "Konzeptvergleich",
+     "pruefen": true,
+     "hinweis": "keine Grenze in der Übersicht genannt"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "keine eigene Grenze genannt"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "keine Kürzung bei Herbeiführung; Obliegenheiten bis 10.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Wohnflächenmodell"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "ohne Selbstbehalt wählbar, sonst 500/1.000 € oder flexibel"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "GDV-Musterbedingungen 05/2022, Arbeitskreis 10/2022"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "bis 100.000 €"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "IL118 A2-2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Bedingungswerk IL118 für alle Konzepte"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Konzeptvergleich mit allen Konzepten"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "interlloyd-wohngebaeude-infinitus",
+   "gesellschaft": "interlloyd-versicherung-ag",
+   "anbieter": "Interlloyd",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Infinitus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.interlloyd.de/medien/pdf/service/leistungsvergleiche/interlloyd_wohngebäude_leistungsübersicht_konzeptvergleich_02.2025.pdf",
+    "dokument": "Interlloyd Wohngebäude Leistungsübersicht Konzeptvergleich 02.2025 (Bedingungen IL118 01.2025)",
+    "stand": "2025-02",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Gebäude bis 30 Jahre oder nach Dichtheitsprüfung"
+    },
+    "rohre_ausserhalb": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Wärmepumpen, Wallboxen, Balkonkraftwerke"
+    },
+    "nebengebaeude": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "bis 25.000 €"
+    },
+    "verstopfung": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Marderbiss, Wildsäuger bis 10.000 €"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "nur als Baustein; unbenannte Gefahren mitversichert"
+    },
+    "mietausfall": {
+     "wert": 36,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "aufraeumkosten": {
+     "wert": null,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "versichert, Grenze in der Übersicht nicht genannt"
+    },
+    "mehrkosten_behoerde": {
+     "wert": null,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "versichert, Grenze in der Übersicht nicht genannt"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 400000,
+     "fundstelle": "Konzeptvergleich",
+     "pruefen": true,
+     "hinweis": "keine Grenze in der Übersicht genannt"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "keine eigene Grenze genannt"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "mit Verpflegung 20 € je Tag und Person"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "keine Kürzung bei Herbeiführung; Obliegenheiten bis 50.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Wohnflächenmodell"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "ohne Selbstbehalt wählbar, sonst 500/1.000 € oder flexibel"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "GDV-Musterbedingungen 05/2022, Arbeitskreis 10/2022"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "Besitzstands- und Best-Leistungs-Garantie"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Konzeptvergleich",
+     "hinweis": "bis 150.000 €"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "IL118 A2-2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Bedingungswerk IL118 für alle Konzepte"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Konzeptvergleich mit allen Konzepten"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "alte-leipziger-wohngebaeude-compact",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "compact",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.hallesche.de/deklarationsvergleich-wohngebaeude-pp142.pdf",
+    "dokument": "Alte Leipziger Kurzübersicht/Deklarationsvergleich Wohngebäude pp142 (07.2025)",
+    "stand": "2025-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "pp142"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "pp142",
+     "pruefen": true,
+     "hinweis": "in der Übersicht nicht gesondert ausgewiesen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "pp142",
+     "hinweis": "Wärmepumpe außerhalb des Gebäudes und Wallbox"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "pp142",
+     "pruefen": true,
+     "hinweis": "in der Übersicht nicht ausgewiesen"
+    },
+    "verstopfung": {
+     "wert": false,
+     "fundstelle": "pp142"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "tierbiss": {
+     "wert": false,
+     "fundstelle": "pp142"
+    },
+    "graffiti": {
+     "wert": false,
+     "fundstelle": "pp142"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "pp142",
+     "hinweis": "bis 500 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "pp142",
+     "hinweis": "bis 500 €"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "baeume": {
+     "wert": false,
+     "fundstelle": "pp142"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "pp142",
+     "hinweis": "nur als Paket"
+    },
+    "mietausfall": {
+     "wert": 6,
+     "fundstelle": "pp142"
+    },
+    "aufraeumkosten": {
+     "wert": 25.0,
+     "fundstelle": "pp142",
+     "hinweis": "bis 100.000 €"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "pp142",
+     "hinweis": "keine Grenze genannt"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "pp142",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "hotelkosten": {
+     "wert": 120,
+     "fundstelle": "pp142"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "pp142",
+     "hinweis": "keine Kürzung bei Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": false,
+     "fundstelle": "pp142",
+     "pruefen": true,
+     "hinweis": "nur bei Schäden bis 1.000 €"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "hinweis": "in der Übersicht nicht genannt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "pp142",
+     "hinweis": "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "pp142"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "in der Übersicht nicht genannt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Klauseln je Tarif in eigenen Werken (pp750/pp751)"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Deklarationsvergleich aller Tarife"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "alte-leipziger-wohngebaeude-classic",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "classic",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.hallesche.de/deklarationsvergleich-wohngebaeude-pp142.pdf",
+    "dokument": "Alte Leipziger Kurzübersicht/Deklarationsvergleich Wohngebäude pp142 (07.2025)",
+    "stand": "2025-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "pp142",
+     "hinweis": "bis 5.000 €"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "pp142",
+     "pruefen": true,
+     "hinweis": "in der Übersicht nicht gesondert ausgewiesen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "pp142",
+     "hinweis": "Wärmepumpe außerhalb des Gebäudes und Wallbox"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "pp142",
+     "pruefen": true,
+     "hinweis": "in der Übersicht nicht ausgewiesen"
+    },
+    "verstopfung": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "tierbiss": {
+     "wert": false,
+     "fundstelle": "pp142"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "pp142",
+     "hinweis": "bis 10.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "pp142",
+     "hinweis": "nur als Paket"
+    },
+    "mietausfall": {
+     "wert": 24,
+     "fundstelle": "pp142"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "pp142",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "pp142",
+     "hinweis": "keine Grenze genannt"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 5000,
+     "fundstelle": "pp142"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "pp142",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "pp142"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "pp142",
+     "hinweis": "keine Kürzung bei Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": false,
+     "fundstelle": "pp142",
+     "pruefen": true,
+     "hinweis": "nur bei Schäden bis 3.000 €"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "hinweis": "in der Übersicht nicht genannt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "pp142",
+     "hinweis": "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "pp142"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "in der Übersicht nicht genannt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Klauseln je Tarif in eigenen Werken (pp750/pp751)"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Deklarationsvergleich aller Tarife"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "alte-leipziger-wohngebaeude-comfort",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "comfort",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.hallesche.de/deklarationsvergleich-wohngebaeude-pp142.pdf",
+    "dokument": "Alte Leipziger Kurzübersicht/Deklarationsvergleich Wohngebäude pp142 (07.2025)",
+    "stand": "2025-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "pp142",
+     "hinweis": "bis 20.000 € (Einfamilienhaus)"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "pp142",
+     "pruefen": true,
+     "hinweis": "in der Übersicht nicht gesondert ausgewiesen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "pp142",
+     "hinweis": "Wärmepumpe außerhalb des Gebäudes und Wallbox"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "pp142",
+     "pruefen": true,
+     "hinweis": "in der Übersicht nicht ausgewiesen"
+    },
+    "verstopfung": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "pp142",
+     "hinweis": "Wildtiere an Elektrik und Dämmung bis 10.000 €"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "pp142",
+     "hinweis": "bis 30.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "pp142",
+     "hinweis": "nur als Paket"
+    },
+    "mietausfall": {
+     "wert": 36,
+     "fundstelle": "pp142"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "pp142",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "pp142",
+     "hinweis": "keine Grenze genannt"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 20000,
+     "fundstelle": "pp142"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "pp142",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "pp142"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "pp142",
+     "hinweis": "keine Kürzung bei Herbeiführung; Obliegenheiten bis 5.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": false,
+     "fundstelle": "pp142",
+     "pruefen": true,
+     "hinweis": "nur bei Schäden bis 5.000 €"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "hinweis": "in der Übersicht nicht genannt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "pp142",
+     "hinweis": "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "pp142",
+     "hinweis": "Vorversicherungsgarantie"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "pp142"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "in der Übersicht nicht genannt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Klauseln je Tarif in eigenen Werken (pp750/pp751)"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Deklarationsvergleich aller Tarife"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
