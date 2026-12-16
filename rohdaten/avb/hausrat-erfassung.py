@@ -681,6 +681,49 @@ def si(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+# ---- BarmeniaGothaer / Gothaer Privat Kompakt Hausrat Klassik/Plus/Premium (artNr 216997/216998/216999, Stand 03/2024) ----
+GTH_SRC = dict(url="https://www.barmeniagothaer.de/hausratversicherung/",
+               dokument="Gothaer Kundeninformationen und Versicherungsbedingungen Privat Kompakt Hausratversicherung Klassik (216997), Plus (216998), Premium (216999), Bedingungsstand 03/2024; Produkttabelle barmeniagothaer.de", stand="2026-06", abgerufen="2026-12-16")
+def gth(st):
+    i = ["klassik", "plus", "premium"].index(st)
+    L = lambda *a: a[i]; TT = "Produkttabelle"; V = "Privat Kompakt Hausrat " + L("Klassik", "Plus", "Premium")
+    return {
+     "ueberspannung": (True, TT, None),
+     "fahrrad": (i == 2, V + " B1-4.4.11" if i == 2 else V, L("einfacher Fahrraddiebstahl nicht versichert", "einfacher Fahrraddiebstahl nicht versichert", "einfacher Diebstahl bis zur Versicherungssumme, Schloss erforderlich")),
+     "diebstahl_kfz": (True, V + " B1-4.4", L("bis 2.000 €, ohne Wertsachen", "bis 3.000 €, ohne Wertsachen", "bis 25.000 €")),
+     "einfacher_diebstahl": (True, V + " B1-4.4", L("Gartenmöbel/-geräte vom Grundstück bis 2.000 €", "Gartenmöbel/-geräte vom Grundstück bis 5.000 €", "Gartenmöbel/-geräte vom Grundstück bis zur VS")),
+     "trickdiebstahl": (True, TT, L("bis 2.000 €", "bis 5.000 €", "bis 10.000 €")),
+     "phishing": (False, V, "nur mit Baustein InternetSchutz"),
+     "kartenmissbrauch": (True, V + " B1-14", L("bis 2.000 €", "bis 3.000 €", "bis 5.000 €")),
+     "sengschaeden": (True, TT, None),
+     "rauch_russ": (True, V + " B1-3.6", None),
+     "anprall": (True, V + " B1-3.8/3.9", "Luftfahrzeuge und sonstige Fahrzeuge"),
+     "aquarium_wasserbett": (True, TT, None),
+     "gefriergut": (True, V + " B1-14", "auch nach technischem Defekt"),
+     "rueckreise": (True, V + " B1-14", L("bis 5.000 €, ab 5.000 € Schaden", "bis 10.000 €", "bis zur VS, ab 5.000 € Schaden")),
+     "elementar": (False, V + " B1-6.4", "nur wenn vereinbart"),
+     "wertsachen": (L(30, 40, 100), TT, L(None, None, "bis zur Versicherungssumme")),
+     "bargeld": (L(3000, 4000, 5000), TT, None),
+     "fahrrad_summe": L(("entfaellt", None, None), ("entfaellt", None, None), (100, V + " B1-4.4.11", "bis zur Versicherungssumme")),
+     "ueberspannung_summe": (100, TT, "keine eigene Grenze"),
+     "aussenversicherung": (L(30, 30, 100), V + " B1-13", "weltweit"),
+     "aussen_dauer": (L(6, 12, 18), V + " B1-13", None),
+     "hotelkosten": (L(200, 365, 400), TT, "bis 200 € je Tag"),
+     "diebstahl_kfz_summe": (L(2000, 3000, 25000), TT, None),
+     "grobe_fahrlaessigkeit": (100, TT, "Verzicht auf Leistungskürzung bei grob fahrlässiger Herbeiführung"),
+     "unterversicherungsverzicht": (True, V + " B1-15", None),
+     "fahrrad_nachtzeit": L(("entfaellt", None, None), ("entfaellt", None, None), (True, V + " B1-4.4.11", "ohne Nachtzeitklausel")),
+     "selbstbehalt": (0, None, "keine Selbstbeteiligung im Standard"),
+     "innovationsklausel": (True, V + " Garantien", "Innovationsklausel"),
+     "mindeststandard_garantie": (True, V + " Garantien", "Bedingungsgarantien (GDV-Muster und Arbeitskreis)"),
+     "besserstellung_vorversicherer": (i == 2, V + " B2-§ 4" if i == 2 else None, L(NG, NG, "Bestleistungs-Garantie und Wechselgarantie")),
+     "umzug": (3, V + " B1-16", "bis 3 Monate nach Umzugsbeginn"),
+     "kuendigungsverzicht": (False, V + " 8.3.1", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (False, None, "eigenes Bedingungswerk je Tarif"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht im Bedingungswerk und Produkttabelle"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -728,6 +771,9 @@ TARIFE = [
  T(id="signal-iduna-hausrat-pur", gesellschaft="signal-iduna-allgemeine", anbieter="SIGNAL IDUNA", produkt="Hausratversicherung", tarif="Pur", stufe="basis", quelle=SI_SRC, k=si("pur")),
  T(id="signal-iduna-hausrat-basis", gesellschaft="signal-iduna-allgemeine", anbieter="SIGNAL IDUNA", produkt="Hausratversicherung", tarif="Basis", stufe="komfort", quelle=SI_SRC, k=si("basis")),
  T(id="signal-iduna-hausrat-premium", gesellschaft="signal-iduna-allgemeine", anbieter="SIGNAL IDUNA", produkt="Hausratversicherung", tarif="Premium", stufe="premium", quelle=SI_SRC, k=si("premium")),
+ T(id="gothaer-hausrat-klassik", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Privat Kompakt Hausratversicherung", tarif="Klassik", stufe="basis", quelle=GTH_SRC, k=gth("klassik")),
+ T(id="gothaer-hausrat-plus", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Privat Kompakt Hausratversicherung", tarif="Plus", stufe="komfort", quelle=GTH_SRC, k=gth("plus")),
+ T(id="gothaer-hausrat-premium", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Privat Kompakt Hausratversicherung", tarif="Premium", stufe="premium", quelle=GTH_SRC, k=gth("premium")),
 ]
 
 def wandle(k):

@@ -7800,6 +7800,520 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "gothaer-hausrat-klassik",
+   "gesellschaft": "gothaer-allgemeine-ag",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Privat Kompakt Hausratversicherung",
+   "tarif": "Klassik",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.barmeniagothaer.de/hausratversicherung/",
+    "dokument": "Gothaer Kundeninformationen und Versicherungsbedingungen Privat Kompakt Hausratversicherung Klassik (216997), Plus (216998), Premium (216999), Bedingungsstand 03/2024; Produkttabelle barmeniagothaer.de",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Produkttabelle"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Privat Kompakt Hausrat Klassik",
+     "hinweis": "einfacher Fahrraddiebstahl nicht versichert"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Klassik B1-4.4",
+     "hinweis": "bis 2.000 €, ohne Wertsachen"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Klassik B1-4.4",
+     "hinweis": "Gartenmöbel/-geräte vom Grundstück bis 2.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Produkttabelle",
+     "hinweis": "bis 2.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Privat Kompakt Hausrat Klassik",
+     "hinweis": "nur mit Baustein InternetSchutz"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Klassik B1-14",
+     "hinweis": "bis 2.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Produkttabelle"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Klassik B1-3.6"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Klassik B1-3.8/3.9",
+     "hinweis": "Luftfahrzeuge und sonstige Fahrzeuge"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Produkttabelle"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Klassik B1-14",
+     "hinweis": "auch nach technischem Defekt"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Klassik B1-14",
+     "hinweis": "bis 5.000 €, ab 5.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Privat Kompakt Hausrat Klassik B1-6.4",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "wertsachen": {
+     "wert": 30,
+     "fundstelle": "Produkttabelle"
+    },
+    "bargeld": {
+     "wert": 3000,
+     "fundstelle": "Produkttabelle"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Produkttabelle",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 30,
+     "fundstelle": "Privat Kompakt Hausrat Klassik B1-13",
+     "hinweis": "weltweit"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "Privat Kompakt Hausrat Klassik B1-13"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Produkttabelle",
+     "hinweis": "bis 200 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 2000,
+     "fundstelle": "Produkttabelle"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Produkttabelle",
+     "hinweis": "Verzicht auf Leistungskürzung bei grob fahrlässiger Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Klassik B1-15"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Klassik Garantien",
+     "hinweis": "Innovationsklausel"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Klassik Garantien",
+     "hinweis": "Bedingungsgarantien (GDV-Muster und Arbeitskreis)"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "Privat Kompakt Hausrat Klassik B1-16",
+     "hinweis": "bis 3 Monate nach Umzugsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Privat Kompakt Hausrat Klassik 8.3.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "eigenes Bedingungswerk je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht im Bedingungswerk und Produkttabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "gothaer-hausrat-plus",
+   "gesellschaft": "gothaer-allgemeine-ag",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Privat Kompakt Hausratversicherung",
+   "tarif": "Plus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.barmeniagothaer.de/hausratversicherung/",
+    "dokument": "Gothaer Kundeninformationen und Versicherungsbedingungen Privat Kompakt Hausratversicherung Klassik (216997), Plus (216998), Premium (216999), Bedingungsstand 03/2024; Produkttabelle barmeniagothaer.de",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Produkttabelle"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Privat Kompakt Hausrat Plus",
+     "hinweis": "einfacher Fahrraddiebstahl nicht versichert"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Plus B1-4.4",
+     "hinweis": "bis 3.000 €, ohne Wertsachen"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Plus B1-4.4",
+     "hinweis": "Gartenmöbel/-geräte vom Grundstück bis 5.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Produkttabelle",
+     "hinweis": "bis 5.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Privat Kompakt Hausrat Plus",
+     "hinweis": "nur mit Baustein InternetSchutz"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Plus B1-14",
+     "hinweis": "bis 3.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Produkttabelle"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Plus B1-3.6"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Plus B1-3.8/3.9",
+     "hinweis": "Luftfahrzeuge und sonstige Fahrzeuge"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Produkttabelle"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Plus B1-14",
+     "hinweis": "auch nach technischem Defekt"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Plus B1-14",
+     "hinweis": "bis 10.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Privat Kompakt Hausrat Plus B1-6.4",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "wertsachen": {
+     "wert": 40,
+     "fundstelle": "Produkttabelle"
+    },
+    "bargeld": {
+     "wert": 4000,
+     "fundstelle": "Produkttabelle"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Produkttabelle",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 30,
+     "fundstelle": "Privat Kompakt Hausrat Plus B1-13",
+     "hinweis": "weltweit"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Privat Kompakt Hausrat Plus B1-13"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "Produkttabelle",
+     "hinweis": "bis 200 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 3000,
+     "fundstelle": "Produkttabelle"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Produkttabelle",
+     "hinweis": "Verzicht auf Leistungskürzung bei grob fahrlässiger Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Plus B1-15"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Plus Garantien",
+     "hinweis": "Innovationsklausel"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Plus Garantien",
+     "hinweis": "Bedingungsgarantien (GDV-Muster und Arbeitskreis)"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "Privat Kompakt Hausrat Plus B1-16",
+     "hinweis": "bis 3 Monate nach Umzugsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Privat Kompakt Hausrat Plus 8.3.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "eigenes Bedingungswerk je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht im Bedingungswerk und Produkttabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "gothaer-hausrat-premium",
+   "gesellschaft": "gothaer-allgemeine-ag",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Privat Kompakt Hausratversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.barmeniagothaer.de/hausratversicherung/",
+    "dokument": "Gothaer Kundeninformationen und Versicherungsbedingungen Privat Kompakt Hausratversicherung Klassik (216997), Plus (216998), Premium (216999), Bedingungsstand 03/2024; Produkttabelle barmeniagothaer.de",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Produkttabelle"
+    },
+    "fahrrad": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-4.4.11",
+     "hinweis": "einfacher Diebstahl bis zur Versicherungssumme, Schloss erforderlich"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-4.4",
+     "hinweis": "bis 25.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-4.4",
+     "hinweis": "Gartenmöbel/-geräte vom Grundstück bis zur VS"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Produkttabelle",
+     "hinweis": "bis 10.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Privat Kompakt Hausrat Premium",
+     "hinweis": "nur mit Baustein InternetSchutz"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-14",
+     "hinweis": "bis 5.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Produkttabelle"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-3.6"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-3.8/3.9",
+     "hinweis": "Luftfahrzeuge und sonstige Fahrzeuge"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Produkttabelle"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-14",
+     "hinweis": "auch nach technischem Defekt"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-14",
+     "hinweis": "bis zur VS, ab 5.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-6.4",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "wertsachen": {
+     "wert": 100,
+     "fundstelle": "Produkttabelle",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "bargeld": {
+     "wert": 5000,
+     "fundstelle": "Produkttabelle"
+    },
+    "fahrrad_summe": {
+     "wert": 100,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-4.4.11",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Produkttabelle",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 100,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-13",
+     "hinweis": "weltweit"
+    },
+    "aussen_dauer": {
+     "wert": 18,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-13"
+    },
+    "hotelkosten": {
+     "wert": 400,
+     "fundstelle": "Produkttabelle",
+     "hinweis": "bis 200 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 25000,
+     "fundstelle": "Produkttabelle"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Produkttabelle",
+     "hinweis": "Verzicht auf Leistungskürzung bei grob fahrlässiger Herbeiführung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-15"
+    },
+    "fahrrad_nachtzeit": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-4.4.11",
+     "hinweis": "ohne Nachtzeitklausel"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Premium Garantien",
+     "hinweis": "Innovationsklausel"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Premium Garantien",
+     "hinweis": "Bedingungsgarantien (GDV-Muster und Arbeitskreis)"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "Privat Kompakt Hausrat Premium B2-§ 4",
+     "hinweis": "Bestleistungs-Garantie und Wechselgarantie"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "Privat Kompakt Hausrat Premium B1-16",
+     "hinweis": "bis 3 Monate nach Umzugsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Privat Kompakt Hausrat Premium 8.3.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "eigenes Bedingungswerk je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht im Bedingungswerk und Produkttabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
