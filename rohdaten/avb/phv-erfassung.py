@@ -1973,6 +1973,53 @@ def vgh(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+def HM_SRC(v):
+    return dict(url=f"https://www.tchibo.de/documents/kundeninformation-phv-2025-{v}.pdf", dokument=f"HanseMerkur Allgemeine Versicherung AG, Kundeninformation Privat-Haftpflichtversicherung {v.replace('-', ' ').title()} (AVB § 1 ff.); Leistungsübersicht MS 290 06.25", stand="04/2025", abgerufen="2026-12-16")
+def hm(st):
+    k, pr, pp = st == "komfort", st == "premium", st == "premium-plus"
+    ds = {"komfort": 10, "premium": 20, "premium-plus": 50}[st]
+    return {
+     "deckungssumme": (ds, "Leistungsübersicht MS 290", None if k else "Personenschäden je Person max. 15 Mio. €"),
+     "forderungsausfall": (True, "§ 1 Forderungsausfalldeckung", "Höchstleistung 50.000 €" if pr else ("Höchstleistung 500.000 €" if pp else None)),
+     "forderungsausfall_mindestschaden": (2500 if k else 0, "§ 1 Forderungsausfalldeckung", None if k else "keine Mindestschadenhöhe"),
+     "forderungsausfall_vorsatz": (pp, "§ 1 Forderungsausfalldeckung", "auch vorsätzliches Handeln des Schädigers" if pp else "kein Schutz bei Vorsatz des Schädigers"),
+     "mietsachen_beweglich": (not k, "§ 1 Mietsachschäden", "nur Premium und Premium plus" if k else None),
+     "mietsachen_beweglich_summe": ("entfaellt", None, None) if k else ((30000, "§ 1 Mietsachschäden, Leistungsübersicht", None) if pr else (ds * 1000000, "§ 1 Mietsachschäden", "kein Sublimit, bis zur Deckungssumme")),
+     "mietsachen_immobilie": ("wohnraum" if k else "wohnraum+urlaub-inventar", "§ 1 Mietsachschäden", "Ferienunterkunfts-Inventar nur Premium und Premium plus" if k else None),
+     "gefaelligkeit": (True, "§ 1 Gefälligkeitshandlungen", None),
+     "deliktunfaehige_kinder": (True, "§ 1 deliktunfähige Personen", {"komfort": "bis 10.000 €", "premium": "bis 50.000 €", "premium-plus": "bis zur Deckungssumme"}[st]),
+     "deliktunfaehige_erwachsene": (True, "§ 1 deliktunfähige Personen", "alle versicherten Personen, z. B. Demenz"),
+     "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "§ 1 mitversicherte Kinder", "Wartezeit bis ein Jahr, Freiwilligendienste; bis 27 Jahre"),
+     "schluessel_privat": (True, "§ 1 Private Schlüssel", None),
+     "schluessel_beruflich": (True, "§ 1 Berufliche Schlüssel", None),
+     "schluessel_summe": ({"komfort": 10000, "premium": 100000, "premium-plus": ds * 1000000}[st], "§ 1 Schlüssel, Leistungsübersicht", "bis zur Deckungssumme" if pp else None),
+     "internet": (True, "§ 1 Übertragung elektronischer Daten", None),
+     "ehrenamt": (True, "§ 1 Ehrenamt und Freiwilligenarbeit", None),
+     "fremde_hunde_pferde": (True, "§ 1 Hüten fremder Hunde oder Pferde", None),
+     "immobilie_selbstgenutzt": (True, "§ 1 Haus- und Wohnungsbesitz", None),
+     "vermietung": (not k, "§ 1 Vermietung", "nur Premium und Premium plus" if k else ("einzelne Wohnräume, Einliegerwohnungen, Eigentumswohnungen" if pr else "auch Ein-, Doppel- und Reihenhäuser")),
+     "photovoltaik": (True, "§ 1 Photovoltaik- und Solaranlagen", "inkl. Steckersolargeräte"),
+     "vermoegensschaeden": (ds * 1000000, "§ 1 Vermögensschäden", "kein Sublimit, bis zur Deckungssumme"),
+     "selbstbehalt": (0, "§ 1 Selbstbeteiligung", "nur falls vereinbart (150 € wählbar)"),
+     "allmaehlichkeit": (True, "§ 1 Allmählichkeitsschäden", None),
+     "gewaesser": ("kleingebinde" if k else "kleingebinde+tank", "§ 1 Gewässerschäden", "Kleingebinde bis 200 l (gesamt 2.000 l)" + ("" if k else ("; Heizöltank bis 10.000 l" if pr else "; Heizöltank ohne Begrenzung"))),
+     "kfz_klein": (True, "§ 1 nicht versicherungspflichtige Kfz", None),
+     "fremde_kfz": (pp, "§ 1 Mallorca-Police" if pp else None, None if pp else "Mallorca-Deckung nur Premium plus"),
+     "drohnen": (True, "§ 1 Luftfahrzeuge", {"komfort": "bis 250 g", "premium": "bis 500 g", "premium-plus": "bis 5 kg"}[st]),
+     "wassersport": (True, "§ 1 Segel- und Wasserfahrzeuge", "eigene Segelboote ohne Motor nur Premium und Premium plus" if k else None),
+     "ausland": ({"komfort": 1, "premium": 3, "premium-plus": 5}[st], "§ 1 Auslandsaufenthalt", "Europa unbegrenzt"),
+     "regress_angehoerige": (True, "§ 1 Regressansprüche", "Regress von Sozialversicherungsträgern u. a. bei Personenschäden unter Mitversicherten"),
+     "besserstellung_vorversicherer": (True, "§ 1 Besitzstandsgarantie", "Vorversicherergarantie") if pp else (False, None, "im Bedingungswerk nicht geregelt"),
+     "innovationsklausel": (True, "§ 1 Innovationsgarantie", None),
+     "mindeststandard_garantie": (True, "§ 1 Musterbedingungen", "Abweichungen von GDV-Musterbedingungen nur zum Vorteil"),
+     "vorsorge": ("bis-deckungssumme", "§ 1 Vorsorgeversicherung", f"bis {ds} Mio. €"),
+     "fortsetzung_tod": (False, "§ 1 Nachversicherung", "bis zur nächsten Beitragsfälligkeit"),
+     "kuendigungsverzicht": (False, "§ 7 Kündigung nach Versicherungsfall", "beide Seiten können kündigen"),
+     "transparenz_ein_werk": (True, None, "eine Kundeninformation je Tarif"),
+     "transparenz_uebersicht": (True, "Leistungsübersicht MS 290", None),
+     "transparenz_verstaendlich": ("gut", None, "persönliche Ansprache (Sie/wir)"),
+    }
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -2053,6 +2100,9 @@ TARIFE = [
  T(id="vgh-phv-basis", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Privat-Haftpflichtversicherung", tarif="PHV Basis", stufe="basis", quelle=VGH_SRC, k=vgh("basis")),
  T(id="vgh-phv-komfort", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Privat-Haftpflichtversicherung", tarif="PHV Komfort", stufe="komfort", quelle=VGH_SRC, k=vgh("komfort")),
  T(id="vgh-phv-premium", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Privat-Haftpflichtversicherung", tarif="PHV Premium", stufe="premium", quelle=VGH_SRC, k=vgh("premium")),
+ T(id="hansemerkur-phv-komfort", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Privat-Haftpflichtversicherung", tarif="Komfort", stufe="basis", quelle=HM_SRC("komfort"), k=hm("komfort")),
+ T(id="hansemerkur-phv-premium", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Privat-Haftpflichtversicherung", tarif="Premium", stufe="komfort", quelle=HM_SRC("premium"), k=hm("premium")),
+ T(id="hansemerkur-phv-premium-plus", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Privat-Haftpflichtversicherung", tarif="Premium plus", stufe="premium", quelle=HM_SRC("premium-plus"), k=hm("premium-plus")),
  T(id="mecklenburgische-phv", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Privat-Haftpflichtversicherung", tarif="Grunddeckung", stufe="komfort", quelle=MECK_SRC, k=meck, hinweis="Ohne Zusatzbausteine Eigenschäden (Forderungsausfall) und Kraftfahrzeuge."),
 ]
 
