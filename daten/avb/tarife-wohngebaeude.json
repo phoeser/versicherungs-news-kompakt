@@ -5099,6 +5099,333 @@
      "hinweis": "Sie-Form mit Beispielen"
     }
    }
+  },
+  {
+   "id": "arag-wohngebaeude-basis",
+   "gesellschaft": "arag-allgemeine-versicherung",
+   "anbieter": "ARAG",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.arag.de/assets/document/arag-bedingungen-wohngebaeude.pdf",
+    "dokument": "ARAG Wohngebäudeversicherung Basis/Komfort: Bedingungen (Stand 8.2020) und Leistungstabelle auf arag.de",
+    "stand": "2020-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "ohne eigene Grenze"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "Teil C Ziff. 21",
+     "hinweis": "optional bis 5.000 €"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "Teil C Ziff. 22",
+     "hinweis": "optional"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nur Komfort"
+    },
+    "waermepumpe": {
+     "wert": null,
+     "hinweis": "nicht ausdrücklich geregelt"
+    },
+    "nebengebaeude": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 15.000 €"
+    },
+    "verstopfung": {
+     "wert": false,
+     "hinweis": "nur Komfort"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "Teil C Ziff. 9"
+    },
+    "tierbiss": {
+     "wert": false,
+     "hinweis": "nur Komfort"
+    },
+    "graffiti": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nur Komfort"
+    },
+    "sengschaeden": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nur Komfort"
+    },
+    "rauch_russ": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nur Komfort"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 5.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "optional"
+    },
+    "mietausfall": {
+     "wert": 12,
+     "fundstelle": "Leistungstabelle"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "summarisch bis 600.000 € auf Erstes Risiko"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "summarisch bis 600.000 € auf Erstes Risiko"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 0,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nur Komfort"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 0,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nicht enthalten"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "VGB Teil A Ziff. 11.2",
+     "hinweis": "bei Wert 1914"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 35.000 €"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Versicherteninformation Ziff. 10",
+     "hinweis": "Kündigung nach Versicherungsfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis und Komfort in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle beider Tarife"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "arag-wohngebaeude-komfort",
+   "gesellschaft": "arag-allgemeine-versicherung",
+   "anbieter": "ARAG",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.arag.de/assets/document/arag-bedingungen-wohngebaeude.pdf",
+    "dokument": "ARAG Wohngebäudeversicherung Basis/Komfort: Bedingungen (Stand 8.2020) und Leistungstabelle auf arag.de",
+    "stand": "2020-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "ohne eigene Grenze"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "Teil D Ziff. 41",
+     "hinweis": "optional bis 15.000 €"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "Teil D Ziff. 42",
+     "hinweis": "optional"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "Teil D Ziff. 2"
+    },
+    "waermepumpe": {
+     "wert": null,
+     "hinweis": "nicht ausdrücklich geregelt"
+    },
+    "nebengebaeude": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Nebengebäude und Grundstücksbestandteile bis 35.000 €"
+    },
+    "verstopfung": {
+     "wert": true,
+     "fundstelle": "Teil D Ziff. 26"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "Teil D Ziff. 16"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "Teil D Ziff. 19",
+     "hinweis": "Tierschäden an elektrischen Leitungen"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 15.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 10.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "optional"
+    },
+    "mietausfall": {
+     "wert": 24,
+     "fundstelle": "Leistungstabelle"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "summarisch bis 600.000 € auf Erstes Risiko"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "summarisch bis 600.000 € auf Erstes Risiko"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 150,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "250 € je Tag, bis 150 Tage"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "VGB Teil A Ziff. 11.2",
+     "hinweis": "bei Wert 1914"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 75.000 €"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Versicherteninformation Ziff. 10",
+     "hinweis": "Kündigung nach Versicherungsfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis und Komfort in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle beider Tarife"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
