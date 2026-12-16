@@ -1781,6 +1781,301 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "gothaer-kranken-medicompact-premium",
+   "gesellschaft": "gothaer-kv-ag",
+   "anbieter": "Gothaer",
+   "produkt": "MediCompact",
+   "tarif": "MediCompact Premium 240",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.krankenkassen.de/download/tarif-vollversicherung-versicherungsbedingungen/18/216867_medicompactplus.pdf",
+    "dokument": "Gothaer Krankenversicherung AG, Tarifbedingungen MediCompact Premium (216868 07.2022) und MediCompact Plus (216867 04.2023), Fassung von krankenkassen.de",
+    "stand": "2022-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "MediCompact Premium A.1",
+     "hinweis": "100 % auch ohne Überweisung"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "MediCompact Premium A.1",
+     "hinweis": "mit Honorarvereinbarung"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "MediCompact Premium A.12",
+     "hinweis": "90 %, bis 1.000 €"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "MediCompact Premium A.10",
+     "pruefen": true,
+     "hinweis": "100/90/80 % gestaffelt, keine Sitzungsgrenze genannt"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "MediCompact Premium A.5",
+     "pruefen": true,
+     "hinweis": "100 % über Versicherer, sonst 90 % über 1.000 €"
+    },
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "MediCompact Premium B.1",
+     "hinweis": "auch Familienzimmer"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "MediCompact Premium B.1",
+     "hinweis": "Privatkliniken bis 2-fach"
+    },
+    "reha_ahb": {
+     "wert": true,
+     "fundstelle": "MediCompact Premium A.19 / B.5 / F.3",
+     "hinweis": "AHB innerhalb 28 Tagen"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "MediCompact Premium A.7",
+     "hinweis": "500 € je 3 Jahre"
+    },
+    "ausland_weltweit": {
+     "wert": false,
+     "fundstelle": "MediCompact Premium F.4",
+     "hinweis": "außereuropäisch bis Ende 6. Monat"
+    },
+    "palliativ_hospiz": {
+     "wert": true,
+     "fundstelle": "MediCompact Premium A.21 / B.6"
+    },
+    "zahnersatz_quote": {
+     "wert": 90,
+     "fundstelle": "MediCompact Premium C.3",
+     "pruefen": true,
+     "hinweis": "75–90 % je nach Vorsorge"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "MediCompact Premium C.2"
+    },
+    "zahnstaffel": {
+     "wert": 6000,
+     "fundstelle": "MediCompact Premium C.5",
+     "hinweis": "1.500/3.000/4.500/6.000 € kumuliert"
+    },
+    "selbstbehalt": {
+     "wert": 240,
+     "fundstelle": "MediCompact Premium G",
+     "hinweis": "Stufen 240/480/960/1.440 €"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "MediCompact Premium A.1"
+    },
+    "wartezeit": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht im Tarif genannt"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "MediCompact Premium A.12 / A.19",
+     "hinweis": "übliche Ausschlüsse (Nikotinentwöhnung)"
+    },
+    "kur_versichert": {
+     "wert": true,
+     "fundstelle": "MediCompact Premium A.18 / B.4",
+     "hinweis": "ohne Unterkunft und Verpflegung"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": false,
+     "fundstelle": "MediCompact Premium A.4",
+     "hinweis": "90 %, Leistungsverzeichnis BBhV"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "MediCompact Premium K",
+     "hinweis": "erfolgsabhängig"
+    },
+    "beitragsentlastung": {
+     "wert": true,
+     "fundstelle": "MediCompact Premium E.1/E.2"
+    },
+    "optionsrecht": {
+     "wert": true,
+     "fundstelle": "MediCompact Premium J",
+     "hinweis": "niedrigerer Selbstbehalt bei Angestelltentätigkeit ohne Prüfung"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarif plus MB/KK"
+    },
+    "transparenz_uebersicht": {
+     "wert": false
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "devk-kranken-am-v0",
+   "gesellschaft": "devk-krankenversicherung-ag",
+   "anbieter": "DEVK",
+   "produkt": "Krankenvoll",
+   "tarif": "AM-V0 + ZE-V + ST-V2",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://medien.devk.de/assets/content/download/produkte/kranken/devk-krankenvoll-kundeninfo-90038-2024-07.pdf",
+    "dokument": "DEVK Krankenversicherungs-AG, Kundeninformation zur Krankheitskostenvollversicherung (Unisex) mit AVB, Tarife AM-V, ZE-V, ST-V, 90038 07.2024",
+    "stand": "2024-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "§ 4 I Abs. 2",
+     "hinweis": "freie Arztwahl"
+    },
+    "ueber_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "§ 5 Teil II Abs. 1",
+     "hinweis": "nur bis GOÄ-Höchstsätze"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "AM-V Nr. 2.1 f",
+     "hinweis": "nach GebüH, ohne Psychotherapie"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": false,
+     "fundstelle": "AM-V Nr. 2.1 g",
+     "hinweis": "bis 52 Sitzungen je Jahr"
+    },
+    "hilfsmittel_offen": {
+     "wert": false,
+     "fundstelle": "AM-V Nr. 2.1 e",
+     "hinweis": "nur in einfacher Ausführung"
+    },
+    "zimmer": {
+     "wert": "zweibett",
+     "fundstelle": "ST-V2 Nr. 3.3",
+     "hinweis": "Einbettzimmer mit 35 € Selbstbehalt je Tag"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "ST-V2 Nr.",
+     "hinweis": "privatärztliche Leistungen 100 %"
+    },
+    "reha_ahb": {
+     "wert": false,
+     "fundstelle": "§ 5 I Abs. 1 d",
+     "hinweis": "Reha ausgeschlossen, sofern Tarif nichts anderes vorsieht"
+    },
+    "sehhilfen": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ausland_weltweit": {
+     "wert": false,
+     "fundstelle": "§ 1 I Abs. 4",
+     "hinweis": "außerhalb Europas 1–2 Monate"
+    },
+    "palliativ_hospiz": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht im Tarif genannt"
+    },
+    "zahnersatz_quote": {
+     "wert": 50,
+     "fundstelle": "AM-V Nr. 2.2 b",
+     "hinweis": "mit Heil- und Kostenplan, sonst 30 %"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "AM-V Nr. 2.2 a"
+    },
+    "zahnstaffel": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "keine Staffel genannt"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "AM-V Nr. 2.1 h",
+     "hinweis": "Stufen 0/360/650/1.250 €"
+    },
+    "ambulant_quote": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht genannt"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "§ 3 I Abs. 2–3",
+     "hinweis": "8 Monate für Zahn, Entbindung, Psychotherapie"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "§ 5 I Abs. 1",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kur_versichert": {
+     "wert": false,
+     "fundstelle": "§ 5 I Abs. 1 d/e"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": true,
+     "fundstelle": "AM-V Nr. 2.1 d",
+     "hinweis": "keine Höchstsätze genannt"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "§ 4 Teil II Abs. 1 a",
+     "hinweis": "erfolgsabhängig"
+    },
+    "beitragsentlastung": {
+     "wert": false,
+     "hinweis": "nur gesetzlicher Zuschlag nach § 150 VAG"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "fundstelle": "§ 6 Teil II Abs. 1",
+     "hinweis": "Originalrechnungen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AVB und Tarife in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": false
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
