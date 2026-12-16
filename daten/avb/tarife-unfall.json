@@ -5544,6 +5544,498 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "sv-unfall-basis",
+   "gesellschaft": "sv-sparkassenversicherung-gebaudeversicherung",
+   "anbieter": "SV SparkassenVersicherung",
+   "produkt": "SV PrivatSchutz Unfall",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.sparkassenversicherung.de/export/sites/svag/_resources/download_galerien/bedingungen/23-701.pdf",
+    "dokument": "SV PrivatSchutz Unfall Basis 23-701, Komfort 23-702, Top 23-703 (Fassung 09/2021)",
+    "stand": "2021-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "4.2.3.2",
+     "hinweis": "nur FSME"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "4.2.3.1",
+     "hinweis": "ausgeschlossen, außer Tetanus/Tollwut"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "1.4",
+     "hinweis": "inkl. Meniskus, ohne Bandscheiben"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "1.4",
+     "hinweis": "wenn ein Unfall überwiegende Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": false,
+     "fundstelle": "4.1.1.2",
+     "hinweis": "nicht geregelt"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "4.1.1",
+     "hinweis": "ausgeschlossen"
+    },
+    "vergiftung": {
+     "wert": false,
+     "fundstelle": "1.4.1; 4.2.4",
+     "hinweis": "Gase ja, Nahrungsmittel ab 10 Jahren ausgeschlossen"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "1.4.3; 1.4.4",
+     "hinweis": "inkl. tauchtypischer Schäden"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "4.2.5"
+    },
+    "organe": {
+     "wert": false,
+     "fundstelle": "2.1.2.2.1",
+     "hinweis": "innere Organe nicht in der Gliedertaxe"
+    },
+    "sofortleistung": {
+     "wert": false,
+     "hinweis": "nicht versichert"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "4.1.4",
+     "hinweis": "Piloten ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "4.1.3",
+     "hinweis": "7 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": null,
+     "fundstelle": "2.1.2.2",
+     "hinweis": "Schwelle vertraglich vereinbart"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "2.1.2.2.1"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "2.1.2.2.1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "2.1.1.1"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "2.1.1.1"
+    },
+    "bergungskosten": {
+     "wert": 10000,
+     "fundstelle": "2.7.3"
+    },
+    "kosmetik": {
+     "wert": 5000,
+     "fundstelle": "2.8"
+    },
+    "reha": {
+     "wert": 1000,
+     "fundstelle": "2.5",
+     "hinweis": "Kurkostenbeihilfe"
+    },
+    "mitwirkung": {
+     "wert": 25,
+     "fundstelle": "3"
+    },
+    "alkohol": {
+     "wert": 0,
+     "fundstelle": "4.1.1.1",
+     "hinweis": "Bewusstseinsstörung durch Alkohol ausgeschlossen"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "nicht im Spartenteil, Allgemeiner Teil nicht gelesen"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "2.9",
+     "hinweis": "50.000 € Invalidität, 3 bis 6 Monate"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "9",
+     "hinweis": "bis 18. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Spartenteil je Tarif plus Allgemeiner Teil SVPS-AT"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungsübersicht gefunden"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "sv-unfall-komfort",
+   "gesellschaft": "sv-sparkassenversicherung-gebaudeversicherung",
+   "anbieter": "SV SparkassenVersicherung",
+   "produkt": "SV PrivatSchutz Unfall",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.sparkassenversicherung.de/export/sites/svag/_resources/download_galerien/bedingungen/23-701.pdf",
+    "dokument": "SV PrivatSchutz Unfall Basis 23-701, Komfort 23-702, Top 23-703 (Fassung 09/2021)",
+    "stand": "2021-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "4.2.3.2",
+     "hinweis": "nur FSME"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "4.2.3.1",
+     "hinweis": "ausgeschlossen, außer Tetanus/Tollwut"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "1.4",
+     "hinweis": "inkl. Meniskus, ohne Bandscheiben"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "1.4",
+     "hinweis": "wenn ein Unfall überwiegende Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "4.1.1.2"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "4.1.1",
+     "hinweis": "ausgeschlossen"
+    },
+    "vergiftung": {
+     "wert": false,
+     "fundstelle": "1.4.1; 4.2.4",
+     "hinweis": "Gase ja, Nahrungsmittel ab 10 Jahren ausgeschlossen"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "1.4.3; 1.4.4",
+     "hinweis": "inkl. tauchtypischer Schäden"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "4.2.5"
+    },
+    "organe": {
+     "wert": false,
+     "fundstelle": "2.1.2.2.1",
+     "hinweis": "innere Organe nicht in der Gliedertaxe"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "2.11",
+     "hinweis": "5.000 € bei schweren Verletzungen"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "4.1.4",
+     "hinweis": "Piloten ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "4.1.3",
+     "hinweis": "7 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": null,
+     "fundstelle": "2.1.2.2",
+     "hinweis": "Schwelle vertraglich vereinbart"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "2.1.2.2.1"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "2.1.2.2.1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "2.1.1.1"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "2.1.1.1"
+    },
+    "bergungskosten": {
+     "wert": 25000,
+     "fundstelle": "2.7.3"
+    },
+    "kosmetik": {
+     "wert": 10000,
+     "fundstelle": "2.8"
+    },
+    "reha": {
+     "wert": 2500,
+     "fundstelle": "2.5",
+     "hinweis": "Kurkostenbeihilfe"
+    },
+    "mitwirkung": {
+     "wert": 30,
+     "fundstelle": "3"
+    },
+    "alkohol": {
+     "wert": 0,
+     "fundstelle": "4.1.1.1",
+     "hinweis": "Bewusstseinsstörung durch Alkohol ausgeschlossen"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "nicht im Spartenteil, Allgemeiner Teil nicht gelesen"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "2.9",
+     "hinweis": "50.000 € Invalidität, 3 bis 6 Monate"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "9",
+     "hinweis": "bis 18. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Spartenteil je Tarif plus Allgemeiner Teil SVPS-AT"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungsübersicht gefunden"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "sv-unfall-top",
+   "gesellschaft": "sv-sparkassenversicherung-gebaudeversicherung",
+   "anbieter": "SV SparkassenVersicherung",
+   "produkt": "SV PrivatSchutz Unfall",
+   "tarif": "Top",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.sparkassenversicherung.de/export/sites/svag/_resources/download_galerien/bedingungen/23-701.pdf",
+    "dokument": "SV PrivatSchutz Unfall Basis 23-701, Komfort 23-702, Top 23-703 (Fassung 09/2021)",
+    "stand": "2021-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "4.2.3.2",
+     "hinweis": "FSME und Borreliose"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "4.2.3.1",
+     "hinweis": "ausgeschlossen, außer Tetanus/Tollwut"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "1.4",
+     "hinweis": "inkl. Meniskus, ohne Bandscheiben"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "1.4",
+     "hinweis": "wenn ein Unfall überwiegende Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "4.1.1.2"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "4.1.1",
+     "hinweis": "nur Alkohol unter 1,3 ‰ und Medikamente; Anfälle ausgeschlossen"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "1.4.1; 4.2.4",
+     "hinweis": "Gase und Nahrungsmittel"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "1.4.3; 1.4.4",
+     "hinweis": "inkl. tauchtypischer Schäden"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "4.2.5"
+    },
+    "organe": {
+     "wert": false,
+     "fundstelle": "2.1.2.2.1",
+     "hinweis": "innere Organe nicht in der Gliedertaxe"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "2.11",
+     "hinweis": "10.000 € bei schweren Verletzungen"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "4.1.4",
+     "hinweis": "Piloten ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "4.1.3",
+     "hinweis": "7 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": null,
+     "fundstelle": "2.1.2.2",
+     "hinweis": "Schwelle vertraglich vereinbart"
+    },
+    "gliedertaxe_hand": {
+     "wert": 60,
+     "fundstelle": "2.1.2.2.1"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "2.1.2.2.1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "2.1.1.1"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "2.1.1.1"
+    },
+    "bergungskosten": {
+     "wert": 50000,
+     "fundstelle": "2.7.3"
+    },
+    "kosmetik": {
+     "wert": 15000,
+     "fundstelle": "2.8"
+    },
+    "reha": {
+     "wert": 5000,
+     "fundstelle": "2.5",
+     "hinweis": "Kurkostenbeihilfe"
+    },
+    "mitwirkung": {
+     "wert": 40,
+     "fundstelle": "3"
+    },
+    "alkohol": {
+     "wert": 1.3,
+     "fundstelle": "4.1.1.1",
+     "hinweis": "versichert unter 1,3 ‰"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "15",
+     "hinweis": "Update-Garantie für 5 Jahre"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "nicht im Spartenteil, Allgemeiner Teil nicht gelesen"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "2.9",
+     "hinweis": "50.000 € Invalidität, 3 bis 6 Monate"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "9",
+     "hinweis": "bis 18. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Spartenteil je Tarif plus Allgemeiner Teil SVPS-AT"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungsübersicht gefunden"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
