@@ -1718,6 +1718,336 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "swisslife-bu",
+   "gesellschaft": "swiss-life-se",
+   "anbieter": "Swiss Life",
+   "produkt": "Selbstständige Berufsunfähigkeitsversicherung",
+   "tarif": "SBU",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.swisslife.de/content/dam/de/documents/49/8855.pdf",
+    "dokument": "Swiss Life Allgemeine Bedingungen selbstständige Berufsunfähigkeitsversicherung AVB_EV_SBU_2025_01 (SBU, SBU plus, SBU 4U)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 9.1"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 9.1"
+    },
+    "rueckwirkend": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "au_klausel": {
+     "wert": false,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 9.5",
+     "hinweis": "nur gegen Mehrbeitrag"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 9.4",
+     "hinweis": "ab Pflegegrad 2 bzw. 3 von 6 Verrichtungen"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 11",
+     "hinweis": "letzte Tätigkeit und Lebensstellung"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Kapitel A/I",
+     "pruefen": true,
+     "hinweis": "Nachversicherungsgarantie; Grenzen nicht gelesen"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Kapitel J",
+     "pruefen": true,
+     "hinweis": "Verlängerungsoption; Details nicht gelesen"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 12.8"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 12.2.2–12.2.4",
+     "hinweis": "Umschulungshilfe 1.500 €, Umorganisationshilfe, Reha bis 2.000 €"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 9.2"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 9.1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "umorganisation_ma": {
+     "wert": 5,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 10.1",
+     "hinweis": "Verzicht bei weniger als 5 Mitarbeitern bzw. Akademikern"
+    },
+    "rente_max": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_arztanordnung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 15"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 15",
+     "hinweis": "Ausschluss nur ABC mit Massenwirkung"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 16.2.5",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 11",
+     "hinweis": "Berufswechsel nicht anzeigepflichtig"
+    },
+    "nachpruefung_fair": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 14",
+     "hinweis": "Lebensstellung wird berücksichtigt"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 12.6",
+     "hinweis": "auch während Gerichtsverfahren"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 8.4",
+     "hinweis": "zinslos bis 24 Monate, Rechtsanspruch"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 12,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 13",
+     "hinweis": "nur ausnahmsweise bis 12 Monate"
+    },
+    "entscheidung_frist": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 13",
+     "hinweis": "10 Arbeitstage nach vollständigen Unterlagen"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 12.2.5",
+     "hinweis": "wählbar"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 6",
+     "hinweis": "wählbar"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 16.1.1"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Varianten"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-bu",
+   "gesellschaft": "allianz-leben",
+   "anbieter": "Allianz",
+   "produkt": "Selbstständige BerufsunfähigkeitsPolice",
+   "tarif": "SBU (E356)",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-eportale.allianz.de/E-F/ID0/E-FID0356Z0.pdf.open.pdf",
+    "dokument": "Allianz Selbstständige BerufsunfähigkeitsPolice, Versicherungsbedingungen E356 (EFIDA0356Z0)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 1.4 Abs. 1 c"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 1.4 Abs. 1 a"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 6.1",
+     "hinweis": "rückwirkend für die nachgewiesene Zeit"
+    },
+    "au_klausel": {
+     "wert": false,
+     "fundstelle": "E356",
+     "pruefen": true,
+     "hinweis": "im gelesenen Teil nicht enthalten"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 1.4 Abs. 4",
+     "hinweis": "ab Pflegegrad 2"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 1.4 Abs. 3"
+    },
+    "nachversicherung_ereignis": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 12.2",
+     "pruefen": true,
+     "hinweis": "Details nicht gelesen"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 1.6"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 1.3",
+     "hinweis": "bis eine halbe Jahresrente"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 1.4 Abs. 2"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "E356 Ziff. 1.1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "umorganisation_ma": {
+     "wert": 10,
+     "fundstelle": "E356 Ziff. 1.4 Abs. 1 f",
+     "hinweis": "Verzicht bei weniger als 10 Mitarbeitern bzw. Akademikern"
+    },
+    "rente_max": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 6.2",
+     "hinweis": "Operationen unzumutbar"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 5 b"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 5 f/g",
+     "hinweis": "uneingeschränkt bis 1.000 Betroffene"
+    },
+    "ruecktritt_frist": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachpruefung_fair": {
+     "wert": false,
+     "fundstelle": "E356 Ziff. 6.3",
+     "hinweis": "neu erworbene Fähigkeiten zählen"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 1.1 Abs. 2 b",
+     "hinweis": "Nachzahlung bis 48 Monate"
+    },
+    "beitragsstundung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 0,
+     "fundstelle": "E356 Ziff. 7",
+     "hinweis": "ausdrücklicher Verzicht"
+    },
+    "entscheidung_frist": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 7",
+     "hinweis": "2 Wochen nach vollständigen Unterlagen"
+    },
+    "leistungsdynamik": {
+     "wert": false,
+     "fundstelle": "E356 Ziff. 2.2.3",
+     "hinweis": "nur Erhöhungsrecht bei sinkender Überschussrente"
+    },
+    "beitragsdynamik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "E356 Ziff. 6.1"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Teile A/B/C"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
