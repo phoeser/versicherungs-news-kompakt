@@ -6606,6 +6606,180 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "ammerlaender-hausrat-comfort",
+   "gesellschaft": "ammerlander-versicherung",
+   "anbieter": "Ammerländer",
+   "produkt": "Hausratversicherung",
+   "tarif": "Comfort-Schutz",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://ammerlaender-versicherung.de/magnoliaPublic/dam/jcr:a9dd3900-5cce-4ed7-81aa-27d7baace5d1/Kundeninformation%20zum%20Comfort-Schutz.pdf",
+    "dokument": "Ammerländer Kundeninformation zum Comfort-Schutz (Hausrat, VHB 2022, Stand 03/2026)",
+    "stand": "2026-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "Blitz einschl. Überspannung"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "nur mit Einschluss Fahrrad"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "weltweit bis 3.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "u. a. Reisegepäck bis 1 % der Versicherungssumme"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "am Versicherungsort bis 2.500 €"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "Cyber-Schutz bis 2.500 €"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "nach Einbruch bis 2.500 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Leistungsübersicht"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Leistungsübersicht"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "Luft-, Schienen-, Wasser- und Straßenfahrzeuge"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "Inhalt des Aquariums ausgeschlossen"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "nur bei Netzausfall, nicht bei Geräteversagen"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "bis 3.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "nur mit Baustein Elementar"
+    },
+    "wertsachen": {
+     "wert": 100,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "bis zur Versicherungssumme, Schmuck 40.000 €"
+    },
+    "bargeld": {
+     "wert": 3000,
+     "fundstelle": "Kundeninformation Leistungsübersicht"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 50,
+     "fundstelle": "Kundeninformation Leistungsübersicht"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Kundeninformation Leistungsübersicht"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "bis 12 Monate, 100 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 3000,
+     "fundstelle": "Kundeninformation Leistungsübersicht"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "Verzicht auf die Einrede der groben Fahrlässigkeit"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "VHB § 9 Nr. 3",
+     "hinweis": "erweitert: Kleinschäden bis 1 % der Versicherungssumme"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "nur einzelne Selbstbeteiligungen, z. B. 250 € bei Niederschlag"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Leistungsübersicht"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "Besitzstandsgarantie nicht enthalten"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "90 Tage"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Kundeninformation Leistungsübersicht",
+     "hinweis": "Kündigung nach Schadenfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB 2022 plus Besondere Bedingungen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht in der Kundeninformation"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

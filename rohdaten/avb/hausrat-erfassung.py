@@ -556,6 +556,47 @@ def devk(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+AMM_SRC = dict(url="https://ammerlaender-versicherung.de/magnoliaPublic/dam/jcr:a9dd3900-5cce-4ed7-81aa-27d7baace5d1/Kundeninformation%20zum%20Comfort-Schutz.pdf",
+               dokument="Ammerländer Kundeninformation zum Comfort-Schutz (Hausrat, VHB 2022, Stand 03/2026)", stand="2026-03", abgerufen="2026-12-16")
+def amm():
+    KI = "Kundeninformation Leistungsübersicht"
+    return {
+     "ueberspannung": (True, KI, "Blitz einschl. Überspannung"),
+     "fahrrad": (False, KI, "nur mit Einschluss Fahrrad"),
+     "diebstahl_kfz": (True, KI, "weltweit bis 3.000 €"),
+     "einfacher_diebstahl": (True, KI, "u. a. Reisegepäck bis 1 % der Versicherungssumme"),
+     "trickdiebstahl": (True, KI, "am Versicherungsort bis 2.500 €"),
+     "phishing": (True, KI, "Cyber-Schutz bis 2.500 €"),
+     "kartenmissbrauch": (True, KI, "nach Einbruch bis 2.500 €"),
+     "sengschaeden": (True, KI, None),
+     "rauch_russ": (True, KI, None),
+     "anprall": (True, KI, "Luft-, Schienen-, Wasser- und Straßenfahrzeuge"),
+     "aquarium_wasserbett": (True, KI, "Inhalt des Aquariums ausgeschlossen"),
+     "gefriergut": (True, KI, "nur bei Netzausfall, nicht bei Geräteversagen"),
+     "rueckreise": (True, KI, "bis 3.000 €"),
+     "elementar": (False, KI, "nur mit Baustein Elementar"),
+     "wertsachen": (100, KI, "bis zur Versicherungssumme, Schmuck 40.000 €"),
+     "bargeld": (3000, KI, None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (100, KI, "keine eigene Grenze"),
+     "aussenversicherung": (50, KI, None),
+     "aussen_dauer": (12, KI, None),
+     "hotelkosten": (365, KI, "bis 12 Monate, 100 € je Tag"),
+     "diebstahl_kfz_summe": (3000, KI, None),
+     "grobe_fahrlaessigkeit": (100, KI, "Verzicht auf die Einrede der groben Fahrlässigkeit"),
+     "unterversicherungsverzicht": (True, "VHB § 9 Nr. 3", "erweitert: Kleinschäden bis 1 % der Versicherungssumme"),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, KI, "nur einzelne Selbstbeteiligungen, z. B. 250 € bei Niederschlag"),
+     "innovationsklausel": (True, KI, None),
+     "mindeststandard_garantie": (True, KI, "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"),
+     "besserstellung_vorversicherer": (False, KI, "Besitzstandsgarantie nicht enthalten"),
+     "umzug": (3, KI, "90 Tage"),
+     "kuendigungsverzicht": (False, KI, "Kündigung nach Schadenfall möglich"),
+     "transparenz_ein_werk": (False, None, "VHB 2022 plus Besondere Bedingungen"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht in der Kundeninformation"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -596,6 +637,7 @@ TARIFE = [
  T(id="devk-hausrat-basis", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=DEVK_SRC, k=devk("basis")),
  T(id="devk-hausrat-komfort", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Hausratversicherung", tarif="Komfort", stufe="komfort", quelle=DEVK_SRC, k=devk("komfort")),
  T(id="devk-hausrat-premium", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Hausratversicherung", tarif="Premium", stufe="premium", quelle=DEVK_SRC, k=devk("premium")),
+ T(id="ammerlaender-hausrat-comfort", gesellschaft="ammerlander-versicherung", anbieter="Ammerländer", produkt="Hausratversicherung", tarif="Comfort-Schutz", stufe="komfort", quelle=AMM_SRC, k=amm()),
 ]
 
 def wandle(k):
