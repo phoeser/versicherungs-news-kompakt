@@ -2377,6 +2377,155 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "signal-iduna-kranken-exklusiv-si",
+   "gesellschaft": "signal-iduna-kranken",
+   "anbieter": "SIGNAL IDUNA",
+   "produkt": "privat-SI",
+   "tarif": "EXKLUSIV-SI 0",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.online-pkv.de/wp-content/uploads/2025/09/AVB_Signal_Iduna_1395301_Okt25_EXKLUSIV-SI.pdf",
+    "dokument": "SIGNAL IDUNA Krankenversicherung a. G., Tarife EXKLUSIV-SI 0/1/2 (Produktlinie privat-SI), 1395301 Okt25, Fassung 10.2025, Kopie von online-pkv.de",
+    "stand": "2025-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "EXKLUSIV-SI B 1.1",
+     "hinweis": "keine Primärarzt-Regel genannt"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "EXKLUSIV-SI B 1.1",
+     "hinweis": "auch GOÄ-basierte Individualvereinbarungen 100 %"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "EXKLUSIV-SI B 1.12",
+     "hinweis": "nach GebüH, Naturheilverfahren bis 2.250 € je Jahr"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "EXKLUSIV-SI B 1.11",
+     "hinweis": "ab 31. Sitzung Zusage nötig"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "EXKLUSIV-SI B 1.6",
+     "hinweis": "keine Liste; über 1.000 € Zusage"
+    },
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "EXKLUSIV-SI B 3.2"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "EXKLUSIV-SI B 3.2"
+    },
+    "reha_ahb": {
+     "wert": false,
+     "fundstelle": "EXKLUSIV-SI B 3.7/3.10",
+     "hinweis": "nur Begleitperson und Übergangspflege"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "EXKLUSIV-SI B 1.7",
+     "hinweis": "600 € je 2 Jahre"
+    },
+    "ausland_weltweit": {
+     "wert": true,
+     "fundstelle": "EXKLUSIV-SI B 6",
+     "pruefen": true,
+     "hinweis": "keine Dauerbegrenzung genannt"
+    },
+    "palliativ_hospiz": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht im Tarif genannt"
+    },
+    "zahnersatz_quote": {
+     "wert": 90,
+     "fundstelle": "EXKLUSIV-SI B 2.4"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "EXKLUSIV-SI B 2.2"
+    },
+    "zahnstaffel": {
+     "wert": 6000,
+     "fundstelle": "EXKLUSIV-SI B 2.6",
+     "hinweis": "1.500/2.500/4.000/6.000 € kumuliert, ab Jahr 5 unbegrenzt"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "EXKLUSIV-SI B 5",
+     "hinweis": "Stufen 0/500/1.000 €"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "EXKLUSIV-SI B 1.1"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "EXKLUSIV-SI A 2",
+     "hinweis": "entfällt, außer Kuren 24 Monate"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "EXKLUSIV-SI B 1.5 / B 6.3",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kur_versichert": {
+     "wert": true,
+     "fundstelle": "EXKLUSIV-SI B 1.21 / B 3.9",
+     "hinweis": "je 2.500 € in 3 Jahren"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": false,
+     "fundstelle": "EXKLUSIV-SI B 1.9",
+     "hinweis": "100 % bis 150 % der BBhV-Höchstbeträge"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "Teil II § 8 Abs. 7",
+     "pruefen": true,
+     "hinweis": "Details nicht im Tarif"
+    },
+    "beitragsentlastung": {
+     "wert": true,
+     "fundstelle": "EXKLUSIV-SI E 1/E 2",
+     "hinweis": "Beitragsfreiheit bei Pflegegrad 5, 50 % bei Pflegegrad 4"
+    },
+    "optionsrecht": {
+     "wert": true,
+     "fundstelle": "EXKLUSIV-SI D 1.1",
+     "hinweis": "nach 36/60/84 Monaten ohne Prüfung"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": true,
+     "fundstelle": "EXKLUSIV-SI C 3",
+     "hinweis": "Einreichung über die SIGNAL-IDUNA-App"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Teil I bis III"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Kurzübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
