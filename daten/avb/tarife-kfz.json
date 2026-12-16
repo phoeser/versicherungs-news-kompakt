@@ -1,0 +1,718 @@
+{
+ "sparte": "kfz",
+ "stand": "2026-12-16",
+ "tarife": [
+  {
+   "id": "arcd-kfz-basis",
+   "gesellschaft": "signal-iduna-allgemeine",
+   "anbieter": "ARCD (SIGNAL IDUNA)",
+   "produkt": "Kfz-Versicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.arcd.de/fileadmin/Dokumente/Versicherungen/Kfz-Versicherung/Tarifvergleich-Basis-Premium.pdf",
+    "dokument": "ARCD Kfz-Versicherung (Risikoträger SIGNAL IDUNA) Tarifvergleich Basis/Premium 4701412 Sep22",
+    "stand": "2022-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "pruefen": true,
+     "hinweis": "Ausnahmen nicht angegeben"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "Tiere aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "ohne Lawinen/Erdrutsch"
+    },
+    "kurzschluss_folge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "akku_allgefahren": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schluesselverlust": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gap": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "nicht enthalten"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich"
+    },
+    "auslandsschadenschutz": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "nicht enthalten"
+    },
+    "eigenschaden": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "nicht enthalten"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Tarifvergleich"
+    },
+    "neuwert": {
+     "wert": 12,
+     "fundstelle": "Tarifvergleich"
+    },
+    "kaufpreis": {
+     "wert": 12,
+     "fundstelle": "Tarifvergleich"
+    },
+    "marder": {
+     "wert": 5000,
+     "fundstelle": "Tarifvergleich"
+    },
+    "zubehoer": {
+     "wert": 999999999,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "Sonderzubehör unbegrenzt"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "nicht enthalten"
+    },
+    "schutzbrief": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich Basis/Premium"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "arcd-kfz-premium",
+   "gesellschaft": "signal-iduna-allgemeine",
+   "anbieter": "ARCD (SIGNAL IDUNA)",
+   "produkt": "Kfz-Versicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.arcd.de/fileadmin/Dokumente/Versicherungen/Kfz-Versicherung/Tarifvergleich-Basis-Premium.pdf",
+    "dokument": "ARCD Kfz-Versicherung (Risikoträger SIGNAL IDUNA) Tarifvergleich Basis/Premium 4701412 Sep22",
+    "stand": "2022-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "pruefen": true,
+     "hinweis": "Ausnahmen nicht angegeben"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "Tiere aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "Lawinen, Erdrutsch, Muren; Erdbeben nicht genannt"
+    },
+    "kurzschluss_folge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "akku_allgefahren": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "All-Risk für Antriebsakku"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schluesselverlust": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gap": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "nicht enthalten"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich"
+    },
+    "auslandsschadenschutz": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "nicht enthalten"
+    },
+    "eigenschaden": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "bis 50.000 €/Jahr, SB 500 €"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "nicht enthalten"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Tarifvergleich"
+    },
+    "neuwert": {
+     "wert": 24,
+     "fundstelle": "Tarifvergleich"
+    },
+    "kaufpreis": {
+     "wert": 24,
+     "fundstelle": "Tarifvergleich"
+    },
+    "marder": {
+     "wert": 5000,
+     "fundstelle": "Tarifvergleich"
+    },
+    "zubehoer": {
+     "wert": 999999999,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "Sonderzubehör unbegrenzt"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "nicht enthalten"
+    },
+    "schutzbrief": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "Mietwagen im Totalschadenschutz"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich Basis/Premium"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vgh-kfz-basis",
+   "gesellschaft": "vgh-landschaftliche-brandkasse-hannover",
+   "anbieter": "VGH",
+   "produkt": "Kfz-Versicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.vgh.de/vgh/resources/pdf/produkt/kfz/Leistungsuebersicht_Kfz__VGH.pdf",
+    "dokument": "VGH Leistungsübersicht Kfz M1 0.479 (04.26), gültig ab 01.09.2026",
+    "stand": "2026-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierkollision": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "elementar_erweitert": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1.500 €"
+    },
+    "akku_allgefahren": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "nur E-Premium"
+    },
+    "ladekabel_wallbox": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "nur E-Premium"
+    },
+    "schluesselverlust": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "gap": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "mallorca": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur auf Wunsch"
+    },
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "neuwert": {
+     "wert": 3,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kaufpreis": {
+     "wert": 0,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "marder": {
+     "wert": 0,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "zubehoer": {
+     "wert": 5000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Werkstattservice nur auf Wunsch"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur auf Wunsch"
+    },
+    "schutzbrief": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur auf Wunsch"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nur Fahrzeugunterstellung 300 € ab Komfort"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht Basis bis E-Premium"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vgh-kfz-komfort",
+   "gesellschaft": "vgh-landschaftliche-brandkasse-hannover",
+   "anbieter": "VGH",
+   "produkt": "Kfz-Versicherung",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vgh.de/vgh/resources/pdf/produkt/kfz/Leistungsuebersicht_Kfz__VGH.pdf",
+    "dokument": "VGH Leistungsübersicht Kfz M1 0.479 (04.26), gültig ab 01.09.2026",
+    "stand": "2026-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierkollision": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "elementar_erweitert": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 10.000 €"
+    },
+    "akku_allgefahren": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "nur E-Premium"
+    },
+    "ladekabel_wallbox": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "nur E-Premium"
+    },
+    "schluesselverlust": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "gap": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "mallorca": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur auf Wunsch"
+    },
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "neuwert": {
+     "wert": 18,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kaufpreis": {
+     "wert": 12,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "marder": {
+     "wert": 10000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "zubehoer": {
+     "wert": 5000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Werkstattservice nur auf Wunsch"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur auf Wunsch"
+    },
+    "schutzbrief": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur auf Wunsch"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nur Fahrzeugunterstellung 300 € ab Komfort"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht Basis bis E-Premium"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vgh-kfz-premium",
+   "gesellschaft": "vgh-landschaftliche-brandkasse-hannover",
+   "anbieter": "VGH",
+   "produkt": "Kfz-Versicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.vgh.de/vgh/resources/pdf/produkt/kfz/Leistungsuebersicht_Kfz__VGH.pdf",
+    "dokument": "VGH Leistungsübersicht Kfz M1 0.479 (04.26), gültig ab 01.09.2026",
+    "stand": "2026-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierkollision": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "elementar_erweitert": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 20.000 €"
+    },
+    "akku_allgefahren": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "nur E-Premium"
+    },
+    "ladekabel_wallbox": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "nur E-Premium"
+    },
+    "schluesselverlust": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "gap": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "mallorca": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung unklar"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 100.000 €"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur auf Wunsch"
+    },
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "neuwert": {
+     "wert": 36,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kaufpreis": {
+     "wert": 18,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "marder": {
+     "wert": 20000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "zubehoer": {
+     "wert": 10000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Werkstattservice nur auf Wunsch"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur auf Wunsch"
+    },
+    "schutzbrief": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur auf Wunsch"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nur Fahrzeugunterstellung 300 € ab Komfort"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht Basis bis E-Premium"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}

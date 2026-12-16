@@ -1,0 +1,404 @@
+{
+ "sparte": "kfz",
+ "name": "Kfz",
+ "version": "2026-12-16 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die private Kfz-Versicherung (Pkw, Haftpflicht mit Vollkasko). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt. Referenz für den Marktstandard sind die GDV-Musterbedingungen (AKB 2015).",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "typen": {
+  "janein": "true = mitversichert/erfüllt (100 Punkte), false = nicht (0 Punkte)",
+  "stufen": "eine der genannten Stufen; Punkte laut Stufe",
+  "zahl": "Betrag oder Dauer; Punkte laut Schwellen (Wert >= ab) bzw. bei weniger_besser (Wert <= bis)"
+ },
+ "regeln": [
+  "Was die AKB nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Pkw-Tarif mit Haftpflicht und Vollkasko ohne Zusatzbausteine; optional zubuchbare Leistungen stehen im Hinweis.",
+  "Grobe Fahrlässigkeit: Verzicht mit Ausnahme bei Alkohol/Drogen gilt als erfüllt mit Hinweis; Teilverzicht nur bis zu einem Betrag gilt als nicht erfüllt.",
+  "Unbegrenzt = 999999999."
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "kriterien": [
+  {
+   "id": "grobe_fahrlaessigkeit",
+   "gruppe": "umfang",
+   "frage": "Verzicht auf den Einwand grober Fahrlässigkeit in der Kasko (Ausnahme nur bei Alkohol/Drogen zulässig)",
+   "typ": "janein",
+   "gewicht": 5,
+   "mindest": {
+    "wert": true,
+    "text": "Verzicht auf den Einwand grober Fahrlässigkeit"
+   }
+  },
+  {
+   "id": "tierkollision",
+   "gruppe": "umfang",
+   "frage": "Zusammenstoß mit Tieren aller Art (nicht nur Haarwild) in der Teilkasko",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "elementar_erweitert",
+   "gruppe": "umfang",
+   "frage": "Erweiterte Naturgefahren in der Teilkasko (z. B. Lawine, Erdrutsch, Erdbeben, Vulkanausbruch)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "kurzschluss_folge",
+   "gruppe": "umfang",
+   "frage": "Kurzschluss-Folgeschäden an der gesamten Fahrzeugelektrik bzw. -elektronik",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "akku_allgefahren",
+   "gruppe": "umfang",
+   "frage": "E-Auto: Akku-Schäden auch durch Bedienfehler, Tierbiss und Kurzschluss (Allgefahrendeckung)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "ladekabel_wallbox",
+   "gruppe": "umfang",
+   "frage": "Ladekabel und Wallbox mitversichert",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "schluesselverlust",
+   "gruppe": "umfang",
+   "frage": "Kosten für Schlossaustausch nach Verlust oder Diebstahl des Schlüssels",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "gap",
+   "gruppe": "umfang",
+   "frage": "GAP-Deckung bei Leasing bzw. Finanzierung (Differenz zum Ablösewert)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "mallorca",
+   "gruppe": "umfang",
+   "frage": "Mallorca-Police: höhere Deckung für im europäischen Ausland gemietete Fahrzeuge",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "auslandsschadenschutz",
+   "gruppe": "umfang",
+   "frage": "Auslandsschadenschutz: Regulierung nach deutschem Recht bei unverschuldetem Unfall im Ausland",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "eigenschaden",
+   "gruppe": "umfang",
+   "frage": "Schäden an eigenen Fahrzeugen bzw. Sachen des Versicherungsnehmers durch das versicherte Fahrzeug",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "fahrerschutz",
+   "gruppe": "umfang",
+   "frage": "Fahrerschutz (Personenschäden des Fahrers bei selbst verschuldetem Unfall) enthalten",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "deckungssumme",
+   "gruppe": "summen",
+   "frage": "Deckungssumme der Kfz-Haftpflicht pauschal (Mio. €)",
+   "typ": "zahl",
+   "einheit": "Mio. €",
+   "gewicht": 4,
+   "schwellen": [
+    {
+     "ab": 100,
+     "punkte": 100
+    },
+    {
+     "ab": 50,
+     "punkte": 60
+    },
+    {
+     "ab": 15,
+     "punkte": 30
+    },
+    {
+     "ab": 7.5,
+     "punkte": 10
+    }
+   ],
+   "mindest": {
+    "ab": 100,
+    "text": "Kfz-Haftpflicht mindestens 100 Mio. € pauschal"
+   }
+  },
+  {
+   "id": "neuwert",
+   "gruppe": "summen",
+   "frage": "Neupreisentschädigung bei Totalschaden/Diebstahl eines Neuwagens (Monate nach Erstzulassung)",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 4,
+   "schwellen": [
+    {
+     "ab": 36,
+     "punkte": 100
+    },
+    {
+     "ab": 24,
+     "punkte": 80
+    },
+    {
+     "ab": 18,
+     "punkte": 60
+    },
+    {
+     "ab": 12,
+     "punkte": 40
+    },
+    {
+     "ab": 6,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "kaufpreis",
+   "gruppe": "summen",
+   "frage": "Kaufpreisentschädigung für Gebrauchtwagen (Monate nach Kauf)",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 36,
+     "punkte": 100
+    },
+    {
+     "ab": 24,
+     "punkte": 80
+    },
+    {
+     "ab": 12,
+     "punkte": 50
+    },
+    {
+     "ab": 6,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "marder",
+   "gruppe": "summen",
+   "frage": "Tierbiss-Folgeschäden (z. B. Marder) bis … (999999999 = unbegrenzt)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 10000,
+     "punkte": 100
+    },
+    {
+     "ab": 5000,
+     "punkte": 80
+    },
+    {
+     "ab": 3000,
+     "punkte": 60
+    },
+    {
+     "ab": 1000,
+     "punkte": 30
+    },
+    {
+     "ab": 1,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "zubehoer",
+   "gruppe": "summen",
+   "frage": "Beitragsfrei mitversichertes Zubehör bzw. Sonderausstattung bis …",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 1,
+   "schwellen": [
+    {
+     "ab": 10000,
+     "punkte": 100
+    },
+    {
+     "ab": 5000,
+     "punkte": 70
+    },
+    {
+     "ab": 2000,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "werkstattfrei",
+   "gruppe": "ausschluesse",
+   "frage": "Freie Werkstattwahl in der Kasko ohne Leistungskürzung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "abschlepp_verzicht",
+   "gruppe": "ausschluesse",
+   "frage": "Bergungs- und Abschleppkosten auch ohne Kaskoschaden bzw. ohne enge Begrenzung",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "fahrsicherheitstraining",
+   "gruppe": "ausschluesse",
+   "frage": "Schäden bei Fahrsicherheitstrainings (auch auf Rennstrecken) in der Kasko versichert",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "fremdfahrer",
+   "gruppe": "ausschluesse",
+   "frage": "Keine Leistungskürzung bei Fahrern außerhalb des vereinbarten Fahrerkreises (oder nur Mehrbeitrag)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "rabattschutz",
+   "gruppe": "kunde",
+   "frage": "Rabattschutz bzw. Rabattretter: ein Schaden pro Jahr ohne Rückstufung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "schutzbrief",
+   "gruppe": "kunde",
+   "frage": "Schutzbrief (Pannen- und Unfallhilfe) im Tarif enthalten",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "innovationsklausel",
+   "gruppe": "kunde",
+   "frage": "Künftige beitragsfreie Leistungsverbesserungen gelten automatisch (Innovationsklausel)",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "besserstellung",
+   "gruppe": "kunde",
+   "frage": "Besserstellung gegenüber den GDV-Musterbedingungen (AKB) garantiert",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "ersatzfahrzeug",
+   "gruppe": "kunde",
+   "frage": "Mietwagen bzw. Ersatzfahrzeug nach Kaskoschaden oder Diebstahl enthalten",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}
