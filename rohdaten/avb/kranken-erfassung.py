@@ -332,6 +332,70 @@ def sdk():
      online_einreichung=(False, A, "Textform (Brief, E-Mail, Fax)"),
      transparenz_ein_werk=(False, None, "Teil I plus drei Tarifteile"), transparenz_uebersicht=(True, None, "Leistungsübersicht je Tarif"))
 
+VRK_SRC = dict(url="https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/APV204U_0125.pdf",
+               dokument="VRK Krankenversicherung AG, Krankheitskostenvollversicherung Teil III Tarife ECO1/ECO1S/ECO3, APV204U 01.2025 (mit MB/KK 2009)", stand="2025-01", abgerufen="2026-12-16")
+def vrk():
+    P = "ECO Nr."
+    return basis(
+     ohne_primaerarzt=(False, P + " 2a", "80 %, 100 % nur bei Erstbehandlung durch bestimmte Fachärzte/Kooperationsärzte"),
+     ueber_hoechstsatz=(False, P + " 1a", "nur bis GOÄ-Höchstsätze"),
+     heilpraktiker=(False, P + " 2b", "nicht erstattungsfähig"),
+     psychotherapie_unbegrenzt=(False, P + " 2j", "70 %, max. 50 Sitzungen je Jahr, Zusage nötig"),
+     hilfsmittel_offen=(False, P + " 2f", "Höchstbeträge z. B. Hörgeräte 1.500 €"),
+     zimmer=("keins", P + " 3c/3d", "Wahlleistungen nicht erstattet"),
+     chefarzt=(False, P + " 3c", None),
+     reha_ahb=(True, P + " 2i/3j", "AHB ambulant 80 % bis 35 Tage, stationär über Kooperationsklinik"),
+     sehhilfen=(True, P + " 2g", "100 € je 2 Jahre"),
+     ausland_weltweit=(False, P + " 5a", "nur vorübergehender Aufenthalt, keine Rückholung"),
+     palliativ_hospiz=(True, P + " 2p/3l", None),
+     zahnersatz_quote=(60, P + " 4b", "70 % bei Kooperationspartner"),
+     zahnbehandlung_quote=(100, P + " 4a", None),
+     zahnstaffel=(U, P + " 4f", "1.000/2.000/3.000 € in Jahr 1–3, ab Jahr 4 unbegrenzt"),
+     selbstbehalt=(300, P + " 1b", "ECO1 300 €, ECO3 1.500 €"),
+     ambulant_quote=(80, P + " 2a", None),
+     wartezeit=(O, None, "Verweis auf MB/KK 2009?"),
+     keine_sonderausschluesse=(False, P + " 2b/2m/2r", "u. a. Heilpraktiker, Kinderwunsch, Prävention ausgeschlossen"),
+     kur_versichert=(False, P + " 2h/3i", None),
+     keine_kuerzung_heilmittel=(False, P + " 2e", "80 %, 100 % erst ab 2.500 € Jahresrechnung"),
+     beitragsrueckerstattung=(True, P + " 8", "bei Leistungsfreiheit"),
+     beitragsentlastung=(False, None, NG),
+     optionsrecht=(True, P + " 7a", "Wechsel in SelectU nach 5 Jahren ohne Prüfung"),
+     direktabrechnung=(False, P + " 6d", "nur bei Kooperationspartnern"),
+     online_einreichung=(False, None, NG),
+     transparenz_ein_werk=(False, None, "Tarif plus MB/KK"), transparenz_uebersicht=(False, None, None))
+
+VRKP_SRC = dict(url="https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/PKV-Tarif-Premium-avb-APV1000U_01-25_avb.pdf",
+                dokument="VRK Krankenversicherung AG, AVB Krankheitskosten- und Krankenhaustagegeldversicherung Teil III Tarife Premium, APV1000U 01.2025 (mit MB/KK 2009)", stand="2025-01", abgerufen="2026-12-16")
+def vrkp():
+    P = "Premium Nr."
+    return basis(
+     ohne_primaerarzt=(True, P + " 2", "keine Primärarzt-Regel genannt"),
+     ueber_hoechstsatz=(True, P + " 1a/6c", "unter Voraussetzungen?"),
+     heilpraktiker=(True, P + " 2b", "wie ärztliche Gebühren"),
+     psychotherapie_unbegrenzt=(True, P + " 2j", "ambulant ohne Zusage; stationär 30 Tage, in Partnerkliniken ohne Grenze"),
+     hilfsmittel_offen=(True, P + " 2f", "100 % bis 1.200 € je Hilfsmittel, darüber 90 %"),
+     zimmer=("einbett", P + " 3c", "Wahlleistung Ein-/Zweibettzimmer?"),
+     chefarzt=(True, P + " 3c", "Ersatztagegeld 30 € bei Verzicht"),
+     reha_ahb=(True, P + " 2i/3j", "AHB ambulant und stationär"),
+     sehhilfen=(True, P + " 2g", "600 € je 2 Jahre, 750 € bei Partner"),
+     ausland_weltweit=(False, P + " 5a", "vorübergehende Aufenthalte, Rücktransport bis 2 Monate"),
+     palliativ_hospiz=(True, P + " 2p/3l", None),
+     zahnersatz_quote=(80, P + " 4b", "90 % bei Partner"),
+     zahnbehandlung_quote=(100, P + " 4a", None),
+     zahnstaffel=(U, P + " 4f", "1.000/2.000/3.000 € in Jahr 1–3, ab Jahr 4 unbegrenzt"),
+     selbstbehalt=(0, P + " 1b", "Stufen 0/300/600/1.500 €"),
+     ambulant_quote=(100, P + " 2", None),
+     wartezeit=(O, None, "Verweis auf MB/KK 2009?"),
+     keine_sonderausschluesse=(True, P + " 2d/2k", "übliche Ausschlüsse (Vitamine, Kosmetik, Reiseimpfungen)"),
+     kur_versichert=(True, P + " 2h", "bis 35 Tage, alle 36 Monate"),
+     keine_kuerzung_heilmittel=(False, P + " 2e", "Höchstsätze nach Preisverzeichnis"),
+     beitragsrueckerstattung=(True, P + " 8", "bei Leistungsfreiheit"),
+     beitragsentlastung=(False, None, NG),
+     optionsrecht=(True, P + " 7a", "Höherstufung nach 5 Jahren ohne Prüfung"),
+     direktabrechnung=(False, None, NG),
+     online_einreichung=(False, None, NG),
+     transparenz_ein_werk=(False, None, "Tarif plus MB/KK"), transparenz_uebersicht=(False, None, None))
+
 
 TARIFE = [
  T(id="allianz-kranken-plus-70", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz", tarif="Plus 70", stufe="komfort", quelle=AZ_SRC, k=az()),
@@ -344,6 +408,8 @@ TARIFE = [
  T(id="hallesche-kranken-nk-select-xl", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="NK.select", tarif="NK.select XL 600", stufe="premium", quelle=HXL_SRC, k=hxl()),
  T(id="hallesche-kranken-nk", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="NK", tarif="NK.3 (300 € SB)", stufe="komfort", quelle=HNK_SRC, k=hnk()),
  T(id="sdk-kranken-gesundheitsfair", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="GesundheitsFAIR", tarif="AM10 + S1 + Z9", stufe="premium", quelle=SDK_SRC, k=sdk()),
+ T(id="vrk-kranken-eco1", gesellschaft="vrk-krankenversicherung-ag", anbieter="VRK", produkt="ECO", tarif="ECO1 (300 € SB)", stufe="basis", quelle=VRK_SRC, k=vrk()),
+ T(id="vrk-kranken-premium0", gesellschaft="vrk-krankenversicherung-ag", anbieter="VRK", produkt="Premium", tarif="Premium0 (0 € SB)", stufe="premium", quelle=VRKP_SRC, k=vrkp()),
 ]
 
 def wandle(k):
