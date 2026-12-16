@@ -1891,7 +1891,7 @@ def arag(st):
      "forderungsausfall_mindestschaden": (0, "B3", "keine Mindestschadenhöhe"),
      "forderungsausfall_vorsatz": (True, "B3-1.2", "auch vorsätzliches Handeln des Schädigers"),
      "mietsachen_beweglich": (not b, "B1-6.6.3", "nur Komfort und Premium" if b else ("Abhandenkommen bis 20.000 €" if p else None)),
-     "mietsachen_beweglich_summe": (0 if b else (100000 if k else ds * 1000000), "B1-6.6.3", None if k else ("nicht versichert" if b else "kein Sublimit, bis zur Deckungssumme")),
+     "mietsachen_beweglich_summe": ("entfaellt", None, None) if b else (100000 if k else ds * 1000000, "B1-6.6.3", None if k else "kein Sublimit, bis zur Deckungssumme"),
      "mietsachen_immobilie": ("wohnraum" if b else "wohnraum+urlaub-inventar", "B1-6.6.1, B1-6.6.2", "Ferieninventar nur Komfort und Premium" if b else None),
      "gefaelligkeit": (not b, "B1-6.21", "nur Komfort und Premium" if b else None),
      "deliktunfaehige_kinder": (True, "B1-6.19", {"basis": "bis 50.000 €", "komfort": "bis 100.000 €", "premium": "bis zur Deckungssumme"}[st]),
@@ -1925,6 +1925,52 @@ def arag(st):
      "transparenz_ein_werk": (True, None, "Leistungsübersicht und AVB in einem Dokument"),
      "transparenz_uebersicht": (True, "Leistungsübersicht", None),
      "transparenz_verstaendlich": ("gut", None, "persönliche Ansprache (Sie/wir)"),
+    }
+
+VGH_SRC = dict(url="https://www.vgh.de/vgh/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/VGH_Haftpflicht_Versicherungsbedingungen_avb.pdf", dokument="VGH Allgemeine Versicherungsbedingungen Haftpflicht (FS 3.62, AVB Privat 05.2024), Tariftabelle vgh.de/de/haftung-recht/haftpflichtversicherung", stand="05/2024", abgerufen="2026-12-16")
+def vgh(st):
+    p = st == "premium"
+    ds = 10 if st == "basis" else 15
+    return {
+     "deckungssumme": (ds, "Tariftabelle vgh.de", "Basis fest 10 Mio. €" if st == "basis" else "15, 25 oder 50 Mio. € wählbar; Personenschäden je Person max. 15 Mio. €"),
+     "forderungsausfall": (p, "A1-6.27.1", None if p else "nur PHV Premium"),
+     "forderungsausfall_mindestschaden": (0, "A1-6.27.1", "keine Mindestschadenhöhe") if p else ("entfaellt", None, None),
+     "forderungsausfall_vorsatz": (True, "A1-6.27.1.1", "auch vorsätzliches Handeln") if p else ("entfaellt", None, None),
+     "mietsachen_beweglich": (True, "A1-6.6, Tariftabelle", None),
+     "mietsachen_beweglich_summe": (ds * 1000000 if p else 10000, "A1-6.27.5, Tariftabelle" if p else "Tariftabelle", "bis zur Deckungssumme" if p else None),
+     "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "A1-6.6", None),
+     "gefaelligkeit": (True, "A1-6.20", "Höchstersatz 50.000 € je Versicherungsfall"),
+     "deliktunfaehige_kinder": (p, "A1-6.27.2", None if p else "nur PHV Premium"),
+     "deliktunfaehige_erwachsene": (p, "A1-6.27.2", "auch Geistes- oder Bewusstseinsstörung" if p else "nur PHV Premium"),
+     "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "A1-2.1.2", "inkl. Wartezeit und Freiwilligendienst"),
+     "schluessel_privat": (True, "A1-6.18", None),
+     "schluessel_beruflich": (True, "A1-6.18", None),
+     "schluessel_summe": (ds * 1000000 if p else 50000, "A1-6.27.6" if p else "A1-6.18", "bis zur Deckungssumme" if p else "100.000 € je Versicherungsjahr"),
+     "internet": (True, "A1-6.16", None),
+     "ehrenamt": (True, "A1-6.2", None),
+     "fremde_hunde_pferde": (True, "A1-6.9.2", None),
+     "immobilie_selbstgenutzt": (True, "A1-6.3.1", "Häuser bis vier Wohneinheiten"),
+     "vermietung": (True, "A1-6.3.2 b", "Wohnung oder Räume im selbst bewohnten Haus"),
+     "photovoltaik": (True, "A1-6.3.2 f", "inklusive Einspeisung"),
+     "vermoegensschaeden": (ds * 1000000, "A1-6.15", "kein Sublimit, bis zur Deckungssumme"),
+     "selbstbehalt": (0, "A1-5.4", "nur falls vereinbart"),
+     "allmaehlichkeit": (True, "A1-6.24", None),
+     "gewaesser": ("kleingebinde+tank" if p else "kleingebinde", "A(GB)-4.1, A1-6.27.18" if p else "A(GB)-4.1", "Kleingebinde bis 250 l (gesamt 1.000 l)" + ("; Heizöltanks ohne Begrenzung" if p else "; Heizöltank nur PHV Premium")),
+     "kfz_klein": (True, "A1-6.10", None),
+     "fremde_kfz": (True, "A1-6.26", "Mallorca-Deckung" + ("; Rabattschutz für geliehene Kfz" if p else "")),
+     "drohnen": (p, "A1-6.27.11", "bis 250 g; schwerere Drohnen über Zusatz PHV Drohnen" if p else "nur PHV Premium oder Zusatz PHV Drohnen"),
+     "wassersport": (True, "A1-6.12", None),
+     "ausland": (5 if p else 3, "A1-6.27.9" if p else "A1-6.14.2", "Europa unbegrenzt"),
+     "regress_angehoerige": (True, "A1-7.3", "Regress von Sozialversicherungsträgern und Arbeitgebern mitversichert"),
+     "besserstellung_vorversicherer": (False, None, "im Bedingungswerk nicht geregelt"),
+     "innovationsklausel": (False, None, "im Bedingungswerk nicht geregelt"),
+     "mindeststandard_garantie": (False, None, "im Bedingungswerk nicht geregelt"),
+     "vorsorge": ("bis-deckungssumme", "A1-9.1", "im Umfang des bestehenden Vertrags"),
+     "fortsetzung_tod": (True, "A1-10.1", "bis zur nächsten Beitragsfälligkeit, mindestens zwölf Monate"),
+     "kuendigungsverzicht": (False, "B2-2.1", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (False, None, "Bedingungswerk für alle Haftpflichtsparten (107 Seiten), Premium als Nachtrag"),
+     "transparenz_uebersicht": (True, "Tariftabelle vgh.de", None),
+     "transparenz_verstaendlich": ("mittel", None, None),
     }
 
 TARIFE = [
@@ -2004,6 +2050,9 @@ TARIFE = [
  T(id="arag-phv-basis", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Privathaftpflicht-Schutz", tarif="Basis", stufe="basis", quelle=ARAG_SRC, k=arag("basis")),
  T(id="arag-phv-komfort", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Privathaftpflicht-Schutz", tarif="Komfort", stufe="komfort", quelle=ARAG_SRC, k=arag("komfort")),
  T(id="arag-phv-premium", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Privathaftpflicht-Schutz", tarif="Premium", stufe="premium", quelle=ARAG_SRC, k=arag("premium")),
+ T(id="vgh-phv-basis", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Privat-Haftpflichtversicherung", tarif="PHV Basis", stufe="basis", quelle=VGH_SRC, k=vgh("basis")),
+ T(id="vgh-phv-komfort", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Privat-Haftpflichtversicherung", tarif="PHV Komfort", stufe="komfort", quelle=VGH_SRC, k=vgh("komfort")),
+ T(id="vgh-phv-premium", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Privat-Haftpflichtversicherung", tarif="PHV Premium", stufe="premium", quelle=VGH_SRC, k=vgh("premium")),
  T(id="mecklenburgische-phv", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Privat-Haftpflichtversicherung", tarif="Grunddeckung", stufe="komfort", quelle=MECK_SRC, k=meck, hinweis="Ohne Zusatzbausteine Eigenschäden (Forderungsausfall) und Kraftfahrzeuge."),
 ]
 

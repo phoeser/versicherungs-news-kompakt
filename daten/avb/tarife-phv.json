@@ -14078,9 +14078,8 @@
      "hinweis": "nur Komfort und Premium"
     },
     "mietsachen_beweglich_summe": {
-     "wert": 0,
-     "fundstelle": "B1-6.6.3",
-     "hinweis": "nicht versichert"
+     "entfaellt": true,
+     "wert": null
     },
     "mietsachen_immobilie": {
      "wert": "wohnraum",
@@ -14621,6 +14620,583 @@
     "transparenz_verstaendlich": {
      "wert": "gut",
      "hinweis": "persönliche Ansprache (Sie/wir)"
+    }
+   }
+  },
+  {
+   "id": "vgh-phv-basis",
+   "gesellschaft": "vgh-landschaftliche-brandkasse-hannover",
+   "anbieter": "VGH",
+   "produkt": "Privat-Haftpflichtversicherung",
+   "tarif": "PHV Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.vgh.de/vgh/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/VGH_Haftpflicht_Versicherungsbedingungen_avb.pdf",
+    "dokument": "VGH Allgemeine Versicherungsbedingungen Haftpflicht (FS 3.62, AVB Privat 05.2024), Tariftabelle vgh.de/de/haftung-recht/haftpflichtversicherung",
+    "stand": "05/2024",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 10,
+     "fundstelle": "Tariftabelle vgh.de",
+     "hinweis": "Basis fest 10 Mio. €"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "A1-6.27.1",
+     "hinweis": "nur PHV Premium"
+    },
+    "forderungsausfall_mindestschaden": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "forderungsausfall_vorsatz": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.6, Tariftabelle"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 10000,
+     "fundstelle": "Tariftabelle"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.6"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.20",
+     "hinweis": "Höchstersatz 50.000 € je Versicherungsfall"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": false,
+     "fundstelle": "A1-6.27.2",
+     "hinweis": "nur PHV Premium"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": false,
+     "fundstelle": "A1-6.27.2",
+     "hinweis": "nur PHV Premium"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.2",
+     "hinweis": "inkl. Wartezeit und Freiwilligendienst"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-6.18"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A1-6.18"
+    },
+    "schluessel_summe": {
+     "wert": 50000,
+     "fundstelle": "A1-6.18",
+     "hinweis": "100.000 € je Versicherungsjahr"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.9.2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1",
+     "hinweis": "Häuser bis vier Wohneinheiten"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.2 b",
+     "hinweis": "Wohnung oder Räume im selbst bewohnten Haus"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A1-6.3.2 f",
+     "hinweis": "inklusive Einspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": 10000000,
+     "fundstelle": "A1-6.15",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur falls vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.24"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde",
+     "fundstelle": "A(GB)-4.1",
+     "hinweis": "Kleingebinde bis 250 l (gesamt 1.000 l); Heizöltank nur PHV Premium"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.10"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "fundstelle": "A1-6.26",
+     "hinweis": "Mallorca-Deckung"
+    },
+    "drohnen": {
+     "wert": false,
+     "fundstelle": "A1-6.27.11",
+     "hinweis": "nur PHV Premium oder Zusatz PHV Drohnen"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.12"
+    },
+    "ausland": {
+     "wert": 3,
+     "fundstelle": "A1-6.14.2",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-7.3",
+     "hinweis": "Regress von Sozialversicherungsträgern und Arbeitgebern mitversichert"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A1-9.1",
+     "hinweis": "im Umfang des bestehenden Vertrags"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "A1-10.1",
+     "hinweis": "bis zur nächsten Beitragsfälligkeit, mindestens zwölf Monate"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B2-2.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Bedingungswerk für alle Haftpflichtsparten (107 Seiten), Premium als Nachtrag"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Tariftabelle vgh.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vgh-phv-komfort",
+   "gesellschaft": "vgh-landschaftliche-brandkasse-hannover",
+   "anbieter": "VGH",
+   "produkt": "Privat-Haftpflichtversicherung",
+   "tarif": "PHV Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vgh.de/vgh/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/VGH_Haftpflicht_Versicherungsbedingungen_avb.pdf",
+    "dokument": "VGH Allgemeine Versicherungsbedingungen Haftpflicht (FS 3.62, AVB Privat 05.2024), Tariftabelle vgh.de/de/haftung-recht/haftpflichtversicherung",
+    "stand": "05/2024",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 15,
+     "fundstelle": "Tariftabelle vgh.de",
+     "hinweis": "15, 25 oder 50 Mio. € wählbar; Personenschäden je Person max. 15 Mio. €"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "A1-6.27.1",
+     "hinweis": "nur PHV Premium"
+    },
+    "forderungsausfall_mindestschaden": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "forderungsausfall_vorsatz": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.6, Tariftabelle"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 10000,
+     "fundstelle": "Tariftabelle"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.6"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.20",
+     "hinweis": "Höchstersatz 50.000 € je Versicherungsfall"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": false,
+     "fundstelle": "A1-6.27.2",
+     "hinweis": "nur PHV Premium"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": false,
+     "fundstelle": "A1-6.27.2",
+     "hinweis": "nur PHV Premium"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.2",
+     "hinweis": "inkl. Wartezeit und Freiwilligendienst"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-6.18"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A1-6.18"
+    },
+    "schluessel_summe": {
+     "wert": 50000,
+     "fundstelle": "A1-6.18",
+     "hinweis": "100.000 € je Versicherungsjahr"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.9.2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1",
+     "hinweis": "Häuser bis vier Wohneinheiten"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.2 b",
+     "hinweis": "Wohnung oder Räume im selbst bewohnten Haus"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A1-6.3.2 f",
+     "hinweis": "inklusive Einspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": 15000000,
+     "fundstelle": "A1-6.15",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur falls vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.24"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde",
+     "fundstelle": "A(GB)-4.1",
+     "hinweis": "Kleingebinde bis 250 l (gesamt 1.000 l); Heizöltank nur PHV Premium"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.10"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "fundstelle": "A1-6.26",
+     "hinweis": "Mallorca-Deckung"
+    },
+    "drohnen": {
+     "wert": false,
+     "fundstelle": "A1-6.27.11",
+     "hinweis": "nur PHV Premium oder Zusatz PHV Drohnen"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.12"
+    },
+    "ausland": {
+     "wert": 3,
+     "fundstelle": "A1-6.14.2",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-7.3",
+     "hinweis": "Regress von Sozialversicherungsträgern und Arbeitgebern mitversichert"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A1-9.1",
+     "hinweis": "im Umfang des bestehenden Vertrags"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "A1-10.1",
+     "hinweis": "bis zur nächsten Beitragsfälligkeit, mindestens zwölf Monate"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B2-2.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Bedingungswerk für alle Haftpflichtsparten (107 Seiten), Premium als Nachtrag"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Tariftabelle vgh.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vgh-phv-premium",
+   "gesellschaft": "vgh-landschaftliche-brandkasse-hannover",
+   "anbieter": "VGH",
+   "produkt": "Privat-Haftpflichtversicherung",
+   "tarif": "PHV Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.vgh.de/vgh/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/VGH_Haftpflicht_Versicherungsbedingungen_avb.pdf",
+    "dokument": "VGH Allgemeine Versicherungsbedingungen Haftpflicht (FS 3.62, AVB Privat 05.2024), Tariftabelle vgh.de/de/haftung-recht/haftpflichtversicherung",
+    "stand": "05/2024",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 15,
+     "fundstelle": "Tariftabelle vgh.de",
+     "hinweis": "15, 25 oder 50 Mio. € wählbar; Personenschäden je Person max. 15 Mio. €"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A1-6.27.1"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "A1-6.27.1",
+     "hinweis": "keine Mindestschadenhöhe"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": true,
+     "fundstelle": "A1-6.27.1.1",
+     "hinweis": "auch vorsätzliches Handeln"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.6, Tariftabelle"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 15000000,
+     "fundstelle": "A1-6.27.5, Tariftabelle",
+     "hinweis": "bis zur Deckungssumme"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.6"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.20",
+     "hinweis": "Höchstersatz 50.000 € je Versicherungsfall"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "A1-6.27.2"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "A1-6.27.2",
+     "hinweis": "auch Geistes- oder Bewusstseinsstörung"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.2",
+     "hinweis": "inkl. Wartezeit und Freiwilligendienst"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-6.18"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A1-6.18"
+    },
+    "schluessel_summe": {
+     "wert": 15000000,
+     "fundstelle": "A1-6.27.6",
+     "hinweis": "bis zur Deckungssumme"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.9.2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1",
+     "hinweis": "Häuser bis vier Wohneinheiten"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.2 b",
+     "hinweis": "Wohnung oder Räume im selbst bewohnten Haus"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A1-6.3.2 f",
+     "hinweis": "inklusive Einspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": 15000000,
+     "fundstelle": "A1-6.15",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur falls vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.24"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "A(GB)-4.1, A1-6.27.18",
+     "hinweis": "Kleingebinde bis 250 l (gesamt 1.000 l); Heizöltanks ohne Begrenzung"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.10"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "fundstelle": "A1-6.26",
+     "hinweis": "Mallorca-Deckung; Rabattschutz für geliehene Kfz"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "A1-6.27.11",
+     "hinweis": "bis 250 g; schwerere Drohnen über Zusatz PHV Drohnen"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.12"
+    },
+    "ausland": {
+     "wert": 5,
+     "fundstelle": "A1-6.27.9",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-7.3",
+     "hinweis": "Regress von Sozialversicherungsträgern und Arbeitgebern mitversichert"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A1-9.1",
+     "hinweis": "im Umfang des bestehenden Vertrags"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "A1-10.1",
+     "hinweis": "bis zur nächsten Beitragsfälligkeit, mindestens zwölf Monate"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B2-2.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Bedingungswerk für alle Haftpflichtsparten (107 Seiten), Premium als Nachtrag"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Tariftabelle vgh.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
     }
    }
   },
