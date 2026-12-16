@@ -274,6 +274,44 @@ def bgvr():
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+VGH_SRC = dict(url="https://vgh.de/rechtsschutzleistungen",
+               dokument="VGH Rechtsschutz Leistungsübersicht (Stand 01.10.2024, ARB 2024), Risikoträger ÖRAG", stand="2024-10", abgerufen="2026-12-16")
+def vghr(p):
+    L = lambda a, b: b if p else a
+    return {
+     "arbeitsrecht": (True, "Leistungsübersicht", None),
+     "aufhebungsvertrag": (True, "Leistungsübersicht", L("bis 1.000 €", "bis 5.000 €")),
+     "sozialrecht_widerspruch": (O, None, "Tarifzuordnung unklar"),
+     "steuerrecht_vorgericht": (O, None, "Tarifzuordnung unklar"),
+     "verwaltungsrecht": (O, None, "Tarifzuordnung unklar"),
+     "vorsatz_straf": (False, "Leistungsübersicht", "nur mit StrafrechtPlus"),
+     "opferschutz": (O, None, "Tarifzuordnung unklar"),
+     "familie_erbe": (True, "Leistungsübersicht", L("bis 1.000 €", "bis 2.500 €")),
+     "internet": (O, None, "nicht angegeben"),
+     "urheberrecht": (True, "Leistungsübersicht", "bis 1.000 €"),
+     "mediation": (True, "Leistungsübersicht", "3.000 €, 6.000 € jährlich"),
+     "weltweit": (True, "Leistungsübersicht", L("1 Jahr", "3 Jahre")),
+     "deckungssumme": (L(1000000, 999999999), "Leistungsübersicht", None),
+     "strafkaution": (500000, "Leistungsübersicht", None),
+     "ausland_summe": (O, None, "nicht gesondert angegeben"),
+     "selbstbeteiligung": (O, None, "Meldebonus 150 €"),
+     "wartezeit": (3, "Leistungsübersicht", None),
+     "baurisiko": (True, "Leistungsübersicht", "Bauherren bis 1.000 €"),
+     "kapitalanlage": (O, None, "nicht angegeben"),
+     "vorvertraglich": (O, None, "nicht angegeben"),
+     "kostenminderung": (O, None, "nicht angegeben"),
+     "scheidung": (O, None, "nicht angegeben"),
+     "telefonberatung": (True, "Leistungsübersicht", "24/7"),
+     "innovationsklausel": (O, None, "nicht angegeben"),
+     "wartezeit_verzicht": (O, None, "nicht angegeben"),
+     "stichentscheid": (O, None, "nicht angegeben"),
+     "sb_rueckstufung": (True, "Leistungsübersicht", "SB sinkt um 150 € bei Erstmeldung beim Versicherer"),
+     "kuendigungsverzicht": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AVB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht auf vgh.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-rechtsschutz-basis", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Grundschutz", stufe="komfort", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-rechtsschutz-plus", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="mit Rechtsschutz PLUS", stufe="premium", quelle=HUK_SRC, k=huk(True)),
@@ -288,6 +326,8 @@ TARIFE = [
  T(id="wgv-rechtsschutz-basis", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="BASIS", stufe="basis", quelle=WGV_SRC, k=wgvr(False)),
  T(id="wgv-rechtsschutz-optimal", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="OPTIMAL", stufe="komfort", quelle=WGV_SRC, k=wgvr(True)),
  T(id="bgv-rechtsschutz-exklusiv", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Rechtsschutzversicherung", tarif="Exklusiv", stufe="premium", quelle=BGV_SRC, k=bgvr()),
+ T(id="vgh-rechtsschutz-pbv", gesellschaft="orag-rechtsschutz", anbieter="VGH", produkt="Rechtsschutz Privat, Beruf und Verkehr", tarif="Privat, Beruf und Verkehr", stufe="komfort", quelle=VGH_SRC, k=vghr(False)),
+ T(id="vgh-rechtsschutz-plus", gesellschaft="orag-rechtsschutz", anbieter="VGH", produkt="Rechtsschutz Privat, Beruf und Verkehr", tarif="mit RechtsschutzPlus", stufe="premium", quelle=VGH_SRC, k=vghr(True)),
 ]
 
 def wandle(k):
