@@ -131,6 +131,128 @@ def al(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+HUK_SRC = dict(url="https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_wohngebaudeversicherung.pdf",
+               dokument="Versicherungsbedingungen für die HUK-Wohngebäudeversicherung, VGB 2026 (HS61126)", stand="2026-06", abgerufen="2026-12-16")
+def huk(st):
+    c = st in ("classic", "plus"); p = st == "plus"
+    return {
+     "ueberspannung": (True, "A 2.2.2", None),
+     "ableitungsrohre": (False, "A 3.4.2", "nur mit Baustein Rohre (nur Classic), bis 30.000 € je Jahr, 500 € Selbstbeteiligung"),
+     "rohre_ausserhalb": (False, "A 3.4.2", "nur mit Baustein Rohre (nur Classic)"),
+     "photovoltaik": (True, "A 1.1 d", "auf dem Dach oder im Baukörper; Ertragsausfall nur mit Abschnitt E"),
+     "waermepumpe": (True, "A 1.1 c, d", "Wallbox fest verbunden, nicht gewerblich"),
+     "nebengebaeude": (True, "A 1.1 b, c", "Nebengebäude bis 30 m², Garagen im Umkreis von 3 km" + ("; Gewächshäuser bis 3.000 € (WG PLUS)" if p else "")),
+     "verstopfung": (False, "A 3.1.7", "nur nach Rohrbruch- oder Frostschaden"),
+     "regenfallrohre": (True, "A 3.2.9", None),
+     "tierbiss": (c, "A 3.3.2" + (", A 3.4.1 c" if p else "") if c else "A 3.3.2 (nur Classic)", ("an elektrischen Leitungen" + ("; Wildtiere an Dämmung (WG PLUS)" if p else "")) if c else None),
+     "graffiti": (p, "A 3.4.1 g" + ("" if p else " (nur WG PLUS)"), None),
+     "sengschaeden": (True, "A 2.2.8", None),
+     "rauch_russ": (True, "A 2.2.9", None),
+     "anprall": (True, "A 2.2.7", "nicht durch eigene Fahrzeuge"),
+     "baeume": (p, "A 3.4.1 j" + ("" if p else " (nur WG PLUS)"), "Wiederanpflanzung bis 25.000 €" if p else None),
+     "elementar": (False, "A 2.5.1", "Elementarschutz Classic nur gegen Zusatzbeitrag; ohne ihn Elementarschutz Basis mit 100.000 € Selbstbeteiligung"),
+     "mietausfall": (30 if c else 0, "A 3.3.4" if c else "A 3.3.4 (nur Classic)", "Mietwert und Mietausfall bis 30 Monate" if c else "nicht versichert"),
+     "aufraeumkosten": (100, "A 3.1.1; B 1.1.2 g", "keine eigene Grenze"),
+     "mehrkosten_behoerde": (100, "A 3.2.5", "keine eigene Grenze"),
+     "ableitungsrohre_summe": EF,
+     "ueberspannung_summe": (100, "A 2.2.2", "keine eigene Grenze"),
+     "hotelkosten": (365 if c else 0, "A 3.3.4 b", "bis 1 Jahr, höchstens 200 € je Tag" if c else "nur Classic"),
+     "grobe_fahrlaessigkeit": (100, "A 1.2.3", "voller Verzicht bei Herbeiführung, nicht bei Obliegenheiten"),
+     "unterversicherungsverzicht": (True, "B 1.1.1", "keine Versicherungssumme für das Gebäude, daher keine Unterversicherung"),
+     "selbstbehalt": (O, "A 1.2.5 b", "Höhe laut Versicherungsschein"),
+     "innovationsklausel": (True, "A 3.2.15", "ohne Elementar, WG PLUS und Bausteine D–F"),
+     "mindeststandard_garantie": (False, None, NG + "?"),
+     "besserstellung_vorversicherer": (False, "A 3.2.2", "nur risikoloser Versichererwechsel bei unklarem Schadenzeitpunkt"),
+     "vorsorge": (True, "A 3.2.14", None),
+     "kuendigungsverzicht": (False, "C 1.5?", "wie Hausrat: beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "Basis, Classic und Bausteine in einem Bedingungswerk"),
+     "transparenz_uebersicht": (False, None, "keine Summentabelle im Bedingungswerk"),
+     "transparenz_verstaendlich": ("gut", None, "Frage-Antwort-Aufbau in Sie-Form"),
+    }
+
+VGH_SRC = dict(url="https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/bauenundwohnen/vgh_leistungsuebersicht_wohngebaeudeversicherung.pdf",
+               dokument="VGH Leistungsübersicht Wohngebäudeversicherung M1 1.125 (10.24) und VGB 2024 (FS 3.85 05.24)", stand="2025-01", abgerufen="2026-12-16")
+def vgh(st):
+    i = ["basis", "komfort", "premium"].index(st)
+    V = lambda *w: w[i]
+    ko = i >= 1; pr = i == 2
+    return {
+     "ueberspannung": (ko, "Leistungsübersicht S. 1; " + V("A-2.4.3", "B-1.12", "B-2.22"), None if ko else "im Basis-Tarif ausgeschlossen"),
+     "ableitungsrohre": (ko, "Leistungsübersicht S. 2", V("nur Baustein Ableitungsrohre, bis 10.000 €", "Grund- und Regenwasserrohre im Erdreich bis 10.000 €", "Grund- und Regenwasserrohre im Erdreich")),
+     "rohre_ausserhalb": (False, "Leistungsübersicht S. 4", "nur Baustein Ableitungsrohre außerhalb des Gebäudes, bis 10.000 €"),
+     "photovoltaik": (True, "Leistungsübersicht S. 1", "außen angebrachte Anlagen der erneuerbaren Energien; Allgefahrendeckung per Baustein"),
+     "waermepumpe": (True, "Leistungsübersicht S. 1", "Wärmepumpenanlagen und Wallboxen"),
+     "nebengebaeude": (True, "Leistungsübersicht S. 1", "Garagen und Carports; Nebengebäude bis 100 m² und 100.000 €"),
+     "verstopfung": (pr, "Leistungsübersicht S. 2; B-2.37" if pr else "B-2.37 (nur Premium)", None),
+     "regenfallrohre": (True, "Leistungsübersicht S. 1", "Wasseraustritt aus Grund- und Regenwasserrohren"),
+     "tierbiss": (pr, "Leistungsübersicht S. 3", "Wildtiere bis 10.000 € je Versicherungsperiode" if pr else "nur Premium"),
+     "graffiti": (pr, "Leistungsübersicht S. 3", "250 € Selbstbeteiligung" if pr else "nur Premium"),
+     "sengschaeden": (pr, "Leistungsübersicht S. 1; " + ("B-2.30" if pr else "A-2.4.2"), None if pr else "ausgeschlossen, nur Premium"),
+     "rauch_russ": (ko, "Leistungsübersicht S. 1", None if ko else "nur Komfort und Premium"),
+     "anprall": (ko, "Leistungsübersicht S. 1", V("nur Komfort und Premium", "bis 10.000 €", None)),
+     "baeume": (pr, "Leistungsübersicht S. 2", "bis 10.000 €" if pr else "nur Premium"),
+     "elementar": (True, "Leistungsübersicht S. 2, 4", "Starkregen und Rückstau in allen Tarifen; weitere Naturgefahren immer mitversichert, abwählbar"),
+     "mietausfall": (V(12, 24, 36), "Leistungsübersicht S. 4", None),
+     "aufraeumkosten": (V(pz(50000), pz(100000), 100), "Leistungsübersicht S. 1", V("bis 50.000 €", "bis 100.000 €", "ohne eigene Grenze")),
+     "mehrkosten_behoerde": (V(pz(50000), pz(100000), 100), "Leistungsübersicht S. 1", V("bis 50.000 € gemeinsam mit Aufräumkosten", "bis 100.000 € gemeinsam mit Aufräumkosten", "ohne eigene Grenze")),
+     "ableitungsrohre_summe": (V("entfaellt", 10000, REF_WERT), None if i == 0 else "Leistungsübersicht S. 2", V(None, None, "ohne Betragsgrenze in der Übersicht?")),
+     "ueberspannung_summe": (100 if ko else "entfaellt", "Leistungsübersicht S. 1" if ko else None, "keine eigene Grenze" if ko else None),
+     "hotelkosten": (365 if pr else 0, "Leistungsübersicht S. 2", "bis 1 Jahr, 200 € je Tag" if pr else "nur Premium"),
+     "grobe_fahrlaessigkeit": (V(0, pz(10000), 100), "Leistungsübersicht S. 4", V("kein Verzicht", "bis 10.000 €", None)),
+     "unterversicherungsverzicht": (True, "A-13?", "Verzicht auf Einwand der Unterversicherung bei Wert 1914?"),
+     "selbstbehalt": (O, "A-14", "Höhe laut Versicherungsschein"),
+     "innovationsklausel": (False, None, NG),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (False, "Leistungsübersicht S. 4", "nur unklarer Schadenzeitpunkt nach Versichererwechsel"),
+     "vorsorge": (ko, "Leistungsübersicht S. 4", "bis Ende der Versicherungsperiode" if ko else "nur Komfort und Premium"),
+     "kuendigungsverzicht": (False, "C-2.2?", "Kündigung nach Versicherungsfall geregelt"),
+     "transparenz_ein_werk": (True, None, "Basis, Komfort und Premium in den VGB 2024"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht mit allen Tarifen"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+WUE_SRC = dict(url="https://www.wuerttembergische.de/wohnen/wohngebaeudeversicherung/",
+               dokument="Württembergische Wohngebäude: VGB 2025 (1060) mit BB Kompakt (1181), KomfortSchutz (1182), PremiumSchutz (1183), Stand 01.03.2025", stand="2025-03", abgerufen="2026-12-16")
+def wue(st):
+    i = ["kompakt", "komfort", "premium"].index(st)
+    V = lambda *w: w[i]
+    ko = i >= 1; pr = i == 2
+    bb = V("BB 1181", "BB 1182", "BB 1183")
+    return {
+     "ueberspannung": (True, "VGB § 2 Nr. 3b", None),
+     "ableitungsrohre": (False, bb + " Abschnitt III", "nur wenn vereinbart, bis zum vereinbarten Betrag"),
+     "rohre_ausserhalb": (False, bb + " Abschnitt III", "nur wenn vereinbart"),
+     "photovoltaik": (False, bb, "nur wenn im Versicherungsschein benannt; Baustein Photovoltaik (1024)"),
+     "waermepumpe": (True, bb, V("als Grundstücksbestandteil, zusammen bis 5.000 €", "als Grundstücksbestandteil; Diebstahl bis 10.000 €", "als Grundstücksbestandteil; Diebstahl bis 50.000 €")),
+     "nebengebaeude": (False, bb, "nur freistehende Nebengebäude bis 40 m², bis 50.000 €; Garagen und Carports nur wenn benannt"),
+     "verstopfung": (pr, bb, V(None, "nur wenn ursächlich für Leitungswasserschaden, bis 1.000 €", "bis 2.500 €")),
+     "regenfallrohre": (True, "VGB § 3 Nr. 3g", "innen verlegte Regenableitungsrohre"),
+     "tierbiss": (ko, bb, V(None, "Marder und Kleinnager an Elektrik bis 2.500 €", "Marder und Kleinnager an Elektrik bis 10.000 €")),
+     "graffiti": (ko, bb, V(None, "mut- und böswillige Beschädigung bis 10.000 €", "bis 25.000 €")),
+     "sengschaeden": (ko, bb if ko else "VGB § 2 Nr. 9b", None if ko else "ausgeschlossen"),
+     "rauch_russ": (ko, bb, None if ko else NG),
+     "anprall": (True, bb, None),
+     "baeume": (ko, bb, V(None, "Aufräumung und Wiederaufforstung je 10.000 €", "ohne eigene Grenze")),
+     "elementar": (False, "VGB § 4", "nur wenn vereinbart"),
+     "mietausfall": (V(12, 24, 36), bb, None),
+     "aufraeumkosten": (V(pz(25000), 100, 100), bb, V("Sammelgrenze 25.000 € mit Mehrkosten", "Sammelgrenze 100 % der Versicherungssumme", "Sammelgrenze 100 % der Versicherungssumme")),
+     "mehrkosten_behoerde": (V(pz(25000), 100, 100), bb, V("Sammelgrenze 25.000 € mit Aufräumkosten", "Sammelgrenze 100 % der Versicherungssumme", "Sammelgrenze 100 % der Versicherungssumme")),
+     "ableitungsrohre_summe": EF,
+     "ueberspannung_summe": (100, "VGB § 2 Nr. 3", "keine eigene Grenze"),
+     "hotelkosten": (V(180, 365, 730), bb, V("bis 6 Monate, 150 € je Tag", "bis 12 Monate, 250 € je Tag", "bis 2 Jahre, 250 € je Tag")),
+     "grobe_fahrlaessigkeit": (V(0, 100, 100), bb if ko else "VGB § 27 Nr. 3a", V("Kürzung nach Schwere des Verschuldens", "voller Verzicht bei Herbeiführung", "voller Verzicht bei Herbeiführung")),
+     "unterversicherungsverzicht": (True, "VGB § 11 Nr. 2a", "bei Versicherungssumme Wert 1914"),
+     "selbstbehalt": (0, bb, "nur wenn vereinbart"),
+     "innovationsklausel": (ko, bb if ko else None, "Update-Garantie für 5 Jahre ab Vertragsbeginn" if ko else NG),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (pr, bb, V(None, "nur Sofort-Schutz (Differenzdeckung)", "Leistung nach den Bedingungen des Vorvertrags, Schaden bis 5 Jahre nach Beginn")),
+     "vorsorge": (False, "VGB § 11 Nr. 2c", "wertsteigernde Maßnahmen sind anzuzeigen"),
+     "kuendigungsverzicht": (False, "VGB § 34", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (False, None, "VGB plus Besondere Bedingungen je Tarif"),
+     "transparenz_uebersicht": (False, None, "Produktseite mit Teilübersicht, keine vollständige Summentabelle"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="mecklenburgische-wohngebaeude-grunddeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Grunddeckung", stufe="basis", quelle=MVG_SRC, k=mvg(False)),
  T(id="mecklenburgische-wohngebaeude-komfortdeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Komfortdeckung", stufe="komfort", quelle=MVG_SRC, k=mvg(True)),
@@ -141,6 +263,15 @@ TARIFE = [
  T(id="alte-leipziger-wohngebaeude-compact", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Wohngebäudeversicherung", tarif="compact", stufe="basis", quelle=AL_SRC, k=al("compact")),
  T(id="alte-leipziger-wohngebaeude-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Wohngebäudeversicherung", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al("classic")),
  T(id="alte-leipziger-wohngebaeude-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Wohngebäudeversicherung", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al("comfort")),
+ T(id="huk-wohngebaeude-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Wohngebäudeversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
+ T(id="huk-wohngebaeude-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Wohngebäudeversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
+ T(id="huk-wohngebaeude-plus", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Wohngebäudeversicherung", tarif="Classic + WG PLUS", stufe="premium", quelle=HUK_SRC, k=huk("plus")),
+ T(id="vgh-wohngebaeude-basis", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Wohngebäudeversicherung", tarif="Basis", stufe="basis", quelle=VGH_SRC, k=vgh("basis")),
+ T(id="vgh-wohngebaeude-komfort", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Wohngebäudeversicherung", tarif="Komfort", stufe="komfort", quelle=VGH_SRC, k=vgh("komfort")),
+ T(id="vgh-wohngebaeude-premium", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Wohngebäudeversicherung", tarif="Premium", stufe="premium", quelle=VGH_SRC, k=vgh("premium")),
+ T(id="wuerttembergische-wohngebaeude-kompakt", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Wohngebäudeversicherung", tarif="Kompakt", stufe="basis", quelle=WUE_SRC, k=wue("kompakt")),
+ T(id="wuerttembergische-wohngebaeude-komfort", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Wohngebäudeversicherung", tarif="KomfortSchutz", stufe="komfort", quelle=WUE_SRC, k=wue("komfort")),
+ T(id="wuerttembergische-wohngebaeude-premium", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Wohngebäudeversicherung", tarif="PremiumSchutz", stufe="premium", quelle=WUE_SRC, k=wue("premium")),
 ]
 
 def wandle(k):
