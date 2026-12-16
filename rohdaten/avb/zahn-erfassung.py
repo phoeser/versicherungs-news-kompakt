@@ -359,6 +359,34 @@ def env(stufe):
      transparenz_ein_werk=(False, None, "Tarif plus AVB"), transparenz_uebersicht=(True, None, "Informationsblatt"))
 
 
+VRKS_SRC = dict(url="https://www.vrk.de/content/dam/vrk/pdfs/produkte/zahnzusatzversicherung-start_avb.pdf",
+               dokument="VRK Krankenversicherung AG Zahn-Zusatzversicherung, Tarifbedingungen Teil III Tarif ZZ Start", stand="2022-01", abgerufen="2026-12-16")
+def vrks():
+    P = "ZZ Start Ziff."
+    return basis(
+     implantate=(False, P + " 4.5", "nur Verdopplung des GKV-Festzuschusses, keine eigene Implantatleistung"),
+     inlays=(True, P + " 4.3", "90 %"),
+     zahnbehandlung=(True, P + " 4.1", "max. 200 € je Kalenderjahr"),
+     prophylaxe=(True, P + " 4.2", None),
+     kfo_kinder=(True, P + " 4.6", "90 %, Beginn vor 18, gesamt max. 1.500 €"),
+     kfo_erwachsene=(True, P + " 4.6", "nur nach Unfall"),
+     funktionsanalyse=(True, P + " 4.6", "nur im Rahmen KFO"),
+     knochenaufbau=(True, P + " 4.4", "nur Narkose max. 200 € je Jahr; Knochenaufbau nicht genannt"),
+     goz_hoechstsatz=(False, P + " 3.1", "bis GOZ-Höchstsatz"),
+     ohne_gkv_vorleistung=(False, P + " 3.3", "Zahnersatz und KFO nur mit GKV-Vorleistung"),
+     ersatz_quote=(50, P + " 4.5", "Leistung in Höhe des GKV-Festzuschusses (doppelter Festzuschuss), Quote geschätzt?"),
+     behandlung_quote=(100, P + " 4.1", "max. 200 € je Jahr"),
+     prophylaxe_betrag=(100, P + " 4.2", None),
+     anfangsbegrenzung=(999999999, P + " 3.2", "keine Anfangsstaffel, nur Jahresgrenzen für Behandlung"),
+     wartezeit=(0, P + " 2", None),
+     unfall_ohne_grenze=(True, P + " 2/4.6", None),
+     fehlende_zaehne=(False, P + " 5.1", None),
+     laufende_behandlung_info=(True, P + " 5.2", None),
+     kein_hkp_zwang=(True, P + " 5.4", None),
+     altersrueckstellungen=(False, P + " 7", "Schadenversicherung, Altersgruppen"),
+     beitragsfrei_bei_kind=(False, P + " 7", "9,60 € bis 12 Jahre"),
+     transparenz_ein_werk=(False, None, "AVB Teil I/II plus Tarif Teil III"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
  T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
@@ -383,6 +411,7 @@ TARIFE = [
  T(id="sdk-zahn-zp1", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="Zahn-Zusatzversicherung ZP", tarif="ZP1", stufe="premium", quelle=SDK_SRC, k=sdk(100)),
  T(id="envivas-zahn-zahnflex-max", gesellschaft="envivas-kranken", anbieter="Envivas", produkt="ZahnFlex", tarif="ZahnFlex.MAX", stufe="premium", quelle=ENV_SRC, k=env("MAX")),
  T(id="envivas-zahn-zahnflex-l", gesellschaft="envivas-kranken", anbieter="Envivas", produkt="ZahnFlex", tarif="ZahnFlex.L", stufe="komfort", quelle=ENV_SRC, k=env("L")),
+ T(id="vrk-zahn-start", gesellschaft="vrk-krankenversicherung-ag", anbieter="VRK", produkt="Zahn-Zusatzversicherung", tarif="ZZ Start", stufe="basis", quelle=VRKS_SRC, k=vrks()),
 ]
 
 def wandle(k):
