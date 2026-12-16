@@ -332,6 +332,43 @@ def aragt(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+RUVT_SRC = dict(url="https://www.ruv.de/tierversicherung/hundeversicherung/hundehaftpflicht",
+               dokument="R+V Hundehaftpflicht: Leistungstabelle classic/comfort/premium auf ruv.de", stand="2026", abgerufen="2026-12-16")
+def ruvt(st):
+    c, k = st == "classic", st == "comfort"
+    S = lambda x, y, z: x if c else (y if k else z)
+    return {
+     "mietsach_immobilie": (True, "Leistungstabelle", None),
+     "mietsach_beweglich": (not c, "Leistungstabelle", S("nicht versichert", "Einrichtung Ferienunterkünfte", "auch sonstige bewegliche Sachen")),
+     "fremdhueter": (True, "Leistungstabelle", "nicht gewerbsmäßig"),
+     "welpen": (not c, "Leistungstabelle", S("bis Ende des Versicherungsjahres", "12 Monate", "18 Monate")),
+     "deckschaden_ungewollt": (True, "Leistungstabelle", None),
+     "deckschaden_gewollt": (True, "Leistungstabelle", None),
+     "flurschaden": (True, "Leistungstabelle", None),
+     "leinenzwang": (True, "Leistungstabelle", None),
+     "hundesport": (True, "Leistungstabelle", "Veranstaltungen, Wettbewerbe, Ausbildung"),
+     "forderungsausfall": (not c, "Leistungstabelle", S(None, "bis 40 Mio. €", "bis 100 Mio. €")),
+     "allmaehlichkeit": (True, "Leistungstabelle", None),
+     "gefaelligkeit": (O, None, "nicht angegeben"),
+     "tierarzt_fremd": (S(False, False, True), "Leistungstabelle", S(None, None, "Tierarztkosten-Ausfalldeckung bis 10.000 €")),
+     "deckungssumme": (S(10, 40, 100), "Leistungstabelle", None),
+     "mietsach_summe": (S(10000000, 40000000, 100000000), "Leistungstabelle", None),
+     "ausland": (999, "Leistungstabelle", "zeitlich unbegrenzt"),
+     "selbstbeteiligung": (O, None, "nicht angegeben"),
+     "listenhunde": (O, None, "nicht angegeben"),
+     "vorsatz_dritter": (O, None, "nicht angegeben"),
+     "haftung_angehoerige": (S(False, False, True), "Leistungstabelle", S(None, None, "Angehörige bis 10.000 €")),
+     "nutztier": (True, "Leistungstabelle", "Assistenz-, Rettungs-, Therapiehund, Ehrenamt"),
+     "innovationsklausel": (True, "Leistungstabelle", None),
+     "besserstellung": (not c, "Leistungstabelle", S(None, "GDV und Arbeitskreis Beratungsprozesse", "plus Besitzstandsgarantie")),
+     "kuendigungsverzicht": (O, None, "nicht angegeben"),
+     "vorsorge": (True, "Leistungstabelle", "bis Versicherungssumme"),
+     "mehrere_hunde": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AVB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "ausführliche Leistungstabelle auf ruv.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="alte-leipziger-tierhalter-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al(False)),
  T(id="alte-leipziger-tierhalter-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al(True)),
@@ -350,6 +387,9 @@ TARIFE = [
  T(id="arag-tierhalter-basis", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Hundehaftpflicht", tarif="Basis", stufe="basis", quelle=ARAGT_SRC, k=aragt("basis")),
  T(id="arag-tierhalter-komfort", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Hundehaftpflicht", tarif="Komfort", stufe="komfort", quelle=ARAGT_SRC, k=aragt("komfort")),
  T(id="arag-tierhalter-premium", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Hundehaftpflicht", tarif="Premium", stufe="premium", quelle=ARAGT_SRC, k=aragt("premium")),
+ T(id="ruv-tierhalter-classic", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Hundehaftpflicht", tarif="classic", stufe="basis", quelle=RUVT_SRC, k=ruvt("classic")),
+ T(id="ruv-tierhalter-comfort", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Hundehaftpflicht", tarif="comfort", stufe="komfort", quelle=RUVT_SRC, k=ruvt("comfort")),
+ T(id="ruv-tierhalter-premium", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Hundehaftpflicht", tarif="premium", stufe="premium", quelle=RUVT_SRC, k=ruvt("premium")),
 ]
 
 def wandle(k):
