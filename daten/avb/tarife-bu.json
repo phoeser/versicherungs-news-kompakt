@@ -2048,6 +2048,340 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "alteleipziger-bu-bv10",
+   "gesellschaft": "alte-leipziger-leben",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Berufsunfähigkeitsversicherung",
+   "tarif": "BV10",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.alte-leipziger.de/bedingungen-allgemeine-bedingungen-berufsunfaehigkeitsversicherung-pm2300.pdf",
+    "dokument": "Alte Leipziger Allgemeine Bedingungen für die Berufsunfähigkeitsversicherung Tarife BV10/BV11 (pm 2300)",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 8 Abs. 1"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 8 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 14 Abs. 1",
+     "hinweis": "rückwirkend ab Eintritt"
+    },
+    "au_klausel": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 10",
+     "hinweis": "4 Monate + Prognose bzw. 6 Monate, max. 24 Monate"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 11",
+     "hinweis": "ab Pflegegrad 2"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 8 Abs. 7"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 25 Abs. 2",
+     "hinweis": "bis Alter 50"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 25 Abs. 1",
+     "hinweis": "Ausbaugarantie in 5 Jahren, bis Alter 40"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 26 Abs. 1",
+     "hinweis": "bis 5 Jahre bei Anhebung der Regelaltersgrenze"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 7 Abs. 8"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 7 Abs. 6, § 16 Abs. 4",
+     "hinweis": "Reha bis 6.000 €, Starthilfe 6 Monatsrenten"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 8 Abs. 6"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "pm 2300 § 8 Abs. 1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": 500,
+     "fundstelle": "pm 2300 § 25 Abs. 2",
+     "hinweis": "6.000 € Jahresrente je Ereignis"
+    },
+    "umorganisation_ma": {
+     "wert": 5,
+     "fundstelle": "pm 2300 § 8 Abs. 3",
+     "hinweis": "Verzicht bei weniger als 5 Mitarbeitern"
+    },
+    "rente_max": {
+     "wert": 3000,
+     "fundstelle": "pm 2300 § 25 Abs. 1",
+     "pruefen": true,
+     "hinweis": "36.000 € Jahresrente für Ausbau/Nachversicherung"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 14 Abs. 4",
+     "hinweis": "keine Operationen"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 12",
+     "hinweis": "auch mandatierte Bundeswehreinsätze"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 12",
+     "hinweis": "begrenzte Ereignisse gedeckt"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "pm 2300 § 3 Abs. 6",
+     "hinweis": "10 Jahre bei Vorsatz"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 7 Abs. 8",
+     "hinweis": "keine Meldepflicht"
+    },
+    "nachpruefung_fair": {
+     "wert": false,
+     "fundstelle": "pm 2300 § 16 Abs. 1",
+     "hinweis": "neu erworbene Kenntnisse zählen, Lebensstellung geschützt"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 7 Abs. 7",
+     "hinweis": "Nachzahlung bis 48 Raten"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 23",
+     "hinweis": "Pause oder zinslose Stundung bis 24 Monate"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 12,
+     "fundstelle": "pm 2300 § 15 Abs. 2",
+     "hinweis": "einmalig, mit sachlichem Grund"
+    },
+    "entscheidung_frist": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 15 Abs. 1",
+     "hinweis": "8 Arbeitstage"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 7 Abs. 1",
+     "hinweis": "wählbar"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 9",
+     "pruefen": true,
+     "hinweis": "im Anhang geregelt"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "pm 2300 § 14 Abs. 2"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Highlights mit Fundstellen (pv401)"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "signal-bu-worklife-exklusiv-plus",
+   "gesellschaft": "signal-iduna-lebensversicherung-a-g",
+   "anbieter": "SIGNAL IDUNA",
+   "produkt": "SI WorkLife",
+   "tarif": "EXKLUSIV-PLUS",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://partner-dok.signal-iduna.de/content/dam/si-documents/2/23/23196xx.pdf.coredownload.inline.pdf",
+    "dokument": "SIGNAL IDUNA SI WorkLife EXKLUSIV-PLUS, Allgemeine Bedingungen Berufsunfähigkeit",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 § 2 Abs. 1"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 § 2 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": false,
+     "fundstelle": "SI WorkLife 01.2026 § 16",
+     "pruefen": true,
+     "hinweis": "nicht ausdrücklich geregelt"
+    },
+    "au_klausel": {
+     "wert": false,
+     "fundstelle": "SI WorkLife 01.2026",
+     "pruefen": true,
+     "hinweis": "im gelesenen Teil nicht enthalten"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 § 2 Abs. 13–16",
+     "hinweis": "2 Verrichtungen"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 § 2 Abs. 11"
+    },
+    "nachversicherung_ereignis": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 § 1 Abs. 8"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 § 13",
+     "hinweis": "bis 12 Monatsrenten, max. 12.000 €"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 § 2 Abs. 12"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "SI WorkLife 01.2026 § 2 Abs. 1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "umorganisation_ma": {
+     "wert": 10,
+     "fundstelle": "SI WorkLife 01.2026 § 2 Abs. 2",
+     "hinweis": "Verzicht bei weniger als 10 Mitarbeitern"
+    },
+    "rente_max": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_arztanordnung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 § 8 Abs. 2 a"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 § 8 Abs. 2 f",
+     "hinweis": "Ausschluss nur ABC mit Massenwirkung"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "SI WorkLife 01.2026 § 9 Abs. 16",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachpruefung_fair": {
+     "wert": false,
+     "fundstelle": "SI WorkLife 01.2026 § 15 Abs. 2",
+     "hinweis": "neu erworbene Fähigkeiten zählen"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 § 1 Abs. 7"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 § 21 Abs. 1",
+     "hinweis": "zinslos bis 24 Monate"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 12,
+     "fundstelle": "SI WorkLife 01.2026 § 12 Abs. 3",
+     "hinweis": "einmalig im Einzelfall"
+    },
+    "entscheidung_frist": {
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 § 12 Abs. 2",
+     "hinweis": "5 Arbeitstage"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 § 1 Abs. 1",
+     "hinweis": "wählbar"
+    },
+    "beitragsdynamik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 § 10 Abs. 2"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
