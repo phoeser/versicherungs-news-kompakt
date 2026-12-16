@@ -1632,6 +1632,57 @@ vrk_classic["deliktunfaehige_erwachsene"] = (True, "A 1.6.4 c, d", "Demenz ohne 
 vrk_plus = dict(huk_plus); vrk_plus.update(_vrk_diff)
 vrk_plus["deliktunfaehige_erwachsene"] = vrk_classic["deliktunfaehige_erwachsene"]
 
+# ---- Continentale ProtectionPlus XL / XXL / TOP (Besondere Bedingungen PHV 2024, Formulare 5178/5179/5180; AES-256-PDF) ----
+CON_B = "https://www.continentale.de/documents/39054/1531286855/continentale-sv-protectionplus-"
+CONXL_SRC = dict(url=CON_B + "xl-versicherungsbedingungen-5178.pdf", dokument="Continentale ProtectionPlus: Versicherungsbedingungen Privat-Haftpflichtversicherung XL 2024 (5178)", stand="2024", abgerufen="2026-12-16")
+CONXXL_SRC = dict(url=CON_B + "xxl-versicherungsbedingungen-5179.pdf", dokument="Continentale ProtectionPlus: Versicherungsbedingungen Privat-Haftpflichtversicherung XXL 2024 (5179)", stand="2024", abgerufen="2026-12-16")
+CONTOP_SRC = dict(url=CON_B + "top-schutz-versicherungsbedingungen-5180.pdf", dokument="Continentale ProtectionPlus: Versicherungsbedingungen Privat-Haftpflichtversicherung TOP 2024 (5180)", stand="2024", abgerufen="2026-12-16")
+def con(stufe):
+    i = ["xl", "xxl", "top"].index(stufe)
+    ds = [5, 5, 50][i]
+    LU = "Leistungsübersicht"
+    return {
+     "deckungssumme": (ds, LU, ["wählbar 5 oder 15 Mio. € (kleinste Stufe eingetragen)", "wählbar 5, 15, 30 oder 50 Mio. € (kleinste Stufe eingetragen)", "Personenschäden je Person max. 15 Mio. €"][i]),
+     "forderungsausfall": (False, "A3", "nur falls besonders vereinbart (Zusatzbaustein)") if i == 0 else (True, "A3", None),
+     "forderungsausfall_mindestschaden": ("entfaellt", None, None) if i == 0 else ([0, 1500, 0][i], "A3-3, " + LU, None if i == 1 else "keine Mindestschadenhöhe"),
+     "forderungsausfall_vorsatz": (False, "A3-1.2", ("entfällt ohne Forderungsausfalldeckung" if i == 0 else "nur vorsätzliche Körperverletzung/Tötung, Personenschäden bis " + ["", "100.000 €", "500.000 €"][i])),
+     "mietsachen_beweglich": (True, "A1-6.6.2", "vorübergehend, max. 12 Wochen"),
+     "mietsachen_beweglich_summe": ([500, 30000, 50000][i], "A1-6.6.2", None),
+     "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "A1-6.6.1, A1-6.6.2", "Wohnräume bis 2 Mio. €" if i == 0 else None),
+     "gefaelligkeit": (True, "A1-6.20", ["bis 5.000 €", "bis 100.000 €", None][i]),
+     "deliktunfaehige_kinder": (True, "zu A1-1 und A1-2.1", "Sachschäden bis " + ["20.000 €", "50.000 €", "100.000 €"][i]),
+     "deliktunfaehige_erwachsene": (True, "zu A1-1 und A1-2.1", "alle mitversicherten Personen, Sachschäden bis " + ["20.000 €", "50.000 €", "100.000 €"][i]),
+     "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "A1-2.1.2", "auch Freiwilligendienste und Wartezeiten"),
+     "schluessel_privat": (True, "A1-6.18", None),
+     "schluessel_beruflich": (i > 0, "A1-6.18", None if i else "nur private Schlüssel"),
+     "schluessel_summe": ([100000, 200000, 300000][i], "A1-6.18", None),
+     "internet": (True, "A1-6.16", None),
+     "ehrenamt": (True, "A1-6.2", "nicht verantwortliche Tätigkeit"),
+     "fremde_hunde_pferde": (True, "A1-6.9.2", None),
+     "immobilie_selbstgenutzt": (True, "A1-6.3.1", None),
+     "vermietung": (True, "A1-6.3.2 (2)", "bis " + ["fünf", "acht", "acht"][i] + " einzeln vermietete Wohnräume"),
+     "photovoltaik": (False, "A1-6.3.2 (7), AZ", "nur Balkonkraftwerke; PV-Anlagen bis 30 kWp im Zusatzbaustein"),
+     "vermoegensschaeden": (ds * 1000000, "A1-6.15", "kein Sublimit, bis zur Deckungssumme"),
+     "selbstbehalt": (0, LU, "150 € wählbar"),
+     "allmaehlichkeit": (True, "A1-6.19", None),
+     "gewaesser": ("kleingebinde+tank", "A2-1, AZ8-0", "Kleingebinde bis 100 l, insgesamt 1.000 l; Heizöltanks beitragsfrei") if i == 2 else ("kleingebinde", "A2-1", "Kleingebinde bis 50 l, insgesamt 250 l; Heizöltank nur gegen Zuschlag (AZ8)"),
+     "kfz_klein": (True, "A1-6.10", None),
+     "fremde_kfz": (False, "AZ10-1", "Mallorca-Deckung nur im Kfz-Baustein (Zuschlag)"),
+     "drohnen": (True, "A1-6.11", "mit Motor bis 250 g, ohne Motor bis 5 kg"),
+     "wassersport": (True, "A1-6.12", None),
+     "ausland": ([3, 3, 5][i], "A1-6.14", "EU, Schweiz, Norwegen, Island, Liechtenstein und UK unbegrenzt"),
+     "regress_angehoerige": (True, "A1-7.4", "Regress von Sozialversicherungsträgern und Versicherern versichert"),
+     "besserstellung_vorversicherer": (False, None, "nur Differenzdeckung bei bestehender Vorversicherung"),
+     "innovationsklausel": (False, None, "nicht vereinbart") if i == 0 else (True, "A4-2", None),
+     "mindeststandard_garantie": (True, "A4-1", "GDV-Musterbedingungen"),
+     "vorsorge": ("bis-deckungssumme", "A1-9", None),
+     "fortsetzung_tod": (False, "A1-10", "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"),
+     "kuendigungsverzicht": (False, "B2-2", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "Zusatzbausteine im selben Bedingungswerk"),
+     "transparenz_uebersicht": (True, LU, None),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -1639,6 +1690,9 @@ TARIFE = [
  T(id="vrk-phv-basis", gesellschaft="vrk-sachversicherung-ag", anbieter="VRK", produkt="Privat-Haftpflichtversicherung", tarif="Basis", stufe="basis", quelle=VRK_SRC, k=vrk_basis, hinweis="Versicherer im Raum der Kirchen (HUK-COBURG-Gruppe); Abschluss für Mitarbeitende in Kirche, Diakonie und Caritas."),
  T(id="vrk-phv-classic", gesellschaft="vrk-sachversicherung-ag", anbieter="VRK", produkt="Privat-Haftpflichtversicherung", tarif="Classic", stufe="komfort", quelle=VRK_SRC, k=vrk_classic, hinweis="Versicherer im Raum der Kirchen (HUK-COBURG-Gruppe); Abschluss für Mitarbeitende in Kirche, Diakonie und Caritas."),
  T(id="vrk-phv-classic-plus", gesellschaft="vrk-sachversicherung-ag", anbieter="VRK", produkt="Privat-Haftpflichtversicherung", tarif="Classic mit PH PLUS", stufe="premium", quelle=VRK_SRC, k=vrk_plus, hinweis="Versicherer im Raum der Kirchen (HUK-COBURG-Gruppe); Abschluss für Mitarbeitende in Kirche, Diakonie und Caritas."),
+ T(id="continentale-phv-xl", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="ProtectionPlus Privathaftpflicht", tarif="XL", stufe="basis", quelle=CONXL_SRC, k=con("xl"), hinweis="Bewertet mit der kleinsten wählbaren Deckungssumme 5 Mio. €; ab 15 Mio. € entfällt die Deckelung durch den Mindeststandard."),
+ T(id="continentale-phv-xxl", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="ProtectionPlus Privathaftpflicht", tarif="XXL", stufe="komfort", quelle=CONXXL_SRC, k=con("xxl"), hinweis="Bewertet mit der kleinsten wählbaren Deckungssumme 5 Mio. €; ab 15 Mio. € entfällt die Deckelung durch den Mindeststandard."),
+ T(id="continentale-phv-top", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="ProtectionPlus Privathaftpflicht", tarif="TOP", stufe="premium", quelle=CONTOP_SRC, k=con("top")),
  T(id="adac-phv-exklusiv", gesellschaft="adac-versicherung", anbieter="ADAC", produkt="Privathaftpflicht-Versicherung", tarif="Exklusiv", stufe="premium", quelle=ADAC_SRC, k=adac),
  T(id="allianz-phv-komfort", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Privat-Haftpflichtversicherung", tarif="Komfort", stufe="komfort", quelle=ALLIANZ_SRC, k=allianz, hinweis="Bedingungsfassung 10/2019; aktuelle Tarife Premium noch nicht erfasst."),
  T(id="allianz-phv-smart", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Privat-Haftpflichtversicherung", tarif="Smart", stufe="basis", quelle=ALLIANZ_SMART_SRC, k=allianz_smart, hinweis="Bedingungsfassung 10/2019; Deckungssumme steht im Versicherungsschein."),

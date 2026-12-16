@@ -1175,6 +1175,587 @@
    }
   },
   {
+   "id": "continentale-phv-xl",
+   "gesellschaft": "continentale-sachversicherung",
+   "anbieter": "Continentale",
+   "produkt": "ProtectionPlus Privathaftpflicht",
+   "tarif": "XL",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.continentale.de/documents/39054/1531286855/continentale-sv-protectionplus-xl-versicherungsbedingungen-5178.pdf",
+    "dokument": "Continentale ProtectionPlus: Versicherungsbedingungen Privat-Haftpflichtversicherung XL 2024 (5178)",
+    "stand": "2024",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Bewertet mit der kleinsten wählbaren Deckungssumme 5 Mio. €; ab 15 Mio. € entfällt die Deckelung durch den Mindeststandard.",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 5,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "wählbar 5 oder 15 Mio. € (kleinste Stufe eingetragen)"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "A3",
+     "hinweis": "nur falls besonders vereinbart (Zusatzbaustein)"
+    },
+    "forderungsausfall_mindestschaden": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "fundstelle": "A3-1.2",
+     "hinweis": "entfällt ohne Forderungsausfalldeckung"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.6.2",
+     "hinweis": "vorübergehend, max. 12 Wochen"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 500,
+     "fundstelle": "A1-6.6.2"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.6.1, A1-6.6.2",
+     "hinweis": "Wohnräume bis 2 Mio. €"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.20",
+     "hinweis": "bis 5.000 €"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "zu A1-1 und A1-2.1",
+     "hinweis": "Sachschäden bis 20.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "zu A1-1 und A1-2.1",
+     "hinweis": "alle mitversicherten Personen, Sachschäden bis 20.000 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.2",
+     "hinweis": "auch Freiwilligendienste und Wartezeiten"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-6.18"
+    },
+    "schluessel_beruflich": {
+     "wert": false,
+     "fundstelle": "A1-6.18",
+     "hinweis": "nur private Schlüssel"
+    },
+    "schluessel_summe": {
+     "wert": 100000,
+     "fundstelle": "A1-6.18"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2",
+     "hinweis": "nicht verantwortliche Tätigkeit"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.9.2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.2 (2)",
+     "hinweis": "bis fünf einzeln vermietete Wohnräume"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "A1-6.3.2 (7), AZ",
+     "hinweis": "nur Balkonkraftwerke; PV-Anlagen bis 30 kWp im Zusatzbaustein"
+    },
+    "vermoegensschaeden": {
+     "wert": 5000000,
+     "fundstelle": "A1-6.15",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "150 € wählbar"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.19"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde",
+     "fundstelle": "A2-1",
+     "hinweis": "Kleingebinde bis 50 l, insgesamt 250 l; Heizöltank nur gegen Zuschlag (AZ8)"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.10"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "fundstelle": "AZ10-1",
+     "hinweis": "Mallorca-Deckung nur im Kfz-Baustein (Zuschlag)"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "A1-6.11",
+     "hinweis": "mit Motor bis 250 g, ohne Motor bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.12"
+    },
+    "ausland": {
+     "wert": 3,
+     "fundstelle": "A1-6.14",
+     "hinweis": "EU, Schweiz, Norwegen, Island, Liechtenstein und UK unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-7.4",
+     "hinweis": "Regress von Sozialversicherungsträgern und Versicherern versichert"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "nur Differenzdeckung bei bestehender Vorversicherung"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "nicht vereinbart"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A4-1",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A1-9"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "A1-10",
+     "hinweis": "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B2-2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Zusatzbausteine im selben Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "continentale-phv-xxl",
+   "gesellschaft": "continentale-sachversicherung",
+   "anbieter": "Continentale",
+   "produkt": "ProtectionPlus Privathaftpflicht",
+   "tarif": "XXL",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.continentale.de/documents/39054/1531286855/continentale-sv-protectionplus-xxl-versicherungsbedingungen-5179.pdf",
+    "dokument": "Continentale ProtectionPlus: Versicherungsbedingungen Privat-Haftpflichtversicherung XXL 2024 (5179)",
+    "stand": "2024",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Bewertet mit der kleinsten wählbaren Deckungssumme 5 Mio. €; ab 15 Mio. € entfällt die Deckelung durch den Mindeststandard.",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 5,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "wählbar 5, 15, 30 oder 50 Mio. € (kleinste Stufe eingetragen)"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A3"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 1500,
+     "fundstelle": "A3-3, Leistungsübersicht"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "fundstelle": "A3-1.2",
+     "hinweis": "nur vorsätzliche Körperverletzung/Tötung, Personenschäden bis 100.000 €"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.6.2",
+     "hinweis": "vorübergehend, max. 12 Wochen"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 30000,
+     "fundstelle": "A1-6.6.2"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.6.1, A1-6.6.2"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.20",
+     "hinweis": "bis 100.000 €"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "zu A1-1 und A1-2.1",
+     "hinweis": "Sachschäden bis 50.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "zu A1-1 und A1-2.1",
+     "hinweis": "alle mitversicherten Personen, Sachschäden bis 50.000 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.2",
+     "hinweis": "auch Freiwilligendienste und Wartezeiten"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-6.18"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A1-6.18"
+    },
+    "schluessel_summe": {
+     "wert": 200000,
+     "fundstelle": "A1-6.18"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2",
+     "hinweis": "nicht verantwortliche Tätigkeit"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.9.2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.2 (2)",
+     "hinweis": "bis acht einzeln vermietete Wohnräume"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "A1-6.3.2 (7), AZ",
+     "hinweis": "nur Balkonkraftwerke; PV-Anlagen bis 30 kWp im Zusatzbaustein"
+    },
+    "vermoegensschaeden": {
+     "wert": 5000000,
+     "fundstelle": "A1-6.15",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "150 € wählbar"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.19"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde",
+     "fundstelle": "A2-1",
+     "hinweis": "Kleingebinde bis 50 l, insgesamt 250 l; Heizöltank nur gegen Zuschlag (AZ8)"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.10"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "fundstelle": "AZ10-1",
+     "hinweis": "Mallorca-Deckung nur im Kfz-Baustein (Zuschlag)"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "A1-6.11",
+     "hinweis": "mit Motor bis 250 g, ohne Motor bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.12"
+    },
+    "ausland": {
+     "wert": 3,
+     "fundstelle": "A1-6.14",
+     "hinweis": "EU, Schweiz, Norwegen, Island, Liechtenstein und UK unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-7.4",
+     "hinweis": "Regress von Sozialversicherungsträgern und Versicherern versichert"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "nur Differenzdeckung bei bestehender Vorversicherung"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A4-2"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A4-1",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A1-9"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "A1-10",
+     "hinweis": "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B2-2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Zusatzbausteine im selben Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "continentale-phv-top",
+   "gesellschaft": "continentale-sachversicherung",
+   "anbieter": "Continentale",
+   "produkt": "ProtectionPlus Privathaftpflicht",
+   "tarif": "TOP",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.continentale.de/documents/39054/1531286855/continentale-sv-protectionplus-top-schutz-versicherungsbedingungen-5180.pdf",
+    "dokument": "Continentale ProtectionPlus: Versicherungsbedingungen Privat-Haftpflichtversicherung TOP 2024 (5180)",
+    "stand": "2024",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 50,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Personenschäden je Person max. 15 Mio. €"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A3"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "A3-3, Leistungsübersicht",
+     "hinweis": "keine Mindestschadenhöhe"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "fundstelle": "A3-1.2",
+     "hinweis": "nur vorsätzliche Körperverletzung/Tötung, Personenschäden bis 500.000 €"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.6.2",
+     "hinweis": "vorübergehend, max. 12 Wochen"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 50000,
+     "fundstelle": "A1-6.6.2"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.6.1, A1-6.6.2"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.20"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "zu A1-1 und A1-2.1",
+     "hinweis": "Sachschäden bis 100.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "zu A1-1 und A1-2.1",
+     "hinweis": "alle mitversicherten Personen, Sachschäden bis 100.000 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.2",
+     "hinweis": "auch Freiwilligendienste und Wartezeiten"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-6.18"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A1-6.18"
+    },
+    "schluessel_summe": {
+     "wert": 300000,
+     "fundstelle": "A1-6.18"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2",
+     "hinweis": "nicht verantwortliche Tätigkeit"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.9.2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.2 (2)",
+     "hinweis": "bis acht einzeln vermietete Wohnräume"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "A1-6.3.2 (7), AZ",
+     "hinweis": "nur Balkonkraftwerke; PV-Anlagen bis 30 kWp im Zusatzbaustein"
+    },
+    "vermoegensschaeden": {
+     "wert": 50000000,
+     "fundstelle": "A1-6.15",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "150 € wählbar"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.19"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "A2-1, AZ8-0",
+     "hinweis": "Kleingebinde bis 100 l, insgesamt 1.000 l; Heizöltanks beitragsfrei"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.10"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "fundstelle": "AZ10-1",
+     "hinweis": "Mallorca-Deckung nur im Kfz-Baustein (Zuschlag)"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "A1-6.11",
+     "hinweis": "mit Motor bis 250 g, ohne Motor bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.12"
+    },
+    "ausland": {
+     "wert": 5,
+     "fundstelle": "A1-6.14",
+     "hinweis": "EU, Schweiz, Norwegen, Island, Liechtenstein und UK unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-7.4",
+     "hinweis": "Regress von Sozialversicherungsträgern und Versicherern versichert"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "nur Differenzdeckung bei bestehender Vorversicherung"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A4-2"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A4-1",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A1-9"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "A1-10",
+     "hinweis": "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B2-2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Zusatzbausteine im selben Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "adac-phv-exklusiv",
    "gesellschaft": "adac-versicherung",
    "anbieter": "ADAC",
