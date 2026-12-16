@@ -431,6 +431,47 @@ def zur(top):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+BGV_SRC = dict(url="https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/f9632-verbraucherinformation-hausrat.pdf",
+               dokument="BGV Verbraucherinformation Hausrat (VHB 2024, F 9632, Stand 09/2024) mit Tarifübersicht Klassik/Exklusiv", stand="2024-09", abgerufen="2026-12-16")
+def bgv(ex):
+    E = lambda a, b: a if ex else b; V = "VHB"
+    return {
+     "ueberspannung": (True, V + " 3.4", E("bis zur Versicherungssumme", "bis 10.000 €")),
+     "fahrrad": (False, V + " 7", "nur mit Zusatz Fahrraddiebstahl"),
+     "diebstahl_kfz": (ex, V + " 4.2.1" if ex else None, E("nach Aufbruch, Elektronik 5.000 €, Wertsachen 200 €", NG)),
+     "einfacher_diebstahl": (True, V + " 4.3", E("Wäsche bis zur Versicherungssumme, Krankenhaus 5.000 €", "Wäsche bis 1.000 €, Krankenhaus 1.000 €")),
+     "trickdiebstahl": (ex, V + " 4.2.7" if ex else None, E("bis 5.000 €", NG)),
+     "phishing": (False, V + " 11", "nur mit Zusatz Onlineschutz (bis 10.000 €)"),
+     "kartenmissbrauch": (True, V + " 4.2.5", E("bis 5.000 €", "bis 1.000 €")),
+     "sengschaeden": (True, V + " 3.10", E(None, "bis 2.500 €")),
+     "rauch_russ": (True, V + " 3.11", E(None, "bis 2.500 €")),
+     "anprall": (True, V + " 3.7/3.8", "Luftfahrzeuge und Fahrzeuganprall"),
+     "aquarium_wasserbett": (True, V + " 5.1.1", None),
+     "gefriergut": (True, V + " 12.28", E("bis 5.000 €, auch Medikamente", "bis 1.000 €")),
+     "rueckreise": (True, V + " 12.15", E(None, "bis 2.000 €")),
+     "elementar": (False, V + " 6", "nur wenn vereinbart"),
+     "wertsachen": (E(50, 20), V + " 24.3", None),
+     "bargeld": (E(5000, 1500), V + " 24.3", None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (E(100, pz(10000)), V + " 3.4", E("bis zur Versicherungssumme", "bis 10.000 €")),
+     "aussenversicherung": (E(pz(30000), pz(20000)), V + " 18.1", E("bis 30.000 €", "bis 20.000 €")),
+     "aussen_dauer": (E(12, 6), V + " 18.1", None),
+     "hotelkosten": (E(365, 180), V + " 12.3", E("300 € je Tag, bis 365 Tage", "200 € je Tag, bis 180 Tage")),
+     "diebstahl_kfz_summe": (E(5000, "entfaellt"), V + " 4.2.1" if ex else None, E("Elektronik bis 5.000 €", None)),
+     "grobe_fahrlaessigkeit": (pz(5000), V + " 31.2", "Verzicht bei Schäden bis 5.000 €"),
+     "unterversicherungsverzicht": (True, V + " 23.5", None),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, V + " 22", "Selbstbeteiligung nur, wenn vereinbart"),
+     "innovationsklausel": (ex, V + " 35" if ex else None, E("Leistungs-Update-Garantie", "nur Exklusiv")),
+     "mindeststandard_garantie": (True, V + " 34", "GDV-Leistungsgarantie"),
+     "besserstellung_vorversicherer": (ex, V + " 36" if ex else None, E("Vorversicherungsgarantie, 5 Jahre", "nur Exklusiv")),
+     "umzug": (3, V + " 21.1", None),
+     "kuendigungsverzicht": (False, V + " 32.4", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "Klassik und Exklusiv in einem Bedingungswerk"),
+     "transparenz_uebersicht": (True, None, "Tarifübersicht Klassik/Exklusiv"),
+     "transparenz_verstaendlich": ("gut", None, "Fragen-Antwort-Gliederung in Sie-Form"),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -463,6 +504,8 @@ TARIFE = [
  T(id="gev-hausrat-max", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Hausratversicherung Home", tarif="Max", stufe="premium", quelle=GEV_SRC, k=gev("max")),
  T(id="zurich-hausrat-privatschutz-basis", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="Hausratversicherung PrivatSchutz", tarif="Basis", stufe="basis", quelle=ZUR_SRC, k=zur(False)),
  T(id="zurich-hausrat-privatschutz-top", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="Hausratversicherung PrivatSchutz", tarif="Top", stufe="premium", quelle=ZUR_SRC, k=zur(True)),
+ T(id="bgv-hausrat-klassik", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Hausratversicherung", tarif="Klassik", stufe="komfort", quelle=BGV_SRC, k=bgv(False)),
+ T(id="bgv-hausrat-exklusiv", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Hausratversicherung", tarif="Exklusiv", stufe="premium", quelle=BGV_SRC, k=bgv(True)),
 ]
 
 def wandle(k):

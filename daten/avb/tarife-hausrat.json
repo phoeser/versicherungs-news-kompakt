@@ -5239,6 +5239,350 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "bgv-hausrat-klassik",
+   "gesellschaft": "bgv-versicherung-ag",
+   "anbieter": "BGV",
+   "produkt": "Hausratversicherung",
+   "tarif": "Klassik",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/f9632-verbraucherinformation-hausrat.pdf",
+    "dokument": "BGV Verbraucherinformation Hausrat (VHB 2024, F 9632, Stand 09/2024) mit Tarifübersicht Klassik/Exklusiv",
+    "stand": "2024-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "VHB 3.4",
+     "hinweis": "bis 10.000 €"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "VHB 7",
+     "hinweis": "nur mit Zusatz Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "VHB 4.3",
+     "hinweis": "Wäsche bis 1.000 €, Krankenhaus 1.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "VHB 11",
+     "hinweis": "nur mit Zusatz Onlineschutz (bis 10.000 €)"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "VHB 4.2.5",
+     "hinweis": "bis 1.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "VHB 3.10",
+     "hinweis": "bis 2.500 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "VHB 3.11",
+     "hinweis": "bis 2.500 €"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHB 3.7/3.8",
+     "hinweis": "Luftfahrzeuge und Fahrzeuganprall"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "VHB 5.1.1"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "VHB 12.28",
+     "hinweis": "bis 1.000 €"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "VHB 12.15",
+     "hinweis": "bis 2.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "VHB 6",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "wertsachen": {
+     "wert": 20,
+     "fundstelle": "VHB 24.3"
+    },
+    "bargeld": {
+     "wert": 1500,
+     "fundstelle": "VHB 24.3"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 15.4,
+     "fundstelle": "VHB 3.4",
+     "hinweis": "bis 10.000 €"
+    },
+    "aussenversicherung": {
+     "wert": 30.8,
+     "fundstelle": "VHB 18.1",
+     "hinweis": "bis 20.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "VHB 18.1"
+    },
+    "hotelkosten": {
+     "wert": 180,
+     "fundstelle": "VHB 12.3",
+     "hinweis": "200 € je Tag, bis 180 Tage"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 7.7,
+     "fundstelle": "VHB 31.2",
+     "hinweis": "Verzicht bei Schäden bis 5.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "VHB 23.5"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "VHB 22",
+     "hinweis": "Selbstbeteiligung nur, wenn vereinbart"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "nur Exklusiv"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "VHB 34",
+     "hinweis": "GDV-Leistungsgarantie"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "nur Exklusiv"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "VHB 21.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 32.4",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Klassik und Exklusiv in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifübersicht Klassik/Exklusiv"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Fragen-Antwort-Gliederung in Sie-Form"
+    }
+   }
+  },
+  {
+   "id": "bgv-hausrat-exklusiv",
+   "gesellschaft": "bgv-versicherung-ag",
+   "anbieter": "BGV",
+   "produkt": "Hausratversicherung",
+   "tarif": "Exklusiv",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/f9632-verbraucherinformation-hausrat.pdf",
+    "dokument": "BGV Verbraucherinformation Hausrat (VHB 2024, F 9632, Stand 09/2024) mit Tarifübersicht Klassik/Exklusiv",
+    "stand": "2024-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "VHB 3.4",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "VHB 7",
+     "hinweis": "nur mit Zusatz Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "VHB 4.2.1",
+     "hinweis": "nach Aufbruch, Elektronik 5.000 €, Wertsachen 200 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "VHB 4.3",
+     "hinweis": "Wäsche bis zur Versicherungssumme, Krankenhaus 5.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "VHB 4.2.7",
+     "hinweis": "bis 5.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "VHB 11",
+     "hinweis": "nur mit Zusatz Onlineschutz (bis 10.000 €)"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "VHB 4.2.5",
+     "hinweis": "bis 5.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "VHB 3.10"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "VHB 3.11"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHB 3.7/3.8",
+     "hinweis": "Luftfahrzeuge und Fahrzeuganprall"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "VHB 5.1.1"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "VHB 12.28",
+     "hinweis": "bis 5.000 €, auch Medikamente"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "VHB 12.15"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "VHB 6",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "wertsachen": {
+     "wert": 50,
+     "fundstelle": "VHB 24.3"
+    },
+    "bargeld": {
+     "wert": 5000,
+     "fundstelle": "VHB 24.3"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "VHB 3.4",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "aussenversicherung": {
+     "wert": 46.2,
+     "fundstelle": "VHB 18.1",
+     "hinweis": "bis 30.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "VHB 18.1"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "VHB 12.3",
+     "hinweis": "300 € je Tag, bis 365 Tage"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 5000,
+     "fundstelle": "VHB 4.2.1",
+     "hinweis": "Elektronik bis 5.000 €"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 7.7,
+     "fundstelle": "VHB 31.2",
+     "hinweis": "Verzicht bei Schäden bis 5.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "VHB 23.5"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "VHB 22",
+     "hinweis": "Selbstbeteiligung nur, wenn vereinbart"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "VHB 35",
+     "hinweis": "Leistungs-Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "VHB 34",
+     "hinweis": "GDV-Leistungsgarantie"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "VHB 36",
+     "hinweis": "Vorversicherungsgarantie, 5 Jahre"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "VHB 21.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 32.4",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Klassik und Exklusiv in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifübersicht Klassik/Exklusiv"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Fragen-Antwort-Gliederung in Sie-Form"
+    }
+   }
   }
  ]
 }
