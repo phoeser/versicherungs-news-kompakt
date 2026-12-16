@@ -2845,7 +2845,9 @@
      "hinweis": "bis zur nächsten Beitragsfälligkeit"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "AVB SHU 2025 (B 299306, 10.25) A Ziff. 2 b",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
     },
     "transparenz_ein_werk": {
      "wert": true
@@ -3031,7 +3033,9 @@
      "hinweis": "mindestens 6 Monate"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "AVB SHU 2025 (B 299306, 10.25) A Ziff. 2 b",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
     },
     "transparenz_ein_werk": {
      "wert": true
@@ -3217,7 +3221,9 @@
      "hinweis": "mindestens 12 Monate"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "AVB SHU 2025 (B 299306, 10.25) A Ziff. 2 b",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
     },
     "transparenz_ein_werk": {
      "wert": true
@@ -3270,8 +3276,10 @@
      "fundstelle": "AVB BBR PHV 2025 (B 299300, 06.25) A 6.6 c"
     },
     "mietsachen_beweglich_summe": {
-     "wert": null,
-     "hinweis": "kein eigener Höchstbetrag genannt"
+     "wert": 100000000,
+     "pruefen": true,
+     "fundstelle": "AVB BBR PHV 2025 (B 299300, 06.25) A 6.6 c",
+     "hinweis": "kein eigener Höchstbetrag genannt, bis zur Deckungssumme"
     },
     "mietsachen_immobilie": {
      "wert": "wohnraum+urlaub-inventar",
@@ -3403,7 +3411,9 @@
      "hinweis": "mindestens 12 Monate"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "AVB SHU 2025 (B 299306, 10.25) A Ziff. 2 b",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
     },
     "transparenz_ein_werk": {
      "wert": true
@@ -4048,9 +4058,9 @@
      "hinweis": "bis 20.000 €"
     },
     "deliktunfaehige_erwachsene": {
-     "wert": null,
-     "pruefen": true,
-     "fundstelle": "A1 Ziff. 6.11"
+     "wert": true,
+     "fundstelle": "A1 Ziff. 6.11",
+     "hinweis": "bis 20.000 €, auch Demenz (§ 827 BGB)"
     },
     "kinder_ausbildung": {
      "wert": "erstausbildung",
@@ -4096,9 +4106,9 @@
      "hinweis": "bis 150 m² bzw. 20 kWp"
     },
     "vermoegensschaeden": {
-     "wert": null,
+     "wert": 10000000,
      "fundstelle": "A1 Ziff. 6.22",
-     "hinweis": "Höchstbetrag nicht gefunden"
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -4140,7 +4150,8 @@
      "fundstelle": "A1 Ziff. 2.2"
     },
     "besserstellung_vorversicherer": {
-     "wert": null
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "innovationsklausel": {
      "wert": false,
@@ -4233,9 +4244,9 @@
      "hinweis": "bis 30.000 €"
     },
     "deliktunfaehige_erwachsene": {
-     "wert": null,
-     "pruefen": true,
-     "fundstelle": "A1 Ziff. 6.11"
+     "wert": true,
+     "fundstelle": "A1 Ziff. 6.11",
+     "hinweis": "bis 30.000 €, auch Demenz (§ 827 BGB)"
     },
     "kinder_ausbildung": {
      "wert": "erstausbildung",
@@ -4281,9 +4292,9 @@
      "hinweis": "bis 150 m² bzw. 20 kWp"
     },
     "vermoegensschaeden": {
-     "wert": null,
+     "wert": 50000000,
      "fundstelle": "A1 Ziff. 6.22",
-     "hinweis": "Höchstbetrag nicht gefunden"
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -4326,7 +4337,8 @@
      "fundstelle": "A1 Ziff. 2.2"
     },
     "besserstellung_vorversicherer": {
-     "wert": null
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "innovationsklausel": {
      "wert": true,
@@ -4474,12 +4486,14 @@
      "hinweis": "auch mit Netzeinspeisung"
     },
     "vermoegensschaeden": {
-     "wert": null,
+     "wert": 50000000,
      "fundstelle": "§ 13 Nr. 1",
-     "hinweis": "versichert, Höchstbetrag nicht eindeutig"
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
     },
     "selbstbehalt": {
-     "wert": null
+     "wert": 0,
+     "fundstelle": "AHB B62 (B62/pdf/06.26.5) § 3 Nr. 2",
+     "hinweis": "nur wenn vereinbart"
     },
     "allmaehlichkeit": {
      "wert": false,
@@ -4542,7 +4556,9 @@
      "fundstelle": "§ 2 Nr. 3"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "AHB B62 (B62/pdf/06.26.5)",
+     "hinweis": "kein Verzicht geregelt, gesetzliches Kündigungsrecht nach § 111 VVG bleibt"
     },
     "transparenz_ein_werk": {
      "wert": false,
@@ -4674,7 +4690,9 @@
      "hinweis": "kein Sublimit, bis zur Deckungssumme"
     },
     "selbstbehalt": {
-     "wert": null
+     "wert": 0,
+     "fundstelle": "AHB B62 (B62/pdf/06.26.5) § 3 Nr. 2",
+     "hinweis": "nur wenn vereinbart"
     },
     "allmaehlichkeit": {
      "wert": false,
@@ -4738,7 +4756,9 @@
      "fundstelle": "§ 2 Nr. 3"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "AHB B62 (B62/pdf/06.26.5)",
+     "hinweis": "kein Verzicht geregelt, gesetzliches Kündigungsrecht nach § 111 VVG bleibt"
     },
     "transparenz_ein_werk": {
      "wert": false,
@@ -4820,8 +4840,9 @@
      "fundstelle": "A1-6.19"
     },
     "schluessel_beruflich": {
-     "wert": null,
-     "fundstelle": "A1-6.19"
+     "wert": false,
+     "fundstelle": "A1-6.19.1",
+     "hinweis": "kein Schlüsselverlust im Basis-Tarif"
     },
     "schluessel_summe": {
      "entfaellt": true,
@@ -4855,9 +4876,9 @@
      "fundstelle": "A1-6.3.2 (6)"
     },
     "vermoegensschaeden": {
-     "wert": null,
-     "fundstelle": "A1-6.15",
-     "hinweis": "versichert, eigener Höchstbetrag nicht genannt"
+     "wert": 100000,
+     "fundstelle": "A1-6.15; Versicherungssummen S. 7",
+     "hinweis": "eigene Summe für Vermögensschäden"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -5003,8 +5024,8 @@
      "fundstelle": "A1-6.19"
     },
     "schluessel_beruflich": {
-     "wert": null,
-     "fundstelle": "A1-6.19"
+     "wert": true,
+     "fundstelle": "A1-6.19.1"
     },
     "schluessel_summe": {
      "wert": 25000,
@@ -5037,9 +5058,9 @@
      "fundstelle": "A1-6.3.2 (6)"
     },
     "vermoegensschaeden": {
-     "wert": null,
-     "fundstelle": "A1-6.15",
-     "hinweis": "versichert, eigener Höchstbetrag nicht genannt"
+     "wert": 100000,
+     "fundstelle": "A1-6.15; Versicherungssummen S. 7",
+     "hinweis": "eigene Summe für Vermögensschäden"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -5189,8 +5210,8 @@
      "fundstelle": "A1-6.19"
     },
     "schluessel_beruflich": {
-     "wert": null,
-     "fundstelle": "A1-6.19"
+     "wert": true,
+     "fundstelle": "A1-6.19.1"
     },
     "schluessel_summe": {
      "wert": 50000,
@@ -5222,9 +5243,9 @@
      "fundstelle": "A1-6.3.2 (6)"
     },
     "vermoegensschaeden": {
-     "wert": null,
-     "fundstelle": "A1-6.15",
-     "hinweis": "versichert, eigener Höchstbetrag nicht genannt"
+     "wert": 50000000,
+     "fundstelle": "A1-6.15; Versicherungssummen S. 7",
+     "hinweis": "pauschal in der Deckungssumme"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -5677,10 +5698,14 @@
      "fundstelle": "Leistungsübersicht"
     },
     "fortsetzung_tod": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "B1-10",
+     "hinweis": "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "A2-2.1.2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen (nicht bei Schäden unter dem Selbstbehalt)"
     },
     "transparenz_ein_werk": {
      "wert": true,
@@ -5875,10 +5900,14 @@
      "fundstelle": "Leistungsübersicht"
     },
     "fortsetzung_tod": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "B1-10",
+     "hinweis": "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "A2-2.1.2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen (nicht bei Schäden unter dem Selbstbehalt)"
     },
     "transparenz_ein_werk": {
      "wert": true,
@@ -6073,10 +6102,14 @@
      "fundstelle": "Leistungsübersicht"
     },
     "fortsetzung_tod": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "B1-10",
+     "hinweis": "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "A2-2.1.2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen (nicht bei Schäden unter dem Selbstbehalt)"
     },
     "transparenz_ein_werk": {
      "wert": true,

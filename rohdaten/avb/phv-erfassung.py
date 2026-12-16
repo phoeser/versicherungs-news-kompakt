@@ -437,7 +437,7 @@ def bay(stufe):
      "forderungsausfall_mindestschaden": (2000 if i == 0 else 0, LU + "?", "Zuordnung zur Tarifspalte prüfen"),
      "forderungsausfall_vorsatz": (top, LU, None),
      "mietsachen_beweglich": (True, "AVB BBR PHV 2025 (B 299300, 06.25) A 6.6 c", "250 € Selbstbehalt" if i == 0 else None),
-     "mietsachen_beweglich_summe": ([20000, 20000, 30000, None][i], "AVB BBR PHV 2025 (B 299300, 06.25) A 6.6 c" if i < 3 else None, None if i < 3 else "kein eigener Höchstbetrag genannt"),
+     "mietsachen_beweglich_summe": ([20000, 20000, 30000, ds * 1000000][i], "AVB BBR PHV 2025 (B 299300, 06.25) A 6.6 c" + ("" if i < 3 else "?"), None if i < 3 else "kein eigener Höchstbetrag genannt, bis zur Deckungssumme"),
      "mietsachen_immobilie": ("wohnraum+urlaub-inventar", LU, "Ferienunterkunft-Inventar bis 10.000 €" if i == 0 else None),
      "gefaelligkeit": (True, LU, ["bis 20.000 €, 250 € SB", "bis 100.000 €, 150 € SB", None, None][i]),
      "deliktunfaehige_kinder": (i > 0, LU, None),
@@ -467,7 +467,7 @@ def bay(stufe):
      "mindeststandard_garantie": (True, LU, "GDV und Arbeitskreis Beratungsprozesse"),
      "vorsorge": ("bis-deckungssumme", LU, None),
      "fortsetzung_tod": (top, LU, ["bis zur nächsten Beitragsfälligkeit", "mindestens 6 Monate", "mindestens 12 Monate", "mindestens 12 Monate"][i]),
-     "kuendigungsverzicht": (O, None, None),
+     "kuendigungsverzicht": (False, "AVB SHU 2025 (B 299306, 10.25) A Ziff. 2 b", "beide Seiten können nach Versicherungsfall kündigen"),
      "transparenz_ein_werk": (True, None, None),
      "transparenz_uebersicht": (True, LU, None),
      "transparenz_verstaendlich": ("mittel", None, None),
@@ -635,7 +635,7 @@ def _bgv(stufe):
      "deliktunfaehige_erwachsene": (ex, "A1-6.18 (3)", "Demenzklausel" if ex else None),
      "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "A1-2.1.3", "Anschluss bis 12 Monate, Wehr- und Freiwilligendienst"),
      "schluessel_privat": (i > 0, "A1-6.19", None),
-     "schluessel_beruflich": (O, "A1-6.19", None),
+     "schluessel_beruflich": (i > 0, "A1-6.19.1", None if i else "kein Schlüsselverlust im Basis-Tarif"),
      "schluessel_summe": ([ "entfaellt", 25000, 50000][i], "A1-6.19" if i else None, None),
      "internet": (True, "A1-6.16", ["bis 500.000 €", "bis 1 Mio. €", None][i]),
      "ehrenamt": (True, "A1-6.2", "nur unverantwortliche Freiwilligenarbeit" if i == 0 else None),
@@ -643,7 +643,7 @@ def _bgv(stufe):
      "immobilie_selbstgenutzt": (True, "A1-6.3", None),
      "vermietung": (i > 0, "A1-6.3.3, A1-6.3.4", ["nur Einliegerwohnung und Räume in der eigenen Wohnung", "Ferien- und Eigentumswohnungen im Inland", "Ferienobjekte in Europa"][i]),
      "photovoltaik": (True, "A1-6.3.2 (6)", None),
-     "vermoegensschaeden": (O, "A1-6.15", "versichert, eigener Höchstbetrag nicht genannt"),
+     "vermoegensschaeden": ([100000, 100000, 50000000][i], "A1-6.15; Versicherungssummen S. 7", ["eigene Summe für Vermögensschäden", "eigene Summe für Vermögensschäden", "pauschal in der Deckungssumme"][i]),
      "selbstbehalt": (0, "A1-5.4", "ohne oder 150 € wählbar"),
      "allmaehlichkeit": (True, None, "kein Allmählichkeitsausschluss gefunden"),
      "gewaesser": ("kleingebinde+tank" if ex else "kleingebinde", "A2-1", None),
@@ -798,8 +798,8 @@ def ill(stufe):
      "innovationsklausel": (True, ILU, "Leistungsupdate-Garantie"),
      "mindeststandard_garantie": (True, ILU, "GDV und Arbeitskreis Beratungsprozesse"),
      "vorsorge": ("bis-deckungssumme", ILU, None),
-     "fortsetzung_tod": (O, None, None),
-     "kuendigungsverzicht": (O, None, None),
+     "fortsetzung_tod": (False, "B1-10", "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"),
+     "kuendigungsverzicht": (False, "A2-2.1.2", "beide Seiten können nach Versicherungsfall kündigen (nicht bei Schäden unter dem Selbstbehalt)"),
      "transparenz_ein_werk": (True, None, "drei Tarife in einem Bedingungsheft"),
      "transparenz_uebersicht": (True, ILU, None),
      "transparenz_verstaendlich": ("mittel", None, None),
@@ -1601,6 +1601,18 @@ UEL_WEB = "Produktseite uelzener.de/mensch/private-haftpflichtversicherung/"
 uelzener["deckungssumme"] = (10, UEL_WEB, "wählbar ab 10 Mio. € (kleinste Stufe eingetragen)")
 uelzener["vermoegensschaeden"] = (10000000, UEL_WEB, "pauschal in der gewählten Deckungssumme")
 uelzener["kuendigungsverzicht"] = (False, "B2-2", "beide Seiten können nach Versicherungsfall kündigen")
+
+# ---- Lücken geschlossen 16.12. nachmittags ----
+for _k, _ds in ((vpv_k, 10), (vpv_e, 50)):
+    _k["deliktunfaehige_erwachsene"] = (True, "A1 Ziff. 6.11", ("bis 30.000 €" if _ds == 50 else "bis 20.000 €") + ", auch Demenz (§ 827 BGB)")
+    _k["vermoegensschaeden"] = (_ds * 1000000, "A1 Ziff. 6.22", "kein Sublimit, bis zur Deckungssumme")
+    _k["besserstellung_vorversicherer"] = (False, None, "im Bedingungswerk nicht geregelt")
+IR_AHB = "AHB B62 (B62/pdf/06.26.5)"
+for _k in (interrisk_xl, interrisk_xxl):
+    _k["selbstbehalt"] = (0, IR_AHB + " § 3 Nr. 2", "nur wenn vereinbart")
+    _k["kuendigungsverzicht"] = (False, IR_AHB, "kein Verzicht geregelt, gesetzliches Kündigungsrecht nach § 111 VVG bleibt")
+    if _k["vermoegensschaeden"][0] is None:
+        _k["vermoegensschaeden"] = (50000000, "§ 13 Nr. 1", "kein Sublimit, bis zur Deckungssumme")
 
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
