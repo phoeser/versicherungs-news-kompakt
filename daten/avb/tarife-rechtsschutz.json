@@ -3910,6 +3910,314 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "lvm-rechtsschutz-klassik",
+   "gesellschaft": "lvm-sach",
+   "anbieter": "LVM",
+   "produkt": "Rechtsschutzversicherung",
+   "tarif": "MeineKlassik",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.lvm.de/dam/jcr:e3824163-4e5c-4ded-8ae6-27cc293db49a/071-vertragsgrundlagen-rechtsschutz-r011.2025-12-30-10-03-54.pdf",
+    "dokument": "LVM Vertragsgrundlagen Rechtsschutz R 011 (ARB 2025) + Broschüre W 7111 10/2026",
+    "stand": "2026-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "§ 2 b"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "§ 2 b",
+     "hinweis": "bis 1.500 €"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "§ 2 f"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "§ 2 e"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "§ 2 g bb",
+     "hinweis": "Widerspruchs- und Klageverfahren"
+    },
+    "vorsatz_straf": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "Broschüre"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "§ 2 k",
+     "hinweis": "Rat/Auskunft 330 €"
+    },
+    "internet": {
+     "wert": null,
+     "fundstelle": "Broschüre",
+     "hinweis": "nicht genannt"
+    },
+    "urheberrecht": {
+     "wert": null,
+     "fundstelle": "Broschüre",
+     "hinweis": "nicht genannt"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "§ 5 (1) c",
+     "hinweis": "3.000 €, 6.000 €/Jahr"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "ARB"
+    },
+    "deckungssumme": {
+     "wert": null,
+     "fundstelle": "Broschüre",
+     "hinweis": "nicht angegeben"
+    },
+    "strafkaution": {
+     "wert": null,
+     "fundstelle": "Broschüre"
+    },
+    "ausland_summe": {
+     "wert": 200000,
+     "fundstelle": "ARB/Broschüre"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "§ 4 (3) a",
+     "hinweis": "Verkehr ohne Wartezeit"
+    },
+    "baurisiko": {
+     "wert": false,
+     "fundstelle": "§ 3 (2)",
+     "hinweis": "ausgeschlossen"
+    },
+    "kapitalanlage": {
+     "wert": false,
+     "fundstelle": "§ 3 (5) c",
+     "hinweis": "nur Standard-Ausnahmen"
+    },
+    "vorvertraglich": {
+     "wert": true,
+     "fundstelle": "§ 4 (5)",
+     "hinweis": "Wechselgarantie bis 25.000 €"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "scheidung": {
+     "wert": false,
+     "fundstelle": "§ 2 k",
+     "hinweis": "Scheidungsfolgen ausgenommen"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "hinweis": "Anwalts-Hotline"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "stichentscheid": {
+     "wert": true,
+     "fundstelle": "§ 3 (19) b"
+    },
+    "sb_rueckstufung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "§ 13 (2)",
+     "hinweis": "erst nach 2 Fällen in 12 Monaten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Vertragsgrundlagen R 011"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "Broschüre W 7111"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "lvm-rechtsschutz-premium",
+   "gesellschaft": "lvm-sach",
+   "anbieter": "LVM",
+   "produkt": "Rechtsschutzversicherung",
+   "tarif": "MeinPremium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.lvm.de/dam/jcr:e3824163-4e5c-4ded-8ae6-27cc293db49a/071-vertragsgrundlagen-rechtsschutz-r011.2025-12-30-10-03-54.pdf",
+    "dokument": "LVM Vertragsgrundlagen Rechtsschutz R 011 (ARB 2025) + Broschüre W 7111 10/2026",
+    "stand": "2026-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "§ 2 b"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "§ 2 b",
+     "hinweis": "bis 1.500 €"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "§ 2 f"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "§ 2 e"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "§ 2 g bb",
+     "hinweis": "Widerspruchs- und Klageverfahren"
+    },
+    "vorsatz_straf": {
+     "wert": null,
+     "hinweis": "erweiterter Straf-RS, Umfang nicht geprüft"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "Broschüre"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "§ 2 k",
+     "hinweis": "außergerichtlich bis 2.500 €"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "hinweis": "Cyber-RS, Reputationsservice"
+    },
+    "urheberrecht": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "hinweis": "außergerichtlich bis 1.500 €/Jahr"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "§ 5 (1) c",
+     "hinweis": "3.000 €, 6.000 €/Jahr"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "ARB"
+    },
+    "deckungssumme": {
+     "wert": 999999999,
+     "fundstelle": "Broschüre",
+     "hinweis": "unbegrenzt in Deutschland, Europa 2 Mio. €"
+    },
+    "strafkaution": {
+     "wert": 300000,
+     "fundstelle": "Broschüre"
+    },
+    "ausland_summe": {
+     "wert": 300000,
+     "fundstelle": "ARB/Broschüre"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "§ 4 (3) a",
+     "hinweis": "Verkehr ohne Wartezeit"
+    },
+    "baurisiko": {
+     "wert": false,
+     "fundstelle": "§ 3 (2)",
+     "hinweis": "ausgeschlossen"
+    },
+    "kapitalanlage": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "hinweis": "bis 10.000 € Kosten"
+    },
+    "vorvertraglich": {
+     "wert": true,
+     "fundstelle": "§ 4 (5)",
+     "hinweis": "Wechselgarantie bis 25.000 €"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "scheidung": {
+     "wert": false,
+     "fundstelle": "§ 2 k",
+     "hinweis": "Scheidungsfolgen ausgenommen"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "hinweis": "auch für nicht versicherte Fälle"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "stichentscheid": {
+     "wert": true,
+     "fundstelle": "§ 3 (19) b"
+    },
+    "sb_rueckstufung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "§ 13 (2)",
+     "hinweis": "erst nach 2 Fällen in 12 Monaten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Vertragsgrundlagen R 011"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Broschüre W 7111"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

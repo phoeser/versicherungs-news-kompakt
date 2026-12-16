@@ -538,6 +538,44 @@ def rolr(p):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+LVMR_SRC = dict(url="https://www.lvm.de/dam/jcr:e3824163-4e5c-4ded-8ae6-27cc293db49a/071-vertragsgrundlagen-rechtsschutz-r011.2025-12-30-10-03-54.pdf",
+               dokument="LVM Vertragsgrundlagen Rechtsschutz R 011 (ARB 2025) + Broschüre W 7111 10/2026", stand="2026-10", abgerufen="2026-12-16")
+def lvmr(p):
+    L = lambda a, b: b if p else a
+    return {
+     "arbeitsrecht": (True, "§ 2 b", None),
+     "aufhebungsvertrag": (True, "§ 2 b", "bis 1.500 €"),
+     "sozialrecht_widerspruch": (True, "§ 2 f", None),
+     "steuerrecht_vorgericht": (True, "§ 2 e", None),
+     "verwaltungsrecht": (True, "§ 2 g bb", "Widerspruchs- und Klageverfahren"),
+     "vorsatz_straf": (O, None, L("nicht geprüft", "erweiterter Straf-RS, Umfang nicht geprüft")),
+     "opferschutz": (True, "Broschüre", None),
+     "familie_erbe": (True, "§ 2 k", L("Rat/Auskunft 330 €", "außergerichtlich bis 2.500 €")),
+     "internet": (L(O, True), "Broschüre", L("nicht genannt", "Cyber-RS, Reputationsservice")),
+     "urheberrecht": (L(O, True), "Broschüre", L("nicht genannt", "außergerichtlich bis 1.500 €/Jahr")),
+     "mediation": (True, "§ 5 (1) c", "3.000 €, 6.000 €/Jahr"),
+     "weltweit": (True, "ARB", None),
+     "deckungssumme": (L(O, 999999999), "Broschüre", L("nicht angegeben", "unbegrenzt in Deutschland, Europa 2 Mio. €")),
+     "strafkaution": (L(O, 300000), "Broschüre", None),
+     "ausland_summe": (L(200000, 300000), "ARB/Broschüre", None),
+     "selbstbeteiligung": (O, None, "nicht angegeben"),
+     "wartezeit": (3, "§ 4 (3) a", "Verkehr ohne Wartezeit"),
+     "baurisiko": (False, "§ 3 (2)", "ausgeschlossen"),
+     "kapitalanlage": (L(False, True), L("§ 3 (5) c", "Broschüre"), L("nur Standard-Ausnahmen", "bis 10.000 € Kosten")),
+     "vorvertraglich": (True, "§ 4 (5)", "Wechselgarantie bis 25.000 €"),
+     "kostenminderung": (O, None, "nicht geprüft"),
+     "scheidung": (False, "§ 2 k", "Scheidungsfolgen ausgenommen"),
+     "telefonberatung": (True, "Broschüre", L("Anwalts-Hotline", "auch für nicht versicherte Fälle")),
+     "innovationsklausel": (O, None, "nicht gefunden"),
+     "wartezeit_verzicht": (O, None, "nicht gefunden"),
+     "stichentscheid": (True, "§ 3 (19) b", None),
+     "sb_rueckstufung": (O, None, "nicht angegeben"),
+     "kuendigungsverzicht": (True, "§ 13 (2)", "erst nach 2 Fällen in 12 Monaten"),
+     "transparenz_ein_werk": (True, None, "Vertragsgrundlagen R 011"),
+     "transparenz_uebersicht": (L(False, True), None, "Broschüre W 7111"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-rechtsschutz-basis", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Grundschutz", stufe="komfort", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-rechtsschutz-plus", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="mit Rechtsschutz PLUS", stufe="premium", quelle=HUK_SRC, k=huk(True)),
@@ -564,6 +602,8 @@ TARIFE = [
  T(id="auxilia-rechtsschutz-jurprivat", gesellschaft="auxilia-rs", anbieter="AUXILIA", produkt="JURPRIVAT", tarif="JURPRIVAT", stufe="premium", quelle=AUX_SRC, k=auxr()),
  T(id="roland-rechtsschutz-komfort", gesellschaft="roland-rechtsschutz", anbieter="ROLAND", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Komfort", stufe="komfort", quelle=ROL_SRC, k=rolr(False)),
  T(id="roland-rechtsschutz-premium", gesellschaft="roland-rechtsschutz", anbieter="ROLAND", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Premium", stufe="premium", quelle=ROL_SRC, k=rolr(True)),
+ T(id="lvm-rechtsschutz-klassik", gesellschaft="lvm-sach", anbieter="LVM", produkt="Rechtsschutzversicherung", tarif="MeineKlassik", stufe="komfort", quelle=LVMR_SRC, k=lvmr(False)),
+ T(id="lvm-rechtsschutz-premium", gesellschaft="lvm-sach", anbieter="LVM", produkt="Rechtsschutzversicherung", tarif="MeinPremium", stufe="premium", quelle=LVMR_SRC, k=lvmr(True)),
 ]
 
 def wandle(k):
