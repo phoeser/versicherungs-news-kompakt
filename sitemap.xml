@@ -53,6 +53,8 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bgv-phv-basis/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bgv-phv-exklusiv/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bgv-phv-klassik/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bgv-wohngebaeude-exklusiv/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bgv-wohngebaeude-klassik/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/concordia-hausrat-basis-plus/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/concordia-hausrat-basis/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/concordia-hausrat-sorglos/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
@@ -155,6 +157,9 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/universa-phv-flexxprotect-allround/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/universa-phv-flexxprotect-best/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/universa-phv-flexxprotect-easy/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/universa-wohngebaeude-allround/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/universa-wohngebaeude-best/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/universa-wohngebaeude-easy/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/verti-phv-klassik/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/verti-phv-premium/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vgh-hausrat-basis/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
@@ -176,12 +181,17 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vpv-hausrat-kompakt/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vpv-phv-exklusiv/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vpv-phv-kompakt/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vpv-wohngebaeude-exklusiv/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vpv-wohngebaeude-kompakt/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vrk-hausrat-basis/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vrk-hausrat-classic-plus/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vrk-hausrat-classic/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vrk-phv-basis/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vrk-phv-classic-plus/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vrk-phv-classic/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vrk-wohngebaeude-basis/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vrk-wohngebaeude-classic/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vrk-wohngebaeude-plus/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-hausrat-basis/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-hausrat-optimal/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-hausrat-plus/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>

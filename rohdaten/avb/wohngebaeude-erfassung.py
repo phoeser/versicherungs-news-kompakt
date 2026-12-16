@@ -614,6 +614,127 @@ def oeb():
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+VRK_SRC = dict(url="https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/HSV61126_0626.pdf",
+               dokument="Allgemeine Versicherungsbedingungen für die Wohngebäudeversicherung, VGB 2026 (HSV6 11 26), Versicherer im Raum der Kirchen", stand="2026-05", abgerufen="2026-12-16")
+
+VPV_SRC = dict(url="https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/wohngebaeude/vpv-wohngebaeudeversicherung-bedingungen.pdf",
+               dokument="VPV Wohngebäudeversicherung, Bedingungen VGB 2025 mit Haus- und Wohnungsschutzbrief (3.PES.0294 06.2026)", stand="2026-06", abgerufen="2026-12-16")
+def vpv(ex):
+    L = lambda a, b: b if ex else a
+    return {
+     "ueberspannung": (True, "A1 3.3", None),
+     "ableitungsrohre": (ex, "A1 4.4.3", L("nur im Exklusiv-Tarif", "auf und außerhalb des Grundstücks bis 10.000 €; 1.000 € SB bei Gebäuden über 20 Jahre ohne Dichtheitsprüfung")),
+     "rohre_ausserhalb": (ex, "A1 4.4.3", L("nur Zuleitungsrohre, außerhalb des Grundstücks bis 1 % der Versicherungssumme", "Ableitungsrohre auch außerhalb des Grundstücks")),
+     "photovoltaik": (False, "A1 7.7.1", "Photovoltaikanlagen nicht versichert (außer Balkonkraftwerke)"),
+     "waermepumpe": (True, "A1 7; A1 3.12", L("als Gebäudebestandteil", "als Gebäudebestandteil; zusätzlich Diebstahl/Vandalismus bis 15.000 €")),
+     "nebengebaeude": (True, "A1 7.1; A1 7.5", L("Nebengebäude bis 15 m²", "Nebengebäude bis 30 m²") + "; Garagen und Carports bei Angabe im Antrag"),
+     "verstopfung": (False, "A1 11.2.15", L("nicht versichert", "bis 2.500 €, nur im Rahmen eines Leitungswasser-, Rohrbruch- oder Frostschadens")),
+     "regenfallrohre": (True, "A1 4.2.5", "innerhalb des Gebäudes"),
+     "tierbiss": (ex, "A1 11.2.13", L("nur im Exklusiv-Tarif", "Marder, Waschbären, Nager an Leitungen und Dämmung bis 5.000 €")),
+     "graffiti": (ex, "A1 11.2.9", L("nur im Exklusiv-Tarif", "bis 5.000 €, 500 € SB, Ein- und Zweifamilienhäuser")),
+     "sengschaeden": (True, "A1 3.8", L("bis 1.000 €", "bis 5.000 €")),
+     "rauch_russ": (True, "A1 3.9", L("bis 1.000 €", "ohne Begrenzung")),
+     "anprall": (True, "A1 3.7", "nicht durch Fahrzeuge eigener Halter oder Lenker"),
+     "baeume": (True, "A1 5.3.7; A1 11.2.6", L("Beseitigung nach Sturm bis 2.500 €", "Beseitigung nach Sturm oder Blitz bis 10.000 €")),
+     "elementar": (False, "A1 1.3.2", "Elementargefahren nur gegen Mehrbeitrag wählbar"),
+     "mietausfall": (L(12, 36), "A1 12.2.1", L("bis 12 Monate", "bis 36 Monate")),
+     "aufraeumkosten": (O, "A1 11.1", "begrenzt auf den vereinbarten Betrag laut Versicherungsschein"),
+     "mehrkosten_behoerde": (100, "A1 13.1.1.2", "im Gleitenden Neuwert Plus enthalten, keine eigene Grenze"),
+     "ableitungsrohre_summe": (10000, "A1 4.4.3", None) if ex else EF,
+     "ueberspannung_summe": (100, "A1 3.3", "keine eigene Grenze"),
+     "hotelkosten": (L(200, 365), "A1 11.2.4", L("bis 200 Tage, 100 € je Tag", "bis 1 Jahr, 150 € je Tag")),
+     "grobe_fahrlaessigkeit": (L(pz(5000), 100), "B5 5.1.2", L("bis 5.000 €, darüber Quotelung", "ohne Begrenzung")),
+     "unterversicherungsverzicht": (True, "A1 14.2", "Gleitender Neuwert Plus bei richtigen Antragsangaben"),
+     "selbstbehalt": (O, "A1 9", "Höhe laut Versicherungsschein"),
+     "innovationsklausel": (True, "A1 25", None),
+     "mindeststandard_garantie": (True, "A1 24", None),
+     "besserstellung_vorversicherer": (False, None, NG),
+     "vorsorge": (True, "A1 13.1.1.4", "Wertsteigerung durch Baumaßnahmen bis Ende der Versicherungsperiode"),
+     "kuendigungsverzicht": (False, "B2 2.1", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk, Exklusiv-Abweichungen im Text markiert"),
+     "transparenz_uebersicht": (False, None, "keine tabellarische Übersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+UNI_SRC = dict(url="https://www.universa.de/site/assets/files/140105/shb-400-bedingungen-flexxhouse_08_2026_wf.pdf",
+               dokument="uniVersa FLEXXhouse Wohngebäudeversicherung, Bedingungen shb-400 08/2026 (Wohnflächenmodell) und Leistungsvergleich 076-324", stand="2026-08", abgerufen="2026-12-16")
+def uni(st):
+    e, a, b = st == "easy", st == "allround", st == "best"
+    S = lambda x, y, z: x if e else (y if a else z)
+    return {
+     "ueberspannung": (True, "A 3.3", None),
+     "ableitungsrohre": (not e, "A 4.3.3", S("nicht versichert", "bis 5.000 €", "bis 20.000 €")),
+     "rohre_ausserhalb": (not e, "A 4.3.3", S("nur Zuleitungsrohre außerhalb des Grundstücks", "Ableitungsrohre bis 5.000 €", "Ableitungsrohre bis 20.000 €")),
+     "photovoltaik": (True, "A 7.6.1.1; A 7.6.4", "bis 50 kWp und 150.000 € Anlagenwert"),
+     "waermepumpe": (True, "A 7.6; A 3.15.4", S("als Gebäudebestandteil", "als Gebäudebestandteil", "als Gebäudebestandteil; Diebstahl bis 35.000 €")),
+     "nebengebaeude": (True, "A 7.5", S("Nebengebäude bis 50 m²", "Nebengebäude bis 50 m²", "Nebengebäude bis 100 m²") + "; Garagen/Carports bis 4 Stellplätze"),
+     "verstopfung": (not e, "A 11.25", S("nicht versichert", "bis 500 €", "bis zur Höchstentschädigung")),
+     "regenfallrohre": (True, "A 4.1.3", "innenliegende Regenrohre"),
+     "tierbiss": (not e, "A 3.13.3", S("nicht versichert", "bis 5.000 €", "bis 25.000 €")),
+     "graffiti": (not e, "A 11.24.3", S("nicht versichert", "bis 5.000 €", "bis 25.000 €")),
+     "sengschaeden": (True, "A 3.8", S("bis 1.000 €", "bis 10.000 €", "bis zur Höchstentschädigung")),
+     "rauch_russ": (True, "A 3.9", S("bis 5.000 €", "bis zur Höchstentschädigung", "bis zur Höchstentschädigung")),
+     "anprall": (True, "A 3.7", "nicht durch Fahrzeuge eigener Halter oder Lenker"),
+     "baeume": (not e, "A 11.9", S("nicht versichert", "bis 5.000 €", "bis zur Höchstentschädigung")),
+     "elementar": (False, "A 1.2; Teil D", "Elementar nur als Zusatzbaustein"),
+     "mietausfall": (S(18, 24, 36), "A 12.2.1", None),
+     "aufraeumkosten": (100, "A 11.1", "keine eigene Grenze, Höchstentschädigung laut Versicherungsschein?"),
+     "mehrkosten_behoerde": (100, "A 13.1.3", "im Gleitenden Neubauwert Plus enthalten"),
+     "ableitungsrohre_summe": EF if e else (S(0, 5000, 20000), "A 4.3.3", None),
+     "ueberspannung_summe": (100, "A 3.3", "keine eigene Grenze"),
+     "hotelkosten": (730, "A 11.34", "bis 24 Monate, 200 € je Tag"),
+     "grobe_fahrlaessigkeit": (S(pz(10000), 100, 100), "A 26.1", S("bis 10.000 €, darüber Quotelung", "bis zur Höchstentschädigung", "bis zur Höchstentschädigung")),
+     "unterversicherungsverzicht": (True, "A 13.5", "Wohnflächenmodell: kein Abzug bei richtigen Angaben zu Fläche und Ausstattung"),
+     "selbstbehalt": (O, "A 9", "individuell vereinbar; Sturm/Hagel 250 € in allround und best"),
+     "innovationsklausel": (True, "B 2", None),
+     "mindeststandard_garantie": (True, "B 1", "Abweichung von GDV-VGB 2022 nur zugunsten des Kunden"),
+     "besserstellung_vorversicherer": (b, "B 5.6", "nur best" if not b else "Besitzstandsgarantie Vorversicherer"),
+     "vorsorge": (True, "Leistungsvergleich 076-324", "bis 6 Monate nach Ende von An- und Umbau"),
+     "kuendigungsverzicht": (O, None, "nicht gefunden"),
+     "transparenz_ein_werk": (True, None, "drei Tarife in einem Bedingungswerk"),
+     "transparenz_uebersicht": (False, None, "keine tabellarische Übersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+BGV_SRC = dict(url="https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/f9601-verbraucherinformation-wohngebaeude.pdf",
+               dokument="BGV Verbraucherinformation Wohngebäude F9601 mit Tarifvergleich und VGB Ausgabe 2025", stand="2025", abgerufen="2026-12-16")
+def bgv(ex):
+    L = lambda a, b: b if ex else a
+    return {
+     "ueberspannung": (True, "3.4", None),
+     "ableitungsrohre": (False, "4.5", "nur wenn im Versicherungsschein gesondert vereinbart (10.000 oder 25.000 €)"),
+     "rohre_ausserhalb": (False, "4.5", "Ableitungsrohre nur optional; Zuleitungen außerhalb " + L("bis 5.000 €", "bis zur Versicherungssumme")),
+     "photovoltaik": (False, "Ziffer 9", "Photovoltaikversicherung nur optional"),
+     "waermepumpe": (True, "13.x", "Wärmepumpen- und Solarthermieanlagen auf dem Grundstück mitversichert"),
+     "nebengebaeude": (True, "13.1.1; 13.1.2", "Nebengebäude bis 20 m²; Garagen/Carports " + L("im Umkreis von 1 km", "in gleicher oder angrenzender Gemeinde")),
+     "verstopfung": (False, None, NG),
+     "regenfallrohre": (True, "4.1", "innerhalb des Gebäudes verlaufende Regenrohre"),
+     "tierbiss": (ex, "11.24", L("nur Exklusiv", "an Leitungen, Dämmungen und Unterspannbahnen")),
+     "graffiti": (True, "11.17.3; 11.17.4", L("bis 5.000 €", "bis zur Versicherungssumme") + ", Ein- und Zweifamilienhäuser"),
+     "sengschaeden": (True, "3.9", L("bis 2.500 €", "bis zur Versicherungssumme")),
+     "rauch_russ": (True, "3.10", L("bis 2.500 €", "bis zur Versicherungssumme")),
+     "anprall": (True, "3", None),
+     "baeume": (True, "11.15", L("bis 1.000 €", "bis 25.000 €")),
+     "elementar": (False, "5.4", "Elementargefahren nur optional"),
+     "mietausfall": (L(12, 36), "11.6", None),
+     "aufraeumkosten": (L(pz(300000), pz(500000)), "11.1", L("bis 300.000 €", "bis 500.000 €")),
+     "mehrkosten_behoerde": (100, "16.1", "im Gleitenden Neuwert Plus enthalten"),
+     "ableitungsrohre_summe": EF,
+     "ueberspannung_summe": (L(pz(10000), 100), "3.4", L("bis 10.000 €", "bis zur Versicherungssumme")),
+     "hotelkosten": (L(180, 365), "11.5", L("bis 180 Tage, 100 € je Tag, max. 25.000 €", "bis 365 Tage, 200 € je Tag, max. 75.000 €")),
+     "grobe_fahrlaessigkeit": (L(pz(100000), 100), "26.2", L("bis 100.000 €, darüber Quotelung des gesamten Schadens", "ohne Begrenzung")),
+     "unterversicherungsverzicht": (True, "17.2", "Unterversicherungsverzicht bei Ermittlung Wert 1914 nach Vorgaben"),
+     "selbstbehalt": (O, "20.10", "in vereinbarter Höhe"),
+     "innovationsklausel": (ex, "32", L("nur Exklusiv", None)),
+     "mindeststandard_garantie": (True, "31", "Abweichung von GDV-Bedingungen 2023 nur zugunsten"),
+     "besserstellung_vorversicherer": (ex, "33", L("nur Exklusiv", "Vorversicherungsgarantie, max. 5 Jahre")),
+     "vorsorge": (True, "17.2", L("werterhöhende Maßnahmen bis 10 % der Versicherungssumme", "Schutz bis Ende des Versicherungsjahres")),
+     "kuendigungsverzicht": (False, "29.3", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "Klassik und Exklusiv in einem Bedingungswerk"),
+     "transparenz_uebersicht": (True, None, "Tarifvergleich in der Verbraucherinformation"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="mecklenburgische-wohngebaeude-grunddeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Grunddeckung", stufe="basis", quelle=MVG_SRC, k=mvg(False)),
  T(id="mecklenburgische-wohngebaeude-komfortdeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Komfortdeckung", stufe="komfort", quelle=MVG_SRC, k=mvg(True)),
@@ -655,6 +776,16 @@ TARIFE = [
  T(id="continentale-wohngebaeude-xxl", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="ImmoGuard Wohngebäudeversicherung", tarif="XXL", stufe="komfort", quelle=CON_SRC, k=con("xxl")),
  T(id="continentale-wohngebaeude-top", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="ImmoGuard Wohngebäudeversicherung", tarif="TOP", stufe="premium", quelle=CON_SRC, k=con("top")),
  T(id="oeffentliche-braunschweig-wohngebaeude-gebaeudeschutz", gesellschaft="offentliche-sachversicherung-braunschweig", anbieter="Öffentliche Braunschweig", produkt="GebäudeSchutz 2025", tarif="GebäudeSchutz", stufe="komfort", quelle=OEB_SRC, k=oeb()),
+ T(id="vrk-wohngebaeude-basis", gesellschaft="vrk-sachversicherung-ag", anbieter="VRK", produkt="Wohngebäudeversicherung", tarif="Basis", stufe="basis", quelle=VRK_SRC, k=huk("basis"), hinweis="Gleicher Bedingungsaufbau wie HUK-COBURG (VGB 2026)."),
+ T(id="vrk-wohngebaeude-classic", gesellschaft="vrk-sachversicherung-ag", anbieter="VRK", produkt="Wohngebäudeversicherung", tarif="Classic", stufe="komfort", quelle=VRK_SRC, k=huk("classic"), hinweis="Gleicher Bedingungsaufbau wie HUK-COBURG (VGB 2026)."),
+ T(id="vrk-wohngebaeude-plus", gesellschaft="vrk-sachversicherung-ag", anbieter="VRK", produkt="Wohngebäudeversicherung", tarif="Classic mit WG PLUS", stufe="premium", quelle=VRK_SRC, k=huk("plus"), hinweis="Classic mit Zusatzbaustein Wohngebäude PLUS; gleicher Bedingungsaufbau wie HUK-COBURG (VGB 2026)."),
+ T(id="vpv-wohngebaeude-kompakt", gesellschaft="vpv-allgemeine-versicherung", anbieter="VPV", produkt="Wohngebäudeversicherung", tarif="Kompakt", stufe="komfort", quelle=VPV_SRC, k=vpv(False)),
+ T(id="vpv-wohngebaeude-exklusiv", gesellschaft="vpv-allgemeine-versicherung", anbieter="VPV", produkt="Wohngebäudeversicherung", tarif="Exklusiv", stufe="premium", quelle=VPV_SRC, k=vpv(True)),
+ T(id="universa-wohngebaeude-easy", gesellschaft="universa-allgemeine-versicherung", anbieter="uniVersa", produkt="FLEXXhouse", tarif="easy", stufe="basis", quelle=UNI_SRC, k=uni("easy")),
+ T(id="universa-wohngebaeude-allround", gesellschaft="universa-allgemeine-versicherung", anbieter="uniVersa", produkt="FLEXXhouse", tarif="allround", stufe="komfort", quelle=UNI_SRC, k=uni("allround")),
+ T(id="universa-wohngebaeude-best", gesellschaft="universa-allgemeine-versicherung", anbieter="uniVersa", produkt="FLEXXhouse", tarif="best", stufe="premium", quelle=UNI_SRC, k=uni("best")),
+ T(id="bgv-wohngebaeude-klassik", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Wohngebäudeversicherung", tarif="Klassik", stufe="komfort", quelle=BGV_SRC, k=bgv(False)),
+ T(id="bgv-wohngebaeude-exklusiv", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Wohngebäudeversicherung", tarif="Exklusiv", stufe="premium", quelle=BGV_SRC, k=bgv(True)),
 ]
 
 def wandle(k):
