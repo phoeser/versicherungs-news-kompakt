@@ -248,6 +248,86 @@ def il(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+BY_SRC = dict(url="https://www.diebayerische.de/dam/jcr:7e15b426-3bc6-4cd6-905a-41cc2a1b6a29/333620_leistungsuebersicht_unfall_2025_bf.pdf",
+              dokument="die Bayerische Leistungsübersicht Unfall B 333620 (08.2026); ergänzend AVB Unfall 2024 Komfort B 333602", stand="2026-08", abgerufen="2026-12-16")
+def by(st):
+    s, k = st == "smart", st == "komfort"
+    S = lambda x, y, z: x if s else (y if k else z)
+    return {
+     "zecken": (True, "AVB A 2.12", "Borreliose/FSME nach Insektenstich" + ("?" if s else "")),
+     "infektion_haut": (not s, "Leistungsübersicht", None),
+     "kraftanstrengung": (True, "Leistungsübersicht", S("Eigenbewegung erst ab Komfort", None, None)),
+     "bandscheibe": (True, "AVB G 1.2 a", "wenn ein Unfall zu mehr als 50 % Ursache ist"),
+     "herzinfarkt": (True, "AVB A 2.11; Leistungsübersicht", "Bewusstseinsstörung durch Herzinfarkt/Schlaganfall"),
+     "bewusstsein": (not (s or k), "Leistungsübersicht", S("Epilepsie/Krampfanfälle nicht versichert", "Epilepsie/Krampfanfälle nicht versichert", "inkl. Epilepsie und Krampfanfälle")),
+     "vergiftung": (not s, "Leistungsübersicht", S("nur Nahrungsmittel, keine Gase", "Gase und Nahrungsmittel", "Gase und Nahrungsmittel")),
+     "ertrinken": (True, "AVB A 2.4", "inkl. tauchtypischer Schäden"),
+     "psyche": (False, "AVB A 2.14", "nur organisch bedingt; 10 Therapiesitzungen nach Überfall"),
+     "organe": (True, "Leistungsübersicht; AVB Q 1", None),
+     "sofortleistung": (True, "Leistungsübersicht", S("3 %, max. 5.000 €", "5 %, max. 10.000 €", "20 %, max. 20.000 €")),
+     "luftsport": (False, "AVB C 9", "nur als Passagier/Flugschüler, Piloten ausgeschlossen"),
+     "kriegsausland": (True, "AVB C 8", "bis 28 Tage"),
+     "leistung_ab_grad": (1, "AVB B", None),
+     "gliedertaxe_hand": (S(55, 75, 90), "Leistungsübersicht; AVB Q 1", None),
+     "gliedertaxe_auge": (S(50, 70, 80), "Leistungsübersicht; AVB Q 1", None),
+     "invaliditaet_eintritt": (S(15, 24, 36), "Leistungsübersicht", None),
+     "invaliditaet_feststellung": (S(18, 30, 36), "Leistungsübersicht", None),
+     "bergungskosten": (S(100000, 500000, 999999), "Leistungsübersicht", S(None, None, "ohne Betragsgrenze?")),
+     "kosmetik": (S(100000, 500000, 999999), "Leistungsübersicht", S(None, None, "ohne Betragsgrenze?")),
+     "reha": (S(300, 900, 3000), "Leistungsübersicht", S("Pauschale 10 €/Tag, max. 30 Tage", "Pauschale 30 €/Tag, max. 30 Tage", "Pauschale 30 €/Tag, max. 100 Tage")),
+     "mitwirkung": (S(25, 60, 100), "Leistungsübersicht; AVB F 2", S(None, "Kürzung erst ab 60 %", "keine Anrechnung")),
+     "alkohol": (9, "Leistungsübersicht", S("Grenze nur am Steuer (1,1 ‰)", "Grenze nur am Steuer (1,6 ‰)", "Grenze nur am Steuer (1,6 ‰)")),
+     "innovationsklausel": (True, "AVB J 1", None),
+     "mindeststandard_garantie": (True, "AVB J 2", "GDV-Muster und Arbeitskreis Beratungsprozesse"),
+     "besserstellung_vorversicherer": (not (s or k), "Leistungsübersicht", None),
+     "kuendigungsverzicht": (False, None, NG),
+     "vorsorge": (not s, "Leistungsübersicht", S("nicht versichert", "50.000 € Invalidität", "100.000 € Invalidität")),
+     "beitragsfreiheit_kinder": (False, "AVB O 1.1", "nur Beitragsfreiheit beim Tod des versicherten Kindes?"),
+     "transparenz_ein_werk": (True, None, "AVB mit Gliedertaxen aller Tarife"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht mit allen Tarifen"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+ARAG_SRC = dict(url="https://www.arag.de/assets/document/arag-bedingungen-unfall-schutz.pdf",
+                dokument="ARAG Unfall-Schutz, Versicherungsbedingungen A069 07.2025 (AUB 02.2024); ergänzend Prospekt A068 01.2024", stand="2025-07", abgerufen="2026-12-16")
+def arag(st):
+    b, k = st == "basis", st == "komfort"
+    S = lambda x, y, z: x if b else (y if k else z)
+    return {
+     "zecken": (True, "B1-4.18.1", "durch Insekten übertragene Krankheiten"),
+     "infektion_haut": (False, "B1-4.18.1", "nur bei nicht geringfügigen Verletzungen"),
+     "kraftanstrengung": (True, "B1-4.1", S("ohne Meniskus und Bauchbrüche", None, None)),
+     "bandscheibe": (True, "B1-4.15", "wenn ein Unfall zu mehr als 50 % Ursache ist"),
+     "herzinfarkt": (True, "B1-4.9", None),
+     "bewusstsein": (not b, "B1-4.9", S("Epilepsie/diabetisches Koma nicht versichert", "inkl. Epilepsie und diabetischem Koma", "auch Ohnmacht und Hitzereaktionen")),
+     "vergiftung": (True, "B1-4.2", "Gase und Nahrungsmittel"),
+     "ertrinken": (True, "B1-4.3", "inkl. Tauchen"),
+     "psyche": (not (b or k), "B1-4.19", S("nur organisch bedingt", "nur organisch bedingt", "PTBS mit 5 % der Invaliditätssumme")),
+     "organe": (True, "B2-1.2 Gliedertaxe", "Niere, Magen, Darm, Milz, Lunge"),
+     "sofortleistung": (False, "Prospekt", "Kapitalsoforthilfe nur als Zusatzbaustein"),
+     "luftsport": (False, "B1-4.12", "nur als Passagier/Flugschüler, Piloten ausgeschlossen"),
+     "kriegsausland": (True, "B1-4.11", "14 Tage"),
+     "leistung_ab_grad": (1, "B2-1; Prospekt", "ab 1 %, nur mit Integralfranchise ab 20 %"),
+     "gliedertaxe_hand": (S(55, 65, 70), "B2-1.2", None),
+     "gliedertaxe_auge": (S(50, 60, 65), "B2-1.2", None),
+     "invaliditaet_eintritt": (S(15, 18, 24), "B2-1.1", None),
+     "invaliditaet_feststellung": (S(24, 24, 36), "B2-1.1", None),
+     "bergungskosten": (S(30000, 500000, 1000000), "B2-9.4; Prospekt", None),
+     "kosmetik": (O, "B2-9.2; Prospekt", "versichert, Betrag nicht angegeben"),
+     "reha": (S(0, 1500, 5000), "B2-9.6", S("nicht versichert", "Zuordnung 1.500/5.000 € unsicher?", "Zuordnung 1.500/5.000 € unsicher?")),
+     "mitwirkung": (S(25, 50, 75), "B3-2", "nach dem 67. Lebensjahr 25/50/50 %"),
+     "alkohol": (9, "B1-4.9", "Grenze nur am Steuer (1,1 ‰)"),
+     "innovationsklausel": (False, None, NG),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (False, None, NG),
+     "kuendigungsverzicht": (False, "A1-3", "Versicherer kann nach Leistung mit 1 Monat kündigen"),
+     "vorsorge": (True, "B2-13", "50.000 € Invalidität / 10.000 € Tod"),
+     "beitragsfreiheit_kinder": (True, "B2-11.4", S("bis 18. Lebensjahr", "bis 18. Lebensjahr", "bis 25. Lebensjahr")),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk für alle Tarife"),
+     "transparenz_uebersicht": (True, None, "Prospekt mit Leistungsübersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-unfall-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-unfall-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk(True)),
@@ -266,6 +346,12 @@ TARIFE = [
  T(id="interlloyd-unfall-protect-plus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Unfallversicherung", tarif="Protect Plus", stufe="basis", quelle=IL_SRC, k=il("protect-plus")),
  T(id="interlloyd-unfall-eurosecure-plus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Unfallversicherung", tarif="Eurosecure Plus", stufe="komfort", quelle=IL_SRC, k=il("eurosecure-plus")),
  T(id="interlloyd-unfall-infinitus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Unfallversicherung", tarif="Infinitus", stufe="premium", quelle=IL_SRC, k=il("infinitus")),
+ T(id="bayerische-unfall-smart", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Unfallversicherung", tarif="Smart", stufe="basis", quelle=BY_SRC, k=by("smart")),
+ T(id="bayerische-unfall-komfort", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Unfallversicherung", tarif="Komfort", stufe="komfort", quelle=BY_SRC, k=by("komfort")),
+ T(id="bayerische-unfall-prestige", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Unfallversicherung", tarif="Prestige", stufe="premium", quelle=BY_SRC, k=by("prestige")),
+ T(id="arag-unfall-basis", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Unfall-Schutz", tarif="Basis", stufe="basis", quelle=ARAG_SRC, k=arag("basis")),
+ T(id="arag-unfall-komfort", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Unfall-Schutz", tarif="Komfort", stufe="komfort", quelle=ARAG_SRC, k=arag("komfort")),
+ T(id="arag-unfall-premium", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Unfall-Schutz", tarif="Premium", stufe="premium", quelle=ARAG_SRC, k=arag("premium")),
 ]
 
 def wandle(k):

@@ -2793,6 +2793,986 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "bayerische-unfall-smart",
+   "gesellschaft": "die-bayerische-allgemeine-versicherung",
+   "anbieter": "die Bayerische",
+   "produkt": "Unfallversicherung",
+   "tarif": "Smart",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:7e15b426-3bc6-4cd6-905a-41cc2a1b6a29/333620_leistungsuebersicht_unfall_2025_bf.pdf",
+    "dokument": "die Bayerische Leistungsübersicht Unfall B 333620 (08.2026); ergänzend AVB Unfall 2024 Komfort B 333602",
+    "stand": "2026-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "AVB A 2.12",
+     "pruefen": true,
+     "hinweis": "Borreliose/FSME nach Insektenstich"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Eigenbewegung erst ab Komfort"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "AVB G 1.2 a",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "AVB A 2.11; Leistungsübersicht",
+     "hinweis": "Bewusstseinsstörung durch Herzinfarkt/Schlaganfall"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Epilepsie/Krampfanfälle nicht versichert"
+    },
+    "vergiftung": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Nahrungsmittel, keine Gase"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "AVB A 2.4",
+     "hinweis": "inkl. tauchtypischer Schäden"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "AVB A 2.14",
+     "hinweis": "nur organisch bedingt; 10 Therapiesitzungen nach Überfall"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht; AVB Q 1"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "3 %, max. 5.000 €"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "AVB C 9",
+     "hinweis": "nur als Passagier/Flugschüler, Piloten ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "AVB C 8",
+     "hinweis": "bis 28 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "AVB B"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "Leistungsübersicht; AVB Q 1"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "Leistungsübersicht; AVB Q 1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 15,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 18,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bergungskosten": {
+     "wert": 100000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kosmetik": {
+     "wert": 100000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "reha": {
+     "wert": 300,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Pauschale 10 €/Tag, max. 30 Tage"
+    },
+    "mitwirkung": {
+     "wert": 25,
+     "fundstelle": "Leistungsübersicht; AVB F 2"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Grenze nur am Steuer (1,1 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "AVB J 1"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "AVB J 2",
+     "hinweis": "GDV-Muster und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nicht versichert"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": false,
+     "fundstelle": "AVB O 1.1",
+     "pruefen": true,
+     "hinweis": "nur Beitragsfreiheit beim Tod des versicherten Kindes"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AVB mit Gliedertaxen aller Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht mit allen Tarifen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "bayerische-unfall-komfort",
+   "gesellschaft": "die-bayerische-allgemeine-versicherung",
+   "anbieter": "die Bayerische",
+   "produkt": "Unfallversicherung",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:7e15b426-3bc6-4cd6-905a-41cc2a1b6a29/333620_leistungsuebersicht_unfall_2025_bf.pdf",
+    "dokument": "die Bayerische Leistungsübersicht Unfall B 333620 (08.2026); ergänzend AVB Unfall 2024 Komfort B 333602",
+    "stand": "2026-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "AVB A 2.12",
+     "hinweis": "Borreliose/FSME nach Insektenstich"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "AVB G 1.2 a",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "AVB A 2.11; Leistungsübersicht",
+     "hinweis": "Bewusstseinsstörung durch Herzinfarkt/Schlaganfall"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Epilepsie/Krampfanfälle nicht versichert"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Gase und Nahrungsmittel"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "AVB A 2.4",
+     "hinweis": "inkl. tauchtypischer Schäden"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "AVB A 2.14",
+     "hinweis": "nur organisch bedingt; 10 Therapiesitzungen nach Überfall"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht; AVB Q 1"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "5 %, max. 10.000 €"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "AVB C 9",
+     "hinweis": "nur als Passagier/Flugschüler, Piloten ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "AVB C 8",
+     "hinweis": "bis 28 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "AVB B"
+    },
+    "gliedertaxe_hand": {
+     "wert": 75,
+     "fundstelle": "Leistungsübersicht; AVB Q 1"
+    },
+    "gliedertaxe_auge": {
+     "wert": 70,
+     "fundstelle": "Leistungsübersicht; AVB Q 1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 30,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bergungskosten": {
+     "wert": 500000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kosmetik": {
+     "wert": 500000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "reha": {
+     "wert": 900,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Pauschale 30 €/Tag, max. 30 Tage"
+    },
+    "mitwirkung": {
+     "wert": 60,
+     "fundstelle": "Leistungsübersicht; AVB F 2",
+     "hinweis": "Kürzung erst ab 60 %"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Grenze nur am Steuer (1,6 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "AVB J 1"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "AVB J 2",
+     "hinweis": "GDV-Muster und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "50.000 € Invalidität"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": false,
+     "fundstelle": "AVB O 1.1",
+     "pruefen": true,
+     "hinweis": "nur Beitragsfreiheit beim Tod des versicherten Kindes"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AVB mit Gliedertaxen aller Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht mit allen Tarifen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "bayerische-unfall-prestige",
+   "gesellschaft": "die-bayerische-allgemeine-versicherung",
+   "anbieter": "die Bayerische",
+   "produkt": "Unfallversicherung",
+   "tarif": "Prestige",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:7e15b426-3bc6-4cd6-905a-41cc2a1b6a29/333620_leistungsuebersicht_unfall_2025_bf.pdf",
+    "dokument": "die Bayerische Leistungsübersicht Unfall B 333620 (08.2026); ergänzend AVB Unfall 2024 Komfort B 333602",
+    "stand": "2026-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "AVB A 2.12",
+     "hinweis": "Borreliose/FSME nach Insektenstich"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "AVB G 1.2 a",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "AVB A 2.11; Leistungsübersicht",
+     "hinweis": "Bewusstseinsstörung durch Herzinfarkt/Schlaganfall"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "inkl. Epilepsie und Krampfanfälle"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Gase und Nahrungsmittel"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "AVB A 2.4",
+     "hinweis": "inkl. tauchtypischer Schäden"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "AVB A 2.14",
+     "hinweis": "nur organisch bedingt; 10 Therapiesitzungen nach Überfall"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht; AVB Q 1"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "20 %, max. 20.000 €"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "AVB C 9",
+     "hinweis": "nur als Passagier/Flugschüler, Piloten ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "AVB C 8",
+     "hinweis": "bis 28 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "AVB B"
+    },
+    "gliedertaxe_hand": {
+     "wert": 90,
+     "fundstelle": "Leistungsübersicht; AVB Q 1"
+    },
+    "gliedertaxe_auge": {
+     "wert": 80,
+     "fundstelle": "Leistungsübersicht; AVB Q 1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 36,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 36,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bergungskosten": {
+     "wert": 999999,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "ohne Betragsgrenze"
+    },
+    "kosmetik": {
+     "wert": 999999,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "ohne Betragsgrenze"
+    },
+    "reha": {
+     "wert": 3000,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Pauschale 30 €/Tag, max. 100 Tage"
+    },
+    "mitwirkung": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht; AVB F 2",
+     "hinweis": "keine Anrechnung"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Grenze nur am Steuer (1,6 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "AVB J 1"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "AVB J 2",
+     "hinweis": "GDV-Muster und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "100.000 € Invalidität"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": false,
+     "fundstelle": "AVB O 1.1",
+     "pruefen": true,
+     "hinweis": "nur Beitragsfreiheit beim Tod des versicherten Kindes"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AVB mit Gliedertaxen aller Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht mit allen Tarifen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "arag-unfall-basis",
+   "gesellschaft": "arag-allgemeine-versicherung",
+   "anbieter": "ARAG",
+   "produkt": "Unfall-Schutz",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.arag.de/assets/document/arag-bedingungen-unfall-schutz.pdf",
+    "dokument": "ARAG Unfall-Schutz, Versicherungsbedingungen A069 07.2025 (AUB 02.2024); ergänzend Prospekt A068 01.2024",
+    "stand": "2025-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "B1-4.18.1",
+     "hinweis": "durch Insekten übertragene Krankheiten"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "B1-4.18.1",
+     "hinweis": "nur bei nicht geringfügigen Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "B1-4.1",
+     "hinweis": "ohne Meniskus und Bauchbrüche"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "B1-4.15",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "B1-4.9"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "B1-4.9",
+     "hinweis": "Epilepsie/diabetisches Koma nicht versichert"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "B1-4.2",
+     "hinweis": "Gase und Nahrungsmittel"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "B1-4.3",
+     "hinweis": "inkl. Tauchen"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "B1-4.19",
+     "hinweis": "nur organisch bedingt"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "B2-1.2 Gliedertaxe",
+     "hinweis": "Niere, Magen, Darm, Milz, Lunge"
+    },
+    "sofortleistung": {
+     "wert": false,
+     "fundstelle": "Prospekt",
+     "hinweis": "Kapitalsoforthilfe nur als Zusatzbaustein"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "B1-4.12",
+     "hinweis": "nur als Passagier/Flugschüler, Piloten ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "B1-4.11",
+     "hinweis": "14 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "B2-1; Prospekt",
+     "hinweis": "ab 1 %, nur mit Integralfranchise ab 20 %"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "B2-1.2"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "B2-1.2"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 15,
+     "fundstelle": "B2-1.1"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "B2-1.1"
+    },
+    "bergungskosten": {
+     "wert": 30000,
+     "fundstelle": "B2-9.4; Prospekt"
+    },
+    "kosmetik": {
+     "wert": null,
+     "fundstelle": "B2-9.2; Prospekt",
+     "hinweis": "versichert, Betrag nicht angegeben"
+    },
+    "reha": {
+     "wert": 0,
+     "fundstelle": "B2-9.6",
+     "hinweis": "nicht versichert"
+    },
+    "mitwirkung": {
+     "wert": 25,
+     "fundstelle": "B3-2",
+     "hinweis": "nach dem 67. Lebensjahr 25/50/50 %"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "B1-4.9",
+     "hinweis": "Grenze nur am Steuer (1,1 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "A1-3",
+     "hinweis": "Versicherer kann nach Leistung mit 1 Monat kündigen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "B2-13",
+     "hinweis": "50.000 € Invalidität / 10.000 € Tod"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "B2-11.4",
+     "hinweis": "bis 18. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Prospekt mit Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "arag-unfall-komfort",
+   "gesellschaft": "arag-allgemeine-versicherung",
+   "anbieter": "ARAG",
+   "produkt": "Unfall-Schutz",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.arag.de/assets/document/arag-bedingungen-unfall-schutz.pdf",
+    "dokument": "ARAG Unfall-Schutz, Versicherungsbedingungen A069 07.2025 (AUB 02.2024); ergänzend Prospekt A068 01.2024",
+    "stand": "2025-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "B1-4.18.1",
+     "hinweis": "durch Insekten übertragene Krankheiten"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "B1-4.18.1",
+     "hinweis": "nur bei nicht geringfügigen Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "B1-4.1"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "B1-4.15",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "B1-4.9"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "B1-4.9",
+     "hinweis": "inkl. Epilepsie und diabetischem Koma"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "B1-4.2",
+     "hinweis": "Gase und Nahrungsmittel"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "B1-4.3",
+     "hinweis": "inkl. Tauchen"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "B1-4.19",
+     "hinweis": "nur organisch bedingt"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "B2-1.2 Gliedertaxe",
+     "hinweis": "Niere, Magen, Darm, Milz, Lunge"
+    },
+    "sofortleistung": {
+     "wert": false,
+     "fundstelle": "Prospekt",
+     "hinweis": "Kapitalsoforthilfe nur als Zusatzbaustein"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "B1-4.12",
+     "hinweis": "nur als Passagier/Flugschüler, Piloten ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "B1-4.11",
+     "hinweis": "14 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "B2-1; Prospekt",
+     "hinweis": "ab 1 %, nur mit Integralfranchise ab 20 %"
+    },
+    "gliedertaxe_hand": {
+     "wert": 65,
+     "fundstelle": "B2-1.2"
+    },
+    "gliedertaxe_auge": {
+     "wert": 60,
+     "fundstelle": "B2-1.2"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 18,
+     "fundstelle": "B2-1.1"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "B2-1.1"
+    },
+    "bergungskosten": {
+     "wert": 500000,
+     "fundstelle": "B2-9.4; Prospekt"
+    },
+    "kosmetik": {
+     "wert": null,
+     "fundstelle": "B2-9.2; Prospekt",
+     "hinweis": "versichert, Betrag nicht angegeben"
+    },
+    "reha": {
+     "wert": 1500,
+     "fundstelle": "B2-9.6",
+     "pruefen": true,
+     "hinweis": "Zuordnung 1.500/5.000 € unsicher"
+    },
+    "mitwirkung": {
+     "wert": 50,
+     "fundstelle": "B3-2",
+     "hinweis": "nach dem 67. Lebensjahr 25/50/50 %"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "B1-4.9",
+     "hinweis": "Grenze nur am Steuer (1,1 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "A1-3",
+     "hinweis": "Versicherer kann nach Leistung mit 1 Monat kündigen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "B2-13",
+     "hinweis": "50.000 € Invalidität / 10.000 € Tod"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "B2-11.4",
+     "hinweis": "bis 18. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Prospekt mit Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "arag-unfall-premium",
+   "gesellschaft": "arag-allgemeine-versicherung",
+   "anbieter": "ARAG",
+   "produkt": "Unfall-Schutz",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.arag.de/assets/document/arag-bedingungen-unfall-schutz.pdf",
+    "dokument": "ARAG Unfall-Schutz, Versicherungsbedingungen A069 07.2025 (AUB 02.2024); ergänzend Prospekt A068 01.2024",
+    "stand": "2025-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "B1-4.18.1",
+     "hinweis": "durch Insekten übertragene Krankheiten"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "B1-4.18.1",
+     "hinweis": "nur bei nicht geringfügigen Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "B1-4.1"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "B1-4.15",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "B1-4.9"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "B1-4.9",
+     "hinweis": "auch Ohnmacht und Hitzereaktionen"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "B1-4.2",
+     "hinweis": "Gase und Nahrungsmittel"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "B1-4.3",
+     "hinweis": "inkl. Tauchen"
+    },
+    "psyche": {
+     "wert": true,
+     "fundstelle": "B1-4.19",
+     "hinweis": "PTBS mit 5 % der Invaliditätssumme"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "B2-1.2 Gliedertaxe",
+     "hinweis": "Niere, Magen, Darm, Milz, Lunge"
+    },
+    "sofortleistung": {
+     "wert": false,
+     "fundstelle": "Prospekt",
+     "hinweis": "Kapitalsoforthilfe nur als Zusatzbaustein"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "B1-4.12",
+     "hinweis": "nur als Passagier/Flugschüler, Piloten ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "B1-4.11",
+     "hinweis": "14 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "B2-1; Prospekt",
+     "hinweis": "ab 1 %, nur mit Integralfranchise ab 20 %"
+    },
+    "gliedertaxe_hand": {
+     "wert": 70,
+     "fundstelle": "B2-1.2"
+    },
+    "gliedertaxe_auge": {
+     "wert": 65,
+     "fundstelle": "B2-1.2"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "B2-1.1"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 36,
+     "fundstelle": "B2-1.1"
+    },
+    "bergungskosten": {
+     "wert": 1000000,
+     "fundstelle": "B2-9.4; Prospekt"
+    },
+    "kosmetik": {
+     "wert": null,
+     "fundstelle": "B2-9.2; Prospekt",
+     "hinweis": "versichert, Betrag nicht angegeben"
+    },
+    "reha": {
+     "wert": 5000,
+     "fundstelle": "B2-9.6",
+     "pruefen": true,
+     "hinweis": "Zuordnung 1.500/5.000 € unsicher"
+    },
+    "mitwirkung": {
+     "wert": 75,
+     "fundstelle": "B3-2",
+     "hinweis": "nach dem 67. Lebensjahr 25/50/50 %"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "B1-4.9",
+     "hinweis": "Grenze nur am Steuer (1,1 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "A1-3",
+     "hinweis": "Versicherer kann nach Leistung mit 1 Monat kündigen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "B2-13",
+     "hinweis": "50.000 € Invalidität / 10.000 € Tod"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "B2-11.4",
+     "hinweis": "bis 25. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Prospekt mit Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
