@@ -405,6 +405,42 @@ def verk(st):
      "transparenz_uebersicht": (True, None, "Leistungstabelle Basis/Klassik/Premium auf verti.de"),
      "transparenz_verstaendlich": ("mittel", None, None),
     }
+DAK_SRC = dict(url="https://www.da-direkt.de/autoversicherung/",
+               dokument="DA Direkt Autoversicherung Basis/Komfort/Komfort Plus: Tariftabelle auf da-direkt.de", stand="2026", abgerufen="2026-12-16")
+def dak(st):
+    b, kp = st == "basis", st == "komfortplus"
+    k = not b
+    return {
+     "grobe_fahrlaessigkeit": (True, "Tariftabelle", None),
+     "tierkollision": (True, "Tariftabelle", "Zusammenstoß mit Tieren (Umfang nicht genannt)?"),
+     "elementar_erweitert": (k, "Tariftabelle", "Schnee-/Dachlawinen, Erdrutsch, Erdbeben, Erdsenkung, Vulkanausbruch" if k else None),
+     "kurzschluss_folge": (O, None, "nicht angegeben"),
+     "akku_allgefahren": (O, None, "nicht angegeben"),
+     "ladekabel_wallbox": (O, None, "nicht angegeben"),
+     "schluesselverlust": (O, None, "nicht angegeben"),
+     "gap": (k, "Tariftabelle", None),
+     "mallorca": (True, "Tariftabelle", None),
+     "auslandsschadenschutz": (O, None, "nicht angegeben"),
+     "eigenschaden": (O, None, "nicht angegeben"),
+     "fahrerschutz": (kp, "Tariftabelle", None),
+     "deckungssumme": (100, "Tariftabelle", "100 Mio. € pauschal"),
+     "neuwert": (24 if k else 0, "Tariftabelle", "Neupreis innerhalb 24 Monaten nach Erstzulassung" if k else None),
+     "kaufpreis": (24 if k else 0, "Tariftabelle", "Kaufpreis innerhalb 24 Monaten nach Zulassung" if k else None),
+     "marder": (20000 if k else 0, "Tariftabelle", "Tierbiss inkl. Folgeschäden bis 20.000 €" if k else "Tierbiss nicht versichert"),
+     "zubehoer": (O, None, "nicht angegeben"),
+     "werkstattfrei": (kp, "Tariftabelle", "freie Werkstattwahl in Komfort Plus?" if kp else "Werkstattbindung Standard, abwählbar gegen Mehrbeitrag"),
+     "abschlepp_verzicht": (O, None, "nicht angegeben"),
+     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
+     "fremdfahrer": (O, None, "nicht angegeben"),
+     "rabattschutz": (O, None, "nicht angegeben"),
+     "schutzbrief": (O, None, "nicht angegeben"),
+     "innovationsklausel": (O, None, "nicht angegeben"),
+     "besserstellung": (O, None, "nicht angegeben"),
+     "ersatzfahrzeug": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AKB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Tariftabelle auf da-direkt.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
 
 TARIFE = [
  T(id="arcd-kfz-basis", gesellschaft="signal-iduna-allgemeine", anbieter="ARCD (SIGNAL IDUNA)", produkt="Kfz-Versicherung", tarif="Basis", stufe="basis", quelle=ARCD_SRC, k=arcd(False)),
@@ -434,6 +470,9 @@ TARIFE = [
  T(id="verti-kfz-basis", gesellschaft="verti-versicherung", anbieter="Verti", produkt="Autoversicherung", tarif="Basis", stufe="basis", quelle=VERK_SRC, k=verk("basis")),
  T(id="verti-kfz-klassik", gesellschaft="verti-versicherung", anbieter="Verti", produkt="Autoversicherung", tarif="Klassik", stufe="komfort", quelle=VERK_SRC, k=verk("klassik")),
  T(id="verti-kfz-premium", gesellschaft="verti-versicherung", anbieter="Verti", produkt="Autoversicherung", tarif="Premium", stufe="premium", quelle=VERK_SRC, k=verk("premium")),
+ T(id="da-direkt-kfz-basis", gesellschaft="da-deutsche-allgemeine-versicherung", anbieter="DA Direkt", produkt="Autoversicherung", tarif="Basis", stufe="basis", quelle=DAK_SRC, k=dak("basis")),
+ T(id="da-direkt-kfz-komfort", gesellschaft="da-deutsche-allgemeine-versicherung", anbieter="DA Direkt", produkt="Autoversicherung", tarif="Komfort", stufe="komfort", quelle=DAK_SRC, k=dak("komfort")),
+ T(id="da-direkt-kfz-komfortplus", gesellschaft="da-deutsche-allgemeine-versicherung", anbieter="DA Direkt", produkt="Autoversicherung", tarif="Komfort Plus", stufe="premium", quelle=DAK_SRC, k=dak("komfortplus")),
 ]
 
 def wandle(k):
