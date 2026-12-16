@@ -208,6 +208,69 @@ def env(stufe):
      beitragsrueckerstattung=(True, "AVB § 10", "erfolgsabhängig"),
      transparenz_ein_werk=(True, None, "Tarif, AVB und Kundeninformation in einem Heft"), transparenz_uebersicht=(True, None, "Informationsblatt"))
 
+DEVK_SRC = dict(url="https://aks.devk.de/media/content/download/produkte/kranken/DEVK-Krankenzusatz-Kundeninfo-90039-2024-07.pdf",
+                dokument="DEVK Krankenversicherungs-AG, Kundeninformation zur Krankenzusatzversicherung (Unisex) mit AVB/KK und Tarif ST-G1, 90039 07.2024", stand="2024-07", abgerufen="2026-12-16")
+def devk():
+    P = "ST-G1 Ziff."
+    return basis(
+     zimmer=("einbett", P + " 2.1 a", "Ein- oder Zweibettzimmer"),
+     chefarzt=(True, P + " 2.1 b", None),
+     ueber_hoechstsatz=(False, None, NG),
+     freie_krankenhauswahl=(True, P + " 2.5", None),
+     privatklinik=(False, None, NG),
+     ambulante_op=(False, P + " 2.4", "nur vor- und nachstationär (3/7 Tage)"),
+     rooming_in=(False, None, NG),
+     anschlussheilbehandlung=(False, "AVB/KK § 5", "Reha ausgeschlossen, sofern Tarif nichts anderes vorsieht?"),
+     psychiatrie=(False, P + " 3.1", "max. 4 Wochen je Jahr ohne Zusage"),
+     weltweit=(False, "AVB/KK § 1", "Europa, außereuropäisch 1 Monat?"),
+     transport=(True, P + " 2.3", "bis 100 km"),
+     erstattung_quote=(100, P + " 2", "nach GKV-Vorleistung"),
+     ersatztagegeld=(21, P + " 3.2", None),
+     selbstbehalt=(0, None, "kein Selbstbehalt genannt"),
+     ohne_jahreshoechstbetrag=(True, None, "keine Höchstbeträge genannt"),
+     wartezeit=(3, "AVB/KK Teil I § 3 Abs. 2a", None),
+     unfall_ohne_wartezeit=(True, "AVB/KK Teil I § 3 Abs. 2a", None),
+     kein_gkv_vorleistungszwang=(False, P + " 2", "ohne Nachweis nur Mehrkosten über allgemeiner Pflegeklasse"),
+     keine_sonderausschluesse=(True, "AVB/KK § 5", "übliche Ausschlüsse"),
+     kuendigungsverzicht=(O, "AVB/KK Teil I § 14", "nur bei Tagegeld neben Vollversicherung genannt?"),
+     altersrueckstellungen=(True, "AVB/KK Teil I § 8a", None),
+     optionsrecht=(False, None, NG),
+     direktabrechnung=(False, None, NG),
+     beitragsrueckerstattung=(True, "AVB/KK Teil II", "erfolgsabhängig?"),
+     transparenz_ein_werk=(True, None, "alle Tarife in einem Heft"), transparenz_uebersicht=(False, None, None))
+
+BAR_SRC = dict(url="https://www.krankenkassen.de/download/tarif-zusatzversicherung-versicherungsbedingungen/48/MehrKomfort.pdf",
+               dokument="Barmenia Krankenversicherung AG, Tarif Mehr Komfort 1-Bett (K 5136 0123 DT) und 2-Bett (K 5138 0123 DT), Stand 01.01.2023, Fassung von krankenkassen.de", stand="2023-01", abgerufen="2026-12-16")
+def bar(bett):
+    P = "Mehr Komfort " + ("1-Bett" if bett == 1 else "2-Bett")
+    e = bett == 1
+    return basis(
+     zimmer=("einbett" if e else "zweibett", P + " B.1", None),
+     chefarzt=(True, P + " B.2", None),
+     ueber_hoechstsatz=(True, P + " B Vorbemerkung", "über den GOÄ-Gebührenrahmen hinaus"),
+     freie_krankenhauswahl=(True, P + " B.3", None),
+     privatklinik=(O, None, "nicht angegeben?"),
+     ambulante_op=(True, P + " B.4/B.6", "vor- und nachstationär, ambulante OP"),
+     rooming_in=(True, P + " B.9", "Kinder unter 16"),
+     anschlussheilbehandlung=(e, P + " B.11", "100 € je Tag bis 21 Tage" if e else "nicht enthalten"),
+     psychiatrie=(True, None, "keine Begrenzung genannt"),
+     weltweit=(e, P + " B.13", "Rücktransport und Rettungsflug" if e else "nicht enthalten"),
+     transport=(True, P + " B.5" + ("/B.12" if e else ""), "bis 250 € je Aufenthalt" + (" plus Zuzahlungen" if e else "")),
+     erstattung_quote=(100, P + " B", None),
+     ersatztagegeld=(25 if e else 15, P + " A", None),
+     selbstbehalt=(0, P, "kein Selbstbehalt genannt"),
+     ohne_jahreshoechstbetrag=(True, P, "nur Fallgrenzen"),
+     wartezeit=(0, P + " D.1", "keine Wartezeit"),
+     unfall_ohne_wartezeit=(True, P + " D.1", "keine Wartezeit"),
+     kein_gkv_vorleistungszwang=(True, P + " B Vorbemerkung", "außer allgemeine Krankenhausleistungen"),
+     keine_sonderausschluesse=(True, P, "übliche Ausschlüsse"),
+     kuendigungsverzicht=(False, P + " D.5", "kein Verzicht genannt"),
+     altersrueckstellungen=(False, P + " A/D.4", "Base ohne, ab 60 automatisch K-Tarif mit Rückstellungen"),
+     optionsrecht=(True, P + " D.3", "Umstellung auf K-Tarif ohne Prüfung" + ("; bereits höchste Zimmerstufe" if e else "")),
+     direktabrechnung=(False, None, NG),
+     beitragsrueckerstattung=(False, None, NG),
+     transparenz_ein_werk=(False, None, "Teil III plus MB/KK"), transparenz_uebersicht=(True, None, "Leistungsübersicht"))
+
 
 TARIFE = [
  T(id="arag-stationaer-medklinik-1bett", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedKlinik", tarif="MedKlinik 1-Bett S", stufe="premium", quelle=ARAG_SRC, k=arag(1)),
@@ -218,6 +281,9 @@ TARIFE = [
  T(id="ottonova-stationaer-klinik-einbett", gesellschaft="ottonova-kranken", anbieter="ottonova", produkt="Klinik", tarif="Klinik Einbett", stufe="premium", quelle=OTT_SRC, k=ott()),
  T(id="envivas-stationaer-klinikflex-max", gesellschaft="envivas-kranken", anbieter="Envivas", produkt="KlinikFlex", tarif="KlinikFlex.MAX", stufe="premium", quelle=ENV_SRC, k=env("MAX")),
  T(id="envivas-stationaer-klinikflex-m", gesellschaft="envivas-kranken", anbieter="Envivas", produkt="KlinikFlex", tarif="KlinikFlex.M", stufe="komfort", quelle=ENV_SRC, k=env("M")),
+ T(id="devk-stationaer-st-g1", gesellschaft="devk-krankenversicherung-ag", anbieter="DEVK", produkt="Krankenzusatz", tarif="ST-G1", stufe="komfort", quelle=DEVK_SRC, k=devk()),
+ T(id="barmenia-stationaer-mehr-komfort-1bett", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="Mehr Komfort", tarif="Mehr Komfort 1-Bett", stufe="premium", quelle=BAR_SRC, k=bar(1)),
+ T(id="barmenia-stationaer-mehr-komfort-2bett", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="Mehr Komfort", tarif="Mehr Komfort 2-Bett", stufe="komfort", quelle=BAR_SRC, k=bar(2)),
 ]
 
 def wandle(k):
