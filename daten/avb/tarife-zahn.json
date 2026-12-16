@@ -3490,6 +3490,145 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "continentale-zahn-cezp",
+   "gesellschaft": "continentale-kranken",
+   "anbieter": "Continentale",
+   "produkt": "Zahnzusatz CEZP",
+   "tarif": "CEZP-U",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.continentale.de/documents/39054/16670191/continentale-kv-avb-zusatzversicherte-versicherungsbedingungen-2106.pdf/33481af8-ae36-c93f-1793-e8a73ddad364",
+    "dokument": "Continentale Krankenversicherung a.G., Musterbedingungen und Tarife für Zusatzversicherte, Tarif CEZP-U (Teil II)",
+    "stand": "2026-11",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "CEZP-U B I 3 b",
+     "hinweis": "max. sechs Implantate je Kiefer"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "CEZP-U B III 3",
+     "hinweis": "als Zahnersatz 80/90 %"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "CEZP-U B I 1",
+     "hinweis": "Wurzel/Parodontose 100 %, Kompositfüllungen nur mit GKV-Leistung"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "CEZP-U B I 2"
+    },
+    "kfo_kinder": {
+     "wert": false,
+     "fundstelle": "CEZP-U B I",
+     "hinweis": "keine KFO-Leistung"
+    },
+    "kfo_erwachsene": {
+     "wert": false,
+     "fundstelle": "CEZP-U B I",
+     "hinweis": "keine KFO-Leistung"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "CEZP-U B I 4",
+     "hinweis": "nur im Zusammenhang mit Zahnersatz/Implantaten"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "CEZP-U B I 3 b / B III 3",
+     "hinweis": "Augmentation nur bei Implantaten; Narkosen ausgeschlossen"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "CEZP-U B I",
+     "hinweis": "bis GOZ-Höchstsatz"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "CEZP-U B I 3 b",
+     "hinweis": "ZE: 40 % fiktive GKV-Leistung angerechnet; Füllungen nur mit GKV-Leistung"
+    },
+    "ersatz_quote": {
+     "wert": 80,
+     "fundstelle": "CEZP-U B I 3 b",
+     "hinweis": "80 %, mit 5 Jahren Vorsorgenachweis 90 % inkl. GKV; Regelversorgung 100 %"
+    },
+    "behandlung_quote": {
+     "wert": 100,
+     "fundstelle": "CEZP-U B I 1"
+    },
+    "prophylaxe_betrag": {
+     "wert": 80,
+     "fundstelle": "CEZP-U B I 2",
+     "hinweis": "inkl. Fissurenversiegelung"
+    },
+    "anfangsbegrenzung": {
+     "wert": 4000,
+     "fundstelle": "CEZP-U B II",
+     "hinweis": "kumuliert 1.000/1.000/2.000/4.000 € (Kalenderjahre 1–4)"
+    },
+    "wartezeit": {
+     "wert": 8,
+     "fundstelle": "CEZP-U A 5",
+     "hinweis": "Zahnbehandlung 3 Monate; Erlass mit Zahnbefund"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "CEZP-U A 5 / B II"
+    },
+    "fehlende_zaehne": {
+     "wert": null,
+     "hinweis": "im Tarif nicht eigens geregelt"
+    },
+    "laufende_behandlung_info": {
+     "wert": null,
+     "hinweis": "nur über MB/KK § 2 (vor Beginn eingetretene Versicherungsfälle)"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "CEZP-U A 1 f",
+     "hinweis": "Verzicht auf ordentliches Kündigungsrecht"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "CEZP-U Hinweis HKP",
+     "hinweis": "Heil- und Kostenplan nur empfohlen"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "CEZP-U A 1 a/b",
+     "hinweis": "Europa, außereuropäisch 3 Monate"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "CEZP-U C 1",
+     "pruefen": true,
+     "hinweis": "Beitrag nach Eintrittsalter (§ 8a MB/KK)"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "CEZP-U C 1",
+     "hinweis": "Kinder- und Jugendbeitrag"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "MB/KK und Tarif in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
