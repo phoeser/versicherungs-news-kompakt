@@ -2068,6 +2068,304 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "vgh-rechtsschutz-pbv",
+   "gesellschaft": "orag-rechtsschutz",
+   "anbieter": "VGH",
+   "produkt": "Rechtsschutz Privat, Beruf und Verkehr",
+   "tarif": "Privat, Beruf und Verkehr",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://vgh.de/rechtsschutzleistungen",
+    "dokument": "VGH Rechtsschutz Leistungsübersicht (Stand 01.10.2024, ARB 2024), Risikoträger ÖRAG",
+    "stand": "2024-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1.000 €"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": null,
+     "hinweis": "Tarifzuordnung unklar"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": null,
+     "hinweis": "Tarifzuordnung unklar"
+    },
+    "verwaltungsrecht": {
+     "wert": null,
+     "hinweis": "Tarifzuordnung unklar"
+    },
+    "vorsatz_straf": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit StrafrechtPlus"
+    },
+    "opferschutz": {
+     "wert": null,
+     "hinweis": "Tarifzuordnung unklar"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1.000 €"
+    },
+    "internet": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "urheberrecht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1.000 €"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "3.000 €, 6.000 € jährlich"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "1 Jahr"
+    },
+    "deckungssumme": {
+     "wert": 1000000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "strafkaution": {
+     "wert": 500000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "ausland_summe": {
+     "wert": null,
+     "hinweis": "nicht gesondert angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "Meldebonus 150 €"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "baurisiko": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Bauherren bis 1.000 €"
+    },
+    "kapitalanlage": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorvertraglich": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "scheidung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "24/7"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "stichentscheid": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "sb_rueckstufung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "SB sinkt um 150 € bei Erstmeldung beim Versicherer"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht auf vgh.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vgh-rechtsschutz-plus",
+   "gesellschaft": "orag-rechtsschutz",
+   "anbieter": "VGH",
+   "produkt": "Rechtsschutz Privat, Beruf und Verkehr",
+   "tarif": "mit RechtsschutzPlus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://vgh.de/rechtsschutzleistungen",
+    "dokument": "VGH Rechtsschutz Leistungsübersicht (Stand 01.10.2024, ARB 2024), Risikoträger ÖRAG",
+    "stand": "2024-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 5.000 €"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": null,
+     "hinweis": "Tarifzuordnung unklar"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": null,
+     "hinweis": "Tarifzuordnung unklar"
+    },
+    "verwaltungsrecht": {
+     "wert": null,
+     "hinweis": "Tarifzuordnung unklar"
+    },
+    "vorsatz_straf": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit StrafrechtPlus"
+    },
+    "opferschutz": {
+     "wert": null,
+     "hinweis": "Tarifzuordnung unklar"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 2.500 €"
+    },
+    "internet": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "urheberrecht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1.000 €"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "3.000 €, 6.000 € jährlich"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "3 Jahre"
+    },
+    "deckungssumme": {
+     "wert": 999999999,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "strafkaution": {
+     "wert": 500000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "ausland_summe": {
+     "wert": null,
+     "hinweis": "nicht gesondert angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "Meldebonus 150 €"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "baurisiko": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Bauherren bis 1.000 €"
+    },
+    "kapitalanlage": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorvertraglich": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "scheidung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "24/7"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "stichentscheid": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "sb_rueckstufung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "SB sinkt um 150 € bei Erstmeldung beim Versicherer"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht auf vgh.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
