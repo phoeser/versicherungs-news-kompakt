@@ -1,0 +1,432 @@
+{
+ "sparte": "risikoleben",
+ "name": "Risikoleben",
+ "version": "2026-12-16 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die Risikolebensversicherung (Todesfallschutz für Hinterbliebene oder Kredite). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "typen": {
+  "janein": "true = mitversichert/erfüllt (100 Punkte), false = nicht (0 Punkte)",
+  "stufen": "eine der genannten Stufen; Punkte laut Stufe",
+  "zahl": "Betrag oder Dauer; Punkte laut Schwellen (Wert >= ab) bzw. bei weniger_besser (Wert <= bis)"
+ },
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Tarif mit konstanter Summe ohne Zusatzbausteine; optionale Bausteine gegen Mehrbeitrag zählen als nicht enthalten.",
+  "Summen und Alter: höchster Wert laut Tarif bzw. Produktinformation."
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "kriterien": [
+  {
+   "id": "vorgezogene_leistung",
+   "gruppe": "umfang",
+   "frage": "Vorgezogene Auszahlung bei schwerer Erkrankung mit begrenzter Lebenserwartung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "nachversicherung_ereignis",
+   "gruppe": "umfang",
+   "frage": "Erhöhung ohne Gesundheitsprüfung bei Lebensereignissen (Heirat, Geburt, Immobilienkauf)",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "nachversicherung_ohne_anlass",
+   "gruppe": "umfang",
+   "frage": "Erhöhung ohne Gesundheitsprüfung auch ohne besonderen Anlass",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "verlaengerung_ohne_gp",
+   "gruppe": "umfang",
+   "frage": "Verlängerung der Laufzeit ohne erneute Gesundheitsprüfung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "umtausch",
+   "gruppe": "umfang",
+   "frage": "Umtauschrecht in eine kapitalbildende oder Renten-Versicherung ohne Gesundheitsprüfung",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "sofortschutz",
+   "gruppe": "umfang",
+   "frage": "Vorläufiger Versicherungsschutz ab Antragstellung (z. B. bei Unfalltod)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "weltweit",
+   "gruppe": "umfang",
+   "frage": "Versicherungsschutz weltweit ohne Einschränkung (Reisen und Aufenthalt)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "summe_fallend_waehlbar",
+   "gruppe": "umfang",
+   "frage": "Fallende Versicherungssumme (linear/annuitätisch) zur Kreditabsicherung wählbar",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "verbundene_leben",
+   "gruppe": "umfang",
+   "frage": "Absicherung zweier Personen in einem Vertrag (verbundene Leben) möglich",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "hoechstsumme",
+   "gruppe": "summen",
+   "frage": "Höchste Versicherungssumme ohne ärztliche Untersuchung bzw. laut Tarif",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 1000000,
+     "punkte": 100
+    },
+    {
+     "ab": 500000,
+     "punkte": 80
+    },
+    {
+     "ab": 300000,
+     "punkte": 60
+    },
+    {
+     "ab": 150000,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "eintrittsalter",
+   "gruppe": "summen",
+   "frage": "Höchstes Eintrittsalter",
+   "typ": "zahl",
+   "einheit": "Jahre",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 75,
+     "punkte": 100
+    },
+    {
+     "ab": 70,
+     "punkte": 80
+    },
+    {
+     "ab": 65,
+     "punkte": 60
+    },
+    {
+     "ab": 60,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "endalter",
+   "gruppe": "summen",
+   "frage": "Höchstes Endalter des Versicherungsschutzes",
+   "typ": "zahl",
+   "einheit": "Jahre",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 90,
+     "punkte": 100
+    },
+    {
+     "ab": 85,
+     "punkte": 80
+    },
+    {
+     "ab": 80,
+     "punkte": 60
+    },
+    {
+     "ab": 75,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "nachversicherung_summe",
+   "gruppe": "summen",
+   "frage": "Höchste Erhöhung je Ereignis ohne Gesundheitsprüfung",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 100000,
+     "punkte": 100
+    },
+    {
+     "ab": 50000,
+     "punkte": 70
+    },
+    {
+     "ab": 25000,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "laufzeit_max",
+   "gruppe": "summen",
+   "frage": "Längste wählbare Laufzeit",
+   "typ": "zahl",
+   "einheit": "Jahre",
+   "gewicht": 1,
+   "schwellen": [
+    {
+     "ab": 50,
+     "punkte": 100
+    },
+    {
+     "ab": 40,
+     "punkte": 70
+    },
+    {
+     "ab": 30,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "suizid_karenz",
+   "gruppe": "ausschluesse",
+   "frage": "Karenzzeit bei Selbsttötung (Monate)",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 3,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 12,
+     "punkte": 80
+    },
+    {
+     "bis": 24,
+     "punkte": 60
+    },
+    {
+     "bis": 36,
+     "punkte": 30
+    }
+   ],
+   "mindest": {
+    "bis": 36,
+    "text": "Selbsttötungs-Karenz höchstens 36 Monate (gesetzlicher Standard)"
+   }
+  },
+  {
+   "id": "krieg_passiv",
+   "gruppe": "ausschluesse",
+   "frage": "Tod durch Kriegsereignisse im Ausland bei passiver Beteiligung mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "terror",
+   "gruppe": "ausschluesse",
+   "frage": "Terroranschläge mitversichert (ABC-Ausschluss höchstens bei Massenvernichtung)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "ruecktritt_frist",
+   "gruppe": "ausschluesse",
+   "frage": "Frist für Rücktritt/Anfechtung wegen Anzeigepflichtverletzung (Jahre, ohne Vorsatz)",
+   "typ": "zahl",
+   "einheit": "Jahre",
+   "gewicht": 2,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 3,
+     "punkte": 100
+    },
+    {
+     "bis": 5,
+     "punkte": 60
+    },
+    {
+     "bis": 10,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "keine_gefahrerhoehung",
+   "gruppe": "ausschluesse",
+   "frage": "Kein Leistungsabzug bei späteren riskanten Hobbys, Berufswechsel oder Rauchbeginn",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "beitragsstundung",
+   "gruppe": "kunde",
+   "frage": "Beitragsstundung oder -pause bei Zahlungsschwierigkeiten",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "verzicht_163",
+   "gruppe": "kunde",
+   "frage": "Verzicht auf Beitragsanpassung nach § 163 VVG bzw. garantierter Höchstbeitrag",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "raucher_umstellung",
+   "gruppe": "kunde",
+   "frage": "Umstellung auf Nichtrauchertarif bei späterem Rauchverzicht",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "auszahlung_schnell",
+   "gruppe": "kunde",
+   "frage": "Zugesagte Auszahlungsfrist oder Verzicht auf Unterlagen (z. B. Erbschein)",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "beitragsdynamik",
+   "gruppe": "kunde",
+   "frage": "Beitrags- bzw. Summendynamik zum Inflationsausgleich ohne Gesundheitsprüfung",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "kinder_option",
+   "gruppe": "kunde",
+   "frage": "Kinder-Nachversicherung oder beitragsfreier Kinderschutz",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}
