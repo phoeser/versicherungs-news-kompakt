@@ -3904,6 +3904,1341 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "wgv-hausrat-basis",
+   "gesellschaft": "wgv-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Hausratversicherung",
+   "tarif": "BASIS",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/hausrat.pdf",
+    "dokument": "WGV Vertragsunterlagen Hausratversicherung (Teil A/B) und Infobroschüre Hausrat mit Leistungsübersicht BASIS/OPTIMAL/PLUS (Druck 4000-2501)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "durch Blitz"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Zusatzbaustein Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "einfacher_diebstahl": {
+     "wert": false,
+     "hinweis": "nicht versichert"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "phishing": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "sengschaeden": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "rauch_russ": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "AVB A.2",
+     "hinweis": "Anprall oder Absturz von Luftfahrzeugen"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "AVB A.5.1",
+     "hinweis": "Leitungswasser aus Wasserbetten und Aquarien"
+    },
+    "gefriergut": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "rueckreise": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Baustein Weitere Elementargefahren"
+    },
+    "wertsachen": {
+     "wert": 20,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bargeld": {
+     "wert": 1500,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 10,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "aussen_dauer": {
+     "wert": 3,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "hotelkosten": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 100 Tage, max. 100 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "AVB B.4.13.1",
+     "hinweis": "voller Verzicht"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB A.13.6",
+     "hinweis": "bei korrekter Wohnfläche und mind. 650 € je m²"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "AVB A.6.4",
+     "hinweis": "Selbstbeteiligung nur bei Weiteren Elementargefahren"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "AVB B.4.2",
+     "hinweis": "nur Vorleistung bei Streit mit dem Vorversicherer, keine Besserstellung"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "AVB A.12.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AVB B.2.2.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "BASIS bis PLUS in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht je Tarif in der Infobroschüre"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wgv-hausrat-optimal",
+   "gesellschaft": "wgv-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Hausratversicherung",
+   "tarif": "OPTIMAL",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/hausrat.pdf",
+    "dokument": "WGV Vertragsunterlagen Hausratversicherung (Teil A/B) und Infobroschüre Hausrat mit Leistungsübersicht BASIS/OPTIMAL/PLUS (Druck 4000-2501)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "durch Blitz"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Zusatzbaustein Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "weltweit, Elektronik bis 2.500 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Wäsche, Gartenmöbel, Kinderwagen, Krankenzimmer; weitere Sachen bis 1.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "phishing": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "AVB A.2",
+     "hinweis": "Anprall oder Absturz von Luftfahrzeugen"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "AVB A.5.1",
+     "hinweis": "Leitungswasser aus Wasserbetten und Aquarien"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Baustein Weitere Elementargefahren"
+    },
+    "wertsachen": {
+     "wert": 40,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bargeld": {
+     "wert": 3000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 40,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "hotelkosten": {
+     "wert": 999,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis zur Wiederherstellung, max. 200 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 65000,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "keine eigene Grenze, Elektronik 2.500 €"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "AVB B.4.13.1",
+     "hinweis": "voller Verzicht"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB A.13.6",
+     "hinweis": "bei korrekter Wohnfläche und mind. 650 € je m²"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "AVB A.6.4",
+     "hinweis": "Selbstbeteiligung nur bei Weiteren Elementargefahren"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "AVB B.4.2",
+     "hinweis": "nur Vorleistung bei Streit mit dem Vorversicherer, keine Besserstellung"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "AVB A.12.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AVB B.2.2.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "BASIS bis PLUS in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht je Tarif in der Infobroschüre"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wgv-hausrat-plus",
+   "gesellschaft": "wgv-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Hausratversicherung",
+   "tarif": "PLUS",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/hausrat.pdf",
+    "dokument": "WGV Vertragsunterlagen Hausratversicherung (Teil A/B) und Infobroschüre Hausrat mit Leistungsübersicht BASIS/OPTIMAL/PLUS (Druck 4000-2501)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "auch Spannungsschwankungen"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Zusatzbaustein Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "weltweit, Elektronik bis 5.000 €, Wertsachen 100 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Wäsche, Gartenmöbel, Kinderwagen, Krankenzimmer, Arbeitsplatz; weitere Sachen bis 3.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "am Versicherungsort bis 5.000 €; Taschendiebstahl bis 2.000 €"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Pharming, Phishing, Skimming bis 10.000 €"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nach Einbruch oder Raub"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "AVB A.2",
+     "hinweis": "Anprall oder Absturz von Luftfahrzeugen"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "AVB A.5.1",
+     "hinweis": "Leitungswasser aus Wasserbetten und Aquarien"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Baustein Weitere Elementargefahren"
+    },
+    "wertsachen": {
+     "wert": 50,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bargeld": {
+     "wert": 5000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "hotelkosten": {
+     "wert": 999,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis zur Wiederherstellung, max. 200 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 65000,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "keine eigene Grenze, Elektronik 5.000 €"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "AVB B.4.13.1",
+     "hinweis": "voller Verzicht"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB A.13.6",
+     "hinweis": "bei korrekter Wohnfläche und mind. 650 € je m²"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "AVB A.6.4",
+     "hinweis": "Selbstbeteiligung nur bei Weiteren Elementargefahren"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "AVB A.21",
+     "hinweis": "Leistungs-Update-Garantie 5 Jahre"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "AVB B.4.2",
+     "hinweis": "nur Vorleistung bei Streit mit dem Vorversicherer, keine Besserstellung"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "AVB A.12.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AVB B.2.2.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "BASIS bis PLUS in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht je Tarif in der Infobroschüre"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "gev-hausrat-smart",
+   "gesellschaft": "grundeigentumer-versicherung",
+   "anbieter": "GEV",
+   "produkt": "Hausratversicherung Home",
+   "tarif": "Smart",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.gev-versicherung.de/downloads/pdf/TI-TIB-HR-Direkt-2024.pdf",
+    "dokument": "GEV Tarifinformation Hausrat Direkt (VHB 2024 Home, Stand 03/24) mit AB-HR-VHB Top/Max 2024",
+    "stand": "2024-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Tarifinformation"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "nur mit Modul Fahrraddiebstahl (bis 20.000 €)"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "bis 300 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": false,
+     "hinweis": "nicht versichert"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "phishing": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "bis 2.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "bis 2.000 €"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Anprall von Luftfahrzeugen"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Tarifinformation"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Stromausfall und Geräteversagen"
+    },
+    "rueckreise": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "nur mit Modul Elementar (10 % SB, mind. 500 €)"
+    },
+    "wertsachen": {
+     "wert": 20,
+     "fundstelle": "Tarifinformation"
+    },
+    "bargeld": {
+     "wert": 500,
+     "fundstelle": "Tarifinformation"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 10,
+     "fundstelle": "Tarifinformation"
+    },
+    "aussen_dauer": {
+     "wert": 3,
+     "fundstelle": "Tarifinformation"
+    },
+    "hotelkosten": {
+     "wert": 100,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "75 € je Tag, max. 100 Tage"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 300,
+     "fundstelle": "Tarifinformation"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 1.5,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Herbeiführung bis 1.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "bei 650 € je m² Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Selbstbeteiligung wählbar gegen Rabatt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Tarifinformation"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "Tarifinformation"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Versicherer kann nach Schadenfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB 2024 Home mit eigenen Bedingungen je Linie"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifinformation mit Vergleich Smart/Top/Max"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "gev-hausrat-top",
+   "gesellschaft": "grundeigentumer-versicherung",
+   "anbieter": "GEV",
+   "produkt": "Hausratversicherung Home",
+   "tarif": "Top",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.gev-versicherung.de/downloads/pdf/TI-TIB-HR-Direkt-2024.pdf",
+    "dokument": "GEV Tarifinformation Hausrat Direkt (VHB 2024 Home, Stand 03/24) mit AB-HR-VHB Top/Max 2024",
+    "stand": "2024-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Tarifinformation"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "nur mit Modul Fahrraddiebstahl (bis 20.000 €)"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "aus verschlossenen Fahrzeugen, Wertsachen 500 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Sachen auf dem Versicherungsgrundstück bis 5.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "bis 3.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "bis 2.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Tarifinformation"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Tarifinformation"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Anprall von Luftfahrzeugen"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Tarifinformation"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Stromausfall und Geräteversagen"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "bis 5.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "nur mit Modul Elementar (10 % SB, mind. 500 €)"
+    },
+    "wertsachen": {
+     "wert": 30,
+     "fundstelle": "Tarifinformation"
+    },
+    "bargeld": {
+     "wert": 1000,
+     "fundstelle": "Tarifinformation"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 50,
+     "fundstelle": "Tarifinformation"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "Tarifinformation"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "100 € je Tag, max. 200 Tage"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung in der Übersicht unklar"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 1.5,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Herbeiführung bis 1.000 €; Obliegenheiten bis 3.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "bei 650 € je m² Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Selbstbeteiligung wählbar gegen Rabatt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Tarifinformation"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "GDV-Mindeststandard"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "Tarifinformation"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Versicherer kann nach Schadenfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB 2024 Home mit eigenen Bedingungen je Linie"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifinformation mit Vergleich Smart/Top/Max"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "gev-hausrat-max",
+   "gesellschaft": "grundeigentumer-versicherung",
+   "anbieter": "GEV",
+   "produkt": "Hausratversicherung Home",
+   "tarif": "Max",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.gev-versicherung.de/downloads/pdf/TI-TIB-HR-Direkt-2024.pdf",
+    "dokument": "GEV Tarifinformation Hausrat Direkt (VHB 2024 Home, Stand 03/24) mit AB-HR-VHB Top/Max 2024",
+    "stand": "2024-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Tarifinformation"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "nur mit Modul Fahrraddiebstahl (bis 20.000 €)"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "aus verschlossenen Fahrzeugen, Wertsachen 500 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Grundstück, Kinderwagen, Rollstühle, Gehhilfen"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "bis 5.000 €"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "bis 3.000 €"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "bis 5.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Tarifinformation"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Tarifinformation"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Anprall von Luftfahrzeugen"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Tarifinformation"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Stromausfall und Geräteversagen"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "bis 10.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "nur mit Modul Elementar (10 % SB, mind. 500 €)"
+    },
+    "wertsachen": {
+     "wert": 40,
+     "fundstelle": "Tarifinformation"
+    },
+    "bargeld": {
+     "wert": 3000,
+     "fundstelle": "Tarifinformation"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 100,
+     "fundstelle": "Tarifinformation"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Tarifinformation"
+    },
+    "hotelkosten": {
+     "wert": 999,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "ohne Tages- und Zeitgrenze"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": null,
+     "hinweis": "Spaltenzuordnung in der Übersicht unklar"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 1.5,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Herbeiführung bis 1.000 €; Obliegenheiten bis 5.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "bei 650 € je m² Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Selbstbeteiligung wählbar gegen Rabatt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Tarifinformation"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "GDV-Mindeststandard"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Besitzstandsgarantie"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "Tarifinformation"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Tarifinformation",
+     "hinweis": "Versicherer kann nach Schadenfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB 2024 Home mit eigenen Bedingungen je Linie"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifinformation mit Vergleich Smart/Top/Max"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "zurich-hausrat-privatschutz-basis",
+   "gesellschaft": "zurich-insurance-europe-ag",
+   "anbieter": "Zurich",
+   "produkt": "Hausratversicherung PrivatSchutz",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.zurich.de/-/media-assets/project/zurich-headless/germany/br/documents/prospekte-broschueren/hausratversicherung_leistungsuebersicht_2026_04.pdf",
+    "dokument": "Zurich Leistungsübersicht Hausratversicherung PrivatSchutz Basis/Top (04/2026)",
+    "stand": "2026-04",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ohne Grenze"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Baustein Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "einfacher_diebstahl": {
+     "wert": false,
+     "hinweis": "nicht versichert"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "phishing": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "auch Drohnen"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 500 €"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "rueckreise": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "einschließbar"
+    },
+    "wertsachen": {
+     "wert": 23.1,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "15.000 € summarisch, erhöhbar"
+    },
+    "bargeld": {
+     "wert": 1000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 11.5,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 7.500 €"
+    },
+    "aussen_dauer": {
+     "wert": 3,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "90 Tage"
+    },
+    "hotelkosten": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 100 Tage, 100 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 0,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "kein Verzicht"
+    },
+    "unterversicherungsverzicht": {
+     "wert": null
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Selbstbeteiligung wählbar"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis und Top in einem Deckungskonzept"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht Basis/Top"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "zurich-hausrat-privatschutz-top",
+   "gesellschaft": "zurich-insurance-europe-ag",
+   "anbieter": "Zurich",
+   "produkt": "Hausratversicherung PrivatSchutz",
+   "tarif": "Top",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.zurich.de/-/media-assets/project/zurich-headless/germany/br/documents/prospekte-broschueren/hausratversicherung_leistungsuebersicht_2026_04.pdf",
+    "dokument": "Zurich Leistungsübersicht Hausratversicherung PrivatSchutz Basis/Top (04/2026)",
+    "stand": "2026-04",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ohne Grenze"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Baustein Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 5.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Wäsche und Kleidung auf dem Grundstück"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 2.000 €"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1.000 €"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "auch Drohnen"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "einschließbar"
+    },
+    "wertsachen": {
+     "wert": 76.9,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "50.000 € summarisch, erhöhbar"
+    },
+    "bargeld": {
+     "wert": 2000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 61.5,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 40.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "180 Tage"
+    },
+    "hotelkosten": {
+     "wert": 730,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 2 Jahre, 250 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 5000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "voller Verzicht"
+    },
+    "unterversicherungsverzicht": {
+     "wert": null
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Selbstbeteiligung wählbar"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "GDV-Mindeststandard"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Besitzstand"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis und Top in einem Deckungskonzept"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht Basis/Top"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
