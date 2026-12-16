@@ -604,6 +604,46 @@ def zu(top):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+NU_SRC = dict(url="https://www.nuernberger.de/pdf/AU692_p.pdf",
+              dokument="Nürnberger Unfallversicherung Private Line, Produktübersicht AU692 (Fassung 2026.07)", stand="2026-07", abgerufen="2026-12-16")
+def nu(st):
+    a, k = st == "kompakt", st == "komfort"
+    S = lambda x, y, z: x if a else (y if k else z)
+    return {
+     "zecken": (True, "Produktübersicht", "FSME durch Zeckenbiss"),
+     "infektion_haut": (False, "Produktübersicht", "Infektionen durch Insektenstiche/Tierbisse ausgeschlossen"),
+     "kraftanstrengung": (True, "Produktübersicht", "Verrenkungen/Zerrungen durch Kraftanstrengung; Eigenbewegung ausgeschlossen"),
+     "bandscheibe": (O, None, "nicht angegeben"),
+     "herzinfarkt": (True, "Produktübersicht", None),
+     "bewusstsein": (not (a or k), "Produktübersicht", S("Krampfanfälle ausgeschlossen", "Krampfanfälle ausgeschlossen", "inkl. Krampfanfälle")),
+     "vergiftung": (True, "Produktübersicht", "Einatmen und Einnehmen"),
+     "ertrinken": (True, "Produktübersicht", "inkl. Tauchunfälle"),
+     "psyche": (not a, "Produktübersicht", S("nicht versichert", "Pauschale 1.000 € bei psychischer Störung nach schwerem Unfall", "Pauschale 2.000 €")),
+     "organe": (O, None, "Gliedertaxe nicht in der Übersicht"),
+     "sofortleistung": (True, "Produktübersicht", S("2.500 €", "10.000 €", "20.000 €")),
+     "luftsport": (False, "Produktübersicht", "nur als Fluggast?"),
+     "kriegsausland": (True, "Produktübersicht", "21 Tage"),
+     "leistung_ab_grad": (1, "Produktübersicht", "Rente ab 50 %"),
+     "gliedertaxe_hand": (O, None, "nicht in der Übersicht"),
+     "gliedertaxe_auge": (O, None, "nicht in der Übersicht"),
+     "invaliditaet_eintritt": (S(15, 18, 24), "Produktübersicht", None),
+     "invaliditaet_feststellung": (S(21, 24, 30), "Produktübersicht", None),
+     "bergungskosten": (S(30000, 75000, 100000), "Produktübersicht", None),
+     "kosmetik": (S(25000, 50000, 100000), "Produktübersicht", None),
+     "reha": (2500, "Produktübersicht", "Kurbehandlung 2.500 €, Physiotherapie 1.500 €, Reha-Manager bis 20.000 €"),
+     "mitwirkung": (S(40, 50, 60), "Produktübersicht", None),
+     "alkohol": (9, "Produktübersicht", "Alkoholeinfluss bei Volljährigen ohne Grenzwert genannt?"),
+     "innovationsklausel": (True, "Produktübersicht", "Innovationsgarantie"),
+     "mindeststandard_garantie": (False, None, "nicht angegeben"),
+     "besserstellung_vorversicherer": (False, None, "nicht angegeben"),
+     "kuendigungsverzicht": (False, None, "nicht angegeben"),
+     "vorsorge": (True, "Produktübersicht", S("bis 56.250 € für 12 Monate", "bis 87.500 €", "bis 105.000 €")),
+     "beitragsfreiheit_kinder": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AVB nicht öffentlich"),
+     "transparenz_uebersicht": (True, None, "Produktübersicht mit allen Tarifen"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-unfall-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-unfall-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk(True)),
@@ -645,6 +685,9 @@ TARIFE = [
  T(id="lvm-unfall-basis", gesellschaft="lvm-sach", anbieter="LVM", produkt="Unfallversicherung", tarif="Basis", stufe="komfort", quelle=LVMU_SRC, k=lvmu()),
  T(id="zurich-unfall-basis", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="Unfallversicherung", tarif="Basis", stufe="basis", quelle=ZU_SRC, k=zu(False)),
  T(id="zurich-unfall-top", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="Unfallversicherung", tarif="Top", stufe="komfort", quelle=ZU_SRC, k=zu(True)),
+ T(id="nuernberger-unfall-kompakt", gesellschaft="nurnberger-allgemeine", anbieter="Nürnberger", produkt="Unfallversicherung Private Line", tarif="Kompakt", stufe="basis", quelle=NU_SRC, k=nu("kompakt")),
+ T(id="nuernberger-unfall-komfort", gesellschaft="nurnberger-allgemeine", anbieter="Nürnberger", produkt="Unfallversicherung Private Line", tarif="Komfort", stufe="komfort", quelle=NU_SRC, k=nu("komfort")),
+ T(id="nuernberger-unfall-premium", gesellschaft="nurnberger-allgemeine", anbieter="Nürnberger", produkt="Unfallversicherung Private Line", tarif="Premium", stufe="premium", quelle=NU_SRC, k=nu("premium")),
 ]
 
 def wandle(k):
