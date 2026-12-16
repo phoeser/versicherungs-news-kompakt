@@ -43,7 +43,9 @@ function bewerte(kat, t) {
   const details = {};
   for (const g of kat.gruppen) {
     const ks = kat.kriterien.filter(k => k.gruppe === g.id);
-    const G = ks.reduce((s, k) => s + k.gewicht, 0);
+    // Kriterien mit "annahme": true (Annahmegrenzen wie Höchstsumme/Eintrittsalter stehen meist nicht in den AVB)
+    // zählen in den Score, wenn erfasst, senken aber die Abdeckung nicht, wenn sie fehlen.
+    const G = ks.reduce((s, k) => s + (k.annahme && punkte(k, t.kriterien[k.id]) == null ? 0 : k.gewicht), 0) || 1;
     let gs = 0, ge = 0;
     for (const k of ks) {
       const p = punkte(k, t.kriterien[k.id]);
@@ -218,7 +220,7 @@ ${kat0.gruppen.map(g => `<tr><th scope="row">${esc(g.name)}</th><td class="num" 
 <div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Klasse</th><th scope="col">Score</th></tr></thead><tbody>
 ${kat0.klassen.map((c, i, a) => `<tr><th scope="row"><span class="avb-kl ${KL_CSS[c.name]}">${esc(c.name)}</span></th><td data-l="Score">${i === 0 ? `ab ${c.ab}` : i === a.length - 1 ? `unter ${a[i - 1].ab}` : `${c.ab} bis ${a[i - 1].ab - 1}`}</td></tr>`).join('\n')}
 </tbody></table></div>
-<p>Erfüllt ein Tarif einen Mindeststandard seiner Sparte nicht (in der Privathaftpflicht etwa mindestens 10 Mio. € Deckungssumme und eine Forderungsausfalldeckung, in der Hausrat ein zumindest teilweiser Verzicht auf Kürzung bei grober Fahrlässigkeit), ist die Klasse höchstens „Solide“. Eine Klasse gibt es erst, wenn mindestens 90 % der gewichteten Kriterien erfasst sind; vorher heißt die Bewertung „vorläufig“.</p>
+<p>Erfüllt ein Tarif einen Mindeststandard seiner Sparte nicht (in der Privathaftpflicht etwa mindestens 10 Mio. € Deckungssumme und eine Forderungsausfalldeckung, in der Hausrat ein zumindest teilweiser Verzicht auf Kürzung bei grober Fahrlässigkeit), ist die Klasse höchstens „Solide“. Eine Klasse gibt es erst, wenn mindestens 90 % der gewichteten Kriterien erfasst sind; vorher heißt die Bewertung „vorläufig“. Annahmegrenzen wie Höchstsumme oder höchstes Eintrittsalter stehen meist nicht in den Bedingungen, sondern in den Annahmerichtlinien: Sie zählen in den Score, wenn sie bekannt sind, verhindern aber keine Klasse, wenn sie fehlen.</p>
 <p>Wir veröffentlichen keine Bedingungstexte, nur unsere Auswertung, kurze Fundstellen und den Link zum Dokument des Versicherers. Preise, Service und Finanzstärke fließen nicht ein; Solvenz- und Beschwerdequote stehen getrennt daneben. Fehler gefunden? Bitte über das <a href="../impressum/">Impressum</a> melden, Korrekturen erscheinen mit Datum.</p>
 <p class="meta vfoot">${esc(HINWEIS)} Alle Daten als <a href="../daten/avb.json">JSON</a>, Kriterien und Gewichte offen im <a href="https://github.com/phoeser/versicherungs-news-kompakt/tree/main/daten/avb">Repository</a>.</p>
 </main>
