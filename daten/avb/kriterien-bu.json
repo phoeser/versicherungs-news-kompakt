@@ -1,0 +1,434 @@
+{
+ "sparte": "bu",
+ "name": "Berufsunfähigkeit",
+ "version": "2026-12-16 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die selbstständige Berufsunfähigkeitsversicherung (SBU). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "typen": {
+  "janein": "true = mitversichert/erfüllt (100 Punkte), false = nicht (0 Punkte)",
+  "stufen": "eine der genannten Stufen; Punkte laut Stufe",
+  "zahl": "Betrag oder Dauer; Punkte laut Schwellen (Wert >= ab) bzw. bei weniger_besser (Wert <= bis)"
+ },
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird die selbstständige BU-Versicherung ohne Zusatzbausteine; optionale Bausteine gegen Mehrbeitrag zählen als nicht enthalten.",
+  "Endalter und Höchstrente sind Annahmegrenzen: Sie zählen, wenn bekannt, verhindern aber keine Klasse."
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "kriterien": [
+  {
+   "id": "verzicht_abstrakte_verweisung",
+   "gruppe": "umfang",
+   "frage": "Verzicht auf die abstrakte Verweisung auf einen anderen Beruf",
+   "typ": "janein",
+   "gewicht": 6,
+   "mindest": {
+    "wert": true,
+    "text": "Verzicht auf abstrakte Verweisung"
+   }
+  },
+  {
+   "id": "prognose_6_monate",
+   "gruppe": "umfang",
+   "frage": "Leistung schon bei voraussichtlich 6 Monaten Berufsunfähigkeit (Prognosezeitraum 6 Monate)",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "rueckwirkend",
+   "gruppe": "umfang",
+   "frage": "Rückwirkende Leistung ab Beginn der BU auch bei verspäteter Meldung (ohne Kürzung)",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "au_klausel",
+   "gruppe": "umfang",
+   "frage": "Leistung bei längerer Krankschreibung (AU-Klausel) ohne BU-Nachweis",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "pflege_bu",
+   "gruppe": "umfang",
+   "frage": "Leistung auch bei Pflegebedürftigkeit unabhängig vom BU-Grad",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "ausscheiden_beruf",
+   "gruppe": "umfang",
+   "frage": "Bei Ausscheiden aus dem Beruf zählt weiter der zuletzt ausgeübte Beruf (ohne Prüfung der Lebensstellung)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "nachversicherung_ereignis",
+   "gruppe": "umfang",
+   "frage": "Erhöhung der Rente ohne Gesundheitsprüfung bei Lebensereignissen",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "nachversicherung_ohne_anlass",
+   "gruppe": "umfang",
+   "frage": "Erhöhung ohne Gesundheitsprüfung auch ohne besonderen Anlass",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "verlaengerung_ohne_gp",
+   "gruppe": "umfang",
+   "frage": "Verlängerung der Laufzeit ohne erneute Gesundheitsprüfung (z. B. bei Anhebung der Regelaltersgrenze)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "weltweit",
+   "gruppe": "umfang",
+   "frage": "Weltweiter Versicherungsschutz",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "wiedereingliederung",
+   "gruppe": "umfang",
+   "frage": "Wiedereingliederungs- oder Umschulungshilfe bei Ende der Leistung",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "infektionsklausel",
+   "gruppe": "umfang",
+   "frage": "Leistung bei behördlichem Tätigkeitsverbot (Infektionsklausel)",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "bu_grad",
+   "gruppe": "summen",
+   "frage": "Notwendiger BU-Grad für volle Leistung (%)",
+   "typ": "zahl",
+   "einheit": "%",
+   "gewicht": 4,
+   "schwellen": [
+    {
+     "bis": 50,
+     "punkte": 100
+    }
+   ],
+   "weniger_besser": true
+  },
+  {
+   "id": "endalter",
+   "gruppe": "summen",
+   "frage": "Höchstes versicherbares Leistungsendalter",
+   "typ": "zahl",
+   "einheit": "Jahre",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 67,
+     "punkte": 100
+    },
+    {
+     "ab": 65,
+     "punkte": 70
+    },
+    {
+     "ab": 63,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ],
+   "annahme": true
+  },
+  {
+   "id": "nachversicherung_rente",
+   "gruppe": "summen",
+   "frage": "Höchste Rentenerhöhung je Ereignis ohne Gesundheitsprüfung (€ monatlich)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 1000,
+     "punkte": 100
+    },
+    {
+     "ab": 500,
+     "punkte": 70
+    },
+    {
+     "ab": 250,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "umorganisation_ma",
+   "gruppe": "summen",
+   "frage": "Verzicht auf Umorganisation bei Selbstständigen bis zu dieser Mitarbeiterzahl",
+   "typ": "zahl",
+   "einheit": "Mitarbeiter",
+   "gewicht": 1,
+   "schwellen": [
+    {
+     "ab": 10,
+     "punkte": 100
+    },
+    {
+     "ab": 5,
+     "punkte": 60
+    },
+    {
+     "ab": 1,
+     "punkte": 30
+    }
+   ]
+  },
+  {
+   "id": "rente_max",
+   "gruppe": "summen",
+   "frage": "Höchste versicherbare Monatsrente",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 1,
+   "schwellen": [
+    {
+     "ab": 3000,
+     "punkte": 100
+    },
+    {
+     "ab": 2000,
+     "punkte": 60
+    },
+    {
+     "ab": 1,
+     "punkte": 30
+    }
+   ],
+   "annahme": true
+  },
+  {
+   "id": "keine_arztanordnung",
+   "gruppe": "ausschluesse",
+   "frage": "Verzicht auf Arztanordnungsklausel (keine Pflicht zu Operationen o. ä., nur zumutbare Hilfsmittel)",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "krieg_passiv",
+   "gruppe": "ausschluesse",
+   "frage": "Schutz bei passiver Kriegsbeteiligung im Ausland",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "terror",
+   "gruppe": "ausschluesse",
+   "frage": "Kein genereller Ausschluss von Terror (nur ABC mit Massenwirkung)",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "ruecktritt_frist",
+   "gruppe": "ausschluesse",
+   "frage": "Frist für Rücktritt/Anfechtung wegen Anzeigepflichtverletzung (Jahre, ohne Vorsatz)",
+   "typ": "zahl",
+   "einheit": "Jahre",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "bis": 3,
+     "punkte": 100
+    },
+    {
+     "bis": 5,
+     "punkte": 60
+    },
+    {
+     "bis": 10,
+     "punkte": 20
+    }
+   ],
+   "weniger_besser": true
+  },
+  {
+   "id": "keine_gefahrerhoehung",
+   "gruppe": "ausschluesse",
+   "frage": "Keine Anzeigepflicht bei Berufswechsel, Hobbys oder Auslandsaufenthalt (Verzicht Gefahrerhöhung)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "nachpruefung_fair",
+   "gruppe": "ausschluesse",
+   "frage": "Nachprüfung: neu erworbene Kenntnisse führen nicht zur Verweisung bzw. Lebensstellung bleibt geschützt",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "stundung_pruefung",
+   "gruppe": "kunde",
+   "frage": "Zinslose Beitragsstundung während der Leistungsprüfung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "beitragsstundung",
+   "gruppe": "kunde",
+   "frage": "Beitragsstundung bei Zahlungsschwierigkeiten (z. B. Elternzeit, Arbeitslosigkeit)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "befristung_anerkenntnis",
+   "gruppe": "kunde",
+   "frage": "Längste zulässige Befristung eines Leistungsanerkenntnisses (Monate; 0 = keine Befristung)",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 12,
+     "punkte": 60
+    },
+    {
+     "bis": 24,
+     "punkte": 20
+    }
+   ],
+   "weniger_besser": true
+  },
+  {
+   "id": "entscheidung_frist",
+   "gruppe": "kunde",
+   "frage": "Zusage einer Entscheidungsfrist nach vollständigen Unterlagen",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "leistungsdynamik",
+   "gruppe": "kunde",
+   "frage": "Garantierte Rentensteigerung im Leistungsfall wählbar",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "beitragsdynamik",
+   "gruppe": "kunde",
+   "frage": "Beitragsdynamik ohne Gesundheitsprüfung",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "gutachten_kosten",
+   "gruppe": "kunde",
+   "frage": "Kosten ärztlicher Untersuchungen/Gutachten trägt der Versicherer",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}
