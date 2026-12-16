@@ -189,12 +189,79 @@ def arag():
      transparenz_ein_werk=(False, None, "Sammelheft mit vielen Tarifen"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
 
+HAL_SRC = dict(url="https://www.hallesche.de/tarif-nk-select-l-pm254u.pdf",
+               dokument="Hallesche Krankenversicherung a.G., Tarif NK.select L (Krankheitskosten-Vollversicherung), PM 254u 09.26, Fassung 01.2027", stand="2026-09", abgerufen="2026-12-16")
+def hal():
+    P = "NK.select L"
+    return basis(
+     ohne_primaerarzt=(True, P, "keine Primärarzt-Regel"),
+     ueber_hoechstsatz=(False, P + " Anhang 1", "bis 3,5-fach"),
+     heilpraktiker=(True, P + " II.1.21", "80 %, max. 1.200 € je Jahr"),
+     psychotherapie_unbegrenzt=(True, P + " II.1.11", "80 %, keine Sitzungsgrenze genannt"),
+     hilfsmittel_offen=(True, P + " II.1.8", "Kriterien statt Liste"),
+     zimmer=("zweibett", P + " II.4.2", "Zwei- oder Mehrbettzimmer"),
+     chefarzt=(True, P + " II.4.2", None),
+     reha_ahb=(False, P + " II.4.4.3", "keine eigene Leistung"),
+     sehhilfen=(True, P + " II.1.7", "300 € je 2 Jahre"),
+     ausland_weltweit=(False, None, "keine Dauer genannt?"),
+     palliativ_hospiz=(True, P + " II.1.22 / II.4.9", "bis GKV-Höhe"),
+     zahnersatz_quote=(80, P + " II.3.3", None),
+     zahnbehandlung_quote=(100, P + " II.3.2", None),
+     zahnstaffel=(3000, P + " II.3.7", "750/1.500/2.250/3.000 € kumuliert"),
+     selbstbehalt=(600, P + " III.1", "Stufen 600/1.200/3.000 € oder Bonus"),
+     ambulant_quote=(100, P + " II.1.2", None),
+     wartezeit=(O, None, "Verweis auf MB/KK 2009?"),
+     keine_sonderausschluesse=(True, P, "übliche Ausschlüsse"),
+     kur_versichert=(False, P + " II.2", "nur ambulante Leistungen, Kurtaxe"),
+     keine_kuerzung_heilmittel=(False, P + " Anhang 2", "Höchstbeträge je Heilmittel"),
+     beitragsrueckerstattung=(True, P + " II.1.9", "erfolgsabhängig?"),
+     beitragsentlastung=(False, None, NG),
+     optionsrecht=(False, None, NG),
+     direktabrechnung=(False, None, NG),
+     online_einreichung=(False, None, NG),
+     transparenz_ein_werk=(False, None, "Tarif plus MB/KK"), transparenz_uebersicht=(False, None, "Anhang mit Heilmittelbeträgen"))
+
+BAR_SRC = dict(url="https://cdn.barmeniagothaer.de/barmeniagothaer/media/gesundheit_pflege/gesundheit/private_krankenvollversicherung/avb-expert-2.pdf",
+               dokument="Barmenia Krankenversicherung AG, Tarif einsA expert+ (EXP+), K 4610 0225 DT, Stand 01.01.2025 (mit MB/KK 09, TB/KK 13)", stand="2025-01", abgerufen="2026-12-16")
+def bar():
+    P = "einsA expert+ Ziff."
+    return basis(
+     ohne_primaerarzt=(True, P + " 1.1 a", "keine Primärarzt-Regel"),
+     ueber_hoechstsatz=(False, None, NG + "?"),
+     heilpraktiker=(True, P + " 1.1 b", "100 % im Rahmen des Anhangs"),
+     psychotherapie_unbegrenzt=(True, P + " 1.1 f", "100 %, keine Sitzungsgrenze"),
+     hilfsmittel_offen=(True, P + " 1.1 h", "beispielhafte Aufzählung"),
+     zimmer=("einbett", P + " 1.2 c", None),
+     chefarzt=(True, P + " 1.2 d", "gesondert berechnete ärztliche Leistungen"),
+     reha_ahb=(False, P + " 1.13 b", "AHB nicht als Leistung genannt"),
+     sehhilfen=(True, P + " 1.1 h", "600 € je Sehhilfe, LASIK 2.000 € je Auge"),
+     ausland_weltweit=(True, P + " 4.11", "außereuropäisch unbegrenzt unter Voraussetzungen"),
+     palliativ_hospiz=(True, P + " 1.8/1.9", None),
+     zahnersatz_quote=(90, P + " 1.4 c", None),
+     zahnbehandlung_quote=(100, P + " 1.4 a", None),
+     zahnstaffel=(U, P + " 1.4", "10.000 € in Jahr 1–3, ab Jahr 4 unbegrenzt"),
+     selbstbehalt=(330, P + " 1.12", "Stufen 330/660/1.320 €"),
+     ambulant_quote=(100, P + " 1.1", None),
+     wartezeit=(O, None, "nicht im Tarif genannt?"),
+     keine_sonderausschluesse=(True, P + " 1.1 h / 4.14", "übliche Ausschlüsse"),
+     kur_versichert=(True, P + " 1.6", "Genesungskur, sonstige Kur alle 2 Jahre"),
+     keine_kuerzung_heilmittel=(True, P + " 1.1 g", "100 %, keine Höchstsätze genannt"),
+     beitragsrueckerstattung=(True, P + " 3", "nach TB/KK 13"),
+     beitragsentlastung=(False, P + " 1.13", "nur Beitragsfreiheit bei Pflegegrad 4/5, Elterngeld"),
+     optionsrecht=(True, P + " 2.31", "nach 3, 5, 7 Jahren und bei Ereignissen"),
+     direktabrechnung=(False, None, NG),
+     online_einreichung=(False, None, NG),
+     transparenz_ein_werk=(False, None, "Tarif plus MB/KK und TB/KK"), transparenz_uebersicht=(True, None, "Kurzübersicht"))
+
+
 TARIFE = [
  T(id="allianz-kranken-plus-70", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz", tarif="Plus 70", stufe="komfort", quelle=AZ_SRC, k=az()),
  T(id="universa-kranken-classic", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="Classic", tarif="uni-A 155 + uni-ST 1 + uni-ZA 100", stufe="komfort", quelle=UNI_SRC, k=uni()),
  T(id="muenchener-verein-bestensgesund-premium", gesellschaft="munchener-verein-krankenversicherung", anbieter="Münchener Verein", produkt="BestensGesund", tarif="Premium SB 0", stufe="premium", quelle=MV_SRC, k=mv()),
  T(id="universa-kranken-top-privat", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-Top|Privat", tarif="uni-Top|Privat 300", stufe="premium", quelle=UTP_SRC, k=utp()),
  T(id="arag-kranken-medbest", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedBest", tarif="MedBest MB0", stufe="premium", quelle=ARAG_SRC, k=arag()),
+ T(id="hallesche-kranken-nk-select-l", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="NK.select", tarif="NK.select L 600", stufe="komfort", quelle=HAL_SRC, k=hal()),
+ T(id="barmenia-kranken-einsa-expert-plus", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="einsA", tarif="einsA expert+ Stufe 1", stufe="premium", quelle=BAR_SRC, k=bar()),
 ]
 
 def wandle(k):

@@ -753,6 +753,298 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "hallesche-kranken-nk-select-l",
+   "gesellschaft": "hallesche-kranken",
+   "anbieter": "Hallesche",
+   "produkt": "NK.select",
+   "tarif": "NK.select L 600",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.hallesche.de/tarif-nk-select-l-pm254u.pdf",
+    "dokument": "Hallesche Krankenversicherung a.G., Tarif NK.select L (Krankheitskosten-Vollversicherung), PM 254u 09.26, Fassung 01.2027",
+    "stand": "2026-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "NK.select L",
+     "hinweis": "keine Primärarzt-Regel"
+    },
+    "ueber_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "NK.select L Anhang 1",
+     "hinweis": "bis 3,5-fach"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "NK.select L II.1.21",
+     "hinweis": "80 %, max. 1.200 € je Jahr"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "NK.select L II.1.11",
+     "hinweis": "80 %, keine Sitzungsgrenze genannt"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "NK.select L II.1.8",
+     "hinweis": "Kriterien statt Liste"
+    },
+    "zimmer": {
+     "wert": "zweibett",
+     "fundstelle": "NK.select L II.4.2",
+     "hinweis": "Zwei- oder Mehrbettzimmer"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "NK.select L II.4.2"
+    },
+    "reha_ahb": {
+     "wert": false,
+     "fundstelle": "NK.select L II.4.4.3",
+     "hinweis": "keine eigene Leistung"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "NK.select L II.1.7",
+     "hinweis": "300 € je 2 Jahre"
+    },
+    "ausland_weltweit": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "keine Dauer genannt"
+    },
+    "palliativ_hospiz": {
+     "wert": true,
+     "fundstelle": "NK.select L II.1.22 / II.4.9",
+     "hinweis": "bis GKV-Höhe"
+    },
+    "zahnersatz_quote": {
+     "wert": 80,
+     "fundstelle": "NK.select L II.3.3"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "NK.select L II.3.2"
+    },
+    "zahnstaffel": {
+     "wert": 3000,
+     "fundstelle": "NK.select L II.3.7",
+     "hinweis": "750/1.500/2.250/3.000 € kumuliert"
+    },
+    "selbstbehalt": {
+     "wert": 600,
+     "fundstelle": "NK.select L III.1",
+     "hinweis": "Stufen 600/1.200/3.000 € oder Bonus"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "NK.select L II.1.2"
+    },
+    "wartezeit": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "Verweis auf MB/KK 2009"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "NK.select L",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kur_versichert": {
+     "wert": false,
+     "fundstelle": "NK.select L II.2",
+     "hinweis": "nur ambulante Leistungen, Kurtaxe"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": false,
+     "fundstelle": "NK.select L Anhang 2",
+     "hinweis": "Höchstbeträge je Heilmittel"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "NK.select L II.1.9",
+     "pruefen": true,
+     "hinweis": "erfolgsabhängig"
+    },
+    "beitragsentlastung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarif plus MB/KK"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "Anhang mit Heilmittelbeträgen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "barmenia-kranken-einsa-expert-plus",
+   "gesellschaft": "barmenia-kv-ag",
+   "anbieter": "Barmenia",
+   "produkt": "einsA",
+   "tarif": "einsA expert+ Stufe 1",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://cdn.barmeniagothaer.de/barmeniagothaer/media/gesundheit_pflege/gesundheit/private_krankenvollversicherung/avb-expert-2.pdf",
+    "dokument": "Barmenia Krankenversicherung AG, Tarif einsA expert+ (EXP+), K 4610 0225 DT, Stand 01.01.2025 (mit MB/KK 09, TB/KK 13)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "einsA expert+ Ziff. 1.1 a",
+     "hinweis": "keine Primärarzt-Regel"
+    },
+    "ueber_hoechstsatz": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "einsA expert+ Ziff. 1.1 b",
+     "hinweis": "100 % im Rahmen des Anhangs"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "einsA expert+ Ziff. 1.1 f",
+     "hinweis": "100 %, keine Sitzungsgrenze"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "einsA expert+ Ziff. 1.1 h",
+     "hinweis": "beispielhafte Aufzählung"
+    },
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "einsA expert+ Ziff. 1.2 c"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "einsA expert+ Ziff. 1.2 d",
+     "hinweis": "gesondert berechnete ärztliche Leistungen"
+    },
+    "reha_ahb": {
+     "wert": false,
+     "fundstelle": "einsA expert+ Ziff. 1.13 b",
+     "hinweis": "AHB nicht als Leistung genannt"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "einsA expert+ Ziff. 1.1 h",
+     "hinweis": "600 € je Sehhilfe, LASIK 2.000 € je Auge"
+    },
+    "ausland_weltweit": {
+     "wert": true,
+     "fundstelle": "einsA expert+ Ziff. 4.11",
+     "hinweis": "außereuropäisch unbegrenzt unter Voraussetzungen"
+    },
+    "palliativ_hospiz": {
+     "wert": true,
+     "fundstelle": "einsA expert+ Ziff. 1.8/1.9"
+    },
+    "zahnersatz_quote": {
+     "wert": 90,
+     "fundstelle": "einsA expert+ Ziff. 1.4 c"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "einsA expert+ Ziff. 1.4 a"
+    },
+    "zahnstaffel": {
+     "wert": 999999999,
+     "fundstelle": "einsA expert+ Ziff. 1.4",
+     "hinweis": "10.000 € in Jahr 1–3, ab Jahr 4 unbegrenzt"
+    },
+    "selbstbehalt": {
+     "wert": 330,
+     "fundstelle": "einsA expert+ Ziff. 1.12",
+     "hinweis": "Stufen 330/660/1.320 €"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "einsA expert+ Ziff. 1.1"
+    },
+    "wartezeit": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht im Tarif genannt"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "einsA expert+ Ziff. 1.1 h / 4.14",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kur_versichert": {
+     "wert": true,
+     "fundstelle": "einsA expert+ Ziff. 1.6",
+     "hinweis": "Genesungskur, sonstige Kur alle 2 Jahre"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": true,
+     "fundstelle": "einsA expert+ Ziff. 1.1 g",
+     "hinweis": "100 %, keine Höchstsätze genannt"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "einsA expert+ Ziff. 3",
+     "hinweis": "nach TB/KK 13"
+    },
+    "beitragsentlastung": {
+     "wert": false,
+     "fundstelle": "einsA expert+ Ziff. 1.13",
+     "hinweis": "nur Beitragsfreiheit bei Pflegegrad 4/5, Elterngeld"
+    },
+    "optionsrecht": {
+     "wert": true,
+     "fundstelle": "einsA expert+ Ziff. 2.31",
+     "hinweis": "nach 3, 5, 7 Jahren und bei Ereignissen"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarif plus MB/KK und TB/KK"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Kurzübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
