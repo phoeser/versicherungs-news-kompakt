@@ -131,7 +131,7 @@ ${fuss(3)}</body></html>
 const spartenSeite = (sp, kat, tarife) => {
   const zeilen = tarife.map(t => {
     const b = t.bewertung;
-    return `<tr data-r="${t.rang}" data-s="${b.score ?? -1}" data-a="${b.abdeckung}"><td class="num" data-l="Rang">${t.rang}</td><th scope="row"><a href="../tarif/${t.id}/">${esc(t.anbieter)} ${esc(t.tarif)}</a><span>${esc(t.produkt)}</span></th><td class="num" data-l="Score"><b>${b.score ?? '–'}</b></td><td data-l="Klasse">${badge(b)}</td>${kat.gruppen.map(g => `<td class="num vmute" data-l="${esc(g.name)}">${b.gruppen[g.id] ?? '–'}</td>`).join('')}<td class="num vmute" data-l="erfasst">${b.abdeckung} %</td></tr>`;
+    return `<tr data-id="${t.id}" data-r="${t.rang}" data-s="${b.score ?? -1}" data-a="${b.abdeckung}" data-w="0"><td class="avb-cb" data-l="Vergleich"><input type="checkbox" data-korb value="${t.id}" aria-label="${esc(t.anbieter)} ${esc(t.tarif)} zum Vergleich hinzufügen"></td><td class="num" data-l="Rang">${t.rang}</td><th scope="row"><a href="../tarif/${t.id}/">${esc(t.anbieter)} ${esc(t.tarif)}</a><span>${esc(t.produkt)}</span></th><td class="num wahl" data-l="Ihre Auswahl" hidden></td><td class="num" data-l="Score"><b>${b.score ?? '–'}</b></td><td data-l="Klasse">${badge(b)}</td>${kat.gruppen.map(g => `<td class="num vmute" data-l="${esc(g.name)}">${b.gruppen[g.id] ?? '–'}</td>`).join('')}<td class="num vmute" data-l="erfasst">${b.abdeckung} %</td></tr>`;
   }).join('\n');
   const krit = kat.kriterien.map(k => `<tr><th scope="row">${esc(k.frage)}</th><td data-l="Gruppe">${esc(kat.gruppen.find(g => g.id === k.gruppe).name)}</td><td class="num" data-l="Gewicht">${k.gewicht}</td><td data-l="Mindeststandard">${k.mindest ? esc(k.mindest.text) : '–'}</td></tr>`).join('\n');
   return kopf(`${kat.name}: Bedingungen im Vergleich – AVB-Check – Versicherungs News Kompakt`, `${kat.name}-Tarife nach ihren Versicherungsbedingungen bewertet: ${tarife.length} Tarife, ${kat.kriterien.length} Kriterien, jede Regelung mit Fundstelle.`, 2, `<link rel="canonical" href="${SITE}/avb/${sp}/">\n`, 'avb') + `
@@ -144,10 +144,16 @@ const spartenSeite = (sp, kat, tarife) => {
 <ul class="stats vstats"><li><b>${tarife.length}</b><span>Tarife bewertet</span></li><li><b>${kat.kriterien.length}</b><span>Kriterien je Tarif</span></li><li><b>${new Set(tarife.map(t => t.anbieter)).size}</b><span>Anbieter</span></li></ul>
 </section>
 <p class="meta">${esc(BETA)}</p>
-<div class="vtab-wrap"><table class="vtab gtab rl"><thead><tr><th scope="col" class="num"><button type="button" data-s="r">Rang</button></th><th scope="col">Tarif</th><th scope="col" class="num"><button type="button" data-s="s">Score</button></th><th scope="col">Klasse</th>${kat.gruppen.map(g => `<th scope="col" class="num" title="${esc(g.name)}">${esc(g.kurz || g.name)}</th>`).join('')}<th scope="col" class="num"><button type="button" data-s="a" aria-label="Anteil erfasster Kriterien">erfasst</button></th></tr></thead>
+<div data-avb="${sp}" data-base="../../">
+<details class="scard avb-filter" id="avb-filter"><summary><b>Was ist mir wichtig?</b> Rangliste nach Ihren Punkten sortieren</summary>
+<p class="meta avb-finfo"></p><div class="avb-fl"><p class="meta">Kriterien werden geladen …</p></div><p><button type="button" class="btn-ghost">Auswahl zurücksetzen</button></p></details>
+<p class="meta">Tipp: Haken Sie bis zu vier Tarife an und vergleichen Sie sie Punkt für Punkt nebeneinander.</p>
+<div class="vtab-wrap"><table class="vtab gtab rl"><thead><tr><th scope="col" class="avb-cb"><span class="sr">Vergleich</span>✓</th><th scope="col" class="num"><button type="button" data-s="r">Rang</button></th><th scope="col">Tarif</th><th scope="col" class="num" id="th-wahl" hidden><button type="button" data-s="w">Ihre Auswahl</button></th><th scope="col" class="num"><button type="button" data-s="s">Score</button></th><th scope="col">Klasse</th>${kat.gruppen.map(g => `<th scope="col" class="num" title="${esc(g.name)}">${esc(g.kurz || g.name)}</th>`).join('')}<th scope="col" class="num"><button type="button" data-s="a" aria-label="Anteil erfasster Kriterien">erfasst</button></th></tr></thead>
 <tbody id="tb">
 ${zeilen}
 </tbody></table></div>
+<div class="avb-korb" id="avb-korb" hidden><span><b>0</b> von 4 Tarifen im Vergleich</span><a class="btn" href="vergleich/">Jetzt vergleichen</a><button type="button" class="btn-ghost">Leeren</button></div>
+</div>
 <h2 id="kriterien">Die ${kat.kriterien.length} Kriterien</h2>
 <p class="meta">Katalog ${esc(kat.version)}. ${kat.regeln.map(esc).join(' ')}</p>
 <div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Kriterium</th><th scope="col">Gruppe</th><th scope="col" class="num">Gewicht</th><th scope="col">Mindeststandard</th></tr></thead><tbody>
@@ -158,12 +164,34 @@ ${krit}
 ${fuss(2)}<script>
 (()=>{const tb=document.getElementById('tb'),rows=[...tb.rows],tab=tb.closest('table');let key='r',dir=1;
 function run(){rows.sort((x,y)=>(x.dataset[key]-y.dataset[key])*dir).forEach(r=>tb.appendChild(r));tab.querySelectorAll('thead button').forEach(b=>b.closest('th').setAttribute('aria-sort',b.dataset.s===key?(dir<0?'descending':'ascending'):'none'));}
-tab.querySelectorAll('thead button').forEach(b=>b.addEventListener('click',()=>{if(key===b.dataset.s)dir=-dir;else{key=b.dataset.s;dir=key==='r'?1:-1;}run();}));run();})();
+tab.querySelectorAll('thead button').forEach(b=>b.addEventListener('click',()=>{if(key===b.dataset.s)dir=-dir;else{key=b.dataset.s;dir=key==='r'?1:-1;}run();}));
+tb.addEventListener('avbsort',e=>{key=e.detail;dir=key==='r'?1:-1;run();});run();})();
 </script>
+<script src="../avb.js" defer></script>
 ${SORT_JS}
 </body></html>
 `;
 };
+
+const vergleichSeite = (sp, kat) => kopf(`${kat.name}: Tarife vergleichen – AVB-Check – Versicherungs News Kompakt`, `Bis zu vier ${kat.name}-Tarife Punkt für Punkt nach ihren Versicherungsbedingungen vergleichen, mit Fundstellen.`, 3, `<link rel="canonical" href="${SITE}/avb/${sp}/vergleich/">\n`, 'avb') + `
+<main class="wrap">
+<section class="vhero">
+<p class="meta crumbs"><a href="../../../">Start</a> › <a href="../../">AVB-Check</a> › <a href="../">${esc(kat.name)}</a> › Vergleich</p>
+<p class="kicker">AVB-Check · Beta</p>
+<h1>${esc(kat.name)}: Tarife vergleichen</h1>
+<p class="lead">Wählen Sie bis zu vier Tarife. Grün heißt: Regelung nahe der besten im Markt, rot: deutlich schwächer oder nicht versichert.</p>
+</section>
+<div data-avb="${sp}" data-base="../../../">
+<div class="scard avb-wahl" id="avb-wahl"></div>
+<p><label><input type="checkbox" id="avb-diff"> Nur Unterschiede zeigen</label></p>
+<div id="avb-vergleich"><p class="meta">Vergleich wird geladen …</p></div>
+</div>
+<noscript><p>Für den Vergleich wird JavaScript benötigt. Alle Werte stehen auch auf den einzelnen Tarifseiten.</p></noscript>
+<p class="meta vfoot">${esc(HINWEIS)} <a href="../../#methode">Methode</a></p>
+</main>
+${fuss(3)}<script src="../../avb.js" defer></script>
+</body></html>
+`;
 
 const startSeite = (daten) => {
   const kat0 = daten.sparten[0];
@@ -215,8 +243,10 @@ for (const sp of SPARTEN) {
   daten.stand = [daten.stand, T.stand].filter(Boolean).sort().at(-1);
   daten.sparten.push({ id: sp, name: kat.name, katalog_version: kat.version, beschreibung: kat.beschreibung, gruppen: kat.gruppen, klassen: kat.klassen, regeln: kat.regeln, kriterien: kat.kriterien, seite: `${SITE}/avb/${sp}/`, tarife });
   schreib(`avb/${sp}/index.html`, spartenSeite(sp, kat, tarife));
+  schreib(`avb/${sp}/vergleich/index.html`, vergleichSeite(sp, kat));
   for (const t of tarife) schreib(`avb/tarif/${t.id}/index.html`, tarifSeite(sp, kat, t));
   console.log(`${kat.name}: ${tarife.length} Tarife`, tarife.map(t => `${t.id}=${t.bewertung.score}${t.bewertung.klasse ? '/' + t.bewertung.klasse : ''} (${t.bewertung.abdeckung}%)`).join(', '));
 }
 schreib('avb/index.html', startSeite(daten));
+schreib('avb/avb.js', readFileSync(ROOT + 'tools/avb-client.js', 'utf8'));
 schreib('daten/avb.json', JSON.stringify(daten));
