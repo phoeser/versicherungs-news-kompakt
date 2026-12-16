@@ -10348,6 +10348,348 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "vpv-hausrat-kompakt",
+   "gesellschaft": "vpv-allgemeine-versicherung",
+   "anbieter": "VPV",
+   "produkt": "Hausratversicherung",
+   "tarif": "Kompakt",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/hausrat/vpv-hausratversicherung-bedingungen.pdf",
+    "dokument": "VPV Bedingungen und Verbraucherinformationen für die Hausratversicherung (3.PES.0293 06.2026; Teil A1 Stand 04.2025), Kompakt-Tarif und Exklusiv-Tarif",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A1 3.3"
+    },
+    "fahrrad": {
+     "wert": true,
+     "fundstelle": "A1 4.2.1.5",
+     "hinweis": "bis 1 % der VS"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "A1 4.2.3",
+     "hinweis": "2 % der VS, Nachtregel"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "A1 4.2.8",
+     "hinweis": "Gartenmöbel u. a. bis 2 % der VS"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "A1 4.2.5",
+     "hinweis": "bis 1 % der VS"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "A1 13.2.7",
+     "hinweis": "bis 1.000 €"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "A1 13.1.4",
+     "hinweis": "bis 1 % der VS"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A1 3.9",
+     "hinweis": "bis 1.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A1 3.10",
+     "hinweis": "bis 1.000 €"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A1 3.7"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "A1 5",
+     "hinweis": "Wasseraustritt; Inhalt von Aquarien nicht versichert"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "A1 14.2.12",
+     "hinweis": "bis 500 €"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "A1 14.2.11",
+     "hinweis": "bis 5 % der VS, ab 5.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A1 1.4.2",
+     "hinweis": "nur Sturm/Hagel, weitere Naturgefahren als Baustein"
+    },
+    "wertsachen": {
+     "wert": 30,
+     "fundstelle": "A1 19.3.1"
+    },
+    "bargeld": {
+     "wert": 1500,
+     "fundstelle": "A1 19.3.2.1"
+    },
+    "fahrrad_summe": {
+     "wert": 1,
+     "fundstelle": "A1 4.2.1.5"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A1 3.3",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 20,
+     "fundstelle": "A1 12.1.2",
+     "hinweis": "max. 20.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "A1 12.1"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "A1 14.2.3",
+     "hinweis": "2 ‰ der VS je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 1300,
+     "fundstelle": "A1 4.2.3",
+     "hinweis": "2 % der Referenz-VS"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 7.7,
+     "fundstelle": "B5 5.1.2",
+     "hinweis": "bis 5.000 €, darüber Quotelung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A1 18.5",
+     "hinweis": "bei korrekter Wohnfläche und Mindest-VS je m²"
+    },
+    "fahrrad_nachtzeit": {
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A1 27"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A1 26"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "A1 17.1",
+     "hinweis": "alte Wohnung bis 3 Monate"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B2 2.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk, Exklusiv-Abweichungen im Text markiert"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vpv-hausrat-exklusiv",
+   "gesellschaft": "vpv-allgemeine-versicherung",
+   "anbieter": "VPV",
+   "produkt": "Hausratversicherung",
+   "tarif": "Exklusiv",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/hausrat/vpv-hausratversicherung-bedingungen.pdf",
+    "dokument": "VPV Bedingungen und Verbraucherinformationen für die Hausratversicherung (3.PES.0293 06.2026; Teil A1 Stand 04.2025), Kompakt-Tarif und Exklusiv-Tarif",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A1 3.3"
+    },
+    "fahrrad": {
+     "wert": true,
+     "fundstelle": "A1 4.2.1.5",
+     "hinweis": "bis 2 % der VS"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "A1 4.2.3",
+     "hinweis": "4 % der VS, ohne Zeitvoraussetzungen"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "A1 4.2.8",
+     "hinweis": "bis 4 % der VS"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "A1 4.2.5",
+     "hinweis": "bis 2 % der VS"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "A1 13.2.7",
+     "hinweis": "bis 5.000 €"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "A1 13.1.4",
+     "hinweis": "bis 2 % der VS"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A1 3.9",
+     "hinweis": "bis 5.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A1 3.10",
+     "hinweis": "ohne Begrenzung"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A1 3.7"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "A1 5",
+     "hinweis": "Wasseraustritt; Inhalt von Aquarien nicht versichert"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "A1 14.2.12",
+     "hinweis": "bis 500 €"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "A1 14.2.11",
+     "hinweis": "bis 10 % der VS, ab 5.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A1 1.4.2",
+     "hinweis": "nur Sturm/Hagel, weitere Naturgefahren als Baustein"
+    },
+    "wertsachen": {
+     "wert": 40,
+     "fundstelle": "A1 19.3.1"
+    },
+    "bargeld": {
+     "wert": 2000,
+     "fundstelle": "A1 19.3.2.1"
+    },
+    "fahrrad_summe": {
+     "wert": 2,
+     "fundstelle": "A1 4.2.1.5"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A1 3.3",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 30,
+     "fundstelle": "A1 12.1.2",
+     "hinweis": "max. 30.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "A1 12.1"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "A1 14.2.3",
+     "hinweis": "3 ‰ der VS je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 2600,
+     "fundstelle": "A1 4.2.3",
+     "hinweis": "4 % der Referenz-VS"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "B5 5.1.2",
+     "hinweis": "ohne Begrenzung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A1 18.5",
+     "hinweis": "bei korrekter Wohnfläche und Mindest-VS je m²"
+    },
+    "fahrrad_nachtzeit": {
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A1 27"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A1 26"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "A1 17.1",
+     "hinweis": "alte Wohnung bis 3 Monate"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B2 2.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk, Exklusiv-Abweichungen im Text markiert"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

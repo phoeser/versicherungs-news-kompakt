@@ -895,6 +895,48 @@ def il(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+# ---- VPV Hausrat Kompakt / Exklusiv (Bedingungen 3.PES.0293 06.2026, A1 Stand 04.2025) ----
+VPVH_SRC = dict(url="https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/hausrat/vpv-hausratversicherung-bedingungen.pdf",
+                dokument="VPV Bedingungen und Verbraucherinformationen für die Hausratversicherung (3.PES.0293 06.2026; Teil A1 Stand 04.2025), Kompakt-Tarif und Exklusiv-Tarif", stand="2026-06", abgerufen="2026-12-16")
+def vpvh(ex):
+    L = lambda a, b: b if ex else a
+    return {
+     "ueberspannung": (True, "A1 3.3", None),
+     "fahrrad": (True, "A1 4.2.1.5", L("bis 1 % der VS", "bis 2 % der VS")),
+     "diebstahl_kfz": (True, "A1 4.2.3", L("2 % der VS, Nachtregel", "4 % der VS, ohne Zeitvoraussetzungen")),
+     "einfacher_diebstahl": (True, "A1 4.2.8", L("Gartenmöbel u. a. bis 2 % der VS", "bis 4 % der VS")),
+     "trickdiebstahl": (True, "A1 4.2.5", L("bis 1 % der VS", "bis 2 % der VS")),
+     "phishing": (True, "A1 13.2.7", L("bis 1.000 €", "bis 5.000 €")),
+     "kartenmissbrauch": (True, "A1 13.1.4", L("bis 1 % der VS", "bis 2 % der VS")),
+     "sengschaeden": (True, "A1 3.9", L("bis 1.000 €", "bis 5.000 €")),
+     "rauch_russ": (True, "A1 3.10", L("bis 1.000 €", "ohne Begrenzung")),
+     "anprall": (True, "A1 3.7", None),
+     "aquarium_wasserbett": (True, "A1 5", "Wasseraustritt; Inhalt von Aquarien nicht versichert"),
+     "gefriergut": (True, "A1 14.2.12", "bis 500 €"),
+     "rueckreise": (True, "A1 14.2.11", L("bis 5 % der VS", "bis 10 % der VS") + ", ab 5.000 € Schaden"),
+     "elementar": (False, "A1 1.4.2", "nur Sturm/Hagel, weitere Naturgefahren als Baustein"),
+     "wertsachen": (L(30, 40), "A1 19.3.1", None),
+     "bargeld": (L(1500, 2000), "A1 19.3.2.1", None),
+     "fahrrad_summe": (L(1, 2), "A1 4.2.1.5", None),
+     "ueberspannung_summe": (100, "A1 3.3", "keine eigene Grenze"),
+     "aussenversicherung": (L(20, 30), "A1 12.1.2", L("max. 20.000 €", "max. 30.000 €")),
+     "aussen_dauer": (L(6, 12), "A1 12.1", None),
+     "hotelkosten": (L(200, 365), "A1 14.2.3", L("2 ‰ der VS je Tag", "3 ‰ der VS je Tag")),
+     "diebstahl_kfz_summe": (L(1300, 2600), "A1 4.2.3", L("2 % der Referenz-VS", "4 % der Referenz-VS")),
+     "grobe_fahrlaessigkeit": (L(pz(5000), 100), "B5 5.1.2", L("bis 5.000 €, darüber Quotelung", "ohne Begrenzung")),
+     "unterversicherungsverzicht": (True, "A1 18.5", "bei korrekter Wohnfläche und Mindest-VS je m²"),
+     "fahrrad_nachtzeit": (O, None, None),
+     "selbstbehalt": (0, None, "keine Selbstbeteiligung im Standard"),
+     "innovationsklausel": (True, "A1 27", None),
+     "mindeststandard_garantie": (True, "A1 26", None),
+     "besserstellung_vorversicherer": (False, None, NG),
+     "umzug": (3, "A1 17.1", "alte Wohnung bis 3 Monate"),
+     "kuendigungsverzicht": (False, "B2 2.1", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk, Exklusiv-Abweichungen im Text markiert"),
+     "transparenz_uebersicht": (False, None, "keine tabellarische Übersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -957,6 +999,8 @@ TARIFE = [
  T(id="interlloyd-hausrat-protect-plus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Hausratversicherung", tarif="Protect Plus", stufe="komfort", quelle=IL_SRC, k=il("protect-plus")),
  T(id="interlloyd-hausrat-eurosecure-plus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Hausratversicherung", tarif="Eurosecure Plus", stufe="komfort", quelle=IL_SRC, k=il("eurosecure-plus")),
  T(id="interlloyd-hausrat-infinitus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Hausratversicherung", tarif="Infinitus", stufe="premium", quelle=IL_SRC, k=il("infinitus")),
+ T(id="vpv-hausrat-kompakt", gesellschaft="vpv-allgemeine-versicherung", anbieter="VPV", produkt="Hausratversicherung", tarif="Kompakt", stufe="komfort", quelle=VPVH_SRC, k=vpvh(False)),
+ T(id="vpv-hausrat-exklusiv", gesellschaft="vpv-allgemeine-versicherung", anbieter="VPV", produkt="Hausratversicherung", tarif="Exklusiv", stufe="premium", quelle=VPVH_SRC, k=vpvh(True)),
 ]
 
 def wandle(k):
