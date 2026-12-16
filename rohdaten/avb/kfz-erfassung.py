@@ -334,6 +334,77 @@ def wuek(p):
      "transparenz_uebersicht": (True, None, "Leistungstabelle KompaktSchutz/PremiumSchutz auf wuerttembergische.de"),
      "transparenz_verstaendlich": ("mittel", None, None),
     }
+LVMK_SRC = dict(url="https://www.lvm.de/dam/jcr:7ab82ff3-4f1f-45f8-a27b-38e37011a494/041-kfz-w4141.75e2b068f13384de49ef5e98c1942463.pdf",
+                dokument="LVM Kraftfahrtversicherung, Broschüre W 4141 (11/2026)", stand="2026-11", abgerufen="2026-12-16")
+def lvmk(p):
+    L = lambda a, b: b if p else a
+    return {
+     "grobe_fahrlaessigkeit": (True, "W 4141 Kasko", "außer bei Diebstahl oder Alkohol"),
+     "tierkollision": (True, "W 4141 Teilkasko", "Tiere aller Art"),
+     "elementar_erweitert": (True, "W 4141 Teilkasko", "Lawinen, Dachlawinen, Muren"),
+     "kurzschluss_folge": (True, "W 4141 Teilkasko", "Verkabelung unbegrenzt, Folgeschäden bis 10.000 € (E-Auto 20.000 €)"),
+     "akku_allgefahren": (True, "W 4141 E-Auto", "Vollkasko für E-Autos, außer Alterung/Materialfehler"),
+     "ladekabel_wallbox": (True, "W 4141 E-Auto", "Ladekabel mitversichert, Wallbox bis 3.000 €"),
+     "schluesselverlust": (O, None, "nur Direkthilfe im Schutzbrief genannt"),
+     "gap": (True, "W 4141 Vollkasko", "Ergänzungskasko für Leasing/Finanzierung"),
+     "mallorca": (p, "W 4141 AutoPlus", None if p else "nur mit AutoPlus"),
+     "auslandsschadenschutz": (False, "W 4141", "Baustein AuslandPlus"),
+     "eigenschaden": (p, "W 4141 AutoPlus", L("nur mit AutoPlus", "bis 100.000 €, 500 € SB")),
+     "fahrerschutz": (False, "W 4141", "Baustein FahrerKasko"),
+     "deckungssumme": (100, "W 4141", "100 Mio. €, Personenschäden 15 Mio. € je Person"),
+     "neuwert": (36, "W 4141 Kasko", "Neupreiserstattung bei Totalschaden/Diebstahl, Ersterwerber"),
+     "kaufpreis": (24, "W 4141 Vollkasko", "Kaufwertentschädigung"),
+     "marder": (10000, "W 4141 Teilkasko", "Tierbiss unbegrenzt, Folgeschäden bis 10.000 € (E-Auto 20.000 €)"),
+     "zubehoer": (O, None, "nicht angegeben"),
+     "werkstattfrei": (True, "W 4141", "keine Werkstattbindung genannt?"),
+     "abschlepp_verzicht": (O, None, "nicht angegeben"),
+     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
+     "fremdfahrer": (O, None, "nicht angegeben"),
+     "rabattschutz": (False, "W 4141", "Baustein RabattSchutz"),
+     "schutzbrief": (p, "W 4141 AutoPlus", None if p else "nur mit AutoPlus"),
+     "innovationsklausel": (True, "W 4141", "LVM-Update-Garantie"),
+     "besserstellung": (O, None, "nicht angegeben"),
+     "ersatzfahrzeug": (p, "W 4141", L("nur über SchadenService-Werkstatt?", "Mietwagen im Schutzbrief")),
+     "transparenz_ein_werk": (O, None, "AKB K 050 nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Broschüre W 4141 mit Leistungsübersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+VERK_SRC = dict(url="https://www.verti.de/autoversicherung/",
+                dokument="Verti Autoversicherung Basis/Klassik/Premium: Leistungstabelle auf verti.de", stand="2026", abgerufen="2026-12-16")
+def verk(st):
+    b, k = st == "basis", st == "klassik"
+    S = lambda x, y, z: x if b else (y if k else z)
+    return {
+     "grobe_fahrlaessigkeit": (not b, "Leistungstabelle", None),
+     "tierkollision": (not b, "Leistungstabelle", S("nur Haarwild", "Tiere aller Art", "Tiere aller Art")),
+     "elementar_erweitert": (True, "Leistungstabelle", "Lawinen"),
+     "kurzschluss_folge": (not b, "Leistungstabelle", None),
+     "akku_allgefahren": (O, None, "nicht angegeben"),
+     "ladekabel_wallbox": (O, None, "nicht angegeben"),
+     "schluesselverlust": (S(False, False, True), "Leistungstabelle", "Schlossänderungskosten bei Entwendung" if not (b or k) else None),
+     "gap": (O, None, "nicht angegeben"),
+     "mallorca": (not b, "Leistungstabelle", None),
+     "auslandsschadenschutz": (O, None, "nicht angegeben"),
+     "eigenschaden": (S(False, False, True), "Leistungstabelle", None),
+     "fahrerschutz": (O, None, "nicht angegeben"),
+     "deckungssumme": (100, "Leistungstabelle", "100 Mio. € pauschal, Personenschäden 15 Mio. €"),
+     "neuwert": (S(12, 18, 36), "Leistungstabelle", None),
+     "kaufpreis": (S(0, 18, 36), "Leistungstabelle", None),
+     "marder": (S(0, 10000, 25000), "Leistungstabelle", "Folgeschäden nach Tierbiss"),
+     "zubehoer": (S(1000, U, U), "Leistungstabelle", "fest verbaute Fahrzeugteile"),
+     "werkstattfrei": (O, None, "nicht angegeben"),
+     "abschlepp_verzicht": (O, None, "nicht angegeben"),
+     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
+     "fremdfahrer": (O, None, "nicht angegeben"),
+     "rabattschutz": (O, None, "nicht angegeben"),
+     "schutzbrief": (O, None, "nicht angegeben"),
+     "innovationsklausel": (O, None, "nicht angegeben"),
+     "besserstellung": (O, None, "nicht angegeben"),
+     "ersatzfahrzeug": (S(False, False, True), "Leistungstabelle", "Leihwagen nach Unfall" if not (b or k) else None),
+     "transparenz_ein_werk": (O, None, "AKB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Leistungstabelle Basis/Klassik/Premium auf verti.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
 
 TARIFE = [
  T(id="arcd-kfz-basis", gesellschaft="signal-iduna-allgemeine", anbieter="ARCD (SIGNAL IDUNA)", produkt="Kfz-Versicherung", tarif="Basis", stufe="basis", quelle=ARCD_SRC, k=arcd(False)),
@@ -358,6 +429,11 @@ TARIFE = [
  T(id="wgv-kfz-optimal", gesellschaft="wurttembergische-gemeinde-versicherung-wgv", anbieter="WGV", produkt="Kfz-Versicherung", tarif="OPTIMAL", stufe="premium", quelle=WGVK_SRC, k=wgvk(True)),
  T(id="wuerttembergische-kfz-kompakt", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Kfz-Versicherung", tarif="KompaktSchutz", stufe="basis", quelle=WUEK_SRC, k=wuek(False)),
  T(id="wuerttembergische-kfz-premium", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Kfz-Versicherung", tarif="PremiumSchutz", stufe="premium", quelle=WUEK_SRC, k=wuek(True)),
+ T(id="lvm-kfz", gesellschaft="lvm-sach", anbieter="LVM", produkt="Kfz-Versicherung", tarif="Kasko", stufe="basis", quelle=LVMK_SRC, k=lvmk(False)),
+ T(id="lvm-kfz-autoplus", gesellschaft="lvm-sach", anbieter="LVM", produkt="Kfz-Versicherung", tarif="Kasko mit AutoPlus", stufe="premium", quelle=LVMK_SRC, k=lvmk(True)),
+ T(id="verti-kfz-basis", gesellschaft="verti-versicherung", anbieter="Verti", produkt="Autoversicherung", tarif="Basis", stufe="basis", quelle=VERK_SRC, k=verk("basis")),
+ T(id="verti-kfz-klassik", gesellschaft="verti-versicherung", anbieter="Verti", produkt="Autoversicherung", tarif="Klassik", stufe="komfort", quelle=VERK_SRC, k=verk("klassik")),
+ T(id="verti-kfz-premium", gesellschaft="verti-versicherung", anbieter="Verti", produkt="Autoversicherung", tarif="Premium", stufe="premium", quelle=VERK_SRC, k=verk("premium")),
 ]
 
 def wandle(k):
