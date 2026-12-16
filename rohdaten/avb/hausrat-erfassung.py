@@ -980,6 +980,48 @@ def ccd(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+# ---- WWK Hausratversicherung / Hausratversicherung plus (Produktübersicht 01.01.2023, VHB 2021 Stand 01.01.2023) ----
+WWK_SRC = dict(url="https://www.wwk.de/medien/dokumente/vertrieb-verkaufsunterlagen/sach/produktuebersicht-wwk-hausratversicherung.pdf",
+               dokument="WWK Produktübersicht Hausratversicherung / Hausratversicherung plus (Stand 01.01.2023) und Bedingungen Hausratversicherung (VHB 2021, Stand 01.01.2023)", stand="2023-01", abgerufen="2026-12-16")
+def wwk(p):
+    L = lambda a, b: b if p else a; U = "Produktübersicht"; V = "VHB 2021"
+    return {
+     "ueberspannung": (True, U, None),
+     "fahrrad": (False, V + " A6", "nur mit Zusatzbaustein Fahrraddiebstahl"),
+     "diebstahl_kfz": (True, U, L("innerhalb EU bis 1.000 €", "weltweit bis 10.000 €")),
+     "einfacher_diebstahl": (True, U, L("Gartenmöbel u. a. bis 5.000 €", "bis zur VS")),
+     "trickdiebstahl": (p, U, L("nicht versichert", "bis 2.000 €")),
+     "phishing": (p, U, L("nicht versichert", "Onlineschäden/Identitätsmissbrauch bis 5.000 €")),
+     "kartenmissbrauch": (True, U, L("bis 500 €", "bis 5.000 €")),
+     "sengschaeden": (True, U, L("bis 500 €", None)),
+     "rauch_russ": (True, U, L("bis 500 €", None)),
+     "anprall": (True, U, None),
+     "aquarium_wasserbett": (True, U, None),
+     "gefriergut": (True, U, L("bis 500 €", "auch technisches Versagen bis 500 €")),
+     "rueckreise": (True, U, L("nur Rückreisekosten aus dem Urlaub, bis 2.500 €", None) ),
+     "elementar": (False, U, "nur mit Zusatzbaustein"),
+     "wertsachen": (O, None, "Prozentsatz laut Versicherungsschein"),
+     "bargeld": (L(1500, 3000), L(V + " A1-18.3.2.1", V + " A2-8.2.1"), None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (100, U, "keine eigene Grenze"),
+     "aussenversicherung": (L(pz(20000), O), U if not p else None, L("weltweit bis 20.000 €", None)),
+     "aussen_dauer": (L(6, 12), U, None),
+     "hotelkosten": (L(100, 365), U, L("150 € je Tag", "300 € je Tag")),
+     "diebstahl_kfz_summe": (L(1000, 10000), U, None),
+     "grobe_fahrlaessigkeit": (L(pz(10000), 100), L(V + " B4-12.1.2", V + " A2-13.4"), L("bis 10.000 € Schadenbetrag", "ohne Begrenzung")),
+     "unterversicherungsverzicht": (True, V + " A1-14.4.2", "bei mindestens 650 € VS je m²"),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, None, "keine Selbstbeteiligung im Standard"),
+     "innovationsklausel": (True, U, "Update-Garantie"),
+     "mindeststandard_garantie": (True, U, "Leistungsgarantie gegenüber GDV-Musterbedingungen"),
+     "besserstellung_vorversicherer": (p, U if p else None, L(NG, "Besitzstandsgarantie")),
+     "umzug": (L(2, 6), U, None),
+     "kuendigungsverzicht": (False, V, "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk, plus als Abschnitt A2"),
+     "transparenz_uebersicht": (True, None, "Produktübersicht beider Varianten"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -1047,6 +1089,8 @@ TARIFE = [
  T(id="concordia-hausrat-basis", gesellschaft="concordia-versicherung", anbieter="Concordia", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=CCD_SRC, k=ccd("basis")),
  T(id="concordia-hausrat-basis-plus", gesellschaft="concordia-versicherung", anbieter="Concordia", produkt="Hausratversicherung", tarif="Basis-Plus", stufe="komfort", quelle=CCD_SRC, k=ccd("basis-plus")),
  T(id="concordia-hausrat-sorglos", gesellschaft="concordia-versicherung", anbieter="Concordia", produkt="Hausratversicherung", tarif="Sorglos", stufe="premium", quelle=CCD_SRC, k=ccd("sorglos")),
+ T(id="wwk-hausrat-standard", gesellschaft="wwk-allgemeine-versicherung", anbieter="WWK", produkt="Hausratversicherung", tarif="Hausratversicherung", stufe="komfort", quelle=WWK_SRC, k=wwk(False)),
+ T(id="wwk-hausrat-plus", gesellschaft="wwk-allgemeine-versicherung", anbieter="WWK", produkt="Hausratversicherung", tarif="Hausratversicherung plus", stufe="premium", quelle=WWK_SRC, k=wwk(True)),
 ]
 
 def wandle(k):

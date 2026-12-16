@@ -11197,6 +11197,344 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "wwk-hausrat-standard",
+   "gesellschaft": "wwk-allgemeine-versicherung",
+   "anbieter": "WWK",
+   "produkt": "Hausratversicherung",
+   "tarif": "Hausratversicherung",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.wwk.de/medien/dokumente/vertrieb-verkaufsunterlagen/sach/produktuebersicht-wwk-hausratversicherung.pdf",
+    "dokument": "WWK Produktübersicht Hausratversicherung / Hausratversicherung plus (Stand 01.01.2023) und Bedingungen Hausratversicherung (VHB 2021, Stand 01.01.2023)",
+    "stand": "2023-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "VHB 2021 A6",
+     "hinweis": "nur mit Zusatzbaustein Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "innerhalb EU bis 1.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Gartenmöbel u. a. bis 5.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "nicht versichert"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "nicht versichert"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis 500 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis 500 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis 500 €"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis 500 €"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "nur Rückreisekosten aus dem Urlaub, bis 2.500 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "nur mit Zusatzbaustein"
+    },
+    "wertsachen": {
+     "wert": null,
+     "hinweis": "Prozentsatz laut Versicherungsschein"
+    },
+    "bargeld": {
+     "wert": 1500,
+     "fundstelle": "VHB 2021 A1-18.3.2.1"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 30.8,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "weltweit bis 20.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "Produktübersicht"
+    },
+    "hotelkosten": {
+     "wert": 100,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "150 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 1000,
+     "fundstelle": "Produktübersicht"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 15.4,
+     "fundstelle": "VHB 2021 B4-12.1.2",
+     "hinweis": "bis 10.000 € Schadenbetrag"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "VHB 2021 A1-14.4.2",
+     "hinweis": "bei mindestens 650 € VS je m²"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Leistungsgarantie gegenüber GDV-Musterbedingungen"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "Produktübersicht"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 2021",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk, plus als Abschnitt A2"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produktübersicht beider Varianten"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wwk-hausrat-plus",
+   "gesellschaft": "wwk-allgemeine-versicherung",
+   "anbieter": "WWK",
+   "produkt": "Hausratversicherung",
+   "tarif": "Hausratversicherung plus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wwk.de/medien/dokumente/vertrieb-verkaufsunterlagen/sach/produktuebersicht-wwk-hausratversicherung.pdf",
+    "dokument": "WWK Produktübersicht Hausratversicherung / Hausratversicherung plus (Stand 01.01.2023) und Bedingungen Hausratversicherung (VHB 2021, Stand 01.01.2023)",
+    "stand": "2023-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "VHB 2021 A6",
+     "hinweis": "nur mit Zusatzbaustein Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "weltweit bis 10.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis zur VS"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis 2.000 €"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Onlineschäden/Identitätsmissbrauch bis 5.000 €"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis 5.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "auch technisches Versagen bis 500 €"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "nur mit Zusatzbaustein"
+    },
+    "wertsachen": {
+     "wert": null,
+     "hinweis": "Prozentsatz laut Versicherungsschein"
+    },
+    "bargeld": {
+     "wert": 3000,
+     "fundstelle": "VHB 2021 A2-8.2.1"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": null
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Produktübersicht"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "300 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 10000,
+     "fundstelle": "Produktübersicht"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "VHB 2021 A2-13.4",
+     "hinweis": "ohne Begrenzung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "VHB 2021 A1-14.4.2",
+     "hinweis": "bei mindestens 650 € VS je m²"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Leistungsgarantie gegenüber GDV-Musterbedingungen"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Besitzstandsgarantie"
+    },
+    "umzug": {
+     "wert": 6,
+     "fundstelle": "Produktübersicht"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 2021",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk, plus als Abschnitt A2"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produktübersicht beider Varianten"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
