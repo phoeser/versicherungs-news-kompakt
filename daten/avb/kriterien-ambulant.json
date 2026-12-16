@@ -1,0 +1,380 @@
+{
+ "sparte": "ambulant",
+ "name": "Ambulante Zusatzversicherung",
+ "version": "2026-12-16 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für ambulante Krankenzusatzversicherungen (Heilpraktiker, Sehhilfen, Vorsorge u. a. für gesetzlich Versicherte). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "typen": {
+  "janein": "true = mitversichert/erfüllt (100 Punkte), false = nicht (0 Punkte)",
+  "stufen": "eine der genannten Stufen; Punkte laut Stufe",
+  "zahl": "Betrag oder Dauer; Punkte laut Schwellen (Wert >= ab) bzw. bei weniger_besser (Wert <= bis)"
+ },
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Tarif für Erwachsene ohne Zusatzbausteine.",
+  "Beträge für zwei Jahre werden für Heilpraktiker und Vorsorge auf ein Jahr umgerechnet; Sehhilfen werden je zwei Jahre verglichen."
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "kriterien": [
+  {
+   "id": "heilpraktiker",
+   "gruppe": "umfang",
+   "frage": "Heilpraktiker und Naturheilverfahren erstattet",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "osteopathie",
+   "gruppe": "umfang",
+   "frage": "Osteopathie erstattet",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "sehhilfen",
+   "gruppe": "umfang",
+   "frage": "Brillen und Kontaktlinsen erstattet",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "lasik",
+   "gruppe": "umfang",
+   "frage": "Augenlaser-Operation (LASIK o. ä.) erstattet",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "vorsorge",
+   "gruppe": "umfang",
+   "frage": "Vorsorgeuntersuchungen über den GKV-Umfang hinaus",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "impfungen",
+   "gruppe": "umfang",
+   "frage": "Schutz- und Reiseimpfungen erstattet",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "hoergeraete",
+   "gruppe": "umfang",
+   "frage": "Zuschuss zu Hörgeräten",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "zuzahlungen",
+   "gruppe": "umfang",
+   "frage": "Gesetzliche Zuzahlungen zu Arznei-, Heil- oder Hilfsmitteln erstattet",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "auslandsreise",
+   "gruppe": "umfang",
+   "frage": "Auslandsreise-Krankenversicherung enthalten",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "heilpraktiker_betrag",
+   "gruppe": "summen",
+   "frage": "Höchstbetrag Heilpraktiker/Naturheilverfahren je Jahr (€; Zwei-Jahres-Beträge halbiert; 999999999 = unbegrenzt)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 4,
+   "schwellen": [
+    {
+     "ab": 1000,
+     "punkte": 100
+    },
+    {
+     "ab": 600,
+     "punkte": 80
+    },
+    {
+     "ab": 400,
+     "punkte": 60
+    },
+    {
+     "ab": 200,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "heilpraktiker_quote",
+   "gruppe": "summen",
+   "frage": "Erstattungsquote Heilpraktiker (%)",
+   "typ": "zahl",
+   "einheit": "%",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 100,
+     "punkte": 100
+    },
+    {
+     "ab": 90,
+     "punkte": 80
+    },
+    {
+     "ab": 80,
+     "punkte": 60
+    },
+    {
+     "ab": 70,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "sehhilfe_betrag",
+   "gruppe": "summen",
+   "frage": "Höchstbetrag Sehhilfen innerhalb von zwei Jahren (€)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 400,
+     "punkte": 100
+    },
+    {
+     "ab": 300,
+     "punkte": 80
+    },
+    {
+     "ab": 200,
+     "punkte": 60
+    },
+    {
+     "ab": 100,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "lasik_betrag",
+   "gruppe": "summen",
+   "frage": "Höchstbetrag Augenlaser insgesamt (€)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 1500,
+     "punkte": 100
+    },
+    {
+     "ab": 1000,
+     "punkte": 80
+    },
+    {
+     "ab": 500,
+     "punkte": 60
+    },
+    {
+     "ab": 1,
+     "punkte": 30
+    }
+   ]
+  },
+  {
+   "id": "vorsorge_betrag",
+   "gruppe": "summen",
+   "frage": "Höchstbetrag Vorsorge/Impfungen je Jahr (€; Zwei-Jahres-Beträge halbiert)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 300,
+     "punkte": 100
+    },
+    {
+     "ab": 200,
+     "punkte": 80
+    },
+    {
+     "ab": 100,
+     "punkte": 60
+    },
+    {
+     "ab": 1,
+     "punkte": 30
+    }
+   ]
+  },
+  {
+   "id": "wartezeit",
+   "gruppe": "ausschluesse",
+   "frage": "Wartezeit (Monate; 0 = keine)",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 3,
+     "punkte": 60
+    },
+    {
+     "bis": 8,
+     "punkte": 20
+    }
+   ],
+   "weniger_besser": true
+  },
+  {
+   "id": "ohne_gkv_vorleistung",
+   "gruppe": "ausschluesse",
+   "frage": "Leistung ohne vorherige GKV-Ablehnung bzw. -Vorleistung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "keine_sonderausschluesse",
+   "gruppe": "ausschluesse",
+   "frage": "Keine Ausschlüsse über die üblichen (Vorsatz, Sucht, Kosmetik) hinaus",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "kuendigungsverzicht",
+   "gruppe": "kunde",
+   "frage": "Verzicht auf das ordentliche Kündigungsrecht des Versicherers",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "altersrueckstellungen",
+   "gruppe": "kunde",
+   "frage": "Kalkulation mit Alterungsrückstellungen (Beitrag steigt nicht mit dem Alter)",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "beitragsrueckerstattung",
+   "gruppe": "kunde",
+   "frage": "Beitragsrückerstattung oder Leistungsfreiheitsbonus",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "online_einreichung",
+   "gruppe": "kunde",
+   "frage": "Rechnungseinreichung per App/online ausdrücklich vorgesehen",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}

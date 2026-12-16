@@ -1,0 +1,88 @@
+# Erfassung der ambulanten Krankenzusatz-Tarife für den AVB-Check.
+# Je Kriterium: (wert, fundstelle, hinweis) – wert None = offen. "?" am Ende = Zweitprüfung offen.
+# Quote in %, Beträge in €, Wartezeit in Monaten.
+# Erwachsenentarif ohne Zusatzbausteine.
+# Erzeugt daten/avb/tarife-ambulant.json.
+import json, sys, os
+O = None
+def T(**k): return k
+NA = (O, None, "nicht angegeben")
+NG = "im Bedingungswerk nicht geregelt"
+
+def basis(**kw):
+    """Alle Kriterien offen, dann die angegebenen Werte setzen; Transparenz-Standard."""
+    root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    kat = json.load(open(os.path.join(root, "daten/avb/kriterien-ambulant.json")))
+    k = {c["id"]: NA for c in kat["kriterien"]}
+    k["transparenz_ein_werk"] = (O, None, "AVB nicht gelesen")
+    k["transparenz_uebersicht"] = (O, None, "nicht geprüft")
+    k["transparenz_verstaendlich"] = ("mittel", None, None)
+    for i, v in kw.items():
+        if i not in k: sys.exit(f"unbekanntes Kriterium {i}")
+        k[i] = v
+    return k
+
+U = 999999999
+
+UNI_SRC = dict(url="https://www.universa.de/site/assets/files/133630/bedingungen-private_zusatzversicherung-ambulant-uni_med_a.pdf",
+               dokument="uniVersa Krankenversicherung a.G., Tarif uni-med|A KVB-066 (07.15) mit MB/KK 2009 und TB/KK (KVB-085 05.25)", stand="2025-05", abgerufen="2026-12-16")
+def uni(st):
+    P = "uni-med|A Ziff."
+    i = ["Komfort", "Premium", "Exklusiv"].index(st)
+    return basis(
+     heilpraktiker=(True, P + " II.1.2", None),
+     osteopathie=(True, P + " II.1.1.1", "mit Privatrezept und Qualitätsnachweis"),
+     sehhilfen=(True, P + " II.3.2", None),
+     lasik=(True, P + " II.4.2", "ab 3. Versicherungsjahr, einmal je Auge"),
+     vorsorge=(True, P + " II.2.1 a", None),
+     impfungen=(True, P + " II.2.1 b", "gemeinsamer Höchstbetrag mit Vorsorge"),
+     hoergeraete=(False, None, NG),
+     zuzahlungen=(False, None, NG),
+     auslandsreise=(False, None, "keine eigene Reisekrankenversicherung"),
+     heilpraktiker_betrag=([300, 600, 900][i], P + " II.1.2", "%s € in zwei Kalenderjahren" % ["600", "1.200", "1.800"][i]),
+     heilpraktiker_quote=([50, 70, 90][i], P + " II.1.2", None),
+     sehhilfe_betrag=([200, 250, 300][i], P + " II.3.2", "100 %"),
+     lasik_betrag=([500, 1000, 1500][i], P + " II.4.2", "nach dem 4. Versicherungsjahr; vorher die Hälfte"),
+     vorsorge_betrag=([62, 125, 187][i], P + " II.2.2", "%s € in zwei Jahren inkl. Impfungen" % ["125", "250", "375"][i]),
+     wartezeit=(3, "TB/KK § 3 Abs. 2", "allgemeine Wartezeit, entfällt bei Unfall"),
+     ohne_gkv_vorleistung=(True, P + " II.2.1", "Vorsorge nach GKV-Vorleistung, sonst keine Vorleistung nötig"),
+     keine_sonderausschluesse=(False, P + " II.1.1.3", "Psychotherapie und zahlreiche Mittel ausgeschlossen"),
+     kuendigungsverzicht=(True, "TB/KK § 14 Abs. 2.1", "frühestens zum Ende der Vertragsdauer?"),
+     altersrueckstellungen=(True, "TB/KK § 8 Abs. 2", None),
+     beitragsrueckerstattung=(True, "TB/KK § 4 Abs. 9", "erfolgsabhängig"),
+     online_einreichung=(False, None, NG),
+     transparenz_ein_werk=(False, None, "Tarif plus MB/KK und TB/KK"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+TARIFE = [
+ T(id="universa-ambulant-uni-med-a-komfort", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-med|A", tarif="uni-med|A Komfort", stufe="basis", quelle=UNI_SRC, k=uni("Komfort")),
+ T(id="universa-ambulant-uni-med-a-premium", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-med|A", tarif="uni-med|A Premium", stufe="komfort", quelle=UNI_SRC, k=uni("Premium")),
+ T(id="universa-ambulant-uni-med-a-exklusiv", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-med|A", tarif="uni-med|A Exklusiv", stufe="premium", quelle=UNI_SRC, k=uni("Exklusiv")),
+]
+
+def wandle(k):
+    out = {}
+    for kid, (w, f, h) in k.items():
+        e = {}
+        if w == "entfaellt": e["entfaellt"] = True; w = None
+        e["wert"] = w
+        if f:
+            if f.endswith("?"): e["pruefen"] = True; f = f[:-1]
+            e["fundstelle"] = f
+        if h:
+            if h.endswith("?"): e["pruefen"] = True; h = h[:-1]
+            e["hinweis"] = h
+        out[kid] = e
+    return out
+
+root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+kat = json.load(open(os.path.join(root, "daten/avb/kriterien-ambulant.json")))
+ids = {k["id"] for k in kat["kriterien"]}
+res = []
+for t in TARIFE:
+    miss = ids - set(t["k"]); extra = set(t["k"]) - ids
+    if miss or extra: sys.exit(f"{t['id']}: fehlt {miss} zuviel {extra}")
+    d = {k: v for k, v in t.items() if k != "k"}
+    d["sparte"] = "ambulant"; d["kriterien"] = wandle(t["k"])
+    res.append(d)
+json.dump({"sparte": "ambulant", "stand": "2026-12-16", "tarife": res}, open(os.path.join(root, "daten/avb/tarife-ambulant.json"), "w"), ensure_ascii=False, indent=1)
+print(len(res), "Tarife")
