@@ -154,6 +154,32 @@ def gor(st):
      kinder_option=(False, P, "nur Familienbonus bei Antrag; Geburt als Nachversicherungsanlass"),
      transparenz_ein_werk=(True, None, "ein Bedingungswerk Teil A/B für alle Tarife"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+WUER_SRC = dict(url="https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/altersvorsorge_und_bu/Risiko_Kompakt_Premium.pdf", dokument="Württembergische Risikoversicherung Kompakt/Premium – Allgemeine Bedingungen (LN019 – 21959)", stand="2025-01", abgerufen="2026-12-16")
+
+def wuer(p):
+    P = "Bed. LN019"
+    return basis(
+     vorgezogene_leistung=(p, P + " § 1 Abs. 3", "nur Premium" if p else None),
+     nachversicherung_ereignis=(True, P + " § 15", "bis Alter 50"),
+     nachversicherung_summe=(50000, P + " § 15", "je Ereignis max. 50.000 € bzw. 100 %, insgesamt 250.000 €"),
+     nachversicherung_ohne_anlass=(False, P, NG),
+     verlaengerung_ohne_gp=(p, P + " § 16", "bis 15 Jahre, Gesamtlaufzeit 45, Endalter 70" if p else None),
+     umtausch=(p, P + " § 17", "Umtausch in Rentenversicherung" if p else None),
+     sofortschutz=(False, P, NG), weltweit=(False, P, NG),
+     summe_fallend_waehlbar=(False, P, NG), verbundene_leben=(True, P + " § 1 Abs. 2", "Partnerbaustein"),
+     laufzeit_max=(45, P + " § 16", None), endalter=(70, P + " § 16", None),
+     suizid_karenz=(36, P + " § 24", None),
+     krieg_passiv=(True, P + " § 23", None),
+     terror=(False, P + " § 23", "kein eigener Terror-Einschluss, ABC-Ausschluss?"),
+     ruecktritt_frist=(5, P + " § 21", "10 Jahre bei Vorsatz/Arglist?"),
+     keine_gefahrerhoehung=(False, P + " § 22", "Rauchbeginn anzeigepflichtig, sonst nur 1/4 der Leistung"),
+     beitragsstundung=(False, P, NG), verzicht_163=(False, P, NG),
+     raucher_umstellung=(True, P + " § 22 Abs. 8", None),
+     auszahlung_schnell=(True, P + " § 5", "Entscheidung binnen 10 Arbeitstagen"),
+     beitragsdynamik=(False, P, NG),
+     kinder_option=(p, P + " § 1 Abs. 4", "+25.000 € bei Geburt" if p else None),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk für Kompakt und Premium"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="cosmosdirekt-risikoleben-basis", gesellschaft="cosmos-leben", anbieter="CosmosDirekt", produkt="Risikolebensversicherung", tarif="Basis", stufe="basis", quelle=COS_SRC, k=cos("basis")),
  T(id="cosmosdirekt-risikoleben-comfort", gesellschaft="cosmos-leben", anbieter="CosmosDirekt", produkt="Risikolebensversicherung", tarif="Comfort", stufe="komfort", quelle=COS_SRC, k=cos("comfort")),
@@ -167,6 +193,8 @@ TARIFE = [
  T(id="gothaer-risikoleben-basis", gesellschaft="gothaer-leben-ag", anbieter="BarmeniaGothaer", produkt="Gothaer Risikolebensversicherung", tarif="Basis", stufe="basis", quelle=GOR_SRC, k=gor("basis")),
  T(id="gothaer-risikoleben-komfort", gesellschaft="gothaer-leben-ag", anbieter="BarmeniaGothaer", produkt="Gothaer Risikolebensversicherung", tarif="Plus", stufe="komfort", quelle=GOR_SRC, k=gor("komfort")),
  T(id="gothaer-risikoleben-premium", gesellschaft="gothaer-leben-ag", anbieter="BarmeniaGothaer", produkt="Gothaer Risikolebensversicherung", tarif="Premium", stufe="premium", quelle=GOR_SRC, k=gor("premium")),
+ T(id="wuerttembergische-risikoleben-kompakt", gesellschaft="wurttembergische-leben", anbieter="Württembergische", produkt="Risikoversicherung", tarif="Kompakt", stufe="basis", quelle=WUER_SRC, k=wuer(False)),
+ T(id="wuerttembergische-risikoleben-premium", gesellschaft="wurttembergische-leben", anbieter="Württembergische", produkt="Risikoversicherung", tarif="Premium", stufe="premium", quelle=WUER_SRC, k=wuer(True)),
 ]
 
 def wandle(k):
