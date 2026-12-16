@@ -1,0 +1,418 @@
+{
+ "sparte": "sterbegeld",
+ "name": "Sterbegeld",
+ "version": "2026-12-16 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die Sterbegeldversicherung (lebenslange Todesfallversicherung zur Bestattungsvorsorge). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "typen": {
+  "janein": "true = mitversichert/erfüllt (100 Punkte), false = nicht (0 Punkte)",
+  "stufen": "eine der genannten Stufen; Punkte laut Stufe",
+  "zahl": "Betrag oder Dauer; Punkte laut Schwellen (Wert >= ab) bzw. bei weniger_besser (Wert <= bis)"
+ },
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Grundtarif; zubuchbare Bausteine (z. B. Unfall-Zusatz gegen Mehrbeitrag) zählen als nicht enthalten.",
+  "Summen und Alter: höchster bzw. günstigster Wert des Tarifs laut Produktinformation.",
+  "Lebenslange Beitragszahlung wird mit 999 eingetragen."
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "kriterien": [
+  {
+   "id": "unfall_sofort",
+   "gruppe": "umfang",
+   "frage": "Bei Unfalltod volle Leistung ab Versicherungsbeginn (auch in der Wartezeit)",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "staffel_wartezeit",
+   "gruppe": "umfang",
+   "frage": "Bei Tod in der Wartezeit mindestens Beitragsrückzahlung oder gestaffelte Leistung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "unfall_doppelt",
+   "gruppe": "umfang",
+   "frage": "Doppelte Leistung bei Unfalltod im Tarif enthalten",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "weltweit",
+   "gruppe": "umfang",
+   "frage": "Versicherungsschutz weltweit ohne Einschränkung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "ueberfuehrung",
+   "gruppe": "umfang",
+   "frage": "Überführung/Rückholung aus dem Ausland mitversichert oder als Service enthalten",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "bestattungsservice",
+   "gruppe": "umfang",
+   "frage": "Bestattungsvorsorge-Service (Hinterlegung von Wünschen, Bestatter-Netzwerk, Assistance) enthalten",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "ohne_gesundheitsfragen",
+   "gruppe": "umfang",
+   "frage": "Abschluss ohne Gesundheitsfragen möglich",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "pflege_vorziehen",
+   "gruppe": "umfang",
+   "frage": "Vorgezogene Auszahlung oder Beitragsbefreiung bei Pflegebedürftigkeit bzw. schwerer Krankheit",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "versicherungssumme",
+   "gruppe": "summen",
+   "frage": "Höchste versicherbare Sterbegeldsumme",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 4,
+   "schwellen": [
+    {
+     "ab": 20000,
+     "punkte": 100
+    },
+    {
+     "ab": 15000,
+     "punkte": 80
+    },
+    {
+     "ab": 12500,
+     "punkte": 60
+    },
+    {
+     "ab": 10000,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "eintrittsalter",
+   "gruppe": "summen",
+   "frage": "Höchstes Eintrittsalter",
+   "typ": "zahl",
+   "einheit": "Jahre",
+   "gewicht": 4,
+   "schwellen": [
+    {
+     "ab": 85,
+     "punkte": 100
+    },
+    {
+     "ab": 80,
+     "punkte": 80
+    },
+    {
+     "ab": 75,
+     "punkte": 60
+    },
+    {
+     "ab": 70,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "wartezeit",
+   "gruppe": "summen",
+   "frage": "Wartezeit bis zur vollen Leistung bei natürlichem Tod (Monate, 0 = keine)",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 5,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 6,
+     "punkte": 80
+    },
+    {
+     "bis": 12,
+     "punkte": 60
+    },
+    {
+     "bis": 24,
+     "punkte": 40
+    },
+    {
+     "bis": 36,
+     "punkte": 20
+    }
+   ],
+   "mindest": {
+    "bis": 36,
+    "text": "Wartezeit höchstens 36 Monate"
+   }
+  },
+  {
+   "id": "beitragsende_alter",
+   "gruppe": "summen",
+   "frage": "Alter, ab dem spätestens keine Beiträge mehr zu zahlen sind (999 = lebenslang)",
+   "typ": "zahl",
+   "einheit": "Jahre",
+   "gewicht": 3,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 85,
+     "punkte": 100
+    },
+    {
+     "bis": 90,
+     "punkte": 70
+    },
+    {
+     "bis": 100,
+     "punkte": 40
+    },
+    {
+     "bis": 998,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "mindestsumme",
+   "gruppe": "summen",
+   "frage": "Niedrigste wählbare Versicherungssumme",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 1,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 1000,
+     "punkte": 100
+    },
+    {
+     "bis": 2500,
+     "punkte": 60
+    },
+    {
+     "bis": 5000,
+     "punkte": 30
+    }
+   ]
+  },
+  {
+   "id": "suizid_karenz",
+   "gruppe": "ausschluesse",
+   "frage": "Karenzzeit bei Selbsttötung (Monate)",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 3,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 12,
+     "punkte": 80
+    },
+    {
+     "bis": 24,
+     "punkte": 60
+    },
+    {
+     "bis": 36,
+     "punkte": 30
+    }
+   ]
+  },
+  {
+   "id": "krieg_passiv",
+   "gruppe": "ausschluesse",
+   "frage": "Tod durch Kriegsereignisse im Ausland bei passiver Beteiligung mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "terror",
+   "gruppe": "ausschluesse",
+   "frage": "Terroranschläge und ABC-Ereignisse nicht oder nur eingeschränkt ausgeschlossen",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "keine_vorerkrankung_ausschluss",
+   "gruppe": "ausschluesse",
+   "frage": "Kein Leistungsausschluss für bei Abschluss bekannte Vorerkrankungen nach Ablauf der Wartezeit",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "abtretung_bestatter",
+   "gruppe": "kunde",
+   "frage": "Abtretung oder Bezugsrecht zugunsten eines Bestatters bzw. Treuhand ausdrücklich möglich",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "beitragspause",
+   "gruppe": "kunde",
+   "frage": "Beitragspause oder Stundung bei finanziellen Engpässen möglich",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "erhoehung_ohne_gp",
+   "gruppe": "kunde",
+   "frage": "Erhöhung der Summe (z. B. Dynamik) ohne erneute Gesundheitsprüfung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "ueberschuss",
+   "gruppe": "kunde",
+   "frage": "Überschussbeteiligung erhöht die Leistung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "schnelle_auszahlung",
+   "gruppe": "kunde",
+   "frage": "Zugesagte schnelle Auszahlung (z. B. innerhalb weniger Tage)",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "rueckkauf_garantie",
+   "gruppe": "kunde",
+   "frage": "Garantierter Rückkaufswert bzw. beitragsfreie Summe ab Jahr (weniger = früher)",
+   "typ": "zahl",
+   "einheit": "Jahre",
+   "gewicht": 1,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 1,
+     "punkte": 100
+    },
+    {
+     "bis": 3,
+     "punkte": 60
+    },
+    {
+     "bis": 5,
+     "punkte": 30
+    }
+   ]
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}

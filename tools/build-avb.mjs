@@ -34,7 +34,7 @@ function punkte(k, e) {
 const mindestOk = (k, e) => {
   if (!k.mindest || !e || e.wert == null) return null;
   if (e.entfaellt) return false;
-  return 'ab' in k.mindest ? e.wert >= k.mindest.ab : e.wert === k.mindest.wert;
+  return 'ab' in k.mindest ? e.wert >= k.mindest.ab : 'bis' in k.mindest ? e.wert <= k.mindest.bis : e.wert === k.mindest.wert;
 };
 const klasseVon = (kat, score) => kat.klassen.find(c => score >= c.ab).name;
 
@@ -208,7 +208,7 @@ const startSeite = (daten) => {
 <div class="vsp-grid">
 ${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Bester Score: ${s.tarife[0]?.bewertung.score ?? '–'} (${esc(s.tarife[0] ? `${s.tarife[0].anbieter} ${s.tarife[0].tarif}` : '–')})</p></a>`).join('\n')}
 <a class="scard" href="anbieter/"><h2>Anbieter-Score</h2><p>Welcher Versicherer hat über alle Sparten die stärksten Bedingungen?</p><p class="meta">Platz 1: ${esc(daten.anbieter?.[0] ? `${daten.anbieter[0].name} (${daten.anbieter[0].score})` : '–')}</p></a>
-<div class="scard"><h2>Als Nächstes</h2><p>Weitere Kfz-Tarife; danach Sterbegeld, Risikoleben, Berufsunfähigkeit und Kranken.</p></div>
+<div class="scard"><h2>Als Nächstes</h2><p>Weitere Sterbegeld-Tarife; danach Risikoleben, Berufsunfähigkeit und Kranken.</p></div>
 </div>
 <h2 id="methode">So bewerten wir</h2>
 <p>Jede Sparte hat einen Katalog von rund 30 bis 40 Kriterien in fünf Gruppen. Jedes Kriterium bekommt 0 bis 100 Punkte, gemessen an der besten Regelung im Markt; Referenz für den Marktstandard sind die GDV-Musterbedingungen. Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert.</p>

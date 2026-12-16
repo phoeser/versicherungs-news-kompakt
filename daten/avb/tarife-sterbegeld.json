@@ -1,0 +1,1424 @@
+{
+ "sparte": "sterbegeld",
+ "stand": "2026-12-16",
+ "tarife": [
+  {
+   "id": "allianz-sterbegeld-bestattungsschutzbrief",
+   "gesellschaft": "allianz-leben",
+   "anbieter": "Allianz",
+   "produkt": "BestattungsSchutzbrief",
+   "tarif": "BestattungsSchutzbrief",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.allianz.de/vorsorge/sterbegeldversicherung/",
+    "dokument": "Allianz BestattungsSchutzbrief: Produktseite allianz.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "Sofortleistung bei Unfalltod"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "eingezahlte Beiträge werden ausgezahlt"
+    },
+    "unfall_doppelt": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "doppeltes Gesamtkapital bei Unfalltod"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ueberfuehrung": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "Rückholung bei Tod im Ausland bis 20.000 € (innerhalb 45 Tagen Aufenthalt)"
+    },
+    "bestattungsservice": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "Bestattungsberatung rund um die Uhr, Behördengänge, Trauerbegleitung"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "Produktseite"
+    },
+    "pflege_vorziehen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "versicherungssumme": {
+     "wert": 20000,
+     "fundstelle": "Produktseite"
+    },
+    "eintrittsalter": {
+     "wert": 80,
+     "fundstelle": "Produktseite",
+     "hinweis": "abgekürzte Beitragszahlung 35–80, lebenslang 35–75"
+    },
+    "wartezeit": {
+     "wert": 12,
+     "fundstelle": "Produktseite",
+     "hinweis": "bei Einmalbeitrag 6 Monate"
+    },
+    "beitragsende_alter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mindestsumme": {
+     "wert": 3000,
+     "fundstelle": "Produktseite"
+    },
+    "suizid_karenz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "keine Gesundheitsprüfung"
+    },
+    "abtretung_bestatter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragspause": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "pruefen": true,
+     "hinweis": "Dynamik 3 % jährlich, ohne Gesundheitsprüfung"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "Produktseite"
+    },
+    "schnelle_auszahlung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Eckdaten auf der Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "lv1871-sterbegeld-basis",
+   "gesellschaft": "lebensversicherung-von-1871",
+   "anbieter": "LV 1871",
+   "produkt": "Bestattungsvorsorge",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.lv1871.de/sterbegeldversicherung/",
+    "dokument": "LV 1871 Bestattungsvorsorge Basis/Comfort Plus/Premium: Tarifvergleich lv1871.de (Produktübersichten shop.lv1871.de)",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "volle Summe auch in der Wartezeit"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "gestaffelte Leistung bis zur vollen Leistung"
+    },
+    "unfall_doppelt": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "nicht im Tarif genannt"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ueberfuehrung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "bestattungsservice": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich"
+    },
+    "pflege_vorziehen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "versicherungssumme": {
+     "wert": 12500,
+     "fundstelle": "Tarifvergleich"
+    },
+    "eintrittsalter": {
+     "wert": 95,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "40 bis 95 Jahre"
+    },
+    "wartezeit": {
+     "wert": 24,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "volle Leistung je nach Eintrittsalter nach 24–36 Monaten"
+    },
+    "beitragsende_alter": {
+     "wert": 90,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "oder lebenslang"
+    },
+    "mindestsumme": {
+     "wert": 1500,
+     "fundstelle": "Tarifvergleich"
+    },
+    "suizid_karenz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "kein Ausschluss von Krankheiten"
+    },
+    "abtretung_bestatter": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "Bestatter als Bezugsberechtigter (Direktleistung)"
+    },
+    "beitragspause": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich"
+    },
+    "ueberschuss": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schnelle_auszahlung": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "pruefen": true,
+     "hinweis": "Auszahlung sofort an den Bezugsberechtigten"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich und Produktübersichten"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "lv1871-sterbegeld-comfort-plus",
+   "gesellschaft": "lebensversicherung-von-1871",
+   "anbieter": "LV 1871",
+   "produkt": "Bestattungsvorsorge",
+   "tarif": "Comfort Plus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.lv1871.de/sterbegeldversicherung/",
+    "dokument": "LV 1871 Bestattungsvorsorge Basis/Comfort Plus/Premium: Tarifvergleich lv1871.de (Produktübersichten shop.lv1871.de)",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "volle Summe auch in der Wartezeit"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "gestaffelte Leistung bis zur vollen Leistung"
+    },
+    "unfall_doppelt": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "nicht im Tarif genannt"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ueberfuehrung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "bestattungsservice": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich"
+    },
+    "pflege_vorziehen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "versicherungssumme": {
+     "wert": 12500,
+     "fundstelle": "Tarifvergleich"
+    },
+    "eintrittsalter": {
+     "wert": 95,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "40 bis 95 Jahre"
+    },
+    "wartezeit": {
+     "wert": 12,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "volle Leistung je nach Eintrittsalter nach 12–36 Monaten"
+    },
+    "beitragsende_alter": {
+     "wert": 90,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "oder lebenslang"
+    },
+    "mindestsumme": {
+     "wert": 1500,
+     "fundstelle": "Tarifvergleich"
+    },
+    "suizid_karenz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "kein Ausschluss von Krankheiten"
+    },
+    "abtretung_bestatter": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "Bestatter als Bezugsberechtigter (Direktleistung)"
+    },
+    "beitragspause": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "pruefen": true,
+     "hinweis": "Beitragsdynamik 3 % optional"
+    },
+    "ueberschuss": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schnelle_auszahlung": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "pruefen": true,
+     "hinweis": "Auszahlung sofort an den Bezugsberechtigten"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich und Produktübersichten"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "lv1871-sterbegeld-premium",
+   "gesellschaft": "lebensversicherung-von-1871",
+   "anbieter": "LV 1871",
+   "produkt": "Bestattungsvorsorge",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.lv1871.de/sterbegeldversicherung/",
+    "dokument": "LV 1871 Bestattungsvorsorge Basis/Comfort Plus/Premium: Tarifvergleich lv1871.de (Produktübersichten shop.lv1871.de)",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "volle Summe auch in der Wartezeit"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "gestaffelte Leistung bis zur vollen Leistung"
+    },
+    "unfall_doppelt": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "nicht im Tarif genannt"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ueberfuehrung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "bestattungsservice": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich"
+    },
+    "pflege_vorziehen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "versicherungssumme": {
+     "wert": 12500,
+     "fundstelle": "Tarifvergleich"
+    },
+    "eintrittsalter": {
+     "wert": 95,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "40 bis 95 Jahre"
+    },
+    "wartezeit": {
+     "wert": 12,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "volle Leistung je nach Eintrittsalter nach 12–36 Monaten"
+    },
+    "beitragsende_alter": {
+     "wert": 95,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "oder lebenslang"
+    },
+    "mindestsumme": {
+     "wert": 1500,
+     "fundstelle": "Tarifvergleich"
+    },
+    "suizid_karenz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "kein Ausschluss von Krankheiten"
+    },
+    "abtretung_bestatter": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "Bestatter als Bezugsberechtigter (Direktleistung)"
+    },
+    "beitragspause": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "pruefen": true,
+     "hinweis": "Beitragsdynamik 3 % optional"
+    },
+    "ueberschuss": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schnelle_auszahlung": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "pruefen": true,
+     "hinweis": "Auszahlung sofort an den Bezugsberechtigten"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich und Produktübersichten"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ruv-sterbegeld",
+   "gesellschaft": "r-und-v-lebensversicherung-ag",
+   "anbieter": "R+V",
+   "produkt": "Sterbegeldversicherung",
+   "tarif": "Sterbegeld",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.ruv.de/sterbegeldversicherung",
+    "dokument": "R+V Sterbegeldversicherung: Produktseite ruv.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "Tod innerhalb eines Jahres nach dem Unfall"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "Beitragsrückerstattung"
+    },
+    "unfall_doppelt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ueberfuehrung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "bestattungsservice": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "Produktseite"
+    },
+    "pflege_vorziehen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "versicherungssumme": {
+     "wert": 15000,
+     "fundstelle": "Produktseite"
+    },
+    "eintrittsalter": {
+     "wert": 75,
+     "fundstelle": "Produktseite",
+     "hinweis": "40 bis 75 Jahre"
+    },
+    "wartezeit": {
+     "wert": 18,
+     "fundstelle": "Produktseite"
+    },
+    "beitragsende_alter": {
+     "wert": 85,
+     "fundstelle": "Produktseite",
+     "hinweis": "Dauer 5 bis 25 Jahre, längstens bis 85"
+    },
+    "mindestsumme": {
+     "wert": 1000,
+     "fundstelle": "Produktseite"
+    },
+    "suizid_karenz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "Abschluss auch mit vorhandener Krankheit"
+    },
+    "abtretung_bestatter": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "Bestattungsinstitut als Bezugsberechtigter möglich"
+    },
+    "beitragspause": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "erhöht das garantierte Sterbegeld"
+    },
+    "schnelle_auszahlung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Eckdaten auf der Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-sterbegeld-senior-care",
+   "gesellschaft": "hansemerkur-leben",
+   "anbieter": "HanseMerkur",
+   "produkt": "Sterbegeldversicherung",
+   "tarif": "Senior Care",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://hansemerkur.de/sterbegeldversicherung",
+    "dokument": "HanseMerkur Senior Care: Produktseite hansemerkur.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "keine Wartezeit bei Unfalltod"
+    },
+    "staffel_wartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "unfall_doppelt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ueberfuehrung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "bestattungsservice": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "Produktseite"
+    },
+    "pflege_vorziehen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "versicherungssumme": {
+     "wert": 20000,
+     "fundstelle": "Produktseite"
+    },
+    "eintrittsalter": {
+     "wert": 80,
+     "fundstelle": "Produktseite",
+     "hinweis": "40 bis 80 Jahre"
+    },
+    "wartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragsende_alter": {
+     "wert": 85,
+     "fundstelle": "Produktseite"
+    },
+    "mindestsumme": {
+     "wert": 3000,
+     "fundstelle": "Produktseite"
+    },
+    "suizid_karenz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abtretung_bestatter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragspause": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "pruefen": true,
+     "hinweis": "Beitragsbefreiung ganz/teilweise oder Herabsetzung"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "Verrechnung mit dem Beitrag"
+    },
+    "schnelle_auszahlung": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "pruefen": true,
+     "hinweis": "direkt nach Einreichen der Sterbeurkunde"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Eckdaten auf der Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wuerttembergische-sterbegeld",
+   "gesellschaft": "wurttembergische-leben",
+   "anbieter": "Württembergische",
+   "produkt": "Sterbegeldversicherung",
+   "tarif": "Sterbegeld",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/zukunft/sterbegeldversicherung-bestattungsvorsorge/",
+    "dokument": "Württembergische Sterbegeldversicherung: Produktseite wuerttembergische.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "Beitragserstattung"
+    },
+    "unfall_doppelt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "lebenslang und weltweit"
+    },
+    "ueberfuehrung": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "Überführung nach Deutschland bis zur garantierten Todesfallleistung"
+    },
+    "bestattungsservice": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "Produktseite"
+    },
+    "pflege_vorziehen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "versicherungssumme": {
+     "wert": 20000,
+     "fundstelle": "Produktseite"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 36,
+     "fundstelle": "Produktseite"
+    },
+    "beitragsende_alter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mindestsumme": {
+     "wert": 3500,
+     "fundstelle": "Produktseite"
+    },
+    "suizid_karenz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "keine Gesundheitsfragen"
+    },
+    "abtretung_bestatter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragspause": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ueberschuss": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schnelle_auszahlung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Eckdaten auf der Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ideal-sterbegeld-pur",
+   "gesellschaft": "ideal-leben",
+   "anbieter": "IDEAL",
+   "produkt": "IDEAL SterbeGeld",
+   "tarif": "pur",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.ideal-versicherung.de/idam2.0/Dokumente/Produkte/ISG/Flyer_IDEAL_SterbeGeld.pdf",
+    "dokument": "IDEAL SterbeGeld (pur, pur+, original): Produktflyer mit Vergleichstabelle",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "sofortiger Schutz bei Unfalltod"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "Erstattung gezahlter Beiträge"
+    },
+    "unfall_doppelt": {
+     "wert": false,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "nicht enthalten"
+    },
+    "weltweit": {
+     "wert": false,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "nur Unfalltod weltweit"
+    },
+    "ueberfuehrung": {
+     "wert": false,
+     "fundstelle": "Flyer Vergleichstabelle"
+    },
+    "bestattungsservice": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle"
+    },
+    "pflege_vorziehen": {
+     "wert": false,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "nicht enthalten"
+    },
+    "versicherungssumme": {
+     "wert": 15000,
+     "fundstelle": "Flyer Vergleichstabelle"
+    },
+    "eintrittsalter": {
+     "wert": 85,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "40 bis 85 Jahre"
+    },
+    "wartezeit": {
+     "wert": 36,
+     "fundstelle": "Flyer Vergleichstabelle"
+    },
+    "beitragsende_alter": {
+     "wert": 999,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "abgekürzt mind. 10 Jahre oder lebenslang"
+    },
+    "mindestsumme": {
+     "wert": 2000,
+     "fundstelle": "Flyer Vergleichstabelle"
+    },
+    "suizid_karenz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abtretung_bestatter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragspause": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "Erhöhung alle 3 Jahre ohne neue Wartezeit"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "Sofortrabatt"
+    },
+    "schnelle_auszahlung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Vergleichstabelle im Flyer"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ideal-sterbegeld-pur-plus",
+   "gesellschaft": "ideal-leben",
+   "anbieter": "IDEAL",
+   "produkt": "IDEAL SterbeGeld",
+   "tarif": "pur+",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.ideal-versicherung.de/idam2.0/Dokumente/Produkte/ISG/Flyer_IDEAL_SterbeGeld.pdf",
+    "dokument": "IDEAL SterbeGeld (pur, pur+, original): Produktflyer mit Vergleichstabelle",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "sofortiger Schutz bei Unfalltod"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "Erstattung gezahlter Beiträge"
+    },
+    "unfall_doppelt": {
+     "wert": false,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "nur optional gegen Mehrbeitrag"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "pruefen": true,
+     "hinweis": "Auslandsschutz"
+    },
+    "ueberfuehrung": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "Rückholung bis 5.200 € Europa, 10.300 € außerhalb"
+    },
+    "bestattungsservice": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle"
+    },
+    "pflege_vorziehen": {
+     "wert": false,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "Beitragsbefreiung ab Pflegegrad 4 nur optional"
+    },
+    "versicherungssumme": {
+     "wert": 15000,
+     "fundstelle": "Flyer Vergleichstabelle"
+    },
+    "eintrittsalter": {
+     "wert": 85,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "40 bis 85 Jahre"
+    },
+    "wartezeit": {
+     "wert": 36,
+     "fundstelle": "Flyer Vergleichstabelle"
+    },
+    "beitragsende_alter": {
+     "wert": 999,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "abgekürzt mind. 10 Jahre oder lebenslang"
+    },
+    "mindestsumme": {
+     "wert": 2000,
+     "fundstelle": "Flyer Vergleichstabelle"
+    },
+    "suizid_karenz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abtretung_bestatter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragspause": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "500 € alle 3 Jahre"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "Sofortrabatt"
+    },
+    "schnelle_auszahlung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Vergleichstabelle im Flyer"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ideal-sterbegeld-original",
+   "gesellschaft": "ideal-leben",
+   "anbieter": "IDEAL",
+   "produkt": "IDEAL SterbeGeld",
+   "tarif": "original",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.ideal-versicherung.de/idam2.0/Dokumente/Produkte/ISG/Flyer_IDEAL_SterbeGeld.pdf",
+    "dokument": "IDEAL SterbeGeld (pur, pur+, original): Produktflyer mit Vergleichstabelle",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "sofortiger Schutz bei Unfalltod"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "Staffel 25/50/75 % ab Monat 10"
+    },
+    "unfall_doppelt": {
+     "wert": false,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "nur optional gegen Mehrbeitrag"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "pruefen": true,
+     "hinweis": "Auslandsschutz"
+    },
+    "ueberfuehrung": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "Rückholung bis 5.200 € Europa, 10.300 € außerhalb"
+    },
+    "bestattungsservice": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle"
+    },
+    "pflege_vorziehen": {
+     "wert": false,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "Beitragsbefreiung ab Pflegegrad 4 nur optional"
+    },
+    "versicherungssumme": {
+     "wert": 15000,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "Einmalbeitrag bis 20.000 €"
+    },
+    "eintrittsalter": {
+     "wert": 85,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "40 bis 85 Jahre"
+    },
+    "wartezeit": {
+     "wert": 18,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "volle Leistung ab Monat 19 (Staffel)"
+    },
+    "beitragsende_alter": {
+     "wert": 90,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "abgekürzt mind. 10 Jahre, max. bis 90"
+    },
+    "mindestsumme": {
+     "wert": 2000,
+     "fundstelle": "Flyer Vergleichstabelle"
+    },
+    "suizid_karenz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abtretung_bestatter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragspause": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "500 € alle 3 Jahre"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "Flyer Vergleichstabelle",
+     "hinweis": "Bonussumme"
+    },
+    "schnelle_auszahlung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Vergleichstabelle im Flyer"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "cosmosdirekt-sterbegeld",
+   "gesellschaft": "cosmos-leben",
+   "anbieter": "CosmosDirekt",
+   "produkt": "Sterbegeldversicherung",
+   "tarif": "CRS.85",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.cosmosdirekt.de/sterbegeldversicherung/",
+    "dokument": "CosmosDirekt Sterbegeldversicherung (Tarif CRS.85): Produkt- und Vergleichsseite cosmosdirekt.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "volle Summe auch in der Wartezeit"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "gezahlte Beiträge"
+    },
+    "unfall_doppelt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ueberfuehrung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "bestattungsservice": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "Produktseite"
+    },
+    "pflege_vorziehen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "versicherungssumme": {
+     "wert": 15000,
+     "fundstelle": "Produktseite"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 24,
+     "fundstelle": "Produktseite"
+    },
+    "beitragsende_alter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mindestsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "suizid_karenz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abtretung_bestatter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragspause": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "Sofortrabatt"
+    },
+    "schnelle_auszahlung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Eckdaten auf der Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
