@@ -295,6 +295,43 @@ def uelt():
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+ARAGT_SRC = dict(url="https://www.arag.de/tierversicherung/hundehaftpflicht/",
+               dokument="ARAG Hundehaftpflicht: Tariftabelle Basis/Komfort/Premium auf arag.de + Bedingungen arag-bedingungen-phv-thv.pdf", stand="2026", abgerufen="2026-12-16")
+def aragt(st):
+    b, k = st == "basis", st == "komfort"
+    S = lambda x, y, z: x if b else (y if k else z)
+    return {
+     "mietsach_immobilie": (True, "Tariftabelle", "gemietete private Räumlichkeiten"),
+     "mietsach_beweglich": (not b, "Tariftabelle", S("nicht enthalten", "bis 100.000 €", "unbegrenzt")),
+     "fremdhueter": (O, None, "nicht in der Tabelle"),
+     "welpen": (True, "Produktseite", "bis 1,5 Jahre ohne Anmeldung"),
+     "deckschaden_ungewollt": (True, "Tariftabelle", None),
+     "deckschaden_gewollt": (True, "Tariftabelle", None),
+     "flurschaden": (O, None, "nicht in der Tabelle"),
+     "leinenzwang": (True, "Tariftabelle", "Führen ohne Leine oder Maulkorb"),
+     "hundesport": (True, "Tariftabelle", "Lehrgänge, Prüfungen, Schauen, Turniere"),
+     "forderungsausfall": (O, None, "nicht in der Tabelle"),
+     "allmaehlichkeit": (O, None, "nicht in der Tabelle"),
+     "gefaelligkeit": (O, None, "nicht in der Tabelle"),
+     "tierarzt_fremd": (O, None, S(None, None, "Eigenschäden bei Fremdschäden bis 10.000 €")),
+     "deckungssumme": (S(10, 15, 20), "Tariftabelle", S("10 Mio. € pauschal", "Personen 15, Sach/Vermögen 20 Mio. €", "Personen 20, Sach/Vermögen 30 Mio. €")),
+     "mietsach_summe": (O, None, "keine Summe angegeben"),
+     "ausland": (O, None, "vorübergehender Aufenthalt, Dauer nicht angegeben"),
+     "selbstbeteiligung": (0, "Produktseite", "0, 150 oder 250 € wählbar"),
+     "listenhunde": (O, None, "nicht angegeben"),
+     "vorsatz_dritter": (O, None, "nicht angegeben"),
+     "haftung_angehoerige": (O, None, "nicht angegeben"),
+     "nutztier": (True, "Tariftabelle", "gelegentliche nicht berufliche Nutzung"),
+     "innovationsklausel": (O, None, "nicht angegeben"),
+     "besserstellung": (O, None, "nicht angegeben"),
+     "kuendigungsverzicht": (O, None, "nicht angegeben"),
+     "vorsorge": (O, None, "nicht angegeben"),
+     "mehrere_hunde": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk PHV/THV"),
+     "transparenz_uebersicht": (True, None, "Tariftabelle auf arag.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="alte-leipziger-tierhalter-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al(False)),
  T(id="alte-leipziger-tierhalter-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al(True)),
@@ -310,6 +347,9 @@ TARIFE = [
  T(id="sv-tierhalter-komfort", gesellschaft="sv-sparkassenversicherung-gebaudeversicherung", anbieter="SV SparkassenVersicherung", produkt="Tierhalterhaftpflicht (Hund)", tarif="Komfort", stufe="komfort", quelle=SVT_SRC, k=svt("komfort")),
  T(id="sv-tierhalter-top", gesellschaft="sv-sparkassenversicherung-gebaudeversicherung", anbieter="SV SparkassenVersicherung", produkt="Tierhalterhaftpflicht (Hund)", tarif="Top", stufe="premium", quelle=SVT_SRC, k=svt("top")),
  T(id="uelzener-tierhalter-hund", gesellschaft="uelzener-allgemeine-versicherung", anbieter="Uelzener", produkt="Hundehalter-Haftpflicht", tarif="Hundehalter-Haftpflicht", stufe="premium", quelle=UEL_SRC, k=uelt()),
+ T(id="arag-tierhalter-basis", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Hundehaftpflicht", tarif="Basis", stufe="basis", quelle=ARAGT_SRC, k=aragt("basis")),
+ T(id="arag-tierhalter-komfort", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Hundehaftpflicht", tarif="Komfort", stufe="komfort", quelle=ARAGT_SRC, k=aragt("komfort")),
+ T(id="arag-tierhalter-premium", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Hundehaftpflicht", tarif="Premium", stufe="premium", quelle=ARAGT_SRC, k=aragt("premium")),
 ]
 
 def wandle(k):

@@ -2032,6 +2032,424 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "arag-tierhalter-basis",
+   "gesellschaft": "arag-allgemeine-versicherung",
+   "anbieter": "ARAG",
+   "produkt": "Hundehaftpflicht",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.arag.de/tierversicherung/hundehaftpflicht/",
+    "dokument": "ARAG Hundehaftpflicht: Tariftabelle Basis/Komfort/Premium auf arag.de + Bedingungen arag-bedingungen-phv-thv.pdf",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "gemietete private Räumlichkeiten"
+    },
+    "mietsach_beweglich": {
+     "wert": false,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "nicht enthalten"
+    },
+    "fremdhueter": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "bis 1,5 Jahre ohne Anmeldung"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "flurschaden": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "leinenzwang": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Führen ohne Leine oder Maulkorb"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Lehrgänge, Prüfungen, Schauen, Turniere"
+    },
+    "forderungsausfall": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "tierarzt_fremd": {
+     "wert": null
+    },
+    "deckungssumme": {
+     "wert": 10,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "10 Mio. € pauschal"
+    },
+    "mietsach_summe": {
+     "wert": null,
+     "hinweis": "keine Summe angegeben"
+    },
+    "ausland": {
+     "wert": null,
+     "hinweis": "vorübergehender Aufenthalt, Dauer nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Produktseite",
+     "hinweis": "0, 150 oder 250 € wählbar"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "gelegentliche nicht berufliche Nutzung"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk PHV/THV"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tariftabelle auf arag.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "arag-tierhalter-komfort",
+   "gesellschaft": "arag-allgemeine-versicherung",
+   "anbieter": "ARAG",
+   "produkt": "Hundehaftpflicht",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.arag.de/tierversicherung/hundehaftpflicht/",
+    "dokument": "ARAG Hundehaftpflicht: Tariftabelle Basis/Komfort/Premium auf arag.de + Bedingungen arag-bedingungen-phv-thv.pdf",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "gemietete private Räumlichkeiten"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "bis 100.000 €"
+    },
+    "fremdhueter": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "bis 1,5 Jahre ohne Anmeldung"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "flurschaden": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "leinenzwang": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Führen ohne Leine oder Maulkorb"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Lehrgänge, Prüfungen, Schauen, Turniere"
+    },
+    "forderungsausfall": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "tierarzt_fremd": {
+     "wert": null
+    },
+    "deckungssumme": {
+     "wert": 15,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Personen 15, Sach/Vermögen 20 Mio. €"
+    },
+    "mietsach_summe": {
+     "wert": null,
+     "hinweis": "keine Summe angegeben"
+    },
+    "ausland": {
+     "wert": null,
+     "hinweis": "vorübergehender Aufenthalt, Dauer nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Produktseite",
+     "hinweis": "0, 150 oder 250 € wählbar"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "gelegentliche nicht berufliche Nutzung"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk PHV/THV"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tariftabelle auf arag.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "arag-tierhalter-premium",
+   "gesellschaft": "arag-allgemeine-versicherung",
+   "anbieter": "ARAG",
+   "produkt": "Hundehaftpflicht",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.arag.de/tierversicherung/hundehaftpflicht/",
+    "dokument": "ARAG Hundehaftpflicht: Tariftabelle Basis/Komfort/Premium auf arag.de + Bedingungen arag-bedingungen-phv-thv.pdf",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "gemietete private Räumlichkeiten"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "unbegrenzt"
+    },
+    "fremdhueter": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "bis 1,5 Jahre ohne Anmeldung"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "flurschaden": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "leinenzwang": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Führen ohne Leine oder Maulkorb"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Lehrgänge, Prüfungen, Schauen, Turniere"
+    },
+    "forderungsausfall": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht in der Tabelle"
+    },
+    "tierarzt_fremd": {
+     "wert": null,
+     "hinweis": "Eigenschäden bei Fremdschäden bis 10.000 €"
+    },
+    "deckungssumme": {
+     "wert": 20,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Personen 20, Sach/Vermögen 30 Mio. €"
+    },
+    "mietsach_summe": {
+     "wert": null,
+     "hinweis": "keine Summe angegeben"
+    },
+    "ausland": {
+     "wert": null,
+     "hinweis": "vorübergehender Aufenthalt, Dauer nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Produktseite",
+     "hinweis": "0, 150 oder 250 € wählbar"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "gelegentliche nicht berufliche Nutzung"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk PHV/THV"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tariftabelle auf arag.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
