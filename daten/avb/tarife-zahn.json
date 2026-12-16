@@ -3629,6 +3629,144 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "dkv-zahn-kombimed-z90",
+   "gesellschaft": "dkv-deutsche-krankenversicherung",
+   "anbieter": "DKV",
+   "produkt": "KombiMed Zahn",
+   "tarif": "Z90",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.waizmanntabelle.de/download/419_1730132661.pdf",
+    "dokument": "DKV Deutsche Krankenversicherung AG, KombiMed Zahn Tarif Z90, AVB für GKV-Versicherte, Formular 50080720 B 583 (10.24)",
+    "stand": "2024-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 2.1",
+     "hinweis": "90 %, keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 2.1",
+     "hinweis": "Inlays 100 % (Füllungstherapie), Keramik 90 %"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 2.1/2.3",
+     "hinweis": "Kunststofffüllungen 100 %; Wurzel/Paro 100 %, soweit keine GKV-Pflicht"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 2.8",
+     "hinweis": "eine Behandlung je Kalenderjahr, nach GKV-Vorleistung"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 2.6",
+     "hinweis": "KIG 1–5 100 %, max. 2.000 € je Versicherungsfall"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 2.7",
+     "hinweis": "nur nach Unfall"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 2.1/2.2",
+     "hinweis": "90 %, Aufbissschienen 90 %"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 2.1",
+     "hinweis": "Knochenaufbau als Implantatleistung; Narkose nicht genannt"
+    },
+    "goz_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 2.10",
+     "hinweis": "bis 5,0-fach mit Honorarvereinbarung"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 2.1",
+     "hinweis": "bei nachgewiesener GKV-Ablehnung nur 50 %"
+    },
+    "ersatz_quote": {
+     "wert": 90,
+     "fundstelle": "KombiMed Z90 Nr. 2.1",
+     "hinweis": "90 % abzüglich GKV; Regelversorgung und Unfall 100 %"
+    },
+    "behandlung_quote": {
+     "wert": 100,
+     "fundstelle": "KombiMed Z90 Nr. 2.1/2.3"
+    },
+    "prophylaxe_betrag": {
+     "wert": null,
+     "fundstelle": "KombiMed Z90 Nr. 2.8",
+     "hinweis": "kein Eurobetrag, eine PZR je Jahr"
+    },
+    "anfangsbegrenzung": {
+     "wert": 3000,
+     "fundstelle": "KombiMed Z90 Nr. 2.5",
+     "hinweis": "kumuliert 1.000/2.000/3.000 € (Jahre 1–3), Jahr 4 nicht begrenzt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "hinweis": "keine Wartezeit genannt"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 2.5"
+    },
+    "fehlende_zaehne": {
+     "wert": null,
+     "fundstelle": "KombiMed Z90 Nr. 5.1",
+     "hinweis": "nur bei laufender/angeratener Versorgung ausgeschlossen"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 5.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 9.6",
+     "hinweis": "Verzicht auf ordentliches Kündigungsrecht"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 2.1",
+     "hinweis": "Heil- und Kostenplan nur empfohlen"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "KombiMed Z90 Nr. 7.1",
+     "hinweis": "EU, EWR, Schweiz"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "KombiMed Z90 Nr. 4.1",
+     "hinweis": "Schadenversicherung, Altersgruppen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
