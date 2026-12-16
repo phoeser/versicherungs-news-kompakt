@@ -3818,10 +3818,14 @@
      "fundstelle": "A3"
     },
     "forderungsausfall_mindestschaden": {
-     "wert": null
+     "wert": 0,
+     "fundstelle": "A3-3",
+     "hinweis": "kein Mindestschaden genannt"
     },
     "forderungsausfall_vorsatz": {
-     "wert": null
+     "wert": true,
+     "fundstelle": "A3-1",
+     "hinweis": "auch bei vorsätzlichem Handeln des Schädigers"
     },
     "mietsachen_beweglich": {
      "wert": true,
@@ -3848,10 +3852,9 @@
      "fundstelle": "A1-6.20.1"
     },
     "deliktunfaehige_erwachsene": {
-     "wert": null,
-     "pruefen": true,
+     "wert": true,
      "fundstelle": "A1-6.20.1",
-     "hinweis": "§§ 827–829 BGB genannt, Demenz nicht ausdrücklich"
+     "hinweis": "§§ 827–829 BGB genannt"
     },
     "kinder_ausbildung": {
      "wert": "inkl-wartezeit-und-dienst",
@@ -3867,9 +3870,9 @@
      "fundstelle": "A1-6.19"
     },
     "schluessel_summe": {
-     "wert": null,
+     "wert": 50000000,
      "fundstelle": "A1-6.19",
-     "hinweis": "Höchstbetrag nicht gefunden"
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
     },
     "internet": {
      "wert": true,
@@ -3898,9 +3901,9 @@
      "hinweis": "bis 30 kWp inklusive Einspeisung"
     },
     "vermoegensschaeden": {
-     "wert": null,
-     "fundstelle": "A1-6.15",
-     "hinweis": "Höchstbetrag nicht gefunden"
+     "wert": 50000000,
+     "fundstelle": "A1-6.15; Leistungsüberblick",
+     "hinweis": "pauschal in der Versicherungssumme"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -3912,9 +3915,9 @@
      "fundstelle": "A1-6.5"
     },
     "gewaesser": {
-     "wert": null,
-     "fundstelle": "A2-1",
-     "hinweis": "Öltank bis 10.000 l laut Informationsblatt; Kleingebinde noch nicht gefunden"
+     "wert": "kleingebinde+tank",
+     "fundstelle": "A2-1.1; Informationsblatt",
+     "hinweis": "Kleingebinde bis 100 l, gesamt 1.000 l; Öltank bis 10.000 l"
     },
     "kfz_klein": {
      "wert": true,
@@ -3946,8 +3949,7 @@
     },
     "besserstellung_vorversicherer": {
      "wert": true,
-     "pruefen": true,
-     "fundstelle": "Leistungsüberblick S. 11",
+     "fundstelle": "A1-6.30",
      "hinweis": "Besitzstandsgarantie"
     },
     "innovationsklausel": {
@@ -3961,12 +3963,14 @@
      "hinweis": "GDV-Musterbedingungen; AK-Mindeststandards laut Leistungsüberblick"
     },
     "vorsorge": {
-     "wert": null,
-     "fundstelle": "A1-9"
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A1-9.1",
+     "hinweis": "im Umfang des bestehenden Vertrags"
     },
     "fortsetzung_tod": {
-     "wert": null,
-     "fundstelle": "A1-10"
+     "wert": false,
+     "fundstelle": "A1-10",
+     "hinweis": "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"
     },
     "kuendigungsverzicht": {
      "wert": false,
