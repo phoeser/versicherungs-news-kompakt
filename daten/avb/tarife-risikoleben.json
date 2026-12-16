@@ -1724,6 +1724,298 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "wuerttembergische-risikoleben-kompakt",
+   "gesellschaft": "wurttembergische-leben",
+   "anbieter": "Württembergische",
+   "produkt": "Risikoversicherung",
+   "tarif": "Kompakt",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/altersvorsorge_und_bu/Risiko_Kompakt_Premium.pdf",
+    "dokument": "Württembergische Risikoversicherung Kompakt/Premium – Allgemeine Bedingungen (LN019 – 21959)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "risikoleben",
+   "kriterien": {
+    "vorgezogene_leistung": {
+     "wert": false,
+     "fundstelle": "Bed. LN019 § 1 Abs. 3"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "Bed. LN019 § 15",
+     "hinweis": "bis Alter 50"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": false,
+     "fundstelle": "Bed. LN019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": false,
+     "fundstelle": "Bed. LN019 § 16"
+    },
+    "umtausch": {
+     "wert": false,
+     "fundstelle": "Bed. LN019 § 17"
+    },
+    "sofortschutz": {
+     "wert": false,
+     "fundstelle": "Bed. LN019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "weltweit": {
+     "wert": false,
+     "fundstelle": "Bed. LN019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "summe_fallend_waehlbar": {
+     "wert": false,
+     "fundstelle": "Bed. LN019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "verbundene_leben": {
+     "wert": true,
+     "fundstelle": "Bed. LN019 § 1 Abs. 2",
+     "hinweis": "Partnerbaustein"
+    },
+    "hoechstsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": 70,
+     "fundstelle": "Bed. LN019 § 16"
+    },
+    "nachversicherung_summe": {
+     "wert": 50000,
+     "fundstelle": "Bed. LN019 § 15",
+     "hinweis": "je Ereignis max. 50.000 € bzw. 100 %, insgesamt 250.000 €"
+    },
+    "laufzeit_max": {
+     "wert": 45,
+     "fundstelle": "Bed. LN019 § 16"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "Bed. LN019 § 24"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "Bed. LN019 § 23"
+    },
+    "terror": {
+     "wert": false,
+     "fundstelle": "Bed. LN019 § 23",
+     "pruefen": true,
+     "hinweis": "kein eigener Terror-Einschluss, ABC-Ausschluss"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "Bed. LN019 § 21",
+     "pruefen": true,
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": false,
+     "fundstelle": "Bed. LN019 § 22",
+     "hinweis": "Rauchbeginn anzeigepflichtig, sonst nur 1/4 der Leistung"
+    },
+    "beitragsstundung": {
+     "wert": false,
+     "fundstelle": "Bed. LN019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "verzicht_163": {
+     "wert": false,
+     "fundstelle": "Bed. LN019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "raucher_umstellung": {
+     "wert": true,
+     "fundstelle": "Bed. LN019 § 22 Abs. 8"
+    },
+    "auszahlung_schnell": {
+     "wert": true,
+     "fundstelle": "Bed. LN019 § 5",
+     "hinweis": "Entscheidung binnen 10 Arbeitstagen"
+    },
+    "beitragsdynamik": {
+     "wert": false,
+     "fundstelle": "Bed. LN019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kinder_option": {
+     "wert": false,
+     "fundstelle": "Bed. LN019 § 1 Abs. 4"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für Kompakt und Premium"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wuerttembergische-risikoleben-premium",
+   "gesellschaft": "wurttembergische-leben",
+   "anbieter": "Württembergische",
+   "produkt": "Risikoversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/altersvorsorge_und_bu/Risiko_Kompakt_Premium.pdf",
+    "dokument": "Württembergische Risikoversicherung Kompakt/Premium – Allgemeine Bedingungen (LN019 – 21959)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "risikoleben",
+   "kriterien": {
+    "vorgezogene_leistung": {
+     "wert": true,
+     "fundstelle": "Bed. LN019 § 1 Abs. 3",
+     "hinweis": "nur Premium"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "Bed. LN019 § 15",
+     "hinweis": "bis Alter 50"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": false,
+     "fundstelle": "Bed. LN019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "Bed. LN019 § 16",
+     "hinweis": "bis 15 Jahre, Gesamtlaufzeit 45, Endalter 70"
+    },
+    "umtausch": {
+     "wert": true,
+     "fundstelle": "Bed. LN019 § 17",
+     "hinweis": "Umtausch in Rentenversicherung"
+    },
+    "sofortschutz": {
+     "wert": false,
+     "fundstelle": "Bed. LN019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "weltweit": {
+     "wert": false,
+     "fundstelle": "Bed. LN019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "summe_fallend_waehlbar": {
+     "wert": false,
+     "fundstelle": "Bed. LN019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "verbundene_leben": {
+     "wert": true,
+     "fundstelle": "Bed. LN019 § 1 Abs. 2",
+     "hinweis": "Partnerbaustein"
+    },
+    "hoechstsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": 70,
+     "fundstelle": "Bed. LN019 § 16"
+    },
+    "nachversicherung_summe": {
+     "wert": 50000,
+     "fundstelle": "Bed. LN019 § 15",
+     "hinweis": "je Ereignis max. 50.000 € bzw. 100 %, insgesamt 250.000 €"
+    },
+    "laufzeit_max": {
+     "wert": 45,
+     "fundstelle": "Bed. LN019 § 16"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "Bed. LN019 § 24"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "Bed. LN019 § 23"
+    },
+    "terror": {
+     "wert": false,
+     "fundstelle": "Bed. LN019 § 23",
+     "pruefen": true,
+     "hinweis": "kein eigener Terror-Einschluss, ABC-Ausschluss"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "Bed. LN019 § 21",
+     "pruefen": true,
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": false,
+     "fundstelle": "Bed. LN019 § 22",
+     "hinweis": "Rauchbeginn anzeigepflichtig, sonst nur 1/4 der Leistung"
+    },
+    "beitragsstundung": {
+     "wert": false,
+     "fundstelle": "Bed. LN019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "verzicht_163": {
+     "wert": false,
+     "fundstelle": "Bed. LN019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "raucher_umstellung": {
+     "wert": true,
+     "fundstelle": "Bed. LN019 § 22 Abs. 8"
+    },
+    "auszahlung_schnell": {
+     "wert": true,
+     "fundstelle": "Bed. LN019 § 5",
+     "hinweis": "Entscheidung binnen 10 Arbeitstagen"
+    },
+    "beitragsdynamik": {
+     "wert": false,
+     "fundstelle": "Bed. LN019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kinder_option": {
+     "wert": true,
+     "fundstelle": "Bed. LN019 § 1 Abs. 4",
+     "hinweis": "+25.000 € bei Geburt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für Kompakt und Premium"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
