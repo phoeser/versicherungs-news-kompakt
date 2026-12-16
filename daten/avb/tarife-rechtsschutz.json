@@ -2524,6 +2524,319 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "devk-rechtsschutz-komfort",
+   "gesellschaft": "devk-rechtsschutz",
+   "anbieter": "DEVK",
+   "produkt": "Privat-, Berufs- und Verkehrs-Rechtsschutz",
+   "tarif": "Komfort-Schutz",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.devk.de/media/content/download/produkte/rechtsschutz/DEVK-RS-Produktinfo-08505-500-2024-01.pdf",
+    "dokument": "DEVK Rechtsschutz Produktinfo 08505-500 01/2024 (Leistungsübersicht) + Kundeninformation 50080 05/2024 (ARB)",
+    "stand": "2024-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1.500 €"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ab Widerspruchsverfahren"
+    },
+    "vorsatz_straf": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Beratung bis 250 €/Jahr"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "weltweiter Internet-Vertrags-RS, Daten-RS"
+    },
+    "urheberrecht": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1 Jahr"
+    },
+    "deckungssumme": {
+     "wert": 999999999,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "strafkaution": {
+     "wert": 2000000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "ausland_summe": {
+     "wert": 300000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "selbstbeteiligung": {
+     "wert": 150,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "clever-Variante 150 €, ohne Vorabmeldung 300 €"
+    },
+    "wartezeit": {
+     "wert": 1,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Arbeits-RS 3 Monate, Verkehr ohne Wartezeit"
+    },
+    "baurisiko": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Bauherr nur Mediation bis 250 €"
+    },
+    "kapitalanlage": {
+     "wert": false,
+     "fundstelle": "ARB Ausschlüsse"
+    },
+    "vorvertraglich": {
+     "wert": true,
+     "fundstelle": "ARB",
+     "hinweis": "bei lückenlosem Wechsel"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "scheidung": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Beratung"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "auch in nicht versicherten Angelegenheiten"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Aktualisierungs-Service"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "stichentscheid": {
+     "wert": false,
+     "fundstelle": "ARB 3.4",
+     "hinweis": "Schiedsgutachter"
+    },
+    "sb_rueckstufung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "SB entfällt, wenn Fall nach Beratung erledigt"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "Kundeninformation",
+     "hinweis": "erst nach 2 Fällen in 12 Monaten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Kundeninformation mit ARB"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht Komfort/Premium"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "devk-rechtsschutz-premium",
+   "gesellschaft": "devk-rechtsschutz",
+   "anbieter": "DEVK",
+   "produkt": "Privat-, Berufs- und Verkehrs-Rechtsschutz",
+   "tarif": "Premium-Schutz",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.devk.de/media/content/download/produkte/rechtsschutz/DEVK-RS-Produktinfo-08505-500-2024-01.pdf",
+    "dokument": "DEVK Rechtsschutz Produktinfo 08505-500 01/2024 (Leistungsübersicht) + Kundeninformation 50080 05/2024 (ARB)",
+    "stand": "2024-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1.500 €"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ab Widerspruchsverfahren"
+    },
+    "vorsatz_straf": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Beratung bis 250 €/Jahr"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "zusätzlich Identitätsschutz und Entfernung rufschädigender Inhalte"
+    },
+    "urheberrecht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Beratung bei Urheberrechtsverstößen im Internet bis 300 €"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1 Jahr"
+    },
+    "deckungssumme": {
+     "wert": 999999999,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "strafkaution": {
+     "wert": 2000000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "ausland_summe": {
+     "wert": 300000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "selbstbeteiligung": {
+     "wert": 150,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "clever-Variante 150 €, ohne Vorabmeldung 300 €"
+    },
+    "wartezeit": {
+     "wert": 1,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Arbeits-RS 3 Monate, Verkehr ohne Wartezeit"
+    },
+    "baurisiko": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Bauherr nur Mediation bis 250 €"
+    },
+    "kapitalanlage": {
+     "wert": false,
+     "fundstelle": "ARB Ausschlüsse"
+    },
+    "vorvertraglich": {
+     "wert": true,
+     "fundstelle": "ARB",
+     "hinweis": "bei lückenlosem Wechsel"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "scheidung": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Beratung"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "auch in nicht versicherten Angelegenheiten"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Aktualisierungs-Service"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "stichentscheid": {
+     "wert": false,
+     "fundstelle": "ARB 3.4",
+     "hinweis": "Schiedsgutachter"
+    },
+    "sb_rueckstufung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "SB entfällt, wenn Fall nach Beratung erledigt"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "Kundeninformation",
+     "hinweis": "erst nach 2 Fällen in 12 Monaten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Kundeninformation mit ARB"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht Komfort/Premium"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
