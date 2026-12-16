@@ -27,7 +27,7 @@ const L=__L; // echtes Latin-1 (TextDecoder('latin1') ist Windows-1252 und verfÃ
 const b=new Uint8Array(await (await fetch(url)).arrayBuffer());const s=L(b);
 const O={};const re=/(\d+)\s+0\s+obj\b/g;let m;
 while((m=re.exec(s))){const st=m.index+m[0].length;const e=s.indexOf('endobj',st);const body=s.slice(st,e);const si=body.search(/stream\r?\n/);
- if(si>=0){const ds=st+si+body.slice(si).match(/stream\r?\n/)[0].length;const de=s.indexOf('endstream',ds);O[m[1]]={d:body.slice(0,si),raw:b.slice(ds,de),n:+m[1]}}else O[m[1]]={d:body}}
+ if(si>=0){const ds=st+si+body.slice(si).match(/stream\r?\n/)[0].length;const de=s.indexOf('endstream',ds);const dd=body.slice(0,si);const lm=dd.match(/\/Length\s+(\d+)(?!\s+\d+\s+R)/);O[m[1]]={d:dd,raw:b.slice(ds,lm&&ds+ +lm[1]<=de?ds+ +lm[1]:de),n:+m[1]}}else O[m[1]]={d:body}}
 const dec=async o=>{if(o.dec!==undefined)return o.dec;if(CR&&o.n&&!o.dk&&String(o.n)!==CR.eid&&!/\/Type\s*\/XRef/.test(o.d)){o.raw=await __dek(CR,o.n,o.raw);o.dk=1}o.dec=/FlateDecode/.test(o.d)?L(await __inf(o.raw)):L(o.raw);return o.dec};
 const CR=__crypt(s,O);if(CR&&CR.err)throw CR.err;if(CR&&CR.r6){CR.R6=!/\/R\s+5\b/.test(O[CR.eid].d);CR.key=await __r6key(CR)}
 for(const k of Object.keys(O)){const o=O[k];if(/\/Type\s*\/ObjStm/.test(o.d)){const t=await dec(o);const n=+o.d.match(/\/N\s+(\d+)/)[1],f=+o.d.match(/\/First\s+(\d+)/)[1];const hdr=t.slice(0,f).trim().split(/\s+/).map(Number);for(let i=0;i<n;i++){const num=hdr[2*i],off=hdr[2*i+1],end=i+1<n?hdr[2*i+3]:t.length-f;if(!O[num])O[num]={d:t.slice(f+off,f+end)}}}}

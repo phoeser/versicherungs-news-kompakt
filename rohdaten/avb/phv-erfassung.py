@@ -1783,6 +1783,104 @@ def si(stufe):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+# ---- R+V PrivatPolice Privathaftpflicht classic / comfort / premium (HPB 07/26, Besondere Bedingungen 07/2026; Summen: Produktseite + Leistungsübersicht 01/2023) ----
+RUV_D = "https://www.ruv.de/dam/"
+RUVC_SRC = dict(url=RUV_D + "jcr:41df7b64-f3f4-48be-9230-0a74d7760284/ruv-kpr-privatkunden-privatpolice-verbraucherinfo.pdf", dokument="R+V-PrivatPolice Verbraucherinformation classic (APB 01/19, HPB 07/26, Besondere Bedingungen PHV classic 07/2026)", stand="07/2026", abgerufen="2026-12-16")
+RUVK_SRC = dict(url=RUV_D + "jcr:536cbb74-a0e6-47d3-be55-f2d2860f5030/ruv-kpp-privatkunden-privatpolice-comfort-verbraucherinfo.2026-06-29-14-56-43.pdf", dokument="R+V-PrivatPolice Verbraucherinformation comfort (APB 01/19, HPB 07/26, Besondere Bedingungen PHV comfort 07/2026)", stand="07/2026", abgerufen="2026-12-16")
+RUVP_SRC = dict(url=RUV_D + "jcr:454128d9-56f7-424c-a705-81bbdf4d8f31/privatkunden-verbraucherinformation-hausrat-haftpflicht-premium.pdf", dokument="R+V Verbraucherinformation Hausrat/Haftpflicht premium", stand="07/2026", abgerufen="2026-12-16")
+RUV_LU = "Leistungsübersicht 01/2023"
+def ruv(stufe):
+    i = ["classic", "comfort", "premium"].index(stufe)
+    ds = [10, 40, 100][i]
+    PS = "Produktseite ruv.de/haftpflichtversicherung"
+    return {
+     "deckungssumme": (ds, PS, None),
+     "forderungsausfall": (False, RUV_LU, "in classic nicht enthalten") if i == 0 else (True, "A3", None),
+     "forderungsausfall_mindestschaden": ("entfaellt", None, None) if i == 0 else ([0, 1000, 0][i], RUV_LU, "keine Mindestschadenhöhe" if i == 2 else None),
+     "forderungsausfall_vorsatz": (True, RUV_LU, "vorsätzliche Personenschäden") if i == 2 else (False, RUV_LU, "entfällt ohne Forderungsausfalldeckung" if i == 0 else "nur in premium"),
+     "mietsachen_beweglich": (True, RUV_LU, None) if i == 2 else (False, RUV_LU, "nur Inventar in Ferienunterkünften bis 250.000 €" if i == 1 else "nur gemietete Räume"),
+     "mietsachen_beweglich_summe": (ds * 1000000, RUV_LU, "kein Sublimit, bis zur Deckungssumme") if i == 2 else ("entfaellt", None, None),
+     "mietsachen_immobilie": ("wohnraum", "A1-6.6.1", None) if i == 0 else ("wohnraum+urlaub-inventar", "A1-6.6.1, Z-MIET-02", "Ferien-Inventar bis 250.000 €" if i == 1 else None),
+     "gefaelligkeit": (True, "Z-TAET-03" if i else RUV_LU, None),
+     "deliktunfaehige_kinder": (False, RUV_LU, "nur ab comfort") if i == 0 else (True, "Z-MVP-09", "bis 25.000 € (Leistungsübersicht 01/2023)" if i == 1 else None),
+     "deliktunfaehige_erwachsene": (False, RUV_LU, "nur ab comfort") if i == 0 else (True, "Z-MVP-10", "bis 25.000 € (Leistungsübersicht 01/2023)" if i == 1 else None),
+     "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "A1-2.1.2", "Wartezeiten, Wehr- und Freiwilligendienste"),
+     "schluessel_privat": (False, RUV_LU, "nur ab comfort") if i == 0 else (True, PS, None),
+     "schluessel_beruflich": (False, RUV_LU, "nur ab comfort") if i == 0 else (True, RUV_LU, None),
+     "schluessel_summe": ("entfaellt", None, None) if i == 0 else ([0, 50000, ds * 1000000][i], PS, None if i == 1 else "bis zur Deckungssumme"),
+     "internet": (True, "A1-6.16", None),
+     "ehrenamt": (True, RUV_LU, None),
+     "fremde_hunde_pferde": (True, RUV_LU, None),
+     "immobilie_selbstgenutzt": (True, RUV_LU, None),
+     "vermietung": (True, RUV_LU, "einzelne Wohnräume ohne Begrenzung"),
+     "photovoltaik": (False, RUV_LU, "nur ab comfort") if i == 0 else (True, RUV_LU, "bis 15 kWp" if i == 1 else "ohne Leistungsbegrenzung"),
+     "vermoegensschaeden": (ds * 1000000, "A1-6.15?", "kein eigenes Sublimit genannt"),
+     "selbstbehalt": (0, "A1-5.4", "nur falls vereinbart"),
+     "allmaehlichkeit": (True, RUV_LU, None),
+     "gewaesser": ("kleingebinde+tank", RUV_LU, "Heizöltank im selbst bewohnten Haus") if i == 2 else ("kleingebinde", RUV_LU, "Kleingebinde bis 205 l, insgesamt 1.000 l; Heizöltank nur in premium"),
+     "kfz_klein": (True, "A1-6.10", None),
+     "fremde_kfz": (False, RUV_LU, "Mallorca-Deckung nur mit Zusatzbaustein Kfz-Spezial Plus"),
+     "drohnen": (False, RUV_LU, "nur ab comfort") if i == 0 else (True, RUV_LU, "bis 250 g" if i == 1 else "bis 5 kg"),
+     "wassersport": (True, RUV_LU, "eigene Segel- und Motorboote nur in premium" if i < 2 else None),
+     "ausland": ([2, 5, 5][i], "A1-6.14, " + RUV_LU, "Europa unbegrenzt"),
+     "regress_angehoerige": (True, RUV_LU, "Personenschäden bis 100.000 €") if i == 2 else (False, RUV_LU, "nur in premium"),
+     "besserstellung_vorversicherer": (True, RUV_LU, "Besitzstandsgarantie") if i == 2 else (False, RUV_LU, "nur in premium"),
+     "innovationsklausel": (False, RUV_LU, "nur ab comfort") if i == 0 else (True, "Z-GAR-03", None),
+     "mindeststandard_garantie": (False, RUV_LU, "nur ab comfort") if i == 0 else (True, "Z-GAR-01, Z-GAR-02", "GDV-Muster und Arbeitskreis Beratungsprozesse"),
+     "vorsorge": ("bis-deckungssumme", RUV_LU, None) if i == 0 else ("begrenzt", RUV_LU, ["", "10 Mio. € (Stand 01/2023)", "15 Mio. € (Stand 01/2023)"][i]),
+     "fortsetzung_tod": (False, "A1-10?", "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"),
+     "kuendigungsverzicht": (False, "HPB 2.1", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (False, None, "APB, HPB, Besondere Bedingungen und Zusatzbedingungen getrennt"),
+     "transparenz_uebersicht": (False, None, "Summen nur im Versicherungsschein"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+# ---- VHV Privat-Haftpflicht KLASSIK-GARANT (AVB PHV KLASSIK-GARANT 2024) und mit Baustein EXKLUSIV (ZB EXKLUSIV PHV); Verbraucherinformation 102.0005.71, 06/2026 ----
+VHV_SRC = dict(url="https://vhv.de/ds/102.0005.71.pdf", dokument="VHV Verbraucherinformation Haftpflicht Privatpersonen (102.0005.71, HVP 0924): AVB PHV KLASSIK-GARANT 2024, ZB EXKLUSIV PHV, Produktübersicht, Tarifbestimmungen", stand="06/2026", abgerufen="2026-12-16")
+def vhv(ex):
+    ds = 50 if ex else 30
+    return {
+     "deckungssumme": (ds, "Produktübersicht", "Personenschäden je Person max. 15 Mio. €"),
+     "forderungsausfall": (True, "A3", None),
+     "forderungsausfall_mindestschaden": (0, "A3", "keine Mindestschadenhöhe"),
+     "forderungsausfall_vorsatz": (True, "A3", "abweichend von A1-7.1 auch vorsätzlich verursachte Schäden"),
+     "mietsachen_beweglich": (True, "A1-6.6.2", None),
+     "mietsachen_beweglich_summe": (ds * 1000000, "A1-6.6.2", "kein Sublimit, bis zur Deckungssumme"),
+     "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "A1-6.6.1.1", "Glasschäden mitversichert (150 € SB)" if ex else None),
+     "gefaelligkeit": (True, "A1-6.21.2", None),
+     "deliktunfaehige_kinder": (True, "A1-6.21.1", "ohne Sublimit"),
+     "deliktunfaehige_erwachsene": (True, "A1-6.21.1", "alle versicherten Personen, ohne Sublimit"),
+     "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "A1-2.1.4", "Wartezeit/Arbeitslosigkeit bis ein Jahr"),
+     "schluessel_privat": (True, "A1-6.20", None),
+     "schluessel_beruflich": (True, "A1-6.20.1 d", None),
+     "schluessel_summe": (ds * 1000000, "ZB EXKLUSIV Ziff. 3", "bis zur Deckungssumme") if ex else (30000, "A1-6.20, Produktübersicht", "private Schlüssel bis zur Deckungssumme, berufliche bis 30.000 €"),
+     "internet": (True, "A1-6.16", None),
+     "ehrenamt": (True, "A1-6.2", None),
+     "fremde_hunde_pferde": (True, "A1-6.9.2", None),
+     "immobilie_selbstgenutzt": (True, "A1-6.3.1", None),
+     "vermietung": (True, "A1-6.3.2 b", "einzelne Wohnräume (max. 8 Betten), bis 2 Wohneinheiten"),
+     "photovoltaik": (True, "A1-6.3", "inklusive Einspeisung, auch Balkonkraftwerke"),
+     "vermoegensschaeden": (ds * 1000000, "A1-6.15", "kein Sublimit, bis zur Deckungssumme"),
+     "selbstbehalt": (0, "Tarifbestimmungen Ziff. 7", "150 € für Sachschäden wählbar"),
+     "allmaehlichkeit": (True, "A1-6.5", None),
+     "gewaesser": ("kleingebinde+tank", "A2", "Kleingebinde bis 100 l, insgesamt 1.000 l; Heizöltanks ohne Begrenzung"),
+     "kfz_klein": (True, "A1-6.10", None),
+     "fremde_kfz": (True, "A1-6.14.3", "Mallorca-Deckung"),
+     "drohnen": (True, "A1-6.11.1", "mit Motor bis 500 g" + ("; erweitert durch ZB EXKLUSIV Ziff. 13" if ex else "")),
+     "wassersport": (True, "A1-6.12", None),
+     "ausland": (5, "A1-6.14.1", "Europa unbegrenzt"),
+     "regress_angehoerige": (True, "A1-2", "Personenschäden der Versicherten untereinander versichert"),
+     "besserstellung_vorversicherer": (True, "ZB EXKLUSIV Ziff. 14", "Besitzstandsgarantie") if ex else (False, None, "nur Differenzdeckung (Sofortschutz); Best-Leistungs-Garantie als Zusatzbaustein"),
+     "innovationsklausel": (True, "AVB Präambel", "Leistungs-Update-Garantie"),
+     "mindeststandard_garantie": (True, "AVB Präambel", "GDV-Muster 2024 und Arbeitskreis Beratungsprozesse"),
+     "vorsorge": ("bis-deckungssumme", "A1-9.1", "im Umfang des bestehenden Vertrags"),
+     "fortsetzung_tod": (True, "A1-10.1", "bis zur nächsten Hauptfälligkeit, mindestens 12 Monate"),
+     "kuendigungsverzicht": (False, "B2-2", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "AVB und Zusatzbedingungen in einer Verbraucherinformation"),
+     "transparenz_uebersicht": (True, "Produktübersicht", None),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -1852,6 +1950,11 @@ TARIFE = [
  T(id="signal-iduna-phv-pur", gesellschaft="signal-iduna-allgemeine", anbieter="SIGNAL IDUNA", produkt="Privathaftpflichtversicherung", tarif="Pur", stufe="basis", quelle=SIP_SRC, k=si("pur"), hinweis="Sublimits und Deckungssummen laut Tarifvergleich der Produktseite; Bedingungstext VPH 2018 (03.2025)."),
  T(id="signal-iduna-phv-basis", gesellschaft="signal-iduna-allgemeine", anbieter="SIGNAL IDUNA", produkt="Privathaftpflichtversicherung", tarif="Basis", stufe="komfort", quelle=SIB_SRC, k=si("basis"), hinweis="Sublimits und Deckungssummen laut Tarifvergleich der Produktseite; Bedingungstext VPH 2018 (03.2025)."),
  T(id="signal-iduna-phv-premium", gesellschaft="signal-iduna-allgemeine", anbieter="SIGNAL IDUNA", produkt="Privathaftpflichtversicherung", tarif="Premium", stufe="premium", quelle=SIX_SRC, k=si("premium"), hinweis="Sublimits und Deckungssummen laut Tarifvergleich der Produktseite; Bedingungstext VPH 2018 (03.2025)."),
+ T(id="ruv-phv-classic", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="PrivatPolice Privathaftpflicht", tarif="classic", stufe="basis", quelle=RUVC_SRC, k=ruv("classic"), hinweis="Deckungssummen laut Produktseite; Sublimits und Bausteinumfang laut Leistungsübersicht 01/2023 (dvrb.de), da die Bedingungen 07/2026 keine Summen nennen."),
+ T(id="ruv-phv-comfort", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="PrivatPolice Privathaftpflicht", tarif="comfort", stufe="komfort", quelle=RUVK_SRC, k=ruv("comfort"), hinweis="Deckungssummen laut Produktseite; Sublimits und Bausteinumfang laut Leistungsübersicht 01/2023 (dvrb.de), da die Bedingungen 07/2026 keine Summen nennen."),
+ T(id="ruv-phv-premium", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="PrivatPolice Privathaftpflicht", tarif="premium", stufe="premium", quelle=RUVP_SRC, k=ruv("premium"), hinweis="Deckungssummen laut Produktseite; Sublimits und Bausteinumfang laut Leistungsübersicht 01/2023 (dvrb.de), da die Bedingungen 07/2026 keine Summen nennen."),
+ T(id="vhv-phv-klassik-garant", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="Privat-Haftpflichtversicherung", tarif="KLASSIK-GARANT", stufe="komfort", quelle=VHV_SRC, k=vhv(False)),
+ T(id="vhv-phv-klassik-garant-exklusiv", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="Privat-Haftpflichtversicherung", tarif="KLASSIK-GARANT mit EXKLUSIV", stufe="premium", quelle=VHV_SRC, k=vhv(True), hinweis="KLASSIK-GARANT mit Zusatzbaustein EXKLUSIV."),
  T(id="mecklenburgische-phv", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Privat-Haftpflichtversicherung", tarif="Grunddeckung", stufe="komfort", quelle=MECK_SRC, k=meck, hinweis="Ohne Zusatzbausteine Eigenschäden (Forderungsausfall) und Kraftfahrzeuge."),
 ]
 
