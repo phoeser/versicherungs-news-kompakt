@@ -181,6 +181,48 @@ def arag(st):
      "transparenz_verstaendlich": ("gut", None, None),
     }
 
+BAY_SRC = dict(url="https://www.diebayerische.de/dam/jcr:27c56ece-4294-4a5b-981d-c1b1d4017fb2/B%20299442_Hausrat%202025_Leistungs%C3%BCbersicht_bf.pdf",
+               dokument="die Bayerische Leistungsübersicht Hausratversicherung 2026 (B 299442) zu den Besonderen Bedingungen Hausrat 2025 Smart bis Prestige Plus (B 299400)", stand="2026-12", abgerufen="2026-12-16")
+def bay(st):
+    i = ["smart", "komfort", "prestige", "prestige-plus"].index(st)
+    L = lambda *a: a[i]; LU = "Leistungsübersicht"
+    return {
+     "ueberspannung": (True, LU, None),
+     "fahrrad": (False, LU, "nur mit Baustein Fahrrad Plus"),
+     "diebstahl_kfz": (i >= 1, LU, L("nicht versichert", "Deutschland, bis 3.000 €", "weltweit", "weltweit")),
+     "einfacher_diebstahl": (True, LU, L("nur Wäsche und Waschmaschinen bis 2.000 €", "Gartenmöbel, Wäsche, Kinderwagen", "Gartenmöbel, Wäsche, Kinderwagen", "Gartenmöbel, Wäsche, Kinderwagen")),
+     "trickdiebstahl": (True, LU, L("bis 500 €, ohne Bargeld/Wertsachen", "bis 2.500 €", "Wertsachen bis 5.000 €", "Wertsachen bis 10.000 €")),
+     "phishing": (i >= 1, LU, L(None, "bis 2.500 €", "bis 3.500 €", "bis 5.000 €")),
+     "kartenmissbrauch": (i >= 1, LU, L(None, "nach Einbruch bis 2.500 €", "bis 5.000 €", "bis 10.000 €")),
+     "sengschaeden": (True, LU, L("bis 2.000 €, 150 € SB", None, None, None)),
+     "rauch_russ": (True, LU, L("bis 5.000 €, nur in Verbindung mit Feuer", None, None, None)),
+     "anprall": (True, LU, None),
+     "aquarium_wasserbett": (True, LU, None),
+     "gefriergut": (True, LU, L("bis 200 €", None, None, None)),
+     "rueckreise": (True, LU, L("bis 1.000 €, Mindestschaden 10.000 €", "bis 3.000 €", "bis 5.000 €", "bis 5.000 €?")),
+     "elementar": (False, LU, "nur mit Zusatzbaustein weitere Naturgefahren"),
+     "wertsachen": (L(25, 50, 75, 100), LU, None),
+     "bargeld": (L(1000, 3000, 4000, 5000), LU, None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (100, LU, "keine eigene Grenze"),
+     "aussenversicherung": (L(20, 50, 100, 100), LU, None),
+     "aussen_dauer": (L(6, 12, 12, 24), LU, None),
+     "hotelkosten": (L(100, 365, 999, 999), LU, L("max. 1 ‰ der VS je Tag", "bis 12 Monate, max. 2 ‰ der VS je Tag", "bis 150 € je Tag ohne Zeitgrenze", "bis 150 € je Tag ohne Zeitgrenze")),
+     "diebstahl_kfz_summe": (L("entfaellt", 3000, REF_VS, REF_VS), LU if i else None, L(None, None, "keine eigene Grenze", "keine eigene Grenze")),
+     "grobe_fahrlaessigkeit": (L(pz(10000), 100, 100, 100), LU, L("bis 10.000 €", "voller Verzicht", "voller Verzicht", "voller Verzicht")),
+     "unterversicherungsverzicht": (True, LU, "ab 650 € je m²"),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, None, "keine Selbstbeteiligung im Standard"),
+     "innovationsklausel": (True, LU, None),
+     "mindeststandard_garantie": (True, LU, "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"),
+     "besserstellung_vorversicherer": (i >= 2, LU, "Besitzstandsgarantie" if i >= 2 else "erst ab Prestige"),
+     "umzug": (L(2, 3, 12, 12), LU, L("60 Tage", "90 Tage", "12 Monate", "12 Monate")),
+     "kuendigungsverzicht": (O, None, None),
+     "transparenz_ein_werk": (True, None, "Smart bis Prestige Plus in einem Bedingungswerk"),
+     "transparenz_uebersicht": (True, None, "ausführliche Leistungsübersicht je Tarif"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -196,6 +238,10 @@ TARIFE = [
  T(id="arag-hausrat-basis", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Hausrat-Schutz", tarif="Basis", stufe="basis", quelle=ARAG_SRC, k=arag("basis")),
  T(id="arag-hausrat-komfort", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Hausrat-Schutz", tarif="Komfort", stufe="komfort", quelle=ARAG_SRC, k=arag("komfort")),
  T(id="arag-hausrat-premium", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Hausrat-Schutz", tarif="Premium", stufe="premium", quelle=ARAG_SRC, k=arag("premium")),
+ T(id="bayerische-hausrat-smart", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Hausratversicherung 2025", tarif="Smart", stufe="basis", quelle=BAY_SRC, k=bay("smart")),
+ T(id="bayerische-hausrat-komfort", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Hausratversicherung 2025", tarif="Komfort", stufe="komfort", quelle=BAY_SRC, k=bay("komfort")),
+ T(id="bayerische-hausrat-prestige", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Hausratversicherung 2025", tarif="Prestige", stufe="komfort", quelle=BAY_SRC, k=bay("prestige")),
+ T(id="bayerische-hausrat-prestige-plus", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Hausratversicherung 2025", tarif="Prestige Plus", stufe="premium", quelle=BAY_SRC, k=bay("prestige-plus")),
 ]
 
 def wandle(k):
