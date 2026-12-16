@@ -369,6 +369,41 @@ def ruvt(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+VHVT_SRC = dict(url="https://vhv.de/ds/102.0031.88.pdf",
+               dokument="VHV Produktübersicht Tierhalterhaftpflicht Hund/Pferd KLASSIK-GARANT (09/2024)", stand="2024-09", abgerufen="2026-12-16")
+def vhvt():
+    return {
+     "mietsach_immobilie": (True, "Produktübersicht", "ohne SB"),
+     "mietsach_beweglich": (True, "Produktübersicht", "bis Versicherungssumme, ohne SB"),
+     "fremdhueter": (True, "Produktübersicht", "auch Ansprüche des Hüters gegen den VN"),
+     "welpen": (True, "Produktübersicht", "erstes Lebensjahr"),
+     "deckschaden_ungewollt": (True, "Produktübersicht", None),
+     "deckschaden_gewollt": (True, "Produktübersicht", None),
+     "flurschaden": (O, None, "unter Umwelt genannt, Status unklar"),
+     "leinenzwang": (True, "Produktübersicht", None),
+     "hundesport": (True, "Produktübersicht", "inkl. Schäden an Figuranten"),
+     "forderungsausfall": (True, "Produktübersicht", "inkl. Vorsatzschäden"),
+     "allmaehlichkeit": (True, "Produktübersicht", None),
+     "gefaelligkeit": (O, None, "nicht genannt"),
+     "tierarzt_fremd": (O, None, "nicht genannt"),
+     "deckungssumme": (50, "Produktübersicht", "30 oder 50 Mio. €, max. 15 Mio. € je Person"),
+     "mietsach_summe": (U, "Produktübersicht", "bis Versicherungssumme"),
+     "ausland": (60, "Produktübersicht", "Europa unbegrenzt, sonst 5 Jahre"),
+     "selbstbeteiligung": (150, "Produktübersicht", "bei Sachschäden"),
+     "listenhunde": (O, None, "nicht genannt"),
+     "vorsatz_dritter": (O, None, "nicht genannt"),
+     "haftung_angehoerige": (O, None, "nur Mitversicherung genannt"),
+     "nutztier": (True, "Produktübersicht", "Therapie-, Schul-, Besuchs-, Rettungshund"),
+     "innovationsklausel": (O, None, "nicht genannt"),
+     "besserstellung": (True, "Produktübersicht", "Best-Leistungs-Garantie"),
+     "kuendigungsverzicht": (O, None, "nicht genannt"),
+     "vorsorge": (True, "Produktübersicht", "bis Versicherungssumme"),
+     "mehrere_hunde": (True, "Produktübersicht", "Nachlass ab dem zweiten Tier"),
+     "transparenz_ein_werk": (O, None, "AVB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Produktübersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="alte-leipziger-tierhalter-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al(False)),
  T(id="alte-leipziger-tierhalter-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al(True)),
@@ -390,6 +425,7 @@ TARIFE = [
  T(id="ruv-tierhalter-classic", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Hundehaftpflicht", tarif="classic", stufe="basis", quelle=RUVT_SRC, k=ruvt("classic")),
  T(id="ruv-tierhalter-comfort", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Hundehaftpflicht", tarif="comfort", stufe="komfort", quelle=RUVT_SRC, k=ruvt("comfort")),
  T(id="ruv-tierhalter-premium", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Hundehaftpflicht", tarif="premium", stufe="premium", quelle=RUVT_SRC, k=ruvt("premium")),
+ T(id="vhv-tierhalter-klassik-garant", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="Tierhalterhaftpflicht Hund", tarif="KLASSIK-GARANT", stufe="premium", quelle=VHVT_SRC, k=vhvt()),
 ]
 
 def wandle(k):
