@@ -661,45 +661,51 @@
    "tarif": "Senior Care",
    "stufe": "premium",
    "quelle": {
-    "url": "https://hansemerkur.de/sterbegeldversicherung",
-    "dokument": "HanseMerkur Senior Care: Produktseite hansemerkur.de",
-    "stand": "2026",
+    "url": "https://k.hansemerkur.de/resource/blob/333360/cd80854983845697ea0b448e6567335a/allgemeine-versicherungsbedingungen-avb--data.pdf",
+    "dokument": "HanseMerkur Senior Care: AVB Private Sterbegeldversicherung (06.2026) und Produktseite hansemerkur.de/sterbegeldversicherung",
+    "stand": "2026-06",
     "abgerufen": "2026-12-16"
    },
    "sparte": "sterbegeld",
    "kriterien": {
     "unfall_sofort": {
      "wert": true,
-     "fundstelle": "Produktseite",
-     "hinweis": "keine Wartezeit bei Unfalltod"
+     "fundstelle": "AVB 06.2026 § 1",
+     "hinweis": "volle Summe auch in den ersten 36 Monaten"
     },
     "staffel_wartezeit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AVB 06.2026 § 1",
+     "hinweis": "gezahlte Beiträge"
     },
     "unfall_doppelt": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AVB 06.2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "weltweit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AVB 06.2026 § 15",
+     "hinweis": "weltweit, Sanktionen ausgenommen"
     },
     "ueberfuehrung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AVB 06.2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "bestattungsservice": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AVB 06.2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "ohne_gesundheitsfragen": {
      "wert": true,
      "fundstelle": "Produktseite"
     },
     "pflege_vorziehen": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AVB 06.2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "versicherungssumme": {
      "wert": 20000,
@@ -711,8 +717,8 @@
      "hinweis": "40 bis 80 Jahre"
     },
     "wartezeit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 36,
+     "fundstelle": "AVB 06.2026 § 1"
     },
     "beitragsende_alter": {
      "wert": 85,
@@ -724,52 +730,56 @@
     },
     "suizid_karenz": {
      "wert": null,
-     "hinweis": "nicht angegeben"
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "krieg_passiv": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AVB 06.2026 § 2",
+     "hinweis": "nur bei Überraschung im Ausland bis 28 Tage nach Kriegsbeginn"
     },
     "terror": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AVB 06.2026 § 2",
+     "hinweis": "Einschränkung nur bei Massenschäden mit Treuhänderbestätigung"
     },
     "keine_vorerkrankung_ausschluss": {
      "wert": null,
      "hinweis": "nicht angegeben"
     },
     "abtretung_bestatter": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AVB 06.2026 § 5",
+     "pruefen": true,
+     "hinweis": "Bezugsrecht und Abtretung möglich, Bestatter nicht ausdrücklich"
     },
     "beitragspause": {
      "wert": true,
-     "fundstelle": "Produktseite",
-     "pruefen": true,
-     "hinweis": "Beitragsbefreiung ganz/teilweise oder Herabsetzung"
+     "fundstelle": "AVB 06.2026 § 9",
+     "hinweis": "zinslose Stundung bis 6 Monate"
     },
     "erhoehung_ohne_gp": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AVB 06.2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "ueberschuss": {
      "wert": true,
-     "fundstelle": "Produktseite",
-     "hinweis": "Verrechnung mit dem Beitrag"
+     "fundstelle": "AVB 06.2026 § 4",
+     "hinweis": "Beitragsverrechnung, Schlussüberschuss ab 85"
     },
     "schnelle_auszahlung": {
-     "wert": true,
-     "fundstelle": "Produktseite",
-     "pruefen": true,
-     "hinweis": "direkt nach Einreichen der Sterbeurkunde"
+     "wert": false,
+     "fundstelle": "AVB 06.2026 § 6",
+     "hinweis": "keine Frist"
     },
     "rueckkauf_garantie": {
      "wert": null,
      "hinweis": "nicht angegeben"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -2208,6 +2218,283 @@
     "transparenz_ein_werk": {
      "wert": true,
      "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "interrisk-sterbegeld",
+   "gesellschaft": "interrisk-lebensversicherung",
+   "anbieter": "InterRisk",
+   "produkt": "Sterbegeldversicherung",
+   "tarif": "ohne Gesundheitsprüfung (B98)",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://interrisk.de/wMedia/docs/sterbegeld-downloads/versicherungsbedingungen/B98_pdf-12.25.18.pdf",
+    "dokument": "InterRisk Bedingungen Sterbegeld (kapitalbildende Lebensversicherung ohne Gesundheitsprüfung mit Unfalltod-Zusatz), B98 12.2025",
+    "stand": "2025-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "B98 § 1",
+     "hinweis": "Tod binnen eines Jahres nach dem Unfall"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "B98 § 1",
+     "hinweis": "eingezahlte Beiträge"
+    },
+    "unfall_doppelt": {
+     "wert": false,
+     "fundstelle": "B98",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "weltweit": {
+     "wert": false,
+     "fundstelle": "B98 § 2",
+     "hinweis": "Auslandsreisen bis 45 Tage, 90 Tage je Jahr"
+    },
+    "ueberfuehrung": {
+     "wert": true,
+     "fundstelle": "B98 § 2",
+     "hinweis": "bis 5.000 € Europa, 10.000 € außereuropäisch"
+    },
+    "bestattungsservice": {
+     "wert": false,
+     "fundstelle": "B98",
+     "hinweis": "nur Kostenerstattung Überführung"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "B98",
+     "hinweis": "ohne Gesundheitsprüfung"
+    },
+    "pflege_vorziehen": {
+     "wert": false,
+     "fundstelle": "B98",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 12,
+     "fundstelle": "B98 § 1",
+     "hinweis": "Einmalbeitrag 6 Monate"
+    },
+    "beitragsende_alter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mindestsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "suizid_karenz": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "keine Karenz im Bedingungswerk genannt"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "B98 § 5",
+     "hinweis": "passiver Aufenthalt außerhalb Deutschlands"
+    },
+    "terror": {
+     "wert": false,
+     "fundstelle": "B98 § 5",
+     "hinweis": "ABC-Einsatz nur Rückkaufswert"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": true,
+     "fundstelle": "B98",
+     "hinweis": "kein Ausschluss"
+    },
+    "abtretung_bestatter": {
+     "wert": true,
+     "fundstelle": "B98 § 12",
+     "pruefen": true,
+     "hinweis": "Bezugsrecht und Abtretung möglich"
+    },
+    "beitragspause": {
+     "wert": false,
+     "fundstelle": "B98",
+     "hinweis": "nur Beitragsfreistellung"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": false,
+     "fundstelle": "B98",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "B98 § 3",
+     "hinweis": "verzinsliche Ansammlung"
+    },
+    "schnelle_auszahlung": {
+     "wert": false,
+     "fundstelle": "B98",
+     "hinweis": "keine Frist"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk mit Zusatzversicherung"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "gothaer-sterbegeld",
+   "gesellschaft": "gothaer-leben-ag",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Gothaer Sterbegeldversicherung",
+   "tarif": "Sterbegeld",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bl/bedingungen_3/216805.pdf",
+    "dokument": "Gothaer Sterbegeldversicherung AVB 216805 (Stand 07.24, Version 16.12.2024)",
+    "stand": "2024-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "sterbegeld",
+   "kriterien": {
+    "unfall_sofort": {
+     "wert": true,
+     "fundstelle": "AVB 216805 § 3"
+    },
+    "staffel_wartezeit": {
+     "wert": true,
+     "fundstelle": "AVB 216805 § 3",
+     "hinweis": "gezahlte Beiträge"
+    },
+    "unfall_doppelt": {
+     "wert": false,
+     "fundstelle": "AVB 216805",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ueberfuehrung": {
+     "wert": false,
+     "fundstelle": "AVB 216805",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "bestattungsservice": {
+     "wert": false,
+     "fundstelle": "AVB 216805",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "AVB 216805 § 1",
+     "hinweis": "ohne Gesundheitsprüfung"
+    },
+    "pflege_vorziehen": {
+     "wert": false,
+     "fundstelle": "AVB 216805",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 24,
+     "fundstelle": "AVB 216805 § 3",
+     "hinweis": "zwei Versicherungsjahre"
+    },
+    "beitragsende_alter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mindestsumme": {
+     "wert": 1500,
+     "fundstelle": "AVB 216805 § 8",
+     "pruefen": true,
+     "hinweis": "Mindestsumme bei Herabsetzung"
+    },
+    "suizid_karenz": {
+     "wert": 24,
+     "fundstelle": "AVB 216805 § 4"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB 216805 § 4",
+     "hinweis": "Ausland ohne aktive Beteiligung"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "AVB 216805 § 4",
+     "pruefen": true,
+     "hinweis": "Begrenzung nur bei ABC-Einsatz gegen Vielzahl mit Treuhänder"
+    },
+    "keine_vorerkrankung_ausschluss": {
+     "wert": true,
+     "fundstelle": "AVB 216805",
+     "hinweis": "kein Ausschluss geregelt"
+    },
+    "abtretung_bestatter": {
+     "wert": true,
+     "fundstelle": "AVB 216805 Teil B § 5/6",
+     "pruefen": true,
+     "hinweis": "Bezugsrecht und Abtretung möglich"
+    },
+    "beitragspause": {
+     "wert": true,
+     "fundstelle": "AVB 216805 § 9",
+     "hinweis": "Stundung bis 12 Monate gegen Zinsen"
+    },
+    "erhoehung_ohne_gp": {
+     "wert": false,
+     "fundstelle": "AVB 216805",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ueberschuss": {
+     "wert": true,
+     "fundstelle": "AVB 216805 § 5"
+    },
+    "schnelle_auszahlung": {
+     "wert": false,
+     "fundstelle": "AVB 216805",
+     "hinweis": "keine Frist"
+    },
+    "rueckkauf_garantie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk (Teil A/B)"
     },
     "transparenz_uebersicht": {
      "wert": false,
