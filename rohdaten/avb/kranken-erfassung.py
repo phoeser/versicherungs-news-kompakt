@@ -460,6 +460,70 @@ def devk():
      online_einreichung=(False, "§ 6 Teil II Abs. 1", "Originalrechnungen"),
      transparenz_ein_werk=(True, None, "AVB und Tarife in einem Heft"), transparenz_uebersicht=(False, None, None))
 
+INT_SRC = dict(url="https://kvoptimal.de/wp-content/uploads/2017/10/AVB_Inter_Qualimed.pdf",
+               dokument="INTER Krankenversicherung AG, AVB Teil II Tarif INTER QualiMed Basis (QMB), Stand 01.09.2016, Fassung von kvoptimal.de", stand="2016-09", abgerufen="2026-12-16")
+def inter():
+    P = "QualiMed Basis Nr."
+    return basis(
+     ohne_primaerarzt=(True, P + " 1.1", "keine Primärarzt-Regel genannt?"),
+     ueber_hoechstsatz=(False, P + " 1.4", "nur bis GOÄ/GOZ-Höchstsätze"),
+     heilpraktiker=(False, P + " 1.1 k", "nicht erstattungsfähig"),
+     psychotherapie_unbegrenzt=(False, P + " 1.1 j", "100 %, max. 50 Sitzungen je Jahr"),
+     hilfsmittel_offen=(False, P + " 1.1 i", "100 % bis 300 €, sonst 80 %; Hörgeräte 1.500 € je Ohr"),
+     zimmer=("keins", P + " 1.2 b", "nur nach Unfall in 24 Monaten"),
+     chefarzt=(False, P + " 1.2 b", "nur nach Unfall"),
+     reha_ahb=(True, P + " 1.2 e", "Anschlussrehabilitation 100 %"),
+     sehhilfen=(True, P + " 1.1 i", "150 € je 2 Jahre"),
+     ausland_weltweit=(O, P + " 1.5", "Dauer in Teil I?"),
+     palliativ_hospiz=(False, P + " 1.1 l", "SAPV nur mit Zusage, Hospiz nicht genannt"),
+     zahnersatz_quote=(70, P + " 1.3 d", "Implantate ausgeschlossen"),
+     zahnbehandlung_quote=(100, P + " 1.3 a", None),
+     zahnstaffel=(4000, P + " 1.3", "1.000/2.000/3.000/4.000 € kumuliert"),
+     selbstbehalt=(300, P + " 2", "Stufen 300/600/1.200 €"),
+     ambulant_quote=(100, P + " 1.1", "Heilmittel 90 %?"),
+     wartezeit=(O, None, "Teil I nicht gelesen?"),
+     keine_sonderausschluesse=(False, P + " 1.1 k / 1.3 d", "Heilpraktiker und Implantate ausgeschlossen"),
+     kur_versichert=(True, P + " 1.1 m", "ärztliche Leistungen bis 28 Tage alle 3 Jahre"),
+     keine_kuerzung_heilmittel=(False, P + " 1.1 h", "90 %"),
+     beitragsrueckerstattung=(True, "Teil I § 4 Abs. 14 c", "Details in Teil I?"),
+     beitragsentlastung=(False, P + " 1.7", "nur Beitragsbefreiung bei Elterngeld"),
+     optionsrecht=(True, P + " 3", "Upgrade in Exklusiv/Premium nach 3/5/10 Jahren ohne Prüfung"),
+     direktabrechnung=(False, None, NG),
+     online_einreichung=(False, None, NG),
+     transparenz_ein_werk=(False, None, "Teil I plus Teil II"), transparenz_uebersicht=(False, None, None))
+
+BPR_SRC = dict(url="https://www.krankenkassen.de/download/tarif-vollversicherung-versicherungsbedingungen/14/einsprima.pdf",
+               dokument="Barmenia Krankenversicherung AG, Tarif einsA prima, K 4604 0123, Stand 01.01.2023 (mit MB/KK 09, TB/KK 13), Fassung von krankenkassen.de", stand="2023-01", abgerufen="2026-12-16")
+def bpr():
+    P = "einsA prima Ziff."
+    return basis(
+     ohne_primaerarzt=(False, P + " 1.1 a", "Facharzt ohne Überweisung 75 %"),
+     ueber_hoechstsatz=(False, P + " 1.1 a", "nur im GOÄ-Gebührenrahmen"),
+     heilpraktiker=(True, P + " 1.1 b", "75 %, max. 1.000 € je Jahr"),
+     psychotherapie_unbegrenzt=(True, P + " 1.1 f", "75 %, keine Sitzungsgrenze genannt?"),
+     hilfsmittel_offen=(True, P + " 1.1 h", "75 %, lebenserhaltende 100 %"),
+     zimmer=("keins", None, "Wahlleistungen nicht versichert"),
+     chefarzt=(False, None, "nicht versichert"),
+     reha_ahb=(False, P + " 1.12 b", "AHB nicht als Leistung genannt"),
+     sehhilfen=(True, P + " 1.1 h", "150 € je Sehhilfe, alle 2 Jahre"),
+     ausland_weltweit=(True, P + " 4.11", "außereuropäisch unbegrenzt unter Voraussetzungen"),
+     palliativ_hospiz=(True, P + " 1.7/1.8", "bis GKV-Höhe"),
+     zahnersatz_quote=(75, P + " 1.3 c", None),
+     zahnbehandlung_quote=(100, P + " 1.3 a", None),
+     zahnstaffel=(15000, P + " 1.3 c", "7.500 € in Jahr 1–3, ab Jahr 4 7.500 € je Jahr"),
+     selbstbehalt=(300, P + " 1.11", "Stufen 300/600/1.200 €"),
+     ambulant_quote=(100, P + " 1.1 a", "beim Primärarzt; Facharzt direkt 75 %"),
+     wartezeit=(O, None, "nicht im Tarif genannt?"),
+     keine_sonderausschluesse=(True, P + " 1.1 h", "übliche Ausschlüsse"),
+     kur_versichert=(True, P + " 1.5", "Genesungskur, sonstige Kur alle 2 Jahre"),
+     keine_kuerzung_heilmittel=(False, P + " 1.1 g", "75 % bis 2.000 € je Jahr"),
+     beitragsrueckerstattung=(True, P + " 3", "nach TB/KK 13"),
+     beitragsentlastung=(False, P + " 1.12", "nur Beitragsfreiheit bei Pflegegrad 4/5, Elterngeld"),
+     optionsrecht=(True, P + " 2.31", "nach 3, 5, 7 Jahren und bei Ereignissen"),
+     direktabrechnung=(False, None, NG),
+     online_einreichung=(False, None, NG),
+     transparenz_ein_werk=(False, None, "Tarif plus MB/KK und TB/KK"), transparenz_uebersicht=(True, None, "Kurzübersicht"))
+
 
 TARIFE = [
  T(id="allianz-kranken-plus-70", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz", tarif="Plus 70", stufe="komfort", quelle=AZ_SRC, k=az()),
@@ -476,6 +540,8 @@ TARIFE = [
  T(id="vrk-kranken-premium0", gesellschaft="vrk-krankenversicherung-ag", anbieter="VRK", produkt="Premium", tarif="Premium0 (0 € SB)", stufe="premium", quelle=VRKP_SRC, k=vrkp()),
  T(id="gothaer-kranken-medicompact-premium", gesellschaft="gothaer-kv-ag", anbieter="Gothaer", produkt="MediCompact", tarif="MediCompact Premium 240", stufe="premium", quelle=GOT_SRC, k=got()),
  T(id="devk-kranken-am-v0", gesellschaft="devk-krankenversicherung-ag", anbieter="DEVK", produkt="Krankenvoll", tarif="AM-V0 + ZE-V + ST-V2", stufe="basis", quelle=DEVK_SRC, k=devk()),
+ T(id="inter-kranken-qualimed-basis", gesellschaft="inter-kv-ag", anbieter="INTER", produkt="QualiMed", tarif="QualiMed Basis 300", stufe="basis", quelle=INT_SRC, k=inter()),
+ T(id="barmenia-kranken-einsa-prima", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="einsA", tarif="einsA prima 300", stufe="basis", quelle=BPR_SRC, k=bpr()),
 ]
 
 def wandle(k):
