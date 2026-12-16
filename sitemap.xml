@@ -5,6 +5,8 @@
 <url><loc>https://versicherungs-news-kompakt.de/datenschutz/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/anbieter/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/bu/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/bu/vergleich/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/hausrat/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/hausrat/vergleich/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/kfz/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
@@ -114,6 +116,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/continentale-wohngebaeude-top/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/continentale-wohngebaeude-xl/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/continentale-wohngebaeude-xxl/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/cosmosdirekt-bu/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/cosmosdirekt-kfz-basis/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/cosmosdirekt-kfz-comfort/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/cosmosdirekt-risikoleben-basis/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
@@ -175,6 +178,9 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-sterbegeld-senior-care/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-tierhalter-komfort/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-tierhalter-premium-plus/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/huk-bu-classic/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/huk-bu-premium/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/huk-bu-premiumplus/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/huk-coburg-phv-basis/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/huk-coburg-phv-classic-plus/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/huk-coburg-phv-classic/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
@@ -343,6 +349,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vrk-wohngebaeude-basis/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vrk-wohngebaeude-classic/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vrk-wohngebaeude-plus/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-bu/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-hausrat-basis/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-hausrat-optimal/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-hausrat-plus/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>

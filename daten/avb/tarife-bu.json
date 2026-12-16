@@ -1,0 +1,868 @@
+{
+ "sparte": "bu",
+ "stand": "2026-12-16",
+ "tarife": [
+  {
+   "id": "huk-bu-classic",
+   "gesellschaft": "huk-coburg-leben",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Berufsunfähigkeitsversicherung",
+   "tarif": "Classic",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_berufsunfaehigkeit.pdf",
+    "dokument": "HUK-COBURG Allgemeine Bedingungen für die Berufsunfähigkeitsversicherung SBU 2022.01 V3 (AL7132), Produktlinien Classic/Premium Schutz/Premium Plus Schutz",
+    "stand": "2023-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 12"
+    },
+    "prognose_6_monate": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 1/2",
+     "hinweis": "Prognose 3 Jahre; 6 Monate Fortdauer gelten als BU"
+    },
+    "rueckwirkend": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 3",
+     "hinweis": "Leistung erst ab Monat nach Meldung"
+    },
+    "au_klausel": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 8, § 1 Abs. 7",
+     "hinweis": "6 Monate Krankschreibung, max. 24 Monate"
+    },
+    "pflege_bu": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 4"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 14",
+     "hinweis": "letzter Beruf und Lebensstellung, ohne Frist"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 12",
+     "hinweis": "bis Alter 49; Premium mehr Anlässe"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 4"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 11"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 1"
+    },
+    "wiedereingliederung": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 18/19",
+     "hinweis": "nur Premium Plus"
+    },
+    "infektionsklausel": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 5"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 2"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": 500,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 5",
+     "hinweis": "insgesamt bis zur Anfangsrente"
+    },
+    "umorganisation_ma": {
+     "wert": 0,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 13",
+     "hinweis": "kein Verzicht"
+    },
+    "rente_max": {
+     "wert": 2500,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 7",
+     "hinweis": "30.000 € Jahresrente, max. 80 % des Nettoeinkommens"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 8 Abs. 3",
+     "hinweis": "nur Hilfsmittel des täglichen Lebens"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 6 f",
+     "hinweis": "Ausland ohne aktive Beteiligung"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 6 g",
+     "hinweis": "Ausschluss nur ABC mit Massenwirkung, bis 1.000 Betroffene gedeckt"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "SBU 2022.01 § 7 Abs. 16",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 15",
+     "hinweis": "keine Anzeigepflicht bei Berufswechsel"
+    },
+    "nachpruefung_fair": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 10 Abs. 1",
+     "hinweis": "neu erworbene Fähigkeiten zählen"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 11"
+    },
+    "beitragsstundung": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 15 Abs. 7",
+     "hinweis": "nur Premium"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 0,
+     "fundstelle": "SBU 2022.01 § 9 Abs. 2",
+     "hinweis": "Verzicht auf befristete Anerkenntnisse"
+    },
+    "entscheidung_frist": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 9 Abs. 3",
+     "pruefen": true,
+     "hinweis": "Eingangsbestätigung 5 Arbeitstage, Status alle 4 Wochen, keine Entscheidungsfrist"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 14",
+     "hinweis": "wenn vereinbart"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 6",
+     "pruefen": true,
+     "hinweis": "Dynamik vereinbar"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 8 Abs. 2"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Linien"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "huk-bu-premium",
+   "gesellschaft": "huk-coburg-leben",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Berufsunfähigkeitsversicherung",
+   "tarif": "Premium Schutz",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_berufsunfaehigkeit.pdf",
+    "dokument": "HUK-COBURG Allgemeine Bedingungen für die Berufsunfähigkeitsversicherung SBU 2022.01 V3 (AL7132), Produktlinien Classic/Premium Schutz/Premium Plus Schutz",
+    "stand": "2023-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 12"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 1/2",
+     "hinweis": "Prognose 6 Monate"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 3",
+     "hinweis": "Leistung ab Eintritt auch bei später Meldung"
+    },
+    "au_klausel": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 8, § 1 Abs. 7",
+     "hinweis": "6 Monate Krankschreibung, max. 24 Monate"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 4",
+     "hinweis": "3 Verrichtungen, 6 Monate"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 14",
+     "hinweis": "letzter Beruf und Lebensstellung, ohne Frist"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 12",
+     "hinweis": "bis Alter 49; Premium mehr Anlässe"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 4",
+     "hinweis": "einmal in den ersten 5 Jahren, unter 35"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 11",
+     "hinweis": "bei Anhebung der Regelaltersgrenze, bis 70"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 1"
+    },
+    "wiedereingliederung": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 18/19",
+     "hinweis": "nur Premium Plus"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 5",
+     "hinweis": "Tätigkeitsverbot nach § 31 IfSG"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 2"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": 500,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 5",
+     "hinweis": "insgesamt bis zur Anfangsrente"
+    },
+    "umorganisation_ma": {
+     "wert": 5,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 13",
+     "hinweis": "Verzicht bei weniger als 5 Mitarbeitern bzw. Akademikern"
+    },
+    "rente_max": {
+     "wert": 2500,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 7",
+     "hinweis": "30.000 € Jahresrente, max. 80 % des Nettoeinkommens"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 8 Abs. 3",
+     "hinweis": "nur Hilfsmittel des täglichen Lebens"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 6 f",
+     "hinweis": "Ausland ohne aktive Beteiligung"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 6 g",
+     "hinweis": "Ausschluss nur ABC mit Massenwirkung, bis 1.000 Betroffene gedeckt"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "SBU 2022.01 § 7 Abs. 16",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 15",
+     "hinweis": "keine Anzeigepflicht bei Berufswechsel"
+    },
+    "nachpruefung_fair": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 10 Abs. 1",
+     "hinweis": "neu erworbene Fähigkeiten zählen"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 11"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 15 Abs. 7",
+     "hinweis": "zinslos bis 24 Monate"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 0,
+     "fundstelle": "SBU 2022.01 § 9 Abs. 2",
+     "hinweis": "Verzicht auf befristete Anerkenntnisse"
+    },
+    "entscheidung_frist": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 9 Abs. 3",
+     "pruefen": true,
+     "hinweis": "Eingangsbestätigung 5 Arbeitstage, Status alle 4 Wochen, keine Entscheidungsfrist"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 14",
+     "hinweis": "wenn vereinbart"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 6",
+     "pruefen": true,
+     "hinweis": "Dynamik vereinbar"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 8 Abs. 2"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Linien"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "huk-bu-premiumplus",
+   "gesellschaft": "huk-coburg-leben",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Berufsunfähigkeitsversicherung",
+   "tarif": "Premium Plus Schutz",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_berufsunfaehigkeit.pdf",
+    "dokument": "HUK-COBURG Allgemeine Bedingungen für die Berufsunfähigkeitsversicherung SBU 2022.01 V3 (AL7132), Produktlinien Classic/Premium Schutz/Premium Plus Schutz",
+    "stand": "2023-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 12"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 1/2",
+     "hinweis": "Prognose 6 Monate"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 3",
+     "hinweis": "Leistung ab Eintritt auch bei später Meldung"
+    },
+    "au_klausel": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 8, § 1 Abs. 7",
+     "hinweis": "6 Monate Krankschreibung, max. 24 Monate"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 4",
+     "hinweis": "3 Verrichtungen, 6 Monate"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 14",
+     "hinweis": "letzter Beruf und Lebensstellung, ohne Frist"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 12",
+     "hinweis": "bis Alter 49; Premium mehr Anlässe"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 4",
+     "hinweis": "einmal in den ersten 5 Jahren, unter 35"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 11",
+     "hinweis": "bei Anhebung der Regelaltersgrenze, bis 70"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 1"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 18/19",
+     "hinweis": "6 Monatsrenten Wiedereingliederungshilfe, Reha-Kosten"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 5",
+     "hinweis": "Tätigkeitsverbot nach § 31 IfSG"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 2"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": 500,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 5",
+     "hinweis": "insgesamt bis zur Anfangsrente"
+    },
+    "umorganisation_ma": {
+     "wert": 5,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 13",
+     "hinweis": "Verzicht bei weniger als 5 Mitarbeitern bzw. Akademikern"
+    },
+    "rente_max": {
+     "wert": 2500,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 7",
+     "hinweis": "30.000 € Jahresrente, max. 80 % des Nettoeinkommens"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 8 Abs. 3",
+     "hinweis": "nur Hilfsmittel des täglichen Lebens"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 6 f",
+     "hinweis": "Ausland ohne aktive Beteiligung"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 6 g",
+     "hinweis": "Ausschluss nur ABC mit Massenwirkung, bis 1.000 Betroffene gedeckt"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "SBU 2022.01 § 7 Abs. 16",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 2 Abs. 15",
+     "hinweis": "keine Anzeigepflicht bei Berufswechsel"
+    },
+    "nachpruefung_fair": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 10 Abs. 1",
+     "hinweis": "neu erworbene Fähigkeiten zählen"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 11"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 15 Abs. 7",
+     "hinweis": "zinslos bis 24 Monate"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 0,
+     "fundstelle": "SBU 2022.01 § 9 Abs. 2",
+     "hinweis": "Verzicht auf befristete Anerkenntnisse"
+    },
+    "entscheidung_frist": {
+     "wert": false,
+     "fundstelle": "SBU 2022.01 § 9 Abs. 3",
+     "pruefen": true,
+     "hinweis": "Eingangsbestätigung 5 Arbeitstage, Status alle 4 Wochen, keine Entscheidungsfrist"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 1 Abs. 14",
+     "hinweis": "wenn vereinbart"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 12 Abs. 6",
+     "pruefen": true,
+     "hinweis": "Dynamik vereinbar"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "SBU 2022.01 § 8 Abs. 2"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Linien"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "cosmosdirekt-bu",
+   "gesellschaft": "cosmos-leben",
+   "anbieter": "CosmosDirekt",
+   "produkt": "Berufsunfähigkeits-Versicherung",
+   "tarif": "SBU",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.cosmosdirekt.de/resource/blob/88938/6e8caa7125a3fa6868a476f25be46150/allg-bedingungen-berufsunfaehigkeitsversicherung-la-1235-a--data.pdf",
+    "dokument": "Cosmos Lebensversicherungs-AG Allgemeine Bedingungen für die Berufsunfähigkeits-Versicherung LA 1235 A (05.26); Optionen in Besonderen Bedingungen LA 1235 B ff.",
+    "stand": "2026-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 2 Abs. 3"
+    },
+    "prognose_6_monate": {
+     "wert": false,
+     "fundstelle": "LA 1235 A § 2 Abs. 1/2",
+     "hinweis": "Prognose 36 Monate; 6 Monate Fortdauer gelten als BU"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 1 Abs. 3",
+     "hinweis": "rückwirkend für die nachgewiesene Zeit"
+    },
+    "au_klausel": {
+     "wert": false,
+     "fundstelle": "LA 1235 A",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 2 Abs. 8",
+     "hinweis": "2 von 10 Verrichtungen"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 2 Abs. 7",
+     "hinweis": "Beruf beim Ausscheiden"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 18",
+     "hinweis": "4 Anlässe, bis Alter 50"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": false,
+     "fundstelle": "LA 1235 A § 19",
+     "hinweis": "Erhöhung nur mit Gesundheitsprüfung"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 21",
+     "hinweis": "bei Anhebung der Regelaltersgrenze, bis Alter 50"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 1 Abs. 6"
+    },
+    "wiedereingliederung": {
+     "wert": false,
+     "fundstelle": "LA 1235 A",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 2 Abs. 5",
+     "hinweis": "vollständiges Tätigkeitsverbot ab 6 Monaten"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "LA 1235 A § 2 Abs. 1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": 500,
+     "fundstelle": "LA 1235 A § 18",
+     "hinweis": "1.500 € bei Berufsstart, insgesamt 2.000 €"
+    },
+    "umorganisation_ma": {
+     "wert": 5,
+     "fundstelle": "LA 1235 A § 2 Abs. 5",
+     "hinweis": "Verzicht bei weniger als 5 Mitarbeitern"
+    },
+    "rente_max": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 10 Abs. 4",
+     "hinweis": "Operationen unzumutbar"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 3 f",
+     "hinweis": "Ausland ohne aktive Beteiligung, NATO/UN-Einsätze"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 3 d",
+     "hinweis": "kein Terror-Ausschluss"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "LA 1235 A § 24 Abs. 7",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 20",
+     "hinweis": "keine Anzeigepflicht"
+    },
+    "nachpruefung_fair": {
+     "wert": false,
+     "fundstelle": "LA 1235 A § 12 Abs. 1",
+     "hinweis": "neu erworbene Fähigkeiten zählen"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 8 Abs. 7"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 8 Abs. 2",
+     "hinweis": "zinslos bis 12 Monate"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 0,
+     "fundstelle": "LA 1235 A § 11 Abs. 4",
+     "hinweis": "Verzicht"
+    },
+    "entscheidung_frist": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 11 Abs. 2",
+     "hinweis": "10 Arbeitstage nach vollständigen Unterlagen"
+    },
+    "leistungsdynamik": {
+     "wert": false,
+     "fundstelle": "LA 1235 A",
+     "pruefen": true,
+     "hinweis": "nicht in den Allgemeinen Bedingungen"
+    },
+    "beitragsdynamik": {
+     "wert": false,
+     "fundstelle": "LA 1235 A",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "LA 1235 A § 10 Abs. 2"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Optionen in mehreren Besonderen Bedingungen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wgv-bu",
+   "gesellschaft": "wgv-leben",
+   "anbieter": "WGV",
+   "produkt": "Berufsunfähigkeitsversicherung",
+   "tarif": "BU",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/bu.pdf",
+    "dokument": "WGV-Lebensversicherung AG Allgemeine Bedingungen für die Berufsunfähigkeitsversicherung ABU 01/2026 (7000-2025.0126)",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 2 Abs. 1"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 2 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 1 Abs. 3",
+     "hinweis": "max. 3 Jahre, unverschuldet unbegrenzt"
+    },
+    "au_klausel": {
+     "wert": false,
+     "fundstelle": "ABU 01/2026",
+     "pruefen": true,
+     "hinweis": "nicht in den ABU"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 1 Abs. 2, § 2 Abs. 6–8",
+     "hinweis": "3 Verrichtungen"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 2 Abs. 5",
+     "pruefen": true,
+     "hinweis": "bei vorübergehendem Ausscheiden"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 11 Abs. 7",
+     "hinweis": "bis Alter 44, viele Anlässe"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 11 Abs. 8",
+     "hinweis": "einmal in den ersten 5 Jahren, bis 40"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 11 Abs. 1–4",
+     "hinweis": "bei Anhebung der Regelaltersgrenze, bis 70"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 1 Abs. 7"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 1 Abs. 1 d",
+     "hinweis": "6 Monatsrenten"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 2 Abs. 11"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "ABU 01/2026 § 2 Abs. 1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": 500,
+     "fundstelle": "ABU 01/2026 § 11 Abs. 10",
+     "hinweis": "max. 50 % je Ereignis, insgesamt 2.500 €"
+    },
+    "umorganisation_ma": {
+     "wert": 0,
+     "fundstelle": "ABU 01/2026 § 2 Abs. 2",
+     "hinweis": "zumutbare Umorganisation, keine Mitarbeitergrenze"
+    },
+    "rente_max": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 7 Abs. 3",
+     "hinweis": "keine invasive Behandlung nötig"
+    },
+    "krieg_passiv": {
+     "wert": false,
+     "fundstelle": "ABU 01/2026 § 5 f",
+     "hinweis": "im Ausland nur bei überraschendem Kriegsausbruch bis zum 10. Tag"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 5 g",
+     "pruefen": true,
+     "hinweis": "Ausschluss nur ABC mit Massenwirkung"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "ABU 01/2026 § 6 Abs. 17",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 2 Abs. 4",
+     "hinweis": "keine Gefahrerhöhungsregel"
+    },
+    "nachpruefung_fair": {
+     "wert": false,
+     "fundstelle": "ABU 01/2026 § 9 Abs. 1",
+     "hinweis": "neu erworbene Fähigkeiten zählen"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 1 Abs. 6"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 14 Abs. 5",
+     "hinweis": "bis 12 Monate, mit Rückkaufswert"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 0,
+     "fundstelle": "ABU 01/2026 § 8 Abs. 2",
+     "hinweis": "ausgeschlossen"
+    },
+    "entscheidung_frist": {
+     "wert": false,
+     "fundstelle": "ABU 01/2026 § 8 Abs. 1",
+     "hinweis": "keine Frist"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 1 Abs. 1 c",
+     "hinweis": "wählbar"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "Besondere Bedingungen § 1",
+     "hinweis": "3–10 % jährlich"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "ABU 01/2026 § 7 Abs. 2, § 9 Abs. 2"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Dynamik in Besonderen Bedingungen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
