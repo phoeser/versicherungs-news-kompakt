@@ -8061,6 +8061,362 @@
    }
   },
   {
+   "id": "gothaer-phv-privat-kompakt-spar",
+   "gesellschaft": "gothaer-allgemeine-ag",
+   "anbieter": "Gothaer",
+   "produkt": "Privat Kompakt Privathaftpflicht",
+   "tarif": "Spar",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.gothaer.de/StreamingServlet/app/dvz/DocumentDownload/216986?scope=gothaer_scope",
+    "dokument": "Gothaer Kundeninformationen und Versicherungsbedingungen Privat Kompakt Privathaftpflicht Spar (216986; Teil B 216975, 07/2023)",
+    "stand": "2026-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "steht im Versicherungsschein"
+    },
+    "forderungsausfall": {
+     "wert": null
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": null
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": null
+    },
+    "mietsachen_beweglich": {
+     "wert": false,
+     "fundstelle": "B1-6.6",
+     "hinweis": "nur Inventar in Ferienunterkünften"
+    },
+    "mietsachen_beweglich_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "B1-6.6",
+     "hinweis": "bis 1 Mio. €, 250 € SB"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "B1-6.1.4",
+     "hinweis": "250 € SB"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "B1-6.1.2",
+     "hinweis": "bis 10.000 €, 250 € SB"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "B1-6.1.2",
+     "hinweis": "bis 10.000 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "B1-2.1.2",
+     "hinweis": "Wartezeit bis 1 Jahr, Freiwilligendienst"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "B1-6.1.1"
+    },
+    "schluessel_beruflich": {
+     "wert": false,
+     "fundstelle": "B1-6.1.1",
+     "hinweis": "nur private Schlüssel"
+    },
+    "schluessel_summe": {
+     "wert": 50000,
+     "fundstelle": "B1-6.1.1",
+     "hinweis": "250 € SB"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "B1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "B1-6.2"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "B1-6.9.1 e, f"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "B1-6.3.1"
+    },
+    "vermietung": {
+     "wert": false,
+     "fundstelle": "B1-6.3.2",
+     "hinweis": "nur einzelne Wohnräume in Deutschland"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "B1-6.3.2 g",
+     "hinweis": "inkl. Einspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 250,
+     "hinweis": "250 € bei Schlüsseln, Gefälligkeit, Mietsachen u. a."
+    },
+    "allmaehlichkeit": {
+     "wert": null
+    },
+    "gewaesser": {
+     "wert": "kleingebinde",
+     "fundstelle": "B2-1",
+     "hinweis": "Öltank nicht geregelt"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "B1-6.10.1"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "B1-6.11.2",
+     "hinweis": "bis 250 g"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "B1-6.12.1"
+    },
+    "ausland": {
+     "wert": 1,
+     "fundstelle": "B1-6.14"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "B1-2.1.3 a"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": null
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "pruefen": true,
+     "fundstelle": "Garantie-Paket",
+     "hinweis": "Wortlaut noch prüfen"
+    },
+    "mindeststandard_garantie": {
+     "wert": null
+    },
+    "vorsorge": {
+     "wert": null,
+     "fundstelle": "B1-9"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "B1-10"
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Teil A und Teil B getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": null
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "gothaer-phv-privat-kompakt-klassik",
+   "gesellschaft": "gothaer-allgemeine-ag",
+   "anbieter": "Gothaer",
+   "produkt": "Privat Kompakt Privathaftpflicht",
+   "tarif": "Klassik",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.gothaer.de/StreamingServlet/app/dvz/DocumentDownload/216988?scope=gothaer_scope",
+    "dokument": "Gothaer Kundeninformationen und Versicherungsbedingungen Privat Kompakt Privathaftpflicht Klassik (216988; Teil B 216978, 07/2023)",
+    "stand": "2026-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "steht im Versicherungsschein"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "B1-6.22",
+     "hinweis": "mit Spezial-Schadenersatz-Rechtsschutz bis 300.000 €"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 1000,
+     "fundstelle": "B1-6.22"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": true,
+     "fundstelle": "B1-6.22"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "B1-6.6.3"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 200000,
+     "fundstelle": "B1-6.6.3"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "B1-6.6.1"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "B1-6.1.4"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "B1-6.1.2",
+     "hinweis": "Sach- und Vermögensschäden bis 1 Mio. €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "B1-6.1.2",
+     "hinweis": "bis 1 Mio. €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "B1-2.1.2",
+     "hinweis": "Wartezeit bis 1 Jahr, Freiwilligendienst"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "B1-6.1.1"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "B1-6.1.1"
+    },
+    "schluessel_summe": {
+     "wert": 100000,
+     "fundstelle": "B1-6.1.1"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "B1-6.16"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "B1-6.2",
+     "hinweis": "verantwortliche Vereinstätigkeit bis 10.000 €"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "B1-6.9.1 e, f"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "B1-6.3.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "B1-6.3.2 b",
+     "hinweis": "Wohnungen, Häuser, Garagen in Europa"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "B1-6.3.2 g",
+     "hinweis": "inkl. Einspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "B1-5.4",
+     "hinweis": "nur bei Vereinbarung"
+    },
+    "allmaehlichkeit": {
+     "wert": null
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "B2-1",
+     "hinweis": "Heizöltank ohne Mengengrenze"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "B1-6.10.1"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "fundstelle": "B1-6.10.2"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "B1-6.11.2",
+     "hinweis": "bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "B1-6.12.1"
+    },
+    "ausland": {
+     "wert": 99,
+     "fundstelle": "B1-6.14.1",
+     "hinweis": "weltweit ohne zeitliche Begrenzung"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "B1-2.1.3 a"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": null
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "pruefen": true,
+     "fundstelle": "Garantie-Paket",
+     "hinweis": "Wortlaut noch prüfen"
+    },
+    "mindeststandard_garantie": {
+     "wert": null
+    },
+    "vorsorge": {
+     "wert": null,
+     "fundstelle": "B1-9"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "B1-10"
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Teil A und Teil B getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": null
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "gothaer-phv-privat-kompakt-premium",
    "gesellschaft": "gothaer-allgemeine-ag",
    "anbieter": "Gothaer",
