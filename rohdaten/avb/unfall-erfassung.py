@@ -487,6 +487,46 @@ def uni(ex):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+SV_SRC = dict(url="https://www.sparkassenversicherung.de/export/sites/svag/_resources/download_galerien/bedingungen/23-701.pdf",
+              dokument="SV PrivatSchutz Unfall Basis 23-701, Komfort 23-702, Top 23-703 (Fassung 09/2021)", stand="2021-09", abgerufen="2026-12-16")
+def sv(st):
+    b, k = st == "basis", st == "komfort"
+    S = lambda x, y, z: x if b else (y if k else z)
+    return {
+     "zecken": (True, "4.2.3.2", S("nur FSME", "nur FSME", "FSME und Borreliose")),
+     "infektion_haut": (False, "4.2.3.1", "ausgeschlossen, außer Tetanus/Tollwut"),
+     "kraftanstrengung": (True, "1.4", "inkl. Meniskus, ohne Bandscheiben"),
+     "bandscheibe": (True, "1.4", "wenn ein Unfall überwiegende Ursache ist"),
+     "herzinfarkt": (not b, "4.1.1.2", S("nicht geregelt", None, None)),
+     "bewusstsein": (False, "4.1.1", S("ausgeschlossen", "ausgeschlossen", "nur Alkohol unter 1,3 ‰ und Medikamente; Anfälle ausgeschlossen")),
+     "vergiftung": (not (b or k), "1.4.1; 4.2.4", S("Gase ja, Nahrungsmittel ab 10 Jahren ausgeschlossen", "Gase ja, Nahrungsmittel ab 10 Jahren ausgeschlossen", "Gase und Nahrungsmittel")),
+     "ertrinken": (True, "1.4.3; 1.4.4", "inkl. tauchtypischer Schäden"),
+     "psyche": (False, "4.2.5", None),
+     "organe": (False, "2.1.2.2.1", "innere Organe nicht in der Gliedertaxe"),
+     "sofortleistung": (not b, S(None, "2.11", "2.11"), S("nicht versichert", "5.000 € bei schweren Verletzungen", "10.000 € bei schweren Verletzungen")),
+     "luftsport": (False, "4.1.4", "Piloten ausgeschlossen"),
+     "kriegsausland": (True, "4.1.3", "7 Tage"),
+     "leistung_ab_grad": (O, "2.1.2.2", "Schwelle vertraglich vereinbart"),
+     "gliedertaxe_hand": (S(55, 55, 60), "2.1.2.2.1", None),
+     "gliedertaxe_auge": (50, "2.1.2.2.1", None),
+     "invaliditaet_eintritt": (24, "2.1.1.1", None),
+     "invaliditaet_feststellung": (24, "2.1.1.1", None),
+     "bergungskosten": (S(10000, 25000, 50000), "2.7.3", None),
+     "kosmetik": (S(5000, 10000, 15000), "2.8", None),
+     "reha": (S(1000, 2500, 5000), "2.5", "Kurkostenbeihilfe"),
+     "mitwirkung": (S(25, 30, 40), "3", None),
+     "alkohol": (S(0, 0, 1.3), "4.1.1.1", S("Bewusstseinsstörung durch Alkohol ausgeschlossen", "Bewusstseinsstörung durch Alkohol ausgeschlossen", "versichert unter 1,3 ‰")),
+     "innovationsklausel": (not (b or k), S(None, None, "15"), S(NG + "?", NG + "?", "Update-Garantie für 5 Jahre")),
+     "mindeststandard_garantie": (False, None, "nicht im Spartenteil, Allgemeiner Teil nicht gelesen?"),
+     "besserstellung_vorversicherer": (False, None, NG + "?"),
+     "kuendigungsverzicht": (False, None, NG + "?"),
+     "vorsorge": (True, "2.9", "50.000 € Invalidität, 3 bis 6 Monate"),
+     "beitragsfreiheit_kinder": (True, "9", "bis 18. Lebensjahr"),
+     "transparenz_ein_werk": (False, None, "Spartenteil je Tarif plus Allgemeiner Teil SVPS-AT"),
+     "transparenz_uebersicht": (False, None, "keine Leistungsübersicht gefunden"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-unfall-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-unfall-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk(True)),
@@ -522,6 +562,9 @@ TARIFE = [
  T(id="devk-unfall-premium", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Unfallversicherung", tarif="Premium", stufe="premium", quelle=DEVK_SRC, k=devk("premium")),
  T(id="universa-unfall-komfort", gesellschaft="universa-allgemeine-versicherung", anbieter="uniVersa", produkt="Unfallversicherung", tarif="Komfort", stufe="komfort", quelle=UNI_SRC, k=uni(False)),
  T(id="universa-unfall-exklusiv", gesellschaft="universa-allgemeine-versicherung", anbieter="uniVersa", produkt="Unfallversicherung", tarif="Exklusiv", stufe="premium", quelle=UNI_SRC, k=uni(True)),
+ T(id="sv-unfall-basis", gesellschaft="sv-sparkassenversicherung-gebaudeversicherung", anbieter="SV SparkassenVersicherung", produkt="SV PrivatSchutz Unfall", tarif="Basis", stufe="basis", quelle=SV_SRC, k=sv("basis")),
+ T(id="sv-unfall-komfort", gesellschaft="sv-sparkassenversicherung-gebaudeversicherung", anbieter="SV SparkassenVersicherung", produkt="SV PrivatSchutz Unfall", tarif="Komfort", stufe="komfort", quelle=SV_SRC, k=sv("komfort")),
+ T(id="sv-unfall-top", gesellschaft="sv-sparkassenversicherung-gebaudeversicherung", anbieter="SV SparkassenVersicherung", produkt="SV PrivatSchutz Unfall", tarif="Top", stufe="premium", quelle=SV_SRC, k=sv("top")),
 ]
 
 def wandle(k):
