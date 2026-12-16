@@ -46,9 +46,92 @@ def huk(p):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+ARAG_SRC = dict(url="https://www.arag.de/assets/document/arag-bedingungen-rs-arb.pdf",
+                dokument="ARAG ARB 2026 (Stand 03.2026), § 26 Privat-, Berufs- und Verkehrs-Rechtsschutz Kompakt/Komfort/Premium + Tarifvergleich arag.de", stand="2026-03", abgerufen="2026-12-16")
+def arag(st):
+    a, k = st == "kompakt", st == "komfort"
+    S = lambda x, y, z: x if a else (y if k else z)
+    U = 999999999
+    return {
+     "arbeitsrecht": (True, "§ 2 b", None),
+     "aufhebungsvertrag": (S(O, True, True), "§ 26", S("Tarifzuordnung offen", "bis 1.500 €?", "bis 5.000 €?")),
+     "sozialrecht_widerspruch": (True, "§ 2 f", None),
+     "steuerrecht_vorgericht": (True, "§ 2 e", None),
+     "verwaltungsrecht": (True, "§ 2 g bb", "Tarifzuordnung nicht eindeutig?"),
+     "vorsatz_straf": (True, "Sonderbedingung 1", "erweiterter Straf-Rechtsschutz bis 300.000 €?"),
+     "opferschutz": (True, "§ 2 n", "?"),
+     "familie_erbe": (True, "§ 2 k", S("erweiterte Beratung bis 250 €", "bis 500 €", "bis 1.000 €")),
+     "internet": (False, None, "web@ktiv nur als Zusatzbaustein"),
+     "urheberrecht": (True, "Urheberrecht im Internet", S("Beratung bis 250 €", "bis 500 €", "bis 1.000 €")),
+     "mediation": (True, "§ 5 a", "bis 3.000 € je Mediation"),
+     "weltweit": (True, "§ 26", "bis 12 Monate Auslandsaufenthalt"),
+     "deckungssumme": (U, "§ 26", "Europa unbegrenzt"),
+     "strafkaution": (S(300000, U, U), "§ 26", S(None, "Europa unbegrenzt, weltweit 500.000 €", "Europa unbegrenzt, weltweit 1 Mio. €")),
+     "ausland_summe": (S(350000, U, U), "§ 26", None),
+     "selbstbeteiligung": (0, "Tarifvergleich", "0, 150 oder 250 € wählbar"),
+     "wartezeit": (3, "§ 4", "3 Monate für Arbeits- und Vertragsrecht?"),
+     "baurisiko": (S(False, False, True), "§ 26 p", S(None, None, "Bauherren-Rechtsschutz bis 10.000 €")),
+     "kapitalanlage": (True, "§ 26", S("risikoarme Anlagen unbegrenzt, Aktien nicht", "Aktien/Rentenwerte bis 10.000 €", "Aktien/Rentenwerte bis 20.000 €")),
+     "vorvertraglich": (True, "§ 4 (6)", "Verzicht auf Einrede nach drei Jahren Vertragsdauer"),
+     "kostenminderung": (O, None, "nicht gelesen"),
+     "scheidung": (True, "§ 2 l; § 2 m", "Ehe- und Unterhalts-Rechtsschutz bis 30.000 €"),
+     "telefonberatung": (True, "Sonderbedingung 10", "ARAG JuraTel"),
+     "innovationsklausel": (True, "Klausel 8", "Leistungsupdate-Garantie"),
+     "wartezeit_verzicht": (not (a or k), "§ 26 p (4) s", S(None, None, "Vorversicherungsgarantie")),
+     "stichentscheid": (True, "§ 3a", None),
+     "sb_rueckstufung": (True, "§ 5 (3) c", "keine SB, wenn mit Erstberatung erledigt"),
+     "kuendigungsverzicht": (True, "§ 13", "Kündigung erst ab zwei Fällen in 12 Monaten"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk für alle Tarife"),
+     "transparenz_uebersicht": (True, None, "Tarifvergleich auf arag.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+WU_SRC = dict(url="https://www.wuerttembergische.de/existenz/rechtsschutzversicherung/",
+              dokument="Württembergische ARB Komfort 2025 (9701) und ARB Premium 2025 (9706), Stand 01.09.2025 + Tarifvergleich", stand="2025-09", abgerufen="2026-12-16")
+def wur(p):
+    L = lambda a, b: b if p else a
+    return {
+     "arbeitsrecht": (True, "2.2", None),
+     "aufhebungsvertrag": (True, "2.2.4", "bis 1.000 €"),
+     "sozialrecht_widerspruch": (p, L("2.6", "2.6.2"), L("erst ab Gericht", None)),
+     "steuerrecht_vorgericht": (p, L("2.5", "2.5.2"), L("erst ab Gericht", None)),
+     "verwaltungsrecht": (True, "2.7.2", L("erst ab Gericht", "inkl. Widerspruchsverfahren")),
+     "vorsatz_straf": (False, "2.9.2", "erweiterter Straf-Rechtsschutz nur als Zusatzbaustein"),
+     "opferschutz": (True, "2.12", None),
+     "familie_erbe": (True, "2.11", L("bis 500 €", "bis 1.000 €")),
+     "internet": (True, "2.1.2; 2.1.3", "Reputations-Rechtsschutz und Identitätsmissbrauch"),
+     "urheberrecht": (p, "Tarifvergleich", L("nicht versichert", "Beratung bis 500 €")),
+     "mediation": (True, "5.1.1", "bis 3.000 €"),
+     "weltweit": (True, "Tarifvergleich", L("bis 2 Jahre Auslandsaufenthalt", "bis 5 Jahre Auslandsaufenthalt")),
+     "deckungssumme": (L(5000000, 999999999), "Tarifvergleich", None),
+     "strafkaution": (O, "5.3.5", "Höhe im Versicherungsschein"),
+     "ausland_summe": (L(200000, 1000000), "Tarifvergleich", None),
+     "selbstbeteiligung": (O, "5.4.5", "Höhe im Versicherungsschein"),
+     "wartezeit": (3, "4.4.1", "Verkehr ohne Wartezeit"),
+     "baurisiko": (False, "Tarifvergleich", "Bau-Rechtsschutz nur mit PremiumPlus"),
+     "kapitalanlage": (False, "3.9", "ausgeschlossen außer Sparbuch, Bausparen, Lebensversicherung"),
+     "vorvertraglich": (True, "4.5", "Fälle in der Laufzeit des Vorversicherers gedeckt" + L("", "; Besserstellungs-Garantie 5.6")),
+     "kostenminderung": (O, None, "nicht gelesen"),
+     "scheidung": (False, "3.10", "nur Beratung Familien- und Erbrecht"),
+     "telefonberatung": (True, "2.14", None),
+     "innovationsklausel": (True, "5.5", "Update-Garantie für 5 Jahre"),
+     "wartezeit_verzicht": (True, "4.4.1", None),
+     "stichentscheid": (True, "18", None),
+     "sb_rueckstufung": (True, "5.4.5", L("keine SB bei Erstberatung und Mediation", "dazu Verzicht bis 150 € nach 3 schadenfreien Jahren")),
+     "kuendigungsverzicht": (True, "13.2", "Kündigung erst ab zwei Fällen in einem Jahr"),
+     "transparenz_ein_werk": (True, None, "eigenes vollständiges Bedingungswerk je Tarif"),
+     "transparenz_uebersicht": (True, None, "Tarifvergleich auf wuerttembergische.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-rechtsschutz-basis", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Grundschutz", stufe="komfort", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-rechtsschutz-plus", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="mit Rechtsschutz PLUS", stufe="premium", quelle=HUK_SRC, k=huk(True)),
+ T(id="arag-rechtsschutz-kompakt", gesellschaft="arag-se", anbieter="ARAG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Kompakt", stufe="basis", quelle=ARAG_SRC, k=arag("kompakt")),
+ T(id="arag-rechtsschutz-komfort", gesellschaft="arag-se", anbieter="ARAG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Komfort", stufe="komfort", quelle=ARAG_SRC, k=arag("komfort")),
+ T(id="arag-rechtsschutz-premium", gesellschaft="arag-se", anbieter="ARAG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Premium", stufe="premium", quelle=ARAG_SRC, k=arag("premium")),
+ T(id="wuerttembergische-rechtsschutz-komfort", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Rechtsschutzversicherung", tarif="Komfort", stufe="komfort", quelle=WU_SRC, k=wur(False)),
+ T(id="wuerttembergische-rechtsschutz-premium", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Rechtsschutzversicherung", tarif="Premium", stufe="premium", quelle=WU_SRC, k=wur(True)),
 ]
 
 def wandle(k):
