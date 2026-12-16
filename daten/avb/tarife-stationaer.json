@@ -721,6 +721,428 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "ottonova-stationaer-klinik-einbett",
+   "gesellschaft": "ottonova-kranken",
+   "anbieter": "ottonova",
+   "produkt": "Klinik",
+   "tarif": "Klinik Einbett",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://assets.ottonova.de/root/TVB_Zusatzversicherung_Stationaer_1Bett-v3.pdf",
+    "dokument": "ottonova Krankenversicherung AG, Tarif- und Versicherungsbedingungen ottonova Klinik Einbett, Ausgabe 12/2021",
+    "stand": "2021-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "stationaer",
+   "kriterien": {
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "Klinik Einbett Ziff. 3.1.1",
+     "hinweis": "Ersatz 35 € je Tag ohne Einbettzimmer"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "Klinik Einbett Ziff. 3.1.1/5.1.1"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "Klinik Einbett Ziff. 2.3.2",
+     "hinweis": "mit Honorarvereinbarung bis 5,0-fach"
+    },
+    "freie_krankenhauswahl": {
+     "wert": true,
+     "fundstelle": "Klinik Einbett Ziff. 3.1.1",
+     "hinweis": "§ 39 Abs. 2 SGB V"
+    },
+    "privatklinik": {
+     "wert": false,
+     "fundstelle": "Klinik Einbett Ziff. 3.1.2",
+     "hinweis": "ohne GKV-Übernahme nur nach Zusage"
+    },
+    "ambulante_op": {
+     "wert": true,
+     "fundstelle": "Klinik Einbett Ziff. 3.3/3.4",
+     "hinweis": "§ 115b und § 115a SGB V"
+    },
+    "rooming_in": {
+     "wert": true,
+     "fundstelle": "Klinik Einbett Ziff. 3.1.1",
+     "hinweis": "Kinder unter 12"
+    },
+    "anschlussheilbehandlung": {
+     "wert": true,
+     "fundstelle": "Klinik Einbett Ziff. 3.2",
+     "hinweis": "stationäre Reha erstattungsfähig"
+    },
+    "psychiatrie": {
+     "wert": true,
+     "fundstelle": "Klinik Einbett Ziff. 6.1.2",
+     "hinweis": "keine Begrenzung, 8 Monate Wartezeit"
+    },
+    "weltweit": {
+     "wert": false,
+     "fundstelle": "Klinik Einbett Ziff. 2.3.3",
+     "hinweis": "nur Deutschland"
+    },
+    "transport": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "erstattung_quote": {
+     "wert": 100,
+     "fundstelle": "Klinik Einbett Ziff. 3.1",
+     "pruefen": true,
+     "hinweis": "keine Quote genannt"
+    },
+    "ersatztagegeld": {
+     "wert": 35,
+     "fundstelle": "Klinik Einbett Ziff. 3.1.1",
+     "hinweis": "ohne Einbettzimmer; 100 € ohne GKV-Leistung"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Klinik Einbett Ziff. 3.6"
+    },
+    "ohne_jahreshoechstbetrag": {
+     "wert": true,
+     "hinweis": "kein Jahreshöchstbetrag genannt"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "Klinik Einbett Ziff. 6.1.1",
+     "hinweis": "8 Monate Entbindung/Psychotherapie"
+    },
+    "unfall_ohne_wartezeit": {
+     "wert": true,
+     "fundstelle": "Klinik Einbett Ziff. 6.1.1"
+    },
+    "kein_gkv_vorleistungszwang": {
+     "wert": true,
+     "fundstelle": "Klinik Einbett Ziff. 3.1.2",
+     "hinweis": "100 € Tagegeld bis 1.000 € je Fall ohne GKV-Leistung"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "Klinik Einbett Ziff. 4.1",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "Klinik Einbett Ziff. 15.1"
+    },
+    "altersrueckstellungen": {
+     "wert": null,
+     "fundstelle": "Klinik Einbett Ziff. 9.1.4",
+     "pruefen": true,
+     "hinweis": "„soweit gebildet“"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "fundstelle": "Klinik Einbett Ziff. 12",
+     "hinweis": "Tarifwechsel, Risikozuschlag möglich"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckerstattung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Tarif- und Versicherungsbedingungen in einem Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": false
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "envivas-stationaer-klinikflex-max",
+   "gesellschaft": "envivas-kranken",
+   "anbieter": "Envivas",
+   "produkt": "KlinikFlex",
+   "tarif": "KlinikFlex.MAX",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://tk.de/resource/blob/2172184/21421b792abc4c3abf4f783717cb4ea6/envivas-vertragsunterlagen-klinikflex-data-data.pdf",
+    "dokument": "Envivas Krankenversicherung AG, Tarif KlinikFlex (EV 308) mit AVB/KK 2024 (EV 100), Stand 04.24",
+    "stand": "2024-04",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "stationaer",
+   "kriterien": {
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "KlinikFlex B 1/B 2"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "KlinikFlex B 4/B 5"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "KlinikFlex A 7",
+     "hinweis": "mit Honorarvereinbarung"
+    },
+    "freie_krankenhauswahl": {
+     "wert": true,
+     "fundstelle": "KlinikFlex B 9.1",
+     "hinweis": "zugelassene Krankenhäuser mit GKV-Beteiligung"
+    },
+    "privatklinik": {
+     "wert": true,
+     "fundstelle": "KlinikFlex B 9.2",
+     "hinweis": "nur mit GKV- oder Kostenträgerbeteiligung"
+    },
+    "ambulante_op": {
+     "wert": true,
+     "fundstelle": "KlinikFlex B 7/B 15",
+     "hinweis": "vor-/nachstationär 100 %, ambulante OP-Pauschale 300 €"
+    },
+    "rooming_in": {
+     "wert": true,
+     "fundstelle": "KlinikFlex B 14"
+    },
+    "anschlussheilbehandlung": {
+     "wert": true,
+     "fundstelle": "KlinikFlex B",
+     "hinweis": "AHB ohne Zusage, Reha-Zuzahlung 10 € je Tag"
+    },
+    "psychiatrie": {
+     "wert": true,
+     "fundstelle": "AVB § 4",
+     "hinweis": "keine Begrenzung, 8 Monate Wartezeit"
+    },
+    "weltweit": {
+     "wert": false,
+     "fundstelle": "AVB § 6",
+     "hinweis": "EU/EWR/Schweiz, außerhalb Europas vorübergehend 12 Monate"
+    },
+    "transport": {
+     "wert": true,
+     "fundstelle": "KlinikFlex B 11/B 13",
+     "hinweis": "Zuzahlung und Wunschverlegung"
+    },
+    "erstattung_quote": {
+     "wert": 100,
+     "fundstelle": "KlinikFlex B"
+    },
+    "ersatztagegeld": {
+     "wert": 50,
+     "fundstelle": "KlinikFlex B 8",
+     "hinweis": "je 50 € bei Verzicht auf Wahlarzt oder Einzelzimmer"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "KlinikFlex"
+    },
+    "ohne_jahreshoechstbetrag": {
+     "wert": true,
+     "fundstelle": "KlinikFlex",
+     "hinweis": "nur Grenzen je Fall für Pauschalen"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "AVB § 4",
+     "hinweis": "8 Monate Entbindung/Psychotherapie"
+    },
+    "unfall_ohne_wartezeit": {
+     "wert": true,
+     "fundstelle": "AVB § 4"
+    },
+    "kein_gkv_vorleistungszwang": {
+     "wert": false,
+     "fundstelle": "KlinikFlex A 9 / B 9",
+     "hinweis": "GKV-Beteiligung vorausgesetzt"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "KlinikFlex A 2/A 13",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB § 26 Abs. 1"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "AVB §§ 12, 18"
+    },
+    "optionsrecht": {
+     "wert": true,
+     "fundstelle": "KlinikFlex C",
+     "hinweis": "bereits höchste Stufe; Ausbau bei GKV-Kürzungen"
+    },
+    "direktabrechnung": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Nr. 6",
+     "hinweis": "Envivas Card"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "AVB § 10",
+     "hinweis": "erfolgsabhängig"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Tarif, AVB und Kundeninformation in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Informationsblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "envivas-stationaer-klinikflex-m",
+   "gesellschaft": "envivas-kranken",
+   "anbieter": "Envivas",
+   "produkt": "KlinikFlex",
+   "tarif": "KlinikFlex.M",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://tk.de/resource/blob/2172184/21421b792abc4c3abf4f783717cb4ea6/envivas-vertragsunterlagen-klinikflex-data-data.pdf",
+    "dokument": "Envivas Krankenversicherung AG, Tarif KlinikFlex (EV 308) mit AVB/KK 2024 (EV 100), Stand 04.24",
+    "stand": "2024-04",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "stationaer",
+   "kriterien": {
+    "zimmer": {
+     "wert": "zweibett",
+     "fundstelle": "KlinikFlex B 1/B 2",
+     "hinweis": "Einbettzimmer nur 50 %"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "KlinikFlex B 4/B 5"
+    },
+    "ueber_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "KlinikFlex A 7",
+     "hinweis": "bis GOÄ-Höchstsatz"
+    },
+    "freie_krankenhauswahl": {
+     "wert": true,
+     "fundstelle": "KlinikFlex B 9.1",
+     "hinweis": "zugelassene Krankenhäuser mit GKV-Beteiligung"
+    },
+    "privatklinik": {
+     "wert": false,
+     "fundstelle": "KlinikFlex B 9.2",
+     "hinweis": "nur in MAX"
+    },
+    "ambulante_op": {
+     "wert": true,
+     "fundstelle": "KlinikFlex B 7/B 15",
+     "hinweis": "vor-/nachstationär 100 %, ambulante OP-Pauschale 300 €"
+    },
+    "rooming_in": {
+     "wert": true,
+     "fundstelle": "KlinikFlex B 14"
+    },
+    "anschlussheilbehandlung": {
+     "wert": true,
+     "fundstelle": "KlinikFlex B",
+     "hinweis": "AHB ohne Zusage"
+    },
+    "psychiatrie": {
+     "wert": true,
+     "fundstelle": "AVB § 4",
+     "hinweis": "keine Begrenzung, 8 Monate Wartezeit"
+    },
+    "weltweit": {
+     "wert": false,
+     "fundstelle": "AVB § 6",
+     "hinweis": "EU/EWR/Schweiz, außerhalb Europas vorübergehend 12 Monate"
+    },
+    "transport": {
+     "wert": false,
+     "fundstelle": "KlinikFlex B 11/B 13",
+     "hinweis": "nur in MAX"
+    },
+    "erstattung_quote": {
+     "wert": 100,
+     "fundstelle": "KlinikFlex B"
+    },
+    "ersatztagegeld": {
+     "wert": 50,
+     "fundstelle": "KlinikFlex B 8",
+     "hinweis": "je 50 € bei Verzicht auf Wahlarzt oder Einzelzimmer"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "KlinikFlex"
+    },
+    "ohne_jahreshoechstbetrag": {
+     "wert": true,
+     "fundstelle": "KlinikFlex",
+     "hinweis": "nur Grenzen je Fall für Pauschalen"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "AVB § 4",
+     "hinweis": "8 Monate Entbindung/Psychotherapie"
+    },
+    "unfall_ohne_wartezeit": {
+     "wert": true,
+     "fundstelle": "AVB § 4"
+    },
+    "kein_gkv_vorleistungszwang": {
+     "wert": false,
+     "fundstelle": "KlinikFlex A 9 / B 9",
+     "hinweis": "GKV-Beteiligung vorausgesetzt"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "KlinikFlex A 2/A 13",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB § 26 Abs. 1"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "AVB §§ 12, 18"
+    },
+    "optionsrecht": {
+     "wert": true,
+     "fundstelle": "KlinikFlex C",
+     "hinweis": "Upgrade alle 3 Jahre und mit 49 ohne Prüfung"
+    },
+    "direktabrechnung": {
+     "wert": true,
+     "fundstelle": "Kundeninformation Nr. 6",
+     "hinweis": "Envivas Card"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "AVB § 10",
+     "hinweis": "erfolgsabhängig"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Tarif, AVB und Kundeninformation in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Informationsblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
