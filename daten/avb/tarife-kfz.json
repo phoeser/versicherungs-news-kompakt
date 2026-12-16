@@ -1564,6 +1564,723 @@
      "hinweis": "mit Erläuterungen je Leistung"
     }
    }
+  },
+  {
+   "id": "huk-kfz-classic",
+   "gesellschaft": "huk-coburg-allgemeine-versicherung",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Autoversicherung",
+   "tarif": "Classic",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/kfz/huk-kfz-broschuere-ma1vpv-0825.pdf",
+    "dokument": "HUK-COBURG Autoversicherung Broschüre MA1VPV 08.25 (Classic, Kasko PLUS, Kasko SELECT)",
+    "stand": "2025-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "pruefen": true,
+     "hinweis": "Verzicht \"in den meisten Fällen\", Ausnahmen offen"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "pruefen": true,
+     "hinweis": "Tierart nicht angegeben"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "pruefen": true,
+     "hinweis": "u. a. Lawinen"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Broschüre"
+    },
+    "akku_allgefahren": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "hinweis": "Vollkasko bis 20.000 €, ohne Altersabzug"
+    },
+    "ladekabel_wallbox": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "hinweis": "Wallbox bis 5.000 €, Ladekabel Diebstahl"
+    },
+    "schluesselverlust": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gap": {
+     "wert": null,
+     "fundstelle": "Broschüre",
+     "hinweis": "Differenzkasko genannt, Zuordnung offen"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Broschüre"
+    },
+    "auslandsschadenschutz": {
+     "wert": false,
+     "fundstelle": "Broschüre",
+     "hinweis": "Baustein"
+    },
+    "eigenschaden": {
+     "wert": false,
+     "fundstelle": "Broschüre"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Broschüre",
+     "hinweis": "Baustein"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Broschüre",
+     "hinweis": "Personenschäden max. 15 Mio. €"
+    },
+    "neuwert": {
+     "wert": 24,
+     "fundstelle": "Broschüre"
+    },
+    "kaufpreis": {
+     "wert": 0,
+     "fundstelle": "Broschüre",
+     "hinweis": "nur mit Kasko PLUS"
+    },
+    "marder": {
+     "wert": null,
+     "fundstelle": "Broschüre",
+     "hinweis": "Folgeschäden mitversichert, Summe nicht angegeben"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nur Sportgeräte bis 5.000 € angegeben"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "hinweis": "Werkstattbindung nur bei Kasko SELECT"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "Broschüre",
+     "hinweis": "Baustein ab SF 4"
+    },
+    "schutzbrief": {
+     "wert": false,
+     "fundstelle": "Broschüre",
+     "hinweis": "Baustein"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Tarifmatrix"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "huk-kfz-kasko-plus",
+   "gesellschaft": "huk-coburg-allgemeine-versicherung",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Autoversicherung",
+   "tarif": "Classic mit Kasko PLUS",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/kfz/huk-kfz-broschuere-ma1vpv-0825.pdf",
+    "dokument": "HUK-COBURG Autoversicherung Broschüre MA1VPV 08.25 (Classic, Kasko PLUS, Kasko SELECT)",
+    "stand": "2025-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "pruefen": true,
+     "hinweis": "Verzicht \"in den meisten Fällen\", Ausnahmen offen"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "pruefen": true,
+     "hinweis": "Tierart nicht angegeben"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "pruefen": true,
+     "hinweis": "u. a. Lawinen"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Broschüre"
+    },
+    "akku_allgefahren": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "hinweis": "Vollkasko bis 20.000 €, ohne Altersabzug"
+    },
+    "ladekabel_wallbox": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "hinweis": "Wallbox bis 5.000 €, Ladekabel Diebstahl"
+    },
+    "schluesselverlust": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gap": {
+     "wert": null,
+     "fundstelle": "Broschüre",
+     "hinweis": "Differenzkasko genannt, Zuordnung offen"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Broschüre"
+    },
+    "auslandsschadenschutz": {
+     "wert": false,
+     "fundstelle": "Broschüre",
+     "hinweis": "Baustein"
+    },
+    "eigenschaden": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "hinweis": "Kasko PLUS bis 100.000 €/Jahr"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Broschüre",
+     "hinweis": "Baustein"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Broschüre",
+     "hinweis": "Personenschäden max. 15 Mio. €"
+    },
+    "neuwert": {
+     "wert": 36,
+     "fundstelle": "Broschüre"
+    },
+    "kaufpreis": {
+     "wert": 36,
+     "fundstelle": "Broschüre"
+    },
+    "marder": {
+     "wert": null,
+     "fundstelle": "Broschüre",
+     "hinweis": "Folgeschäden mitversichert, Summe nicht angegeben"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nur Sportgeräte bis 5.000 € angegeben"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "Broschüre",
+     "hinweis": "Werkstattbindung nur bei Kasko SELECT"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "Broschüre",
+     "hinweis": "Baustein ab SF 4"
+    },
+    "schutzbrief": {
+     "wert": false,
+     "fundstelle": "Broschüre",
+     "hinweis": "Baustein"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Tarifmatrix"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-kfz-smart",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Kfz-Versicherung",
+   "tarif": "Drive Smart",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.hansemerkur.de/kfz-versicherung",
+    "dokument": "HanseMerkur Kfz-Versicherung Drive Smart/Easy/Best: Leistungstabelle auf hansemerkur.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tiere aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nur Sturm, Hagel, Blitz, Überschwemmung genannt"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 5.000 €"
+    },
+    "akku_allgefahren": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "ladekabel_wallbox": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nur Ladekabel"
+    },
+    "schluesselverlust": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "gap": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 50.000 €"
+    },
+    "fahrerschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle"
+    },
+    "neuwert": {
+     "wert": 12,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kaufpreis": {
+     "wert": 6,
+     "fundstelle": "Leistungstabelle"
+    },
+    "marder": {
+     "wert": 5000,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "inkl. Folgeschäden"
+    },
+    "zubehoer": {
+     "wert": 5000,
+     "fundstelle": "Leistungstabelle"
+    },
+    "werkstattfrei": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": null,
+     "hinweis": "nur Schadenrückkauf bis 1.500 €"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "ausführliche Leistungstabelle auf hansemerkur.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-kfz-easy",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Kfz-Versicherung",
+   "tarif": "Drive Easy",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.hansemerkur.de/kfz-versicherung",
+    "dokument": "HanseMerkur Kfz-Versicherung Drive Smart/Easy/Best: Leistungstabelle auf hansemerkur.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tiere aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nur Sturm, Hagel, Blitz, Überschwemmung genannt"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 20.000 €"
+    },
+    "akku_allgefahren": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 10.000 €"
+    },
+    "ladekabel_wallbox": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "inkl. Wallbox"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Austausch/Umcodierung"
+    },
+    "gap": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 100.000 €"
+    },
+    "fahrerschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle"
+    },
+    "neuwert": {
+     "wert": 24,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kaufpreis": {
+     "wert": 24,
+     "fundstelle": "Leistungstabelle"
+    },
+    "marder": {
+     "wert": 20000,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "inkl. Folgeschäden"
+    },
+    "zubehoer": {
+     "wert": 999999999,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis Neuwert"
+    },
+    "werkstattfrei": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": null,
+     "hinweis": "nur Schadenrückkauf bis 1.500 €"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "ausführliche Leistungstabelle auf hansemerkur.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-kfz-best",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Kfz-Versicherung",
+   "tarif": "Drive Best",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.hansemerkur.de/kfz-versicherung",
+    "dokument": "HanseMerkur Kfz-Versicherung Drive Smart/Easy/Best: Leistungstabelle auf hansemerkur.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tiere aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nur Sturm, Hagel, Blitz, Überschwemmung genannt"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "unbegrenzt"
+    },
+    "akku_allgefahren": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "ladekabel_wallbox": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "inkl. Wallbox und mobilem Ladegerät"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Austausch/Umcodierung"
+    },
+    "gap": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 100.000 €"
+    },
+    "fahrerschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle"
+    },
+    "neuwert": {
+     "wert": 36,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kaufpreis": {
+     "wert": 36,
+     "fundstelle": "Leistungstabelle"
+    },
+    "marder": {
+     "wert": 999999999,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "inkl. Folgeschäden"
+    },
+    "zubehoer": {
+     "wert": 999999999,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis Neuwert"
+    },
+    "werkstattfrei": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": null,
+     "hinweis": "nur Schadenrückkauf bis 1.500 €"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "ausführliche Leistungstabelle auf hansemerkur.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

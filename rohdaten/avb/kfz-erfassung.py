@@ -156,6 +156,79 @@ def adack(st):
      "transparenz_verstaendlich": ("gut", None, "mit Erläuterungen je Leistung"),
     }
 
+HUKK_SRC = dict(url="https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/kfz/huk-kfz-broschuere-ma1vpv-0825.pdf",
+                dokument="HUK-COBURG Autoversicherung Broschüre MA1VPV 08.25 (Classic, Kasko PLUS, Kasko SELECT)", stand="2025-08", abgerufen="2026-12-16")
+def hukk(p):
+    L = lambda a, b: b if p else a
+    return {
+     "grobe_fahrlaessigkeit": (True, "Broschüre", "Verzicht \"in den meisten Fällen\", Ausnahmen offen?"),
+     "tierkollision": (True, "Broschüre", "Tierart nicht angegeben?"),
+     "elementar_erweitert": (True, "Broschüre", "u. a. Lawinen?"),
+     "kurzschluss_folge": (True, "Broschüre", None),
+     "akku_allgefahren": (True, "Broschüre", "Vollkasko bis 20.000 €, ohne Altersabzug"),
+     "ladekabel_wallbox": (True, "Broschüre", "Wallbox bis 5.000 €, Ladekabel Diebstahl"),
+     "schluesselverlust": (O, None, "nicht angegeben"),
+     "gap": (O, "Broschüre", "Differenzkasko genannt, Zuordnung offen"),
+     "mallorca": (True, "Broschüre", None),
+     "auslandsschadenschutz": (False, "Broschüre", "Baustein"),
+     "eigenschaden": (p, "Broschüre", L(None, "Kasko PLUS bis 100.000 €/Jahr")),
+     "fahrerschutz": (False, "Broschüre", "Baustein"),
+     "deckungssumme": (100, "Broschüre", "Personenschäden max. 15 Mio. €"),
+     "neuwert": (L(24, 36), "Broschüre", None),
+     "kaufpreis": (L(0, 36), "Broschüre", L("nur mit Kasko PLUS", None)),
+     "marder": (O, "Broschüre", "Folgeschäden mitversichert, Summe nicht angegeben"),
+     "zubehoer": (O, None, "nur Sportgeräte bis 5.000 € angegeben"),
+     "werkstattfrei": (True, "Broschüre", "Werkstattbindung nur bei Kasko SELECT"),
+     "abschlepp_verzicht": (O, None, "nicht angegeben"),
+     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
+     "fremdfahrer": (O, None, "nicht angegeben"),
+     "rabattschutz": (False, "Broschüre", "Baustein ab SF 4"),
+     "schutzbrief": (False, "Broschüre", "Baustein"),
+     "innovationsklausel": (O, None, "nicht angegeben"),
+     "besserstellung": (O, None, "nicht angegeben"),
+     "ersatzfahrzeug": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AKB nicht gelesen"),
+     "transparenz_uebersicht": (False, None, "keine Tarifmatrix"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+HMK_SRC = dict(url="https://www.hansemerkur.de/kfz-versicherung",
+                dokument="HanseMerkur Kfz-Versicherung Drive Smart/Easy/Best: Leistungstabelle auf hansemerkur.de", stand="2026", abgerufen="2026-12-16")
+def hmk(st):
+    s_, e = st == "smart", st == "easy"
+    S = lambda x, y, z: x if s_ else (y if e else z)
+    return {
+     "grobe_fahrlaessigkeit": (True, "Leistungstabelle", None),
+     "tierkollision": (True, "Leistungstabelle", "Tiere aller Art"),
+     "elementar_erweitert": (O, None, "nur Sturm, Hagel, Blitz, Überschwemmung genannt?"),
+     "kurzschluss_folge": (True, "Leistungstabelle", S("bis 5.000 €", "bis 20.000 €", "unbegrenzt")),
+     "akku_allgefahren": (not s_, "Leistungstabelle", S(None, "bis 10.000 €", None)),
+     "ladekabel_wallbox": (True, "Leistungstabelle", S("nur Ladekabel", "inkl. Wallbox", "inkl. Wallbox und mobilem Ladegerät")),
+     "schluesselverlust": (not s_, "Leistungstabelle", S(None, "Austausch/Umcodierung", "Austausch/Umcodierung")),
+     "gap": (not s_, "Leistungstabelle", None),
+     "mallorca": (True, "Leistungstabelle", None),
+     "auslandsschadenschutz": (O, None, "nicht angegeben"),
+     "eigenschaden": (True, "Leistungstabelle", S("bis 50.000 €", "bis 100.000 €", "bis 100.000 €")),
+     "fahrerschutz": (O, None, "nicht angegeben"),
+     "deckungssumme": (100, "Leistungstabelle", None),
+     "neuwert": (S(12, 24, 36), "Leistungstabelle", None),
+     "kaufpreis": (S(6, 24, 36), "Leistungstabelle", None),
+     "marder": (S(5000, 20000, U), "Leistungstabelle", "inkl. Folgeschäden"),
+     "zubehoer": (S(5000, U, U), "Leistungstabelle", S(None, "bis Neuwert", "bis Neuwert")),
+     "werkstattfrei": (O, None, "nicht angegeben"),
+     "abschlepp_verzicht": (O, None, "nicht angegeben"),
+     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
+     "fremdfahrer": (O, None, "nicht angegeben"),
+     "rabattschutz": (O, None, "nur Schadenrückkauf bis 1.500 €"),
+     "schutzbrief": (O, None, "nicht angegeben"),
+     "innovationsklausel": (O, None, "nicht angegeben"),
+     "besserstellung": (O, None, "nicht angegeben"),
+     "ersatzfahrzeug": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AKB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "ausführliche Leistungstabelle auf hansemerkur.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="arcd-kfz-basis", gesellschaft="signal-iduna-allgemeine", anbieter="ARCD (SIGNAL IDUNA)", produkt="Kfz-Versicherung", tarif="Basis", stufe="basis", quelle=ARCD_SRC, k=arcd(False)),
  T(id="arcd-kfz-premium", gesellschaft="signal-iduna-allgemeine", anbieter="ARCD (SIGNAL IDUNA)", produkt="Kfz-Versicherung", tarif="Premium", stufe="premium", quelle=ARCD_SRC, k=arcd(True)),
@@ -168,6 +241,11 @@ TARIFE = [
  T(id="adac-kfz-basis", gesellschaft="adac-autoversicherung", anbieter="ADAC", produkt="Autoversicherung", tarif="Basis", stufe="basis", quelle=ADACK_SRC, k=adack("basis")),
  T(id="adac-kfz-komfort", gesellschaft="adac-autoversicherung", anbieter="ADAC", produkt="Autoversicherung", tarif="Komfort", stufe="komfort", quelle=ADACK_SRC, k=adack("komfort")),
  T(id="adac-kfz-premium", gesellschaft="adac-autoversicherung", anbieter="ADAC", produkt="Autoversicherung", tarif="Premium", stufe="premium", quelle=ADACK_SRC, k=adack("premium")),
+ T(id="huk-kfz-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Autoversicherung", tarif="Classic", stufe="komfort", quelle=HUKK_SRC, k=hukk(False)),
+ T(id="huk-kfz-kasko-plus", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Autoversicherung", tarif="Classic mit Kasko PLUS", stufe="premium", quelle=HUKK_SRC, k=hukk(True)),
+ T(id="hansemerkur-kfz-smart", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Kfz-Versicherung", tarif="Drive Smart", stufe="basis", quelle=HMK_SRC, k=hmk("smart")),
+ T(id="hansemerkur-kfz-easy", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Kfz-Versicherung", tarif="Drive Easy", stufe="komfort", quelle=HMK_SRC, k=hmk("easy")),
+ T(id="hansemerkur-kfz-best", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Kfz-Versicherung", tarif="Drive Best", stufe="premium", quelle=HMK_SRC, k=hmk("best")),
 ]
 
 def wandle(k):
