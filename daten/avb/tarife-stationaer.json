@@ -1143,6 +1143,424 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "devk-stationaer-st-g1",
+   "gesellschaft": "devk-krankenversicherung-ag",
+   "anbieter": "DEVK",
+   "produkt": "Krankenzusatz",
+   "tarif": "ST-G1",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://aks.devk.de/media/content/download/produkte/kranken/DEVK-Krankenzusatz-Kundeninfo-90039-2024-07.pdf",
+    "dokument": "DEVK Krankenversicherungs-AG, Kundeninformation zur Krankenzusatzversicherung (Unisex) mit AVB/KK und Tarif ST-G1, 90039 07.2024",
+    "stand": "2024-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "stationaer",
+   "kriterien": {
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "ST-G1 Ziff. 2.1 a",
+     "hinweis": "Ein- oder Zweibettzimmer"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "ST-G1 Ziff. 2.1 b"
+    },
+    "ueber_hoechstsatz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_krankenhauswahl": {
+     "wert": true,
+     "fundstelle": "ST-G1 Ziff. 2.5"
+    },
+    "privatklinik": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ambulante_op": {
+     "wert": false,
+     "fundstelle": "ST-G1 Ziff. 2.4",
+     "hinweis": "nur vor- und nachstationär (3/7 Tage)"
+    },
+    "rooming_in": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "anschlussheilbehandlung": {
+     "wert": false,
+     "fundstelle": "AVB/KK § 5",
+     "pruefen": true,
+     "hinweis": "Reha ausgeschlossen, sofern Tarif nichts anderes vorsieht"
+    },
+    "psychiatrie": {
+     "wert": false,
+     "fundstelle": "ST-G1 Ziff. 3.1",
+     "hinweis": "max. 4 Wochen je Jahr ohne Zusage"
+    },
+    "weltweit": {
+     "wert": false,
+     "fundstelle": "AVB/KK § 1",
+     "pruefen": true,
+     "hinweis": "Europa, außereuropäisch 1 Monat"
+    },
+    "transport": {
+     "wert": true,
+     "fundstelle": "ST-G1 Ziff. 2.3",
+     "hinweis": "bis 100 km"
+    },
+    "erstattung_quote": {
+     "wert": 100,
+     "fundstelle": "ST-G1 Ziff. 2",
+     "hinweis": "nach GKV-Vorleistung"
+    },
+    "ersatztagegeld": {
+     "wert": 21,
+     "fundstelle": "ST-G1 Ziff. 3.2"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "kein Selbstbehalt genannt"
+    },
+    "ohne_jahreshoechstbetrag": {
+     "wert": true,
+     "hinweis": "keine Höchstbeträge genannt"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "AVB/KK Teil I § 3 Abs. 2a"
+    },
+    "unfall_ohne_wartezeit": {
+     "wert": true,
+     "fundstelle": "AVB/KK Teil I § 3 Abs. 2a"
+    },
+    "kein_gkv_vorleistungszwang": {
+     "wert": false,
+     "fundstelle": "ST-G1 Ziff. 2",
+     "hinweis": "ohne Nachweis nur Mehrkosten über allgemeiner Pflegeklasse"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "AVB/KK § 5",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "fundstelle": "AVB/KK Teil I § 14",
+     "pruefen": true,
+     "hinweis": "nur bei Tagegeld neben Vollversicherung genannt"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "AVB/KK Teil I § 8a"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "AVB/KK Teil II",
+     "pruefen": true,
+     "hinweis": "erfolgsabhängig"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "alle Tarife in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": false
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "barmenia-stationaer-mehr-komfort-1bett",
+   "gesellschaft": "barmenia-kv-ag",
+   "anbieter": "Barmenia",
+   "produkt": "Mehr Komfort",
+   "tarif": "Mehr Komfort 1-Bett",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.krankenkassen.de/download/tarif-zusatzversicherung-versicherungsbedingungen/48/MehrKomfort.pdf",
+    "dokument": "Barmenia Krankenversicherung AG, Tarif Mehr Komfort 1-Bett (K 5136 0123 DT) und 2-Bett (K 5138 0123 DT), Stand 01.01.2023, Fassung von krankenkassen.de",
+    "stand": "2023-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "stationaer",
+   "kriterien": {
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "Mehr Komfort 1-Bett B.1"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 1-Bett B.2"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 1-Bett B Vorbemerkung",
+     "hinweis": "über den GOÄ-Gebührenrahmen hinaus"
+    },
+    "freie_krankenhauswahl": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 1-Bett B.3"
+    },
+    "privatklinik": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht angegeben"
+    },
+    "ambulante_op": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 1-Bett B.4/B.6",
+     "hinweis": "vor- und nachstationär, ambulante OP"
+    },
+    "rooming_in": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 1-Bett B.9",
+     "hinweis": "Kinder unter 16"
+    },
+    "anschlussheilbehandlung": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 1-Bett B.11",
+     "hinweis": "100 € je Tag bis 21 Tage"
+    },
+    "psychiatrie": {
+     "wert": true,
+     "hinweis": "keine Begrenzung genannt"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 1-Bett B.13",
+     "hinweis": "Rücktransport und Rettungsflug"
+    },
+    "transport": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 1-Bett B.5/B.12",
+     "hinweis": "bis 250 € je Aufenthalt plus Zuzahlungen"
+    },
+    "erstattung_quote": {
+     "wert": 100,
+     "fundstelle": "Mehr Komfort 1-Bett B"
+    },
+    "ersatztagegeld": {
+     "wert": 25,
+     "fundstelle": "Mehr Komfort 1-Bett A"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Mehr Komfort 1-Bett",
+     "hinweis": "kein Selbstbehalt genannt"
+    },
+    "ohne_jahreshoechstbetrag": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 1-Bett",
+     "hinweis": "nur Fallgrenzen"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "Mehr Komfort 1-Bett D.1",
+     "hinweis": "keine Wartezeit"
+    },
+    "unfall_ohne_wartezeit": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 1-Bett D.1",
+     "hinweis": "keine Wartezeit"
+    },
+    "kein_gkv_vorleistungszwang": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 1-Bett B Vorbemerkung",
+     "hinweis": "außer allgemeine Krankenhausleistungen"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 1-Bett",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Mehr Komfort 1-Bett D.5",
+     "hinweis": "kein Verzicht genannt"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "Mehr Komfort 1-Bett A/D.4",
+     "hinweis": "Base ohne, ab 60 automatisch K-Tarif mit Rückstellungen"
+    },
+    "optionsrecht": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 1-Bett D.3",
+     "hinweis": "Umstellung auf K-Tarif ohne Prüfung; bereits höchste Zimmerstufe"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckerstattung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Teil III plus MB/KK"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "barmenia-stationaer-mehr-komfort-2bett",
+   "gesellschaft": "barmenia-kv-ag",
+   "anbieter": "Barmenia",
+   "produkt": "Mehr Komfort",
+   "tarif": "Mehr Komfort 2-Bett",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.krankenkassen.de/download/tarif-zusatzversicherung-versicherungsbedingungen/48/MehrKomfort.pdf",
+    "dokument": "Barmenia Krankenversicherung AG, Tarif Mehr Komfort 1-Bett (K 5136 0123 DT) und 2-Bett (K 5138 0123 DT), Stand 01.01.2023, Fassung von krankenkassen.de",
+    "stand": "2023-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "stationaer",
+   "kriterien": {
+    "zimmer": {
+     "wert": "zweibett",
+     "fundstelle": "Mehr Komfort 2-Bett B.1"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 2-Bett B.2"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 2-Bett B Vorbemerkung",
+     "hinweis": "über den GOÄ-Gebührenrahmen hinaus"
+    },
+    "freie_krankenhauswahl": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 2-Bett B.3"
+    },
+    "privatklinik": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht angegeben"
+    },
+    "ambulante_op": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 2-Bett B.4/B.6",
+     "hinweis": "vor- und nachstationär, ambulante OP"
+    },
+    "rooming_in": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 2-Bett B.9",
+     "hinweis": "Kinder unter 16"
+    },
+    "anschlussheilbehandlung": {
+     "wert": false,
+     "fundstelle": "Mehr Komfort 2-Bett B.11",
+     "hinweis": "nicht enthalten"
+    },
+    "psychiatrie": {
+     "wert": true,
+     "hinweis": "keine Begrenzung genannt"
+    },
+    "weltweit": {
+     "wert": false,
+     "fundstelle": "Mehr Komfort 2-Bett B.13",
+     "hinweis": "nicht enthalten"
+    },
+    "transport": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 2-Bett B.5",
+     "hinweis": "bis 250 € je Aufenthalt"
+    },
+    "erstattung_quote": {
+     "wert": 100,
+     "fundstelle": "Mehr Komfort 2-Bett B"
+    },
+    "ersatztagegeld": {
+     "wert": 15,
+     "fundstelle": "Mehr Komfort 2-Bett A"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Mehr Komfort 2-Bett",
+     "hinweis": "kein Selbstbehalt genannt"
+    },
+    "ohne_jahreshoechstbetrag": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 2-Bett",
+     "hinweis": "nur Fallgrenzen"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "Mehr Komfort 2-Bett D.1",
+     "hinweis": "keine Wartezeit"
+    },
+    "unfall_ohne_wartezeit": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 2-Bett D.1",
+     "hinweis": "keine Wartezeit"
+    },
+    "kein_gkv_vorleistungszwang": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 2-Bett B Vorbemerkung",
+     "hinweis": "außer allgemeine Krankenhausleistungen"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 2-Bett",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Mehr Komfort 2-Bett D.5",
+     "hinweis": "kein Verzicht genannt"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "Mehr Komfort 2-Bett A/D.4",
+     "hinweis": "Base ohne, ab 60 automatisch K-Tarif mit Rückstellungen"
+    },
+    "optionsrecht": {
+     "wert": true,
+     "fundstelle": "Mehr Komfort 2-Bett D.3",
+     "hinweis": "Umstellung auf K-Tarif ohne Prüfung"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckerstattung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Teil III plus MB/KK"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
