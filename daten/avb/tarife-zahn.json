@@ -1116,6 +1116,148 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "allianz-zahn-75",
+   "gesellschaft": "allianz-private-krankenversicherung",
+   "anbieter": "Allianz",
+   "produkt": "MeinGesundheitsschutz Zahn",
+   "tarif": "Zahn 75",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-eportale.allianz.de/B5U/232/B5U232000Z0.pdf.download.pdf",
+    "dokument": "Allianz Private Krankenversicherungs-AG MeinGesundheitsschutz Zahn 75, Versicherungsbedingungen B5U232000Z0 (03) 10.25",
+    "stand": "2025-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 2.5",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 2.4",
+     "hinweis": "75 %, auch Keramik"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 2.3",
+     "hinweis": "100 % inkl. Parodontal"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 10",
+     "hinweis": "Vorsorgeprogramm"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 2.6",
+     "hinweis": "75 %, bis 21"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 2.6",
+     "hinweis": "bei Unfall oder schwerer Erkrankung"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 2.4",
+     "hinweis": "75 %"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 2.3/2.9",
+     "hinweis": "inkl. Narkose"
+    },
+    "goz_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 2.1",
+     "hinweis": "auch über GOZ-Höchstsatz"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 3.5",
+     "pruefen": true,
+     "hinweis": "keine GKV-Vorleistung verlangt"
+    },
+    "ersatz_quote": {
+     "wert": 75,
+     "fundstelle": "B5U232 Ziff. 2.5",
+     "pruefen": true,
+     "hinweis": "75 % der Kosten, Anrechnung GKV unklar"
+    },
+    "behandlung_quote": {
+     "wert": 100,
+     "fundstelle": "B5U232 Ziff. 2.3"
+    },
+    "prophylaxe_betrag": {
+     "wert": 130,
+     "fundstelle": "B5U232 Ziff. 10",
+     "hinweis": "plus 2 × 60 € Kontrolle"
+    },
+    "anfangsbegrenzung": {
+     "wert": 2000,
+     "fundstelle": "B5U232 Ziff. 2.2",
+     "hinweis": "bis Ende Jahr 3 kumuliert 2.000 €, danach unbegrenzt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "B5U232 Ziff. 2.14.1"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 2.2",
+     "hinweis": "auch Zahnschaden beim Essen"
+    },
+    "fehlende_zaehne": {
+     "wert": null,
+     "hinweis": "nicht eigens geregelt"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 2.11"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 8.1",
+     "hinweis": "kein ordentliches Kündigungsrecht des Versicherers"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 2.1",
+     "hinweis": "Heil- und Kostenplan nur empfohlen"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 2.10",
+     "hinweis": "Europa unbegrenzt, sonst 12 Monate"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "B5U232 Ziff. 8.2",
+     "pruefen": true,
+     "hinweis": "Übertragungswert vorhanden"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "B5U232 Ziff. 6.2.1",
+     "hinweis": "Kinderbeitrag"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
