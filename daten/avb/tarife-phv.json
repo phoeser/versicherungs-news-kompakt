@@ -773,7 +773,7 @@
     "stand": "2019-10",
     "abgerufen": "2026-12-15"
    },
-   "hinweis": "Bedingungsfassung 10/2019; aktuelle Tarife Smart/Premium noch nicht erfasst.",
+   "hinweis": "Bedingungsfassung 10/2019; aktuelle Tarife Premium noch nicht erfasst.",
    "sparte": "phv",
    "kriterien": {
     "deckungssumme": {
@@ -937,6 +937,199 @@
     "kuendigungsverzicht": {
      "wert": false,
      "fundstelle": "Ziff. 8.5"
+    },
+    "transparenz_ein_werk": {
+     "wert": true
+    },
+    "transparenz_uebersicht": {
+     "wert": false
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-phv-smart",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Privat-Haftpflichtversicherung",
+   "tarif": "Smart",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/PHA/--2/PHA--2601Z0.pdf.download.pdf",
+    "dokument": "Versicherungsbedingungen für Ihre Privat-Haftpflichtversicherung Smart (PHA--2601Z0)",
+    "stand": "2019-10",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Bedingungsfassung 10/2019; Deckungssumme steht im Versicherungsschein.",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": null,
+     "fundstelle": "Ziff. 4.2",
+     "hinweis": "steht im Versicherungsschein"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.16"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": null
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.16",
+     "hinweis": "nur bei Gewalttaten"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.2"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 50000,
+     "fundstelle": "Ziff. 2.2.2"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "Ziff. 2.2.2"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.14"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.15",
+     "hinweis": "bis 50.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": false,
+     "fundstelle": "Ziff. 2.2.15",
+     "hinweis": "nur Kinder genannt"
+    },
+    "kinder_ausbildung": {
+     "wert": "erstausbildung",
+     "fundstelle": "Ziff. 1.2",
+     "hinweis": "Wartezeit und FSJ nicht geregelt"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.17"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.17",
+     "hinweis": "Autoschlüssel ausgenommen"
+    },
+    "schluessel_summe": {
+     "wert": 50000,
+     "fundstelle": "Ziff. 2.2.17",
+     "hinweis": "privat und beruflich"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.10"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.7",
+     "hinweis": "subsidiär, keine öffentlichen oder verantwortlichen Ämter"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.4"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.1"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.1",
+     "hinweis": "auch Geothermie und Wallbox"
+    },
+    "vermoegensschaeden": {
+     "wert": null,
+     "fundstelle": "Ziff. 2.2.11",
+     "hinweis": "subsidiär, Höchstbetrag nicht genannt"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Ziff. 4.2",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "nicht geregelt"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde",
+     "fundstelle": "Ziff. 2.2.12",
+     "hinweis": "Öltank nur über Zusatzbaustein"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.3"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.3",
+     "hinweis": "Mietwagen im Ausland, subsidiär"
+    },
+    "drohnen": {
+     "wert": true,
+     "pruefen": true,
+     "fundstelle": "Ziff. 2.2.3",
+     "hinweis": "Modellflugzeuge, Gewichtsgrenze nicht genannt"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "Ziff. 2.2.3",
+     "hinweis": "Segelboote bis 30 m² Segelfläche"
+    },
+    "ausland": {
+     "wert": 99,
+     "fundstelle": "Ziff. 3",
+     "hinweis": "weltweit ohne Höchstdauer, solange Wohnsitz in Deutschland"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "Ziff. 1.4",
+     "hinweis": "nicht bei Familienangehörigen im selben Haushalt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "Ziff. 8.4",
+     "hinweis": "nur Umstellung auf neue Bedingungen"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": null,
+     "fundstelle": "Ziff. 6.1",
+     "hinweis": "Höhe nicht genannt"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "Ziff. 6.2",
+     "hinweis": "bis zur nächsten Beitragsfälligkeit"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Ziff. 8.5.1",
+     "hinweis": "Kündigung nach Schaden für beide Seiten"
     },
     "transparenz_ein_werk": {
      "wert": true
@@ -3957,7 +4150,6 @@
     "stand": "2026-06-01",
     "abgerufen": "2026-12-15"
    },
-   "hinweis": "Tarif XXL (B682) noch nicht erfasst.",
    "sparte": "phv",
    "kriterien": {
     "deckungssumme": {
@@ -4099,6 +4291,202 @@
     "ausland": {
      "wert": 3,
      "fundstelle": "§ 9 b"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "§ 2 Nr. 6 a"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsüberblick PH 09.26 S. 6"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Leistungsüberblick PH 09.26 S. 6",
+     "hinweis": "Arbeitskreis Beratungsprozesse"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "Leistungsüberblick PH 09.26 S. 6"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "§ 2 Nr. 3"
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "AHB und Besondere Bedingungen getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Leistungsüberblick PH 09.26"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "interrisk-phv-xxl",
+   "gesellschaft": "interrisk-versicherung",
+   "anbieter": "InterRisk",
+   "produkt": "Privathaftpflichtversicherung",
+   "tarif": "XXL",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.interrisk.de/wMedia/docs/haftpflicht-downloads/privathaftpflicht/versicherungsbedingungen/B682_pdf-06.26.2.pdf",
+    "dokument": "Bedingungen zur Privathaftpflichtversicherung XXL (B682), mit AHB B62; Leistungsüberblick PH 09.26",
+    "stand": "2026-06-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 50,
+     "pruefen": true,
+     "fundstelle": "Leistungsüberblick PH 09.26 S. 1",
+     "hinweis": "wählbar 3 bis 50 Mio. €, Personenschäden je Person max. 15 Mio. €"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "§ 14 Nr. 1"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "§ 14",
+     "hinweis": "kein Mindestschaden genannt"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": true,
+     "fundstelle": "§ 14 Nr. 2.2 a"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "§ 9 Nr. 1",
+     "hinweis": "gemietete, geleaste, gepachtete oder geliehene Sachen"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 50000000,
+     "fundstelle": "§ 9",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "§ 9 Nr. 1"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "§ 12 Nr. 1.1 b"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "§ 12 Nr. 1.1 a",
+     "hinweis": "auf Wunsch, ohne Sublimit"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "§ 12 Nr. 1.1 a",
+     "hinweis": "z. B. Demenz, ohne Sublimit"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "§ 2 Nr. 1.1 d",
+     "hinweis": "bis Abschluss der Berufsausbildung, Freiwilligendienst"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "§ 10 Nr. 1"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "§ 10 Nr. 1",
+     "hinweis": "auch dienstlich, amtlich, ehrenamtlich"
+    },
+    "schluessel_summe": {
+     "wert": 50000000,
+     "fundstelle": "§ 10",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "§ 10",
+     "hinweis": "Auslandsschäden nur in Europa"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "§ 4 Nr. 1 f",
+     "hinweis": "auch verantwortliche Tätigkeiten, nicht hoheitlich"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "§ 6, Erläuterung",
+     "hinweis": "nicht gewerbsmäßiges Hüten"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "§ 7 Nr. 1.1",
+     "hinweis": "inkl. Ferienhaus und Grundstück bis 2.000 m²"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "§ 7 Nr. 1.2",
+     "hinweis": "bis 3 Wohnungen und 3 Garagen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "§ 7 Nr. 2 b",
+     "hinweis": "auch mit Netzeinspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": 50000000,
+     "fundstelle": "§ 11 Nr. 1",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": null
+    },
+    "allmaehlichkeit": {
+     "wert": false,
+     "pruefen": true,
+     "fundstelle": "§ 13 Nr. 2 e",
+     "hinweis": "Schäden durch ständige Emissionen ausgeschlossen"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "§ 8 Nr. 1.1",
+     "hinweis": "Behältnisse bis 100 l, Heizöl-/Flüssiggastank ohne Mengengrenze"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "§ 5 Nr. 1 a",
+     "hinweis": "Arbeitsmaschinen bis 20 km/h, Pedelecs bis 25 km/h"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "fundstelle": "§ 5 Nr. 2",
+     "hinweis": "Mallorca-Deckung"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "§ 5 Nr. 1 e",
+     "hinweis": "mit Motor bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "§ 5 Nr. 1 c",
+     "hinweis": "eigene Segelboote bis 25 m²"
+    },
+    "ausland": {
+     "wert": 99,
+     "fundstelle": "Erläuterungen zu § 1",
+     "hinweis": "ohne zeitliche Begrenzung"
     },
     "regress_angehoerige": {
      "wert": true,
