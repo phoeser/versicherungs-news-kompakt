@@ -236,6 +236,36 @@ def wue(q):
      beitragsfrei_bei_kind=(False, None, NG),
      transparenz_ein_werk=(True, None, "Broschüre mit AVB und Tarifen"), transparenz_uebersicht=(True, None, "Informationsblätter je Tarif"))
 
+BAY_SRC = dict(url="https://www.dieBayerische.de/dam/jcr:bd6878a7-e7ef-41e0-8d88-6301ff62fc98/333502_besondere-bedingungen_zahn-komfort.pdf",
+               dokument="BA die Bayerische Allgemeine Versicherung AG, Besondere Bedingungen Zusatzversicherung Zahn Komfort 2023, B 333502 (08.23)", stand="2023-08", abgerufen="2026-12-16")
+def bay():
+    P = "BB Zahn Komfort"
+    return basis(
+     implantate=(True, P + " B 1.3 e", "keine Anzahlbegrenzung"),
+     inlays=(True, P + " B 1.3 c", "Verblendungen bis Zahn 8"),
+     zahnbehandlung=(True, P + " B 1.1", "100 % inkl. Wurzel- und Parodontalbehandlung"),
+     prophylaxe=(True, P + " B 1.2", None),
+     kfo_kinder=(True, P + " B 1.6", "bei medizinischer Notwendigkeit, ohne KIG-Staffel"),
+     kfo_erwachsene=(True, P + " B 1.6 a", "bei medizinischer Notwendigkeit"),
+     funktionsanalyse=(True, P + " B 1.4 a", None),
+     knochenaufbau=(True, P + " B 1.3 c/B 1.5", "Narkose max. 200 € je Jahr"),
+     goz_hoechstsatz=(False, P + " B 3", "bis 3,5-fach"),
+     ohne_gkv_vorleistung=(True, P + " B 1.8 d", "pauschal 40 % Abzug"),
+     ersatz_quote=(80, P + " B 1.3", "80 %, mit Vorsorge 90 %; Regelversorgung 100 %, inkl. GKV"),
+     behandlung_quote=(100, P + " B 1.1", None),
+     prophylaxe_betrag=(150, P + " B 1.2", "max. 100 € je Reinigung"),
+     anfangsbegrenzung=(5000, P + " B 1.7 b", "1.250/2.500/3.750/5.000 € kumuliert"),
+     wartezeit=(6, P + " C 1 a", "Verzicht vereinbar"),
+     unfall_ohne_grenze=(True, P + " B 1.7 c", None),
+     fehlende_zaehne=(True, P + " A 3 a", "bis 3 fehlende Zähne gegen Zuschlag"),
+     laufende_behandlung_info=(True, P + " B 2", "angeratene/begonnene Behandlung, Wunschleistungen"),
+     kuendigungsverzicht=(O, P + " C 6 a", "Verweis auf § 8b AVB, nicht gelesen?"),
+     kein_hkp_zwang=(True, P + " B 5", "HKP nur empfohlen"),
+     ausland=(True, P + " C 4 a", "weltweit, bis Inlandsniveau"),
+     altersrueckstellungen=(False, P + " C 4", "Beitrag nach Alter, Schadenversicherung?"),
+     beitragsfrei_bei_kind=(False, P + " C 4", "Beitrag nach Alter"),
+     transparenz_ein_werk=(True, None, "Besondere Bedingungen, 6 Seiten"), transparenz_uebersicht=(True, None, "Highlightblatt"))
+
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
  T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
@@ -252,6 +282,7 @@ TARIFE = [
  T(id="wuerttembergische-zahn-zz75", gesellschaft="wurttembergische-kranken", anbieter="Württembergische", produkt="Zahn-Zusatzversicherung", tarif="Zahnersatz75 + Zahnbehandlung", stufe="basis", quelle=WUE_SRC, k=wue(75)),
  T(id="wuerttembergische-zahn-zz90", gesellschaft="wurttembergische-kranken", anbieter="Württembergische", produkt="Zahn-Zusatzversicherung", tarif="Zahnersatz90 + Zahnbehandlung", stufe="komfort", quelle=WUE_SRC, k=wue(90)),
  T(id="wuerttembergische-zahn-zz100", gesellschaft="wurttembergische-kranken", anbieter="Württembergische", produkt="Zahn-Zusatzversicherung", tarif="Zahnersatz100 + Zahnbehandlung", stufe="premium", quelle=WUE_SRC, k=wue(100)),
+ T(id="bayerische-zahn-komfort", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Zusatzversicherung Zahn", tarif="Zahn Komfort 2023", stufe="komfort", quelle=BAY_SRC, k=bay()),
 ]
 
 def wandle(k):

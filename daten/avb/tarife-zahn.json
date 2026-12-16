@@ -2112,6 +2112,147 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "bayerische-zahn-komfort",
+   "gesellschaft": "die-bayerische-allgemeine-versicherung",
+   "anbieter": "die Bayerische",
+   "produkt": "Zusatzversicherung Zahn",
+   "tarif": "Zahn Komfort 2023",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.dieBayerische.de/dam/jcr:bd6878a7-e7ef-41e0-8d88-6301ff62fc98/333502_besondere-bedingungen_zahn-komfort.pdf",
+    "dokument": "BA die Bayerische Allgemeine Versicherung AG, Besondere Bedingungen Zusatzversicherung Zahn Komfort 2023, B 333502 (08.23)",
+    "stand": "2023-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "BB Zahn Komfort B 1.3 e",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "BB Zahn Komfort B 1.3 c",
+     "hinweis": "Verblendungen bis Zahn 8"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "BB Zahn Komfort B 1.1",
+     "hinweis": "100 % inkl. Wurzel- und Parodontalbehandlung"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "BB Zahn Komfort B 1.2"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "BB Zahn Komfort B 1.6",
+     "hinweis": "bei medizinischer Notwendigkeit, ohne KIG-Staffel"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "BB Zahn Komfort B 1.6 a",
+     "hinweis": "bei medizinischer Notwendigkeit"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "BB Zahn Komfort B 1.4 a"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "BB Zahn Komfort B 1.3 c/B 1.5",
+     "hinweis": "Narkose max. 200 € je Jahr"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "BB Zahn Komfort B 3",
+     "hinweis": "bis 3,5-fach"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "BB Zahn Komfort B 1.8 d",
+     "hinweis": "pauschal 40 % Abzug"
+    },
+    "ersatz_quote": {
+     "wert": 80,
+     "fundstelle": "BB Zahn Komfort B 1.3",
+     "hinweis": "80 %, mit Vorsorge 90 %; Regelversorgung 100 %, inkl. GKV"
+    },
+    "behandlung_quote": {
+     "wert": 100,
+     "fundstelle": "BB Zahn Komfort B 1.1"
+    },
+    "prophylaxe_betrag": {
+     "wert": 150,
+     "fundstelle": "BB Zahn Komfort B 1.2",
+     "hinweis": "max. 100 € je Reinigung"
+    },
+    "anfangsbegrenzung": {
+     "wert": 5000,
+     "fundstelle": "BB Zahn Komfort B 1.7 b",
+     "hinweis": "1.250/2.500/3.750/5.000 € kumuliert"
+    },
+    "wartezeit": {
+     "wert": 6,
+     "fundstelle": "BB Zahn Komfort C 1 a",
+     "hinweis": "Verzicht vereinbar"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "BB Zahn Komfort B 1.7 c"
+    },
+    "fehlende_zaehne": {
+     "wert": true,
+     "fundstelle": "BB Zahn Komfort A 3 a",
+     "hinweis": "bis 3 fehlende Zähne gegen Zuschlag"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "BB Zahn Komfort B 2",
+     "hinweis": "angeratene/begonnene Behandlung, Wunschleistungen"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "fundstelle": "BB Zahn Komfort C 6 a",
+     "pruefen": true,
+     "hinweis": "Verweis auf § 8b AVB, nicht gelesen"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "BB Zahn Komfort B 5",
+     "hinweis": "HKP nur empfohlen"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "BB Zahn Komfort C 4 a",
+     "hinweis": "weltweit, bis Inlandsniveau"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "BB Zahn Komfort C 4",
+     "pruefen": true,
+     "hinweis": "Beitrag nach Alter, Schadenversicherung"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "BB Zahn Komfort C 4",
+     "hinweis": "Beitrag nach Alter"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Besondere Bedingungen, 6 Seiten"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Highlightblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
