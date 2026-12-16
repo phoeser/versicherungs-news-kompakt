@@ -1,0 +1,308 @@
+{
+ "sparte": "kranken",
+ "stand": "2026-12-16",
+ "tarife": [
+  {
+   "id": "allianz-kranken-plus-70",
+   "gesellschaft": "allianz-private-krankenversicherung",
+   "anbieter": "Allianz",
+   "produkt": "MeinGesundheitsschutz",
+   "tarif": "Plus 70",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-eportale.allianz.de/B5U/220/B5U220000Z0.pdf.download.pdf",
+    "dokument": "Allianz Private Krankenversicherungs-AG, Versicherungsbedingungen MeinGesundheitsschutz Plus 70, B5U220000Z0 (03) 10.25",
+    "stand": "2025-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "B5U220 Ziff. 2.1",
+     "hinweis": "freie Arztwahl"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "B5U220 Ziff. 2.1",
+     "hinweis": "auch über GOÄ-Höchstsatz, nicht bei unangemessener Vergütung"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "B5U220 Ziff. 2.2",
+     "hinweis": "bis 1.000 € je Jahr inkl. Osteopathie"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "B5U220 Ziff. 2.2",
+     "hinweis": "100 %, keine Sitzungsgrenze"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "B5U220 Ziff. 2.6",
+     "hinweis": "offene Aufzählung"
+    },
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "B5U220 Ziff. 2.3",
+     "hinweis": "Ein- und Zweibettzimmer"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "B5U220 Ziff. 2.3",
+     "hinweis": "100 %"
+    },
+    "reha_ahb": {
+     "wert": true,
+     "fundstelle": "B5U220 Ziff. 2.2/2.3",
+     "hinweis": "einmal in 36 Monaten"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "B5U220 Ziff. 2.5",
+     "hinweis": "500 € in 36 Monaten, Augenlaser 1.500 € je Auge"
+    },
+    "ausland_weltweit": {
+     "wert": true,
+     "fundstelle": "B5U220 Ziff. 2.10",
+     "hinweis": "Europa, außereuropäisch 6 Monate"
+    },
+    "palliativ_hospiz": {
+     "wert": true,
+     "fundstelle": "B5U220 Ziff. 2.3",
+     "hinweis": "SAPV und Hospiz 100 %"
+    },
+    "zahnersatz_quote": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "keine Zahnleistungen im Tarif, eigener Zahntarif nötig"
+    },
+    "zahnbehandlung_quote": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "keine Zahnleistungen im Tarif, eigener Zahntarif nötig"
+    },
+    "zahnstaffel": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "keine Zahnleistungen im Tarif, eigener Zahntarif nötig"
+    },
+    "selbstbehalt": {
+     "wert": 1500,
+     "fundstelle": "B5U220 Ziff. 2.12",
+     "hinweis": "30 % Selbstbeteiligung, max. 1.500 € je Jahr"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "B5U220 Ziff. 2.1",
+     "hinweis": "vor Selbstbeteiligung"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "B5U220 Ziff. 2.16.1",
+     "hinweis": "keine Wartezeiten"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "B5U220 Ziff. 2.13",
+     "hinweis": "Wehrdienstbeschädigung, Übermaß"
+    },
+    "kur_versichert": {
+     "wert": true,
+     "fundstelle": "B5U220 Ziff. 2.2",
+     "hinweis": "bis 1.500 € einmal in 36 Monaten"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": false,
+     "fundstelle": "B5U220 Ziff. 2.4",
+     "hinweis": "bis 110 % der Beihilfesätze"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "B5U220 Ziff. 5.4",
+     "hinweis": "10 % des Jahresbeitrags bei Leistungsfreiheit"
+    },
+    "beitragsentlastung": {
+     "wert": true,
+     "fundstelle": "Tarif MeineBeitragsentlastung B5U260",
+     "hinweis": "wählbar"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "fundstelle": "B5U220 Ziff. 7",
+     "hinweis": "nur § 204 VVG"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "fundstelle": "B5U220 Ziff. 2.10",
+     "hinweis": "nur Kostengarantie im Ausland"
+    },
+    "online_einreichung": {
+     "wert": true,
+     "fundstelle": "B5U220 Ziff. 2",
+     "hinweis": "Rechnungs-App"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Versicherungsbedingungen in einem Werk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "universa-kranken-classic",
+   "gesellschaft": "universa-kranken",
+   "anbieter": "uniVersa",
+   "produkt": "Classic",
+   "tarif": "uni-A 155 + uni-ST 1 + uni-ZA 100",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.universa.de/site/assets/files/114790/bedingungen-private_krankenversicherung-classic.pdf",
+    "dokument": "uniVersa Krankenversicherung a.G., AVB KVB-085 05.25 mit Tarifen uni-A (KVB-045), uni-ST (KVB-047), uni-ZA (KVB-046), je 05.23",
+    "stand": "2025-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "AVB § 4 (2)",
+     "hinweis": "freie Arztwahl"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "AVB § 4 (1.2)",
+     "pruefen": true,
+     "hinweis": "bei begründeten Erschwernissen"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "uni-A 1.1"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "uni-A 1.1",
+     "hinweis": "keine Sitzungsgrenze genannt; 8 Monate Wartezeit"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "uni-A 1.1",
+     "hinweis": "weitere Hilfsmittel mit „z. B.“"
+    },
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "uni-ST 1.1.1",
+     "hinweis": "Stufe uni-ST 1"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "uni-ST 1.1",
+     "hinweis": "Arzthonorare und Wahlleistungen"
+    },
+    "reha_ahb": {
+     "wert": true,
+     "fundstelle": "AVB § 5 (1.4)",
+     "hinweis": "AHB, wenn kein gesetzlicher Träger zuständig"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "uni-A 1.1",
+     "hinweis": "inkl. Kontaktlinsen und Augen-OP"
+    },
+    "ausland_weltweit": {
+     "wert": true,
+     "fundstelle": "AVB § 1 (4.1)",
+     "hinweis": "Europa; außereuropäisch bis 3 bzw. 36 Monate"
+    },
+    "palliativ_hospiz": {
+     "wert": true,
+     "fundstelle": "uni-A 1.1 / AVB § 4 (4.3)"
+    },
+    "zahnersatz_quote": {
+     "wert": 80,
+     "fundstelle": "uni-ZA Tabelle 3",
+     "hinweis": "Stufe uni-ZA 100"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "uni-ZA Tabelle 3"
+    },
+    "zahnstaffel": {
+     "wert": 3100,
+     "fundstelle": "uni-ZA 2.3",
+     "hinweis": "1.550 € Jahr 1, 3.100 € bis Jahr 3, 7.700 € bis Jahr 5; Unfall ohne Grenze"
+    },
+    "selbstbehalt": {
+     "wert": 155,
+     "fundstelle": "uni-A",
+     "hinweis": "Stufen 155/310/620/1.360 €"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "uni-A 2.1"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "AVB § 3 (2)",
+     "hinweis": "8 Monate für Zahn, Psychotherapie; Erlass möglich"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "AVB § 5 (1)",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kur_versichert": {
+     "wert": false,
+     "fundstelle": "AVB § 5 (1) d",
+     "hinweis": "nur ambulant im Kurort, Vorsorgekur 500 € in 2 Jahren"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": true,
+     "fundstelle": "uni-A 1.1",
+     "pruefen": true,
+     "hinweis": "keine Preisverzeichnis-Höchstsätze genannt"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "AVB § 4 (9)",
+     "hinweis": "erfolgsabhängig"
+    },
+    "beitragsentlastung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "fundstelle": "AVB § 2 (4)",
+     "hinweis": "nur bei Beihilfeänderung"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "fundstelle": "AVB § 6 (1.1)",
+     "hinweis": "Originalbelege"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AVB und Tarife in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
