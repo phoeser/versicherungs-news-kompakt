@@ -2065,6 +2065,49 @@ def itz(top):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+ADACB_SRC = dict(url="https://www.adac.de/-/media/pdf/versicherungen/phv/adac_privathaftpflicht-versicherung-basis_informationsblatt_und_versicherungsdokumente_08_26.pdf", dokument="ADAC Privathaftpflicht-Versicherung Basis: Informationsblatt und Versicherungsdokumente", stand="08/2026", abgerufen="2026-12-16")
+adac_basis = {
+ "deckungssumme": (10, "Ziff. 6.1", "Jahreshöchstleistung 2-fach"),
+ "forderungsausfall": (False, None, "im Bedingungswerk nicht geregelt"),
+ "forderungsausfall_mindestschaden": ("entfaellt", None, None),
+ "forderungsausfall_vorsatz": ("entfaellt", None, None),
+ "mietsachen_beweglich": (False, None, "im Bedingungswerk nicht geregelt"),
+ "mietsachen_beweglich_summe": ("entfaellt", None, None),
+ "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "3.2 E 6, E 7", "Mobiliar bis 30.000 € (100 € Selbstbeteiligung)"),
+ "gefaelligkeit": (True, "3.2 E 3", "bis 30.000 €, 200 € Selbstbeteiligung"),
+ "deliktunfaehige_kinder": (False, None, "im Bedingungswerk nicht geregelt"),
+ "deliktunfaehige_erwachsene": (False, None, "im Bedingungswerk nicht geregelt"),
+ "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "3.3.2.1 (3)", "Nachwirkung bis ein Jahr, FSJ/FÖJ"),
+ "schluessel_privat": (True, "3.2 E 8", "100 € Selbstbeteiligung"),
+ "schluessel_beruflich": (False, "3.2 E 8.6", "berufliche Schlüssel ausgeschlossen"),
+ "schluessel_summe": (30000, "3.2 E 8", "60.000 € je Jahr"),
+ "internet": (True, "3.2 A 7", "bis 5 Mio. €"),
+ "ehrenamt": (False, "3.1", "ehrenamtliche Tätigkeit nicht versichert"),
+ "fremde_hunde_pferde": (True, "3.2 C 2", None),
+ "immobilie_selbstgenutzt": (True, "B 1.1", None),
+ "vermietung": (True, "B 2", "Vermietung einer Wohnung"),
+ "photovoltaik": (False, None, "im Bedingungswerk nicht geregelt"),
+ "vermoegensschaeden": (10000000, "Ziff. 13", "kein Sublimit, bis zur Deckungssumme"),
+ "selbstbehalt": (0, None, "keine allgemeine Selbstbeteiligung; 100–200 € bei einzelnen Bausteinen"),
+ "allmaehlichkeit": (True, "3.2 E 5.1", None),
+ "gewaesser": ("kleingebinde", "3.2 E 12.1", "bis 100 l je Behälter, gesamt 1.000 l; Heizöltank ausgeschlossen"),
+ "kfz_klein": (True, "3.2 D 2.1", None),
+ "fremde_kfz": (False, None, "im Bedingungswerk nicht geregelt"),
+ "drohnen": (False, "3.2 D 2.5", "nur Flugmodelle ohne Motor bis 5 kg"),
+ "wassersport": (True, "3.2 D 2.3", "ohne Motor, keine Segelboote"),
+ "ausland": (5, "3.2 E 1", "Europa unbegrenzt"),
+ "regress_angehoerige": (True, "3.3.1.2", "Regress von Sozialversicherungsträgern wegen Personenschäden"),
+ "besserstellung_vorversicherer": (False, None, "im Bedingungswerk nicht geregelt"),
+ "innovationsklausel": (False, None, "im Bedingungswerk nicht geregelt"),
+ "mindeststandard_garantie": (False, None, "im Bedingungswerk nicht geregelt"),
+ "vorsorge": ("bis-deckungssumme", "Ziff. 4.3", None),
+ "fortsetzung_tod": (False, None, "im Bedingungswerk nicht geregelt"),
+ "kuendigungsverzicht": (False, "Ziff. 19", "Kündigung nach Versicherungsfall möglich"),
+ "transparenz_ein_werk": (True, None, "Informationsblatt und alle Bedingungen in einem Dokument"),
+ "transparenz_uebersicht": (True, "Besondere Informationen", None),
+ "transparenz_verstaendlich": ("mittel", None, None),
+}
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -2150,6 +2193,7 @@ TARIFE = [
  T(id="hansemerkur-phv-premium-plus", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Privat-Haftpflichtversicherung", tarif="Premium plus", stufe="premium", quelle=HM_SRC("premium-plus"), k=hm("premium-plus")),
  T(id="itzehoer-phv-komfort", gesellschaft="itzehoer-versicherung", anbieter="Itzehoer", produkt="Privat-Haftpflichtversicherung", tarif="KOMFORT", stufe="komfort", quelle=ITZ_SRC, k=itz(False)),
  T(id="itzehoer-phv-top", gesellschaft="itzehoer-versicherung", anbieter="Itzehoer", produkt="Privat-Haftpflichtversicherung", tarif="TOP", stufe="premium", quelle=ITZ_SRC, k=itz(True)),
+ T(id="adac-phv-basis", gesellschaft="adac-versicherung", anbieter="ADAC", produkt="Privathaftpflicht-Versicherung", tarif="Basis", stufe="basis", quelle=ADACB_SRC, k=adac_basis),
  T(id="mecklenburgische-phv", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Privat-Haftpflichtversicherung", tarif="Grunddeckung", stufe="komfort", quelle=MECK_SRC, k=meck, hinweis="Ohne Zusatzbausteine Eigenschäden (Forderungsausfall) und Kraftfahrzeuge."),
 ]
 
