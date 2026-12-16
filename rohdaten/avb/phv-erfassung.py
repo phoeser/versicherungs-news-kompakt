@@ -413,12 +413,12 @@ def bay(stufe):
      "forderungsausfall": (True, LU, None),
      "forderungsausfall_mindestschaden": (2000 if i == 0 else 0, LU + "?", "Zuordnung zur Tarifspalte prüfen"),
      "forderungsausfall_vorsatz": (top, LU, None),
-     "mietsachen_beweglich": (O, LU, "nur Inventar in Ferienunterkünften ausgewiesen"),
-     "mietsachen_beweglich_summe": (O, None, None),
+     "mietsachen_beweglich": (True, "AVB BBR PHV 2025 (B 299300, 06.25) A 6.6 c", "250 € Selbstbehalt" if i == 0 else None),
+     "mietsachen_beweglich_summe": ([20000, 20000, 30000, None][i], "AVB BBR PHV 2025 (B 299300, 06.25) A 6.6 c" if i < 3 else None, None if i < 3 else "kein eigener Höchstbetrag genannt"),
      "mietsachen_immobilie": ("wohnraum+urlaub-inventar", LU, "Ferienunterkunft-Inventar bis 10.000 €" if i == 0 else None),
      "gefaelligkeit": (True, LU, ["bis 20.000 €, 250 € SB", "bis 100.000 €, 150 € SB", None, None][i]),
      "deliktunfaehige_kinder": (i > 0, LU, None),
-     "deliktunfaehige_erwachsene": (O, None, None),
+     "deliktunfaehige_erwachsene": (i > 0, "AVB BBR PHV 2025 (B 299300, 06.25) A 2.1 h", "deliktunfähige mitversicherte Personen" if i > 0 else "nicht im Tarif Smart"),
      "kinder_ausbildung": ("inkl-wartezeit-und-dienst", LU, "Wartezeit bis 12 Monate, FSJ/BFD"),
      "schluessel_privat": (True, LU, None),
      "schluessel_beruflich": (True, LU, None),
@@ -452,26 +452,26 @@ def bay(stufe):
 
 # ---- Zurich PrivatSchutz (Deckungskonzept, Basis/Top) ----
 ZUR_SRC = dict(url="https://edge.sitecorecloud.io/zurichinsur2cd7-zwpde6f08-prodd5db-4bb2/media/project/zurich-headless/germany/docs/downloads/zas/zurich-leistungsuebersicht-privathaftpflicht.pdf",
-               dokument="Zurich: Deckungskonzept Haftpflichtversicherung PrivatSchutz (AVB PHV Stand Mai 2024)", stand="2025-04", abgerufen="2026-12-15")
+               dokument="Zurich: Deckungskonzept Haftpflichtversicherung PrivatSchutz (AVB PHV Stand Mai 2024); ergänzend Versicherungsbedingungen PrivatSchutz Haftpflicht 212230912 und BBR-PHV 212230922 (Fassung 04.2025)", stand="2025-04", abgerufen="2026-12-15")
 DK = "Deckungskonzept"
 def zur(top):
     ds = 50 if top else 5
     return {
      "deckungssumme": (ds, DK, None),
      "forderungsausfall": (True, DK, "subsidiär"),
-     "forderungsausfall_mindestschaden": (O, None, None),
-     "forderungsausfall_vorsatz": (O, None, None),
+     "forderungsausfall_mindestschaden": (0, "BBR-PHV Ziff. 5", "kein Mindestschaden genannt"),
+     "forderungsausfall_vorsatz": (False, "BBR-PHV Ziff. 5.6.3.5", "vorsätzlich verursachte Schäden ausgeschlossen"),
      "mietsachen_beweglich": (top, DK, "150 € SB" if top else None),
      "mietsachen_beweglich_summe": (50000 if top else "entfaellt", DK if top else None, None),
      "mietsachen_immobilie": ("wohnraum+urlaub-inventar" if top else "wohnraum", DK, None),
      "gefaelligkeit": (True, DK, None),
      "deliktunfaehige_kinder": (top, DK, "Sachschäden bis 100.000 €" if top else None),
-     "deliktunfaehige_erwachsene": (O, None, None),
+     "deliktunfaehige_erwachsene": (False, None, "im Bedingungswerk nicht geregelt"),
      "kinder_ausbildung": ("erstausbildung", DK + "?", "Arbeitslosigkeit nach Ausbildung bis 1 Jahr"),
      "schluessel_privat": (True, DK, None if top else "150 € SB"),
      "schluessel_beruflich": (top, DK, None),
      "schluessel_summe": (250000 if top else 5000, DK, None),
-     "internet": (O, None, None),
+     "internet": (True, "BBR-PHV Ziff. 4", None),
      "ehrenamt": (True, DK, "subsidiär"),
      "fremde_hunde_pferde": (True, DK, "subsidiär"),
      "immobilie_selbstgenutzt": (True, DK, None),
@@ -487,12 +487,12 @@ def zur(top):
      "wassersport": (True, DK, None),
      "ausland": (5 if top else 3, DK, "EWR, Schweiz, UK unbegrenzt"),
      "regress_angehoerige": (True, DK, None),
-     "besserstellung_vorversicherer": (O, None, None),
+     "besserstellung_vorversicherer": (True, "AVB Ziff. 39", "Besitzstandsgarantie, auf Wunsch in Textform"),
      "innovationsklausel": (True, DK, None),
      "mindeststandard_garantie": (True, DK, "GDV-Garantie"),
      "vorsorge": ("bis-deckungssumme", DK, None),
-     "fortsetzung_tod": (O, None, None),
-     "kuendigungsverzicht": (O, None, None),
+     "fortsetzung_tod": (True, "AVB Ziff. 13", "bis zur nächsten Beitragsfälligkeit"),
+     "kuendigungsverzicht": (False, "AVB Ziff. 15", "Kündigungsrecht nach Versicherungsfall bleibt"),
      "transparenz_ein_werk": (True, None, None),
      "transparenz_uebersicht": (True, DK, None),
      "transparenz_verstaendlich": ("mittel", None, None),
@@ -1178,12 +1178,12 @@ def devk(stufe):
 GOT_SRC = dict(url="https://www.gothaer.de/StreamingServlet/app/dvz/DocumentDownload/216990?scope=gothaer_scope",
                dokument="Gothaer Kundeninformationen und Versicherungsbedingungen Privat Kompakt Privathaftpflicht Premium (216990; Teil B produktbezogene Bedingungen 07/2023)", stand="2026-06", abgerufen="2026-12-15")
 gothaer = {
- "deckungssumme": (O, None, "steht im Versicherungsschein"),
+ "deckungssumme": (100, "Produkttabelle barmeniagothaer.de/privathaftpflicht-versicherung", "max. 20 Mio. € je geschädigter Person"),
  "forderungsausfall": (True, "B1-6.22", "mit Spezial-Schadenersatz-Rechtsschutz bis 300.000 €"),
  "forderungsausfall_mindestschaden": (0, "B1-6.22?", "kein Mindestschaden genannt"),
  "forderungsausfall_vorsatz": (True, "B1-6.22", None),
  "mietsachen_beweglich": (True, "B1-6.6.3", None),
- "mietsachen_beweglich_summe": (O, None, None),
+ "mietsachen_beweglich_summe": (100000000, "B1-6.6.3", "kein Sublimit, bis zur Deckungssumme"),
  "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "B1-6.6.1", None),
  "gefaelligkeit": (True, "B1-6.1.4", None),
  "deliktunfaehige_kinder": (True, "B1-6.1.2", None),
@@ -1198,7 +1198,7 @@ gothaer = {
  "immobilie_selbstgenutzt": (True, "B1-6.3.1", None),
  "vermietung": (True, "B1-6.3.2 b", "Wohnungen, Häuser, Garagen in Europa"),
  "photovoltaik": (True, "B1-6.3.2 g", "inkl. Einspeisung"),
- "vermoegensschaeden": (O, None, None),
+ "vermoegensschaeden": (100000000, "B1-6.15", "kein Sublimit, bis zur Deckungssumme"),
  "selbstbehalt": (0, "B1-5.4", "nur bei Vereinbarung"),
  "allmaehlichkeit": (O, None, None),
  "gewaesser": ("kleingebinde+tank", "B2-1", "Heizöltank ohne Mengengrenze"),
@@ -1208,14 +1208,14 @@ gothaer = {
  "wassersport": (True, "B1-6.12.1", None),
  "ausland": (99, "B1-6.14.1", "weltweit ohne zeitliche Begrenzung"),
  "regress_angehoerige": (True, "B1-2.1.3 a", None),
- "besserstellung_vorversicherer": (O, None, None),
- "innovationsklausel": (True, "Garantie-Paket?", "Wortlaut noch prüfen"),
- "mindeststandard_garantie": (O, None, None),
- "vorsorge": (O, "B1-9", None),
+ "besserstellung_vorversicherer": (True, "Teil B Ziff. 16 Wechselgarantie", "Regulierung nach Bedingungen des direkten Vorvertrags"),
+ "innovationsklausel": (True, "Garantie-Paket", "Innovationsklausel"),
+ "mindeststandard_garantie": (True, "Garantie-Paket", "GDV-Musterbedingungen und Mindeststandards des Arbeitskreises Beratungsprozesse"),
+ "vorsorge": ("bis-deckungssumme", "B3-9.1", "im Umfang des bestehenden Vertrags"),
  "fortsetzung_tod": (True, "B1-10", None),
- "kuendigungsverzicht": (O, None, None),
+ "kuendigungsverzicht": (False, "Teil A-8.3", "Kündigungsrecht nach Versicherungsfall bleibt"),
  "transparenz_ein_werk": (False, None, "Teil A und Teil B getrennt"),
- "transparenz_uebersicht": (O, None, None),
+ "transparenz_uebersicht": (True, "Teil B, Leistungsübersicht", None),
  "transparenz_verstaendlich": ("mittel", None, None),
 }
 
@@ -1227,6 +1227,8 @@ GOTS_SRC = dict(url="https://www.gothaer.de/StreamingServlet/app/dvz/DocumentDow
                 dokument="Gothaer Kundeninformationen und Versicherungsbedingungen Privat Kompakt Privathaftpflicht Spar (216986; Teil B 216975, 07/2023)", stand="2026-09", abgerufen="2026-12-16")
 gothaer_klassik = dict(gothaer)
 gothaer_klassik.update({
+ "besserstellung_vorversicherer": (False, None, "Wechselgarantie nur im Tarif Premium"),
+ "mindeststandard_garantie": (True, "Garantie-Paket", "GDV-Musterbedingungen und Mindeststandards des Arbeitskreises Beratungsprozesse"),
  "forderungsausfall_mindestschaden": (1000, "B1-6.22", None),
  "mietsachen_beweglich_summe": (200000, "B1-6.6.3", None),
  "deliktunfaehige_kinder": (True, "B1-6.1.2", "Sach- und Vermögensschäden bis 1 Mio. €"),
@@ -1236,9 +1238,11 @@ gothaer_klassik.update({
 })
 gothaer_spar = dict(gothaer)
 gothaer_spar.update({
- "forderungsausfall": (O, None, None),
- "forderungsausfall_mindestschaden": (O, None, None),
- "forderungsausfall_vorsatz": (O, None, None),
+ "forderungsausfall": (False, None, "im Tarif Spar nicht enthalten (fehlt in der Leistungsübersicht)"),
+ "forderungsausfall_mindestschaden": ("entfaellt", None, None),
+ "forderungsausfall_vorsatz": ("entfaellt", None, None),
+ "besserstellung_vorversicherer": (False, None, "Wechselgarantie nur im Tarif Premium"),
+ "mindeststandard_garantie": (True, "Garantie-Paket", "GDV-Musterbedingungen"),
  "mietsachen_beweglich": (False, "B1-6.6", "nur Inventar in Ferienunterkünften"),
  "mietsachen_beweglich_summe": ("entfaellt", None, None),
  "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "B1-6.6", "bis 1 Mio. €, 250 € SB"),
@@ -1256,6 +1260,126 @@ gothaer_spar.update({
  "ehrenamt": (True, "B1-6.2", None),
 })
 
+
+
+# ---- WGV Privathaftpflicht BASIS/OPTIMAL/PLUS, AHB Privat 2024 (4000-1002.0626) ----
+WGV_SRC = dict(url="https://www.wgv.de/docs/vertragsunterlagen/php_dienst.pdf",
+               dokument="WGV Vertragsunterlagen Privat- und Diensthaftpflicht, AHB Privat 2024 (4000-1002.0626); Summen aus Infobroschüre Haftpflicht (wgv.de/docs/infobrochuere/haftpflicht.pdf)", stand="2026-06", abgerufen="2026-12-16")
+def wgv(stufe):
+    b = stufe == "basis"; p = stufe == "plus"
+    ds = {"basis": 50, "optimal": 75, "plus": 100}[stufe]
+    dse = ds * 1000000
+    nb = "nur Tarife OPTIMAL und PLUS"
+    return {
+ "deckungssumme": (ds, "Infobroschüre S. 6", "max. 15 Mio. € je verletzter Person"),
+ "forderungsausfall": (True, "A.3.1", "alle Tarife" + ("" if b else "; auch reine Vermögensschäden")),
+ "forderungsausfall_mindestschaden": (0, "A.3.3.1", "kein Mindestschaden"),
+ "forderungsausfall_vorsatz": (True, "A.3.1.2", None),
+ "mietsachen_beweglich": (False, "A.1.6.13.3", nb) if b else (True, "A.1.6.13.3", None),
+ "mietsachen_beweglich_summe": ("entfaellt", None, None) if b else (dse, "A.1.6.13.3", "kein Sublimit, bis zur Deckungssumme"),
+ "mietsachen_immobilie": ("wohnraum", "A.1.6.13.1", "Inventar in Ferienunterkünften " + nb) if b else ("wohnraum+urlaub-inventar", "A.1.6.13.1-2", None),
+ "gefaelligkeit": (True, "A.1.6.4", None),
+ "deliktunfaehige_kinder": (True, "A.1.6.5", "bis 20.000 €" if b else None),
+ "deliktunfaehige_erwachsene": (True, "A.1.6.5", "bis 20.000 €" if b else None),
+ "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "A.1.2.1.2", "inkl. Zweitausbildung, Wehrdienst/FSJ, Work & Travel"),
+ "schluessel_privat": (False, "A.1.6.24", nb) if b else (True, "A.1.6.24", None),
+ "schluessel_beruflich": (False, "A.1.6.24", nb) if b else (True, "A.1.6.24", None),
+ "schluessel_summe": ("entfaellt", None, None) if b else ((dse, "A.1.6.24", "kein Sublimit; Folgeschäden bis 100.000 €") if p else (dse, "A.1.6.24", "kein Sublimit; Folgeschäden nicht versichert")),
+ "internet": (True, "A.1.6.20", None),
+ "ehrenamt": (True, "A.1.6.2", None),
+ "fremde_hunde_pferde": (True, "A.1.6.16.2", None),
+ "immobilie_selbstgenutzt": (True, "A.1.6.10.1", None),
+ "vermietung": (False, "A.1.6.10.2", nb + "; Ferienwohnungen in allen Tarifen") if b else (True, "A.1.6.10.2", "Einliegerwohnung, einzelne Räume, Ferienwohnungen"),
+ "photovoltaik": (True, "A.1.6.10.1", "bis 10 kWp" if b else None),
+ "vermoegensschaeden": (dse, "A.1.6.19", "kein Sublimit, bis zur Deckungssumme"),
+ "selbstbehalt": (0, "A.1.5.4", "nur falls vereinbart"),
+ "allmaehlichkeit": (True, "A.1.6.12", None),
+ "gewaesser": ("kleingebinde+tank", "A.2.1.1.1", "Heizöltank bis 5.000 l" if b else "Heizöltank ohne Mengengrenze"),
+ "kfz_klein": (True, "A.1.6.17.1.1", None),
+ "fremde_kfz": (False, "A.1.6.17.1.4", nb) if b else (True, "A.1.6.17.1.4", "Mallorca-Deckung"),
+ "drohnen": (True, "A.1.6.17.2.1", "nur bis 250 g" if b else "bis 5 kg"),
+ "wassersport": (True, "A.1.6.17.3.1", None if b else "auch eigene Segelboote bis 25 m²"),
+ "ausland": ({"basis": 3, "optimal": 5, "plus": 99}[stufe], "A.1.6.18", "Europa unbegrenzt" + ("" if not p else ", weltweit unbegrenzt")),
+ "regress_angehoerige": (False, "A.1.7.3", "im Bedingungswerk nicht geregelt"),
+ "besserstellung_vorversicherer": (True, "A.1.6.29", "Best-Leistungs-Garantie") if p else (False, "A.1.6.29", "nur Tarif PLUS"),
+ "innovationsklausel": (True, "A.1.6.28", "Leistungs-Update, 5 Jahre ab Vertragsbeginn") if p else (False, "A.1.6.28", "nur Tarif PLUS"),
+ "mindeststandard_garantie": (False, None, "im Bedingungswerk nicht geregelt"),
+ "vorsorge": ("bis-deckungssumme", "A.1.9.1", "im Umfang des bestehenden Vertrags"),
+ "fortsetzung_tod": (True, "A.1.10", "bis zur nächsten Beitragsfälligkeit"),
+ "kuendigungsverzicht": (False, "B.2.2.1", "Kündigungsrecht nach Versicherungsfall bleibt"),
+ "transparenz_ein_werk": (True, None, "AHB Privat in einem Werk, Tarifunterschiede je Ziffer"),
+ "transparenz_uebersicht": (True, "Infobroschüre S. 6–7", "Leistungsübersicht in der Infobroschüre"),
+ "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+
+# ---- Mecklenburgische Privat-Haftpflicht (BB PHV 09/24, Mecklenburgische AHB 2024), Grunddeckung ohne Zusatzbausteine ----
+MECK_SRC = dict(url="https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/haftpflichtversicherung_vertragsinformationen.pdf",
+                dokument="Mecklenburgische Vertragsinformationen Haftpflichtversicherung: Besondere Bedingungen und Risikobeschreibungen Privat-Haftpflichtversicherung 09/24, Mecklenburgische AHB 2024", stand="2024-09", abgerufen="2026-12-16")
+ZB = "nur mit Zusatzbaustein"
+meck = {
+ "deckungssumme": (O, None, "steht im Versicherungsschein"),
+ "forderungsausfall": (False, "Zusatzbaustein Eigenschäden 1", ZB + " Eigenschäden"),
+ "forderungsausfall_mindestschaden": ("entfaellt", None, None),
+ "forderungsausfall_vorsatz": ("entfaellt", None, None),
+ "mietsachen_beweglich": (True, "Ziff. 9.1", "Abhandenkommen bis 500 €"),
+ "mietsachen_beweglich_summe": (50000, "Ziff. 9", None),
+ "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "Ziff. 5.3.1", "Inventar in Ferienunterkünften bis 6 Monate"),
+ "gefaelligkeit": (True, "Ziff. 7.1", None),
+ "deliktunfaehige_kinder": (True, "Ziff. 2.2.2", "bis 100.000 €"),
+ "deliktunfaehige_erwachsene": (True, "Ziff. 2.9", "bis 100.000 €"),
+ "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "Ziff. 2.3", "Wartezeit bis 18 Monate, Freiwilligendienste, 6 Monate Nachversicherung"),
+ "schluessel_privat": (True, "Ziff. 5.5", "unverschuldeter Verlust bis 2.500 €"),
+ "schluessel_beruflich": (True, "Ziff. 4.7", None),
+ "schluessel_summe": (100000, "Ziff. 4.7, 5.5", None),
+ "internet": (True, "Ziff. 15", None),
+ "ehrenamt": (True, "Ziff. 4.4", None),
+ "fremde_hunde_pferde": (True, "Ziff. 12.2", None),
+ "immobilie_selbstgenutzt": (True, "Ziff. 5.1.1", "Inland"),
+ "vermietung": (True, "Ziff. 5.1.2", "einzelne Räume, Einliegerwohnung, Garagen"),
+ "photovoltaik": (True, "Ziff. 5.1.2", "bis 30 kWp, inkl. Einspeisung"),
+ "vermoegensschaeden": (O, "BB Vermögensschäden Ziff. 1", "im Rahmen der Versicherungssumme, Höhe steht im Versicherungsschein"),
+ "selbstbehalt": (0, None, "keine Selbstbeteiligung in den Bedingungen"),
+ "allmaehlichkeit": (True, "Ziff. 5.4", None),
+ "gewaesser": ("kleingebinde", "Ziff. 18.1", "Kleingebinde bis 50 l/kg; Heizöltank nur mit Zusatzbedingung Anlagenrisiko"),
+ "kfz_klein": (True, "Ziff. 13.2.1", None),
+ "fremde_kfz": (False, "Zusatzbaustein Kraftfahrzeuge 3", ZB + " Kraftfahrzeuge"),
+ "drohnen": (False, "Ziff. 13.2.2", "Drohnen mit Motor bis 2 kg nur falls besonders vereinbart"),
+ "wassersport": (True, "Ziff. 13.2.3", "eigene Segelboote bis 15 m²"),
+ "ausland": (5, "Ziff. 14.1", None),
+ "regress_angehoerige": (True, "Ziff. 2 (Ausschluss Ansprüche untereinander)", "Regress von Sozialversicherungsträgern und Arbeitgebern mitversichert"),
+ "besserstellung_vorversicherer": (False, None, "im Bedingungswerk nicht geregelt"),
+ "innovationsklausel": (False, None, "im Bedingungswerk nicht geregelt"),
+ "mindeststandard_garantie": (False, None, "im Bedingungswerk nicht geregelt"),
+ "vorsorge": ("bis-deckungssumme", "Ziff. 20", None),
+ "fortsetzung_tod": (True, "Ziff. 21", None),
+ "kuendigungsverzicht": (False, None, "im Bedingungswerk nicht geregelt"),
+ "transparenz_ein_werk": (False, None, "Grunddeckung und Zusatzbausteine in getrennten Teilen"),
+ "transparenz_uebersicht": (False, None, "keine Summentabelle im Bedingungswerk"),
+ "transparenz_verstaendlich": ("mittel", None, None),
+}
+
+gothaer_klassik.update({"deckungssumme": (O, None, "steht im Versicherungsschein"), "vermoegensschaeden": (O, "B1-6.15", "kein Sublimit, bis zur Deckungssumme")})
+gothaer_spar.update({"deckungssumme": (10, "Produkttabelle barmeniagothaer.de/privathaftpflicht-versicherung", None), "vermoegensschaeden": (10000000, "B1-6.15", "kein Sublimit, bis zur Deckungssumme")})
+GOTB_SRC = dict(url="https://www.gothaer.de/StreamingServlet/app/dvz/DocumentDownload/216987?scope=gothaer_scope",
+                dokument="Gothaer Kundeninformationen und Versicherungsbedingungen Privat Kompakt Privathaftpflicht Basis (216987; Teil B Stand 07/2023); Deckungssumme laut Produkttabelle barmeniagothaer.de", stand="2026-09", abgerufen="2026-12-16")
+gothaer_basis = dict(gothaer_klassik)
+gothaer_basis.update({
+ "deckungssumme": (20, "Produkttabelle barmeniagothaer.de/privathaftpflicht-versicherung", None),
+ "vermoegensschaeden": (20000000, "B1-6.15", "kein Sublimit, bis zur Deckungssumme"),
+ "forderungsausfall_mindestschaden": (2000, "B1-6.22", None),
+ "mietsachen_beweglich": (False, "B1-6.6", "nur Inventar in Ferienunterkünften"),
+ "mietsachen_beweglich_summe": ("entfaellt", None, None),
+ "deliktunfaehige_kinder": (True, "B1-6.1.2", "bis 100.000 €"),
+ "deliktunfaehige_erwachsene": (True, "B1-6.1.2", "bis 100.000 €"),
+ "schluessel_summe": (50000, "B1-6.1.1", "berufliche Schlüssel bis 10.000 €"),
+ "ehrenamt": (True, "B1-6.2.1", None),
+ "gewaesser": ("kleingebinde", "B2-1.1", "Heizöltank nicht in der Leistungsübersicht"),
+ "fremde_kfz": (False, None, "Mallorca-Deckung nicht in der Leistungsübersicht"),
+ "drohnen": (True, "B1-6.11.2", "bis 5 kg"),
+ "ausland": (99, "B1-6.14.1", "weltweit ohne zeitliche Begrenzung"),
+ "vermietung": (True, "B1-6.3.2 b", "Einliegerwohnung, einzelne Räume, Ferienwohnungen in Deutschland"),
+})
 
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
@@ -1302,8 +1426,12 @@ TARIFE = [
  T(id="devk-phv-komfort", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Privathaftpflichtversicherung", tarif="Komfort", stufe="komfort", quelle=DEVK_SRC, k=devk("komfort"), hinweis="Werte aus der Produktübersicht der Kundeninformation."),
  T(id="devk-phv-premium", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Privathaftpflichtversicherung", tarif="Premium", stufe="premium", quelle=DEVK_SRC, k=devk("premium"), hinweis="Werte aus der Produktübersicht der Kundeninformation."),
  T(id="gothaer-phv-privat-kompakt-spar", gesellschaft="gothaer-allgemeine-ag", anbieter="Gothaer", produkt="Privat Kompakt Privathaftpflicht", tarif="Spar", stufe="basis", quelle=GOTS_SRC, k=gothaer_spar),
- T(id="gothaer-phv-privat-kompakt-klassik", gesellschaft="gothaer-allgemeine-ag", anbieter="Gothaer", produkt="Privat Kompakt Privathaftpflicht", tarif="Klassik", stufe="komfort", quelle=GOTK_SRC, k=gothaer_klassik),
+ T(id="gothaer-phv-privat-kompakt-basis", gesellschaft="gothaer-allgemeine-ag", anbieter="Gothaer", produkt="Privat Kompakt Privathaftpflicht", tarif="Basis", stufe="komfort", quelle=GOTB_SRC, k=gothaer_basis),
  T(id="gothaer-phv-privat-kompakt-premium", gesellschaft="gothaer-allgemeine-ag", anbieter="Gothaer", produkt="Privat Kompakt Privathaftpflicht", tarif="Premium", stufe="premium", quelle=GOT_SRC, k=gothaer),
+ T(id="wgv-phv-basis", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Privathaftpflicht", tarif="BASIS", stufe="basis", quelle=WGV_SRC, k=wgv("basis")),
+ T(id="wgv-phv-optimal", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Privathaftpflicht", tarif="OPTIMAL", stufe="komfort", quelle=WGV_SRC, k=wgv("optimal")),
+ T(id="wgv-phv-plus", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Privathaftpflicht", tarif="PLUS", stufe="premium", quelle=WGV_SRC, k=wgv("plus")),
+ T(id="mecklenburgische-phv", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Privat-Haftpflichtversicherung", tarif="Grunddeckung", stufe="komfort", quelle=MECK_SRC, k=meck, hinweis="Ohne Zusatzbausteine Eigenschäden (Forderungsausfall) und Kraftfahrzeuge."),
 ]
 
 def wandle(k):
