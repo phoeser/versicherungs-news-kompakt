@@ -108,7 +108,7 @@ def wgv():
      unfall_ohne_wartezeit=(True, "AVB 3.2.1", None),
      kein_gkv_vorleistungszwang=(False, P + " 2.1", "keine Leistung, wenn GKV nicht leistet"),
      keine_sonderausschluesse=(True, "AVB 5.1", "übliche Ausschlüsse"),
-     kuendigungsverzicht=(O, "AVB 13", "Abschnitt nicht vollständig gelesen?"),
+     kuendigungsverzicht=(True, "AVB 14.1", None),
      altersrueckstellungen=(False, "AVB 8.2.1", "Schadenversicherung"),
      optionsrecht=(False, "AVB 1.6", "nur § 204 VVG, Höherversicherung mit Prüfung"),
      direktabrechnung=(False, P + " 4", "Originalrechnungen einreichen"),

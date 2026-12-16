@@ -376,6 +376,134 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "wgv-ambulant",
+   "gesellschaft": "wgv-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Krankenzusatzversicherung",
+   "tarif": "Ambulant",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/krankenzusatz.pdf",
+    "dokument": "WGV-Versicherung AG, Vertragsunterlagen Krankenzusatzversicherung 4000-4502.0626 (AVB/Kranken 2019), ambulante Tarifbeschreibung",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "ambulant",
+   "kriterien": {
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "Tarif ambulant Ziff. 2.4",
+     "hinweis": "Heilpraktiker und Ärzte mit Zusatzbezeichnung"
+    },
+    "osteopathie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "Tarif ambulant Ziff. 2.3.1"
+    },
+    "lasik": {
+     "wert": true,
+     "fundstelle": "Tarif ambulant Ziff. 2.3.2",
+     "hinweis": "einmalig nach 24 Monaten"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Tarif ambulant Ziff. 2.5"
+    },
+    "impfungen": {
+     "wert": true,
+     "fundstelle": "Tarif ambulant Ziff. 2.5",
+     "hinweis": "inkl. Malariaprophylaxe"
+    },
+    "hoergeraete": {
+     "wert": true,
+     "fundstelle": "Tarif ambulant Ziff. 2.2",
+     "hinweis": "90 %, max. 1.000 € je Jahr, nach GKV-Vorleistung"
+    },
+    "zuzahlungen": {
+     "wert": true,
+     "fundstelle": "Tarif ambulant Ziff. 2.1",
+     "hinweis": "100 % der Zuzahlungen nach § 61 SGB V"
+    },
+    "auslandsreise": {
+     "wert": false,
+     "fundstelle": "AVB 1.4",
+     "hinweis": "nur Europa/Mittelmeer und Aufenthalte bis 2 Monate"
+    },
+    "heilpraktiker_betrag": {
+     "wert": 1000,
+     "fundstelle": "Tarif ambulant Ziff. 2.4",
+     "hinweis": "je Versicherungsjahr"
+    },
+    "heilpraktiker_quote": {
+     "wert": 90,
+     "fundstelle": "Tarif ambulant Ziff. 2.4",
+     "hinweis": "der Restkosten nach GKV"
+    },
+    "sehhilfe_betrag": {
+     "wert": 400,
+     "fundstelle": "Tarif ambulant Ziff. 2.3.1",
+     "hinweis": "100 %"
+    },
+    "lasik_betrag": {
+     "wert": 1500,
+     "fundstelle": "Tarif ambulant Ziff. 2.3.2",
+     "hinweis": "beide Augen"
+    },
+    "vorsorge_betrag": {
+     "wert": 500,
+     "fundstelle": "Tarif ambulant Ziff. 2.5",
+     "hinweis": "gemeinsam mit Impfungen"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "AVB 3.2",
+     "hinweis": "Laser 24 Monate"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": false,
+     "fundstelle": "Tarif ambulant Ziff. 2",
+     "hinweis": "überwiegend nach GKV-Vorleistung"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "AVB 5.1",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB 14.1"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "AVB 8.2.1",
+     "hinweis": "Schadenversicherung"
+    },
+    "beitragsrueckerstattung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "fundstelle": "Tarif ambulant Ziff. 3",
+     "hinweis": "Originalrechnungen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Vertragsunterlagen in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
