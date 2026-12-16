@@ -1,0 +1,518 @@
+{
+ "sparte": "hausrat",
+ "stand": "2026-12-16",
+ "tarife": [
+  {
+   "id": "huk-hausrat-basis",
+   "gesellschaft": "huk-coburg-allgemeine-versicherung",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Hausratversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_hausratversicherung.pdf",
+    "dokument": "Versicherungsbedingungen für die HUK-Hausratversicherung, VHB 2024 (HS11124)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A 2.2.2"
+    },
+    "fahrrad": {
+     "wert": false,
+     "hinweis": "Fahrraddiebstahl außerhalb der Wohnung nur über den separaten Fahrrad-Schutz"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "fundstelle": "A 3.3.1 (nur Classic)"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "A 3.2.1–3.2.3",
+     "hinweis": "Gartenmöbel und Wäsche auf dem Grundstück, Kinderwagen/Rollstühle bis 5.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "fundstelle": "A 3.4.1 f (nur HR PLUS)"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "A 3.2.22",
+     "hinweis": "bis 1.000 € (mit Online-Schutz 5.000 €)"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "A 3.2.21"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A 2.2.8"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A 2.2.9"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A 2.2.7",
+     "hinweis": "Straßen- und Wasserfahrzeuge auf dem Grundstück"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "A 2.4.1 e"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "A 3.2.11",
+     "hinweis": "nach Stromausfall oder technischem Defekt"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "A 3.2.14",
+     "hinweis": "voraussichtlicher Schaden über 5.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 2.6",
+     "hinweis": "nur gegen Zusatzbeitrag, 500 € Selbstbeteiligung"
+    },
+    "wertsachen": {
+     "wert": 20,
+     "fundstelle": "A 1.1.1 b, B 1.2",
+     "hinweis": "Bargeld, Urkunden, Schmuck mit eigenen Grenzen"
+    },
+    "bargeld": {
+     "wert": 1000,
+     "fundstelle": "B 1.2"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A 2.2.2",
+     "hinweis": "keine eigene Grenze, bis zur Versicherungssumme"
+    },
+    "aussenversicherung": {
+     "wert": 20,
+     "fundstelle": "A 1.2.2 c"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "A 1.2.2"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "A 3.1.8",
+     "hinweis": "bis 1 Jahr, 3 ‰ der Versicherungssumme je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "A 1.3.3",
+     "hinweis": "voller Verzicht auf Kürzung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "B 1.1.4",
+     "hinweis": "wenn vereinbart (Wohnflächenpauschale)"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "B 1.1.3 d",
+     "hinweis": "Selbstbeteiligung wählbar"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 3.2.24",
+     "hinweis": "ohne Elementar, HR PLUS und Online-Schutz"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "B 4.1.2",
+     "hinweis": "alte Wohnung bis 3 Monate nach Umzugsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "C 1.5",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis, Classic und Bausteine in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle im Bedingungswerk"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Frage-Antwort-Aufbau in Sie-Form"
+    }
+   }
+  },
+  {
+   "id": "huk-hausrat-classic",
+   "gesellschaft": "huk-coburg-allgemeine-versicherung",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Hausratversicherung",
+   "tarif": "Classic",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_hausratversicherung.pdf",
+    "dokument": "Versicherungsbedingungen für die HUK-Hausratversicherung, VHB 2024 (HS11124)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A 2.2.2"
+    },
+    "fahrrad": {
+     "wert": false,
+     "hinweis": "Fahrraddiebstahl außerhalb der Wohnung nur über den separaten Fahrrad-Schutz"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "A 3.3.1",
+     "hinweis": "nur aufgebrochenes Kfz, EU/EWR/Schweiz; ohne Wertsachen und Elektronik"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "A 3.2.1–3.2.3",
+     "hinweis": "Gartenmöbel und Wäsche auf dem Grundstück, Kinderwagen/Rollstühle bis 5.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "fundstelle": "A 3.4.1 f (nur HR PLUS)"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "A 3.2.22",
+     "hinweis": "bis 1.000 € (mit Online-Schutz 5.000 €)"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "A 3.2.21"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A 2.2.8"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A 2.2.9"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A 2.2.7",
+     "hinweis": "Straßen- und Wasserfahrzeuge auf dem Grundstück"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "A 2.4.1 e"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "A 3.2.11",
+     "hinweis": "nach Stromausfall oder technischem Defekt"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "A 3.2.14",
+     "hinweis": "voraussichtlicher Schaden über 5.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 2.6",
+     "hinweis": "nur gegen Zusatzbeitrag, 500 € Selbstbeteiligung"
+    },
+    "wertsachen": {
+     "wert": 50,
+     "fundstelle": "A 1.1.1 b, B 1.2",
+     "hinweis": "Bargeld, Urkunden, Schmuck mit eigenen Grenzen"
+    },
+    "bargeld": {
+     "wert": 3000,
+     "fundstelle": "B 1.2"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A 2.2.2",
+     "hinweis": "keine eigene Grenze, bis zur Versicherungssumme"
+    },
+    "aussenversicherung": {
+     "wert": 100,
+     "fundstelle": "A 1.2.2 c",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "A 1.2.2"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "A 3.1.8",
+     "hinweis": "bis 1 Jahr, 3 ‰ der Versicherungssumme je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 65000,
+     "fundstelle": "A 3.3.1",
+     "hinweis": "keine eigene Grenze, Außenversicherung bis zur Versicherungssumme"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "A 1.3.3",
+     "hinweis": "voller Verzicht auf Kürzung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "B 1.1.4",
+     "hinweis": "wenn vereinbart (Wohnflächenpauschale)"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "B 1.1.3 d",
+     "hinweis": "Selbstbeteiligung wählbar"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 3.2.24",
+     "hinweis": "ohne Elementar, HR PLUS und Online-Schutz"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "B 4.1.2",
+     "hinweis": "alte Wohnung bis 3 Monate nach Umzugsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "C 1.5",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis, Classic und Bausteine in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle im Bedingungswerk"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Frage-Antwort-Aufbau in Sie-Form"
+    }
+   }
+  },
+  {
+   "id": "huk-hausrat-classic-plus",
+   "gesellschaft": "huk-coburg-allgemeine-versicherung",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Hausratversicherung",
+   "tarif": "Classic mit HR PLUS",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_hausratversicherung.pdf",
+    "dokument": "Versicherungsbedingungen für die HUK-Hausratversicherung, VHB 2024 (HS11124)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Classic mit Zusatzbaustein Hausrat PLUS.",
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A 2.2.2"
+    },
+    "fahrrad": {
+     "wert": false,
+     "hinweis": "Fahrraddiebstahl außerhalb der Wohnung nur über den separaten Fahrrad-Schutz"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "A 3.3.1",
+     "hinweis": "nur aufgebrochenes Kfz, EU/EWR/Schweiz; ohne Wertsachen und Elektronik"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "A 3.2.1–3.2.3",
+     "hinweis": "Gartenmöbel und Wäsche auf dem Grundstück, Kinderwagen/Rollstühle bis 5.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "A 3.4.1 f"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "A 3.2.22",
+     "hinweis": "bis 1.000 € (mit Online-Schutz 5.000 €)"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "A 3.2.21"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A 2.2.8"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A 2.2.9"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A 2.2.7",
+     "hinweis": "Straßen- und Wasserfahrzeuge auf dem Grundstück"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "A 2.4.1 e"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "A 3.2.11",
+     "hinweis": "nach Stromausfall oder technischem Defekt"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "A 3.2.14",
+     "hinweis": "voraussichtlicher Schaden über 5.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 2.6",
+     "hinweis": "nur gegen Zusatzbeitrag, 500 € Selbstbeteiligung"
+    },
+    "wertsachen": {
+     "wert": 50,
+     "fundstelle": "A 1.1.1 b, B 1.2",
+     "hinweis": "Bargeld, Urkunden, Schmuck mit eigenen Grenzen"
+    },
+    "bargeld": {
+     "wert": 3000,
+     "fundstelle": "B 1.2"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A 2.2.2",
+     "hinweis": "keine eigene Grenze, bis zur Versicherungssumme"
+    },
+    "aussenversicherung": {
+     "wert": 100,
+     "fundstelle": "A 1.2.2 c",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "A 1.2.2"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "A 3.1.8",
+     "hinweis": "bis 1 Jahr, 3 ‰ der Versicherungssumme je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 65000,
+     "fundstelle": "A 3.3.1",
+     "pruefen": true,
+     "hinweis": "keine eigene Grenze, Außenversicherung bis zur Versicherungssumme; HR PLUS erweitert weltweit und auf Elektronik bis 2.500 €"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "A 1.3.3",
+     "hinweis": "voller Verzicht auf Kürzung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "B 1.1.4",
+     "hinweis": "wenn vereinbart (Wohnflächenpauschale)"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "B 1.1.3 d",
+     "hinweis": "Selbstbeteiligung wählbar"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 3.2.24",
+     "hinweis": "ohne Elementar, HR PLUS und Online-Schutz"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 3,
+     "fundstelle": "B 4.1.2",
+     "hinweis": "alte Wohnung bis 3 Monate nach Umzugsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "C 1.5",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis, Classic und Bausteine in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle im Bedingungswerk"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Frage-Antwort-Aufbau in Sie-Form"
+    }
+   }
+  }
+ ]
+}

@@ -92,5 +92,9 @@ const a4 = await call('vnk_avb_vergleich', { tarife: ['HUK Classic', 'VPV Exklus
 assert(a4.structuredContent.kriterien.length > 0 && !a4.structuredContent.fehler, `AVB Vergleich: ${a4.structuredContent.kriterien.length} Unterschiede`);
 const a5 = await call('vnk_avb_rangliste', { gruppe: 'summen' });
 assert(a5.structuredContent.rangliste.length > 0, `AVB Rangliste Summen: ${a5.structuredContent.rangliste[0].id}`);
-const a6 = await call('vnk_avb_kriterien', { sparte: 'hausrat' });
+const a7 = await call('vnk_avb_vergleich', { tarife: ['HUK Basis', 'HUK Classic'], sparte: 'hausrat' });
+assert(!a7.structuredContent.fehler && a7.structuredContent.sparte === 'Hausrat', `AVB Vergleich Hausrat: ${a7.structuredContent.kriterien?.length} Unterschiede`);
+const a8 = await call('vnk_avb_tarif', { tarif: 'HUK Classic Hausrat' });
+assert(a8.structuredContent.id === 'huk-hausrat-classic', `AVB Tarif HUK Classic Hausrat: ${a8.structuredContent.id}`);
+const a6 = await call('vnk_avb_kriterien', { sparte: 'kfz' });
 assert(a6.isError === true, 'AVB unbekannte Sparte → isError');

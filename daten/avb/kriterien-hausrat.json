@@ -1,0 +1,554 @@
+{
+ "sparte": "hausrat",
+ "name": "Hausrat",
+ "version": "2026-12-16 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die Hausratversicherung (Grundtarif ohne Zusatzbausteine). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt. Referenz für den Marktstandard sind die GDV-Musterbedingungen (VHB 2022).",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "typen": {
+  "janein": "true = mitversichert/erfüllt (100 Punkte), false = nicht (0 Punkte)",
+  "stufen": "eine der genannten Stufen; Punkte laut Stufe",
+  "zahl": "Betrag oder Dauer; Punkte laut Schwellen (Wert >= ab) bzw. bei weniger_besser (Wert <= bis)"
+ },
+ "regeln": [
+  "Was die AVB nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Grenzen in Euro werden über eine Referenz-Versicherungssumme von 65.000 € (100 m² × 650 €) in Prozent umgerechnet; „bis zur Versicherungssumme“ = 100 %.",
+  "Bewertet wird der Tarif ohne Zusatzbausteine; optionale Bausteine (z. B. Elementar, Glas, Fahrrad-Plus) stehen im Hinweis.",
+  "Selbstbehalt: der ohne Aufpreis vereinbarte Standard."
+ ],
+ "kriterien": [
+  {
+   "id": "ueberspannung",
+   "gruppe": "umfang",
+   "frage": "Überspannungsschäden durch Blitz an elektrischen Geräten mitversichert",
+   "typ": "janein",
+   "gewicht": 5
+  },
+  {
+   "id": "fahrrad",
+   "gruppe": "umfang",
+   "frage": "Fahrraddiebstahl ohne Zusatzbaustein mitversichert (auch außerhalb der Wohnung)",
+   "typ": "janein",
+   "gewicht": 5
+  },
+  {
+   "id": "diebstahl_kfz",
+   "gruppe": "umfang",
+   "frage": "Diebstahl aus verschlossenem Kfz",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "einfacher_diebstahl",
+   "gruppe": "umfang",
+   "frage": "Einfacher Diebstahl ohne Einbruch, z. B. Gartenmöbel, Wäsche, Kinderwagen auf dem Grundstück oder im Gemeinschaftsraum",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "trickdiebstahl",
+   "gruppe": "umfang",
+   "frage": "Trickdiebstahl in der Wohnung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "phishing",
+   "gruppe": "umfang",
+   "frage": "Online-Betrug wie Phishing beim Online-Banking",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "kartenmissbrauch",
+   "gruppe": "umfang",
+   "frage": "Missbräuchliche Nutzung von Bank- und Kreditkarten nach Diebstahl",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "sengschaeden",
+   "gruppe": "umfang",
+   "frage": "Seng- und Schmorschäden ohne Brand",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "rauch_russ",
+   "gruppe": "umfang",
+   "frage": "Rauch- und Rußschäden",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "anprall",
+   "gruppe": "umfang",
+   "frage": "Anprall von Straßen-, Schienen- oder Wasserfahrzeugen",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "aquarium_wasserbett",
+   "gruppe": "umfang",
+   "frage": "Wasser aus Aquarien und Wasserbetten",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "gefriergut",
+   "gruppe": "umfang",
+   "frage": "Verderb von Kühl- und Gefriergut nach Stromausfall",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "rueckreise",
+   "gruppe": "umfang",
+   "frage": "Rückreisekosten aus dem Urlaub nach einem erheblichen Schaden",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "elementar",
+   "gruppe": "umfang",
+   "frage": "Elementarschäden (Überschwemmung, Starkregen, Rückstau) ohne Zusatzbaustein",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "wertsachen",
+   "gruppe": "summen",
+   "frage": "Entschädigungsgrenze für Wertsachen insgesamt, in % der Versicherungssumme",
+   "typ": "zahl",
+   "einheit": "%",
+   "gewicht": 5,
+   "schwellen": [
+    {
+     "ab": 50,
+     "punkte": 100
+    },
+    {
+     "ab": 40,
+     "punkte": 85
+    },
+    {
+     "ab": 30,
+     "punkte": 70
+    },
+    {
+     "ab": 25,
+     "punkte": 55
+    },
+    {
+     "ab": 20,
+     "punkte": 40
+    }
+   ]
+  },
+  {
+   "id": "bargeld",
+   "gruppe": "summen",
+   "frage": "Entschädigungsgrenze für Bargeld außerhalb eines Tresors",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 5000,
+     "punkte": 100
+    },
+    {
+     "ab": 2500,
+     "punkte": 75
+    },
+    {
+     "ab": 1500,
+     "punkte": 50
+    },
+    {
+     "ab": 1000,
+     "punkte": 30
+    }
+   ]
+  },
+  {
+   "id": "fahrrad_summe",
+   "gruppe": "summen",
+   "frage": "Entschädigungsgrenze für Fahrraddiebstahl, in % der Versicherungssumme",
+   "typ": "zahl",
+   "einheit": "%",
+   "gewicht": 4,
+   "schwellen": [
+    {
+     "ab": 10,
+     "punkte": 100
+    },
+    {
+     "ab": 5,
+     "punkte": 80
+    },
+    {
+     "ab": 3,
+     "punkte": 65
+    },
+    {
+     "ab": 2,
+     "punkte": 50
+    },
+    {
+     "ab": 1,
+     "punkte": 30
+    },
+    {
+     "ab": 0.1,
+     "punkte": 15
+    }
+   ]
+  },
+  {
+   "id": "ueberspannung_summe",
+   "gruppe": "summen",
+   "frage": "Entschädigungsgrenze für Überspannungsschäden, in % der Versicherungssumme",
+   "typ": "zahl",
+   "einheit": "%",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 100,
+     "punkte": 100
+    },
+    {
+     "ab": 25,
+     "punkte": 80
+    },
+    {
+     "ab": 10,
+     "punkte": 60
+    },
+    {
+     "ab": 5,
+     "punkte": 40
+    },
+    {
+     "ab": 0.1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "aussenversicherung",
+   "gruppe": "summen",
+   "frage": "Außenversicherung (Sachen vorübergehend außerhalb der Wohnung), in % der Versicherungssumme",
+   "typ": "zahl",
+   "einheit": "%",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 100,
+     "punkte": 100
+    },
+    {
+     "ab": 30,
+     "punkte": 85
+    },
+    {
+     "ab": 20,
+     "punkte": 70
+    },
+    {
+     "ab": 10,
+     "punkte": 40
+    }
+   ]
+  },
+  {
+   "id": "aussen_dauer",
+   "gruppe": "summen",
+   "frage": "Höchstdauer der Außenversicherung",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 12,
+     "punkte": 100
+    },
+    {
+     "ab": 6,
+     "punkte": 75
+    },
+    {
+     "ab": 3,
+     "punkte": 40
+    }
+   ]
+  },
+  {
+   "id": "hotelkosten",
+   "gruppe": "summen",
+   "frage": "Hotelkosten bei unbewohnbarer Wohnung, Höchstdauer",
+   "typ": "zahl",
+   "einheit": "Tage",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 200,
+     "punkte": 100
+    },
+    {
+     "ab": 150,
+     "punkte": 80
+    },
+    {
+     "ab": 100,
+     "punkte": 50
+    }
+   ]
+  },
+  {
+   "id": "diebstahl_kfz_summe",
+   "gruppe": "summen",
+   "frage": "Entschädigungsgrenze für Diebstahl aus dem Kfz",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 5000,
+     "punkte": 100
+    },
+    {
+     "ab": 2500,
+     "punkte": 75
+    },
+    {
+     "ab": 1000,
+     "punkte": 50
+    },
+    {
+     "ab": 500,
+     "punkte": 30
+    }
+   ]
+  },
+  {
+   "id": "grobe_fahrlaessigkeit",
+   "gruppe": "ausschluesse",
+   "frage": "Verzicht auf Kürzung bei grob fahrlässig verursachten Schäden, bis … % der Versicherungssumme",
+   "typ": "zahl",
+   "einheit": "%",
+   "gewicht": 6,
+   "mindest": {
+    "ab": 1,
+    "text": "Verzicht bei grober Fahrlässigkeit, mindestens teilweise"
+   },
+   "schwellen": [
+    {
+     "ab": 100,
+     "punkte": 100
+    },
+    {
+     "ab": 50,
+     "punkte": 80
+    },
+    {
+     "ab": 20,
+     "punkte": 60
+    },
+    {
+     "ab": 10,
+     "punkte": 45
+    },
+    {
+     "ab": 1,
+     "punkte": 25
+    }
+   ]
+  },
+  {
+   "id": "unterversicherungsverzicht",
+   "gruppe": "ausschluesse",
+   "frage": "Unterversicherungsverzicht (Wohnflächen-Pauschale)",
+   "typ": "janein",
+   "gewicht": 5,
+   "mindest": {
+    "wert": true,
+    "text": "Unterversicherungsverzicht"
+   }
+  },
+  {
+   "id": "fahrrad_nachtzeit",
+   "gruppe": "ausschluesse",
+   "frage": "Fahrraddiebstahl ohne Nachtzeitklausel",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "selbstbehalt",
+   "gruppe": "ausschluesse",
+   "frage": "Selbstbehalt im Standardtarif",
+   "typ": "zahl",
+   "einheit": "€",
+   "weniger_besser": true,
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 150,
+     "punkte": 70
+    },
+    {
+     "bis": 250,
+     "punkte": 50
+    },
+    {
+     "bis": 500,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "innovationsklausel",
+   "gruppe": "kunde",
+   "frage": "Innovations- bzw. Update-Garantie: künftige Leistungsverbesserungen gelten automatisch",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "mindeststandard_garantie",
+   "gruppe": "kunde",
+   "frage": "Garantie, dass mindestens die GDV-Musterbedingungen bzw. Mindeststandards des Arbeitskreises Beratungsprozesse erfüllt sind",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "besserstellung_vorversicherer",
+   "gruppe": "kunde",
+   "frage": "Besserstellung: Leistung nach den Bedingungen des Vorversicherers, falls dort besser",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "umzug",
+   "gruppe": "kunde",
+   "frage": "Versicherungsschutz in alter und neuer Wohnung beim Umzug, Dauer",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 6,
+     "punkte": 100
+    },
+    {
+     "ab": 3,
+     "punkte": 70
+    },
+    {
+     "ab": 2,
+     "punkte": 40
+    }
+   ]
+  },
+  {
+   "id": "kuendigungsverzicht",
+   "gruppe": "kunde",
+   "frage": "Verzicht auf Kündigung durch den Versicherer nach einem Schadenfall",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ]
+}
