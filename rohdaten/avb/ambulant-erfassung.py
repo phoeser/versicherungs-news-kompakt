@@ -53,10 +53,40 @@ def uni(st):
      online_einreichung=(False, None, NG),
      transparenz_ein_werk=(False, None, "Tarif plus MB/KK und TB/KK"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+WGV_SRC = dict(url="https://www.wgv.de/docs/vertragsunterlagen/krankenzusatz.pdf",
+               dokument="WGV-Versicherung AG, Vertragsunterlagen Krankenzusatzversicherung 4000-4502.0626 (AVB/Kranken 2019), ambulante Tarifbeschreibung", stand="2026-06", abgerufen="2026-12-16")
+def wgv():
+    P = "Tarif ambulant Ziff."
+    return basis(
+     heilpraktiker=(True, P + " 2.4", "Heilpraktiker und Ärzte mit Zusatzbezeichnung"),
+     osteopathie=(False, None, NG),
+     sehhilfen=(True, P + " 2.3.1", None),
+     lasik=(True, P + " 2.3.2", "einmalig nach 24 Monaten"),
+     vorsorge=(True, P + " 2.5", None),
+     impfungen=(True, P + " 2.5", "inkl. Malariaprophylaxe"),
+     hoergeraete=(True, P + " 2.2", "90 %, max. 1.000 € je Jahr, nach GKV-Vorleistung"),
+     zuzahlungen=(True, P + " 2.1", "100 % der Zuzahlungen nach § 61 SGB V"),
+     auslandsreise=(False, "AVB 1.4", "nur Europa/Mittelmeer und Aufenthalte bis 2 Monate"),
+     heilpraktiker_betrag=(1000, P + " 2.4", "je Versicherungsjahr"),
+     heilpraktiker_quote=(90, P + " 2.4", "der Restkosten nach GKV"),
+     sehhilfe_betrag=(400, P + " 2.3.1", "100 %"),
+     lasik_betrag=(1500, P + " 2.3.2", "beide Augen"),
+     vorsorge_betrag=(500, P + " 2.5", "gemeinsam mit Impfungen"),
+     wartezeit=(3, "AVB 3.2", "Laser 24 Monate"),
+     ohne_gkv_vorleistung=(False, P + " 2", "überwiegend nach GKV-Vorleistung"),
+     keine_sonderausschluesse=(True, "AVB 5.1", "übliche Ausschlüsse"),
+     kuendigungsverzicht=(True, "AVB 14.1", None),
+     altersrueckstellungen=(False, "AVB 8.2.1", "Schadenversicherung"),
+     beitragsrueckerstattung=(False, None, NG),
+     online_einreichung=(False, P + " 3", "Originalrechnungen"),
+     transparenz_ein_werk=(True, None, "Vertragsunterlagen in einem Heft"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+
 TARIFE = [
  T(id="universa-ambulant-uni-med-a-komfort", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-med|A", tarif="uni-med|A Komfort", stufe="basis", quelle=UNI_SRC, k=uni("Komfort")),
  T(id="universa-ambulant-uni-med-a-premium", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-med|A", tarif="uni-med|A Premium", stufe="komfort", quelle=UNI_SRC, k=uni("Premium")),
  T(id="universa-ambulant-uni-med-a-exklusiv", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-med|A", tarif="uni-med|A Exklusiv", stufe="premium", quelle=UNI_SRC, k=uni("Exklusiv")),
+ T(id="wgv-ambulant", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Krankenzusatzversicherung", tarif="Ambulant", stufe="premium", quelle=WGV_SRC, k=wgv()),
 ]
 
 def wandle(k):

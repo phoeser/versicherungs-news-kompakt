@@ -540,10 +540,8 @@
      "hinweis": "übliche Ausschlüsse"
     },
     "kuendigungsverzicht": {
-     "wert": null,
-     "fundstelle": "AVB 13",
-     "pruefen": true,
-     "hinweis": "Abschnitt nicht vollständig gelesen"
+     "wert": true,
+     "fundstelle": "AVB 14.1"
     },
     "altersrueckstellungen": {
      "wert": false,
