@@ -163,6 +163,22 @@ allianz = {
  "transparenz_verstaendlich": ("mittel", None, None),
 }
 
+ALLIANZ_SMART_SRC = dict(url="https://goa-cdeportale.allianz.de/PHA/--2/PHA--2601Z0.pdf.download.pdf",
+                   dokument="Versicherungsbedingungen für Ihre Privat-Haftpflichtversicherung Smart (PHA--2601Z0)", stand="2019-10", abgerufen="2026-12-16")
+allianz_smart = dict(allianz)
+allianz_smart.update({
+ "forderungsausfall_vorsatz": (True, "Ziff. 2.2.16", "nur bei Gewalttaten"),
+ "mietsachen_beweglich_summe": (50000, "Ziff. 2.2.2", None),
+ "deliktunfaehige_kinder": (True, "Ziff. 2.2.15", "bis 50.000 €"),
+ "deliktunfaehige_erwachsene": (False, "Ziff. 2.2.15", "nur Kinder genannt"),
+ "schluessel_summe": (50000, "Ziff. 2.2.17", "privat und beruflich"),
+ "vermoegensschaeden": (O, "Ziff. 2.2.11", "subsidiär, Höchstbetrag nicht genannt"),
+ "fremde_kfz": (True, "Ziff. 2.2.3", "Mietwagen im Ausland, subsidiär"),
+ "drohnen": (True, "Ziff. 2.2.3?", "Modellflugzeuge, Gewichtsgrenze nicht genannt"),
+ "wassersport": (True, "Ziff. 2.2.3", "Segelboote bis 30 m² Segelfläche"),
+ "kuendigungsverzicht": (False, "Ziff. 8.5.1", "Kündigung nach Schaden für beide Seiten"),
+})
+
 VPV_SRC = dict(url="https://www.vpv.de/media/content/produkte/dokumente/recht-und-haftpflicht/privathaftpflicht/vpv-privathaftpflichtversicherung-bedingungen.pdf",
                dokument="Bedingungen und Verbraucherinformationen für die Privathaftpflichtversicherung (AHB Privathaftpflicht 2024), 3.PES.0287", stand="2026-06", abgerufen="2026-12-15")
 vpv_k = {
@@ -1428,12 +1444,40 @@ def hk(stufe):
     })
     return k
 
+
+# ---- InterRisk Privathaftpflicht XXL (B682, Datei 06.26) ----
+IRX_SRC = dict(url="https://www.interrisk.de/wMedia/docs/haftpflicht-downloads/privathaftpflicht/versicherungsbedingungen/B682_pdf-06.26.2.pdf",
+               dokument="Bedingungen zur Privathaftpflichtversicherung XXL (B682), mit AHB B62; Leistungsüberblick PH 09.26", stand="2026-06-01", abgerufen="2026-12-16")
+interrisk_xxl = dict(interrisk_xl)
+interrisk_xxl.update({
+ "forderungsausfall": (True, "§ 14 Nr. 1", None),
+ "forderungsausfall_mindestschaden": (0, "§ 14", "kein Mindestschaden genannt"),
+ "forderungsausfall_vorsatz": (True, "§ 14 Nr. 2.2 a", None),
+ "mietsachen_beweglich": (True, "§ 9 Nr. 1", "gemietete, geleaste, gepachtete oder geliehene Sachen"),
+ "mietsachen_beweglich_summe": (50000000, "§ 9", "kein Sublimit, bis zur Deckungssumme"),
+ "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "§ 9 Nr. 1", None),
+ "gefaelligkeit": (True, "§ 12 Nr. 1.1 b", None),
+ "deliktunfaehige_kinder": (True, "§ 12 Nr. 1.1 a", "auf Wunsch, ohne Sublimit"),
+ "deliktunfaehige_erwachsene": (True, "§ 12 Nr. 1.1 a", "z. B. Demenz, ohne Sublimit"),
+ "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "§ 2 Nr. 1.1 d", "bis Abschluss der Berufsausbildung, Freiwilligendienst"),
+ "schluessel_privat": (True, "§ 10 Nr. 1", None),
+ "schluessel_beruflich": (True, "§ 10 Nr. 1", "auch dienstlich, amtlich, ehrenamtlich"),
+ "schluessel_summe": (50000000, "§ 10", "kein Sublimit, bis zur Deckungssumme"),
+ "vermoegensschaeden": (50000000, "§ 11 Nr. 1", "kein Sublimit, bis zur Deckungssumme"),
+ "gewaesser": ("kleingebinde+tank", "§ 8 Nr. 1.1", "Behältnisse bis 100 l, Heizöl-/Flüssiggastank ohne Mengengrenze"),
+ "fremde_kfz": (True, "§ 5 Nr. 2", "Mallorca-Deckung"),
+ "drohnen": (True, "§ 5 Nr. 1 e", "mit Motor bis 5 kg"),
+ "wassersport": (True, "§ 5 Nr. 1 c", "eigene Segelboote bis 25 m²"),
+ "ausland": (99, "Erläuterungen zu § 1", "ohne zeitliche Begrenzung"),
+})
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
  T(id="huk-coburg-phv-classic-plus", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic mit PLUS", stufe="premium", quelle=HUK_SRC, k=huk_plus),
  T(id="adac-phv-exklusiv", gesellschaft="adac-versicherung", anbieter="ADAC", produkt="Privathaftpflicht-Versicherung", tarif="Exklusiv", stufe="premium", quelle=ADAC_SRC, k=adac),
- T(id="allianz-phv-komfort", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Privat-Haftpflichtversicherung", tarif="Komfort", stufe="komfort", quelle=ALLIANZ_SRC, k=allianz, hinweis="Bedingungsfassung 10/2019; aktuelle Tarife Smart/Premium noch nicht erfasst."),
+ T(id="allianz-phv-komfort", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Privat-Haftpflichtversicherung", tarif="Komfort", stufe="komfort", quelle=ALLIANZ_SRC, k=allianz, hinweis="Bedingungsfassung 10/2019; aktuelle Tarife Premium noch nicht erfasst."),
+ T(id="allianz-phv-smart", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Privat-Haftpflichtversicherung", tarif="Smart", stufe="basis", quelle=ALLIANZ_SMART_SRC, k=allianz_smart, hinweis="Bedingungsfassung 10/2019; Deckungssumme steht im Versicherungsschein."),
  T(id="wuerttembergische-phv-premiumschutz", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Privat-Haftpflichtversicherung", tarif="PremiumSchutz", stufe="premium", quelle=WUE_SRC, k=wue),
  T(id="wuerttembergische-phv-kompakt", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Privat-Haftpflichtversicherung", tarif="Kompakt", stufe="basis", quelle=WUEK_SRC, k=wue_kompakt),
  T(id="gev-phv-protect-premium", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Privathaftpflicht Protect+", tarif="Premium", stufe="premium", quelle=GEV_SRC, k=gev),
@@ -1450,7 +1494,8 @@ TARIFE = [
  T(id="ammerlaender-phv-excellent", gesellschaft="ammerlander-versicherung", anbieter="Ammerländer", produkt="Privathaftpflichtversicherung", tarif="Excellent", stufe="premium", quelle=AMM_SRC, k=amm),
  T(id="vpv-phv-kompakt", gesellschaft="vpv-allgemeine-versicherung", anbieter="VPV", produkt="Privathaftpflichtversicherung", tarif="Kompakt", stufe="basis", quelle=VPV_SRC, k=vpv_k),
  T(id="vpv-phv-exklusiv", gesellschaft="vpv-allgemeine-versicherung", anbieter="VPV", produkt="Privathaftpflichtversicherung", tarif="Exklusiv", stufe="premium", quelle=VPV_SRC, k=vpv_e),
- T(id="interrisk-phv-xl", gesellschaft="interrisk-versicherung", anbieter="InterRisk", produkt="Privathaftpflichtversicherung", tarif="XL", stufe="komfort", quelle=IR_SRC, k=interrisk_xl, hinweis="Tarif XXL (B682) noch nicht erfasst."),
+ T(id="interrisk-phv-xl", gesellschaft="interrisk-versicherung", anbieter="InterRisk", produkt="Privathaftpflichtversicherung", tarif="XL", stufe="komfort", quelle=IR_SRC, k=interrisk_xl),
+ T(id="interrisk-phv-xxl", gesellschaft="interrisk-versicherung", anbieter="InterRisk", produkt="Privathaftpflichtversicherung", tarif="XXL", stufe="premium", quelle=IRX_SRC, k=interrisk_xxl),
  T(id="bgv-phv-basis", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Privathaftpflichtversicherung", tarif="Basis", stufe="basis", quelle=BGV_SRC, k=bgv("basis")),
  T(id="bgv-phv-klassik", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Privathaftpflichtversicherung", tarif="Klassik", stufe="komfort", quelle=BGV_SRC, k=bgv("klassik")),
  T(id="bgv-phv-exklusiv", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Privathaftpflichtversicherung", tarif="Exklusiv", stufe="premium", quelle=BGV_SRC, k=bgv("exklusiv")),
