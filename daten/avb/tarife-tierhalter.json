@@ -2873,6 +2873,152 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "vhv-tierhalter-klassik-garant",
+   "gesellschaft": "vhv-allgemeine-versicherung",
+   "anbieter": "VHV",
+   "produkt": "Tierhalterhaftpflicht Hund",
+   "tarif": "KLASSIK-GARANT",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://vhv.de/ds/102.0031.88.pdf",
+    "dokument": "VHV Produktübersicht Tierhalterhaftpflicht Hund/Pferd KLASSIK-GARANT (09/2024)",
+    "stand": "2024-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "ohne SB"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis Versicherungssumme, ohne SB"
+    },
+    "fremdhueter": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "auch Ansprüche des Hüters gegen den VN"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "erstes Lebensjahr"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "flurschaden": {
+     "wert": null,
+     "hinweis": "unter Umwelt genannt, Status unklar"
+    },
+    "leinenzwang": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "inkl. Schäden an Figuranten"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "inkl. Vorsatzschäden"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "Produktübersicht"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "tierarzt_fremd": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "deckungssumme": {
+     "wert": 50,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "30 oder 50 Mio. €, max. 15 Mio. € je Person"
+    },
+    "mietsach_summe": {
+     "wert": 999999999,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis Versicherungssumme"
+    },
+    "ausland": {
+     "wert": 60,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Europa unbegrenzt, sonst 5 Jahre"
+    },
+    "selbstbeteiligung": {
+     "wert": 150,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bei Sachschäden"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "haftung_angehoerige": {
+     "wert": null,
+     "hinweis": "nur Mitversicherung genannt"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Therapie-, Schul-, Besuchs-, Rettungshund"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Best-Leistungs-Garantie"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht genannt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "bis Versicherungssumme"
+    },
+    "mehrere_hunde": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Nachlass ab dem zweiten Tier"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Produktübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
