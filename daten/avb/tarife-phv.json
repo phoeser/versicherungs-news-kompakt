@@ -10,10 +10,10 @@
    "tarif": "Basis",
    "stufe": "basis",
    "quelle": {
-    "url": "https://www.huk.de/content/dam/hukde/dokumente/tarifrechner/HS/bedingungen_ph.pdf",
-    "dokument": "Allgemeine Versicherungsbedingungen für die Privat-, Amts- und Vermögensschaden-Haftpflichtversicherung (PHV 2020)",
-    "stand": "2020-09-01",
-    "abgerufen": "2026-12-15"
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_privathaftpflicht.pdf",
+    "dokument": "Allgemeine Versicherungsbedingungen für die Privat-, Amts- und Vermögensschaden-Haftpflichtversicherung (HS21325)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
    },
    "sparte": "phv",
    "kriterien": {
@@ -22,22 +22,23 @@
      "fundstelle": "A 1.2 a"
     },
     "forderungsausfall": {
-     "wert": false,
-     "fundstelle": "A 1.6 (nur Classic)",
-     "hinweis": "Im Tarif Basis nicht enthalten"
+     "wert": true,
+     "fundstelle": "A 1.5.31",
+     "hinweis": "jetzt auch im Tarif Basis; rechtskräftiger Titel nötig, Schadenort EU/EWR/Schweiz"
     },
     "forderungsausfall_mindestschaden": {
-     "entfaellt": true,
-     "wert": null
+     "wert": 0,
+     "fundstelle": "A 1.5.31",
+     "hinweis": "kein Mindestschaden genannt"
     },
     "forderungsausfall_vorsatz": {
-     "wert": false,
-     "hinweis": "entfällt ohne Forderungsausfall"
+     "wert": true,
+     "fundstelle": "A 1.5.31 b",
+     "hinweis": "vorsätzlich herbeigeführte Schäden versichert"
     },
     "mietsachen_beweglich": {
      "wert": false,
-     "fundstelle": "A 3.1.9",
-     "hinweis": "nur Classic (A 1.6.2)"
+     "fundstelle": "A 1.6.2 (nur Classic)"
     },
     "mietsachen_beweglich_summe": {
      "entfaellt": true,
@@ -45,12 +46,12 @@
     },
     "mietsachen_immobilie": {
      "wert": "wohnraum",
-     "fundstelle": "A 1.5.21",
-     "hinweis": "Inventar in Ferienunterkünften nur Classic"
+     "fundstelle": "A 1.5.23",
+     "hinweis": "Inventar in Ferienunterkünften nur Classic (A 1.6.2)"
     },
     "gefaelligkeit": {
      "wert": true,
-     "fundstelle": "A 1.5.28"
+     "fundstelle": "A 1.5.30"
     },
     "deliktunfaehige_kinder": {
      "wert": false,
@@ -63,15 +64,15 @@
     "kinder_ausbildung": {
      "wert": "inkl-wartezeit-und-dienst",
      "fundstelle": "A 1.3.3",
-     "hinweis": "Wartezeit/Auszeit bis 2 Jahre nach der Schule, FSJ und Au-pair bis 2 Jahre, längstens bis 30"
+     "hinweis": "Wartezeit/Auszeit bis 2 Jahre nach der Schule, längstens bis 30"
     },
     "schluessel_privat": {
      "wert": false,
-     "fundstelle": "A 1.1.3 b"
+     "fundstelle": "A 1.6.5 (nur Classic)"
     },
     "schluessel_beruflich": {
      "wert": false,
-     "fundstelle": "A 1.1.3 b"
+     "fundstelle": "A 1.6.5 (nur Classic)"
     },
     "schluessel_summe": {
      "entfaellt": true,
@@ -79,17 +80,15 @@
     },
     "internet": {
      "wert": true,
-     "fundstelle": "A 1.5.27 e",
-     "hinweis": "bis 100.000 € je Versicherungsfall"
+     "fundstelle": "A 1.5.29"
     },
     "ehrenamt": {
      "wert": true,
-     "fundstelle": "A 1.5.6",
-     "hinweis": "nicht bei hoheitlichen oder leitenden Ehrenämtern"
+     "fundstelle": "A 1.5.6"
     },
     "fremde_hunde_pferde": {
      "wert": true,
-     "fundstelle": "A 1.5.9 b"
+     "fundstelle": "A 1.5.9"
     },
     "immobilie_selbstgenutzt": {
      "wert": true,
@@ -97,81 +96,89 @@
     },
     "vermietung": {
      "wert": false,
-     "fundstelle": "A 1.8.5 (nur Baustein PLUS)"
-    },
-    "photovoltaik": {
-     "wert": false,
      "fundstelle": "A 1.8.2 (nur Baustein PLUS)"
     },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A 1.5.13",
+     "hinweis": "Anlagen zur Energieerzeugung auf versichertem Grundstück"
+    },
     "vermoegensschaeden": {
-     "wert": null,
-     "hinweis": "Höchstbetrag für die Privathaftpflicht nicht gefunden"
+     "wert": 10000000,
+     "fundstelle": "A 1.1.3 a, A 1.2 a",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme; Ausschlüsse A 3.2.8"
     },
     "selbstbehalt": {
      "wert": 0,
      "fundstelle": "A 1.1.4",
-     "hinweis": "250 € Selbstbeteiligung wählbar"
+     "hinweis": "Selbstbeteiligung wählbar"
     },
     "allmaehlichkeit": {
      "wert": true,
-     "fundstelle": "A 1.5.1, A 1.5.10"
+     "fundstelle": "A 1.5.1"
     },
     "gewaesser": {
      "wert": "kleingebinde+tank",
      "fundstelle": "A 1.5.8",
-     "hinweis": "Kleingebinde bis 100 l, insgesamt 1.000 l; Öltank bis 10.000 l"
+     "hinweis": "Kleingebinde bis 100 l, insgesamt 1.000 l; Öltank versichert"
     },
     "kfz_klein": {
      "wert": true,
-     "fundstelle": "A 1.5.17, A 1.5.20",
-     "hinweis": "z. B. Aufsitzrasenmäher bis 20 km/h, Pedelecs bis 25 km/h"
+     "fundstelle": "A 1.5.18, A 1.5.22",
+     "hinweis": "z. B. Pedelecs bis 25 km/h"
     },
     "fremde_kfz": {
      "wert": false,
+     "fundstelle": "A 1.8.8 (nur Baustein PLUS)",
      "hinweis": "keine Mallorca-Deckung"
     },
     "drohnen": {
      "wert": true,
-     "fundstelle": "A 1.5.19",
-     "hinweis": "nur bis 250 g Startmasse"
+     "fundstelle": "A 1.5.21",
+     "hinweis": "rein elektrisch bis 250 g, ohne Motor bis 5 kg"
     },
     "wassersport": {
      "wert": true,
-     "fundstelle": "A 1.5.26"
+     "fundstelle": "A 1.5.28"
     },
     "ausland": {
-     "wert": 5,
-     "fundstelle": "A 1.5.3",
-     "hinweis": "EU, Schweiz, Norwegen, Island, Liechtenstein unbegrenzt"
+     "wert": 99,
+     "fundstelle": "A 1.5.3 a",
+     "hinweis": "weltweit ohne Höchstdauer, solange Hauptwohnsitz in Deutschland"
     },
     "regress_angehoerige": {
      "wert": true,
+     "pruefen": true,
      "fundstelle": "A 3.1.5",
      "hinweis": "Regress aus gesetzlichem Forderungsübergang versichert"
     },
     "besserstellung_vorversicherer": {
      "wert": false,
-     "hinweis": "nicht geregelt"
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "innovationsklausel": {
      "wert": true,
-     "fundstelle": "A 1.5.29"
+     "fundstelle": "A 1.5.32"
     },
     "mindeststandard_garantie": {
      "wert": true,
-     "fundstelle": "A 1.5.30",
+     "fundstelle": "A 1.5.33",
      "hinweis": "GDV-Musterbedingungen"
     },
     "vorsorge": {
-     "wert": null,
-     "fundstelle": "A 1.7",
-     "hinweis": "Höchstbetrag nicht gefunden"
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A 1.7.2",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
     },
     "fortsetzung_tod": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "C 1.3 c",
+     "hinweis": "Mitversicherte nur bis Ende des Versicherungsjahres, dann Übernahme gegen Beitrag"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "C 1.5",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
     },
     "transparenz_ein_werk": {
      "wert": true,
@@ -194,32 +201,32 @@
    "tarif": "Classic",
    "stufe": "komfort",
    "quelle": {
-    "url": "https://www.huk.de/content/dam/hukde/dokumente/tarifrechner/HS/bedingungen_ph.pdf",
-    "dokument": "Allgemeine Versicherungsbedingungen für die Privat-, Amts- und Vermögensschaden-Haftpflichtversicherung (PHV 2020)",
-    "stand": "2020-09-01",
-    "abgerufen": "2026-12-15"
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_privathaftpflicht.pdf",
+    "dokument": "Allgemeine Versicherungsbedingungen für die Privat-, Amts- und Vermögensschaden-Haftpflichtversicherung (HS21325)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
    },
    "sparte": "phv",
    "kriterien": {
     "deckungssumme": {
-     "wert": 50,
+     "wert": 100,
      "fundstelle": "A 1.2 a",
      "hinweis": "Personenschäden max. 15 Mio. € je Person"
     },
     "forderungsausfall": {
      "wert": true,
-     "fundstelle": "A 1.6.5",
-     "hinweis": "bis 15 Mio. €, rechtskräftiger Titel vor deutschem Gericht nötig"
+     "fundstelle": "A 1.5.31",
+     "hinweis": "jetzt auch im Tarif Basis; rechtskräftiger Titel nötig, Schadenort EU/EWR/Schweiz"
     },
     "forderungsausfall_mindestschaden": {
      "wert": 0,
-     "fundstelle": "A 1.6.5",
+     "fundstelle": "A 1.5.31",
      "hinweis": "kein Mindestschaden genannt"
     },
     "forderungsausfall_vorsatz": {
-     "wert": false,
-     "fundstelle": "A 1.6.5",
-     "hinweis": "nicht ausdrücklich eingeschlossen"
+     "wert": true,
+     "fundstelle": "A 1.5.31 b",
+     "hinweis": "vorsätzlich herbeigeführte Schäden versichert"
     },
     "mietsachen_beweglich": {
      "wert": true,
@@ -227,17 +234,17 @@
      "hinweis": "250 € Selbstbeteiligung, Wertsachen ausgeschlossen"
     },
     "mietsachen_beweglich_summe": {
-     "wert": null,
+     "wert": 100000000,
      "fundstelle": "A 1.6.2",
-     "hinweis": "Höchstbetrag nicht gefunden"
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
     },
     "mietsachen_immobilie": {
      "wert": "wohnraum+urlaub-inventar",
-     "fundstelle": "A 1.5.21, A 1.6.2"
+     "fundstelle": "A 1.5.23, A 1.6.2 b"
     },
     "gefaelligkeit": {
      "wert": true,
-     "fundstelle": "A 1.5.28"
+     "fundstelle": "A 1.5.30"
     },
     "deliktunfaehige_kinder": {
      "wert": true,
@@ -246,40 +253,39 @@
     "deliktunfaehige_erwachsene": {
      "wert": true,
      "fundstelle": "A 1.6.4",
-     "hinweis": "Demenz, nicht in fremder Obhut"
+     "hinweis": "aus sonstigen Gründen bis 50.000 €"
     },
     "kinder_ausbildung": {
      "wert": "inkl-wartezeit-und-dienst",
      "fundstelle": "A 1.3.3",
-     "hinweis": "Wartezeit/Auszeit bis 2 Jahre nach der Schule, FSJ und Au-pair bis 2 Jahre, längstens bis 30"
+     "hinweis": "Wartezeit/Auszeit bis 2 Jahre nach der Schule, längstens bis 30"
     },
     "schluessel_privat": {
      "wert": true,
-     "fundstelle": "A 1.6.6"
+     "fundstelle": "A 1.6.5"
     },
     "schluessel_beruflich": {
      "wert": true,
-     "fundstelle": "A 1.6.6",
-     "hinweis": "Einschränkungen z. B. Zustelldienst, Hausmeister"
+     "fundstelle": "A 1.6.5",
+     "hinweis": "auch ehrenamtlich; keine Fahrzeugschlüssel"
     },
     "schluessel_summe": {
-     "wert": null,
-     "fundstelle": "A 1.6.6",
-     "hinweis": "Höchstbetrag nicht gefunden"
+     "wert": 100000000,
+     "fundstelle": "A 1.6.5",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
     },
     "internet": {
      "wert": true,
      "fundstelle": "A 1.6.1",
-     "hinweis": "bis 15 Mio. €"
+     "hinweis": "bis 50 Mio. €"
     },
     "ehrenamt": {
      "wert": true,
-     "fundstelle": "A 1.5.6",
-     "hinweis": "nicht bei hoheitlichen oder leitenden Ehrenämtern"
+     "fundstelle": "A 1.5.6"
     },
     "fremde_hunde_pferde": {
      "wert": true,
-     "fundstelle": "A 1.5.9 b"
+     "fundstelle": "A 1.5.9"
     },
     "immobilie_selbstgenutzt": {
      "wert": true,
@@ -287,81 +293,89 @@
     },
     "vermietung": {
      "wert": false,
-     "fundstelle": "A 1.8.5 (nur Baustein PLUS)"
-    },
-    "photovoltaik": {
-     "wert": false,
      "fundstelle": "A 1.8.2 (nur Baustein PLUS)"
     },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A 1.5.13",
+     "hinweis": "Anlagen zur Energieerzeugung auf versichertem Grundstück"
+    },
     "vermoegensschaeden": {
-     "wert": null,
-     "hinweis": "Höchstbetrag für die Privathaftpflicht nicht gefunden"
+     "wert": 100000000,
+     "fundstelle": "A 1.1.3 a, A 1.2 a",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme; Ausschlüsse A 3.2.8"
     },
     "selbstbehalt": {
      "wert": 0,
      "fundstelle": "A 1.1.4",
-     "hinweis": "250 € Selbstbeteiligung wählbar"
+     "hinweis": "Selbstbeteiligung wählbar"
     },
     "allmaehlichkeit": {
      "wert": true,
-     "fundstelle": "A 1.5.1, A 1.5.10"
+     "fundstelle": "A 1.5.1"
     },
     "gewaesser": {
      "wert": "kleingebinde+tank",
      "fundstelle": "A 1.5.8",
-     "hinweis": "Kleingebinde bis 100 l, insgesamt 1.000 l; Öltank bis 10.000 l"
+     "hinweis": "Kleingebinde bis 100 l, insgesamt 1.000 l; Öltank versichert"
     },
     "kfz_klein": {
      "wert": true,
-     "fundstelle": "A 1.5.17, A 1.5.20",
-     "hinweis": "z. B. Aufsitzrasenmäher bis 20 km/h, Pedelecs bis 25 km/h"
+     "fundstelle": "A 1.5.18, A 1.5.22",
+     "hinweis": "z. B. Pedelecs bis 25 km/h"
     },
     "fremde_kfz": {
      "wert": false,
+     "fundstelle": "A 1.8.8 (nur Baustein PLUS)",
      "hinweis": "keine Mallorca-Deckung"
     },
     "drohnen": {
      "wert": true,
-     "fundstelle": "A 1.5.19",
-     "hinweis": "nur bis 250 g Startmasse"
+     "fundstelle": "A 1.5.21",
+     "hinweis": "rein elektrisch bis 250 g, ohne Motor bis 5 kg"
     },
     "wassersport": {
      "wert": true,
-     "fundstelle": "A 1.5.26"
+     "fundstelle": "A 1.5.28"
     },
     "ausland": {
-     "wert": 5,
-     "fundstelle": "A 1.5.3",
-     "hinweis": "EU, Schweiz, Norwegen, Island, Liechtenstein unbegrenzt"
+     "wert": 99,
+     "fundstelle": "A 1.5.3 a",
+     "hinweis": "weltweit ohne Höchstdauer, solange Hauptwohnsitz in Deutschland"
     },
     "regress_angehoerige": {
      "wert": true,
+     "pruefen": true,
      "fundstelle": "A 3.1.5",
      "hinweis": "Regress aus gesetzlichem Forderungsübergang versichert"
     },
     "besserstellung_vorversicherer": {
      "wert": false,
-     "hinweis": "nicht geregelt"
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "innovationsklausel": {
      "wert": true,
-     "fundstelle": "A 1.5.29"
+     "fundstelle": "A 1.5.32"
     },
     "mindeststandard_garantie": {
      "wert": true,
-     "fundstelle": "A 1.5.30",
+     "fundstelle": "A 1.5.33",
      "hinweis": "GDV-Musterbedingungen"
     },
     "vorsorge": {
-     "wert": null,
-     "fundstelle": "A 1.7",
-     "hinweis": "Höchstbetrag nicht gefunden"
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A 1.7.2",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
     },
     "fortsetzung_tod": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "C 1.3 c",
+     "hinweis": "Mitversicherte nur bis Ende des Versicherungsjahres, dann Übernahme gegen Beitrag"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "C 1.5",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
     },
     "transparenz_ein_werk": {
      "wert": true,
@@ -384,32 +398,32 @@
    "tarif": "Classic mit PLUS",
    "stufe": "premium",
    "quelle": {
-    "url": "https://www.huk.de/content/dam/hukde/dokumente/tarifrechner/HS/bedingungen_ph.pdf",
-    "dokument": "Allgemeine Versicherungsbedingungen für die Privat-, Amts- und Vermögensschaden-Haftpflichtversicherung (PHV 2020)",
-    "stand": "2020-09-01",
-    "abgerufen": "2026-12-15"
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_privathaftpflicht.pdf",
+    "dokument": "Allgemeine Versicherungsbedingungen für die Privat-, Amts- und Vermögensschaden-Haftpflichtversicherung (HS21325)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
    },
    "sparte": "phv",
    "kriterien": {
     "deckungssumme": {
-     "wert": 50,
+     "wert": 100,
      "fundstelle": "A 1.2 a",
      "hinweis": "Personenschäden max. 15 Mio. € je Person"
     },
     "forderungsausfall": {
      "wert": true,
-     "fundstelle": "A 1.6.5",
-     "hinweis": "bis 15 Mio. €, rechtskräftiger Titel vor deutschem Gericht nötig"
+     "fundstelle": "A 1.5.31",
+     "hinweis": "jetzt auch im Tarif Basis; rechtskräftiger Titel nötig, Schadenort EU/EWR/Schweiz"
     },
     "forderungsausfall_mindestschaden": {
      "wert": 0,
-     "fundstelle": "A 1.6.5",
+     "fundstelle": "A 1.5.31",
      "hinweis": "kein Mindestschaden genannt"
     },
     "forderungsausfall_vorsatz": {
-     "wert": false,
-     "fundstelle": "A 1.6.5",
-     "hinweis": "nicht ausdrücklich eingeschlossen"
+     "wert": true,
+     "fundstelle": "A 1.5.31 b",
+     "hinweis": "vorsätzlich herbeigeführte Schäden versichert"
     },
     "mietsachen_beweglich": {
      "wert": true,
@@ -417,17 +431,17 @@
      "hinweis": "250 € Selbstbeteiligung, Wertsachen ausgeschlossen"
     },
     "mietsachen_beweglich_summe": {
-     "wert": null,
+     "wert": 100000000,
      "fundstelle": "A 1.6.2",
-     "hinweis": "Höchstbetrag nicht gefunden"
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
     },
     "mietsachen_immobilie": {
      "wert": "wohnraum+urlaub-inventar",
-     "fundstelle": "A 1.5.21, A 1.6.2"
+     "fundstelle": "A 1.5.23, A 1.6.2 b"
     },
     "gefaelligkeit": {
      "wert": true,
-     "fundstelle": "A 1.5.28"
+     "fundstelle": "A 1.5.30"
     },
     "deliktunfaehige_kinder": {
      "wert": true,
@@ -436,40 +450,39 @@
     "deliktunfaehige_erwachsene": {
      "wert": true,
      "fundstelle": "A 1.6.4",
-     "hinweis": "Demenz, nicht in fremder Obhut"
+     "hinweis": "aus sonstigen Gründen bis 50.000 €"
     },
     "kinder_ausbildung": {
      "wert": "inkl-wartezeit-und-dienst",
      "fundstelle": "A 1.3.3",
-     "hinweis": "Wartezeit/Auszeit bis 2 Jahre nach der Schule, FSJ und Au-pair bis 2 Jahre, längstens bis 30"
+     "hinweis": "Wartezeit/Auszeit bis 2 Jahre nach der Schule, längstens bis 30"
     },
     "schluessel_privat": {
      "wert": true,
-     "fundstelle": "A 1.6.6"
+     "fundstelle": "A 1.6.5"
     },
     "schluessel_beruflich": {
      "wert": true,
-     "fundstelle": "A 1.6.6",
-     "hinweis": "Einschränkungen z. B. Zustelldienst, Hausmeister"
+     "fundstelle": "A 1.6.5",
+     "hinweis": "auch ehrenamtlich; keine Fahrzeugschlüssel"
     },
     "schluessel_summe": {
-     "wert": null,
-     "fundstelle": "A 1.6.6",
-     "hinweis": "Höchstbetrag nicht gefunden"
+     "wert": 100000000,
+     "fundstelle": "A 1.6.5",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
     },
     "internet": {
      "wert": true,
      "fundstelle": "A 1.6.1",
-     "hinweis": "bis 15 Mio. €"
+     "hinweis": "bis 50 Mio. €"
     },
     "ehrenamt": {
      "wert": true,
-     "fundstelle": "A 1.5.6",
-     "hinweis": "nicht bei hoheitlichen oder leitenden Ehrenämtern"
+     "fundstelle": "A 1.5.6"
     },
     "fremde_hunde_pferde": {
      "wert": true,
-     "fundstelle": "A 1.5.9 b"
+     "fundstelle": "A 1.5.9"
     },
     "immobilie_selbstgenutzt": {
      "wert": true,
@@ -477,84 +490,90 @@
     },
     "vermietung": {
      "wert": true,
-     "fundstelle": "A 1.8.5–A 1.8.8",
-     "hinweis": "Einliegerwohnung, Räume, Garagen, Ferienunterkünfte"
+     "fundstelle": "A 1.8.2",
+     "hinweis": "Vermietung von Immobilien"
     },
     "photovoltaik": {
      "wert": true,
-     "fundstelle": "A 1.8.2",
-     "hinweis": "bis 200 m²"
+     "fundstelle": "A 1.5.13",
+     "hinweis": "Anlagen zur Energieerzeugung auf versichertem Grundstück"
     },
     "vermoegensschaeden": {
-     "wert": null,
-     "hinweis": "Höchstbetrag für die Privathaftpflicht nicht gefunden"
+     "wert": 100000000,
+     "fundstelle": "A 1.1.3 a, A 1.2 a",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme; Ausschlüsse A 3.2.8"
     },
     "selbstbehalt": {
      "wert": 0,
      "fundstelle": "A 1.1.4",
-     "hinweis": "PLUS ohne Selbstbeteiligung"
+     "hinweis": "Selbstbeteiligung wählbar"
     },
     "allmaehlichkeit": {
      "wert": true,
-     "fundstelle": "A 1.5.1, A 1.5.10"
+     "fundstelle": "A 1.5.1"
     },
     "gewaesser": {
      "wert": "kleingebinde+tank",
      "fundstelle": "A 1.5.8",
-     "hinweis": "Kleingebinde bis 100 l, insgesamt 1.000 l; Öltank bis 10.000 l"
+     "hinweis": "Kleingebinde bis 100 l, insgesamt 1.000 l; Öltank versichert"
     },
     "kfz_klein": {
      "wert": true,
-     "fundstelle": "A 1.5.17, A 1.5.20",
-     "hinweis": "z. B. Aufsitzrasenmäher bis 20 km/h, Pedelecs bis 25 km/h"
+     "fundstelle": "A 1.5.18, A 1.5.22",
+     "hinweis": "z. B. Pedelecs bis 25 km/h"
     },
     "fremde_kfz": {
-     "wert": false,
-     "fundstelle": "A 1.8.4",
-     "hinweis": "nur Falschbetankung bis 3.000 €"
+     "wert": true,
+     "fundstelle": "A 1.8.8",
+     "hinweis": "Mallorca-Police: gemietete Kfz im europäischen Ausland, subsidiär"
     },
     "drohnen": {
      "wert": true,
-     "fundstelle": "A 1.8.3",
-     "hinweis": "bis 5 kg"
+     "fundstelle": "A 1.8.4",
+     "hinweis": "rein elektrisch bis 5 kg"
     },
     "wassersport": {
      "wert": true,
-     "fundstelle": "A 1.5.26"
+     "fundstelle": "A 1.5.28"
     },
     "ausland": {
-     "wert": 5,
-     "fundstelle": "A 1.5.3",
-     "hinweis": "EU, Schweiz, Norwegen, Island, Liechtenstein unbegrenzt"
+     "wert": 99,
+     "fundstelle": "A 1.5.3 a",
+     "hinweis": "weltweit ohne Höchstdauer, solange Hauptwohnsitz in Deutschland"
     },
     "regress_angehoerige": {
      "wert": true,
+     "pruefen": true,
      "fundstelle": "A 3.1.5",
      "hinweis": "Regress aus gesetzlichem Forderungsübergang versichert"
     },
     "besserstellung_vorversicherer": {
      "wert": false,
-     "hinweis": "nicht geregelt"
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "innovationsklausel": {
      "wert": true,
-     "fundstelle": "A 1.5.29"
+     "fundstelle": "A 1.5.32"
     },
     "mindeststandard_garantie": {
      "wert": true,
-     "fundstelle": "A 1.5.30",
+     "fundstelle": "A 1.5.33",
      "hinweis": "GDV-Musterbedingungen"
     },
     "vorsorge": {
-     "wert": null,
-     "fundstelle": "A 1.7",
-     "hinweis": "Höchstbetrag nicht gefunden"
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A 1.7.2",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
     },
     "fortsetzung_tod": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "C 1.3 c",
+     "hinweis": "Mitversicherte nur bis Ende des Versicherungsjahres, dann Übernahme gegen Beitrag"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "C 1.5",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
     },
     "transparenz_ein_werk": {
      "wert": true,
@@ -7095,7 +7114,7 @@
     "vermoegensschaeden": {
      "wert": null,
      "fundstelle": "A1-6.15",
-     "hinweis": "versichert, eigener Höchstbetrag nicht genannt"
+     "hinweis": "kein Sublimit, bis zur Deckungssumme (steht im Versicherungsschein)"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -7139,10 +7158,12 @@
      "fundstelle": "A1-2.1.6"
     },
     "besserstellung_vorversicherer": {
-     "wert": null
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "innovationsklausel": {
-     "wert": null
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "mindeststandard_garantie": {
      "wert": true,
@@ -7159,7 +7180,9 @@
      "hinweis": "bis zur nächsten Beitragsfälligkeit"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "B2-2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
     },
     "transparenz_ein_werk": {
      "wert": true
@@ -7194,15 +7217,19 @@
      "hinweis": "steht im Versicherungsschein"
     },
     "forderungsausfall": {
-     "wert": null,
-     "fundstelle": "A3",
-     "hinweis": "nur bei besonderer Vereinbarung"
+     "wert": true,
+     "fundstelle": "A3-1; Produktseite lvm.de",
+     "hinweis": "laut Produktseite im Premium enthalten (Bedingungen: durch besondere Vereinbarung)"
     },
     "forderungsausfall_mindestschaden": {
-     "wert": null
+     "wert": 0,
+     "fundstelle": "A3-1.3.4",
+     "hinweis": "keine Mindestschadenhöhe"
     },
     "forderungsausfall_vorsatz": {
-     "wert": null
+     "wert": true,
+     "fundstelle": "A3-1.1.3",
+     "hinweis": "Personenschäden durch vorsätzliche Körperverletzung bis 1 Mio. €"
     },
     "mietsachen_beweglich": {
      "wert": true,
@@ -7279,7 +7306,7 @@
     "vermoegensschaeden": {
      "wert": null,
      "fundstelle": "A1-6.15",
-     "hinweis": "versichert, eigener Höchstbetrag nicht genannt"
+     "hinweis": "kein Sublimit, bis zur Deckungssumme (steht im Versicherungsschein)"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -7327,7 +7354,8 @@
      "hinweis": "Wechselgarantie"
     },
     "innovationsklausel": {
-     "wert": null
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "mindeststandard_garantie": {
      "wert": true,
@@ -7344,7 +7372,9 @@
      "hinweis": "bis zur nächsten Beitragsfälligkeit"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "B2-2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
     },
     "transparenz_ein_werk": {
      "wert": true
@@ -7753,15 +7783,18 @@
      "hinweis": "steht im Versicherungsschein"
     },
     "forderungsausfall": {
-     "wert": null,
+     "wert": false,
      "fundstelle": "A3",
-     "hinweis": "nur falls besonders vereinbart"
+     "hinweis": "nur falls besonders vereinbart (Zusatzvereinbarung)"
     },
     "forderungsausfall_mindestschaden": {
+     "entfaellt": true,
      "wert": null
     },
     "forderungsausfall_vorsatz": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "A3-1.2",
+     "hinweis": "entfällt ohne Forderungsausfalldeckung"
     },
     "mietsachen_beweglich": {
      "wert": false,
@@ -7903,7 +7936,9 @@
      "fundstelle": "A1-10"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "B2-2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
     },
     "transparenz_ein_werk": {
      "wert": true
@@ -7937,16 +7972,18 @@
      "hinweis": "steht im Versicherungsschein"
     },
     "forderungsausfall": {
-     "wert": null,
+     "wert": false,
      "fundstelle": "A3",
-     "hinweis": "nur falls besonders vereinbart"
+     "hinweis": "nur falls besonders vereinbart (Zusatzvereinbarung)"
     },
     "forderungsausfall_mindestschaden": {
+     "entfaellt": true,
      "wert": null
     },
     "forderungsausfall_vorsatz": {
      "wert": false,
-     "fundstelle": "A3-1.2"
+     "fundstelle": "A3-1.2",
+     "hinweis": "entfällt ohne Forderungsausfalldeckung"
     },
     "mietsachen_beweglich": {
      "wert": true,
@@ -8043,7 +8080,9 @@
      "fundstelle": "A1-6.10"
     },
     "fremde_kfz": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "A1-7.14",
+     "hinweis": "keine Mallorca-Deckung, im Bedingungswerk nicht geregelt"
     },
     "drohnen": {
      "wert": true,
@@ -8089,7 +8128,9 @@
      "fundstelle": "A1-10"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "B2-2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
     },
     "transparenz_ein_werk": {
      "wert": true
@@ -8123,16 +8164,18 @@
      "hinweis": "steht im Versicherungsschein"
     },
     "forderungsausfall": {
-     "wert": null,
+     "wert": false,
      "fundstelle": "A3",
-     "hinweis": "nur falls besonders vereinbart"
+     "hinweis": "nur falls besonders vereinbart (Zusatzvereinbarung)"
     },
     "forderungsausfall_mindestschaden": {
+     "entfaellt": true,
      "wert": null
     },
     "forderungsausfall_vorsatz": {
      "wert": false,
-     "fundstelle": "A3-1.2"
+     "fundstelle": "A3-1.2",
+     "hinweis": "entfällt ohne Forderungsausfalldeckung"
     },
     "mietsachen_beweglich": {
      "wert": true,
@@ -8171,10 +8214,13 @@
      "fundstelle": "A1-20NEO-06"
     },
     "schluessel_beruflich": {
-     "wert": null
+     "wert": true,
+     "fundstelle": "A1-20NEO-06 Nr. 1 (3)",
+     "hinweis": "vom Arbeitgeber/Dienstherrn überlassene Türschlüssel"
     },
     "schluessel_summe": {
-     "wert": null
+     "wert": 300000,
+     "fundstelle": "A1-20NEO-06 Nr. 5"
     },
     "internet": {
      "wert": true,
@@ -8227,13 +8273,13 @@
     },
     "fremde_kfz": {
      "wert": true,
-     "pruefen": true,
      "fundstelle": "A1-7.14-01NEO",
-     "hinweis": "Inhalt noch prüfen"
+     "hinweis": "Mallorca-Deckung im europäischen Ausland, subsidiär"
     },
     "drohnen": {
-     "wert": null,
-     "fundstelle": "A1-6.11-01NEO"
+     "wert": true,
+     "fundstelle": "A1-6.11-01NEO",
+     "hinweis": "mit Motor bis 250 g, auf Modellflugplätzen bis 5 kg"
     },
     "wassersport": {
      "wert": true,
@@ -8274,7 +8320,9 @@
      "fundstelle": "A1-10"
     },
     "kuendigungsverzicht": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "B2-2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
     },
     "transparenz_ein_werk": {
      "wert": true
