@@ -3221,6 +3221,141 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "vrk-zahn-start",
+   "gesellschaft": "vrk-krankenversicherung-ag",
+   "anbieter": "VRK",
+   "produkt": "Zahn-Zusatzversicherung",
+   "tarif": "ZZ Start",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.vrk.de/content/dam/vrk/pdfs/produkte/zahnzusatzversicherung-start_avb.pdf",
+    "dokument": "VRK Krankenversicherung AG Zahn-Zusatzversicherung, Tarifbedingungen Teil III Tarif ZZ Start",
+    "stand": "2022-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": false,
+     "fundstelle": "ZZ Start Ziff. 4.5",
+     "hinweis": "nur Verdopplung des GKV-Festzuschusses, keine eigene Implantatleistung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "ZZ Start Ziff. 4.3",
+     "hinweis": "90 %"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "ZZ Start Ziff. 4.1",
+     "hinweis": "max. 200 € je Kalenderjahr"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "ZZ Start Ziff. 4.2"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "ZZ Start Ziff. 4.6",
+     "hinweis": "90 %, Beginn vor 18, gesamt max. 1.500 €"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "ZZ Start Ziff. 4.6",
+     "hinweis": "nur nach Unfall"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "ZZ Start Ziff. 4.6",
+     "hinweis": "nur im Rahmen KFO"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "ZZ Start Ziff. 4.4",
+     "hinweis": "nur Narkose max. 200 € je Jahr; Knochenaufbau nicht genannt"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "ZZ Start Ziff. 3.1",
+     "hinweis": "bis GOZ-Höchstsatz"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": false,
+     "fundstelle": "ZZ Start Ziff. 3.3",
+     "hinweis": "Zahnersatz und KFO nur mit GKV-Vorleistung"
+    },
+    "ersatz_quote": {
+     "wert": 50,
+     "fundstelle": "ZZ Start Ziff. 4.5",
+     "pruefen": true,
+     "hinweis": "Leistung in Höhe des GKV-Festzuschusses (doppelter Festzuschuss), Quote geschätzt"
+    },
+    "behandlung_quote": {
+     "wert": 100,
+     "fundstelle": "ZZ Start Ziff. 4.1",
+     "hinweis": "max. 200 € je Jahr"
+    },
+    "prophylaxe_betrag": {
+     "wert": 100,
+     "fundstelle": "ZZ Start Ziff. 4.2"
+    },
+    "anfangsbegrenzung": {
+     "wert": 999999999,
+     "fundstelle": "ZZ Start Ziff. 3.2",
+     "hinweis": "keine Anfangsstaffel, nur Jahresgrenzen für Behandlung"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "ZZ Start Ziff. 2"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "ZZ Start Ziff. 2/4.6"
+    },
+    "fehlende_zaehne": {
+     "wert": false,
+     "fundstelle": "ZZ Start Ziff. 5.1"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "ZZ Start Ziff. 5.2"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "ZZ Start Ziff. 5.4"
+    },
+    "ausland": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "ZZ Start Ziff. 7",
+     "hinweis": "Schadenversicherung, Altersgruppen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "ZZ Start Ziff. 7",
+     "hinweis": "9,60 € bis 12 Jahre"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "AVB Teil I/II plus Tarif Teil III"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
