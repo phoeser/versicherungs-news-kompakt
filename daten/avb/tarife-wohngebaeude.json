@@ -6554,6 +6554,1688 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "vrk-wohngebaeude-basis",
+   "gesellschaft": "vrk-sachversicherung-ag",
+   "anbieter": "VRK",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/HSV61126_0626.pdf",
+    "dokument": "Allgemeine Versicherungsbedingungen für die Wohngebäudeversicherung, VGB 2026 (HSV6 11 26), Versicherer im Raum der Kirchen",
+    "stand": "2026-05",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Gleicher Bedingungsaufbau wie HUK-COBURG (VGB 2026).",
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A 2.2.2"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "A 3.4.2",
+     "hinweis": "nur mit Baustein Rohre (nur Classic), bis 30.000 € je Jahr, 500 € Selbstbeteiligung"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "A 3.4.2",
+     "hinweis": "nur mit Baustein Rohre (nur Classic)"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A 1.1 d",
+     "hinweis": "auf dem Dach oder im Baukörper; Ertragsausfall nur mit Abschnitt E"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "A 1.1 c, d",
+     "hinweis": "Wallbox fest verbunden, nicht gewerblich"
+    },
+    "nebengebaeude": {
+     "wert": true,
+     "fundstelle": "A 1.1 b, c",
+     "hinweis": "Nebengebäude bis 30 m², Garagen im Umkreis von 3 km"
+    },
+    "verstopfung": {
+     "wert": false,
+     "fundstelle": "A 3.1.7",
+     "hinweis": "nur nach Rohrbruch- oder Frostschaden"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "A 3.2.9"
+    },
+    "tierbiss": {
+     "wert": false,
+     "fundstelle": "A 3.3.2 (nur Classic)"
+    },
+    "graffiti": {
+     "wert": false,
+     "fundstelle": "A 3.4.1 g (nur WG PLUS)"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A 2.2.8"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A 2.2.9"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A 2.2.7",
+     "hinweis": "nicht durch eigene Fahrzeuge"
+    },
+    "baeume": {
+     "wert": false,
+     "fundstelle": "A 3.4.1 j (nur WG PLUS)"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 2.5.1",
+     "hinweis": "Elementarschutz Classic nur gegen Zusatzbeitrag; ohne ihn Elementarschutz Basis mit 100.000 € Selbstbeteiligung"
+    },
+    "mietausfall": {
+     "wert": 0,
+     "fundstelle": "A 3.3.4 (nur Classic)",
+     "hinweis": "nicht versichert"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "A 3.1.1; B 1.1.2 g",
+     "hinweis": "keine eigene Grenze"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "A 3.2.5",
+     "hinweis": "keine eigene Grenze"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A 2.2.2",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 0,
+     "fundstelle": "A 3.3.4 b",
+     "hinweis": "nur Classic"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "A 1.2.3",
+     "hinweis": "voller Verzicht bei Herbeiführung, nicht bei Obliegenheiten"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "B 1.1.1",
+     "hinweis": "keine Versicherungssumme für das Gebäude, daher keine Unterversicherung"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A 1.2.5 b",
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 3.2.15",
+     "hinweis": "ohne Elementar, WG PLUS und Bausteine D–F"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "nur risikoloser Versichererwechsel bei unklarem Schadenzeitpunkt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A 3.2.14"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "pruefen": true,
+     "fundstelle": "C 1.5",
+     "hinweis": "wie Hausrat: beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis, Classic und Bausteine in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle im Bedingungswerk"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Frage-Antwort-Aufbau in Sie-Form"
+    }
+   }
+  },
+  {
+   "id": "vrk-wohngebaeude-classic",
+   "gesellschaft": "vrk-sachversicherung-ag",
+   "anbieter": "VRK",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Classic",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/HSV61126_0626.pdf",
+    "dokument": "Allgemeine Versicherungsbedingungen für die Wohngebäudeversicherung, VGB 2026 (HSV6 11 26), Versicherer im Raum der Kirchen",
+    "stand": "2026-05",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Gleicher Bedingungsaufbau wie HUK-COBURG (VGB 2026).",
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A 2.2.2"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "A 3.4.2",
+     "hinweis": "nur mit Baustein Rohre (nur Classic), bis 30.000 € je Jahr, 500 € Selbstbeteiligung"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "A 3.4.2",
+     "hinweis": "nur mit Baustein Rohre (nur Classic)"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A 1.1 d",
+     "hinweis": "auf dem Dach oder im Baukörper; Ertragsausfall nur mit Abschnitt E"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "A 1.1 c, d",
+     "hinweis": "Wallbox fest verbunden, nicht gewerblich"
+    },
+    "nebengebaeude": {
+     "wert": true,
+     "fundstelle": "A 1.1 b, c",
+     "hinweis": "Nebengebäude bis 30 m², Garagen im Umkreis von 3 km"
+    },
+    "verstopfung": {
+     "wert": false,
+     "fundstelle": "A 3.1.7",
+     "hinweis": "nur nach Rohrbruch- oder Frostschaden"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "A 3.2.9"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "A 3.3.2",
+     "hinweis": "an elektrischen Leitungen"
+    },
+    "graffiti": {
+     "wert": false,
+     "fundstelle": "A 3.4.1 g (nur WG PLUS)"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A 2.2.8"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A 2.2.9"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A 2.2.7",
+     "hinweis": "nicht durch eigene Fahrzeuge"
+    },
+    "baeume": {
+     "wert": false,
+     "fundstelle": "A 3.4.1 j (nur WG PLUS)"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 2.5.1",
+     "hinweis": "Elementarschutz Classic nur gegen Zusatzbeitrag; ohne ihn Elementarschutz Basis mit 100.000 € Selbstbeteiligung"
+    },
+    "mietausfall": {
+     "wert": 30,
+     "fundstelle": "A 3.3.4",
+     "hinweis": "Mietwert und Mietausfall bis 30 Monate"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "A 3.1.1; B 1.1.2 g",
+     "hinweis": "keine eigene Grenze"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "A 3.2.5",
+     "hinweis": "keine eigene Grenze"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A 2.2.2",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "A 3.3.4 b",
+     "hinweis": "bis 1 Jahr, höchstens 200 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "A 1.2.3",
+     "hinweis": "voller Verzicht bei Herbeiführung, nicht bei Obliegenheiten"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "B 1.1.1",
+     "hinweis": "keine Versicherungssumme für das Gebäude, daher keine Unterversicherung"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A 1.2.5 b",
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 3.2.15",
+     "hinweis": "ohne Elementar, WG PLUS und Bausteine D–F"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "nur risikoloser Versichererwechsel bei unklarem Schadenzeitpunkt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A 3.2.14"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "pruefen": true,
+     "fundstelle": "C 1.5",
+     "hinweis": "wie Hausrat: beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis, Classic und Bausteine in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle im Bedingungswerk"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Frage-Antwort-Aufbau in Sie-Form"
+    }
+   }
+  },
+  {
+   "id": "vrk-wohngebaeude-plus",
+   "gesellschaft": "vrk-sachversicherung-ag",
+   "anbieter": "VRK",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Classic mit WG PLUS",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/HSV61126_0626.pdf",
+    "dokument": "Allgemeine Versicherungsbedingungen für die Wohngebäudeversicherung, VGB 2026 (HSV6 11 26), Versicherer im Raum der Kirchen",
+    "stand": "2026-05",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Classic mit Zusatzbaustein Wohngebäude PLUS; gleicher Bedingungsaufbau wie HUK-COBURG (VGB 2026).",
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A 2.2.2"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "A 3.4.2",
+     "hinweis": "nur mit Baustein Rohre (nur Classic), bis 30.000 € je Jahr, 500 € Selbstbeteiligung"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "A 3.4.2",
+     "hinweis": "nur mit Baustein Rohre (nur Classic)"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A 1.1 d",
+     "hinweis": "auf dem Dach oder im Baukörper; Ertragsausfall nur mit Abschnitt E"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "A 1.1 c, d",
+     "hinweis": "Wallbox fest verbunden, nicht gewerblich"
+    },
+    "nebengebaeude": {
+     "wert": true,
+     "fundstelle": "A 1.1 b, c",
+     "hinweis": "Nebengebäude bis 30 m², Garagen im Umkreis von 3 km; Gewächshäuser bis 3.000 € (WG PLUS)"
+    },
+    "verstopfung": {
+     "wert": false,
+     "fundstelle": "A 3.1.7",
+     "hinweis": "nur nach Rohrbruch- oder Frostschaden"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "A 3.2.9"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "A 3.3.2, A 3.4.1 c",
+     "hinweis": "an elektrischen Leitungen; Wildtiere an Dämmung (WG PLUS)"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "A 3.4.1 g"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A 2.2.8"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A 2.2.9"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A 2.2.7",
+     "hinweis": "nicht durch eigene Fahrzeuge"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "A 3.4.1 j",
+     "hinweis": "Wiederanpflanzung bis 25.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 2.5.1",
+     "hinweis": "Elementarschutz Classic nur gegen Zusatzbeitrag; ohne ihn Elementarschutz Basis mit 100.000 € Selbstbeteiligung"
+    },
+    "mietausfall": {
+     "wert": 30,
+     "fundstelle": "A 3.3.4",
+     "hinweis": "Mietwert und Mietausfall bis 30 Monate"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "A 3.1.1; B 1.1.2 g",
+     "hinweis": "keine eigene Grenze"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "A 3.2.5",
+     "hinweis": "keine eigene Grenze"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A 2.2.2",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "A 3.3.4 b",
+     "hinweis": "bis 1 Jahr, höchstens 200 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "A 1.2.3",
+     "hinweis": "voller Verzicht bei Herbeiführung, nicht bei Obliegenheiten"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "B 1.1.1",
+     "hinweis": "keine Versicherungssumme für das Gebäude, daher keine Unterversicherung"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A 1.2.5 b",
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 3.2.15",
+     "hinweis": "ohne Elementar, WG PLUS und Bausteine D–F"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "A 3.2.2",
+     "hinweis": "nur risikoloser Versichererwechsel bei unklarem Schadenzeitpunkt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A 3.2.14"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "pruefen": true,
+     "fundstelle": "C 1.5",
+     "hinweis": "wie Hausrat: beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis, Classic und Bausteine in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle im Bedingungswerk"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Frage-Antwort-Aufbau in Sie-Form"
+    }
+   }
+  },
+  {
+   "id": "vpv-wohngebaeude-kompakt",
+   "gesellschaft": "vpv-allgemeine-versicherung",
+   "anbieter": "VPV",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Kompakt",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/wohngebaeude/vpv-wohngebaeudeversicherung-bedingungen.pdf",
+    "dokument": "VPV Wohngebäudeversicherung, Bedingungen VGB 2025 mit Haus- und Wohnungsschutzbrief (3.PES.0294 06.2026)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A1 3.3"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "A1 4.4.3",
+     "hinweis": "nur im Exklusiv-Tarif"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "A1 4.4.3",
+     "hinweis": "nur Zuleitungsrohre, außerhalb des Grundstücks bis 1 % der Versicherungssumme"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "A1 7.7.1",
+     "hinweis": "Photovoltaikanlagen nicht versichert (außer Balkonkraftwerke)"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "A1 7; A1 3.12",
+     "hinweis": "als Gebäudebestandteil"
+    },
+    "nebengebaeude": {
+     "wert": true,
+     "fundstelle": "A1 7.1; A1 7.5",
+     "hinweis": "Nebengebäude bis 15 m²; Garagen und Carports bei Angabe im Antrag"
+    },
+    "verstopfung": {
+     "wert": false,
+     "fundstelle": "A1 11.2.15",
+     "hinweis": "nicht versichert"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "A1 4.2.5",
+     "hinweis": "innerhalb des Gebäudes"
+    },
+    "tierbiss": {
+     "wert": false,
+     "fundstelle": "A1 11.2.13",
+     "hinweis": "nur im Exklusiv-Tarif"
+    },
+    "graffiti": {
+     "wert": false,
+     "fundstelle": "A1 11.2.9",
+     "hinweis": "nur im Exklusiv-Tarif"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A1 3.8",
+     "hinweis": "bis 1.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A1 3.9",
+     "hinweis": "bis 1.000 €"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A1 3.7",
+     "hinweis": "nicht durch Fahrzeuge eigener Halter oder Lenker"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "A1 5.3.7; A1 11.2.6",
+     "hinweis": "Beseitigung nach Sturm bis 2.500 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A1 1.3.2",
+     "hinweis": "Elementargefahren nur gegen Mehrbeitrag wählbar"
+    },
+    "mietausfall": {
+     "wert": 12,
+     "fundstelle": "A1 12.2.1",
+     "hinweis": "bis 12 Monate"
+    },
+    "aufraeumkosten": {
+     "wert": null,
+     "fundstelle": "A1 11.1",
+     "hinweis": "begrenzt auf den vereinbarten Betrag laut Versicherungsschein"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "A1 13.1.1.2",
+     "hinweis": "im Gleitenden Neuwert Plus enthalten, keine eigene Grenze"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A1 3.3",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "A1 11.2.4",
+     "hinweis": "bis 200 Tage, 100 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 1.25,
+     "fundstelle": "B5 5.1.2",
+     "hinweis": "bis 5.000 €, darüber Quotelung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A1 14.2",
+     "hinweis": "Gleitender Neuwert Plus bei richtigen Antragsangaben"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A1 9",
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A1 25"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A1 24"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A1 13.1.1.4",
+     "hinweis": "Wertsteigerung durch Baumaßnahmen bis Ende der Versicherungsperiode"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B2 2.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk, Exklusiv-Abweichungen im Text markiert"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vpv-wohngebaeude-exklusiv",
+   "gesellschaft": "vpv-allgemeine-versicherung",
+   "anbieter": "VPV",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Exklusiv",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/wohngebaeude/vpv-wohngebaeudeversicherung-bedingungen.pdf",
+    "dokument": "VPV Wohngebäudeversicherung, Bedingungen VGB 2025 mit Haus- und Wohnungsschutzbrief (3.PES.0294 06.2026)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A1 3.3"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "A1 4.4.3",
+     "hinweis": "auf und außerhalb des Grundstücks bis 10.000 €; 1.000 € SB bei Gebäuden über 20 Jahre ohne Dichtheitsprüfung"
+    },
+    "rohre_ausserhalb": {
+     "wert": true,
+     "fundstelle": "A1 4.4.3",
+     "hinweis": "Ableitungsrohre auch außerhalb des Grundstücks"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "A1 7.7.1",
+     "hinweis": "Photovoltaikanlagen nicht versichert (außer Balkonkraftwerke)"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "A1 7; A1 3.12",
+     "hinweis": "als Gebäudebestandteil; zusätzlich Diebstahl/Vandalismus bis 15.000 €"
+    },
+    "nebengebaeude": {
+     "wert": true,
+     "fundstelle": "A1 7.1; A1 7.5",
+     "hinweis": "Nebengebäude bis 30 m²; Garagen und Carports bei Angabe im Antrag"
+    },
+    "verstopfung": {
+     "wert": false,
+     "fundstelle": "A1 11.2.15",
+     "hinweis": "bis 2.500 €, nur im Rahmen eines Leitungswasser-, Rohrbruch- oder Frostschadens"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "A1 4.2.5",
+     "hinweis": "innerhalb des Gebäudes"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "A1 11.2.13",
+     "hinweis": "Marder, Waschbären, Nager an Leitungen und Dämmung bis 5.000 €"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "A1 11.2.9",
+     "hinweis": "bis 5.000 €, 500 € SB, Ein- und Zweifamilienhäuser"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A1 3.8",
+     "hinweis": "bis 5.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A1 3.9",
+     "hinweis": "ohne Begrenzung"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A1 3.7",
+     "hinweis": "nicht durch Fahrzeuge eigener Halter oder Lenker"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "A1 5.3.7; A1 11.2.6",
+     "hinweis": "Beseitigung nach Sturm oder Blitz bis 10.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A1 1.3.2",
+     "hinweis": "Elementargefahren nur gegen Mehrbeitrag wählbar"
+    },
+    "mietausfall": {
+     "wert": 36,
+     "fundstelle": "A1 12.2.1",
+     "hinweis": "bis 36 Monate"
+    },
+    "aufraeumkosten": {
+     "wert": null,
+     "fundstelle": "A1 11.1",
+     "hinweis": "begrenzt auf den vereinbarten Betrag laut Versicherungsschein"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "A1 13.1.1.2",
+     "hinweis": "im Gleitenden Neuwert Plus enthalten, keine eigene Grenze"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 10000,
+     "fundstelle": "A1 4.4.3"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A1 3.3",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "A1 11.2.4",
+     "hinweis": "bis 1 Jahr, 150 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "B5 5.1.2",
+     "hinweis": "ohne Begrenzung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A1 14.2",
+     "hinweis": "Gleitender Neuwert Plus bei richtigen Antragsangaben"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A1 9",
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A1 25"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A1 24"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A1 13.1.1.4",
+     "hinweis": "Wertsteigerung durch Baumaßnahmen bis Ende der Versicherungsperiode"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B2 2.1",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk, Exklusiv-Abweichungen im Text markiert"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "universa-wohngebaeude-easy",
+   "gesellschaft": "universa-allgemeine-versicherung",
+   "anbieter": "uniVersa",
+   "produkt": "FLEXXhouse",
+   "tarif": "easy",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.universa.de/site/assets/files/140105/shb-400-bedingungen-flexxhouse_08_2026_wf.pdf",
+    "dokument": "uniVersa FLEXXhouse Wohngebäudeversicherung, Bedingungen shb-400 08/2026 (Wohnflächenmodell) und Leistungsvergleich 076-324",
+    "stand": "2026-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A 3.3"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "A 4.3.3",
+     "hinweis": "nicht versichert"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "A 4.3.3",
+     "hinweis": "nur Zuleitungsrohre außerhalb des Grundstücks"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A 7.6.1.1; A 7.6.4",
+     "hinweis": "bis 50 kWp und 150.000 € Anlagenwert"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "A 7.6; A 3.15.4",
+     "hinweis": "als Gebäudebestandteil"
+    },
+    "nebengebaeude": {
+     "wert": true,
+     "fundstelle": "A 7.5",
+     "hinweis": "Nebengebäude bis 50 m²; Garagen/Carports bis 4 Stellplätze"
+    },
+    "verstopfung": {
+     "wert": false,
+     "fundstelle": "A 11.25",
+     "hinweis": "nicht versichert"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "A 4.1.3",
+     "hinweis": "innenliegende Regenrohre"
+    },
+    "tierbiss": {
+     "wert": false,
+     "fundstelle": "A 3.13.3",
+     "hinweis": "nicht versichert"
+    },
+    "graffiti": {
+     "wert": false,
+     "fundstelle": "A 11.24.3",
+     "hinweis": "nicht versichert"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A 3.8",
+     "hinweis": "bis 1.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A 3.9",
+     "hinweis": "bis 5.000 €"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A 3.7",
+     "hinweis": "nicht durch Fahrzeuge eigener Halter oder Lenker"
+    },
+    "baeume": {
+     "wert": false,
+     "fundstelle": "A 11.9",
+     "hinweis": "nicht versichert"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 1.2; Teil D",
+     "hinweis": "Elementar nur als Zusatzbaustein"
+    },
+    "mietausfall": {
+     "wert": 18,
+     "fundstelle": "A 12.2.1"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "A 11.1",
+     "pruefen": true,
+     "hinweis": "keine eigene Grenze, Höchstentschädigung laut Versicherungsschein"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "A 13.1.3",
+     "hinweis": "im Gleitenden Neubauwert Plus enthalten"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A 3.3",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 730,
+     "fundstelle": "A 11.34",
+     "hinweis": "bis 24 Monate, 200 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 2.5,
+     "fundstelle": "A 26.1",
+     "hinweis": "bis 10.000 €, darüber Quotelung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A 13.5",
+     "hinweis": "Wohnflächenmodell: kein Abzug bei richtigen Angaben zu Fläche und Ausstattung"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A 9",
+     "hinweis": "individuell vereinbar; Sturm/Hagel 250 € in allround und best"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "B 2"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "B 1",
+     "hinweis": "Abweichung von GDV-VGB 2022 nur zugunsten des Kunden"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "B 5.6",
+     "hinweis": "nur best"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich 076-324",
+     "hinweis": "bis 6 Monate nach Ende von An- und Umbau"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "drei Tarife in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "universa-wohngebaeude-allround",
+   "gesellschaft": "universa-allgemeine-versicherung",
+   "anbieter": "uniVersa",
+   "produkt": "FLEXXhouse",
+   "tarif": "allround",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.universa.de/site/assets/files/140105/shb-400-bedingungen-flexxhouse_08_2026_wf.pdf",
+    "dokument": "uniVersa FLEXXhouse Wohngebäudeversicherung, Bedingungen shb-400 08/2026 (Wohnflächenmodell) und Leistungsvergleich 076-324",
+    "stand": "2026-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A 3.3"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "A 4.3.3",
+     "hinweis": "bis 5.000 €"
+    },
+    "rohre_ausserhalb": {
+     "wert": true,
+     "fundstelle": "A 4.3.3",
+     "hinweis": "Ableitungsrohre bis 5.000 €"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A 7.6.1.1; A 7.6.4",
+     "hinweis": "bis 50 kWp und 150.000 € Anlagenwert"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "A 7.6; A 3.15.4",
+     "hinweis": "als Gebäudebestandteil"
+    },
+    "nebengebaeude": {
+     "wert": true,
+     "fundstelle": "A 7.5",
+     "hinweis": "Nebengebäude bis 50 m²; Garagen/Carports bis 4 Stellplätze"
+    },
+    "verstopfung": {
+     "wert": true,
+     "fundstelle": "A 11.25",
+     "hinweis": "bis 500 €"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "A 4.1.3",
+     "hinweis": "innenliegende Regenrohre"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "A 3.13.3",
+     "hinweis": "bis 5.000 €"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "A 11.24.3",
+     "hinweis": "bis 5.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A 3.8",
+     "hinweis": "bis 10.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A 3.9",
+     "hinweis": "bis zur Höchstentschädigung"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A 3.7",
+     "hinweis": "nicht durch Fahrzeuge eigener Halter oder Lenker"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "A 11.9",
+     "hinweis": "bis 5.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 1.2; Teil D",
+     "hinweis": "Elementar nur als Zusatzbaustein"
+    },
+    "mietausfall": {
+     "wert": 24,
+     "fundstelle": "A 12.2.1"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "A 11.1",
+     "pruefen": true,
+     "hinweis": "keine eigene Grenze, Höchstentschädigung laut Versicherungsschein"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "A 13.1.3",
+     "hinweis": "im Gleitenden Neubauwert Plus enthalten"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 5000,
+     "fundstelle": "A 4.3.3"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A 3.3",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 730,
+     "fundstelle": "A 11.34",
+     "hinweis": "bis 24 Monate, 200 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "A 26.1",
+     "hinweis": "bis zur Höchstentschädigung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A 13.5",
+     "hinweis": "Wohnflächenmodell: kein Abzug bei richtigen Angaben zu Fläche und Ausstattung"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A 9",
+     "hinweis": "individuell vereinbar; Sturm/Hagel 250 € in allround und best"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "B 2"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "B 1",
+     "hinweis": "Abweichung von GDV-VGB 2022 nur zugunsten des Kunden"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "B 5.6",
+     "hinweis": "nur best"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich 076-324",
+     "hinweis": "bis 6 Monate nach Ende von An- und Umbau"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "drei Tarife in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "universa-wohngebaeude-best",
+   "gesellschaft": "universa-allgemeine-versicherung",
+   "anbieter": "uniVersa",
+   "produkt": "FLEXXhouse",
+   "tarif": "best",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.universa.de/site/assets/files/140105/shb-400-bedingungen-flexxhouse_08_2026_wf.pdf",
+    "dokument": "uniVersa FLEXXhouse Wohngebäudeversicherung, Bedingungen shb-400 08/2026 (Wohnflächenmodell) und Leistungsvergleich 076-324",
+    "stand": "2026-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A 3.3"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "A 4.3.3",
+     "hinweis": "bis 20.000 €"
+    },
+    "rohre_ausserhalb": {
+     "wert": true,
+     "fundstelle": "A 4.3.3",
+     "hinweis": "Ableitungsrohre bis 20.000 €"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A 7.6.1.1; A 7.6.4",
+     "hinweis": "bis 50 kWp und 150.000 € Anlagenwert"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "A 7.6; A 3.15.4",
+     "hinweis": "als Gebäudebestandteil; Diebstahl bis 35.000 €"
+    },
+    "nebengebaeude": {
+     "wert": true,
+     "fundstelle": "A 7.5",
+     "hinweis": "Nebengebäude bis 100 m²; Garagen/Carports bis 4 Stellplätze"
+    },
+    "verstopfung": {
+     "wert": true,
+     "fundstelle": "A 11.25",
+     "hinweis": "bis zur Höchstentschädigung"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "A 4.1.3",
+     "hinweis": "innenliegende Regenrohre"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "A 3.13.3",
+     "hinweis": "bis 25.000 €"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "A 11.24.3",
+     "hinweis": "bis 25.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A 3.8",
+     "hinweis": "bis zur Höchstentschädigung"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A 3.9",
+     "hinweis": "bis zur Höchstentschädigung"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A 3.7",
+     "hinweis": "nicht durch Fahrzeuge eigener Halter oder Lenker"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "A 11.9",
+     "hinweis": "bis zur Höchstentschädigung"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 1.2; Teil D",
+     "hinweis": "Elementar nur als Zusatzbaustein"
+    },
+    "mietausfall": {
+     "wert": 36,
+     "fundstelle": "A 12.2.1"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "A 11.1",
+     "pruefen": true,
+     "hinweis": "keine eigene Grenze, Höchstentschädigung laut Versicherungsschein"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "A 13.1.3",
+     "hinweis": "im Gleitenden Neubauwert Plus enthalten"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 20000,
+     "fundstelle": "A 4.3.3"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A 3.3",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 730,
+     "fundstelle": "A 11.34",
+     "hinweis": "bis 24 Monate, 200 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "A 26.1",
+     "hinweis": "bis zur Höchstentschädigung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A 13.5",
+     "hinweis": "Wohnflächenmodell: kein Abzug bei richtigen Angaben zu Fläche und Ausstattung"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A 9",
+     "hinweis": "individuell vereinbar; Sturm/Hagel 250 € in allround und best"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "B 2"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "B 1",
+     "hinweis": "Abweichung von GDV-VGB 2022 nur zugunsten des Kunden"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "B 5.6",
+     "hinweis": "Besitzstandsgarantie Vorversicherer"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich 076-324",
+     "hinweis": "bis 6 Monate nach Ende von An- und Umbau"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "drei Tarife in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "bgv-wohngebaeude-klassik",
+   "gesellschaft": "bgv-versicherung-ag",
+   "anbieter": "BGV",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Klassik",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/f9601-verbraucherinformation-wohngebaeude.pdf",
+    "dokument": "BGV Verbraucherinformation Wohngebäude F9601 mit Tarifvergleich und VGB Ausgabe 2025",
+    "stand": "2025",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "3.4"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "4.5",
+     "hinweis": "nur wenn im Versicherungsschein gesondert vereinbart (10.000 oder 25.000 €)"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "4.5",
+     "hinweis": "Ableitungsrohre nur optional; Zuleitungen außerhalb bis 5.000 €"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "Ziffer 9",
+     "hinweis": "Photovoltaikversicherung nur optional"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "13.x",
+     "hinweis": "Wärmepumpen- und Solarthermieanlagen auf dem Grundstück mitversichert"
+    },
+    "nebengebaeude": {
+     "wert": true,
+     "fundstelle": "13.1.1; 13.1.2",
+     "hinweis": "Nebengebäude bis 20 m²; Garagen/Carports im Umkreis von 1 km"
+    },
+    "verstopfung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "4.1",
+     "hinweis": "innerhalb des Gebäudes verlaufende Regenrohre"
+    },
+    "tierbiss": {
+     "wert": false,
+     "fundstelle": "11.24",
+     "hinweis": "nur Exklusiv"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "11.17.3; 11.17.4",
+     "hinweis": "bis 5.000 €, Ein- und Zweifamilienhäuser"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "3.9",
+     "hinweis": "bis 2.500 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "3.10",
+     "hinweis": "bis 2.500 €"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "3"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "11.15",
+     "hinweis": "bis 1.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "5.4",
+     "hinweis": "Elementargefahren nur optional"
+    },
+    "mietausfall": {
+     "wert": 12,
+     "fundstelle": "11.6"
+    },
+    "aufraeumkosten": {
+     "wert": 75.0,
+     "fundstelle": "11.1",
+     "hinweis": "bis 300.000 €"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "16.1",
+     "hinweis": "im Gleitenden Neuwert Plus enthalten"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 2.5,
+     "fundstelle": "3.4",
+     "hinweis": "bis 10.000 €"
+    },
+    "hotelkosten": {
+     "wert": 180,
+     "fundstelle": "11.5",
+     "hinweis": "bis 180 Tage, 100 € je Tag, max. 25.000 €"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 25.0,
+     "fundstelle": "26.2",
+     "hinweis": "bis 100.000 €, darüber Quotelung des gesamten Schadens"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "17.2",
+     "hinweis": "Unterversicherungsverzicht bei Ermittlung Wert 1914 nach Vorgaben"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "20.10",
+     "hinweis": "in vereinbarter Höhe"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "32",
+     "hinweis": "nur Exklusiv"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "31",
+     "hinweis": "Abweichung von GDV-Bedingungen 2023 nur zugunsten"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "33",
+     "hinweis": "nur Exklusiv"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "17.2",
+     "hinweis": "werterhöhende Maßnahmen bis 10 % der Versicherungssumme"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "29.3",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Klassik und Exklusiv in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich in der Verbraucherinformation"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "bgv-wohngebaeude-exklusiv",
+   "gesellschaft": "bgv-versicherung-ag",
+   "anbieter": "BGV",
+   "produkt": "Wohngebäudeversicherung",
+   "tarif": "Exklusiv",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/f9601-verbraucherinformation-wohngebaeude.pdf",
+    "dokument": "BGV Verbraucherinformation Wohngebäude F9601 mit Tarifvergleich und VGB Ausgabe 2025",
+    "stand": "2025",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "3.4"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "4.5",
+     "hinweis": "nur wenn im Versicherungsschein gesondert vereinbart (10.000 oder 25.000 €)"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "4.5",
+     "hinweis": "Ableitungsrohre nur optional; Zuleitungen außerhalb bis zur Versicherungssumme"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "Ziffer 9",
+     "hinweis": "Photovoltaikversicherung nur optional"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "13.x",
+     "hinweis": "Wärmepumpen- und Solarthermieanlagen auf dem Grundstück mitversichert"
+    },
+    "nebengebaeude": {
+     "wert": true,
+     "fundstelle": "13.1.1; 13.1.2",
+     "hinweis": "Nebengebäude bis 20 m²; Garagen/Carports in gleicher oder angrenzender Gemeinde"
+    },
+    "verstopfung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "4.1",
+     "hinweis": "innerhalb des Gebäudes verlaufende Regenrohre"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "11.24",
+     "hinweis": "an Leitungen, Dämmungen und Unterspannbahnen"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "11.17.3; 11.17.4",
+     "hinweis": "bis zur Versicherungssumme, Ein- und Zweifamilienhäuser"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "3.9",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "3.10",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "3"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "11.15",
+     "hinweis": "bis 25.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "5.4",
+     "hinweis": "Elementargefahren nur optional"
+    },
+    "mietausfall": {
+     "wert": 36,
+     "fundstelle": "11.6"
+    },
+    "aufraeumkosten": {
+     "wert": 125.0,
+     "fundstelle": "11.1",
+     "hinweis": "bis 500.000 €"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "16.1",
+     "hinweis": "im Gleitenden Neuwert Plus enthalten"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "3.4",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "11.5",
+     "hinweis": "bis 365 Tage, 200 € je Tag, max. 75.000 €"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "26.2",
+     "hinweis": "ohne Begrenzung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "17.2",
+     "hinweis": "Unterversicherungsverzicht bei Ermittlung Wert 1914 nach Vorgaben"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "20.10",
+     "hinweis": "in vereinbarter Höhe"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "32"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "31",
+     "hinweis": "Abweichung von GDV-Bedingungen 2023 nur zugunsten"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "33",
+     "hinweis": "Vorversicherungsgarantie, max. 5 Jahre"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "17.2",
+     "hinweis": "Schutz bis Ende des Versicherungsjahres"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "29.3",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Klassik und Exklusiv in einem Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich in der Verbraucherinformation"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
