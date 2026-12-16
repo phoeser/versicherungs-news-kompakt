@@ -2382,6 +2382,347 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "volkswohl-bu-sbu",
+   "gesellschaft": "volkswohl-bund-leben",
+   "anbieter": "VOLKSWOHL BUND",
+   "produkt": "Selbstständige Berufsunfähigkeits-Versicherung",
+   "tarif": "SBU",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://bav.volkswohl-bund.de/wp-content/uploads/2025/08/BED.SBU_.0625.pdf",
+    "dokument": "VOLKSWOHL BUND Allgemeine Bedingungen für die Selbstständige Berufsunfähigkeits-Versicherung BED.SBU.0625 (Tarife SBU, SBUJ, SBU+, SBUJ+)",
+    "stand": "2025-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 8"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 8 Abs. 1",
+     "hinweis": "keine Meldefrist"
+    },
+    "au_klausel": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 3",
+     "pruefen": true,
+     "hinweis": "max. 36 Monate"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 10",
+     "pruefen": true,
+     "hinweis": "2 Verrichtungen"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 1"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 17",
+     "hinweis": "bis Alter 50"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 17 Abs. 6–8",
+     "hinweis": "in den ersten 5 Jahren bis zur doppelten Rente"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 19"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 2 Abs. 14"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 15 Abs. 1",
+     "hinweis": "6 Monatsrenten, max. 6.000 €"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 13"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": 500,
+     "fundstelle": "BED.SBU.0625 § 17",
+     "hinweis": "Einkommenssprung +500 €, besondere Ereignisse +50 %, gesamt 3.000 €"
+    },
+    "umorganisation_ma": {
+     "wert": 5,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 2",
+     "hinweis": "Prüfung erst ab 5 Mitarbeitern"
+    },
+    "rente_max": {
+     "wert": 3000,
+     "fundstelle": "BED.SBU.0625 § 17",
+     "pruefen": true,
+     "hinweis": "Gesamtgrenze für Nachversicherung"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 8 Abs. 7",
+     "hinweis": "keine Operation nötig"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 6 Abs. 2 c"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 6 Abs. 2 d/f",
+     "hinweis": "bis 1.000 Betroffene gedeckt"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "BED.SBU.0625 § 7 Abs. 16",
+     "hinweis": "10 Jahre bei Vorsatz"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 7",
+     "hinweis": "Berufswechsel nicht anzeigepflichtig"
+    },
+    "nachpruefung_fair": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 14",
+     "hinweis": "nur Tätigkeiten, die der Lebensstellung entsprechen"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 8 Abs. 3",
+     "hinweis": "Nachzahlung bis 24 Raten"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 21 Abs. 6",
+     "hinweis": "bis 24 Monate, zinslos bei Elternzeit/Arbeitslosigkeit"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 12,
+     "fundstelle": "BED.SBU.0625 § 11 Abs. 2",
+     "hinweis": "einmalig ausnahmsweise"
+    },
+    "entscheidung_frist": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 11 Abs. 1",
+     "hinweis": "5 Arbeitstage"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 2 Abs. 2",
+     "hinweis": "wählbar"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 2 Abs. 11"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 8 Abs. 5",
+     "hinweis": "auch Reise- und Unterbringungskosten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "volkswohl-bu-sbu-plus",
+   "gesellschaft": "volkswohl-bund-leben",
+   "anbieter": "VOLKSWOHL BUND",
+   "produkt": "Selbstständige Berufsunfähigkeits-Versicherung",
+   "tarif": "SBU+ (BU PLUS)",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://bav.volkswohl-bund.de/wp-content/uploads/2025/08/BED.SBU_.0625.pdf",
+    "dokument": "VOLKSWOHL BUND Allgemeine Bedingungen für die Selbstständige Berufsunfähigkeits-Versicherung BED.SBU.0625 (Tarife SBU, SBUJ, SBU+, SBUJ+)",
+    "stand": "2025-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 8"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 8 Abs. 1",
+     "hinweis": "keine Meldefrist"
+    },
+    "au_klausel": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 3",
+     "pruefen": true,
+     "hinweis": "max. 36 Monate"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 10",
+     "hinweis": "2 Verrichtungen; zusätzlich Pflegerente"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 1"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 17",
+     "hinweis": "bis Alter 50"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 17 Abs. 6–8",
+     "hinweis": "in den ersten 5 Jahren bis zur doppelten Rente"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 19"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 2 Abs. 14"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 15 Abs. 1",
+     "hinweis": "6 Monatsrenten, max. 6.000 €"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 13"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": 500,
+     "fundstelle": "BED.SBU.0625 § 17",
+     "hinweis": "Einkommenssprung +500 €, besondere Ereignisse +50 %, gesamt 3.000 €"
+    },
+    "umorganisation_ma": {
+     "wert": 5,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 2",
+     "hinweis": "Prüfung erst ab 5 Mitarbeitern"
+    },
+    "rente_max": {
+     "wert": 3000,
+     "fundstelle": "BED.SBU.0625 § 17",
+     "pruefen": true,
+     "hinweis": "Gesamtgrenze für Nachversicherung"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 8 Abs. 7",
+     "hinweis": "keine Operation nötig"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 6 Abs. 2 c"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 6 Abs. 2 d/f",
+     "hinweis": "bis 1.000 Betroffene gedeckt"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "BED.SBU.0625 § 7 Abs. 16",
+     "hinweis": "10 Jahre bei Vorsatz"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 1 Abs. 7",
+     "hinweis": "Berufswechsel nicht anzeigepflichtig"
+    },
+    "nachpruefung_fair": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 14",
+     "hinweis": "nur Tätigkeiten, die der Lebensstellung entsprechen"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 8 Abs. 3",
+     "hinweis": "Nachzahlung bis 24 Raten"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 21 Abs. 6",
+     "hinweis": "bis 24 Monate, zinslos bei Elternzeit/Arbeitslosigkeit"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 12,
+     "fundstelle": "BED.SBU.0625 § 11 Abs. 2",
+     "hinweis": "einmalig ausnahmsweise"
+    },
+    "entscheidung_frist": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 11 Abs. 1",
+     "hinweis": "5 Arbeitstage"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 2 Abs. 2",
+     "hinweis": "wählbar"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 2 Abs. 11"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "BED.SBU.0625 § 8 Abs. 5",
+     "hinweis": "auch Reise- und Unterbringungskosten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
