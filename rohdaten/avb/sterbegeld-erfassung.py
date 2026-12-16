@@ -138,6 +138,65 @@ def cos():
      wartezeit=(24, P, None),
      ueberschuss=(True, P, "Sofortrabatt"),
      transparenz_uebersicht=(True, None, "Eckdaten auf der Produktseite"))
+NG = "im Bedingungswerk nicht geregelt"
+HUKS_SRC = dict(url="https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_sterbegeld.pdf",
+                dokument="HUK-COBURG Allgemeine Versicherungsbedingungen Sterbegeld S 2021.01 V3 (AL7155)", stand="2023-12", abgerufen="2026-12-16")
+def huks():
+    P = "AVB S 2021.01"
+    return basis(
+     unfall_sofort=(True, P + " § 1", None), staffel_wartezeit=(True, P + " § 1", "Summe der gezahlten Beiträge"),
+     unfall_doppelt=(False, P, NG), weltweit=(True, P + " § 1", None), ueberfuehrung=(False, P, NG), bestattungsservice=(False, P, NG),
+     pflege_vorziehen=(False, P, NG), wartezeit=(36, P + " § 1", None), suizid_karenz=(36, P + " § 1", None),
+     krieg_passiv=(True, P + " § 4", "passiv außerhalb Deutschlands"), terror=(False, P, NG),
+     abtretung_bestatter=(True, P + " § 13", "Bezugsrecht und Abtretung möglich, Bestatter nicht ausdrücklich?"),
+     beitragspause=(True, P + " § 6", "Stundung bis 24 Monate zinsfrei"), erhoehung_ohne_gp=(False, P, NG),
+     ueberschuss=(True, P + " § 2", None), schnelle_auszahlung=(False, P + " § 10", "keine Frist"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+BYS_SRC = dict(url="https://www.diebayerische.de/dam/jcr:9d7559c3-1cae-492a-afdd-4639ea60a13b/660800_avb_sterbegeldversicherung.pdf",
+               dokument="die Bayerische Allgemeine Bedingungen lebenslange Todesfallversicherung ohne Gesundheitsfragen (Sterbegeld), B 660800, Tarif 25L00", stand="2025-06", abgerufen="2026-12-16")
+def bys():
+    P = "AVB B 660800"
+    return basis(
+     unfall_sofort=(True, P + " § 1", "doppelte Summe ab Beginn, Einschränkungen nach § 5"), staffel_wartezeit=(True, P + " § 1", "eingezahlte Beiträge"),
+     unfall_doppelt=(True, P + " § 1", None), weltweit=(O, None, NG), ueberfuehrung=(False, P, NG), bestattungsservice=(False, P, NG),
+     ohne_gesundheitsfragen=(True, P, "ohne Gesundheitsfragen"), pflege_vorziehen=(False, P, NG),
+     wartezeit=(12, P + " § 1", "36 Monate bis Eintrittsalter 49, 24 bei 50–59, 12 ab 60; Einmalbeitrag 6"),
+     suizid_karenz=(36, P + " § 4", None), krieg_passiv=(True, P + " § 6", "passiver Aufenthalt im Ausland"), terror=(False, P, NG),
+     keine_vorerkrankung_ausschluss=(True, P, "kein Ausschluss geregelt (ohne Gesundheitsfragen)"),
+     abtretung_bestatter=(True, P + " § 9", "Bezugsrecht und Abtretung möglich?"),
+     beitragspause=(True, P + " § 10", "zinslose Stundung bis 12 Monate"), erhoehung_ohne_gp=(False, P, NG),
+     ueberschuss=(True, P + " § 2", None), schnelle_auszahlung=(False, P + " § 7", "keine Frist"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+WGVS_SRC = dict(url="https://www.wgv.de/docs/vertragsunterlagen/leben_sterbegeld.pdf",
+                dokument="WGV-Leben Allgemeine Bedingungen Sterbegeldversicherung ABS 01/2026 (7000-2075.0126)", stand="2026-01", abgerufen="2026-12-16")
+def wgvs():
+    P = "ABS 01/2026"
+    return basis(
+     unfall_sofort=(True, P + " § 1", "mit Ausnahmen bei bestimmten Unfallursachen"), staffel_wartezeit=(True, P + " § 1", "eingezahlte Beiträge, unverzinst"),
+     unfall_doppelt=(False, P, NG), weltweit=(True, P + " § 4", "Krieg im Ausland nur Rückkaufswert"), ueberfuehrung=(False, P, NG), bestattungsservice=(False, P, NG),
+     pflege_vorziehen=(False, P, NG), wartezeit=(24, P + " § 1", None), suizid_karenz=(36, P + " § 5", None),
+     krieg_passiv=(False, P + " § 4", "Krieg im Ausland nur Rückkaufswert (Ausnahme überraschend, bis 10. Tag)"), terror=(False, P, NG),
+     abtretung_bestatter=(True, P + " § 9", "Bezugsrecht und Abtretung möglich?"),
+     beitragspause=(True, P + " § 10", "Stundung nur nach Vereinbarung?"), erhoehung_ohne_gp=(False, P, NG),
+     ueberschuss=(True, P + " § 2", None), schnelle_auszahlung=(False, P + " § 7", "keine Frist"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+HANS_SRC = dict(url="https://hannoversche.de/dam/stg/bedingungen/bedingungen-sterbegeldversicherung-2024-03.pdf",
+                dokument="Hannoversche Allgemeine Bedingungen Sterbegeldversicherung SG24 (700.0005.27, 03.2024), Tarife L 6-Basis/Plus/Exklusiv", stand="2024-03", abgerufen="2026-12-16")
+def hans(st):
+    b, pl, ex = st == "basis", st == "plus", st == "exklusiv"; P = "SG24"
+    return basis(
+     unfall_sofort=(True, P + " § 1", None), staffel_wartezeit=(True, P + " § 1", "gezahlte Beiträge"),
+     unfall_doppelt=(False, P + " § 1", "nur optional"), weltweit=(True, P + " § 1", "lebenslang und weltweit"),
+     ueberfuehrung=(not b, P + " § 2", None if b else "Aufenthalt max. 45 Tage, bis 20.000 €"), bestattungsservice=(False, P, NG),
+     pflege_vorziehen=(ex, P + " § 3", "Beitragsbefreiung ab Pflegegrad 3, vorgezogene Leistung bei Lebenserwartung unter 12 Monaten" if ex else None),
+     suizid_karenz=(36, P + " § 17", None), krieg_passiv=(True, P + " § 16", "im Ausland ohne aktive Beteiligung"), terror=(False, P + " § 16", "ABC-Ereignisse nur Rückkaufswert"),
+     abtretung_bestatter=(True, P + " § 12", "Bezugsrecht z. B. für den Bestatter"),
+     beitragspause=(True, P + " § 9", "zinslos bis 24 Monate"), erhoehung_ohne_gp=(True, P + " § 4", "Dynamik ohne neue Wartezeit?"),
+     ueberschuss=(True, P + " § 18", None), schnelle_auszahlung=(False, P + " § 10", "keine Frist"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk für alle Tarife"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
 TARIFE = [
  T(id="allianz-sterbegeld-bestattungsschutzbrief", gesellschaft="allianz-leben", anbieter="Allianz", produkt="BestattungsSchutzbrief", tarif="BestattungsSchutzbrief", stufe="premium", quelle=AZ_SRC, k=az()),
@@ -151,6 +210,12 @@ TARIFE = [
  T(id="ideal-sterbegeld-pur-plus", gesellschaft="ideal-leben", anbieter="IDEAL", produkt="IDEAL SterbeGeld", tarif="pur+", stufe="komfort", quelle=IDEAL_SRC, k=ideal("pur+")),
  T(id="ideal-sterbegeld-original", gesellschaft="ideal-leben", anbieter="IDEAL", produkt="IDEAL SterbeGeld", tarif="original", stufe="premium", quelle=IDEAL_SRC, k=ideal("original")),
  T(id="cosmosdirekt-sterbegeld", gesellschaft="cosmos-leben", anbieter="CosmosDirekt", produkt="Sterbegeldversicherung", tarif="CRS.85", stufe="premium", quelle=COS_SRC, k=cos()),
+ T(id="huk-sterbegeld", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Sterbegeldversicherung", tarif="Sterbegeld", stufe="premium", quelle=HUKS_SRC, k=huks()),
+ T(id="bayerische-sterbegeld", gesellschaft="die-bayerische-lebensversicherung-ag", anbieter="Die Bayerische", produkt="Sterbegeldversicherung", tarif="ohne Gesundheitsfragen (25L00)", stufe="premium", quelle=BYS_SRC, k=bys()),
+ T(id="wgv-sterbegeld", gesellschaft="wgv-leben", anbieter="WGV", produkt="Sterbegeldversicherung", tarif="Sterbegeld", stufe="premium", quelle=WGVS_SRC, k=wgvs()),
+ T(id="hannoversche-sterbegeld-basis", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Sterbegeldversicherung", tarif="L 6-Basis", stufe="basis", quelle=HANS_SRC, k=hans("basis")),
+ T(id="hannoversche-sterbegeld-plus", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Sterbegeldversicherung", tarif="L 6-Plus", stufe="komfort", quelle=HANS_SRC, k=hans("plus")),
+ T(id="hannoversche-sterbegeld-exklusiv", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Sterbegeldversicherung", tarif="L 6-Exklusiv", stufe="premium", quelle=HANS_SRC, k=hans("exklusiv")),
 ]
 
 def wandle(k):
