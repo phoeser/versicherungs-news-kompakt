@@ -188,6 +188,41 @@ def vght():
      "transparenz_verstaendlich": ("gut", None, "mit Beispielen"),
     }
 
+HUKT_SRC = dict(url="https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_tierhalterhaftpflicht.pdf",
+               dokument="HUK-COBURG Tierhalterhaftpflicht AVB THV 2020 (HS21120T, Stand 12.2026)", stand="2026-12", abgerufen="2026-12-16")
+def hukt():
+    return {
+     "mietsach_immobilie": (True, "A 2.2.11", None),
+     "mietsach_beweglich": (True, "A 2.2.12", "SB 250 €"),
+     "fremdhueter": (True, "A 2.1.3", "nicht gewerbsmäßig"),
+     "welpen": (True, "A 2.1.2", "bis 1 Jahr"),
+     "deckschaden_ungewollt": (True, "A 2.2.3", None),
+     "deckschaden_gewollt": (True, "A 2.2.3", None),
+     "flurschaden": (True, "A 2.2.4", None),
+     "leinenzwang": (True, "A 2.1.1 b", None),
+     "hundesport": (True, "A 2.2.7; A 2.2.10", None),
+     "forderungsausfall": (True, "A 2.2.5", "durch fremde Hunde, Pferde"),
+     "allmaehlichkeit": (False, None, NG),
+     "gefaelligkeit": (False, None, NG),
+     "tierarzt_fremd": (False, None, NG),
+     "deckungssumme": (15, "A 1.2", None),
+     "mietsach_summe": (U, "A 2.2.11", "keine eigene Summe?"),
+     "ausland": (60, "A 2.2.2", "Europa unbegrenzt, sonst 5 Jahre"),
+     "selbstbeteiligung": (0, "A 2.2.12 c", "allgemein keine SB genannt?"),
+     "listenhunde": (False, "A 3.1 b", "bestimmte Hunde ausgeschlossen?"),
+     "vorsatz_dritter": (O, None, "nicht geprüft"),
+     "haftung_angehoerige": (False, "A 2.3.2", "ausgeschlossen"),
+     "nutztier": (False, None, NG),
+     "innovationsklausel": (True, "A 2.2.15", None),
+     "besserstellung": (True, "A 2.2.16", "GDV-Musterbedingungen"),
+     "kuendigungsverzicht": (False, None, NG),
+     "vorsorge": (True, "A 3.2", "bis 1 Mio. €"),
+     "mehrere_hunde": (O, None, "nicht geregelt"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk"),
+     "transparenz_uebersicht": (False, None, "keine Leistungsübersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="alte-leipziger-tierhalter-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al(False)),
  T(id="alte-leipziger-tierhalter-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al(True)),
@@ -198,6 +233,7 @@ TARIFE = [
  T(id="bayerische-tierhalter-komfort", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="Die Bayerische", produkt="Hundehalterhaftpflicht THV 2025", tarif="Komfort", stufe="komfort", quelle=BYT_SRC, k=byt(False)),
  T(id="bayerische-tierhalter-prestige", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="Die Bayerische", produkt="Hundehalterhaftpflicht THV 2025", tarif="Prestige", stufe="premium", quelle=BYT_SRC, k=byt(True)),
  T(id="vgh-tierhalter-hund", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Hundehalterhaftpflicht", tarif="Hundehalterhaftpflicht", stufe="komfort", quelle=VGHT_SRC, k=vght()),
+ T(id="huk-tierhalter-hund", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Tierhalterhaftpflicht (Hund)", tarif="THV 2020", stufe="komfort", quelle=HUKT_SRC, k=hukt()),
 ]
 
 def wandle(k):
