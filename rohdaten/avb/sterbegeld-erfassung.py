@@ -6,6 +6,7 @@ import json, sys, os
 O = None
 def T(**k): return k
 NA = (O, None, "nicht angegeben")
+NG = "im Bedingungswerk nicht geregelt"
 
 def basis(**kw):
     """Alle Kriterien offen, dann die angegebenen Werte setzen; Transparenz-Standard."""
@@ -77,19 +78,29 @@ def ruv():
      ueberschuss=(True, P, "erhöht das garantierte Sterbegeld"),
      transparenz_uebersicht=(True, None, "Eckdaten auf der Produktseite"))
 
-HM_SRC = dict(url="https://hansemerkur.de/sterbegeldversicherung",
-              dokument="HanseMerkur Senior Care: Produktseite hansemerkur.de", stand="2026", abgerufen="2026-12-16")
+HM_SRC = dict(url="https://k.hansemerkur.de/resource/blob/333360/cd80854983845697ea0b448e6567335a/allgemeine-versicherungsbedingungen-avb--data.pdf",
+              dokument="HanseMerkur Senior Care: AVB Private Sterbegeldversicherung (06.2026) und Produktseite hansemerkur.de/sterbegeldversicherung", stand="2026-06", abgerufen="2026-12-16")
 def hm():
-    P = "Produktseite"
+    P = "AVB 06.2026"; W = "Produktseite"
     return basis(
-     unfall_sofort=(True, P, "keine Wartezeit bei Unfalltod"),
-     ohne_gesundheitsfragen=(True, P, None),
-     versicherungssumme=(20000, P, None), mindestsumme=(3000, P, None),
-     eintrittsalter=(80, P, "40 bis 80 Jahre"),
-     beitragsende_alter=(85, P, None),
-     beitragspause=(True, P, "Beitragsbefreiung ganz/teilweise oder Herabsetzung?"),
-     ueberschuss=(True, P, "Verrechnung mit dem Beitrag"),
-     schnelle_auszahlung=(True, P, "direkt nach Einreichen der Sterbeurkunde?"),
+     unfall_sofort=(True, P + " § 1", "volle Summe auch in den ersten 36 Monaten"),
+     staffel_wartezeit=(True, P + " § 1", "gezahlte Beiträge"),
+     unfall_doppelt=(False, P, NG), weltweit=(True, P + " § 15", "weltweit, Sanktionen ausgenommen"),
+     ueberfuehrung=(False, P, NG), bestattungsservice=(False, P, NG), pflege_vorziehen=(False, P, NG),
+     ohne_gesundheitsfragen=(True, W, None),
+     versicherungssumme=(20000, W, None), mindestsumme=(3000, W, None),
+     eintrittsalter=(80, W, "40 bis 80 Jahre"),
+     wartezeit=(36, P + " § 1", None),
+     beitragsende_alter=(85, W, None),
+     suizid_karenz=(O, None, "im Bedingungswerk nicht geregelt?"),
+     krieg_passiv=(False, P + " § 2", "nur bei Überraschung im Ausland bis 28 Tage nach Kriegsbeginn"),
+     terror=(True, P + " § 2", "Einschränkung nur bei Massenschäden mit Treuhänderbestätigung"),
+     abtretung_bestatter=(True, P + " § 5", "Bezugsrecht und Abtretung möglich, Bestatter nicht ausdrücklich?"),
+     beitragspause=(True, P + " § 9", "zinslose Stundung bis 6 Monate"),
+     erhoehung_ohne_gp=(False, P, NG),
+     ueberschuss=(True, P + " § 4", "Beitragsverrechnung, Schlussüberschuss ab 85"),
+     schnelle_auszahlung=(False, P + " § 6", "keine Frist"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"),
      transparenz_uebersicht=(True, None, "Eckdaten auf der Produktseite"))
 
 WUE_SRC = dict(url="https://www.wuerttembergische.de/zukunft/sterbegeldversicherung-bestattungsvorsorge/",
@@ -197,6 +208,38 @@ def hans(st):
      beitragspause=(True, P + " § 9", "zinslos bis 24 Monate"), erhoehung_ohne_gp=(True, P + " § 4", "Dynamik ohne neue Wartezeit?"),
      ueberschuss=(True, P + " § 18", None), schnelle_auszahlung=(False, P + " § 10", "keine Frist"),
      transparenz_ein_werk=(True, None, "ein Bedingungswerk für alle Tarife"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+IRS_SRC = dict(url="https://interrisk.de/wMedia/docs/sterbegeld-downloads/versicherungsbedingungen/B98_pdf-12.25.18.pdf",
+               dokument="InterRisk Bedingungen Sterbegeld (kapitalbildende Lebensversicherung ohne Gesundheitsprüfung mit Unfalltod-Zusatz), B98 12.2025", stand="2025-12", abgerufen="2026-12-16")
+def irs():
+    P = "B98"
+    return basis(
+     unfall_sofort=(True, P + " § 1", "Tod binnen eines Jahres nach dem Unfall"), staffel_wartezeit=(True, P + " § 1", "eingezahlte Beiträge"),
+     unfall_doppelt=(False, P, NG), weltweit=(False, P + " § 2", "Auslandsreisen bis 45 Tage, 90 Tage je Jahr"),
+     ueberfuehrung=(True, P + " § 2", "bis 5.000 € Europa, 10.000 € außereuropäisch"), bestattungsservice=(False, P, "nur Kostenerstattung Überführung"),
+     ohne_gesundheitsfragen=(True, P, "ohne Gesundheitsprüfung"), pflege_vorziehen=(False, P, NG),
+     wartezeit=(12, P + " § 1", "Einmalbeitrag 6 Monate"), suizid_karenz=(O, None, "keine Karenz im Bedingungswerk genannt?"),
+     krieg_passiv=(True, P + " § 5", "passiver Aufenthalt außerhalb Deutschlands"), terror=(False, P + " § 5", "ABC-Einsatz nur Rückkaufswert"),
+     keine_vorerkrankung_ausschluss=(True, P, "kein Ausschluss"),
+     abtretung_bestatter=(True, P + " § 12", "Bezugsrecht und Abtretung möglich?"),
+     beitragspause=(False, P, "nur Beitragsfreistellung"), erhoehung_ohne_gp=(False, P, NG),
+     ueberschuss=(True, P + " § 3", "verzinsliche Ansammlung"), schnelle_auszahlung=(False, P, "keine Frist"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk mit Zusatzversicherung"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+GOS_SRC = dict(url="https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bl/bedingungen_3/216805.pdf",
+               dokument="Gothaer Sterbegeldversicherung AVB 216805 (Stand 07.24, Version 16.12.2024)", stand="2024-07", abgerufen="2026-12-16")
+def gos():
+    P = "AVB 216805"
+    return basis(
+     unfall_sofort=(True, P + " § 3", None), staffel_wartezeit=(True, P + " § 3", "gezahlte Beiträge"),
+     unfall_doppelt=(False, P, NG), weltweit=(O, None, NG), ueberfuehrung=(False, P, NG), bestattungsservice=(False, P, NG),
+     ohne_gesundheitsfragen=(True, P + " § 1", "ohne Gesundheitsprüfung"), pflege_vorziehen=(False, P, NG),
+     keine_vorerkrankung_ausschluss=(True, P, "kein Ausschluss geregelt"),
+     wartezeit=(24, P + " § 3", "zwei Versicherungsjahre"), mindestsumme=(1500, P + " § 8", "Mindestsumme bei Herabsetzung?"),
+     suizid_karenz=(24, P + " § 4", None),
+     krieg_passiv=(True, P + " § 4", "Ausland ohne aktive Beteiligung"), terror=(True, P + " § 4", "Begrenzung nur bei ABC-Einsatz gegen Vielzahl mit Treuhänder?"),
+     abtretung_bestatter=(True, P + " Teil B § 5/6", "Bezugsrecht und Abtretung möglich?"),
+     beitragspause=(True, P + " § 9", "Stundung bis 12 Monate gegen Zinsen"), erhoehung_ohne_gp=(False, P, NG),
+     ueberschuss=(True, P + " § 5", None), schnelle_auszahlung=(False, P, "keine Frist"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk (Teil A/B)"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
 TARIFE = [
  T(id="allianz-sterbegeld-bestattungsschutzbrief", gesellschaft="allianz-leben", anbieter="Allianz", produkt="BestattungsSchutzbrief", tarif="BestattungsSchutzbrief", stufe="premium", quelle=AZ_SRC, k=az()),
@@ -216,6 +259,8 @@ TARIFE = [
  T(id="hannoversche-sterbegeld-basis", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Sterbegeldversicherung", tarif="L 6-Basis", stufe="basis", quelle=HANS_SRC, k=hans("basis")),
  T(id="hannoversche-sterbegeld-plus", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Sterbegeldversicherung", tarif="L 6-Plus", stufe="komfort", quelle=HANS_SRC, k=hans("plus")),
  T(id="hannoversche-sterbegeld-exklusiv", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Sterbegeldversicherung", tarif="L 6-Exklusiv", stufe="premium", quelle=HANS_SRC, k=hans("exklusiv")),
+ T(id="interrisk-sterbegeld", gesellschaft="interrisk-lebensversicherung", anbieter="InterRisk", produkt="Sterbegeldversicherung", tarif="ohne Gesundheitsprüfung (B98)", stufe="premium", quelle=IRS_SRC, k=irs()),
+ T(id="gothaer-sterbegeld", gesellschaft="gothaer-leben-ag", anbieter="BarmeniaGothaer", produkt="Gothaer Sterbegeldversicherung", tarif="Sterbegeld", stufe="premium", quelle=GOS_SRC, k=gos()),
 ]
 
 def wandle(k):
