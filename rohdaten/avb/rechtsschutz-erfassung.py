@@ -312,6 +312,43 @@ def vghr(p):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+ADV_SRC = dict(url="https://www.advocard.de/files/userdata/content/pdf/arb/advocard_allgemeine-rechtsschutzbedingungen.pdf",
+               dokument="ADVOCARD Allgemeine Rechtsschutzbedingungen (ARB 2026) + Produktseite advocard.de/360-grad/", stand="2026", abgerufen="2026-12-16")
+def advocard():
+    return {
+     "arbeitsrecht": (True, "§ 2 b", None),
+     "aufhebungsvertrag": (True, "§ 2 b", "bis 1.000 €"),
+     "sozialrecht_widerspruch": (True, "§ 2 f", None),
+     "steuerrecht_vorgericht": (True, "§ 2 e", None),
+     "verwaltungsrecht": (True, "§ 2 g bb", None),
+     "vorsatz_straf": (False, "Produktseite", "Spezial-Straf-RS nur im Gewerbeprodukt"),
+     "opferschutz": (True, "§ 2 l", None),
+     "familie_erbe": (True, "§ 2 k", "Beratung bis 1.000 €"),
+     "internet": (True, "Produktseite", "Identitätsmissbrauch, Rufschädigung im Netz"),
+     "urheberrecht": (False, "§ 3 (2) d", "ausgeschlossen"),
+     "mediation": (True, "§ 5 a", None),
+     "weltweit": (True, "Produktseite", "weltweit ohne zeitliche Begrenzung"),
+     "deckungssumme": (999999999, "Produktseite", "unbegrenzt in Europa, sonst 1 Mio. €"),
+     "strafkaution": (999999999, "Produktseite", "unbegrenzt in Europa"),
+     "ausland_summe": (1000000, "Produktseite", None),
+     "selbstbeteiligung": (O, None, "im Antrag wählbar, Höhe nicht veröffentlicht"),
+     "wartezeit": (3, "Produktseite", "Verkehr ohne Wartezeit"),
+     "baurisiko": (False, "§ 3", "ausgeschlossen"),
+     "kapitalanlage": (False, "§ 3", "nur Standard-Ausnahmen"),
+     "vorvertraglich": (True, "§ 4 a", "bei lückenlosem Wechsel"),
+     "kostenminderung": (True, "§ 5 (3) b aa", "nur übliche Quote bei Vergleich?"),
+     "scheidung": (True, "Produktseite", "Scheidungsverfahren bis 2.000 €, 1 Jahr Wartezeit"),
+     "telefonberatung": (True, "§ 2 n", "telefonisch und online"),
+     "innovationsklausel": (O, None, "nicht gefunden"),
+     "wartezeit_verzicht": (O, None, "nicht gefunden"),
+     "stichentscheid": (True, "§ 3 a (2)", None),
+     "sb_rueckstufung": (True, "§ 9 G", "150 € sinkt bis 0 € nach 7 Jahren"),
+     "kuendigungsverzicht": (True, "§ 13", "erst nach 2 Fällen in 12 Monaten"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk für alle Bausteine"),
+     "transparenz_uebersicht": (False, None, "keine Leistungsübersicht als PDF"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-rechtsschutz-basis", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Grundschutz", stufe="komfort", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-rechtsschutz-plus", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="mit Rechtsschutz PLUS", stufe="premium", quelle=HUK_SRC, k=huk(True)),
@@ -328,6 +365,7 @@ TARIFE = [
  T(id="bgv-rechtsschutz-exklusiv", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Rechtsschutzversicherung", tarif="Exklusiv", stufe="premium", quelle=BGV_SRC, k=bgvr()),
  T(id="vgh-rechtsschutz-pbv", gesellschaft="orag-rechtsschutz", anbieter="VGH", produkt="Rechtsschutz Privat, Beruf und Verkehr", tarif="Privat, Beruf und Verkehr", stufe="komfort", quelle=VGH_SRC, k=vghr(False)),
  T(id="vgh-rechtsschutz-plus", gesellschaft="orag-rechtsschutz", anbieter="VGH", produkt="Rechtsschutz Privat, Beruf und Verkehr", tarif="mit RechtsschutzPlus", stufe="premium", quelle=VGH_SRC, k=vghr(True)),
+ T(id="advocard-rechtsschutz-360-privat", gesellschaft="advocard-rs", anbieter="ADVOCARD", produkt="ADVOCARD-360°-PRIVAT", tarif="Privat, Beruf, Verkehr", stufe="premium", quelle=ADV_SRC, k=advocard()),
 ]
 
 def wandle(k):
