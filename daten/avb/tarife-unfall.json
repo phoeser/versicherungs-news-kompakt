@@ -4250,6 +4250,494 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "wuerttembergische-unfall-kompakt",
+   "gesellschaft": "wurttembergische-versicherung",
+   "anbieter": "Württembergische",
+   "produkt": "Unfallversicherung",
+   "tarif": "Kompakt",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/gesundheit/unfallversicherung/",
+    "dokument": "Württembergische AUB Kompakt 4042, Komfort 4043, Premium 4044 (Stand 01.06.2026) + Tarifvergleich wuerttembergische.de",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "5.2.4",
+     "hinweis": "Borreliose und FSME ausdrücklich"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "5.2.4",
+     "hinweis": "nur bei nicht nur geringfügigen Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "1.4.2",
+     "hinweis": "ohne Menisken und Bandscheiben"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "5.2.1",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": false,
+     "fundstelle": "5.1.1",
+     "hinweis": "Unfälle durch Schlaganfall ausgeschlossen (Produktseite abweichend)"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "5.1.1",
+     "hinweis": "Bewusstseinsstörungen und Krampfanfälle ausgeschlossen"
+    },
+    "vergiftung": {
+     "wert": false,
+     "fundstelle": "1.4.6; 5.2.5",
+     "hinweis": "nur Kinder unter 14"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "1.4.1; 1.4.4",
+     "hinweis": "inkl. tauchtypischer Schäden"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "5.2.6",
+     "hinweis": "nur organisch bedingt"
+    },
+    "organe": {
+     "wert": false,
+     "fundstelle": "2.2.1.2.2.1",
+     "hinweis": "innere Organe nicht in der Gliedertaxe"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "2.2.5",
+     "hinweis": "bei Schwerstverletzungen"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "5.1.4",
+     "hinweis": "Piloten ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "5.1.3",
+     "hinweis": "14 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "2.2.1"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "2.2.1.2.2.1"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "2.2.1.2.2.1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 18,
+     "fundstelle": "2.2.1.1.2"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 18,
+     "fundstelle": "2.2.1.1.3"
+    },
+    "bergungskosten": {
+     "wert": 75000,
+     "fundstelle": "Tarifvergleich"
+    },
+    "kosmetik": {
+     "wert": 75000,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "inkl. Tattoos"
+    },
+    "reha": {
+     "wert": 0,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "nicht versichert"
+    },
+    "mitwirkung": {
+     "wert": 25,
+     "fundstelle": "3.2"
+    },
+    "alkohol": {
+     "wert": 0,
+     "fundstelle": "5.1.1",
+     "hinweis": "Bewusstseinsstörung durch Alkohol nicht versichert"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "10.2",
+     "hinweis": "Kündigungsrechte nach Leistungsfall"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "2.4.1",
+     "hinweis": "neue Kinder und Ehepartner für 1 Jahr"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "11.6.1",
+     "hinweis": "bis 18. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "eigenes vollständiges Bedingungswerk je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich auf wuerttembergische.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wuerttembergische-unfall-komfort",
+   "gesellschaft": "wurttembergische-versicherung",
+   "anbieter": "Württembergische",
+   "produkt": "Unfallversicherung",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/gesundheit/unfallversicherung/",
+    "dokument": "Württembergische AUB Kompakt 4042, Komfort 4043, Premium 4044 (Stand 01.06.2026) + Tarifvergleich wuerttembergische.de",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "5.2.4",
+     "hinweis": "Borreliose und FSME ausdrücklich"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "5.2.4",
+     "hinweis": "nur bei nicht nur geringfügigen Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "1.4.2",
+     "hinweis": "ohne Menisken und Bandscheiben"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "5.2.1",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "5.1.1"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "5.1.1",
+     "hinweis": "inkl. Epilepsie"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "1.4.6; 5.2.5",
+     "hinweis": "Gase und Nahrungsmittel"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "1.4.1; 1.4.4",
+     "hinweis": "inkl. tauchtypischer Schäden"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "5.2.6",
+     "hinweis": "nur organisch bedingt"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "2.2.1.2.2.1",
+     "hinweis": "Niere, Milz"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "2.2.5",
+     "hinweis": "bei Schwerstverletzungen"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "5.1.4",
+     "hinweis": "Piloten ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "5.1.3",
+     "hinweis": "21 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "2.2.1"
+    },
+    "gliedertaxe_hand": {
+     "wert": 70,
+     "fundstelle": "2.2.1.2.2.1"
+    },
+    "gliedertaxe_auge": {
+     "wert": 55,
+     "fundstelle": "2.2.1.2.2.1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 21,
+     "fundstelle": "2.2.1.1.2"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 21,
+     "fundstelle": "2.2.1.1.3"
+    },
+    "bergungskosten": {
+     "wert": 100000,
+     "fundstelle": "Tarifvergleich"
+    },
+    "kosmetik": {
+     "wert": 100000,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "inkl. Tattoos"
+    },
+    "reha": {
+     "wert": 5000,
+     "fundstelle": "Tarifvergleich"
+    },
+    "mitwirkung": {
+     "wert": 50,
+     "fundstelle": "3.2"
+    },
+    "alkohol": {
+     "wert": 2,
+     "fundstelle": "5.1.1",
+     "hinweis": "2,0 ‰, am Steuer 1,1 ‰"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "2.3.1",
+     "hinweis": "Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "10.2",
+     "hinweis": "Kündigungsrechte nach Leistungsfall"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "2.4.1",
+     "hinweis": "neue Kinder und Ehepartner für 1 Jahr"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "11.6.1",
+     "hinweis": "bis 18. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "eigenes vollständiges Bedingungswerk je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich auf wuerttembergische.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wuerttembergische-unfall-premium",
+   "gesellschaft": "wurttembergische-versicherung",
+   "anbieter": "Württembergische",
+   "produkt": "Unfallversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/gesundheit/unfallversicherung/",
+    "dokument": "Württembergische AUB Kompakt 4042, Komfort 4043, Premium 4044 (Stand 01.06.2026) + Tarifvergleich wuerttembergische.de",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "5.2.4",
+     "hinweis": "Borreliose und FSME ausdrücklich"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "5.2.4",
+     "hinweis": "nur bei nicht nur geringfügigen Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "1.4.2",
+     "hinweis": "inkl. Menisken, ohne Bandscheiben"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "5.2.1",
+     "hinweis": "wenn ein Unfall zu mehr als 50 % Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "5.1.1"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "5.1.1",
+     "hinweis": "inkl. Epilepsie"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "1.4.6; 5.2.5",
+     "hinweis": "Gase und Nahrungsmittel"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "1.4.1; 1.4.4",
+     "hinweis": "inkl. tauchtypischer Schäden"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "5.2.6",
+     "hinweis": "nur organisch bedingt"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "2.2.1.2.2.1",
+     "hinweis": "Niere, Milz, Lunge, Magen, Darm"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "2.2.5",
+     "hinweis": "bei Schwerstverletzungen"
+    },
+    "luftsport": {
+     "wert": true,
+     "fundstelle": "1.4.9",
+     "hinweis": "auch als Führer von Luftfahrzeugen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "5.1.3",
+     "hinweis": "28 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "2.2.1"
+    },
+    "gliedertaxe_hand": {
+     "wert": 80,
+     "fundstelle": "2.2.1.2.2.1"
+    },
+    "gliedertaxe_auge": {
+     "wert": 70,
+     "fundstelle": "2.2.1.2.2.1"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 30,
+     "fundstelle": "2.2.1.1.2"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 30,
+     "fundstelle": "2.2.1.1.3"
+    },
+    "bergungskosten": {
+     "wert": 250000,
+     "fundstelle": "Tarifvergleich"
+    },
+    "kosmetik": {
+     "wert": 250000,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "inkl. Tattoos"
+    },
+    "reha": {
+     "wert": 20000,
+     "fundstelle": "Tarifvergleich"
+    },
+    "mitwirkung": {
+     "wert": 75,
+     "fundstelle": "3.2"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "5.1.1",
+     "hinweis": "Grenze nur am Steuer (1,5 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "2.3.1",
+     "hinweis": "Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "2.3.2",
+     "hinweis": "bis 5 Jahre nach Vertragsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "10.2",
+     "hinweis": "Kündigungsrechte nach Leistungsfall"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "2.4.1",
+     "hinweis": "neue Kinder und Ehepartner für 1 Jahr"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "11.6.1",
+     "hinweis": "bis 18. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "eigenes vollständiges Bedingungswerk je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich auf wuerttembergische.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
