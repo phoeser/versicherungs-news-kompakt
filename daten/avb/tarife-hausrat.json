@@ -7296,6 +7296,510 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "signal-iduna-hausrat-pur",
+   "gesellschaft": "signal-iduna-allgemeine",
+   "anbieter": "SIGNAL IDUNA",
+   "produkt": "Hausratversicherung",
+   "tarif": "Pur",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://signal-iduna.de/content/dam/si-documents/5/53/hausrat-avb/versicherungsbedingungen_hausrat_premium.pdf.coredownload.inline.pdf",
+    "dokument": "SIGNAL IDUNA Versicherungsbedingungen Hausrat VHR 2018 Pur (5312005), Basis (5312105), Premium (5312205), Stand 03/2025; Tariftabelle signal-iduna.de/produkte/hausratversicherung",
+    "stand": "2025-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "bis 1.000 €"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "VHR 2018 Pur",
+     "hinweis": "einfacher Fahrraddiebstahl nicht geregelt, nur Einbruchdiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "einfacher_diebstahl": {
+     "wert": false,
+     "hinweis": "nicht versichert"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "phishing": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "hinweis": "nur geladene Beträge als Wertsachen"
+    },
+    "sengschaeden": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "rauch_russ": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Pur § 4",
+     "hinweis": "Fahrzeuge und Luftfahrzeuge"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "gefriergut": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "rueckreise": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "nur mit Zusatzbaustein"
+    },
+    "wertsachen": {
+     "wert": 11.5,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "75 € je m² (Referenz 100 m²)"
+    },
+    "bargeld": {
+     "wert": 500,
+     "fundstelle": "Tariftabelle"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 1.5,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "bis 1.000 €"
+    },
+    "aussenversicherung": {
+     "wert": 11.5,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "75 € je m²"
+    },
+    "aussen_dauer": {
+     "wert": 3,
+     "fundstelle": "Tariftabelle"
+    },
+    "hotelkosten": {
+     "wert": 100,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "75 € je Tag, 100 Tage"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 3.8,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "bis 2.500 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "bei korrekter Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Pur § 18 Nr. 7",
+     "hinweis": "GDV-Garantie (VHB 2016)"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "VHR 2018 Pur § 11 Nr. 1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHR 2018 Pur § 25",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "eigenes Bedingungswerk je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tariftabelle auf der Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "signal-iduna-hausrat-basis",
+   "gesellschaft": "signal-iduna-allgemeine",
+   "anbieter": "SIGNAL IDUNA",
+   "produkt": "Hausratversicherung",
+   "tarif": "Basis",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://signal-iduna.de/content/dam/si-documents/5/53/hausrat-avb/versicherungsbedingungen_hausrat_premium.pdf.coredownload.inline.pdf",
+    "dokument": "SIGNAL IDUNA Versicherungsbedingungen Hausrat VHR 2018 Pur (5312005), Basis (5312105), Premium (5312205), Stand 03/2025; Tariftabelle signal-iduna.de/produkte/hausratversicherung",
+    "stand": "2025-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "VHR 2018 Basis",
+     "hinweis": "einfacher Fahrraddiebstahl nicht geregelt, nur Einbruchdiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "einfacher_diebstahl": {
+     "wert": false,
+     "hinweis": "nicht versichert"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Basis § 5a",
+     "hinweis": "bis 500 €"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Basis § 5a",
+     "hinweis": "Skimming bis 500 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "bis 2.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "bis 2.000 €"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Basis § 4",
+     "hinweis": "Fahrzeuge und Luftfahrzeuge"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "gefriergut": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "rueckreise": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "nur mit Zusatzbaustein"
+    },
+    "wertsachen": {
+     "wert": 23.1,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "150 € je m²"
+    },
+    "bargeld": {
+     "wert": 2000,
+     "fundstelle": "Tariftabelle"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 23.1,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "150 € je m²"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "Tariftabelle"
+    },
+    "hotelkosten": {
+     "wert": 100,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "150 € je Tag, 100 Tage"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 15.4,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "bis 10.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "bei korrekter Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Basis § 18 Nr. 8",
+     "hinweis": "Innovationsgarantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Basis § 18 Nr. 7",
+     "hinweis": "GDV-Garantie (VHB 2016)"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "VHR 2018 Basis § 11 Nr. 1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHR 2018 Basis § 25",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "eigenes Bedingungswerk je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tariftabelle auf der Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "signal-iduna-hausrat-premium",
+   "gesellschaft": "signal-iduna-allgemeine",
+   "anbieter": "SIGNAL IDUNA",
+   "produkt": "Hausratversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://signal-iduna.de/content/dam/si-documents/5/53/hausrat-avb/versicherungsbedingungen_hausrat_premium.pdf.coredownload.inline.pdf",
+    "dokument": "SIGNAL IDUNA Versicherungsbedingungen Hausrat VHR 2018 Pur (5312005), Basis (5312105), Premium (5312205), Stand 03/2025; Tariftabelle signal-iduna.de/produkte/hausratversicherung",
+    "stand": "2025-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "VHR 2018 Premium",
+     "hinweis": "einfacher Fahrraddiebstahl nicht geregelt, nur Einbruchdiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Premium § 5a Nr. 3",
+     "hinweis": "nach Aufbruch, bis 1.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "auf dem Grundstück bis 5.000 €, Arbeitsplatz 1.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "Taschen- und Trickdiebstahl bis 1.000 €"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Premium § 5a",
+     "hinweis": "bis 1.000 €"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Premium § 5a",
+     "hinweis": "nach Diebstahl bis 1.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Premium § 4",
+     "hinweis": "Fahrzeuge und Luftfahrzeuge"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Tariftabelle"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Premium § 2 Nr. 1.10",
+     "hinweis": "ab 5.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "nur mit Zusatzbaustein"
+    },
+    "wertsachen": {
+     "wert": 76.9,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "500 € je m²"
+    },
+    "bargeld": {
+     "wert": 4000,
+     "fundstelle": "Tariftabelle"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 76.9,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "500 € je m²"
+    },
+    "aussen_dauer": {
+     "wert": 999,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "zeitlich unbegrenzt"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "500 € je Tag, 365 Tage"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 1000,
+     "fundstelle": "VHR 2018 Premium § 5a"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "unbegrenzt"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Tariftabelle",
+     "hinweis": "bei korrekter Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Premium § 18 Nr. 8",
+     "hinweis": "Innovationsgarantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Premium § 18 Nr. 7",
+     "hinweis": "GDV-Garantie (VHB 2016)"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "VHR 2018 Premium § 18 Nr. 9",
+     "hinweis": "Mehrleistungen des direkten Vorvertrags"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "VHR 2018 Premium § 11 Nr. 1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHR 2018 Premium § 25",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "eigenes Bedingungswerk je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tariftabelle auf der Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
