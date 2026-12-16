@@ -2253,6 +2253,146 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "concordia-zahn-plus",
+   "gesellschaft": "concordia-kranken",
+   "anbieter": "Concordia",
+   "produkt": "ZT/ZB + ZAHN PLUS",
+   "tarif": "ZAHN PLUS",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.concordia.de/fileadmin/user_upload/Website/Produkte/Gesundheit-Pflege/Kranken-und-Pflege/Zahn-Zusatz/Zahnaktion/KVu-501-2022-07.pdf",
+    "dokument": "Concordia Krankenversicherungs-AG, Tarif ZAHN PLUS (Ergänzung zu ZT/ZB), Teil III, KV u-501 2022-07",
+    "stand": "2022-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "ZAHN PLUS Ziff. 2.3",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "ZAHN PLUS Ziff. 2.3",
+     "hinweis": "Keramik bis Zahn 8"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "ZAHN PLUS Ziff. 2.2",
+     "hinweis": "Füllungen, Wurzel-, Parodontalbehandlung"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "ZAHN PLUS Ziff. 2.1"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "ZAHN PLUS Ziff. 2.4",
+     "hinweis": "KIG 1–2 bis 4.000 €"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "ZAHN PLUS Ziff. 2.4",
+     "hinweis": "bis 4.000 €, ohne Unfall-/Krankheitsvoraussetzung"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "ZAHN PLUS Ziff. 2.2/2.3",
+     "hinweis": "inkl. Knirscherschiene"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "ZAHN PLUS Ziff. 2.3/2.5",
+     "hinweis": "Augmentation, Sinuslift, Vollnarkose"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "ZAHN PLUS Ziff. 2",
+     "hinweis": "bis GOZ-Höchstsatz"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "ZAHN PLUS Ziff. 2.3",
+     "hinweis": "ZE ohne GKV-Nutzung 30 % Kürzung"
+    },
+    "ersatz_quote": {
+     "wert": 100,
+     "fundstelle": "ZAHN PLUS Ziff. 2.3",
+     "hinweis": "100 % der Restkosten nach GKV (und ZT)"
+    },
+    "behandlung_quote": {
+     "wert": 100,
+     "fundstelle": "ZAHN PLUS Ziff. 2.2",
+     "hinweis": "ohne Höchstbeträge"
+    },
+    "prophylaxe_betrag": {
+     "wert": 200,
+     "fundstelle": "ZAHN PLUS Ziff. 2.1"
+    },
+    "anfangsbegrenzung": {
+     "wert": 999999999,
+     "fundstelle": "ZAHN PLUS Ziff. 4",
+     "hinweis": "750/1.500/2.000 € in Jahr 1–3, ab Jahr 4 entfallen"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "ZAHN PLUS Ziff. 3",
+     "hinweis": "keine; Grundtarif ZT/ZB hat 8 Monate"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "ZAHN PLUS Ziff. 4"
+    },
+    "fehlende_zaehne": {
+     "wert": true,
+     "fundstelle": "ZAHN PLUS Ziff. 1/8",
+     "hinweis": "bis 4 fehlende Zähne, Erstversorgung wählbar"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "ZAHN PLUS Ziff. 8",
+     "hinweis": "nur angeratene/geplante Behandlung"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "fundstelle": "ZAHN PLUS Ziff. 7",
+     "pruefen": true,
+     "hinweis": "im Tarifteil nicht geregelt"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "ZAHN PLUS Ziff. 6",
+     "hinweis": "fehlender HKP ohne Auswirkung"
+    },
+    "ausland": {
+     "wert": null,
+     "fundstelle": "ZAHN PLUS Ziff. 2.3",
+     "pruefen": true,
+     "hinweis": "nur Kürzungsregel genannt"
+    },
+    "altersrueckstellungen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Ergänzungstarif zu ZT/ZB"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "IPID"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

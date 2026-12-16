@@ -266,6 +266,34 @@ def bay():
      beitragsfrei_bei_kind=(False, P + " C 4", "Beitrag nach Alter"),
      transparenz_ein_werk=(True, None, "Besondere Bedingungen, 6 Seiten"), transparenz_uebersicht=(True, None, "Highlightblatt"))
 
+CON_SRC = dict(url="https://www.concordia.de/fileadmin/user_upload/Website/Produkte/Gesundheit-Pflege/Kranken-und-Pflege/Zahn-Zusatz/Zahnaktion/KVu-501-2022-07.pdf",
+               dokument="Concordia Krankenversicherungs-AG, Tarif ZAHN PLUS (Ergänzung zu ZT/ZB), Teil III, KV u-501 2022-07", stand="2022-07", abgerufen="2026-12-16")
+def con():
+    P = "ZAHN PLUS Ziff."
+    return basis(
+     implantate=(True, P + " 2.3", "keine Anzahlbegrenzung"),
+     inlays=(True, P + " 2.3", "Keramik bis Zahn 8"),
+     zahnbehandlung=(True, P + " 2.2", "Füllungen, Wurzel-, Parodontalbehandlung"),
+     prophylaxe=(True, P + " 2.1", None),
+     kfo_kinder=(True, P + " 2.4", "KIG 1–2 bis 4.000 €"),
+     kfo_erwachsene=(True, P + " 2.4", "bis 4.000 €, ohne Unfall-/Krankheitsvoraussetzung"),
+     funktionsanalyse=(True, P + " 2.2/2.3", "inkl. Knirscherschiene"),
+     knochenaufbau=(True, P + " 2.3/2.5", "Augmentation, Sinuslift, Vollnarkose"),
+     goz_hoechstsatz=(False, P + " 2", "bis GOZ-Höchstsatz"),
+     ohne_gkv_vorleistung=(True, P + " 2.3", "ZE ohne GKV-Nutzung 30 % Kürzung"),
+     ersatz_quote=(100, P + " 2.3", "100 % der Restkosten nach GKV (und ZT)"),
+     behandlung_quote=(100, P + " 2.2", "ohne Höchstbeträge"),
+     prophylaxe_betrag=(200, P + " 2.1", None),
+     anfangsbegrenzung=(U, P + " 4", "750/1.500/2.000 € in Jahr 1–3, ab Jahr 4 entfallen"),
+     wartezeit=(0, P + " 3", "keine; Grundtarif ZT/ZB hat 8 Monate"),
+     unfall_ohne_grenze=(True, P + " 4", None),
+     fehlende_zaehne=(True, P + " 1/8", "bis 4 fehlende Zähne, Erstversorgung wählbar"),
+     laufende_behandlung_info=(True, P + " 8", "nur angeratene/geplante Behandlung"),
+     kuendigungsverzicht=(O, P + " 7", "im Tarifteil nicht geregelt?"),
+     kein_hkp_zwang=(True, P + " 6", "fehlender HKP ohne Auswirkung"),
+     ausland=(O, P + " 2.3", "nur Kürzungsregel genannt?"),
+     transparenz_ein_werk=(False, None, "Ergänzungstarif zu ZT/ZB"), transparenz_uebersicht=(False, None, "IPID"))
+
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
  T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
@@ -283,6 +311,7 @@ TARIFE = [
  T(id="wuerttembergische-zahn-zz90", gesellschaft="wurttembergische-kranken", anbieter="Württembergische", produkt="Zahn-Zusatzversicherung", tarif="Zahnersatz90 + Zahnbehandlung", stufe="komfort", quelle=WUE_SRC, k=wue(90)),
  T(id="wuerttembergische-zahn-zz100", gesellschaft="wurttembergische-kranken", anbieter="Württembergische", produkt="Zahn-Zusatzversicherung", tarif="Zahnersatz100 + Zahnbehandlung", stufe="premium", quelle=WUE_SRC, k=wue(100)),
  T(id="bayerische-zahn-komfort", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Zusatzversicherung Zahn", tarif="Zahn Komfort 2023", stufe="komfort", quelle=BAY_SRC, k=bay()),
+ T(id="concordia-zahn-plus", gesellschaft="concordia-kranken", anbieter="Concordia", produkt="ZT/ZB + ZAHN PLUS", tarif="ZAHN PLUS", stufe="premium", quelle=CON_SRC, k=con()),
 ]
 
 def wandle(k):
