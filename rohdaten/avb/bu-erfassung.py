@@ -237,6 +237,67 @@ def han(st):
      gutachten_kosten=(True, P + " § 12 Abs. 2, § 14 Abs. 2", None),
      transparenz_ein_werk=(True, None, "ein Bedingungswerk für alle Tarife"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+SL_SRC = dict(url="https://www.swisslife.de/content/dam/de/documents/49/8855.pdf",
+              dokument="Swiss Life Allgemeine Bedingungen selbstständige Berufsunfähigkeitsversicherung AVB_EV_SBU_2025_01 (SBU, SBU plus, SBU 4U)", stand="2025-01", abgerufen="2026-12-16")
+def sl():
+    P = "AVB_EV_SBU_2025_01"
+    return basis(
+     verzicht_abstrakte_verweisung=(True, P + " Ziff. 9.1", None),
+     prognose_6_monate=(True, P + " Ziff. 9.1", None),
+     au_klausel=(False, P + " Ziff. 9.5", "nur gegen Mehrbeitrag"),
+     pflege_bu=(True, P + " Ziff. 9.4", "ab Pflegegrad 2 bzw. 3 von 6 Verrichtungen"),
+     ausscheiden_beruf=(True, P + " Ziff. 11", "letzte Tätigkeit und Lebensstellung"),
+     nachversicherung_ereignis=(True, P + " Kapitel A/I", "Nachversicherungsgarantie; Grenzen nicht gelesen?"),
+     verlaengerung_ohne_gp=(True, P + " Kapitel J", "Verlängerungsoption; Details nicht gelesen?"),
+     weltweit=(True, P + " Ziff. 12.8", None),
+     wiedereingliederung=(True, P + " Ziff. 12.2.2–12.2.4", "Umschulungshilfe 1.500 €, Umorganisationshilfe, Reha bis 2.000 €"),
+     infektionsklausel=(True, P + " Ziff. 9.2", None),
+     bu_grad=(50, P + " Ziff. 9.1", None),
+     endalter=(O, None, "Annahmegrenze, nicht in den AVB"),
+     umorganisation_ma=(5, P + " Ziff. 10.1", "Verzicht bei weniger als 5 Mitarbeitern bzw. Akademikern"),
+     krieg_passiv=(True, P + " Ziff. 15", None),
+     terror=(True, P + " Ziff. 15", "Ausschluss nur ABC mit Massenwirkung"),
+     ruecktritt_frist=(5, P + " Ziff. 16.2.5", "10 Jahre bei Vorsatz/Arglist"),
+     keine_gefahrerhoehung=(True, P + " Ziff. 11", "Berufswechsel nicht anzeigepflichtig"),
+     nachpruefung_fair=(True, P + " Ziff. 14", "Lebensstellung wird berücksichtigt"),
+     stundung_pruefung=(True, P + " Ziff. 12.6", "auch während Gerichtsverfahren"),
+     beitragsstundung=(True, P + " Ziff. 8.4", "zinslos bis 24 Monate, Rechtsanspruch"),
+     befristung_anerkenntnis=(12, P + " Ziff. 13", "nur ausnahmsweise bis 12 Monate"),
+     entscheidung_frist=(True, P + " Ziff. 13", "10 Arbeitstage nach vollständigen Unterlagen"),
+     leistungsdynamik=(True, P + " Ziff. 12.2.5", "wählbar"),
+     beitragsdynamik=(True, P + " Ziff. 6", "wählbar"),
+     gutachten_kosten=(True, P + " Ziff. 16.1.1", None),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk für alle Varianten"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+AZ_SRC = dict(url="https://goa-eportale.allianz.de/E-F/ID0/E-FID0356Z0.pdf.open.pdf",
+              dokument="Allianz Selbstständige BerufsunfähigkeitsPolice, Versicherungsbedingungen E356 (EFIDA0356Z0)", stand="2026-12", abgerufen="2026-12-16")
+def az():
+    P = "E356"
+    return basis(
+     verzicht_abstrakte_verweisung=(True, P + " Ziff. 1.4 Abs. 1 c", None),
+     prognose_6_monate=(True, P + " Ziff. 1.4 Abs. 1 a", None),
+     rueckwirkend=(True, P + " Ziff. 6.1", "rückwirkend für die nachgewiesene Zeit"),
+     au_klausel=(False, P, "im gelesenen Teil nicht enthalten?"),
+     pflege_bu=(True, P + " Ziff. 1.4 Abs. 4", "ab Pflegegrad 2"),
+     ausscheiden_beruf=(True, P + " Ziff. 1.4 Abs. 3", None),
+     verlaengerung_ohne_gp=(True, P + " Ziff. 12.2", "Details nicht gelesen?"),
+     weltweit=(True, P + " Ziff. 1.6", None),
+     wiedereingliederung=(True, P + " Ziff. 1.3", "bis eine halbe Jahresrente"),
+     infektionsklausel=(True, P + " Ziff. 1.4 Abs. 2", None),
+     bu_grad=(50, P + " Ziff. 1.1", None),
+     endalter=(O, None, "Annahmegrenze, nicht in den AVB"),
+     umorganisation_ma=(10, P + " Ziff. 1.4 Abs. 1 f", "Verzicht bei weniger als 10 Mitarbeitern bzw. Akademikern"),
+     keine_arztanordnung=(True, P + " Ziff. 6.2", "Operationen unzumutbar"),
+     krieg_passiv=(True, P + " Ziff. 5 b", None),
+     terror=(True, P + " Ziff. 5 f/g", "uneingeschränkt bis 1.000 Betroffene"),
+     nachpruefung_fair=(False, P + " Ziff. 6.3", "neu erworbene Fähigkeiten zählen"),
+     stundung_pruefung=(True, P + " Ziff. 1.1 Abs. 2 b", "Nachzahlung bis 48 Monate"),
+     befristung_anerkenntnis=(0, P + " Ziff. 7", "ausdrücklicher Verzicht"),
+     entscheidung_frist=(True, P + " Ziff. 7", "2 Wochen nach vollständigen Unterlagen"),
+     leistungsdynamik=(False, P + " Ziff. 2.2.3", "nur Erhöhungsrecht bei sinkender Überschussrente"),
+     gutachten_kosten=(True, P + " Ziff. 6.1", None),
+     transparenz_ein_werk=(False, None, "Teile A/B/C"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="huk-bu-classic", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Berufsunfähigkeitsversicherung", tarif="Classic", stufe="basis", quelle=HUK_SRC, k=huk("classic")),
  T(id="huk-bu-premium", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Berufsunfähigkeitsversicherung", tarif="Premium Schutz", stufe="komfort", quelle=HUK_SRC, k=huk("premium")),
@@ -248,6 +309,8 @@ TARIFE = [
  T(id="hannoversche-bu-premium", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Berufsunfähigkeitsversicherung", tarif="Premium", stufe="basis", quelle=HAN_SRC, k=han("premium")),
  T(id="hannoversche-bu-plus", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Berufsunfähigkeitsversicherung", tarif="Premium-Plus", stufe="komfort", quelle=HAN_SRC, k=han("plus")),
  T(id="hannoversche-bu-exklusiv", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Berufsunfähigkeitsversicherung", tarif="Premium-Exklusiv", stufe="premium", quelle=HAN_SRC, k=han("exklusiv")),
+ T(id="swisslife-bu", gesellschaft="swiss-life-se", anbieter="Swiss Life", produkt="Selbstständige Berufsunfähigkeitsversicherung", tarif="SBU", stufe="komfort", quelle=SL_SRC, k=sl()),
+ T(id="allianz-bu", gesellschaft="allianz-leben", anbieter="Allianz", produkt="Selbstständige BerufsunfähigkeitsPolice", tarif="SBU (E356)", stufe="komfort", quelle=AZ_SRC, k=az()),
 ]
 
 def wandle(k):
