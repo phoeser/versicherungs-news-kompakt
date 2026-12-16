@@ -415,6 +415,36 @@ def hukz():
      beitragsfrei_bei_kind=(False, P + " 7", "6,50 € bis 20 Jahre"),
      transparenz_ein_werk=(False, None, "AVB Teil I/II plus Tarif Teil III"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+CONT_SRC = dict(url="https://www.continentale.de/documents/39054/16670191/continentale-kv-avb-zusatzversicherte-versicherungsbedingungen-2106.pdf/33481af8-ae36-c93f-1793-e8a73ddad364",
+               dokument="Continentale Krankenversicherung a.G., Musterbedingungen und Tarife für Zusatzversicherte, Tarif CEZP-U (Teil II)", stand="2026-11", abgerufen="2026-12-16")
+def cont():
+    P = "CEZP-U"
+    return basis(
+     implantate=(True, P + " B I 3 b", "max. sechs Implantate je Kiefer"),
+     inlays=(True, P + " B III 3", "als Zahnersatz 80/90 %"),
+     zahnbehandlung=(True, P + " B I 1", "Wurzel/Parodontose 100 %, Kompositfüllungen nur mit GKV-Leistung"),
+     prophylaxe=(True, P + " B I 2", None),
+     kfo_kinder=(False, P + " B I", "keine KFO-Leistung"),
+     kfo_erwachsene=(False, P + " B I", "keine KFO-Leistung"),
+     funktionsanalyse=(True, P + " B I 4", "nur im Zusammenhang mit Zahnersatz/Implantaten"),
+     knochenaufbau=(True, P + " B I 3 b / B III 3", "Augmentation nur bei Implantaten; Narkosen ausgeschlossen"),
+     goz_hoechstsatz=(False, P + " B I", "bis GOZ-Höchstsatz"),
+     ohne_gkv_vorleistung=(True, P + " B I 3 b", "ZE: 40 % fiktive GKV-Leistung angerechnet; Füllungen nur mit GKV-Leistung"),
+     ersatz_quote=(80, P + " B I 3 b", "80 %, mit 5 Jahren Vorsorgenachweis 90 % inkl. GKV; Regelversorgung 100 %"),
+     behandlung_quote=(100, P + " B I 1", None),
+     prophylaxe_betrag=(80, P + " B I 2", "inkl. Fissurenversiegelung"),
+     anfangsbegrenzung=(4000, P + " B II", "kumuliert 1.000/1.000/2.000/4.000 € (Kalenderjahre 1–4)"),
+     wartezeit=(8, P + " A 5", "Zahnbehandlung 3 Monate; Erlass mit Zahnbefund"),
+     unfall_ohne_grenze=(True, P + " A 5 / B II", None),
+     fehlende_zaehne=(O, None, "im Tarif nicht eigens geregelt"),
+     laufende_behandlung_info=(O, None, "nur über MB/KK § 2 (vor Beginn eingetretene Versicherungsfälle)"),
+     kuendigungsverzicht=(True, P + " A 1 f", "Verzicht auf ordentliches Kündigungsrecht"),
+     kein_hkp_zwang=(True, P + " Hinweis HKP", "Heil- und Kostenplan nur empfohlen"),
+     ausland=(True, P + " A 1 a/b", "Europa, außereuropäisch 3 Monate"),
+     altersrueckstellungen=(True, P + " C 1", "Beitrag nach Eintrittsalter (§ 8a MB/KK)?"),
+     beitragsfrei_bei_kind=(False, P + " C 1", "Kinder- und Jugendbeitrag"),
+     transparenz_ein_werk=(True, None, "MB/KK und Tarif in einem Heft"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
  T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
@@ -441,6 +471,7 @@ TARIFE = [
  T(id="envivas-zahn-zahnflex-l", gesellschaft="envivas-kranken", anbieter="Envivas", produkt="ZahnFlex", tarif="ZahnFlex.L", stufe="komfort", quelle=ENV_SRC, k=env("L")),
  T(id="vrk-zahn-start", gesellschaft="vrk-krankenversicherung-ag", anbieter="VRK", produkt="Zahn-Zusatzversicherung", tarif="ZZ Start", stufe="basis", quelle=VRKS_SRC, k=vrks()),
  T(id="huk-zahn-zz-pro90", gesellschaft="huk-coburg-kranken", anbieter="HUK-COBURG", produkt="Zahn-Zusatzversicherung", tarif="ZZ Pro90", stufe="premium", quelle=HUKZ_SRC, k=hukz()),
+ T(id="continentale-zahn-cezp", gesellschaft="continentale-kranken", anbieter="Continentale", produkt="Zahnzusatz CEZP", tarif="CEZP-U", stufe="premium", quelle=CONT_SRC, k=cont()),
 ]
 
 def wandle(k):
