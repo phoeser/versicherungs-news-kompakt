@@ -809,6 +809,49 @@ def lvm(p):
      "transparenz_verstaendlich": ("gut", None, "Sie-Ansprache, Begriffe mit Beispielen erklärt"),
     }
 
+# ---- Alte Leipziger Hausrat compact/classic/comfort (Deklarationsvergleich pp136 07.2023, Bedingungen SH 4.4 12.2023) ----
+AL_SRC = dict(url="https://www.alte-leipziger.de/deklarationsvergleich-hausrat-pp136.pdf",
+              dokument="Alte Leipziger Hausratversicherung: Kurzübersicht des Deckungsumfangs compact/classic/comfort (pp136, Stand 07.2023); Bedingungen Hausrat SH 4.4 (12.2023)", stand="2023-12", abgerufen="2026-12-16")
+def al(st):
+    i = ["compact", "classic", "comfort"].index(st)
+    L = lambda *a: a[i]; D = "Deklarationsvergleich pp136"
+    return {
+     "ueberspannung": (True, D, "Kurzschluss/Stromschwankungen " + L("nicht versichert", "bis 3.000 €", "bis zur VS")),
+     "fahrrad": (False, D, "nur mit Paket Fahrrad"),
+     "diebstahl_kfz": (i >= 1, D, L("nicht versichert", "EU/EFTA, ohne Nachtzeitklausel, 2 % der VS", "EU/EFTA, ohne Nachtzeitklausel, 2 % der VS")),
+     "einfacher_diebstahl": (True, D, L("Gartenmöbel, Wäsche, Spielgeräte je bis 1.000 €", "je bis 2.500 €", "Gartenmöbel bis 5.000 €, Wäsche und Spielgeräte bis zur VS")),
+     "trickdiebstahl": (i >= 1, D, L("nicht versichert", "bis 1.500 €", "bis 3.000 €")),
+     "phishing": (False, D, "nur mit Paket Cyber"),
+     "kartenmissbrauch": (i >= 1, D, L("nicht versichert", "bis 1.500 €", "bis 5.000 €")),
+     "sengschaeden": (i >= 1, D, None),
+     "rauch_russ": (i >= 1, D, None),
+     "anprall": (True, D, None),
+     "aquarium_wasserbett": (True, D, None),
+     "gefriergut": (i >= 1, D, "nach Stromausfall; Spaltenzuordnung in der Übersicht nicht eindeutig"),
+     "rueckreise": (True, D, L("bis 1.000 €", "bis 5.000 €", "bis zur VS") + ", ab 5.000 € Schaden"),
+     "elementar": (False, D, "weitere Naturgefahren nur sofern vereinbart"),
+     "wertsachen": (L(20, 40, 50), D, None),
+     "bargeld": (L(1000, 3000, 4000), D, None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (100, D, "Überspannung durch Blitz ohne eigene Grenze"),
+     "aussenversicherung": (L(10, 50, 100), D, None),
+     "aussen_dauer": (L(3, 12, 12), D, None),
+     "hotelkosten": (L(100, 200, 365), D, L("2 ‰", "2 ‰", "3 ‰") + " der VS je Tag"),
+     "diebstahl_kfz_summe": (L("entfaellt", 2, 2), D if i else None, "in % der VS" if i else None),
+     "grobe_fahrlaessigkeit": (100, D, "Herbeiführung des Versicherungsfalls ohne Grenze"),
+     "unterversicherungsverzicht": (False, D, L("nur bei Schäden bis 1.000 €", "nur bei Schäden bis 3.000 €", "nur bei Schäden bis 5.000 €")),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, None, "keine Selbstbeteiligung im Standard"),
+     "innovationsklausel": (True, D, None),
+     "mindeststandard_garantie": (True, D, "Leistungsgarantie GDV-Musterbedingungen, Mindeststandards Arbeitskreis"),
+     "besserstellung_vorversicherer": (i >= 1, D if i else None, L(NG, "Vorversicherungsgarantie", "Vorversicherungsgarantie, Best-Leistungs-Garantie")),
+     "umzug": (2, "Bedingungen SH 4.4", "alte Wohnung bis 2 Monate nach Umzugsbeginn"),
+     "kuendigungsverzicht": (False, "Bedingungen SH 4.4 Teil B", "Kündigungsrecht nach Versicherungsfall nicht abbedungen"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk mit Leistungsübersicht"),
+     "transparenz_uebersicht": (True, None, "Kurzübersicht des Deckungsumfangs pp136"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -864,6 +907,9 @@ TARIFE = [
  T(id="continentale-hausrat-top", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="CasaSecura Hausratversicherung", tarif="TOP", stufe="premium", quelle=CON_SRC, k=con("top")),
  T(id="lvm-hausrat-meineklassik", gesellschaft="lvm-sach", anbieter="LVM", produkt="Hausratversicherung", tarif="MeineKlassik", stufe="komfort", quelle=LVM_SRC, k=lvm(False)),
  T(id="lvm-hausrat-meinpremium", gesellschaft="lvm-sach", anbieter="LVM", produkt="Hausratversicherung", tarif="MeinPremium", stufe="premium", quelle=LVM_SRC, k=lvm(True)),
+ T(id="alte-leipziger-hausrat-compact", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hausratversicherung", tarif="compact", stufe="basis", quelle=AL_SRC, k=al("compact")),
+ T(id="alte-leipziger-hausrat-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hausratversicherung", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al("classic")),
+ T(id="alte-leipziger-hausrat-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hausratversicherung", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al("comfort")),
 ]
 
 def wandle(k):
