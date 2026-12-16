@@ -298,6 +298,72 @@ def az():
      gutachten_kosten=(True, P + " Ziff. 6.1", None),
      transparenz_ein_werk=(False, None, "Teile A/B/C"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+AL_SRC = dict(url="https://www.alte-leipziger.de/bedingungen-allgemeine-bedingungen-berufsunfaehigkeitsversicherung-pm2300.pdf",
+              dokument="Alte Leipziger Allgemeine Bedingungen für die Berufsunfähigkeitsversicherung Tarife BV10/BV11 (pm 2300)", stand="2026-01", abgerufen="2026-12-16")
+def al():
+    P = "pm 2300"
+    return basis(
+     verzicht_abstrakte_verweisung=(True, P + " § 8 Abs. 1", None),
+     prognose_6_monate=(True, P + " § 8 Abs. 1", None),
+     rueckwirkend=(True, P + " § 14 Abs. 1", "rückwirkend ab Eintritt"),
+     au_klausel=(True, P + " § 10", "4 Monate + Prognose bzw. 6 Monate, max. 24 Monate"),
+     pflege_bu=(True, P + " § 11", "ab Pflegegrad 2"),
+     ausscheiden_beruf=(True, P + " § 8 Abs. 7", None),
+     nachversicherung_ereignis=(True, P + " § 25 Abs. 2", "bis Alter 50"),
+     nachversicherung_rente=(500, P + " § 25 Abs. 2", "6.000 € Jahresrente je Ereignis"),
+     nachversicherung_ohne_anlass=(True, P + " § 25 Abs. 1", "Ausbaugarantie in 5 Jahren, bis Alter 40"),
+     verlaengerung_ohne_gp=(True, P + " § 26 Abs. 1", "bis 5 Jahre bei Anhebung der Regelaltersgrenze"),
+     weltweit=(True, P + " § 7 Abs. 8", None),
+     wiedereingliederung=(True, P + " § 7 Abs. 6, § 16 Abs. 4", "Reha bis 6.000 €, Starthilfe 6 Monatsrenten"),
+     infektionsklausel=(True, P + " § 8 Abs. 6", None),
+     bu_grad=(50, P + " § 8 Abs. 1", None),
+     endalter=(O, None, "Annahmegrenze, nicht in den AVB"),
+     umorganisation_ma=(5, P + " § 8 Abs. 3", "Verzicht bei weniger als 5 Mitarbeitern"),
+     rente_max=(3000, P + " § 25 Abs. 1", "36.000 € Jahresrente für Ausbau/Nachversicherung?"),
+     keine_arztanordnung=(True, P + " § 14 Abs. 4", "keine Operationen"),
+     krieg_passiv=(True, P + " § 12", "auch mandatierte Bundeswehreinsätze"),
+     terror=(True, P + " § 12", "begrenzte Ereignisse gedeckt"),
+     ruecktritt_frist=(5, P + " § 3 Abs. 6", "10 Jahre bei Vorsatz"),
+     keine_gefahrerhoehung=(True, P + " § 7 Abs. 8", "keine Meldepflicht"),
+     nachpruefung_fair=(False, P + " § 16 Abs. 1", "neu erworbene Kenntnisse zählen, Lebensstellung geschützt"),
+     stundung_pruefung=(True, P + " § 7 Abs. 7", "Nachzahlung bis 48 Raten"),
+     beitragsstundung=(True, P + " § 23", "Pause oder zinslose Stundung bis 24 Monate"),
+     befristung_anerkenntnis=(12, P + " § 15 Abs. 2", "einmalig, mit sachlichem Grund"),
+     entscheidung_frist=(True, P + " § 15 Abs. 1", "8 Arbeitstage"),
+     leistungsdynamik=(True, P + " § 7 Abs. 1", "wählbar"),
+     beitragsdynamik=(True, P + " § 9", "im Anhang geregelt?"),
+     gutachten_kosten=(True, P + " § 14 Abs. 2", None),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(True, None, "Highlights mit Fundstellen (pv401)"))
+
+SI_SRC = dict(url="https://partner-dok.signal-iduna.de/content/dam/si-documents/2/23/23196xx.pdf.coredownload.inline.pdf",
+              dokument="SIGNAL IDUNA SI WorkLife EXKLUSIV-PLUS, Allgemeine Bedingungen Berufsunfähigkeit", stand="2026-01", abgerufen="2026-12-16")
+def si():
+    P = "SI WorkLife 01.2026"
+    return basis(
+     verzicht_abstrakte_verweisung=(True, P + " § 2 Abs. 1", None),
+     prognose_6_monate=(True, P + " § 2 Abs. 1", None),
+     rueckwirkend=(False, P + " § 16", "nicht ausdrücklich geregelt?"),
+     au_klausel=(False, P, "im gelesenen Teil nicht enthalten?"),
+     pflege_bu=(True, P + " § 2 Abs. 13–16", "2 Verrichtungen"),
+     ausscheiden_beruf=(True, P + " § 2 Abs. 11", None),
+     weltweit=(True, P + " § 1 Abs. 8", None),
+     wiedereingliederung=(True, P + " § 13", "bis 12 Monatsrenten, max. 12.000 €"),
+     infektionsklausel=(True, P + " § 2 Abs. 12", None),
+     bu_grad=(50, P + " § 2 Abs. 1", None),
+     endalter=(O, None, "Annahmegrenze, nicht in den AVB"),
+     umorganisation_ma=(10, P + " § 2 Abs. 2", "Verzicht bei weniger als 10 Mitarbeitern"),
+     krieg_passiv=(True, P + " § 8 Abs. 2 a", None),
+     terror=(True, P + " § 8 Abs. 2 f", "Ausschluss nur ABC mit Massenwirkung"),
+     ruecktritt_frist=(5, P + " § 9 Abs. 16", "10 Jahre bei Vorsatz/Arglist"),
+     nachpruefung_fair=(False, P + " § 15 Abs. 2", "neu erworbene Fähigkeiten zählen"),
+     stundung_pruefung=(True, P + " § 1 Abs. 7", None),
+     beitragsstundung=(True, P + " § 21 Abs. 1", "zinslos bis 24 Monate"),
+     befristung_anerkenntnis=(12, P + " § 12 Abs. 3", "einmalig im Einzelfall"),
+     entscheidung_frist=(True, P + " § 12 Abs. 2", "5 Arbeitstage"),
+     leistungsdynamik=(True, P + " § 1 Abs. 1", "wählbar"),
+     gutachten_kosten=(True, P + " § 10 Abs. 2", None),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="huk-bu-classic", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Berufsunfähigkeitsversicherung", tarif="Classic", stufe="basis", quelle=HUK_SRC, k=huk("classic")),
  T(id="huk-bu-premium", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Berufsunfähigkeitsversicherung", tarif="Premium Schutz", stufe="komfort", quelle=HUK_SRC, k=huk("premium")),
@@ -311,6 +377,8 @@ TARIFE = [
  T(id="hannoversche-bu-exklusiv", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Berufsunfähigkeitsversicherung", tarif="Premium-Exklusiv", stufe="premium", quelle=HAN_SRC, k=han("exklusiv")),
  T(id="swisslife-bu", gesellschaft="swiss-life-se", anbieter="Swiss Life", produkt="Selbstständige Berufsunfähigkeitsversicherung", tarif="SBU", stufe="komfort", quelle=SL_SRC, k=sl()),
  T(id="allianz-bu", gesellschaft="allianz-leben", anbieter="Allianz", produkt="Selbstständige BerufsunfähigkeitsPolice", tarif="SBU (E356)", stufe="komfort", quelle=AZ_SRC, k=az()),
+ T(id="alteleipziger-bu-bv10", gesellschaft="alte-leipziger-leben", anbieter="Alte Leipziger", produkt="Berufsunfähigkeitsversicherung", tarif="BV10", stufe="premium", quelle=AL_SRC, k=al()),
+ T(id="signal-bu-worklife-exklusiv-plus", gesellschaft="signal-iduna-lebensversicherung-a-g", anbieter="SIGNAL IDUNA", produkt="SI WorkLife", tarif="EXKLUSIV-PLUS", stufe="premium", quelle=SI_SRC, k=si()),
 ]
 
 def wandle(k):
