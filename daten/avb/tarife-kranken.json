@@ -303,6 +303,154 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "muenchener-verein-bestensgesund-premium",
+   "gesellschaft": "munchener-verein-krankenversicherung",
+   "anbieter": "Münchener Verein",
+   "produkt": "BestensGesund",
+   "tarif": "Premium SB 0",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.muenchener-verein.de/fileadmin/mediadb/Homepage/07-Uebergreifend/10-AVB/BestensGesund/KK2026_Bedingungen_MuenchenerVerein_Krankheitskostenvoll-und-Krankenhaustagegeldversicherung.pdf",
+    "dokument": "Münchener Verein Krankenversicherung a.G., BestensGesund Premium (Tarife 895/896/897), Formular 1004032/00, Stand 05/2026",
+    "stand": "2026-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "BestensGesund Premium",
+     "hinweis": "keine Primärarzt-Regel"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "BestensGesund Premium A.1 a",
+     "hinweis": "bei Honorarvereinbarung"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "BestensGesund Premium A.3 g",
+     "hinweis": "max. 2.000 € je Jahr"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "BestensGesund Premium A.3 b",
+     "hinweis": "100 %, keine Sitzungsgrenze"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "BestensGesund Premium A.3 f",
+     "hinweis": "„insbesondere“; über 1.000 € 100 % nur über Hilfsmittelservice"
+    },
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "BestensGesund Premium A.5 b",
+     "hinweis": "Ein-/Zweibettzimmer 100 %"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "BestensGesund Premium A.5 c"
+    },
+    "reha_ahb": {
+     "wert": true,
+     "fundstelle": "BestensGesund Premium A.6",
+     "hinweis": "mit Zusage"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "BestensGesund Premium A.3 f",
+     "hinweis": "600 € in 2 Jahren; LASIK 5.000 € in 60 Monaten"
+    },
+    "ausland_weltweit": {
+     "wert": true,
+     "fundstelle": "BestensGesund Premium A.2 a",
+     "hinweis": "erste 6 Monate"
+    },
+    "palliativ_hospiz": {
+     "wert": true,
+     "fundstelle": "BestensGesund Premium A.3 k"
+    },
+    "zahnersatz_quote": {
+     "wert": 90,
+     "fundstelle": "BestensGesund Premium A.8 b",
+     "hinweis": "100 % bis 21"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "BestensGesund Premium A.8 g"
+    },
+    "zahnstaffel": {
+     "wert": 6000,
+     "fundstelle": "BestensGesund Premium A.8 j",
+     "hinweis": "1.500/3.000/4.500/6.000 € kumuliert"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "BestensGesund Premium A.10",
+     "hinweis": "Stufen 0/500/1.000 €"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "BestensGesund Premium A.3 a"
+    },
+    "wartezeit": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht im Tarifteil"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "BestensGesund Premium A.3",
+     "hinweis": "Grenzen bei Kinderwunsch, Verhütung"
+    },
+    "kur_versichert": {
+     "wert": true,
+     "fundstelle": "BestensGesund Premium A.4",
+     "hinweis": "Kurtagegeld 30 € bis 28 Tage"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": false,
+     "fundstelle": "BestensGesund Premium A.1 e",
+     "hinweis": "Beihilfe-Höchstbeträge plus 20 %"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "BestensGesund Premium A.11",
+     "hinweis": "Pauschalerstattung 1.000 € bei Leistungsfreiheit (SB 0)"
+    },
+    "beitragsentlastung": {
+     "wert": false,
+     "fundstelle": "BestensGesund Premium C.1",
+     "pruefen": true,
+     "hinweis": "nur separate Option erwähnt"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "fundstelle": "BestensGesund Premium A.10",
+     "hinweis": "nur Wechsel der SB-Stufe"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Bedingungen in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
