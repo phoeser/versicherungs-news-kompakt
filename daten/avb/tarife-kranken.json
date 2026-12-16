@@ -2076,6 +2076,307 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "inter-kranken-qualimed-basis",
+   "gesellschaft": "inter-kv-ag",
+   "anbieter": "INTER",
+   "produkt": "QualiMed",
+   "tarif": "QualiMed Basis 300",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://kvoptimal.de/wp-content/uploads/2017/10/AVB_Inter_Qualimed.pdf",
+    "dokument": "INTER Krankenversicherung AG, AVB Teil II Tarif INTER QualiMed Basis (QMB), Stand 01.09.2016, Fassung von kvoptimal.de",
+    "stand": "2016-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "QualiMed Basis Nr. 1.1",
+     "pruefen": true,
+     "hinweis": "keine Primärarzt-Regel genannt"
+    },
+    "ueber_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "QualiMed Basis Nr. 1.4",
+     "hinweis": "nur bis GOÄ/GOZ-Höchstsätze"
+    },
+    "heilpraktiker": {
+     "wert": false,
+     "fundstelle": "QualiMed Basis Nr. 1.1 k",
+     "hinweis": "nicht erstattungsfähig"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": false,
+     "fundstelle": "QualiMed Basis Nr. 1.1 j",
+     "hinweis": "100 %, max. 50 Sitzungen je Jahr"
+    },
+    "hilfsmittel_offen": {
+     "wert": false,
+     "fundstelle": "QualiMed Basis Nr. 1.1 i",
+     "hinweis": "100 % bis 300 €, sonst 80 %; Hörgeräte 1.500 € je Ohr"
+    },
+    "zimmer": {
+     "wert": "keins",
+     "fundstelle": "QualiMed Basis Nr. 1.2 b",
+     "hinweis": "nur nach Unfall in 24 Monaten"
+    },
+    "chefarzt": {
+     "wert": false,
+     "fundstelle": "QualiMed Basis Nr. 1.2 b",
+     "hinweis": "nur nach Unfall"
+    },
+    "reha_ahb": {
+     "wert": true,
+     "fundstelle": "QualiMed Basis Nr. 1.2 e",
+     "hinweis": "Anschlussrehabilitation 100 %"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "QualiMed Basis Nr. 1.1 i",
+     "hinweis": "150 € je 2 Jahre"
+    },
+    "ausland_weltweit": {
+     "wert": null,
+     "fundstelle": "QualiMed Basis Nr. 1.5",
+     "pruefen": true,
+     "hinweis": "Dauer in Teil I"
+    },
+    "palliativ_hospiz": {
+     "wert": false,
+     "fundstelle": "QualiMed Basis Nr. 1.1 l",
+     "hinweis": "SAPV nur mit Zusage, Hospiz nicht genannt"
+    },
+    "zahnersatz_quote": {
+     "wert": 70,
+     "fundstelle": "QualiMed Basis Nr. 1.3 d",
+     "hinweis": "Implantate ausgeschlossen"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "QualiMed Basis Nr. 1.3 a"
+    },
+    "zahnstaffel": {
+     "wert": 4000,
+     "fundstelle": "QualiMed Basis Nr. 1.3",
+     "hinweis": "1.000/2.000/3.000/4.000 € kumuliert"
+    },
+    "selbstbehalt": {
+     "wert": 300,
+     "fundstelle": "QualiMed Basis Nr. 2",
+     "hinweis": "Stufen 300/600/1.200 €"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "QualiMed Basis Nr. 1.1",
+     "pruefen": true,
+     "hinweis": "Heilmittel 90 %"
+    },
+    "wartezeit": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "Teil I nicht gelesen"
+    },
+    "keine_sonderausschluesse": {
+     "wert": false,
+     "fundstelle": "QualiMed Basis Nr. 1.1 k / 1.3 d",
+     "hinweis": "Heilpraktiker und Implantate ausgeschlossen"
+    },
+    "kur_versichert": {
+     "wert": true,
+     "fundstelle": "QualiMed Basis Nr. 1.1 m",
+     "hinweis": "ärztliche Leistungen bis 28 Tage alle 3 Jahre"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": false,
+     "fundstelle": "QualiMed Basis Nr. 1.1 h",
+     "hinweis": "90 %"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "Teil I § 4 Abs. 14 c",
+     "pruefen": true,
+     "hinweis": "Details in Teil I"
+    },
+    "beitragsentlastung": {
+     "wert": false,
+     "fundstelle": "QualiMed Basis Nr. 1.7",
+     "hinweis": "nur Beitragsbefreiung bei Elterngeld"
+    },
+    "optionsrecht": {
+     "wert": true,
+     "fundstelle": "QualiMed Basis Nr. 3",
+     "hinweis": "Upgrade in Exklusiv/Premium nach 3/5/10 Jahren ohne Prüfung"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Teil I plus Teil II"
+    },
+    "transparenz_uebersicht": {
+     "wert": false
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "barmenia-kranken-einsa-prima",
+   "gesellschaft": "barmenia-kv-ag",
+   "anbieter": "Barmenia",
+   "produkt": "einsA",
+   "tarif": "einsA prima 300",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.krankenkassen.de/download/tarif-vollversicherung-versicherungsbedingungen/14/einsprima.pdf",
+    "dokument": "Barmenia Krankenversicherung AG, Tarif einsA prima, K 4604 0123, Stand 01.01.2023 (mit MB/KK 09, TB/KK 13), Fassung von krankenkassen.de",
+    "stand": "2023-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": false,
+     "fundstelle": "einsA prima Ziff. 1.1 a",
+     "hinweis": "Facharzt ohne Überweisung 75 %"
+    },
+    "ueber_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "einsA prima Ziff. 1.1 a",
+     "hinweis": "nur im GOÄ-Gebührenrahmen"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "einsA prima Ziff. 1.1 b",
+     "hinweis": "75 %, max. 1.000 € je Jahr"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "einsA prima Ziff. 1.1 f",
+     "pruefen": true,
+     "hinweis": "75 %, keine Sitzungsgrenze genannt"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "einsA prima Ziff. 1.1 h",
+     "hinweis": "75 %, lebenserhaltende 100 %"
+    },
+    "zimmer": {
+     "wert": "keins",
+     "hinweis": "Wahlleistungen nicht versichert"
+    },
+    "chefarzt": {
+     "wert": false,
+     "hinweis": "nicht versichert"
+    },
+    "reha_ahb": {
+     "wert": false,
+     "fundstelle": "einsA prima Ziff. 1.12 b",
+     "hinweis": "AHB nicht als Leistung genannt"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "einsA prima Ziff. 1.1 h",
+     "hinweis": "150 € je Sehhilfe, alle 2 Jahre"
+    },
+    "ausland_weltweit": {
+     "wert": true,
+     "fundstelle": "einsA prima Ziff. 4.11",
+     "hinweis": "außereuropäisch unbegrenzt unter Voraussetzungen"
+    },
+    "palliativ_hospiz": {
+     "wert": true,
+     "fundstelle": "einsA prima Ziff. 1.7/1.8",
+     "hinweis": "bis GKV-Höhe"
+    },
+    "zahnersatz_quote": {
+     "wert": 75,
+     "fundstelle": "einsA prima Ziff. 1.3 c"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "einsA prima Ziff. 1.3 a"
+    },
+    "zahnstaffel": {
+     "wert": 15000,
+     "fundstelle": "einsA prima Ziff. 1.3 c",
+     "hinweis": "7.500 € in Jahr 1–3, ab Jahr 4 7.500 € je Jahr"
+    },
+    "selbstbehalt": {
+     "wert": 300,
+     "fundstelle": "einsA prima Ziff. 1.11",
+     "hinweis": "Stufen 300/600/1.200 €"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "einsA prima Ziff. 1.1 a",
+     "hinweis": "beim Primärarzt; Facharzt direkt 75 %"
+    },
+    "wartezeit": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht im Tarif genannt"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "einsA prima Ziff. 1.1 h",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kur_versichert": {
+     "wert": true,
+     "fundstelle": "einsA prima Ziff. 1.5",
+     "hinweis": "Genesungskur, sonstige Kur alle 2 Jahre"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": false,
+     "fundstelle": "einsA prima Ziff. 1.1 g",
+     "hinweis": "75 % bis 2.000 € je Jahr"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "einsA prima Ziff. 3",
+     "hinweis": "nach TB/KK 13"
+    },
+    "beitragsentlastung": {
+     "wert": false,
+     "fundstelle": "einsA prima Ziff. 1.12",
+     "hinweis": "nur Beitragsfreiheit bei Pflegegrad 4/5, Elterngeld"
+    },
+    "optionsrecht": {
+     "wert": true,
+     "fundstelle": "einsA prima Ziff. 2.31",
+     "hinweis": "nach 3, 5, 7 Jahren und bei Ereignissen"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarif plus MB/KK und TB/KK"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Kurzübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
