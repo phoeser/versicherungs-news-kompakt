@@ -139,6 +139,48 @@ def vgh(st):
      "transparenz_verstaendlich": ("mittel", None, "Erläuterungen im Bedingungswerk"),
     }
 
+ARAG_SRC = dict(url="https://www.arag.de/assets/document/arag-bedingungen-haushalt-schutz.pdf",
+               dokument="ARAG Haushalt-Schutz 2021, Informationen und Bedingungen mit Leistungsübersicht (HSB Hausrat 2021, A 001a)", stand="2025-07", abgerufen="2026-12-16")
+def arag(st):
+    i = ["basis", "komfort", "premium"].index(st); KP = i >= 1
+    L = lambda a, b, c: [a, b, c][i]
+    return {
+     "ueberspannung": (True, "B 2.3", None),
+     "fahrrad": (False, None, "nur mit ARAG Fahrraddiebstahl-Schutz"),
+     "diebstahl_kfz": (KP, "B 3.2.4", "Einbruch in Kfz/Wassersportfahrzeug in Deutschland" if KP else "nur Komfort und Premium"),
+     "einfacher_diebstahl": (KP, "B 3.4.2, 3.4.4", L(None, "Garteninventar, Wäsche, Kinderwagen bis 5.000 €", "Garteninventar, Wäsche, Kinderwagen bis 10.000 €")),
+     "trickdiebstahl": (KP, "B 3.4.8", L(None, "bis 5.000 €", "bis 10.000 €")),
+     "phishing": (KP, "B 3.5.6", L(None, "bis 5.000 €", "bis 10.000 €")),
+     "kartenmissbrauch": (KP, "B 3.5.5", L(None, "bis 5.000 €", "bis 10.000 €")),
+     "sengschaeden": (KP, "B 2.10", None),
+     "rauch_russ": (True, "B 2.6", None),
+     "anprall": (True, "B 2.7", None),
+     "aquarium_wasserbett": (True, "B 4.2.1", None),
+     "gefriergut": (KP, "B 8.1", None),
+     "rueckreise": (True, "B 12.1.10", "Schaden über 5.000 €"),
+     "elementar": (False, "B 5.3", "nur soweit vereinbart"),
+     "wertsachen": (L(pz(30000), pz(50000), 100), "B 18.2 a", L("30.000 €", "50.000 €", "100.000 €")),
+     "bargeld": (L(2000, 5000, 10000), "B 18.2 b aa", None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (100, "B 2.3", "keine eigene Grenze"),
+     "aussenversicherung": (L(pz(20000), pz(30000), 100), "B 11.5", L("20.000 €", "30.000 €", "bis zur Versicherungssumme")),
+     "aussen_dauer": (L(3, 6, 24), "B 11.1", None),
+     "hotelkosten": (L(100, 150, 999), "B 12.1.3", L("250 € je Tag, insgesamt bis 25.000 €", "250 € je Tag, insgesamt bis 37.500 €", "solange erforderlich")),
+     "diebstahl_kfz_summe": (L("entfaellt", 5000, 10000), "B 3.2.4" if KP else None, None),
+     "grobe_fahrlaessigkeit": (L(pz(30000), 100, 100), "B 22", L("bis 30.000 € Schadenhöhe", "unbegrenzt", "unbegrenzt")),
+     "unterversicherungsverzicht": (True, "B 14.3", "im Quadratmetermodell"),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, None, "keine Selbstbeteiligung im Standard"),
+     "innovationsklausel": (True, "A 25", None),
+     "mindeststandard_garantie": (True, "A 24.1, 24.2", "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"),
+     "besserstellung_vorversicherer": (False, None, NG),
+     "umzug": (12, "B 16.2, 17.5.1", "Vorsorgeschutz beim Wohnungswechsel 12 Monate"),
+     "kuendigungsverzicht": (False, "A (Kündigung nach Versicherungsfall)", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "Basis, Komfort und Premium in einem Werk"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht mit Summen je Tarif"),
+     "transparenz_verstaendlich": ("gut", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -151,6 +193,9 @@ TARIFE = [
  T(id="vgh-hausrat-basis", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Hausratversicherung", tarif="Basispaket", stufe="basis", quelle=VGH_SRC, k=vgh("basis"), hinweis="Werte aus der Leistungsübersicht M1 1.060 (gültig ab 11.05.2024) und den Bedingungen FS 3.65."),
  T(id="vgh-hausrat-komfort", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Hausratversicherung", tarif="Komfortpaket", stufe="komfort", quelle=VGH_SRC, k=vgh("komfort"), hinweis="Werte aus der Leistungsübersicht M1 1.060 (gültig ab 11.05.2024) und den Bedingungen FS 3.65."),
  T(id="vgh-hausrat-premium", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Hausratversicherung", tarif="Premiumpaket", stufe="premium", quelle=VGH_SRC, k=vgh("premium"), hinweis="Werte aus der Leistungsübersicht M1 1.060 (gültig ab 11.05.2024) und den Bedingungen FS 3.65."),
+ T(id="arag-hausrat-basis", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Hausrat-Schutz", tarif="Basis", stufe="basis", quelle=ARAG_SRC, k=arag("basis")),
+ T(id="arag-hausrat-komfort", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Hausrat-Schutz", tarif="Komfort", stufe="komfort", quelle=ARAG_SRC, k=arag("komfort")),
+ T(id="arag-hausrat-premium", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Hausrat-Schutz", tarif="Premium", stufe="premium", quelle=ARAG_SRC, k=arag("premium")),
 ]
 
 def wandle(k):
