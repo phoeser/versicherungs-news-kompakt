@@ -2,7 +2,7 @@
 // Liest die öffentliche Versicherer-Datenbank (daten/versicherer.json) und stellt sie
 // über MCP (Streamable HTTP, zustandslos, JSON-Antworten) unter /mcp bereit.
 
-const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.4.0' };
+const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.5.0' };
 const PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const SITE = 'https://versicherungs-news-kompakt.de';
 const CACHE_MS = 10 * 60 * 1000;
@@ -261,10 +261,10 @@ const TOOLS_A = [
     inputSchema: { type: 'object', properties: {} } },
   { name: 'vnk_avb_kriterien', title: 'AVB-Check: Kriterienkatalog',
     description: 'Kriterienkatalog einer Sparte (z. B. Privathaftpflicht = phv): jedes Kriterium mit Frage, Gruppe, Gewicht, Punkteskala und Mindeststandard.',
-    inputSchema: { type: 'object', properties: { sparte: { type: 'string', description: 'z. B. "phv" oder "Privathaftpflicht"' } }, required: ['sparte'] } },
+    inputSchema: { type: 'object', properties: { sparte: { type: 'string', description: 'z. B. "phv", "Privathaftpflicht" oder "hausrat"' } }, required: ['sparte'] } },
   { name: 'vnk_avb_tarif', title: 'AVB-Check: ein Tarif im Detail',
-    description: 'Ein Tarif mit Score, Klasse, Rang, Gruppenwerten und allen Kriterien: Regelung, Punkte, Fundstelle in den AVB, Hinweis, Bedingungsstand und Link zum Originaldokument. Suche über Tarif-ID oder Freitext wie "ADAC Exklusiv" oder "HUK Classic".',
-    inputSchema: { type: 'object', properties: { tarif: { type: 'string' } }, required: ['tarif'] } },
+    description: 'Ein Tarif mit Score, Klasse, Rang, Gruppenwerten und allen Kriterien: Regelung, Punkte, Fundstelle in den AVB, Hinweis, Bedingungsstand und Link zum Originaldokument. Suche über Tarif-ID oder Freitext wie "ADAC Exklusiv" oder "HUK Classic" (Sparte über das Feld sparte oder im Freitext, z. B. "HUK Classic Hausrat").',
+    inputSchema: { type: 'object', properties: { tarif: { type: 'string' }, sparte: { type: 'string', description: 'optional, z. B. "phv" oder "hausrat"; bei gleichen Tarifnamen in mehreren Sparten angeben' } }, required: ['tarif'] } },
   { name: 'vnk_avb_suche', title: 'AVB-Check: Tarife filtern',
     description: 'Tarife einer Sparte nach Anbieter, Mindestscore, Klasse und erfüllten Kriterien filtern, z. B. alle Privathaftpflicht-Tarife mit Forderungsausfall auch bei Vorsatz und Mallorca-Deckung, oder alle Tarife der HUK. Kriterien als IDs (siehe vnk_avb_kriterien); erfüllt = Kriterium mit 100 Punkten bzw. bei Zahlen mindestens der angegebene Wert.',
     inputSchema: { type: 'object', properties: {
@@ -277,7 +277,7 @@ const TOOLS_A = [
       limit: { type: 'integer', minimum: 1, maximum: 200, default: 30 } } } },
   { name: 'vnk_avb_vergleich', title: 'AVB-Check: Tarife vergleichen',
     description: 'Stellt 2 bis 5 Tarife Kriterium für Kriterium nebeneinander (Regelung, Punkte, Fundstelle) und markiert, wo sie sich unterscheiden.',
-    inputSchema: { type: 'object', properties: { tarife: { type: 'array', items: { type: 'string' }, minItems: 2, maxItems: 5 }, nur_unterschiede: { type: 'boolean', default: true } }, required: ['tarife'] } },
+    inputSchema: { type: 'object', properties: { tarife: { type: 'array', items: { type: 'string' }, minItems: 2, maxItems: 5 }, nur_unterschiede: { type: 'boolean', default: true }, sparte: { type: 'string', description: 'optional, z. B. "phv" oder "hausrat"; bei gleichen Tarifnamen in mehreren Sparten angeben' } }, required: ['tarife'] } },
   { name: 'vnk_avb_rangliste', title: 'AVB-Check: Rangliste',
     description: 'Beste Tarife einer Sparte nach VNK-Bedingungsscore oder nach einer Gruppe (umfang, summen, ausschluesse, kunde, transparenz). Vorläufige Bewertungen werden gekennzeichnet; mit nur_final=true nur Tarife mit Klasse.',
     inputSchema: { type: 'object', properties: {
@@ -292,11 +292,11 @@ TOOLS.push(...TOOLS_A);
 
 const avbSparte = (A, s) => { const q = norm(s || 'phv'); return A.sparten.find(x => x.id === q || norm(x.name) === q || norm(x.name).includes(q)); };
 const alleTarife = A => A.sparten.flatMap(s => s.tarife.map(t => ({ t, s })));
-function findeTarif(A, ref) {
-  const q = norm(ref), L = alleTarife(A);
+function findeTarif(A, ref, sp) {
+  const q = norm(ref), s0 = sp ? avbSparte(A, sp) : null, L = alleTarife(A).filter(x => !s0 || x.s === s0);
   const ex = L.find(x => x.t.id === ref); if (ex) return ex;
   const words = q.split(/[\s\-]+/).filter(Boolean);
-  const score = x => { const h = norm(`${x.t.id} ${x.t.anbieter} ${x.t.produkt} ${x.t.tarif} ${x.s.name}`); return words.every(w => h.includes(w)) ? 100 - Math.abs(norm(x.t.tarif).length - q.length) * 0.01 : 0; };
+  const score = x => { const h = norm(`${x.t.id} ${x.t.anbieter} ${x.t.produkt} ${x.t.tarif} ${x.s.name}`); if (!words.every(w => h.includes(w))) return 0; const tw = norm(x.t.tarif).split(/[\s\-]+/).filter(Boolean); return 100 - tw.filter(w => !words.includes(w)).length - Math.abs(norm(x.t.tarif).length - q.length) * 0.01; };
   return L.map(x => [score(x), x]).filter(([p]) => p > 0).sort((a, b) => b[0] - a[0])[0]?.[1] || null;
 }
 const wertA = (k, e) => {
@@ -323,7 +323,7 @@ async function callToolA(name, args, env) {
       return { sparte: s.name, katalog_version: s.katalog_version, beschreibung: s.beschreibung, regeln: s.regeln, gruppen: s.gruppen, kriterien: s.kriterien };
     }
     case 'vnk_avb_tarif': {
-      const x = findeTarif(A, args.tarif || '');
+      const x = findeTarif(A, args.tarif || '', args.sparte);
       if (!x) return { fehler: `Kein Tarif zu "${args.tarif}" gefunden.`, tarife: alleTarife(A).map(({ t, s }) => `${t.id} (${t.anbieter} ${t.tarif}, ${s.name})`) };
       return { ...detailA(x.t, x.s), hinweis: HINWEIS_A };
     }
@@ -340,7 +340,7 @@ async function callToolA(name, args, env) {
       return { sparte: s.name, treffer: L.length, filter: args, tarife: L.slice(0, lim(30, 200)).map(t => ({ ...kurzA(t, s), erfuellt: Object.fromEntries([...(args.kriterien || []), ...Object.keys(args.mindestwerte || {})].map(id => [id, { regelung: wertA(ks[id], t.kriterien[id]), fundstelle: t.kriterien[id]?.fundstelle || null }])) })), hinweis: HINWEIS_A };
     }
     case 'vnk_avb_vergleich': {
-      const xs = (args.tarife || []).map(r => [r, findeTarif(A, r)]);
+      const xs = (args.tarife || []).map(r => [r, findeTarif(A, r, args.sparte)]);
       const fehlt = xs.filter(([, x]) => !x).map(([r]) => r);
       if (fehlt.length) return { fehler: `Nicht gefunden: ${fehlt.join(', ')}`, tarife: alleTarife(A).map(({ t }) => t.id) };
       const sp = new Set(xs.map(([, x]) => x.s.id));

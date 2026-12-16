@@ -10,7 +10,9 @@ const lies = p => JSON.parse(readFileSync(ROOT + p, 'utf8'));
 const schreib = (p, s) => { mkdirSync(ROOT + p.replace(/[^/]+$/, ''), { recursive: true }); writeFileSync(ROOT + p, s); };
 
 const GES = Object.fromEntries(lies('daten/gesellschaften.json').gesellschaften.map(g => [g.id, g]));
-const SPARTEN = readdirSync(ROOT + 'daten/avb').filter(f => /^kriterien-.+\.json$/.test(f)).map(f => f.slice(10, -5));
+const REIHE = ['phv', 'hausrat', 'wohngebaeude', 'unfall', 'rechtsschutz', 'tierhalter', 'kfz', 'bu', 'risikoleben', 'kranken']; // Anzeigereihenfolge
+const SPARTEN = readdirSync(ROOT + 'daten/avb').filter(f => /^kriterien-.+\.json$/.test(f)).map(f => f.slice(10, -5))
+  .sort((a, b) => (REIHE.indexOf(a) + 1 || 99) - (REIHE.indexOf(b) + 1 || 99) || a.localeCompare(b));
 const ABDECKUNG_MIN = 0.9; // ab diesem Anteil erfasster Gewichte gibt es eine Klasse
 const STUFE = { basis: 'Basis-Tarif', komfort: 'Mittlerer Tarif', premium: 'Top-Tarif des Anbieters' };
 
@@ -205,7 +207,7 @@ const startSeite = (daten) => {
 </section>
 <div class="vsp-grid">
 ${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Bester Score: ${s.tarife[0]?.bewertung.score ?? '–'} (${esc(s.tarife[0] ? `${s.tarife[0].anbieter} ${s.tarife[0].tarif}` : '–')})</p></a>`).join('\n')}
-<div class="scard"><h2>Als Nächstes</h2><p>Hausrat, Wohngebäude, Unfall, Rechtsschutz, Tierhalter-Haftpflicht, Kfz; danach Berufsunfähigkeit, Risikoleben und Kranken.</p></div>
+<div class="scard"><h2>Als Nächstes</h2><p>Wohngebäude, Unfall, Rechtsschutz, Tierhalter-Haftpflicht, Kfz; danach Berufsunfähigkeit, Risikoleben und Kranken.</p></div>
 </div>
 <h2 id="methode">So bewerten wir</h2>
 <p>Jede Sparte hat einen Katalog von 30 bis 60 Kriterien in fünf Gruppen. Jedes Kriterium bekommt 0 bis 100 Punkte, gemessen an der besten Regelung im Markt; Referenz für den Marktstandard sind die GDV-Musterbedingungen. Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert.</p>
@@ -215,7 +217,7 @@ ${kat0.gruppen.map(g => `<tr><th scope="row">${esc(g.name)}</th><td class="num" 
 <div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Klasse</th><th scope="col">Score</th></tr></thead><tbody>
 ${kat0.klassen.map((c, i, a) => `<tr><th scope="row"><span class="avb-kl ${KL_CSS[c.name]}">${esc(c.name)}</span></th><td data-l="Score">${i === 0 ? `ab ${c.ab}` : i === a.length - 1 ? `unter ${a[i - 1].ab}` : `${c.ab} bis ${a[i - 1].ab - 1}`}</td></tr>`).join('\n')}
 </tbody></table></div>
-<p>Erfüllt ein Tarif einen Mindeststandard seiner Sparte nicht (in der Privathaftpflicht etwa mindestens 10 Mio. € Deckungssumme und eine Forderungsausfalldeckung), ist die Klasse höchstens „Solide“. Eine Klasse gibt es erst, wenn mindestens 90 % der gewichteten Kriterien erfasst sind; vorher heißt die Bewertung „vorläufig“.</p>
+<p>Erfüllt ein Tarif einen Mindeststandard seiner Sparte nicht (in der Privathaftpflicht etwa mindestens 10 Mio. € Deckungssumme und eine Forderungsausfalldeckung, in der Hausrat ein Unterversicherungsverzicht und ein zumindest teilweiser Verzicht auf Kürzung bei grober Fahrlässigkeit), ist die Klasse höchstens „Solide“. Eine Klasse gibt es erst, wenn mindestens 90 % der gewichteten Kriterien erfasst sind; vorher heißt die Bewertung „vorläufig“.</p>
 <p>Wir veröffentlichen keine Bedingungstexte, nur unsere Auswertung, kurze Fundstellen und den Link zum Dokument des Versicherers. Preise, Service und Finanzstärke fließen nicht ein; Solvenz- und Beschwerdequote stehen getrennt daneben. Fehler gefunden? Bitte über das <a href="../impressum/">Impressum</a> melden, Korrekturen erscheinen mit Datum.</p>
 <p class="meta vfoot">${esc(HINWEIS)} Alle Daten als <a href="../daten/avb.json">JSON</a>, Kriterien und Gewichte offen im <a href="https://github.com/phoeser/versicherungs-news-kompakt/tree/main/daten/avb">Repository</a>.</p>
 </main>
