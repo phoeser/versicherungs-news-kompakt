@@ -519,7 +519,7 @@
   {
    "id": "fortsetzung_tod",
    "gruppe": "kunde",
-   "frage": "Beitragsfreie Fortsetzung für Partner/Kinder nach Tod des Versicherungsnehmers",
+   "frage": "Beitragsfreie Fortsetzung für Partner/Kinder nach Tod des Versicherungsnehmers für mindestens 12 Monate (nur bis zur nächsten Beitragsfälligkeit = Marktstandard, zählt nicht)",
    "typ": "janein",
    "gewicht": 2
   },
