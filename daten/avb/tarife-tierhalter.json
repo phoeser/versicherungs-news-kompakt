@@ -1325,6 +1325,152 @@
      "hinweis": "mit Beispielen"
     }
    }
+  },
+  {
+   "id": "huk-tierhalter-hund",
+   "gesellschaft": "huk-coburg-allgemeine-versicherung",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Tierhalterhaftpflicht (Hund)",
+   "tarif": "THV 2020",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_tierhalterhaftpflicht.pdf",
+    "dokument": "HUK-COBURG Tierhalterhaftpflicht AVB THV 2020 (HS21120T, Stand 12.2026)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "A 2.2.11"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "A 2.2.12",
+     "hinweis": "SB 250 €"
+    },
+    "fremdhueter": {
+     "wert": true,
+     "fundstelle": "A 2.1.3",
+     "hinweis": "nicht gewerbsmäßig"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "A 2.1.2",
+     "hinweis": "bis 1 Jahr"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "A 2.2.3"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "A 2.2.3"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "A 2.2.4"
+    },
+    "leinenzwang": {
+     "wert": true,
+     "fundstelle": "A 2.1.1 b"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "A 2.2.7; A 2.2.10"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A 2.2.5",
+     "hinweis": "durch fremde Hunde, Pferde"
+    },
+    "allmaehlichkeit": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "gefaelligkeit": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "tierarzt_fremd": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "deckungssumme": {
+     "wert": 15,
+     "fundstelle": "A 1.2"
+    },
+    "mietsach_summe": {
+     "wert": 999999999,
+     "fundstelle": "A 2.2.11",
+     "pruefen": true,
+     "hinweis": "keine eigene Summe"
+    },
+    "ausland": {
+     "wert": 60,
+     "fundstelle": "A 2.2.2",
+     "hinweis": "Europa unbegrenzt, sonst 5 Jahre"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "A 2.2.12 c",
+     "pruefen": true,
+     "hinweis": "allgemein keine SB genannt"
+    },
+    "listenhunde": {
+     "wert": false,
+     "fundstelle": "A 3.1 b",
+     "pruefen": true,
+     "hinweis": "bestimmte Hunde ausgeschlossen"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "haftung_angehoerige": {
+     "wert": false,
+     "fundstelle": "A 2.3.2",
+     "hinweis": "ausgeschlossen"
+    },
+    "nutztier": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 2.2.15"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "A 2.2.16",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A 3.2",
+     "hinweis": "bis 1 Mio. €"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
