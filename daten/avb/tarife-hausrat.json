@@ -9172,6 +9172,517 @@
      "hinweis": "Sie-Ansprache, Begriffe mit Beispielen erklärt"
     }
    }
+  },
+  {
+   "id": "alte-leipziger-hausrat-compact",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Hausratversicherung",
+   "tarif": "compact",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.alte-leipziger.de/deklarationsvergleich-hausrat-pp136.pdf",
+    "dokument": "Alte Leipziger Hausratversicherung: Kurzübersicht des Deckungsumfangs compact/classic/comfort (pp136, Stand 07.2023); Bedingungen Hausrat SH 4.4 (12.2023)",
+    "stand": "2023-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Kurzschluss/Stromschwankungen nicht versichert"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nur mit Paket Fahrrad"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nicht versichert"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Gartenmöbel, Wäsche, Spielgeräte je bis 1.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nicht versichert"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nur mit Paket Cyber"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nicht versichert"
+    },
+    "sengschaeden": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "rauch_russ": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "gefriergut": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nach Stromausfall; Spaltenzuordnung in der Übersicht nicht eindeutig"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "bis 1.000 €, ab 5.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "weitere Naturgefahren nur sofern vereinbart"
+    },
+    "wertsachen": {
+     "wert": 20,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "bargeld": {
+     "wert": 1000,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Überspannung durch Blitz ohne eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 10,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "aussen_dauer": {
+     "wert": 3,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "hotelkosten": {
+     "wert": 100,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "2 ‰ der VS je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Herbeiführung des Versicherungsfalls ohne Grenze"
+    },
+    "unterversicherungsverzicht": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nur bei Schäden bis 1.000 €"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Leistungsgarantie GDV-Musterbedingungen, Mindeststandards Arbeitskreis"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "Bedingungen SH 4.4",
+     "hinweis": "alte Wohnung bis 2 Monate nach Umzugsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Bedingungen SH 4.4 Teil B",
+     "hinweis": "Kündigungsrecht nach Versicherungsfall nicht abbedungen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk mit Leistungsübersicht"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Kurzübersicht des Deckungsumfangs pp136"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "alte-leipziger-hausrat-classic",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Hausratversicherung",
+   "tarif": "classic",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.alte-leipziger.de/deklarationsvergleich-hausrat-pp136.pdf",
+    "dokument": "Alte Leipziger Hausratversicherung: Kurzübersicht des Deckungsumfangs compact/classic/comfort (pp136, Stand 07.2023); Bedingungen Hausrat SH 4.4 (12.2023)",
+    "stand": "2023-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Kurzschluss/Stromschwankungen bis 3.000 €"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nur mit Paket Fahrrad"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "EU/EFTA, ohne Nachtzeitklausel, 2 % der VS"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "je bis 2.500 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "bis 1.500 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nur mit Paket Cyber"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "bis 1.500 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nach Stromausfall; Spaltenzuordnung in der Übersicht nicht eindeutig"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "bis 5.000 €, ab 5.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "weitere Naturgefahren nur sofern vereinbart"
+    },
+    "wertsachen": {
+     "wert": 40,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "bargeld": {
+     "wert": 3000,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Überspannung durch Blitz ohne eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 50,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "2 ‰ der VS je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 2,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "in % der VS"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Herbeiführung des Versicherungsfalls ohne Grenze"
+    },
+    "unterversicherungsverzicht": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nur bei Schäden bis 3.000 €"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Leistungsgarantie GDV-Musterbedingungen, Mindeststandards Arbeitskreis"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Vorversicherungsgarantie"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "Bedingungen SH 4.4",
+     "hinweis": "alte Wohnung bis 2 Monate nach Umzugsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Bedingungen SH 4.4 Teil B",
+     "hinweis": "Kündigungsrecht nach Versicherungsfall nicht abbedungen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk mit Leistungsübersicht"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Kurzübersicht des Deckungsumfangs pp136"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "alte-leipziger-hausrat-comfort",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Hausratversicherung",
+   "tarif": "comfort",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.alte-leipziger.de/deklarationsvergleich-hausrat-pp136.pdf",
+    "dokument": "Alte Leipziger Hausratversicherung: Kurzübersicht des Deckungsumfangs compact/classic/comfort (pp136, Stand 07.2023); Bedingungen Hausrat SH 4.4 (12.2023)",
+    "stand": "2023-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Kurzschluss/Stromschwankungen bis zur VS"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nur mit Paket Fahrrad"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "EU/EFTA, ohne Nachtzeitklausel, 2 % der VS"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Gartenmöbel bis 5.000 €, Wäsche und Spielgeräte bis zur VS"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "bis 3.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nur mit Paket Cyber"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "bis 5.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nach Stromausfall; Spaltenzuordnung in der Übersicht nicht eindeutig"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "bis zur VS, ab 5.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "weitere Naturgefahren nur sofern vereinbart"
+    },
+    "wertsachen": {
+     "wert": 50,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "bargeld": {
+     "wert": 4000,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Überspannung durch Blitz ohne eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 100,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "3 ‰ der VS je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 2,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "in % der VS"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Herbeiführung des Versicherungsfalls ohne Grenze"
+    },
+    "unterversicherungsverzicht": {
+     "wert": false,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "nur bei Schäden bis 5.000 €"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Leistungsgarantie GDV-Musterbedingungen, Mindeststandards Arbeitskreis"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "Deklarationsvergleich pp136",
+     "hinweis": "Vorversicherungsgarantie, Best-Leistungs-Garantie"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "Bedingungen SH 4.4",
+     "hinweis": "alte Wohnung bis 2 Monate nach Umzugsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Bedingungen SH 4.4 Teil B",
+     "hinweis": "Kündigungsrecht nach Versicherungsfall nicht abbedungen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk mit Leistungsübersicht"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Kurzübersicht des Deckungsumfangs pp136"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
