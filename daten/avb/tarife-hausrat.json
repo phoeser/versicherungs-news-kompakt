@@ -3047,6 +3047,347 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "haftpflichtkasse-hausrat-einfach-besser",
+   "gesellschaft": "haftpflichtkasse",
+   "anbieter": "Haftpflichtkasse",
+   "produkt": "Hausratversicherung",
+   "tarif": "Einfach Besser",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.haftpflichtkasse.de/export/sites/default/.downloads/Verbraucherinformationen/Verbraucherinformationen-Hausrat-Stand.pdf",
+    "dokument": "Die Haftpflichtkasse Verbraucherinformationen Hausratversicherung (VHB 2016, Stand 01/2026) und Deckungsvergleich Einfach Besser/Einfach Komplett (25.02.2025)",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "fahrrad": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "auch E-Bikes, ohne Nachtzeitklausel"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "weltweit, inkl. Elektronik"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "Wäsche, Gartenmöbel, Spielgeräte bis 5 % der Versicherungssumme"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "auf dem Versicherungsgrundstück bis 3 % der Versicherungssumme"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "nicht versichert"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "nach Einbruch oder Raub bis 5 % der Versicherungssumme"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "Verrußung"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHB § 2"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "gefriergut": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Klausel 14.4"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "Einschluss gegen Beitrag möglich"
+    },
+    "wertsachen": {
+     "wert": 50,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "bargeld": {
+     "wert": 3000,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "fahrrad_summe": {
+     "wert": 15.4,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "bis 10.000 €"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 100,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "hotelkosten": {
+     "wert": 100,
+     "pruefen": true,
+     "fundstelle": "VHB § 8 Nr. 1 c",
+     "hinweis": "1 ‰ der Versicherungssumme je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 1300,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "2 % der Versicherungssumme"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "bis 100 % der Versicherungssumme"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Klausel 17"
+    },
+    "fahrrad_nachtzeit": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "ohne Nachtzeitklausel"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "nur Einfach Komplett"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "VHB § 11"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB 2016 mit Klauseln"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Deckungsvergleich je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "haftpflichtkasse-hausrat-einfach-komplett",
+   "gesellschaft": "haftpflichtkasse",
+   "anbieter": "Haftpflichtkasse",
+   "produkt": "Hausratversicherung",
+   "tarif": "Einfach Komplett",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.haftpflichtkasse.de/export/sites/default/.downloads/Verbraucherinformationen/Verbraucherinformationen-Hausrat-Stand.pdf",
+    "dokument": "Die Haftpflichtkasse Verbraucherinformationen Hausratversicherung (VHB 2016, Stand 01/2026) und Deckungsvergleich Einfach Besser/Einfach Komplett (25.02.2025)",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "fahrrad": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "auch E-Bikes, ohne Nachtzeitklausel"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "weltweit, inkl. Elektronik"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "Wäsche, Gartenmöbel, Spielgeräte bis 5 % der Versicherungssumme"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "auf dem Versicherungsgrundstück bis 3 % der Versicherungssumme"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "Phishing und Pharming bis 3.500 €"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "nach Einbruch oder Raub bis 5 % der Versicherungssumme"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "Verrußung"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHB § 2"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "gefriergut": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Klausel 14.4"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "Einschluss gegen Beitrag möglich"
+    },
+    "wertsachen": {
+     "wert": 100,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "bargeld": {
+     "wert": 3500,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "fahrrad_summe": {
+     "wert": 15.4,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "bis 10.000 €"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 100,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "hotelkosten": {
+     "wert": 100,
+     "pruefen": true,
+     "fundstelle": "VHB § 8 Nr. 1 c",
+     "hinweis": "1 ‰ der Versicherungssumme je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 1300,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "2 % der Versicherungssumme"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "bis 100 % der Versicherungssumme, auch bei Sicherheitsvorschriften"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Klausel 17"
+    },
+    "fahrrad_nachtzeit": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "ohne Nachtzeitklausel"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "Deckungsvergleich",
+     "hinweis": "Besitzstandsgarantie"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "VHB § 11"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB 2016 mit Klauseln"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Deckungsvergleich je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

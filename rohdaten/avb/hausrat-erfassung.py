@@ -223,6 +223,47 @@ def bay(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+HK_SRC = dict(url="https://www.haftpflichtkasse.de/export/sites/default/.downloads/Verbraucherinformationen/Verbraucherinformationen-Hausrat-Stand.pdf",
+               dokument="Die Haftpflichtkasse Verbraucherinformationen Hausratversicherung (VHB 2016, Stand 01/2026) und Deckungsvergleich Einfach Besser/Einfach Komplett (25.02.2025)", stand="2026-01", abgerufen="2026-12-16")
+def hk(komplett):
+    E = lambda a, b: a if komplett else b; DV = "Deckungsvergleich"
+    return {
+     "ueberspannung": (True, DV, None),
+     "fahrrad": (True, DV, "auch E-Bikes, ohne Nachtzeitklausel"),
+     "diebstahl_kfz": (True, DV, "weltweit, inkl. Elektronik"),
+     "einfacher_diebstahl": (True, DV, "Wäsche, Gartenmöbel, Spielgeräte bis 5 % der Versicherungssumme"),
+     "trickdiebstahl": (True, DV, "auf dem Versicherungsgrundstück bis 3 % der Versicherungssumme"),
+     "phishing": (E(True, False), DV, E("Phishing und Pharming bis 3.500 €", "nicht versichert")),
+     "kartenmissbrauch": (True, DV, "nach Einbruch oder Raub bis 5 % der Versicherungssumme"),
+     "sengschaeden": (True, DV, None),
+     "rauch_russ": (True, DV, "Verrußung"),
+     "anprall": (True, "VHB § 2", None),
+     "aquarium_wasserbett": (True, DV, None),
+     "gefriergut": (False, None, NG),
+     "rueckreise": (True, "Klausel 14.4", None),
+     "elementar": (False, DV, "Einschluss gegen Beitrag möglich"),
+     "wertsachen": (E(100, 50), DV, E("bis zur Versicherungssumme", None)),
+     "bargeld": (E(3500, 3000), DV, None),
+     "fahrrad_summe": (pz(10000), DV, "bis 10.000 €"),
+     "ueberspannung_summe": (100, DV, "keine eigene Grenze"),
+     "aussenversicherung": (100, DV, None),
+     "aussen_dauer": (12, DV, None),
+     "hotelkosten": (100, "VHB § 8 Nr. 1 c?", "1 ‰ der Versicherungssumme je Tag"),
+     "diebstahl_kfz_summe": (1300, DV, "2 % der Versicherungssumme"),
+     "grobe_fahrlaessigkeit": (100, DV, "bis 100 % der Versicherungssumme" + E(", auch bei Sicherheitsvorschriften", "")),
+     "unterversicherungsverzicht": (True, "Klausel 17", None),
+     "fahrrad_nachtzeit": (True, DV, "ohne Nachtzeitklausel"),
+     "selbstbehalt": (0, None, "keine Selbstbeteiligung im Standard"),
+     "innovationsklausel": (True, DV, None),
+     "mindeststandard_garantie": (True, DV, "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"),
+     "besserstellung_vorversicherer": (E(True, False), DV, E("Besitzstandsgarantie", "nur Einfach Komplett")),
+     "umzug": (2, "VHB § 11", None),
+     "kuendigungsverzicht": (False, "VHB", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (False, None, "VHB 2016 mit Klauseln"),
+     "transparenz_uebersicht": (True, None, "Deckungsvergleich je Tarif"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -242,6 +283,8 @@ TARIFE = [
  T(id="bayerische-hausrat-komfort", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Hausratversicherung 2025", tarif="Komfort", stufe="komfort", quelle=BAY_SRC, k=bay("komfort")),
  T(id="bayerische-hausrat-prestige", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Hausratversicherung 2025", tarif="Prestige", stufe="komfort", quelle=BAY_SRC, k=bay("prestige")),
  T(id="bayerische-hausrat-prestige-plus", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Hausratversicherung 2025", tarif="Prestige Plus", stufe="premium", quelle=BAY_SRC, k=bay("prestige-plus")),
+ T(id="haftpflichtkasse-hausrat-einfach-besser", gesellschaft="haftpflichtkasse", anbieter="Haftpflichtkasse", produkt="Hausratversicherung", tarif="Einfach Besser", stufe="komfort", quelle=HK_SRC, k=hk(False)),
+ T(id="haftpflichtkasse-hausrat-einfach-komplett", gesellschaft="haftpflichtkasse", anbieter="Haftpflichtkasse", produkt="Hausratversicherung", tarif="Einfach Komplett", stufe="premium", quelle=HK_SRC, k=hk(True)),
 ]
 
 def wandle(k):
