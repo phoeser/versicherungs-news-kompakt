@@ -6780,6 +6780,522 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "ruv-hausrat-classic",
+   "gesellschaft": "r-und-v-allgemeine-versicherung",
+   "anbieter": "R+V",
+   "produkt": "PrivatPolice Hausrat",
+   "tarif": "classic",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.ruv.de/dam/jcr:ad41bf3b-b039-43b4-ad19-ff70ae96e839/privatpolice-hausrat-leistungsuebersicht-oas.2026-06-09-09-48-25.pdf",
+    "dokument": "R+V PrivatPolice Hausrat, Leistungsübersicht (IdNr. 324181, 07/2026) und Leistungsvergleich classic/comfort/premium auf ruv.de/hausratversicherung",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Blitz und Überspannung"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "nur mit Zusatzbaustein Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "Gartengeräte, Kinderwagen, Waschmaschinen bis 500 €"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "nur mit Zusatzbaustein SicherOnline"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "bis 500 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Anprall von Luftfahrzeugen"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1.000 €"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 5.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "nur mit Zusatzbaustein Naturgefahren Plus"
+    },
+    "wertsachen": {
+     "wert": 30.8,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "200 € je m² (Referenz 100 m²)"
+    },
+    "bargeld": {
+     "wert": 1500,
+     "fundstelle": "Leistungsvergleich ruv.de"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 30.8,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "bis 20.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "Leistungsvergleich ruv.de"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "200 € je Tag, max. 200 Tage"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "Verzicht auf die Einrede, nicht bei Sicherheitsvorschriften"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bei korrekter Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "keine oder 150 € wählbar"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "Innovations-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "Leistungsgarantie gegenüber GDV-Musterbedingungen"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "eigene Verbraucherinformation je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsvergleich und Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ruv-hausrat-comfort",
+   "gesellschaft": "r-und-v-allgemeine-versicherung",
+   "anbieter": "R+V",
+   "produkt": "PrivatPolice Hausrat",
+   "tarif": "comfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.ruv.de/dam/jcr:ad41bf3b-b039-43b4-ad19-ff70ae96e839/privatpolice-hausrat-leistungsuebersicht-oas.2026-06-09-09-48-25.pdf",
+    "dokument": "R+V PrivatPolice Hausrat, Leistungsübersicht (IdNr. 324181, 07/2026) und Leistungsvergleich classic/comfort/premium auf ruv.de/hausratversicherung",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Blitz und Überspannung"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "nur mit Zusatzbaustein Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "unbegrenzt, Elektronik und Wertsachen bis 500 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "bis 2.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "bis 2.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "nur mit Zusatzbaustein SicherOnline"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "bis 2.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "bis 3.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Anprall von Luftfahrzeugen"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 2.000 €"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 5.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "nur mit Zusatzbaustein Naturgefahren Plus"
+    },
+    "wertsachen": {
+     "wert": 38.5,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "200 € je m², mind. 25.000 €"
+    },
+    "bargeld": {
+     "wert": 2000,
+     "fundstelle": "Leistungsvergleich ruv.de"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 46.2,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "bis 30.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Leistungsvergleich ruv.de"
+    },
+    "hotelkosten": {
+     "wert": 300,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "300 € je Tag, max. 300 Tage"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 65000,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "unbegrenzt, Elektronik 500 €"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "Verzicht auf die Einrede, nicht bei Sicherheitsvorschriften"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bei korrekter Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "keine oder 150 € wählbar"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "Innovations-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "Leistungsgarantie gegenüber GDV-Musterbedingungen"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "eigene Verbraucherinformation je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsvergleich und Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ruv-hausrat-premium",
+   "gesellschaft": "r-und-v-allgemeine-versicherung",
+   "anbieter": "R+V",
+   "produkt": "PrivatPolice Hausrat",
+   "tarif": "premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.ruv.de/dam/jcr:ad41bf3b-b039-43b4-ad19-ff70ae96e839/privatpolice-hausrat-leistungsuebersicht-oas.2026-06-09-09-48-25.pdf",
+    "dokument": "R+V PrivatPolice Hausrat, Leistungsübersicht (IdNr. 324181, 07/2026) und Leistungsvergleich classic/comfort/premium auf ruv.de/hausratversicherung",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Blitz und Überspannung"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "nur mit Zusatzbaustein Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "unbegrenzt, Elektronik und Wertsachen bis 1.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "unbegrenzt, auch Schule/Universität"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "bis 10.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "nur mit Zusatzbaustein SicherOnline"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "bis 5.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "unbegrenzt"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Anprall von Luftfahrzeugen"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 5.000 €"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 10.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "nur mit Zusatzbaustein Naturgefahren Plus"
+    },
+    "wertsachen": {
+     "wert": 38.5,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "200 € je m², mind. 25.000 €"
+    },
+    "bargeld": {
+     "wert": 5000,
+     "fundstelle": "Leistungsvergleich ruv.de"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 100,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "bis 100.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "Leistungsvergleich ruv.de"
+    },
+    "hotelkosten": {
+     "wert": 999,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "300 € je Tag bis zur Wiederbewohnbarkeit"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 65000,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "unbegrenzt, Elektronik 1.000 €"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "Verzicht auf die Einrede, nicht bei Sicherheitsvorschriften"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bei korrekter Wohnfläche"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "keine oder 150 € wählbar"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "Innovations-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "Leistungsgarantie gegenüber GDV-Musterbedingungen"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich ruv.de",
+     "hinweis": "Besitzstands-Garantie (Mehrleistungen des Vorvertrags)"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kuendigungsverzicht": {
+     "wert": null
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "eigene Verbraucherinformation je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsvergleich und Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
