@@ -3617,6 +3617,299 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "roland-rechtsschutz-komfort",
+   "gesellschaft": "roland-rechtsschutz",
+   "anbieter": "ROLAND",
+   "produkt": "Privat-, Berufs- und Verkehrs-Rechtsschutz",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.roland-rechtsschutz.de/privat/rechtsschutzversicherung/",
+    "dokument": "ROLAND Rechtsschutz Tarifkarten Starter/Komfort/Premium auf roland-rechtsschutz.de + Leistungsübersicht Top-Rechtsschutz W 1331 10.2023 (ARB 2024, Vertrieb Die Bayerische)",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "Tarifkarte"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "Tarifkarte",
+     "hinweis": "Beratung bis 1.250 €/Jahr"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "verwaltungsrecht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_straf": {
+     "wert": false,
+     "fundstelle": "Tarifkarte",
+     "hinweis": "nur mit Baustein StrafrechtPlus"
+    },
+    "opferschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "Tarifkarte",
+     "hinweis": "bis 1.250 €/Fall"
+    },
+    "internet": {
+     "wert": null,
+     "fundstelle": "Tarifkarte",
+     "hinweis": "nicht angegeben"
+    },
+    "urheberrecht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "W 1331"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "W 1331"
+    },
+    "deckungssumme": {
+     "wert": 999999999,
+     "fundstelle": "Tarifkarte"
+    },
+    "strafkaution": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ausland_summe": {
+     "wert": 400000,
+     "fundstelle": "W 1331"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "Flex-SB 200/400 € im Beispiel, Optionen nicht veröffentlicht"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "W 1331",
+     "hinweis": "Arbeits-RS 3 Monate, Vertragsrecht ohne Wartezeit"
+    },
+    "baurisiko": {
+     "wert": false,
+     "fundstelle": "Tarifkarte"
+    },
+    "kapitalanlage": {
+     "wert": true,
+     "fundstelle": "Tarifkarte",
+     "hinweis": "risikoarme Kapitalanlagen"
+    },
+    "vorvertraglich": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "scheidung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "telefonberatung": {
+     "wert": null,
+     "hinweis": "nur Online-Rechtsberatung genannt"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "stichentscheid": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "sb_rueckstufung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "ARB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "Tarifvergleich-PDF nur mit Grafik-Haken"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "roland-rechtsschutz-premium",
+   "gesellschaft": "roland-rechtsschutz",
+   "anbieter": "ROLAND",
+   "produkt": "Privat-, Berufs- und Verkehrs-Rechtsschutz",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.roland-rechtsschutz.de/privat/rechtsschutzversicherung/",
+    "dokument": "ROLAND Rechtsschutz Tarifkarten Starter/Komfort/Premium auf roland-rechtsschutz.de + Leistungsübersicht Top-Rechtsschutz W 1331 10.2023 (ARB 2024, Vertrieb Die Bayerische)",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "Tarifkarte"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "Tarifkarte",
+     "hinweis": "Beratung bis 5.000 €/Jahr"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "verwaltungsrecht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_straf": {
+     "wert": false,
+     "fundstelle": "Tarifkarte",
+     "hinweis": "nur mit Baustein StrafrechtPlus"
+    },
+    "opferschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "Tarifkarte",
+     "hinweis": "bis 5.000 €/Fall"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "Tarifkarte",
+     "hinweis": "Online-Schutz-Radar"
+    },
+    "urheberrecht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "W 1331"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "W 1331"
+    },
+    "deckungssumme": {
+     "wert": 999999999,
+     "fundstelle": "Tarifkarte"
+    },
+    "strafkaution": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ausland_summe": {
+     "wert": 500000,
+     "fundstelle": "W 1331"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "Flex-SB 200/400 € im Beispiel, Optionen nicht veröffentlicht"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "W 1331",
+     "hinweis": "Arbeits-RS 3 Monate, Vertragsrecht ohne Wartezeit"
+    },
+    "baurisiko": {
+     "wert": true,
+     "fundstelle": "Tarifkarte",
+     "hinweis": "Bauherrenrecht bis 5.000 €/Fall"
+    },
+    "kapitalanlage": {
+     "wert": true,
+     "fundstelle": "Tarifkarte",
+     "hinweis": "auch risikoreiche bis 100.000 € Anlagesumme"
+    },
+    "vorvertraglich": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kostenminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "scheidung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "telefonberatung": {
+     "wert": null,
+     "hinweis": "nur Online-Rechtsberatung genannt"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "stichentscheid": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "sb_rueckstufung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "ARB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "Tarifvergleich-PDF nur mit Grafik-Haken"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
