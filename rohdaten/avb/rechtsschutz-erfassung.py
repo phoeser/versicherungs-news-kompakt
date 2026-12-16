@@ -237,6 +237,43 @@ def wgvr(o):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+BGV_SRC = dict(url="https://www.bgv.de/media/verbraucherinfos/privat/verbraucherinfo-rechtsschutz-2024.pdf",
+               dokument="BGV Verbraucherinformation Rechtsschutz 2024 (ARB, Tarif Exklusiv)", stand="2024", abgerufen="2026-12-16")
+def bgvr():
+    return {
+     "arbeitsrecht": (True, "§ 2 b", None),
+     "aufhebungsvertrag": (True, "§ 2 b", "bis 1.500 €/Jahr"),
+     "sozialrecht_widerspruch": (True, "§ 2 f", None),
+     "steuerrecht_vorgericht": (True, "§ 2 e", None),
+     "verwaltungsrecht": (True, "§ 2 g", None),
+     "vorsatz_straf": (False, "§ 2 i", "bei Vorsatzvorwurf zunächst kein Schutz"),
+     "opferschutz": (True, "§ 2 l", None),
+     "familie_erbe": (True, "§ 2 k", "Beratung 250 €, außergerichtlich bis 1.000 €"),
+     "internet": (O, "§ 2 d", "nur Internetverträge genannt"),
+     "urheberrecht": (True, "§ 2 r cc", "bis 1.000 €/Jahr"),
+     "mediation": (True, "§ 5 A", None),
+     "weltweit": (True, "§ 6", "bis 24 Monate Aufenthalt"),
+     "deckungssumme": (999999999, "Leistungsübersicht", None),
+     "strafkaution": (500000, "Leistungsübersicht", None),
+     "ausland_summe": (500000, "Leistungsübersicht", None),
+     "selbstbeteiligung": (150, "§ 5 (3) c", "variabel 150 € oder fest 250 €"),
+     "wartezeit": (3, "§ 4", None),
+     "baurisiko": (True, "§ 2 p", "bis 1.000 €/Jahr"),
+     "kapitalanlage": (True, "§ 2 u", "einmal jährlich, Anlagen bis 10.000 €"),
+     "vorvertraglich": (True, "§ 4 A; § 2 v", "Umfang des Vorvertrags bis 3 Jahre"),
+     "kostenminderung": (False, "Informationsblatt", "Kosten möglichst gering halten"),
+     "scheidung": (O, None, "nicht gelesen"),
+     "telefonberatung": (True, "Vorteile", None),
+     "innovationsklausel": (True, "§ 26 (3)", None),
+     "wartezeit_verzicht": (O, None, "nicht gelesen"),
+     "stichentscheid": (True, "§ 3 A", None),
+     "sb_rueckstufung": (True, "§ 5 (3) c", "variable SB sinkt um 50 € je schadenfreiem Jahr bis 0 €"),
+     "kuendigungsverzicht": (True, "Informationsblatt", "Kündigung erst ab zwei Fällen in 12 Monaten"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-rechtsschutz-basis", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Grundschutz", stufe="komfort", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-rechtsschutz-plus", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="mit Rechtsschutz PLUS", stufe="premium", quelle=HUK_SRC, k=huk(True)),
@@ -250,6 +287,7 @@ TARIFE = [
  T(id="adac-rechtsschutz-premium", gesellschaft="adac-versicherung", anbieter="ADAC", produkt="Rechtsschutz Privat, Beruf, Verkehr", tarif="Premium", stufe="premium", quelle=ADAC_SRC, k=adac(True)),
  T(id="wgv-rechtsschutz-basis", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="BASIS", stufe="basis", quelle=WGV_SRC, k=wgvr(False)),
  T(id="wgv-rechtsschutz-optimal", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="OPTIMAL", stufe="komfort", quelle=WGV_SRC, k=wgvr(True)),
+ T(id="bgv-rechtsschutz-exklusiv", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Rechtsschutzversicherung", tarif="Exklusiv", stufe="premium", quelle=BGV_SRC, k=bgvr()),
 ]
 
 def wandle(k):

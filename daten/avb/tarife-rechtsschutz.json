@@ -1915,6 +1915,159 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "bgv-rechtsschutz-exklusiv",
+   "gesellschaft": "bgv-versicherung-ag",
+   "anbieter": "BGV",
+   "produkt": "Rechtsschutzversicherung",
+   "tarif": "Exklusiv",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.bgv.de/media/verbraucherinfos/privat/verbraucherinfo-rechtsschutz-2024.pdf",
+    "dokument": "BGV Verbraucherinformation Rechtsschutz 2024 (ARB, Tarif Exklusiv)",
+    "stand": "2024",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "§ 2 b"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "§ 2 b",
+     "hinweis": "bis 1.500 €/Jahr"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "§ 2 f"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "§ 2 e"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "§ 2 g"
+    },
+    "vorsatz_straf": {
+     "wert": false,
+     "fundstelle": "§ 2 i",
+     "hinweis": "bei Vorsatzvorwurf zunächst kein Schutz"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "§ 2 l"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "§ 2 k",
+     "hinweis": "Beratung 250 €, außergerichtlich bis 1.000 €"
+    },
+    "internet": {
+     "wert": null,
+     "fundstelle": "§ 2 d",
+     "hinweis": "nur Internetverträge genannt"
+    },
+    "urheberrecht": {
+     "wert": true,
+     "fundstelle": "§ 2 r cc",
+     "hinweis": "bis 1.000 €/Jahr"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "§ 5 A"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "§ 6",
+     "hinweis": "bis 24 Monate Aufenthalt"
+    },
+    "deckungssumme": {
+     "wert": 999999999,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "strafkaution": {
+     "wert": 500000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "ausland_summe": {
+     "wert": 500000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "selbstbeteiligung": {
+     "wert": 150,
+     "fundstelle": "§ 5 (3) c",
+     "hinweis": "variabel 150 € oder fest 250 €"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "§ 4"
+    },
+    "baurisiko": {
+     "wert": true,
+     "fundstelle": "§ 2 p",
+     "hinweis": "bis 1.000 €/Jahr"
+    },
+    "kapitalanlage": {
+     "wert": true,
+     "fundstelle": "§ 2 u",
+     "hinweis": "einmal jährlich, Anlagen bis 10.000 €"
+    },
+    "vorvertraglich": {
+     "wert": true,
+     "fundstelle": "§ 4 A; § 2 v",
+     "hinweis": "Umfang des Vorvertrags bis 3 Jahre"
+    },
+    "kostenminderung": {
+     "wert": false,
+     "fundstelle": "Informationsblatt",
+     "hinweis": "Kosten möglichst gering halten"
+    },
+    "scheidung": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "Vorteile"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "§ 26 (3)"
+    },
+    "wartezeit_verzicht": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "stichentscheid": {
+     "wert": true,
+     "fundstelle": "§ 3 A"
+    },
+    "sb_rueckstufung": {
+     "wert": true,
+     "fundstelle": "§ 5 (3) c",
+     "hinweis": "variable SB sinkt um 50 € je schadenfreiem Jahr bis 0 €"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "Informationsblatt",
+     "hinweis": "Kündigung erst ab zwei Fällen in 12 Monaten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
