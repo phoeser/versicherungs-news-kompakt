@@ -494,6 +494,47 @@ def arag(k):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+GTH_SRC = dict(url="https://www.barmeniagothaer.de/app/dvzui/ui-api/download?artNr=216485",
+               dokument="Gothaer Wohngebäudeversicherung zum Gleitenden Neuwert (VGB 2019), Kundeninformationen und Versicherungsbedingungen 216485 06-26 mit Leistungsübersicht", stand="2026-06", abgerufen="2026-12-16")
+def gth(st):
+    i = ["basis", "plus", "premium"].index(st)
+    V = lambda *w: w[i]
+    pl = i >= 1; pr = i == 2
+    return {
+     "ueberspannung": (True, "A § 2 Nr. 2", V("bis 10 % der Versicherungssumme, mind. 10.000 €", None, None)),
+     "ableitungsrohre": (False, "C Klauseln 7049, 7051, 7071", "nur über Klausel versicherbar"),
+     "rohre_ausserhalb": (False, "C Klauseln 7049, 7051, 7071", "nur über Klausel versicherbar"),
+     "photovoltaik": (True, "A § 6 Nr. 1 d", "Photovoltaik, Solaranlagen und Wärmepumpen"),
+     "waermepumpe": (True, "A § 6 Nr. 1 d", None),
+     "nebengebaeude": (False, "Antrag/Versicherungsschein", V("nur wenn beantragt", "bis 25 m² und 10.000 €; Garagen nur wenn beantragt", "bis 25 m² und 10.000 €; Garagen nur wenn beantragt")),
+     "verstopfung": (pl, "Leistungsübersicht", "bis 1 % der Versicherungssumme" if pl else "nur Plus und Premium"),
+     "regenfallrohre": (pl, "A § 3 Nr. 6", None if pl else "nur Plus und Premium"),
+     "tierbiss": (pr, "Leistungsübersicht", None if pr else "nur Premium"),
+     "graffiti": (pl, "Leistungsübersicht", V(None, "bis 1 % der Versicherungssumme, 10 % Selbstbeteiligung", "bis 1 % der Versicherungssumme")),
+     "sengschaeden": (pl, "A § 2 Nr. 1", None if pl else "nur Plus und Premium"),
+     "rauch_russ": (pl, "A § 2 Nr. 7", None if pl else "nur Plus und Premium"),
+     "anprall": (pl, "A § 2 Nr. 10", None if pl else "Fahrzeuganprall nur Plus und Premium"),
+     "baeume": (pl, "Leistungsübersicht", None if pl else "nur Plus und Premium"),
+     "elementar": (False, "§ 4 Nr. 3", "nur über weitere Elementargefahren"),
+     "mietausfall": (V(12, 24, 36), "A § 10 Nr. 2", None),
+     "aufraeumkosten": (V(10, 30, 100), "Leistungsübersicht", V("bis 10 % der Versicherungssumme", "bis 30 % der Versicherungssumme", None)),
+     "mehrkosten_behoerde": (V(10, 30, 100), "A § 9 Nr. 2", V("bis 10 % der Versicherungssumme", "bis 30 % der Versicherungssumme", None)),
+     "ableitungsrohre_summe": EF,
+     "ueberspannung_summe": (V(10, 100, 100), "A § 2 Nr. 2", V("mind. 10.000 €", "keine eigene Grenze", "keine eigene Grenze")),
+     "hotelkosten": (V(100, 150, 200), "Leistungsübersicht", V("100 € je Tag", "200 € je Tag", "200 € je Tag")),
+     "grobe_fahrlaessigkeit": (V(pz(10000), 100, 100), "A § 14 Nr. 12", V("bis 10.000 €", None, "Obliegenheiten bis 5.000 €")),
+     "unterversicherungsverzicht": (True, "A § 12 Nr. 2", None),
+     "selbstbehalt": (O, None, "Höhe laut Versicherungsschein"),
+     "innovationsklausel": (True, "Garantie-Paket", None),
+     "mindeststandard_garantie": (pl, "Garantie-Paket", "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse" if pl else "nur Plus und Premium"),
+     "besserstellung_vorversicherer": (False, None, NG),
+     "vorsorge": (True, "A § 11 Nr. 1", "bis Ende der laufenden Versicherungsperiode"),
+     "kuendigungsverzicht": (False, None, "Kündigung nach Versicherungsfall für beide Seiten"),
+     "transparenz_ein_werk": (True, None, "alle Linien in einem Bedingungswerk, Klauseln im selben Dokument"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht mit Fundstellen"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="mecklenburgische-wohngebaeude-grunddeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Grunddeckung", stufe="basis", quelle=MVG_SRC, k=mvg(False)),
  T(id="mecklenburgische-wohngebaeude-komfortdeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Komfortdeckung", stufe="komfort", quelle=MVG_SRC, k=mvg(True)),
@@ -528,6 +569,9 @@ TARIFE = [
  T(id="allianz-wohngebaeude-premium", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Wohngebäudeversicherung", tarif="Premium", stufe="premium", quelle=ALZ_SRC("2507", "Premium"), k=alz("premium")),
  T(id="arag-wohngebaeude-basis", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Wohngebäudeversicherung", tarif="Basis", stufe="basis", quelle=ARAG_SRC, k=arag(False)),
  T(id="arag-wohngebaeude-komfort", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Wohngebäudeversicherung", tarif="Komfort", stufe="komfort", quelle=ARAG_SRC, k=arag(True)),
+ T(id="gothaer-wohngebaeude-basis", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Gothaer Wohngebäudeversicherung", tarif="Basis", stufe="basis", quelle=GTH_SRC, k=gth("basis")),
+ T(id="gothaer-wohngebaeude-plus", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Gothaer Wohngebäudeversicherung", tarif="Plus", stufe="komfort", quelle=GTH_SRC, k=gth("plus")),
+ T(id="gothaer-wohngebaeude-premium", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Gothaer Wohngebäudeversicherung", tarif="Premium", stufe="premium", quelle=GTH_SRC, k=gth("premium")),
 ]
 
 def wandle(k):

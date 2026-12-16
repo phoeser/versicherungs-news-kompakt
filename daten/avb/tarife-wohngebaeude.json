@@ -5426,6 +5426,484 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "gothaer-wohngebaeude-basis",
+   "gesellschaft": "gothaer-allgemeine-ag",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Gothaer Wohngebäudeversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.barmeniagothaer.de/app/dvzui/ui-api/download?artNr=216485",
+    "dokument": "Gothaer Wohngebäudeversicherung zum Gleitenden Neuwert (VGB 2019), Kundeninformationen und Versicherungsbedingungen 216485 06-26 mit Leistungsübersicht",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A § 2 Nr. 2",
+     "hinweis": "bis 10 % der Versicherungssumme, mind. 10.000 €"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "C Klauseln 7049, 7051, 7071",
+     "hinweis": "nur über Klausel versicherbar"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "C Klauseln 7049, 7051, 7071",
+     "hinweis": "nur über Klausel versicherbar"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A § 6 Nr. 1 d",
+     "hinweis": "Photovoltaik, Solaranlagen und Wärmepumpen"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "A § 6 Nr. 1 d"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "Antrag/Versicherungsschein",
+     "hinweis": "nur wenn beantragt"
+    },
+    "verstopfung": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Plus und Premium"
+    },
+    "regenfallrohre": {
+     "wert": false,
+     "fundstelle": "A § 3 Nr. 6",
+     "hinweis": "nur Plus und Premium"
+    },
+    "tierbiss": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Premium"
+    },
+    "graffiti": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "sengschaeden": {
+     "wert": false,
+     "fundstelle": "A § 2 Nr. 1",
+     "hinweis": "nur Plus und Premium"
+    },
+    "rauch_russ": {
+     "wert": false,
+     "fundstelle": "A § 2 Nr. 7",
+     "hinweis": "nur Plus und Premium"
+    },
+    "anprall": {
+     "wert": false,
+     "fundstelle": "A § 2 Nr. 10",
+     "hinweis": "Fahrzeuganprall nur Plus und Premium"
+    },
+    "baeume": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Plus und Premium"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "§ 4 Nr. 3",
+     "hinweis": "nur über weitere Elementargefahren"
+    },
+    "mietausfall": {
+     "wert": 12,
+     "fundstelle": "A § 10 Nr. 2"
+    },
+    "aufraeumkosten": {
+     "wert": 10,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 10 % der Versicherungssumme"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 10,
+     "fundstelle": "A § 9 Nr. 2",
+     "hinweis": "bis 10 % der Versicherungssumme"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 10,
+     "fundstelle": "A § 2 Nr. 2",
+     "hinweis": "mind. 10.000 €"
+    },
+    "hotelkosten": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "100 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 2.5,
+     "fundstelle": "A § 14 Nr. 12",
+     "hinweis": "bis 10.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A § 12 Nr. 2"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Garantie-Paket"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "fundstelle": "Garantie-Paket",
+     "hinweis": "nur Plus und Premium"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A § 11 Nr. 1",
+     "hinweis": "bis Ende der laufenden Versicherungsperiode"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "Kündigung nach Versicherungsfall für beide Seiten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "alle Linien in einem Bedingungswerk, Klauseln im selben Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht mit Fundstellen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "gothaer-wohngebaeude-plus",
+   "gesellschaft": "gothaer-allgemeine-ag",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Gothaer Wohngebäudeversicherung",
+   "tarif": "Plus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.barmeniagothaer.de/app/dvzui/ui-api/download?artNr=216485",
+    "dokument": "Gothaer Wohngebäudeversicherung zum Gleitenden Neuwert (VGB 2019), Kundeninformationen und Versicherungsbedingungen 216485 06-26 mit Leistungsübersicht",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A § 2 Nr. 2"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "C Klauseln 7049, 7051, 7071",
+     "hinweis": "nur über Klausel versicherbar"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "C Klauseln 7049, 7051, 7071",
+     "hinweis": "nur über Klausel versicherbar"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A § 6 Nr. 1 d",
+     "hinweis": "Photovoltaik, Solaranlagen und Wärmepumpen"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "A § 6 Nr. 1 d"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "Antrag/Versicherungsschein",
+     "hinweis": "bis 25 m² und 10.000 €; Garagen nur wenn beantragt"
+    },
+    "verstopfung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1 % der Versicherungssumme"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "A § 3 Nr. 6"
+    },
+    "tierbiss": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Premium"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1 % der Versicherungssumme, 10 % Selbstbeteiligung"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A § 2 Nr. 1"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A § 2 Nr. 7"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A § 2 Nr. 10"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "§ 4 Nr. 3",
+     "hinweis": "nur über weitere Elementargefahren"
+    },
+    "mietausfall": {
+     "wert": 24,
+     "fundstelle": "A § 10 Nr. 2"
+    },
+    "aufraeumkosten": {
+     "wert": 30,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 30 % der Versicherungssumme"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 30,
+     "fundstelle": "A § 9 Nr. 2",
+     "hinweis": "bis 30 % der Versicherungssumme"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A § 2 Nr. 2",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 150,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "200 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "A § 14 Nr. 12"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A § 12 Nr. 2"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Garantie-Paket"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Garantie-Paket",
+     "hinweis": "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A § 11 Nr. 1",
+     "hinweis": "bis Ende der laufenden Versicherungsperiode"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "Kündigung nach Versicherungsfall für beide Seiten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "alle Linien in einem Bedingungswerk, Klauseln im selben Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht mit Fundstellen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "gothaer-wohngebaeude-premium",
+   "gesellschaft": "gothaer-allgemeine-ag",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Gothaer Wohngebäudeversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.barmeniagothaer.de/app/dvzui/ui-api/download?artNr=216485",
+    "dokument": "Gothaer Wohngebäudeversicherung zum Gleitenden Neuwert (VGB 2019), Kundeninformationen und Versicherungsbedingungen 216485 06-26 mit Leistungsübersicht",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "A § 2 Nr. 2"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "C Klauseln 7049, 7051, 7071",
+     "hinweis": "nur über Klausel versicherbar"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "C Klauseln 7049, 7051, 7071",
+     "hinweis": "nur über Klausel versicherbar"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A § 6 Nr. 1 d",
+     "hinweis": "Photovoltaik, Solaranlagen und Wärmepumpen"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "A § 6 Nr. 1 d"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "Antrag/Versicherungsschein",
+     "hinweis": "bis 25 m² und 10.000 €; Garagen nur wenn beantragt"
+    },
+    "verstopfung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1 % der Versicherungssumme"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "A § 3 Nr. 6"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 1 % der Versicherungssumme"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "A § 2 Nr. 1"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "A § 2 Nr. 7"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "A § 2 Nr. 10"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "§ 4 Nr. 3",
+     "hinweis": "nur über weitere Elementargefahren"
+    },
+    "mietausfall": {
+     "wert": 36,
+     "fundstelle": "A § 10 Nr. 2"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "A § 9 Nr. 2"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "A § 2 Nr. 2",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "200 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "A § 14 Nr. 12",
+     "hinweis": "Obliegenheiten bis 5.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A § 12 Nr. 2"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Garantie-Paket"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Garantie-Paket",
+     "hinweis": "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A § 11 Nr. 1",
+     "hinweis": "bis Ende der laufenden Versicherungsperiode"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "Kündigung nach Versicherungsfall für beide Seiten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "alle Linien in einem Bedingungswerk, Klauseln im selben Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht mit Fundstellen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
