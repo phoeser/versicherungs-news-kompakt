@@ -3388,6 +3388,522 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "wuerttembergische-hausrat-kompakt",
+   "gesellschaft": "wurttembergische-versicherung",
+   "anbieter": "Württembergische",
+   "produkt": "Hausratversicherung",
+   "tarif": "KompaktSchutz",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/hausratversicherung/0001_AllgemeineBedingungen-Hausratversicherung.pdf",
+    "dokument": "Württembergische Allgemeine Bedingungen Hausratversicherung (VHB 2025, Formular 0001) mit Besonderen Bedingungen Kompakt (0014), Komfort (0015) und Premium (0017), Stand 01.03.2025; Leistungsvergleich wuerttembergische.de/wohnen/hausratversicherung",
+    "stand": "2025-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "VHB § 2 Nr. 1 b"
+    },
+    "fahrrad": {
+     "wert": false,
+     "hinweis": "einfacher Diebstahl nicht versichert"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "BB 0014",
+     "hinweis": "Gartenmöbel und Wäsche bis 1.500 €"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "phishing": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "sengschaeden": {
+     "wert": false,
+     "fundstelle": "VHB § 2 Nr. 9 b",
+     "hinweis": "nur als Folge eines Brandes"
+    },
+    "rauch_russ": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHB § 2 Nr. 7; BB 0014",
+     "hinweis": "Luftfahrzeuge und Fahrzeuganprall"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "VHB § 4 Nr. 2 f",
+     "hinweis": "Inhalt des Aquariums ausgeschlossen"
+    },
+    "gefriergut": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "rueckreise": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "VHB § 5",
+     "hinweis": "nur wenn zusätzlich vereinbart"
+    },
+    "wertsachen": {
+     "wert": 20,
+     "fundstelle": "VHB § 13 Nr. 2 a"
+    },
+    "bargeld": {
+     "wert": 1500,
+     "fundstelle": "VHB § 13 Nr. 2 b"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "VHB § 2",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 30.8,
+     "fundstelle": "VHB § 7 Nr. 6 a",
+     "hinweis": "bis 20.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "VHB § 7 Nr. 1 b"
+    },
+    "hotelkosten": {
+     "wert": 180,
+     "fundstelle": "VHB § 8 Nr. 3",
+     "hinweis": "bis 6 Monate, 150 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 0,
+     "fundstelle": "VHB § 34 Nr. 1 b",
+     "hinweis": "kein Verzicht, quotale Kürzung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "BB 0014 Teil III",
+     "hinweis": "ohne Grenze, wenn vereinbart; sonst keine Kürzung bei Schäden bis 5.000 €"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "VHB § 31",
+     "hinweis": "Selbstbeteiligung nur, wenn vereinbart"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 12,
+     "fundstelle": "VHB § 11 Nr. 1",
+     "hinweis": "bisherige Wohnung bis 12 Monate nach Umzugsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB § 33",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB 2025 plus Besondere Bedingungen je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsvergleich der drei Tarife auf der Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wuerttembergische-hausrat-komfort",
+   "gesellschaft": "wurttembergische-versicherung",
+   "anbieter": "Württembergische",
+   "produkt": "Hausratversicherung",
+   "tarif": "KomfortSchutz",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/hausratversicherung/0001_AllgemeineBedingungen-Hausratversicherung.pdf",
+    "dokument": "Württembergische Allgemeine Bedingungen Hausratversicherung (VHB 2025, Formular 0001) mit Besonderen Bedingungen Kompakt (0014), Komfort (0015) und Premium (0017), Stand 01.03.2025; Leistungsvergleich wuerttembergische.de/wohnen/hausratversicherung",
+    "stand": "2025-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "VHB § 2 Nr. 1 b"
+    },
+    "fahrrad": {
+     "wert": true,
+     "fundstelle": "BB 0015",
+     "hinweis": "mit eigenständigem Schloss, bis 2.500 €"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "BB 0015",
+     "hinweis": "bis 2.500 €, Elektronik 1.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "BB 0015",
+     "hinweis": "Gartenmöbel, Wäsche, Krankenzimmer bis 2.500 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "BB 0015",
+     "hinweis": "bis 2.500 €, Wertsachen 1.000 €"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "BB 0015",
+     "hinweis": "bis 1.000 €"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "BB 0015",
+     "hinweis": "nach Einbruch oder Raub bis 2.500 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "BB 0015"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "BB 0015"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHB § 2 Nr. 7; BB 0015",
+     "hinweis": "Luftfahrzeuge und Fahrzeuganprall"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "VHB § 4 Nr. 2 f",
+     "hinweis": "Inhalt des Aquariums ausgeschlossen"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "BB 0015",
+     "hinweis": "bis 2.500 €"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "BB 0015",
+     "hinweis": "bis 2.500 €, ab 5.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "VHB § 5",
+     "hinweis": "nur wenn zusätzlich vereinbart"
+    },
+    "wertsachen": {
+     "wert": 30,
+     "fundstelle": "BB 0015"
+    },
+    "bargeld": {
+     "wert": 2500,
+     "fundstelle": "BB 0015"
+    },
+    "fahrrad_summe": {
+     "wert": 3.8,
+     "fundstelle": "BB 0015",
+     "hinweis": "bis 2.500 €"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "VHB § 2",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 38.5,
+     "fundstelle": "BB 0015",
+     "hinweis": "bis 25.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "BB 0015"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "BB 0015",
+     "hinweis": "bis 12 Monate, 250 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 2500,
+     "fundstelle": "BB 0015"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "BB 0015",
+     "hinweis": "voller Verzicht"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "BB 0015 Teil III",
+     "hinweis": "ohne Grenze, wenn vereinbart; sonst keine Kürzung bei Schäden bis 5.000 €"
+    },
+    "fahrrad_nachtzeit": {
+     "wert": true,
+     "fundstelle": "BB 0015",
+     "hinweis": "keine Nachtzeitklausel"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "VHB § 31",
+     "hinweis": "Selbstbeteiligung nur, wenn vereinbart"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "BB 0015",
+     "hinweis": "Update-Garantie 5 Jahre"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "BB 0015",
+     "hinweis": "nur Sofort-Schutz (Differenzdeckung bis 3 Jahre)"
+    },
+    "umzug": {
+     "wert": 12,
+     "fundstelle": "VHB § 11 Nr. 1",
+     "hinweis": "bisherige Wohnung bis 12 Monate nach Umzugsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB § 33",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB 2025 plus Besondere Bedingungen je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsvergleich der drei Tarife auf der Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wuerttembergische-hausrat-premium",
+   "gesellschaft": "wurttembergische-versicherung",
+   "anbieter": "Württembergische",
+   "produkt": "Hausratversicherung",
+   "tarif": "PremiumSchutz",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/hausratversicherung/0001_AllgemeineBedingungen-Hausratversicherung.pdf",
+    "dokument": "Württembergische Allgemeine Bedingungen Hausratversicherung (VHB 2025, Formular 0001) mit Besonderen Bedingungen Kompakt (0014), Komfort (0015) und Premium (0017), Stand 01.03.2025; Leistungsvergleich wuerttembergische.de/wohnen/hausratversicherung",
+    "stand": "2025-03",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "VHB § 2 Nr. 1 b"
+    },
+    "fahrrad": {
+     "wert": true,
+     "fundstelle": "BB 0017",
+     "hinweis": "mit eigenständigem Schloss, bis zur Versicherungssumme"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "BB 0017",
+     "hinweis": "bis zur Versicherungssumme, Wertsachen 1.000 €, Elektronik 5.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "BB 0017",
+     "hinweis": "Gartenmöbel, Wäsche, Krankenzimmer bis zur Versicherungssumme"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "BB 0017",
+     "hinweis": "Wertsachen bis 2.500 €"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "BB 0017",
+     "hinweis": "bis 2.500 €"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "BB 0017",
+     "hinweis": "nach Einbruch bis zur Versicherungssumme"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "BB 0017"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "BB 0017",
+     "hinweis": "ohne allmähliche Einwirkung (Fogging)"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHB § 2 Nr. 7; BB 0017",
+     "hinweis": "Luftfahrzeuge und Fahrzeuganprall"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "VHB § 4 Nr. 2 f",
+     "hinweis": "Inhalt des Aquariums ausgeschlossen"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "BB 0017"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "BB 0017",
+     "hinweis": "bis 25.000 €, ab 5.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "VHB § 5",
+     "hinweis": "nur wenn zusätzlich vereinbart"
+    },
+    "wertsachen": {
+     "wert": 100,
+     "fundstelle": "BB 0017"
+    },
+    "bargeld": {
+     "wert": 5000,
+     "fundstelle": "BB 0017"
+    },
+    "fahrrad_summe": {
+     "wert": 100,
+     "fundstelle": "BB 0017",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "VHB § 2",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 100,
+     "fundstelle": "BB 0017",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "BB 0017"
+    },
+    "hotelkosten": {
+     "wert": 730,
+     "fundstelle": "BB 0017",
+     "hinweis": "bis 2 Jahre, 250 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 65000,
+     "fundstelle": "BB 0017",
+     "hinweis": "keine eigene Grenze"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "BB 0017",
+     "hinweis": "voller Verzicht"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "BB 0017 Teil III",
+     "hinweis": "ohne Grenze, wenn vereinbart; sonst keine Kürzung bei Schäden bis 5.000 €"
+    },
+    "fahrrad_nachtzeit": {
+     "wert": true,
+     "fundstelle": "BB 0017",
+     "hinweis": "keine Nachtzeitklausel"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "VHB § 31",
+     "hinweis": "Selbstbeteiligung nur, wenn vereinbart"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "BB 0017",
+     "hinweis": "Update-Garantie 5 Jahre"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "BB 0017",
+     "hinweis": "Besserstellungs-Garantie gegenüber Vorvertrag, 5 Jahre"
+    },
+    "umzug": {
+     "wert": 12,
+     "fundstelle": "VHB § 11 Nr. 1",
+     "hinweis": "bisherige Wohnung bis 12 Monate nach Umzugsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB § 33",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB 2025 plus Besondere Bedingungen je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsvergleich der drei Tarife auf der Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

@@ -264,6 +264,48 @@ def hk(komplett):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+WUE_SRC = dict(url="https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/hausratversicherung/0001_AllgemeineBedingungen-Hausratversicherung.pdf",
+               dokument="Württembergische Allgemeine Bedingungen Hausratversicherung (VHB 2025, Formular 0001) mit Besonderen Bedingungen Kompakt (0014), Komfort (0015) und Premium (0017), Stand 01.03.2025; Leistungsvergleich wuerttembergische.de/wohnen/hausratversicherung", stand="2025-03", abgerufen="2026-12-16")
+def wue(st):
+    i = ["kompakt", "komfort", "premium"].index(st)
+    L = lambda *a: a[i]; BB = L("BB 0014", "BB 0015", "BB 0017")
+    return {
+     "ueberspannung": (True, "VHB § 2 Nr. 1 b", None),
+     "fahrrad": (i >= 1, L(None, BB, BB), L("einfacher Diebstahl nicht versichert", "mit eigenständigem Schloss, bis 2.500 €", "mit eigenständigem Schloss, bis zur Versicherungssumme")),
+     "diebstahl_kfz": (i >= 1, L(None, BB, BB), L(NG, "bis 2.500 €, Elektronik 1.000 €", "bis zur Versicherungssumme, Wertsachen 1.000 €, Elektronik 5.000 €")),
+     "einfacher_diebstahl": (True, BB, L("Gartenmöbel und Wäsche bis 1.500 €", "Gartenmöbel, Wäsche, Krankenzimmer bis 2.500 €", "Gartenmöbel, Wäsche, Krankenzimmer bis zur Versicherungssumme")),
+     "trickdiebstahl": (i >= 1, L(None, BB, BB), L(NG, "bis 2.500 €, Wertsachen 1.000 €", "Wertsachen bis 2.500 €")),
+     "phishing": (i >= 1, L(None, BB, BB), L(NG, "bis 1.000 €", "bis 2.500 €")),
+     "kartenmissbrauch": (i >= 1, L(None, BB, BB), L(NG, "nach Einbruch oder Raub bis 2.500 €", "nach Einbruch bis zur Versicherungssumme")),
+     "sengschaeden": (i >= 1, L("VHB § 2 Nr. 9 b", BB, BB), L("nur als Folge eines Brandes", None, None)),
+     "rauch_russ": (i >= 1, L(None, BB, BB), L(NG, None, "ohne allmähliche Einwirkung (Fogging)")),
+     "anprall": (True, "VHB § 2 Nr. 7; " + BB, "Luftfahrzeuge und Fahrzeuganprall"),
+     "aquarium_wasserbett": (True, "VHB § 4 Nr. 2 f", "Inhalt des Aquariums ausgeschlossen"),
+     "gefriergut": (i >= 1, L(None, BB, BB), L(NG, "bis 2.500 €", None)),
+     "rueckreise": (i >= 1, L(None, BB, BB), L(NG, "bis 2.500 €, ab 5.000 € Schaden", "bis 25.000 €, ab 5.000 € Schaden")),
+     "elementar": (False, "VHB § 5", "nur wenn zusätzlich vereinbart"),
+     "wertsachen": (L(20, 30, 100), L("VHB § 13 Nr. 2 a", BB, BB), None),
+     "bargeld": (L(1500, 2500, 5000), L("VHB § 13 Nr. 2 b", BB, BB), None),
+     "fahrrad_summe": (L("entfaellt", pz(2500), 100), L(None, BB, BB), L(None, "bis 2.500 €", "bis zur Versicherungssumme")),
+     "ueberspannung_summe": (100, "VHB § 2", "keine eigene Grenze"),
+     "aussenversicherung": (L(pz(20000), pz(25000), 100), L("VHB § 7 Nr. 6 a", BB, BB), L("bis 20.000 €", "bis 25.000 €", "bis zur Versicherungssumme")),
+     "aussen_dauer": (L(6, 12, 12), L("VHB § 7 Nr. 1 b", BB, BB), None),
+     "hotelkosten": (L(180, 365, 730), L("VHB § 8 Nr. 3", BB, BB), L("bis 6 Monate, 150 € je Tag", "bis 12 Monate, 250 € je Tag", "bis 2 Jahre, 250 € je Tag")),
+     "diebstahl_kfz_summe": (L("entfaellt", 2500, REF_VS), L(None, BB, BB), L(None, None, "keine eigene Grenze")),
+     "grobe_fahrlaessigkeit": (L(0, 100, 100), L("VHB § 34 Nr. 1 b", BB, BB), L("kein Verzicht, quotale Kürzung", "voller Verzicht", "voller Verzicht")),
+     "unterversicherungsverzicht": (True, BB + " Teil III", "ohne Grenze, wenn vereinbart; sonst keine Kürzung bei Schäden bis 5.000 €"),
+     "fahrrad_nachtzeit": (L("entfaellt", True, True), L(None, BB, BB), L(None, "keine Nachtzeitklausel", "keine Nachtzeitklausel")),
+     "selbstbehalt": (0, "VHB § 31", "Selbstbeteiligung nur, wenn vereinbart"),
+     "innovationsklausel": (i >= 1, L(None, BB, BB), L(NG, "Update-Garantie 5 Jahre", "Update-Garantie 5 Jahre")),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (i >= 2, L(None, BB, BB), L(NG, "nur Sofort-Schutz (Differenzdeckung bis 3 Jahre)", "Besserstellungs-Garantie gegenüber Vorvertrag, 5 Jahre")),
+     "umzug": (12, "VHB § 11 Nr. 1", "bisherige Wohnung bis 12 Monate nach Umzugsbeginn"),
+     "kuendigungsverzicht": (False, "VHB § 33", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (False, None, "VHB 2025 plus Besondere Bedingungen je Tarif"),
+     "transparenz_uebersicht": (True, None, "Leistungsvergleich der drei Tarife auf der Produktseite"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -285,6 +327,9 @@ TARIFE = [
  T(id="bayerische-hausrat-prestige-plus", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Hausratversicherung 2025", tarif="Prestige Plus", stufe="premium", quelle=BAY_SRC, k=bay("prestige-plus")),
  T(id="haftpflichtkasse-hausrat-einfach-besser", gesellschaft="haftpflichtkasse", anbieter="Haftpflichtkasse", produkt="Hausratversicherung", tarif="Einfach Besser", stufe="komfort", quelle=HK_SRC, k=hk(False)),
  T(id="haftpflichtkasse-hausrat-einfach-komplett", gesellschaft="haftpflichtkasse", anbieter="Haftpflichtkasse", produkt="Hausratversicherung", tarif="Einfach Komplett", stufe="premium", quelle=HK_SRC, k=hk(True)),
+ T(id="wuerttembergische-hausrat-kompakt", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Hausratversicherung", tarif="KompaktSchutz", stufe="basis", quelle=WUE_SRC, k=wue("kompakt")),
+ T(id="wuerttembergische-hausrat-komfort", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Hausratversicherung", tarif="KomfortSchutz", stufe="komfort", quelle=WUE_SRC, k=wue("komfort")),
+ T(id="wuerttembergische-hausrat-premium", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Hausratversicherung", tarif="PremiumSchutz", stufe="premium", quelle=WUE_SRC, k=wue("premium")),
 ]
 
 def wandle(k):
