@@ -2,12 +2,12 @@
 // Liest die öffentliche Versicherer-Datenbank (daten/versicherer.json) und stellt sie
 // über MCP (Streamable HTTP, zustandslos, JSON-Antworten) unter /mcp bereit.
 
-const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.5.0' };
+const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.6.0' };
 const PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const SITE = 'https://versicherungs-news-kompakt.de';
 const CACHE_MS = 10 * 60 * 1000;
 
-const INSTRUCTIONS = `Versicherer-Datenbank von Versicherungs News Kompakt (versicherungs-news-kompakt.de): Steckbriefe der Versicherungsgruppen in Deutschland mit Sitz, Rechtsform, Leitung, Sparten, Marken, Beitragseinnahmen, Wachstum, Kunden, Mitarbeitenden und Ergebnis. Jede Zahl hat ein Geschäftsjahr und eine Quelle. Beträge in Mio. Euro. Für Überblicke vnk_versicherer_suche oder vnk_ranking, für Details vnk_versicherer, für Gegenüberstellungen vnk_vergleich, für Marktzahlen (BaFin) vnk_markt. Fehlende Werte sind null und stehen unter "offen": nicht schätzen, sondern als offen benennen. Dazu die Kennzahlen aller rund 540 Einzelgesellschaften (Versicherer, Pensionskassen, Pensionsfonds) aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik: Beiträge, Wachstum, Combined Ratio, Schaden- und Kostenquoten, Abschluss- und Verwaltungskostenquoten, Storno, Verzinsung, Verträge und Durchschnittsbeitrag je Sparte (Kfz-Haftpflicht, Kasko, Haftpflicht, Unfall, Wohngebäude, Hausrat, Rechtsschutz u. a.), Beschwerden je 100.000 Verträge. Einzelgesellschaften: vnk_gesellschaft_suche und vnk_gesellschaft; Vergleiche innerhalb einer Sparte: vnk_spartenvergleich und vnk_kennzahl_ranking; Marktwerte: vnk_marktwerte; Beschwerden: vnk_beschwerden; Konzernstruktur: vnk_gruppe_gesellschaften; Definitionen: vnk_kennzahlen_definitionen; fertige Ranglisten (Combined Ratio je Sparte, Solvenz, Kosten, Beschwerden): vnk_rangliste; Entwicklung 2021 bis 2025: vnk_zeitreihe. Vergleiche nur innerhalb derselben Art bzw. Sparte ziehen. Neu: AVB-Check mit dem VNK-Bedingungsscore (0–100) je Tarif, aus den Versicherungsbedingungen ausgelesen, jede Regelung mit Fundstelle: vnk_avb_sparten (Überblick, Methode), vnk_avb_kriterien, vnk_avb_tarif, vnk_avb_suche (Tarife nach Leistungsmerkmalen filtern), vnk_avb_vergleich, vnk_avb_rangliste. Vor dem Zitieren vnk_zitierregeln beachten.`;
+const INSTRUCTIONS = `Versicherer-Datenbank von Versicherungs News Kompakt (versicherungs-news-kompakt.de): Steckbriefe der Versicherungsgruppen in Deutschland mit Sitz, Rechtsform, Leitung, Sparten, Marken, Beitragseinnahmen, Wachstum, Kunden, Mitarbeitenden und Ergebnis. Jede Zahl hat ein Geschäftsjahr und eine Quelle. Beträge in Mio. Euro. Für Überblicke vnk_versicherer_suche oder vnk_ranking, für Details vnk_versicherer, für Gegenüberstellungen vnk_vergleich, für Marktzahlen (BaFin) vnk_markt. Fehlende Werte sind null und stehen unter "offen": nicht schätzen, sondern als offen benennen. Dazu die Kennzahlen aller rund 540 Einzelgesellschaften (Versicherer, Pensionskassen, Pensionsfonds) aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik: Beiträge, Wachstum, Combined Ratio, Schaden- und Kostenquoten, Abschluss- und Verwaltungskostenquoten, Storno, Verzinsung, Verträge und Durchschnittsbeitrag je Sparte (Kfz-Haftpflicht, Kasko, Haftpflicht, Unfall, Wohngebäude, Hausrat, Rechtsschutz u. a.), Beschwerden je 100.000 Verträge. Einzelgesellschaften: vnk_gesellschaft_suche und vnk_gesellschaft; Vergleiche innerhalb einer Sparte: vnk_spartenvergleich und vnk_kennzahl_ranking; Marktwerte: vnk_marktwerte; Beschwerden: vnk_beschwerden; Konzernstruktur: vnk_gruppe_gesellschaften; Definitionen: vnk_kennzahlen_definitionen; fertige Ranglisten (Combined Ratio je Sparte, Solvenz, Kosten, Beschwerden): vnk_rangliste; Entwicklung 2021 bis 2025: vnk_zeitreihe. Vergleiche nur innerhalb derselben Art bzw. Sparte ziehen. Neu: AVB-Check mit dem VNK-Bedingungsscore (0–100) je Tarif, aus den Versicherungsbedingungen ausgelesen, jede Regelung mit Fundstelle: vnk_avb_sparten (Überblick, Methode), vnk_avb_kriterien, vnk_avb_tarif, vnk_avb_suche (Tarife nach Leistungsmerkmalen filtern), vnk_avb_vergleich, vnk_avb_rangliste, vnk_avb_anbieter (Anbieter-Score: AVB-Stärke je Versicherer über alle Sparten). Vor dem Zitieren vnk_zitierregeln beachten.`;
 
 let cache = { at: 0, data: null };
 let gcache = { at: 0, data: null };
@@ -286,6 +286,12 @@ const TOOLS_A = [
       stufe: { type: 'string', enum: ['basis', 'komfort', 'premium'], description: 'Optional: nur diese Tarifstufe' },
       nur_final: { type: 'boolean', default: false },
       limit: { type: 'integer', minimum: 1, maximum: 200, default: 10 } } } },
+  { name: 'vnk_avb_anbieter', title: 'AVB-Check: Anbieter-Score',
+    description: 'Anbieter-Score je Versicherer: Stärke der Versicherungsbedingungen über alle Sparten (Mittelwert des besten Tarifs je Sparte, nur Sparten mit Klasse; Rangliste ab 2 Sparten). Ohne anbieter die Rangliste, mit anbieter (z. B. "HUK", "Allianz") das Profil mit Spitzen- und Einstiegstarif je Sparte.',
+    inputSchema: { type: 'object', properties: {
+      anbieter: { type: 'string', description: 'Optional: Name des Versicherers' },
+      nur_gewertet: { type: 'boolean', default: true, description: 'Nur Anbieter in der Rangliste (mind. 2 Sparten mit Klasse)' },
+      limit: { type: 'integer', minimum: 1, maximum: 200, default: 20 } } } },
 ];
 for (const t of TOOLS_A) t.annotations = { readOnlyHint: true, openWorldHint: false };
 TOOLS.push(...TOOLS_A);
@@ -360,6 +366,16 @@ async function callToolA(name, args, env) {
       const w = t => g ? t.bewertung.gruppen[g.id] ?? -1 : t.bewertung.score ?? -1;
       L = [...L].sort((a, b) => w(b) - w(a));
       return { sparte: s.name, sortiert_nach: g ? `Gruppe ${g.name}` : 'VNK-Bedingungsscore', treffer: L.length, rangliste: L.slice(0, lim(10, 200)).map((t, i) => ({ platz: i + 1, wert: w(t), ...kurzA(t, s) })), seite: s.seite, hinweis: HINWEIS_A };
+    }
+    case 'vnk_avb_anbieter': {
+      const AN = A.anbieter || [];
+      if (args.anbieter) {
+        const q = norm(args.anbieter), a = AN.find(x => norm(x.name) === q || x.id === q) || AN.find(x => norm(x.name).includes(q) || q.includes(norm(x.name)));
+        if (!a) return { fehler: `Anbieter "${args.anbieter}" ist im AVB-Check noch nicht erfasst.`, anbieter: AN.map(x => x.name) };
+        return { ...a, methode: A.anbieter_methode, seite: `${SITE}/avb/anbieter/#${a.id}`, hinweis: HINWEIS_A };
+      }
+      const L = AN.filter(x => args.nur_gewertet === false || x.gewertet);
+      return { methode: A.anbieter_methode, treffer: L.length, rangliste: L.slice(0, lim(20, 200)).map(a => ({ rang: a.rang, anbieter: a.name, score: a.score, klasse: a.klasse, einstieg_score: a.einstieg_score, sparten_gewertet: a.sparten_gewertet, tarife: a.tarife, spitzentarife: a.sparten.filter(x => x.spitze).map(x => ({ sparte: x.name, tarif: x.spitze.tarif, score: x.spitze.score, vorlaeufig: x.vorlaeufig })) })), seite: `${SITE}/avb/anbieter/`, hinweis: HINWEIS_A };
     }
     default:
       throw Object.assign(new Error(`Unbekanntes Werkzeug: ${name}`), { code: -32602 });

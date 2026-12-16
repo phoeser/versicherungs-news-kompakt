@@ -14,7 +14,7 @@ assert(init.result.protocolVersion === '2025-06-18' && init.result.capabilities.
 const notif = await worker.fetch(new Request('https://x/mcp', { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' }) }), env);
 assert(notif.status === 202, 'notification → 202');
 const list = await rpc('tools/list', {});
-assert(list.result.tools.length === 25, `tools/list: ${list.result.tools.length} Werkzeuge`);
+assert(list.result.tools.length === 26, `tools/list: ${list.result.tools.length} Werkzeuge`);
 const s = await call('vnk_versicherer_suche', { suche: 'köln' });
 assert(s.structuredContent.treffer >= 3, `Suche Köln: ${s.structuredContent.versicherer.map(v => v.name).join(', ')}`);
 const s2 = await call('vnk_versicherer_suche', { sparte: 'kranken', rechtsform: 'vvag' });
@@ -96,5 +96,9 @@ const a7 = await call('vnk_avb_vergleich', { tarife: ['HUK Basis', 'HUK Classic'
 assert(!a7.structuredContent.fehler && a7.structuredContent.sparte === 'Hausrat', `AVB Vergleich Hausrat: ${a7.structuredContent.kriterien?.length} Unterschiede`);
 const a8 = await call('vnk_avb_tarif', { tarif: 'HUK Classic Hausrat' });
 assert(a8.structuredContent.id === 'huk-hausrat-classic', `AVB Tarif HUK Classic Hausrat: ${a8.structuredContent.id}`);
-const a6 = await call('vnk_avb_kriterien', { sparte: 'kfz' });
+const a6 = await call('vnk_avb_kriterien', { sparte: 'kranken' });
 assert(a6.isError === true, 'AVB unbekannte Sparte → isError');
+const a9 = await call('vnk_avb_anbieter', {});
+assert(a9.structuredContent.rangliste?.length > 5 && a9.structuredContent.rangliste[0].rang === 1, `AVB Anbieter-Score: ${a9.structuredContent.rangliste?.slice(0, 3).map(a => a.anbieter + ' ' + a.score).join(', ')}`);
+const a10 = await call('vnk_avb_anbieter', { anbieter: 'HUK' });
+assert(a10.structuredContent.name === 'HUK-COBURG' && a10.structuredContent.sparten.length >= 6, `AVB Anbieter HUK: ${a10.structuredContent.score}`);
