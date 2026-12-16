@@ -229,6 +229,42 @@ def hmk(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+COS_SRC = dict(url="https://www.cosmosdirekt.de/autoversicherung/",
+               dokument="CosmosDirekt Autoversicherung Basis/Comfort: Leistungstabelle auf cosmosdirekt.de", stand="2026", abgerufen="2026-12-16")
+def cos(c):
+    L = lambda a, b: b if c else a
+    return {
+     "grobe_fahrlaessigkeit": (True, "Leistungstabelle", "nicht bei Alkohol/Drogen"),
+     "tierkollision": (True, "Leistungstabelle", "Tiere aller Art"),
+     "elementar_erweitert": (c, "Leistungstabelle", L(None, "Dachlawinen, Erdbeben, Vulkanausbruch")),
+     "kurzschluss_folge": (True, "Leistungstabelle", "Kabelschäden inkl. Folgeschäden"),
+     "akku_allgefahren": (True, "Leistungstabelle", "Rundum-Schutz für den Antriebs-Akku"),
+     "ladekabel_wallbox": (O, "Leistungstabelle", "Zusatzleistungen für E-Autos, nicht einzeln aufgeführt"),
+     "schluesselverlust": (True, "Leistungstabelle", "Entwendung der Fahrzeugschlüssel"),
+     "gap": (c, "Leistungstabelle", None),
+     "mallorca": (True, "Leistungstabelle", None),
+     "auslandsschadenschutz": (O, None, "nicht angegeben"),
+     "eigenschaden": (c, "Leistungstabelle", None),
+     "fahrerschutz": (False, "Leistungstabelle", "Baustein"),
+     "deckungssumme": (100, "Leistungstabelle", "Personenschäden max. 15 Mio. €"),
+     "neuwert": (L(12, 24), "Leistungstabelle", None),
+     "kaufpreis": (L(12, 24), "Leistungstabelle", None),
+     "marder": (L(5000, U), "Leistungstabelle", L("Folgeschäden bis 5.000 €", "Folgeschäden unbegrenzt")),
+     "zubehoer": (U, "Leistungstabelle", "Sonderausstattung bis Wiederbeschaffungswert"),
+     "werkstattfrei": (O, None, "nicht angegeben"),
+     "abschlepp_verzicht": (O, None, "nicht angegeben"),
+     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
+     "fremdfahrer": (O, None, "nicht angegeben"),
+     "rabattschutz": (False, "Leistungstabelle", "Baustein"),
+     "schutzbrief": (False, "Leistungstabelle", "Baustein"),
+     "innovationsklausel": (O, None, "nicht angegeben"),
+     "besserstellung": (O, None, "nicht angegeben"),
+     "ersatzfahrzeug": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AKB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Leistungstabelle auf cosmosdirekt.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="arcd-kfz-basis", gesellschaft="signal-iduna-allgemeine", anbieter="ARCD (SIGNAL IDUNA)", produkt="Kfz-Versicherung", tarif="Basis", stufe="basis", quelle=ARCD_SRC, k=arcd(False)),
  T(id="arcd-kfz-premium", gesellschaft="signal-iduna-allgemeine", anbieter="ARCD (SIGNAL IDUNA)", produkt="Kfz-Versicherung", tarif="Premium", stufe="premium", quelle=ARCD_SRC, k=arcd(True)),
@@ -246,6 +282,8 @@ TARIFE = [
  T(id="hansemerkur-kfz-smart", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Kfz-Versicherung", tarif="Drive Smart", stufe="basis", quelle=HMK_SRC, k=hmk("smart")),
  T(id="hansemerkur-kfz-easy", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Kfz-Versicherung", tarif="Drive Easy", stufe="komfort", quelle=HMK_SRC, k=hmk("easy")),
  T(id="hansemerkur-kfz-best", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Kfz-Versicherung", tarif="Drive Best", stufe="premium", quelle=HMK_SRC, k=hmk("best")),
+ T(id="cosmosdirekt-kfz-basis", gesellschaft="cosmos-versicherung", anbieter="CosmosDirekt", produkt="Autoversicherung", tarif="Basis", stufe="basis", quelle=COS_SRC, k=cos(False)),
+ T(id="cosmosdirekt-kfz-comfort", gesellschaft="cosmos-versicherung", anbieter="CosmosDirekt", produkt="Autoversicherung", tarif="Comfort", stufe="premium", quelle=COS_SRC, k=cos(True)),
 ]
 
 def wandle(k):

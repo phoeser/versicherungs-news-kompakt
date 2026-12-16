@@ -2281,6 +2281,295 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "cosmosdirekt-kfz-basis",
+   "gesellschaft": "cosmos-versicherung",
+   "anbieter": "CosmosDirekt",
+   "produkt": "Autoversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.cosmosdirekt.de/autoversicherung/",
+    "dokument": "CosmosDirekt Autoversicherung Basis/Comfort: Leistungstabelle auf cosmosdirekt.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nicht bei Alkohol/Drogen"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tiere aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Kabelschäden inkl. Folgeschäden"
+    },
+    "akku_allgefahren": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Rundum-Schutz für den Antriebs-Akku"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Zusatzleistungen für E-Autos, nicht einzeln aufgeführt"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Entwendung der Fahrzeugschlüssel"
+    },
+    "gap": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Baustein"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Personenschäden max. 15 Mio. €"
+    },
+    "neuwert": {
+     "wert": 12,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kaufpreis": {
+     "wert": 12,
+     "fundstelle": "Leistungstabelle"
+    },
+    "marder": {
+     "wert": 5000,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Folgeschäden bis 5.000 €"
+    },
+    "zubehoer": {
+     "wert": 999999999,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Sonderausstattung bis Wiederbeschaffungswert"
+    },
+    "werkstattfrei": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Baustein"
+    },
+    "schutzbrief": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Baustein"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle auf cosmosdirekt.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "cosmosdirekt-kfz-comfort",
+   "gesellschaft": "cosmos-versicherung",
+   "anbieter": "CosmosDirekt",
+   "produkt": "Autoversicherung",
+   "tarif": "Comfort",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.cosmosdirekt.de/autoversicherung/",
+    "dokument": "CosmosDirekt Autoversicherung Basis/Comfort: Leistungstabelle auf cosmosdirekt.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nicht bei Alkohol/Drogen"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tiere aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Dachlawinen, Erdbeben, Vulkanausbruch"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Kabelschäden inkl. Folgeschäden"
+    },
+    "akku_allgefahren": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Rundum-Schutz für den Antriebs-Akku"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Zusatzleistungen für E-Autos, nicht einzeln aufgeführt"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Entwendung der Fahrzeugschlüssel"
+    },
+    "gap": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Baustein"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Personenschäden max. 15 Mio. €"
+    },
+    "neuwert": {
+     "wert": 24,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kaufpreis": {
+     "wert": 24,
+     "fundstelle": "Leistungstabelle"
+    },
+    "marder": {
+     "wert": 999999999,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Folgeschäden unbegrenzt"
+    },
+    "zubehoer": {
+     "wert": 999999999,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Sonderausstattung bis Wiederbeschaffungswert"
+    },
+    "werkstattfrei": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Baustein"
+    },
+    "schutzbrief": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Baustein"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle auf cosmosdirekt.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
