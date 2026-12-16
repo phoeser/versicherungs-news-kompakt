@@ -95,6 +95,50 @@ def vhv(ex):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+VGH_SRC = dict(url="https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/bauenundwohnen/vgh-versicherungsbedingungen-hausratversicherung.pdf",
+               dokument="VGH Verbraucherinformationen und Bedingungen Hausratversicherung (FS 3.65, VHB 2024) mit Leistungsübersicht M1 1.060", stand="2024-05", abgerufen="2026-12-16")
+def vgh(st):
+    i = ["basis", "komfort", "premium"].index(st)
+    LU = "Leistungsübersicht"
+    def ab(n, txt=None):  # ab Stufe n (0 Basis, 1 Komfort, 2 Premium) enthalten
+        return (i >= n, LU, txt if i >= n else ["nur Basis+", "ab Komfort", "nur Premium"][n])
+    return {
+     "ueberspannung": ab(1),
+     "fahrrad": (False, LU, "nur mit Zusatzbaustein Fahrraddiebstahl"),
+     "diebstahl_kfz": ab(2, "Europa, bis 5.000 €"),
+     "einfacher_diebstahl": ab(2, "Garteninventar und Wäsche bis 10.000 €, Kinderwagen, Waschmaschinen aus Gemeinschaftsräumen"),
+     "trickdiebstahl": ab(1, "in der Wohnung bis 5.000 €"),
+     "phishing": (False, None, NG),
+     "kartenmissbrauch": (False, None, "nur Telefonmissbrauch nach Einbruch"),
+     "sengschaeden": ab(2),
+     "rauch_russ": ab(1),
+     "anprall": ab(1),
+     "aquarium_wasserbett": (True, LU, None),
+     "gefriergut": ab(1),
+     "rueckreise": ab(2, "Schaden voraussichtlich mindestens 5.000 €"),
+     "elementar": (True, LU, "Überschwemmung durch Starkregen/Rückstau in allen Paketen; weitere Naturgefahren standardmäßig eingeschlossen, abwählbar"),
+     "wertsachen": ([20, 30, 40][i], LU, None),
+     "bargeld": ([2500, 5000, 5000][i], LU, None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (100 if i else "entfaellt", "B-1.1" if i else None, "keine eigene Grenze" if i else None),
+     "aussenversicherung": ([20, 30, 30][i], LU, ["max. 20.000 €", "max. 30.000 €", "max. 30.000 €"][i]),
+     "aussen_dauer": ([3, 6, 6][i], LU, None),
+     "hotelkosten": (999, "A-9.1.10", "ohne zeitliche Begrenzung bis zur Wiederbewohnbarkeit, " + ["Tagessatz laut Bedingungen", "bis 200 € je Tag", "bis 200 € je Tag"][i]),
+     "diebstahl_kfz_summe": (5000 if i == 2 else "entfaellt", LU if i == 2 else None, None),
+     "grobe_fahrlaessigkeit": ([0, pz(10000), 100][i], LU, ["kein Verzicht", "bis 10.000 €", "voller Verzicht"][i]),
+     "unterversicherungsverzicht": (True, "A-14.6", "wenn im Versicherungsschein bestätigt (richtige Wohnfläche)"),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, "A-15", "Selbstbeteiligung wählbar"),
+     "innovationsklausel": (False, None, NG),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (False, None, NG),
+     "umzug": (2, "A-24.1", "Übergangszeit zwei Monate"),
+     "kuendigungsverzicht": (False, "C?", "Kündigungsrecht nach Versicherungsfall nicht abbedungen"),
+     "transparenz_ein_werk": (True, None, "Basis (A), Komfort (B-1) und Premium (B-2) in einem Werk"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht mit Summen je Paket"),
+     "transparenz_verstaendlich": ("mittel", None, "Erläuterungen im Bedingungswerk"),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -104,6 +148,9 @@ TARIFE = [
  T(id="vrk-hausrat-classic-plus", gesellschaft="vrk-sachversicherung-ag", anbieter="VRK", produkt="Hausratversicherung", tarif="Classic mit HR PLUS", stufe="premium", quelle=VRK_SRC, k=huk("plus"), hinweis="Classic mit Zusatzbaustein Hausrat PLUS; gleicher Bedingungsaufbau wie HUK-COBURG (VHB 2024)."),
  T(id="vhv-hausrat-klassik-garant", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="Hausratversicherung", tarif="KLASSIK-GARANT", stufe="komfort", quelle=VHV_SRC, k=vhv(False)),
  T(id="vhv-hausrat-klassik-garant-exklusiv", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="Hausratversicherung", tarif="KLASSIK-GARANT mit EXKLUSIV", stufe="premium", quelle=VHV_SRC, k=vhv(True), hinweis="KLASSIK-GARANT mit Zusatzbaustein EXKLUSIV."),
+ T(id="vgh-hausrat-basis", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Hausratversicherung", tarif="Basispaket", stufe="basis", quelle=VGH_SRC, k=vgh("basis"), hinweis="Werte aus der Leistungsübersicht M1 1.060 (gültig ab 11.05.2024) und den Bedingungen FS 3.65."),
+ T(id="vgh-hausrat-komfort", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Hausratversicherung", tarif="Komfortpaket", stufe="komfort", quelle=VGH_SRC, k=vgh("komfort"), hinweis="Werte aus der Leistungsübersicht M1 1.060 (gültig ab 11.05.2024) und den Bedingungen FS 3.65."),
+ T(id="vgh-hausrat-premium", gesellschaft="vgh-landschaftliche-brandkasse-hannover", anbieter="VGH", produkt="Hausratversicherung", tarif="Premiumpaket", stufe="premium", quelle=VGH_SRC, k=vgh("premium"), hinweis="Werte aus der Leistungsübersicht M1 1.060 (gültig ab 11.05.2024) und den Bedingungen FS 3.65."),
 ]
 
 def wandle(k):

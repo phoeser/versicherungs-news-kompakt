@@ -1367,6 +1367,518 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "vgh-hausrat-basis",
+   "gesellschaft": "vgh-landschaftliche-brandkasse-hannover",
+   "anbieter": "VGH",
+   "produkt": "Hausratversicherung",
+   "tarif": "Basispaket",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/bauenundwohnen/vgh-versicherungsbedingungen-hausratversicherung.pdf",
+    "dokument": "VGH Verbraucherinformationen und Bedingungen Hausratversicherung (FS 3.65, VHB 2024) mit Leistungsübersicht M1 1.060",
+    "stand": "2024-05",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Werte aus der Leistungsübersicht M1 1.060 (gültig ab 11.05.2024) und den Bedingungen FS 3.65.",
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ab Komfort"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Zusatzbaustein Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Premium"
+    },
+    "einfacher_diebstahl": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Premium"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ab Komfort"
+    },
+    "phishing": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "hinweis": "nur Telefonmissbrauch nach Einbruch"
+    },
+    "sengschaeden": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Premium"
+    },
+    "rauch_russ": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ab Komfort"
+    },
+    "anprall": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ab Komfort"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "gefriergut": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ab Komfort"
+    },
+    "rueckreise": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Premium"
+    },
+    "elementar": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Überschwemmung durch Starkregen/Rückstau in allen Paketen; weitere Naturgefahren standardmäßig eingeschlossen, abwählbar"
+    },
+    "wertsachen": {
+     "wert": 20,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bargeld": {
+     "wert": 2500,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "aussenversicherung": {
+     "wert": 20,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "max. 20.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 3,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "hotelkosten": {
+     "wert": 999,
+     "fundstelle": "A-9.1.10",
+     "hinweis": "ohne zeitliche Begrenzung bis zur Wiederbewohnbarkeit, Tagessatz laut Bedingungen"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 0,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "kein Verzicht"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A-14.6",
+     "hinweis": "wenn im Versicherungsschein bestätigt (richtige Wohnfläche)"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A-15",
+     "hinweis": "Selbstbeteiligung wählbar"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "A-24.1",
+     "hinweis": "Übergangszeit zwei Monate"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "pruefen": true,
+     "fundstelle": "C",
+     "hinweis": "Kündigungsrecht nach Versicherungsfall nicht abbedungen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis (A), Komfort (B-1) und Premium (B-2) in einem Werk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht mit Summen je Paket"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel",
+     "hinweis": "Erläuterungen im Bedingungswerk"
+    }
+   }
+  },
+  {
+   "id": "vgh-hausrat-komfort",
+   "gesellschaft": "vgh-landschaftliche-brandkasse-hannover",
+   "anbieter": "VGH",
+   "produkt": "Hausratversicherung",
+   "tarif": "Komfortpaket",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/bauenundwohnen/vgh-versicherungsbedingungen-hausratversicherung.pdf",
+    "dokument": "VGH Verbraucherinformationen und Bedingungen Hausratversicherung (FS 3.65, VHB 2024) mit Leistungsübersicht M1 1.060",
+    "stand": "2024-05",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Werte aus der Leistungsübersicht M1 1.060 (gültig ab 11.05.2024) und den Bedingungen FS 3.65.",
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Zusatzbaustein Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Premium"
+    },
+    "einfacher_diebstahl": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Premium"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "in der Wohnung bis 5.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "hinweis": "nur Telefonmissbrauch nach Einbruch"
+    },
+    "sengschaeden": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Premium"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "rueckreise": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Premium"
+    },
+    "elementar": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Überschwemmung durch Starkregen/Rückstau in allen Paketen; weitere Naturgefahren standardmäßig eingeschlossen, abwählbar"
+    },
+    "wertsachen": {
+     "wert": 30,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bargeld": {
+     "wert": 5000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "B-1.1",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 30,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "max. 30.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "hotelkosten": {
+     "wert": 999,
+     "fundstelle": "A-9.1.10",
+     "hinweis": "ohne zeitliche Begrenzung bis zur Wiederbewohnbarkeit, bis 200 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 15.4,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 10.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A-14.6",
+     "hinweis": "wenn im Versicherungsschein bestätigt (richtige Wohnfläche)"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A-15",
+     "hinweis": "Selbstbeteiligung wählbar"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "A-24.1",
+     "hinweis": "Übergangszeit zwei Monate"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "pruefen": true,
+     "fundstelle": "C",
+     "hinweis": "Kündigungsrecht nach Versicherungsfall nicht abbedungen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis (A), Komfort (B-1) und Premium (B-2) in einem Werk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht mit Summen je Paket"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel",
+     "hinweis": "Erläuterungen im Bedingungswerk"
+    }
+   }
+  },
+  {
+   "id": "vgh-hausrat-premium",
+   "gesellschaft": "vgh-landschaftliche-brandkasse-hannover",
+   "anbieter": "VGH",
+   "produkt": "Hausratversicherung",
+   "tarif": "Premiumpaket",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/bauenundwohnen/vgh-versicherungsbedingungen-hausratversicherung.pdf",
+    "dokument": "VGH Verbraucherinformationen und Bedingungen Hausratversicherung (FS 3.65, VHB 2024) mit Leistungsübersicht M1 1.060",
+    "stand": "2024-05",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Werte aus der Leistungsübersicht M1 1.060 (gültig ab 11.05.2024) und den Bedingungen FS 3.65.",
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur mit Zusatzbaustein Fahrraddiebstahl"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Europa, bis 5.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Garteninventar und Wäsche bis 10.000 €, Kinderwagen, Waschmaschinen aus Gemeinschaftsräumen"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "in der Wohnung bis 5.000 €"
+    },
+    "phishing": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "hinweis": "nur Telefonmissbrauch nach Einbruch"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Schaden voraussichtlich mindestens 5.000 €"
+    },
+    "elementar": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Überschwemmung durch Starkregen/Rückstau in allen Paketen; weitere Naturgefahren standardmäßig eingeschlossen, abwählbar"
+    },
+    "wertsachen": {
+     "wert": 40,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bargeld": {
+     "wert": 5000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "B-1.1",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 30,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "max. 30.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "hotelkosten": {
+     "wert": 999,
+     "fundstelle": "A-9.1.10",
+     "hinweis": "ohne zeitliche Begrenzung bis zur Wiederbewohnbarkeit, bis 200 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 5000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "voller Verzicht"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A-14.6",
+     "hinweis": "wenn im Versicherungsschein bestätigt (richtige Wohnfläche)"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A-15",
+     "hinweis": "Selbstbeteiligung wählbar"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "A-24.1",
+     "hinweis": "Übergangszeit zwei Monate"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "pruefen": true,
+     "fundstelle": "C",
+     "hinweis": "Kündigungsrecht nach Versicherungsfall nicht abbedungen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Basis (A), Komfort (B-1) und Premium (B-2) in einem Werk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht mit Summen je Paket"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel",
+     "hinweis": "Erläuterungen im Bedingungswerk"
+    }
+   }
   }
  ]
 }
