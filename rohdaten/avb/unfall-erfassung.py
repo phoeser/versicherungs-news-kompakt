@@ -448,6 +448,45 @@ def devk(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+UNI_SRC = dict(url="https://www.universa.de/site/assets/files/62536/versicherungsbedingungen_unfallversicherung_uvb-100_04_23.pdf",
+               dokument="uniVersa Versicherungsbedingungen Unfallversicherung UVB-100 (04.23), Tarife Komfort und Exklusiv", stand="2023-04", abgerufen="2026-12-16")
+def uni(ex):
+    L = lambda a, b: b if ex else a
+    return {
+     "zecken": (True, "1.4.4", "durch Zecken übertragene Infektionen"),
+     "infektion_haut": (ex, L("5.2.3", "Tarif B"), L("nur nicht geringfügige Verletzungen", "Wundinfektion bei Hautverletzung")),
+     "kraftanstrengung": (True, L("1.4.1", "Tarif B"), L("nur erhöhte Kraftanstrengung", "auch normale Eigenbewegung")),
+     "bandscheibe": (True, "5.2.1", "wenn ein Unfall überwiegende Ursache ist"),
+     "herzinfarkt": (False, "1.5", "nur Unfallfolgen?"),
+     "bewusstsein": (L(False, O), "5.1.1", L("ausgeschlossen", "nicht gelesen")),
+     "vergiftung": (ex, L("1.5", "Tarif B"), L("nur Schluckvergiftung", "auch Gase und Dämpfe")),
+     "ertrinken": (True, "2.10.1.3", "inkl. Dekompressionskammer"),
+     "psyche": (False, "5.2.4", None),
+     "organe": (ex, L("2.1.2.2.1", "Tarif B Gliedertaxe"), L(None, "Niere, Milz, Magen, Darm, Lunge")),
+     "sofortleistung": (True, "Übergangsleistung", "bei schweren Verletzungen?"),
+     "luftsport": (False, "5.1.4", "Piloten und Besatzung ausgeschlossen"),
+     "kriegsausland": (True, "5.1.3", "14 Tage, bei Festsitzen + 7 Tage"),
+     "leistung_ab_grad": (1, "2.1", None),
+     "gliedertaxe_hand": (L(55, 70), "Gliedertaxe", None),
+     "gliedertaxe_auge": (L(50, 60), "Gliedertaxe", None),
+     "invaliditaet_eintritt": (L(18, 24), "2.1.1", None),
+     "invaliditaet_feststellung": (L(24, 36), "2.1.1", None),
+     "bergungskosten": (O, "2.10", "bis zur vereinbarten Versicherungssumme"),
+     "kosmetik": (O, "2.10", "bis zur vereinbarten Versicherungssumme"),
+     "reha": (O, "Kurbeihilfe", "in Höhe der vereinbarten Versicherungssumme"),
+     "mitwirkung": (L(30, 100), "3", L("Kürzung erst ab 30 %", "keine Kürzung")),
+     "alkohol": (9, "5.1.1", "Grenze nur am Steuer (1,3 ‰)" + L("", "?")),
+     "innovationsklausel": (False, None, NG),
+     "mindeststandard_garantie": (True, "19", "Abweichungen von AUB 2020 nur zugunsten des Kunden"),
+     "besserstellung_vorversicherer": (False, None, NG),
+     "kuendigungsverzicht": (False, None, NG),
+     "vorsorge": (True, "Vorsorge", L("25.000 € Invalidität", "50.000 € Invalidität")),
+     "beitragsfreiheit_kinder": (True, "11.7", "bis 18. Lebensjahr"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk für alle Tarife"),
+     "transparenz_uebersicht": (False, None, "keine Leistungsübersicht gefunden"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-unfall-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-unfall-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk(True)),
@@ -481,6 +520,8 @@ TARIFE = [
  T(id="devk-unfall-basis", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Unfallversicherung", tarif="Basis", stufe="basis", quelle=DEVK_SRC, k=devk("basis")),
  T(id="devk-unfall-komfort", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Unfallversicherung", tarif="Komfort", stufe="komfort", quelle=DEVK_SRC, k=devk("komfort")),
  T(id="devk-unfall-premium", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Unfallversicherung", tarif="Premium", stufe="premium", quelle=DEVK_SRC, k=devk("premium")),
+ T(id="universa-unfall-komfort", gesellschaft="universa-allgemeine-versicherung", anbieter="uniVersa", produkt="Unfallversicherung", tarif="Komfort", stufe="komfort", quelle=UNI_SRC, k=uni(False)),
+ T(id="universa-unfall-exklusiv", gesellschaft="universa-allgemeine-versicherung", anbieter="uniVersa", produkt="Unfallversicherung", tarif="Exklusiv", stufe="premium", quelle=UNI_SRC, k=uni(True)),
 ]
 
 def wandle(k):

@@ -5212,6 +5212,338 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "universa-unfall-komfort",
+   "gesellschaft": "universa-allgemeine-versicherung",
+   "anbieter": "uniVersa",
+   "produkt": "Unfallversicherung",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.universa.de/site/assets/files/62536/versicherungsbedingungen_unfallversicherung_uvb-100_04_23.pdf",
+    "dokument": "uniVersa Versicherungsbedingungen Unfallversicherung UVB-100 (04.23), Tarife Komfort und Exklusiv",
+    "stand": "2023-04",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "1.4.4",
+     "hinweis": "durch Zecken übertragene Infektionen"
+    },
+    "infektion_haut": {
+     "wert": false,
+     "fundstelle": "5.2.3",
+     "hinweis": "nur nicht geringfügige Verletzungen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "1.4.1",
+     "hinweis": "nur erhöhte Kraftanstrengung"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "5.2.1",
+     "hinweis": "wenn ein Unfall überwiegende Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": false,
+     "fundstelle": "1.5",
+     "pruefen": true,
+     "hinweis": "nur Unfallfolgen"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "5.1.1",
+     "hinweis": "ausgeschlossen"
+    },
+    "vergiftung": {
+     "wert": false,
+     "fundstelle": "1.5",
+     "hinweis": "nur Schluckvergiftung"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "2.10.1.3",
+     "hinweis": "inkl. Dekompressionskammer"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "5.2.4"
+    },
+    "organe": {
+     "wert": false,
+     "fundstelle": "2.1.2.2.1"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "Übergangsleistung",
+     "pruefen": true,
+     "hinweis": "bei schweren Verletzungen"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "5.1.4",
+     "hinweis": "Piloten und Besatzung ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "5.1.3",
+     "hinweis": "14 Tage, bei Festsitzen + 7 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "2.1"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "Gliedertaxe"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "Gliedertaxe"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 18,
+     "fundstelle": "2.1.1"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "2.1.1"
+    },
+    "bergungskosten": {
+     "wert": null,
+     "fundstelle": "2.10",
+     "hinweis": "bis zur vereinbarten Versicherungssumme"
+    },
+    "kosmetik": {
+     "wert": null,
+     "fundstelle": "2.10",
+     "hinweis": "bis zur vereinbarten Versicherungssumme"
+    },
+    "reha": {
+     "wert": null,
+     "fundstelle": "Kurbeihilfe",
+     "hinweis": "in Höhe der vereinbarten Versicherungssumme"
+    },
+    "mitwirkung": {
+     "wert": 30,
+     "fundstelle": "3",
+     "hinweis": "Kürzung erst ab 30 %"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "5.1.1",
+     "hinweis": "Grenze nur am Steuer (1,3 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "19",
+     "hinweis": "Abweichungen von AUB 2020 nur zugunsten des Kunden"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Vorsorge",
+     "hinweis": "25.000 € Invalidität"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "11.7",
+     "hinweis": "bis 18. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungsübersicht gefunden"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "universa-unfall-exklusiv",
+   "gesellschaft": "universa-allgemeine-versicherung",
+   "anbieter": "uniVersa",
+   "produkt": "Unfallversicherung",
+   "tarif": "Exklusiv",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.universa.de/site/assets/files/62536/versicherungsbedingungen_unfallversicherung_uvb-100_04_23.pdf",
+    "dokument": "uniVersa Versicherungsbedingungen Unfallversicherung UVB-100 (04.23), Tarife Komfort und Exklusiv",
+    "stand": "2023-04",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "1.4.4",
+     "hinweis": "durch Zecken übertragene Infektionen"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "Tarif B",
+     "hinweis": "Wundinfektion bei Hautverletzung"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "Tarif B",
+     "hinweis": "auch normale Eigenbewegung"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "5.2.1",
+     "hinweis": "wenn ein Unfall überwiegende Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": false,
+     "fundstelle": "1.5",
+     "pruefen": true,
+     "hinweis": "nur Unfallfolgen"
+    },
+    "bewusstsein": {
+     "wert": null,
+     "fundstelle": "5.1.1",
+     "hinweis": "nicht gelesen"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "Tarif B",
+     "hinweis": "auch Gase und Dämpfe"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "2.10.1.3",
+     "hinweis": "inkl. Dekompressionskammer"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "5.2.4"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "Tarif B Gliedertaxe",
+     "hinweis": "Niere, Milz, Magen, Darm, Lunge"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "Übergangsleistung",
+     "pruefen": true,
+     "hinweis": "bei schweren Verletzungen"
+    },
+    "luftsport": {
+     "wert": false,
+     "fundstelle": "5.1.4",
+     "hinweis": "Piloten und Besatzung ausgeschlossen"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "5.1.3",
+     "hinweis": "14 Tage, bei Festsitzen + 7 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "2.1"
+    },
+    "gliedertaxe_hand": {
+     "wert": 70,
+     "fundstelle": "Gliedertaxe"
+    },
+    "gliedertaxe_auge": {
+     "wert": 60,
+     "fundstelle": "Gliedertaxe"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "2.1.1"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 36,
+     "fundstelle": "2.1.1"
+    },
+    "bergungskosten": {
+     "wert": null,
+     "fundstelle": "2.10",
+     "hinweis": "bis zur vereinbarten Versicherungssumme"
+    },
+    "kosmetik": {
+     "wert": null,
+     "fundstelle": "2.10",
+     "hinweis": "bis zur vereinbarten Versicherungssumme"
+    },
+    "reha": {
+     "wert": null,
+     "fundstelle": "Kurbeihilfe",
+     "hinweis": "in Höhe der vereinbarten Versicherungssumme"
+    },
+    "mitwirkung": {
+     "wert": 100,
+     "fundstelle": "3",
+     "hinweis": "keine Kürzung"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "5.1.1",
+     "pruefen": true,
+     "hinweis": "Grenze nur am Steuer (1,3 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "19",
+     "hinweis": "Abweichungen von AUB 2020 nur zugunsten des Kunden"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Vorsorge",
+     "hinweis": "50.000 € Invalidität"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "11.7",
+     "hinweis": "bis 18. Lebensjahr"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungsübersicht gefunden"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
