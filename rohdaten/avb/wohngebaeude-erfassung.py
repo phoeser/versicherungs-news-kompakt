@@ -455,6 +455,45 @@ def alz(st):
      "transparenz_verstaendlich": ("gut", None, "Sie-Form mit Beispielen"),
     }
 
+ARAG_SRC = dict(url="https://www.arag.de/assets/document/arag-bedingungen-wohngebaeude.pdf",
+                dokument="ARAG Wohngebäudeversicherung Basis/Komfort: Bedingungen (Stand 8.2020) und Leistungstabelle auf arag.de", stand="2020-08", abgerufen="2026-12-16")
+def arag(k):
+    E = lambda a, b: a if k else b
+    return {
+     "ueberspannung": (True, "Leistungstabelle", "ohne eigene Grenze"),
+     "ableitungsrohre": (False, E("Teil D Ziff. 41", "Teil C Ziff. 21"), E("optional bis 15.000 €", "optional bis 5.000 €")),
+     "rohre_ausserhalb": (False, E("Teil D Ziff. 42", "Teil C Ziff. 22"), "optional"),
+     "photovoltaik": (k, E("Teil D Ziff. 2", "Leistungstabelle"), None if k else "nur Komfort"),
+     "waermepumpe": (O, None, "nicht ausdrücklich geregelt"),
+     "nebengebaeude": (True, "Leistungstabelle", E("Nebengebäude und Grundstücksbestandteile bis 35.000 €", "bis 15.000 €")),
+     "verstopfung": (k, E("Teil D Ziff. 26", None), None if k else "nur Komfort"),
+     "regenfallrohre": (True, E("Teil D Ziff. 16", "Teil C Ziff. 9"), None),
+     "tierbiss": (k, E("Teil D Ziff. 19", None), "Tierschäden an elektrischen Leitungen" if k else "nur Komfort"),
+     "graffiti": (k, "Leistungstabelle", "bis 15.000 €" if k else "nur Komfort"),
+     "sengschaeden": (k, "Leistungstabelle", None if k else "nur Komfort"),
+     "rauch_russ": (k, "Leistungstabelle", None if k else "nur Komfort"),
+     "anprall": (True, "Leistungstabelle", None),
+     "baeume": (True, "Leistungstabelle", E("bis 10.000 €", "bis 5.000 €")),
+     "elementar": (False, "Leistungstabelle", "optional"),
+     "mietausfall": (E(24, 12), "Leistungstabelle", None),
+     "aufraeumkosten": (100, "Leistungstabelle", "summarisch bis 600.000 € auf Erstes Risiko"),
+     "mehrkosten_behoerde": (100, "Leistungstabelle", "summarisch bis 600.000 € auf Erstes Risiko"),
+     "ableitungsrohre_summe": EF,
+     "ueberspannung_summe": (100, "Leistungstabelle", "keine eigene Grenze"),
+     "hotelkosten": (E(150, 0), "Leistungstabelle", E("250 € je Tag, bis 150 Tage", "nur Komfort")),
+     "grobe_fahrlaessigkeit": (E(100, 0), "Leistungstabelle", None if k else "nicht enthalten"),
+     "unterversicherungsverzicht": (True, "VGB Teil A Ziff. 11.2", "bei Wert 1914"),
+     "selbstbehalt": (O, None, "Höhe laut Versicherungsschein"),
+     "innovationsklausel": (False, None, NG + "?"),
+     "mindeststandard_garantie": (False, None, NG + "?"),
+     "besserstellung_vorversicherer": (False, None, NG + "?"),
+     "vorsorge": (True, "Leistungstabelle", E("bis 75.000 €", "bis 35.000 €")),
+     "kuendigungsverzicht": (False, "Versicherteninformation Ziff. 10", "Kündigung nach Versicherungsfall möglich"),
+     "transparenz_ein_werk": (True, None, "Basis und Komfort in einem Bedingungswerk"),
+     "transparenz_uebersicht": (True, None, "Leistungstabelle beider Tarife"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="mecklenburgische-wohngebaeude-grunddeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Grunddeckung", stufe="basis", quelle=MVG_SRC, k=mvg(False)),
  T(id="mecklenburgische-wohngebaeude-komfortdeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Komfortdeckung", stufe="komfort", quelle=MVG_SRC, k=mvg(True)),
@@ -487,6 +526,8 @@ TARIFE = [
  T(id="allianz-wohngebaeude-smart", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Wohngebäudeversicherung", tarif="Smart", stufe="basis", quelle=ALZ_SRC("2505", "Smart"), k=alz("smart")),
  T(id="allianz-wohngebaeude-komfort", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Wohngebäudeversicherung", tarif="Komfort", stufe="komfort", quelle=ALZ_SRC("2506", "Komfort"), k=alz("komfort")),
  T(id="allianz-wohngebaeude-premium", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Wohngebäudeversicherung", tarif="Premium", stufe="premium", quelle=ALZ_SRC("2507", "Premium"), k=alz("premium")),
+ T(id="arag-wohngebaeude-basis", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Wohngebäudeversicherung", tarif="Basis", stufe="basis", quelle=ARAG_SRC, k=arag(False)),
+ T(id="arag-wohngebaeude-komfort", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Wohngebäudeversicherung", tarif="Komfort", stufe="komfort", quelle=ARAG_SRC, k=arag(True)),
 ]
 
 def wandle(k):
