@@ -1399,6 +1399,290 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "hallesche-zahn-dentze100",
+   "gesellschaft": "hallesche-kranken",
+   "anbieter": "Hallesche",
+   "produkt": "dent-Bausteine",
+   "tarif": "dentZE.100 + dentZB.100 + dentPRO.80",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.hallesche.de/tarif-bedingungen-dent-plusZ.pdf",
+    "dokument": "Hallesche Krankenversicherung a.G., AVB/ZV 2016 (PM 95u, Fassung 01.2027) mit Tarifen dentZE.100/dentZE.90 (PM 98u/99u), dentZB.100 (PM 97u), dentPRO.80 (PM 96u), Stand 04.25",
+    "stand": "2025-04",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "dentZE II.3.1",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "dentZE II.3",
+     "hinweis": "Metall, Keramik, Kunststoff"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "dentZB.100 II.3–5",
+     "hinweis": "Kunststofffüllungen, Wurzel-, Parodontalbehandlung"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "dentPRO.80 II.2",
+     "hinweis": "2x je Jahr"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "dentZB.100 II.7",
+     "hinweis": "KIG 1–5 100 %, max. 1.000 € gesamt"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "dentZB.100 II.8",
+     "hinweis": "nur nach Unfall"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "dentZE II.3.1",
+     "hinweis": "im Zusammenhang mit Zahnersatz"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "dentZE II.3.1",
+     "hinweis": "Sedierung max. 250 € je Jahr"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "dentZE II.2",
+     "hinweis": "bis 3,5-fach GOZ"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "dentZE II.2",
+     "hinweis": "50 % fiktive GKV-Vorleistung"
+    },
+    "ersatz_quote": {
+     "wert": 90,
+     "fundstelle": "dentZE II.2",
+     "hinweis": "90 %, mit Bonusheft 100 %; Regelversorgung 100 %"
+    },
+    "behandlung_quote": {
+     "wert": 100,
+     "fundstelle": "dentZB.100 II.3"
+    },
+    "prophylaxe_betrag": {
+     "wert": 160,
+     "fundstelle": "dentPRO.80 II.2",
+     "hinweis": "100 %, max. 80 € je Reinigung, 2x je Jahr"
+    },
+    "anfangsbegrenzung": {
+     "wert": 4000,
+     "fundstelle": "dentZE II.5",
+     "hinweis": "ZE 1.000–5.000 € in Jahr 1–5, ZB getrennt bis 2.500 €"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "dentZE",
+     "hinweis": "keine Wartezeit"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "dentZE II.5",
+     "hinweis": "Unfall nach Vertragsabschluss"
+    },
+    "fehlende_zaehne": {
+     "wert": true,
+     "fundstelle": "dentZE II.5",
+     "hinweis": "versicherbar, Höchstbeträge dann um 75 % gekürzt"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "AVB/ZV § 4",
+     "hinweis": "nur übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB/ZV § 13"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "dentZE II.6",
+     "pruefen": true,
+     "hinweis": "HKP verlangt, keine ausdrückliche Kürzung"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "AVB/ZV § 1 Abs. 4",
+     "hinweis": "weltweit, bis Inlandskosten"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "AVB/ZV § 7",
+     "hinweis": "Schadenversicherung, Altersgruppen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "AVB/ZV",
+     "hinweis": "Kinder nach Altersgruppe"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AVB und Tarife in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hallesche-zahn-dentze90",
+   "gesellschaft": "hallesche-kranken",
+   "anbieter": "Hallesche",
+   "produkt": "dent-Bausteine",
+   "tarif": "dentZE.90 + dentZB.100 + dentPRO.80",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.hallesche.de/tarif-bedingungen-dent-plusZ.pdf",
+    "dokument": "Hallesche Krankenversicherung a.G., AVB/ZV 2016 (PM 95u, Fassung 01.2027) mit Tarifen dentZE.100/dentZE.90 (PM 98u/99u), dentZB.100 (PM 97u), dentPRO.80 (PM 96u), Stand 04.25",
+    "stand": "2025-04",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "dentZE II.3.1",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "dentZE II.3",
+     "hinweis": "Metall, Keramik, Kunststoff"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "dentZB.100 II.3–5",
+     "hinweis": "Kunststofffüllungen, Wurzel-, Parodontalbehandlung"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "dentPRO.80 II.2",
+     "hinweis": "2x je Jahr"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "dentZB.100 II.7",
+     "hinweis": "KIG 1–5 100 %, max. 1.000 € gesamt"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "dentZB.100 II.8",
+     "hinweis": "nur nach Unfall"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "dentZE II.3.1",
+     "hinweis": "im Zusammenhang mit Zahnersatz"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "dentZE II.3.1",
+     "hinweis": "Sedierung max. 250 € je Jahr"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "dentZE II.2",
+     "hinweis": "bis 3,5-fach GOZ"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "dentZE II.2",
+     "hinweis": "50 % fiktive GKV-Vorleistung"
+    },
+    "ersatz_quote": {
+     "wert": 80,
+     "fundstelle": "dentZE II.2",
+     "hinweis": "80 %, mit Bonusheft 90 %; Regelversorgung 100 %"
+    },
+    "behandlung_quote": {
+     "wert": 100,
+     "fundstelle": "dentZB.100 II.3"
+    },
+    "prophylaxe_betrag": {
+     "wert": 160,
+     "fundstelle": "dentPRO.80 II.2",
+     "hinweis": "100 %, max. 80 € je Reinigung, 2x je Jahr"
+    },
+    "anfangsbegrenzung": {
+     "wert": 4000,
+     "fundstelle": "dentZE II.5",
+     "hinweis": "ZE 1.000–5.000 € in Jahr 1–5, ZB getrennt bis 2.500 €"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "dentZE",
+     "hinweis": "keine Wartezeit"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "dentZE II.5",
+     "hinweis": "Unfall nach Vertragsabschluss"
+    },
+    "fehlende_zaehne": {
+     "wert": true,
+     "fundstelle": "dentZE II.5",
+     "hinweis": "versicherbar, Höchstbeträge dann um 75 % gekürzt"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "AVB/ZV § 4",
+     "hinweis": "nur übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AVB/ZV § 13"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "dentZE II.6",
+     "pruefen": true,
+     "hinweis": "HKP verlangt, keine ausdrückliche Kürzung"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "AVB/ZV § 1 Abs. 4",
+     "hinweis": "weltweit, bis Inlandskosten"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "AVB/ZV § 7",
+     "hinweis": "Schadenversicherung, Altersgruppen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "AVB/ZV",
+     "hinweis": "Kinder nach Altersgruppe"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AVB und Tarife in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

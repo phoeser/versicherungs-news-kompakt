@@ -175,6 +175,36 @@ def go():
      beitragsfrei_bei_kind=(False, P + " E", "altersabhängige Beiträge"),
      transparenz_ein_werk=(False, None, "Teil I AB/KK 2009 plus Teil II"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+HAL_SRC = dict(url="https://www.hallesche.de/tarif-bedingungen-dent-plusZ.pdf",
+               dokument="Hallesche Krankenversicherung a.G., AVB/ZV 2016 (PM 95u, Fassung 01.2027) mit Tarifen dentZE.100/dentZE.90 (PM 98u/99u), dentZB.100 (PM 97u), dentPRO.80 (PM 96u), Stand 04.25", stand="2025-04", abgerufen="2026-12-16")
+def hal(ze):
+    P = "dentZE II."
+    return basis(
+     implantate=(True, P + "3.1", "keine Anzahlbegrenzung"),
+     inlays=(True, P + "3", "Metall, Keramik, Kunststoff"),
+     zahnbehandlung=(True, "dentZB.100 II.3–5", "Kunststofffüllungen, Wurzel-, Parodontalbehandlung"),
+     prophylaxe=(True, "dentPRO.80 II.2", "2x je Jahr"),
+     kfo_kinder=(True, "dentZB.100 II.7", "KIG 1–5 100 %, max. 1.000 € gesamt"),
+     kfo_erwachsene=(True, "dentZB.100 II.8", "nur nach Unfall"),
+     funktionsanalyse=(True, P + "3.1", "im Zusammenhang mit Zahnersatz"),
+     knochenaufbau=(True, P + "3.1", "Sedierung max. 250 € je Jahr"),
+     goz_hoechstsatz=(False, P + "2", "bis 3,5-fach GOZ"),
+     ohne_gkv_vorleistung=(True, P + "2", "50 % fiktive GKV-Vorleistung"),
+     ersatz_quote=(90 if ze == 100 else 80, P + "2", ("90 %, mit Bonusheft 100 %" if ze == 100 else "80 %, mit Bonusheft 90 %") + "; Regelversorgung 100 %"),
+     behandlung_quote=(100, "dentZB.100 II.3", None),
+     prophylaxe_betrag=(160, "dentPRO.80 II.2", "100 %, max. 80 € je Reinigung, 2x je Jahr"),
+     anfangsbegrenzung=(4000, P + "5", "ZE 1.000–5.000 € in Jahr 1–5, ZB getrennt bis 2.500 €"),
+     wartezeit=(0, "dentZE", "keine Wartezeit"),
+     unfall_ohne_grenze=(True, P + "5", "Unfall nach Vertragsabschluss"),
+     fehlende_zaehne=(True, P + "5", "versicherbar, Höchstbeträge dann um 75 % gekürzt"),
+     laufende_behandlung_info=(True, "AVB/ZV § 4", "nur übliche Ausschlüsse"),
+     kuendigungsverzicht=(True, "AVB/ZV § 13", None),
+     kein_hkp_zwang=(True, P + "6", "HKP verlangt, keine ausdrückliche Kürzung?"),
+     ausland=(True, "AVB/ZV § 1 Abs. 4", "weltweit, bis Inlandskosten"),
+     altersrueckstellungen=(False, "AVB/ZV § 7", "Schadenversicherung, Altersgruppen"),
+     beitragsfrei_bei_kind=(False, "AVB/ZV", "Kinder nach Altersgruppe"),
+     transparenz_ein_werk=(True, None, "AVB und Tarife in einem Heft"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
  T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
@@ -186,6 +216,8 @@ TARIFE = [
  T(id="vrk-zahn-professional", gesellschaft="vrk-krankenversicherung-ag", anbieter="VRK", produkt="Zahn-Zusatzversicherung", tarif="ZZ Professional", stufe="premium", quelle=VRK_SRC, k=vrk()),
  T(id="allianz-zahn-75", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz Zahn", tarif="Zahn 75", stufe="komfort", quelle=AZ_SRC, k=az()),
  T(id="gothaer-zahn-mediz-duo-100", gesellschaft="gothaer-kv-ag", anbieter="Gothaer", produkt="MediZ Duo", tarif="MediZ Duo 100", stufe="premium", quelle=GO_SRC, k=go()),
+ T(id="hallesche-zahn-dentze100", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="dent-Bausteine", tarif="dentZE.100 + dentZB.100 + dentPRO.80", stufe="premium", quelle=HAL_SRC, k=hal(100)),
+ T(id="hallesche-zahn-dentze90", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="dent-Bausteine", tarif="dentZE.90 + dentZB.100 + dentPRO.80", stufe="komfort", quelle=HAL_SRC, k=hal(90)),
 ]
 
 def wandle(k):
