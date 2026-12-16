@@ -12479,6 +12479,587 @@
    }
   },
   {
+   "id": "signal-iduna-phv-pur",
+   "gesellschaft": "signal-iduna-allgemeine",
+   "anbieter": "SIGNAL IDUNA",
+   "produkt": "Privathaftpflichtversicherung",
+   "tarif": "Pur",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://signal-iduna.de/content/dam/si-documents/6/63/63023xx.pdf.coredownload.inline.pdf",
+    "dokument": "SIGNAL IDUNA Versicherungsbedingungen für Privat-Haftpflicht (VPH 2018 Pur), 03.2025, mit AHB 6340007 (07.2025)",
+    "stand": "03/2025",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Sublimits und Deckungssummen laut Tarifvergleich der Produktseite; Bedingungstext VPH 2018 (03.2025).",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 10,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "VPH § 7"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 5000,
+     "fundstelle": "VPH § 7"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "fundstelle": "VPH § 7",
+     "hinweis": "vorsätzlich herbeigeführte Schäden nicht gedeckt"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "VPH § 4 Ziff. 2.1.2",
+     "hinweis": "bewegliche Sachen in Ferienunterkünften"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 2500,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "VPH § 4"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "VPH § 3 Ziff. 6",
+     "hinweis": "nur Sachschäden"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "VPH § 8 Ziff. 3",
+     "hinweis": "bis 5.000 €, Selbstbehalt 500 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "VPH § 8 Ziff. 3",
+     "hinweis": "bis 5.000 €, Selbstbehalt 500 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "VPH § 8 Ziff. 1",
+     "hinweis": "ein Jahr nach der Ausbildung, Freiwilligendienste"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "VPH § 3"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "VPH § 3"
+    },
+    "schluessel_summe": {
+     "wert": 2500,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "VPH § 3",
+     "hinweis": "Sach- und Vermögensschäden bis 50.000 €"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "VPH § 3 Ziff. 3",
+     "hinweis": "nicht hoheitlich, subsidiär"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "VPH § 3 Ziff. 1.6"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "VPH § 4 Ziff. 1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "VPH § 4 Ziff. 1",
+     "hinweis": "bis drei einzelne Zimmer"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht",
+     "hinweis": "nur ab Basis"
+    },
+    "vermoegensschaeden": {
+     "wert": 10000000,
+     "fundstelle": "VPH § 6",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "VPH § 10 Ziff. 1",
+     "hinweis": "nur falls vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "VPH § 4"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde",
+     "fundstelle": "VPH § 5 Ziff. 1",
+     "hinweis": "Kleingebinde bis 100 l, insgesamt 1.000 l; Heizöltank nur in Premium"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "VPH § 3"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht",
+     "hinweis": "nur mit Zusatzbaustein Auto"
+    },
+    "drohnen": {
+     "wert": false,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht",
+     "hinweis": "nur in Premium"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "VPH § 3"
+    },
+    "ausland": {
+     "wert": 99,
+     "fundstelle": "VPH § 3 Ziff. 2",
+     "hinweis": "weltweit ohne Höchstdauer"
+    },
+    "regress_angehoerige": {
+     "wert": false,
+     "fundstelle": "VPH § 9",
+     "hinweis": "nur gegen mitversicherten Lebenspartner"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "nur nahtloser Übergang vom Vorvertrag"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "VPH § 1 Ziff. 2",
+     "hinweis": "GDV-Empfehlungen Stand April 2016"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "AHB Ziff. 4",
+     "hinweis": "im Rahmen des bestehenden Vertrags"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "VPH § 18",
+     "hinweis": "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VPH § 17",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "AHB und VPH getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "Summen nur im Versicherungsschein und auf der Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "signal-iduna-phv-basis",
+   "gesellschaft": "signal-iduna-allgemeine",
+   "anbieter": "SIGNAL IDUNA",
+   "produkt": "Privathaftpflichtversicherung",
+   "tarif": "Basis",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://signal-iduna.de/content/dam/si-documents/6/63/versicherungsbedingungen_fuer_privathaftpflicht(basis).pdf.coredownload.inline.pdf",
+    "dokument": "SIGNAL IDUNA Versicherungsbedingungen für Privat-Haftpflicht (VPH 2018 Basis, 6302405), 03.2025, mit AHB 6340007 (07.2025)",
+    "stand": "03/2025",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Sublimits und Deckungssummen laut Tarifvergleich der Produktseite; Bedingungstext VPH 2018 (03.2025).",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 50,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "VPH § 7"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 2500,
+     "fundstelle": "VPH § 7"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "fundstelle": "VPH § 7",
+     "hinweis": "vorsätzlich herbeigeführte Schäden nicht gedeckt"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "VPH § 4 Ziff. 3.1.2",
+     "hinweis": "bewegliche Sachen in Ferienunterkünften"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 25000,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "VPH § 4"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "VPH § 3 Ziff. 6",
+     "hinweis": "nur Sachschäden"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "VPH § 8 Ziff. 3",
+     "hinweis": "bis 500.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "VPH § 8 Ziff. 3",
+     "hinweis": "bis 500.000 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "VPH § 8 Ziff. 1",
+     "hinweis": "ein Jahr nach der Ausbildung, Freiwilligendienste"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "VPH § 3"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "VPH § 3"
+    },
+    "schluessel_summe": {
+     "wert": 25000,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "VPH § 3"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "VPH § 3 Ziff. 3",
+     "hinweis": "nicht hoheitlich, subsidiär"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "VPH § 3 Ziff. 1.6"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "VPH § 4 Ziff. 1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "VPH § 4 Ziff. 1",
+     "hinweis": "bis drei einzelne Zimmer"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "VPH § 4 Ziff. 2.1",
+     "hinweis": "inklusive Einspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": 50000000,
+     "fundstelle": "VPH § 6",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "VPH § 10 Ziff. 1",
+     "hinweis": "nur falls vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "VPH § 4"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde",
+     "fundstelle": "VPH § 5 Ziff. 1",
+     "hinweis": "Kleingebinde bis 100 l, insgesamt 1.000 l; Heizöltank nur in Premium"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "VPH § 3"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht",
+     "hinweis": "nur mit Zusatzbaustein Auto"
+    },
+    "drohnen": {
+     "wert": false,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht",
+     "hinweis": "nur in Premium"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "VPH § 3"
+    },
+    "ausland": {
+     "wert": 99,
+     "fundstelle": "VPH § 3 Ziff. 2",
+     "hinweis": "weltweit ohne Höchstdauer"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "VPH § 8 Ziff. 4.1"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "nur nahtloser Übergang vom Vorvertrag"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "VPH § 1 Ziff. 3"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "VPH § 1 Ziff. 2",
+     "hinweis": "GDV-Empfehlungen Stand April 2016"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "AHB Ziff. 4",
+     "hinweis": "im Rahmen des bestehenden Vertrags"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "VPH § 18",
+     "hinweis": "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VPH § 17",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "AHB und VPH getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "Summen nur im Versicherungsschein und auf der Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "signal-iduna-phv-premium",
+   "gesellschaft": "signal-iduna-allgemeine",
+   "anbieter": "SIGNAL IDUNA",
+   "produkt": "Privathaftpflichtversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://signal-iduna.de/content/dam/si-documents/6/63/63025xx.pdf.coredownload.inline.pdf",
+    "dokument": "SIGNAL IDUNA Versicherungsbedingungen für Privat-Haftpflicht (VPH 2018 Premium, 6302505), 03.2025, mit AHB 6340007 (07.2025)",
+    "stand": "03/2025",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Sublimits und Deckungssummen laut Tarifvergleich der Produktseite; Bedingungstext VPH 2018 (03.2025).",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 75,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "VPH § 7"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "VPH § 7",
+     "hinweis": "keine Mindestschadenhöhe"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "fundstelle": "VPH § 7",
+     "hinweis": "vorsätzlich herbeigeführte Schäden nicht gedeckt"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "VPH § 4 Ziff. 3.1.2",
+     "hinweis": "bewegliche Sachen in Ferienunterkünften"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 75000000,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "VPH § 4"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "VPH § 3 Ziff. 8",
+     "hinweis": "nur Sachschäden"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "VPH § 8 Ziff. 3",
+     "hinweis": "bis 1 Mio. €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "VPH § 8 Ziff. 3",
+     "hinweis": "bis 1 Mio. €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "VPH § 8 Ziff. 1",
+     "hinweis": "ein Jahr nach der Ausbildung, Freiwilligendienste"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "VPH § 3"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "VPH § 3"
+    },
+    "schluessel_summe": {
+     "wert": 75000000,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "VPH § 3"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "VPH § 3 Ziff. 4",
+     "hinweis": "nicht hoheitlich, subsidiär"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "VPH § 3 Ziff. 1.6"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "VPH § 4 Ziff. 1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "VPH § 4 Ziff. 1",
+     "hinweis": "bis fünf einzelne Zimmer"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "VPH § 4 Ziff. 2.1",
+     "hinweis": "inklusive Einspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": 75000000,
+     "fundstelle": "VPH § 6",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "VPH § 11 Ziff. 1",
+     "hinweis": "nur falls vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "VPH § 4"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "VPH § 5 Ziff. 1",
+     "hinweis": "Kleingebinde bis 100 l, insgesamt 1.000 l; Heizöltank bis 15.000 l"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "VPH § 3"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "fundstelle": "Produktseite signal-iduna.de/produkte/privathaftpflicht",
+     "hinweis": "nur mit Zusatzbaustein Auto"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "VPH § 3 Ziff. 12",
+     "hinweis": "bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "VPH § 3"
+    },
+    "ausland": {
+     "wert": 99,
+     "fundstelle": "VPH § 3 Ziff. 2",
+     "hinweis": "weltweit ohne Höchstdauer"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "VPH § 8 Ziff. 4.1"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "VPH § 1 Ziff. 4"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "VPH § 1 Ziff. 3"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "VPH § 1 Ziff. 2",
+     "hinweis": "GDV-Empfehlungen Stand April 2016"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "AHB Ziff. 4",
+     "hinweis": "im Rahmen des bestehenden Vertrags"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "VPH § 19",
+     "hinweis": "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VPH § 18",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "AHB und VPH getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "Summen nur im Versicherungsschein und auf der Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "mecklenburgische-phv",
    "gesellschaft": "mecklenburgische-versicherung",
    "anbieter": "Mecklenburgische",

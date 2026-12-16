@@ -1732,6 +1732,57 @@ def nue(stufe):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+# ---- SIGNAL IDUNA Privathaftpflicht Pur / Basis / Premium (VPH 2018, Fassung 03.2025; AHB 6340007 07.2025; Summen laut Produktseite) ----
+SI_B = "https://signal-iduna.de/content/dam/si-documents/6/63/"
+SIP_SRC = dict(url=SI_B + "63023xx.pdf.coredownload.inline.pdf", dokument="SIGNAL IDUNA Versicherungsbedingungen für Privat-Haftpflicht (VPH 2018 Pur), 03.2025, mit AHB 6340007 (07.2025)", stand="03/2025", abgerufen="2026-12-16")
+SIB_SRC = dict(url=SI_B + "versicherungsbedingungen_fuer_privathaftpflicht(basis).pdf.coredownload.inline.pdf", dokument="SIGNAL IDUNA Versicherungsbedingungen für Privat-Haftpflicht (VPH 2018 Basis, 6302405), 03.2025, mit AHB 6340007 (07.2025)", stand="03/2025", abgerufen="2026-12-16")
+SIX_SRC = dict(url=SI_B + "63025xx.pdf.coredownload.inline.pdf", dokument="SIGNAL IDUNA Versicherungsbedingungen für Privat-Haftpflicht (VPH 2018 Premium, 6302505), 03.2025, mit AHB 6340007 (07.2025)", stand="03/2025", abgerufen="2026-12-16")
+def si(stufe):
+    i = ["pur", "basis", "premium"].index(stufe)
+    ds = [10, 50, 75][i]
+    PS = "Produktseite signal-iduna.de/produkte/privathaftpflicht"
+    return {
+     "deckungssumme": (ds, PS, None),
+     "forderungsausfall": (True, "VPH § 7", None),
+     "forderungsausfall_mindestschaden": ([5000, 2500, 0][i], "VPH § 7", "keine Mindestschadenhöhe" if i == 2 else None),
+     "forderungsausfall_vorsatz": (False, "VPH § 7", "vorsätzlich herbeigeführte Schäden nicht gedeckt"),
+     "mietsachen_beweglich": (True, "VPH § 4 Ziff. " + ["2.1.2", "3.1.2", "3.1.2"][i], "bewegliche Sachen in Ferienunterkünften"),
+     "mietsachen_beweglich_summe": ([2500, 25000, ds * 1000000][i], PS, "kein Sublimit, bis zur Deckungssumme" if i == 2 else None),
+     "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "VPH § 4", None),
+     "gefaelligkeit": (True, "VPH § 3 Ziff. " + ["6", "6", "8"][i], "nur Sachschäden"),
+     "deliktunfaehige_kinder": (True, "VPH § 8 Ziff. 3", ["bis 5.000 €, Selbstbehalt 500 €", "bis 500.000 €", "bis 1 Mio. €"][i]),
+     "deliktunfaehige_erwachsene": (True, "VPH § 8 Ziff. 3", ["bis 5.000 €, Selbstbehalt 500 €", "bis 500.000 €", "bis 1 Mio. €"][i]),
+     "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "VPH § 8 Ziff. 1", "ein Jahr nach der Ausbildung, Freiwilligendienste"),
+     "schluessel_privat": (True, "VPH § 3", None),
+     "schluessel_beruflich": (True, "VPH § 3", None),
+     "schluessel_summe": ([2500, 25000, ds * 1000000][i], PS, "kein Sublimit, bis zur Deckungssumme" if i == 2 else None),
+     "internet": (True, "VPH § 3", "Sach- und Vermögensschäden bis 50.000 €" if i == 0 else None),
+     "ehrenamt": (True, "VPH § 3 Ziff. " + ["3", "3", "4"][i], "nicht hoheitlich, subsidiär"),
+     "fremde_hunde_pferde": (True, "VPH § 3 Ziff. 1.6", None),
+     "immobilie_selbstgenutzt": (True, "VPH § 4 Ziff. 1", None),
+     "vermietung": (True, "VPH § 4 Ziff. 1", "bis " + ["drei", "drei", "fünf"][i] + " einzelne Zimmer"),
+     "photovoltaik": (False, PS, "nur ab Basis") if i == 0 else (True, "VPH § 4 Ziff. 2.1", "inklusive Einspeisung"),
+     "vermoegensschaeden": (ds * 1000000, "VPH § 6", "kein Sublimit, bis zur Deckungssumme"),
+     "selbstbehalt": (0, "VPH § " + ["10", "10", "11"][i] + " Ziff. 1", "nur falls vereinbart"),
+     "allmaehlichkeit": (True, "VPH § 4", None),
+     "gewaesser": ("kleingebinde+tank", "VPH § 5 Ziff. 1", "Kleingebinde bis 100 l, insgesamt 1.000 l; Heizöltank bis 15.000 l") if i == 2 else ("kleingebinde", "VPH § 5 Ziff. 1", "Kleingebinde bis 100 l, insgesamt 1.000 l; Heizöltank nur in Premium"),
+     "kfz_klein": (True, "VPH § 3", None),
+     "fremde_kfz": (False, PS, "nur mit Zusatzbaustein Auto"),
+     "drohnen": (True, "VPH § 3 Ziff. 12", "bis 5 kg") if i == 2 else (False, PS, "nur in Premium"),
+     "wassersport": (True, "VPH § 3", None),
+     "ausland": (99, "VPH § 3 Ziff. 2", "weltweit ohne Höchstdauer"),
+     "regress_angehoerige": (False, "VPH § 9", "nur gegen mitversicherten Lebenspartner") if i == 0 else (True, "VPH § 8 Ziff. 4.1", None),
+     "besserstellung_vorversicherer": (True, "VPH § 1 Ziff. 4", None) if i == 2 else (False, None, "nur nahtloser Übergang vom Vorvertrag"),
+     "innovationsklausel": (False, None, "im Bedingungswerk nicht geregelt") if i == 0 else (True, "VPH § 1 Ziff. 3", None),
+     "mindeststandard_garantie": (True, "VPH § 1 Ziff. 2", "GDV-Empfehlungen Stand April 2016"),
+     "vorsorge": ("bis-deckungssumme", "AHB Ziff. 4", "im Rahmen des bestehenden Vertrags"),
+     "fortsetzung_tod": (False, "VPH § " + ["18", "18", "19"][i], "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"),
+     "kuendigungsverzicht": (False, "VPH § " + ["17", "17", "18"][i], "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (False, None, "AHB und VPH getrennt"),
+     "transparenz_uebersicht": (False, None, "Summen nur im Versicherungsschein und auf der Produktseite"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -1798,6 +1849,9 @@ TARIFE = [
  T(id="nuernberger-phv-kompakt", gesellschaft="nurnberger-allgemeine", anbieter="Nürnberger", produkt="Privathaftpflichtversicherung Private Line", tarif="Kompakt", stufe="basis", quelle=NUE_SRC, k=nue("kompakt"), hinweis="Werte aus der Produktübersicht AH204 (05/2025) und den Bedingungen PHV 23 (Fassung 2023.07)."),
  T(id="nuernberger-phv-komfort", gesellschaft="nurnberger-allgemeine", anbieter="Nürnberger", produkt="Privathaftpflichtversicherung Private Line", tarif="Komfort", stufe="komfort", quelle=NUE_SRC, k=nue("komfort"), hinweis="Werte aus der Produktübersicht AH204 (05/2025) und den Bedingungen PHV 23 (Fassung 2023.07)."),
  T(id="nuernberger-phv-premium", gesellschaft="nurnberger-allgemeine", anbieter="Nürnberger", produkt="Privathaftpflichtversicherung Private Line", tarif="Premium", stufe="premium", quelle=NUE_SRC, k=nue("premium"), hinweis="Werte aus der Produktübersicht AH204 (05/2025) und den Bedingungen PHV 23 (Fassung 2023.07)."),
+ T(id="signal-iduna-phv-pur", gesellschaft="signal-iduna-allgemeine", anbieter="SIGNAL IDUNA", produkt="Privathaftpflichtversicherung", tarif="Pur", stufe="basis", quelle=SIP_SRC, k=si("pur"), hinweis="Sublimits und Deckungssummen laut Tarifvergleich der Produktseite; Bedingungstext VPH 2018 (03.2025)."),
+ T(id="signal-iduna-phv-basis", gesellschaft="signal-iduna-allgemeine", anbieter="SIGNAL IDUNA", produkt="Privathaftpflichtversicherung", tarif="Basis", stufe="komfort", quelle=SIB_SRC, k=si("basis"), hinweis="Sublimits und Deckungssummen laut Tarifvergleich der Produktseite; Bedingungstext VPH 2018 (03.2025)."),
+ T(id="signal-iduna-phv-premium", gesellschaft="signal-iduna-allgemeine", anbieter="SIGNAL IDUNA", produkt="Privathaftpflichtversicherung", tarif="Premium", stufe="premium", quelle=SIX_SRC, k=si("premium"), hinweis="Sublimits und Deckungssummen laut Tarifvergleich der Produktseite; Bedingungstext VPH 2018 (03.2025)."),
  T(id="mecklenburgische-phv", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Privat-Haftpflichtversicherung", tarif="Grunddeckung", stufe="komfort", quelle=MECK_SRC, k=meck, hinweis="Ohne Zusatzbausteine Eigenschäden (Forderungsausfall) und Kraftfahrzeuge."),
 ]
 
