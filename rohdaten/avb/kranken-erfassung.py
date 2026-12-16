@@ -123,10 +123,44 @@ def mv():
      transparenz_ein_werk=(True, None, "Bedingungen in einem Heft"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
 
+UTP_SRC = dict(url="https://www.universa.de/site/assets/files/121599/bedingungen-private_krankenversicherung-top_privat-1.pdf",
+               dokument="uniVersa Krankenversicherung a.G., Tarif uni-Top|Privat (uni-TP) KVB-123 10.25 mit MB/KK 2009 und AVB KVB-085", stand="2025-10", abgerufen="2026-12-16")
+def utp():
+    P = "uni-TP"
+    return basis(
+     ohne_primaerarzt=(True, "AVB § 4 (2)", "freie Arztwahl"),
+     ueber_hoechstsatz=(True, P + " III.1.1", "bei begründeten Erschwernissen"),
+     heilpraktiker=(True, P + " I.1.2.1 b", "100 %, max. 2.000 € je Jahr"),
+     psychotherapie_unbegrenzt=(True, P + " I.1.2.1 c", "ab 21. Sitzung 90 %"),
+     hilfsmittel_offen=(True, P + " I.1.2.1 f", "„z. B.“"),
+     zimmer=("einbett", P + " I.1.4.1 c", "Wahlleistung Unterkunft, Ersatztagegeld 50 €?"),
+     chefarzt=(True, P + " I.1.4.1 d", None),
+     reha_ahb=(True, P + " I.1.2.1 r / I.1.4.4", "Reha erstmals nach 2 Jahren"),
+     sehhilfen=(True, P + " I.1.2.1 g", "600 € je 24 Monate"),
+     ausland_weltweit=(True, "AVB § 1 (4.1)", "bis 3 bzw. 36 Monate"),
+     palliativ_hospiz=(True, P + " I.1.2.1 m / AVB § 4 (4.3)", None),
+     zahnersatz_quote=(90, P + " I.1.3.1 c", None),
+     zahnbehandlung_quote=(100, P + " I.1.3.1 b", None),
+     zahnstaffel=(6000, P + " I.1.3.2 a", "1.500/3.000/4.500/6.000 € kumuliert"),
+     selbstbehalt=(300, P + " I.1.1", "Stufen 300/1.000 €"),
+     ambulant_quote=(100, P + " I.1.2.1 a", "keine Prozentangabe, volle Erstattung?"),
+     wartezeit=(3, "AVB § 3 (2)", "8 Monate für Zahnersatz, Psychotherapie"),
+     keine_sonderausschluesse=(True, "AVB § 5 (1)", "übliche Ausschlüsse"),
+     kur_versichert=(True, P + " I.1.4.5", "55 € je Tag, max. 28 Tage"),
+     keine_kuerzung_heilmittel=(True, P + " I.1.2.1 e", "keine Preisverzeichnis-Höchstsätze"),
+     beitragsrueckerstattung=(True, P + " II", "garantiert 600 € bei Leistungsfreiheit (Stufe 300)"),
+     beitragsentlastung=(False, P + " IV", "nur Beitragsfreiheit bei Elterngeld"),
+     optionsrecht=(True, P + " V", "zu Beginn des 6. Jahres in höherwertige Tarife"),
+     direktabrechnung=(False, None, NG),
+     online_einreichung=(False, "AVB § 6 (1.1)", "Originalbelege"),
+     transparenz_ein_werk=(False, None, "Tarif plus MB/KK und AVB"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+
 TARIFE = [
  T(id="allianz-kranken-plus-70", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz", tarif="Plus 70", stufe="komfort", quelle=AZ_SRC, k=az()),
- T(id="universa-kranken-classic", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="Classic", tarif="uni-A 155 + uni-ST 1 + uni-ZA 100", stufe="premium", quelle=UNI_SRC, k=uni()),
+ T(id="universa-kranken-classic", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="Classic", tarif="uni-A 155 + uni-ST 1 + uni-ZA 100", stufe="komfort", quelle=UNI_SRC, k=uni()),
  T(id="muenchener-verein-bestensgesund-premium", gesellschaft="munchener-verein-krankenversicherung", anbieter="Münchener Verein", produkt="BestensGesund", tarif="Premium SB 0", stufe="premium", quelle=MV_SRC, k=mv()),
+ T(id="universa-kranken-top-privat", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-Top|Privat", tarif="uni-Top|Privat 300", stufe="premium", quelle=UTP_SRC, k=utp()),
 ]
 
 def wandle(k):
