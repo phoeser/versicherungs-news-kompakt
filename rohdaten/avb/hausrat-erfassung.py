@@ -1022,6 +1022,48 @@ def wwk(p):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+# ---- Mecklenburgische Hausrat Grunddeckung / Komfortdeckung (Vertragsinformationen 84-VH1-0923, VHB 2023) ----
+MVG_SRC = dict(url="https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/hausratversicherung_vertragsinformationen.pdf",
+               dokument="Mecklenburgische Vertragsinformationen zur Hausrat- und Glas-Versicherung (84-VH1-0923, VHB 2023) mit Leistungsauszug Grund-/Komfortdeckung", stand="2023-09", abgerufen="2026-12-16")
+def mvg(k):
+    L = lambda a, b: b if k else a; V = "VHB 2023"
+    return {
+     "ueberspannung": (True, V + " A 3.3", "bis 5 % der VS"),
+     "fahrrad": (False, "Klausel PK 7110", "nur mit Baustein Fahrrad-Schutz"),
+     "diebstahl_kfz": (k, "Klausel PK 7513" if k else None, L("nicht versichert", "bis 2.500 €, Wertsachen bis 1.000 €")),
+     "einfacher_diebstahl": (k, "Klausel PK 7510" if k else None, L("nicht versichert", "Diebstahl im Freien bis 2.500 €")),
+     "trickdiebstahl": (True, V + " A 4.2.2", L("bis 250 €", "bis 2.500 €")),
+     "phishing": (False, "Klausel PK 7980", "nur mit Baustein Internet-Schutz"),
+     "kartenmissbrauch": (k, "Klausel PK 7530" if k else None, L("nicht versichert", "bis 1.000 €")),
+     "sengschaeden": (True, V + " A 3.10.2", L("bis 250 €", "bis 2.500 €")),
+     "rauch_russ": (True, V + " A 3.11", None),
+     "anprall": (True, V + " A 3.7", None),
+     "aquarium_wasserbett": (True, V + " A 5.2.5", "Inhalt von Aquarien ausgeschlossen"),
+     "gefriergut": (True, V + " A 13.2.12", "bis 1.000 €"),
+     "rueckreise": (True, V + " A 13.2.11", L("bis 1.000 €", "bis 2.500 €") + ", ab 5.000 € Schaden"),
+     "elementar": (False, V + " A 6", "nur wenn ausdrücklich vereinbart"),
+     "wertsachen": (L(20, 25), "Vertragsinformationen Leistungsauszug", None),
+     "bargeld": (L(1500, 2000), "Vertragsinformationen Leistungsauszug", None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (5, V + " A 3.3", L(None, "100 % wählbar")),
+     "aussenversicherung": (L(pz(9750), 25), "Vertragsinformationen Leistungsauszug", L("15 % der VS, max. 10.000 €", "25 % der VS, max. 25.000 €")),
+     "aussen_dauer": (L(3, 6), "Vertragsinformationen Leistungsauszug", None),
+     "hotelkosten": (L(100, 200), "Vertragsinformationen Leistungsauszug", L("100 € je Tag", "200 € je Tag")),
+     "diebstahl_kfz_summe": (L("entfaellt", 2500), "Klausel PK 7513" if k else None, None),
+     "grobe_fahrlaessigkeit": (L(0, 100), "Klausel PK 7852" if k else None, L("kein Verzicht", "bis zur VS")),
+     "unterversicherungsverzicht": (True, "Klausel PK 7712", "wenn vereinbart"),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, V + " A 11", "nur wenn vereinbart"),
+     "innovationsklausel": (False, None, NG),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (False, None, NG),
+     "umzug": (2, V + " A 16.1", None),
+     "kuendigungsverzicht": (False, V + " B 2.2", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (False, None, "VHB plus zahlreiche PK-Klauseln"),
+     "transparenz_uebersicht": (True, None, "Leistungsauszug Grund-/Komfortdeckung"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -1091,6 +1133,8 @@ TARIFE = [
  T(id="concordia-hausrat-sorglos", gesellschaft="concordia-versicherung", anbieter="Concordia", produkt="Hausratversicherung", tarif="Sorglos", stufe="premium", quelle=CCD_SRC, k=ccd("sorglos")),
  T(id="wwk-hausrat-standard", gesellschaft="wwk-allgemeine-versicherung", anbieter="WWK", produkt="Hausratversicherung", tarif="Hausratversicherung", stufe="komfort", quelle=WWK_SRC, k=wwk(False)),
  T(id="wwk-hausrat-plus", gesellschaft="wwk-allgemeine-versicherung", anbieter="WWK", produkt="Hausratversicherung", tarif="Hausratversicherung plus", stufe="premium", quelle=WWK_SRC, k=wwk(True)),
+ T(id="mecklenburgische-hausrat-grunddeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Hausratversicherung", tarif="Grunddeckung", stufe="basis", quelle=MVG_SRC, k=mvg(False)),
+ T(id="mecklenburgische-hausrat-komfortdeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Hausratversicherung", tarif="Komfortdeckung", stufe="komfort", quelle=MVG_SRC, k=mvg(True)),
 ]
 
 def wandle(k):
