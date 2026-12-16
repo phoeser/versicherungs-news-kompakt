@@ -2110,6 +2110,52 @@ adac_basis = {
  "transparenz_verstaendlich": ("mittel", None, None),
 }
 
+RHION_SRC = dict(url="https://rhion.digital/fileadmin/redaktion/DOWNLOADS/Bedingungen/1_Privatkunden/4-1_Haftpflicht/1_Allgemeine_Bedingungen_und_Informationen/HP2901_2026_10_AVB_PHV2026.pdf", dokument="Rhion Versicherung AG: Allgemeine Versicherungsbedingungen Privathaftpflicht (AVB PHV 2026, HP 2901); Versicherungssummen aus Vertriebspartner-Info VF0517", stand="10/2026", abgerufen="2026-12-16")
+def rhion(st):
+    std, pl, pr = st == "standard", st == "plus", st == "premium"
+    ds = 10
+    return {
+     "deckungssumme": (ds, "VF0517 Leistungsübersicht", {"standard": "Vermögensschäden 50.000 €", "plus": "10 oder 20 Mio. € wählbar", "premium": "10, 20 oder 50 Mio. € wählbar"}[st]),
+     "forderungsausfall": (not std, "A3", "nur Plus und Premium" if std else None),
+     "forderungsausfall_mindestschaden": ("entfaellt", None, None) if std else (0, "A3", "keine Mindestschadenhöhe"),
+     "forderungsausfall_vorsatz": ("entfaellt", None, None) if std else (False, "A3-1.2", "bei Vorsatz des Schädigers nur bis 2.500 €"),
+     "mietsachen_beweglich": (not std, "A1-6.6.1.4", "nur Plus und Premium" if std else ("150 € Selbstbeteiligung" if pl else None)),
+     "mietsachen_beweglich_summe": ("entfaellt", None, None) if std else ((10000, "A1-6.6.1.4", "20.000 € je Jahr") if pl else (ds * 1000000, "A1-6.6.1.4", "bis zur Versicherungssumme für Sachschäden")),
+     "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "A1-6.6.1.1, A1-6.6.1.2", "Wohnräume bis 500.000 €" if std else None),
+     "gefaelligkeit": (True, "A1-6.24.1", None),
+     "deliktunfaehige_kinder": (not std, "A1-6.24.2", "nur Plus und Premium" if std else ("Personenschäden unbegrenzt, Sach-/Vermögensschäden bis 100.000 €" if pl else "bis zur Versicherungssumme")),
+     "deliktunfaehige_erwachsene": (not std, "A1-6.24.2", "nur Plus und Premium" if std else "alle versicherten Personen"),
+     "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "A1-2.1.1.2", "bis 12 Monate nach erstem Einkommen, max. 29 Jahre" + ("; Premium ohne Altersgrenze im Haushalt" if pr else "")),
+     "schluessel_privat": (True, "A1-6.19", None),
+     "schluessel_beruflich": (not std, "A1-6.19.4", "nur Plus und Premium" if std else None),
+     "schluessel_summe": ({"standard": 5000, "plus": 50000, "premium": ds * 1000000}[st], "A1-6.19.5", {"standard": "nur private Schlüssel, 10.000 € je Jahr", "plus": "private bis Sachschadensumme, berufliche bis 50.000 €", "premium": "bis zur Versicherungssumme"}[st]),
+     "internet": (True, "A1-6.16", "bis 50.000 €" if std else None),
+     "ehrenamt": (True, "A1-6.2", None),
+     "fremde_hunde_pferde": (True, "A1-6.9.2", None),
+     "immobilie_selbstgenutzt": (True, "A1-6.3.1", None),
+     "vermietung": (True, "A1-6.3.3", "bis 5 Einzelräume, 3 Wohnungen, 1 Haus" if not pr else "ohne Begrenzung der Raumzahl"),
+     "photovoltaik": (True, "A1-6.3.4", "inklusive Einspeisung"),
+     "vermoegensschaeden": (50000 if std else ds * 1000000, "A1-6.15.3", None if std else "bis zur Versicherungssumme"),
+     "selbstbehalt": (0, "A1-5.4", "nur falls vereinbart"),
+     "allmaehlichkeit": (True, "A1-6.5", None),
+     "gewaesser": ("kleingebinde" if std else "kleingebinde+tank", "A2-1", "Kleingebinde bis 100 l" + ("" if std else "; Heizöltanks in selbst genutzter Immobilie")),
+     "kfz_klein": (True, "A1-6.10.1", None),
+     "fremde_kfz": (False, None, "im Bedingungswerk nicht geregelt"),
+     "drohnen": (pr, "A1-6.11.2", "motorisierte Drohnen bis 5 kg" if pr else "nur unmotorisierte Flugmodelle"),
+     "wassersport": (True, "A1-6.12.1", {"standard": "ohne Segel und Motor", "plus": "eigene Segelboote bis 20 m²", "premium": "Segelboote bis 25 m², Motorboote bis 15 PS"}[st]),
+     "ausland": ({"standard": 2, "plus": 5, "premium": 99}[st], "A1-6.14.1.3", {"standard": "Europa bis 5 Jahre", "plus": "Europa unbegrenzt", "premium": "weltweit unbegrenzt"}[st]),
+     "regress_angehoerige": (True, "A1-2.1", "Regress von Sozialversicherungs-, Kranken- und Sozialhilfeträgern"),
+     "besserstellung_vorversicherer": (pr, "A1-11.4.4" if pr else None, "Besitzstandsgarantie" if pr else "nur Summen- und Konditionsdifferenzdeckung" if pl else "im Bedingungswerk nicht geregelt"),
+     "innovationsklausel": (True, "A1-11.4.3", "Updategarantie"),
+     "mindeststandard_garantie": (True, "A1-11.4.1, A1-11.4.2", "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"),
+     "vorsorge": ("begrenzt", "A1-9.2", "3 Mio. € Personen-/Sachschäden, 50.000 € Vermögensschäden") if std else ("bis-deckungssumme", "A1-9.2", None),
+     "fortsetzung_tod": (False, "A1-10", "bis zum nächsten Beitragsfälligkeitstermin"),
+     "kuendigungsverzicht": (False, "Teil B", "Kündigung nach Versicherungsfall möglich"),
+     "transparenz_ein_werk": (True, None, "alle Leistungsvarianten in einem Bedingungswerk"),
+     "transparenz_uebersicht": (True, "VF0517", "Vertriebspartner-Info mit Leistungsübersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -2197,6 +2243,9 @@ TARIFE = [
  T(id="itzehoer-phv-komfort", gesellschaft="itzehoer-versicherung", anbieter="Itzehoer", produkt="Privat-Haftpflichtversicherung", tarif="KOMFORT", stufe="komfort", quelle=ITZ_SRC, k=itz(False)),
  T(id="itzehoer-phv-top", gesellschaft="itzehoer-versicherung", anbieter="Itzehoer", produkt="Privat-Haftpflichtversicherung", tarif="TOP", stufe="premium", quelle=ITZ_SRC, k=itz(True)),
  T(id="adac-phv-basis", gesellschaft="adac-versicherung", anbieter="ADAC", produkt="Privathaftpflicht-Versicherung", tarif="Basis", stufe="basis", quelle=ADACB_SRC, k=adac_basis),
+ T(id="rhion-phv-standard", gesellschaft="rhion-versicherung", anbieter="Rhion", produkt="Privathaftpflichtversicherung", tarif="Standard", stufe="basis", quelle=RHION_SRC, k=rhion("standard"), hinweis="Bewertet mit der kleinsten wählbaren Versicherungssumme 10 Mio. €."),
+ T(id="rhion-phv-plus", gesellschaft="rhion-versicherung", anbieter="Rhion", produkt="Privathaftpflichtversicherung", tarif="Plus", stufe="komfort", quelle=RHION_SRC, k=rhion("plus"), hinweis="Bewertet mit der kleinsten wählbaren Versicherungssumme 10 Mio. €."),
+ T(id="rhion-phv-premium", gesellschaft="rhion-versicherung", anbieter="Rhion", produkt="Privathaftpflichtversicherung", tarif="Premium", stufe="premium", quelle=RHION_SRC, k=rhion("premium"), hinweis="Bewertet mit der kleinsten wählbaren Versicherungssumme 10 Mio. €."),
  T(id="mecklenburgische-phv", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Privat-Haftpflichtversicherung", tarif="Grunddeckung", stufe="komfort", quelle=MECK_SRC, k=meck, hinweis="Ohne Zusatzbausteine Eigenschäden (Forderungsausfall) und Kraftfahrzeuge."),
 ]
 
