@@ -124,6 +124,81 @@ def wur(p):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+VERTI_SRC = dict(url="https://www.verti.de/info/legal/arb_prs.pdf",
+                 dokument="Verti Allgemeine Bedingungen für die Rechtsschutzversicherung (ARB, Stand 05/2021) mit Tarifbestimmungen", stand="2021-05", abgerufen="2026-12-16")
+def verti():
+    return {
+     "arbeitsrecht": (True, "§ 2 b", "Wartezeit 6 Monate"),
+     "aufhebungsvertrag": (False, None, NG),
+     "sozialrecht_widerspruch": (False, "§ 2 f", "erst ab Sozialgericht"),
+     "steuerrecht_vorgericht": (False, "§ 2 e", "erst ab Gericht"),
+     "verwaltungsrecht": (True, "§ 2 g bb, cc", None),
+     "vorsatz_straf": (False, "§ 2 i", "reine Vorsatzdelikte nicht gedeckt"),
+     "opferschutz": (True, "§ 2 l", None),
+     "familie_erbe": (True, "§ 2 k", "Beratung"),
+     "internet": (False, None, NG),
+     "urheberrecht": (True, "§ 2 n", "Beratung bei Abmahnung bis 200 €/Jahr"),
+     "mediation": (True, "§ 5 a", "bis 1.000 €"),
+     "weltweit": (True, "§ 6", "außerhalb Europas bis 3 Monate Aufenthalt"),
+     "deckungssumme": (1000000, "Tarifbestimmungen", None),
+     "strafkaution": (100000, "Tarifbestimmungen", None),
+     "ausland_summe": (50000, "§ 6 (2)", None),
+     "selbstbeteiligung": (150, "Tarifbestimmungen", "150, 300 oder 600 € wählbar"),
+     "wartezeit": (6, "§ 4", "Arbeitsrecht 6 Monate, sonst 3 Monate"),
+     "baurisiko": (False, "§ 3 (1) d", None),
+     "kapitalanlage": (False, "§ 3 (2) f", "ausgeschlossen außer Lebens-, Renten- und Sparverträgen"),
+     "vorvertraglich": (True, "§ 4 a", "Versichererwechsel bei lückenlosem Schutz"),
+     "kostenminderung": (False, "§ 17 (1) c bb", "Kosten möglichst gering halten"),
+     "scheidung": (False, "§ 3 (2) g", "Familienrecht außer Beratung ausgeschlossen"),
+     "telefonberatung": (True, "§ 2 m", "JurLine"),
+     "innovationsklausel": (False, None, NG),
+     "wartezeit_verzicht": (True, "Tarifbestimmungen", "bei nahtloser Vorversicherung mit Nachweis"),
+     "stichentscheid": (True, "§ 3 a", None),
+     "sb_rueckstufung": (True, "§ 5 (3) c", "keine SB bei Familien-, JurLine- und Internetberatung"),
+     "kuendigungsverzicht": (True, "§ 13", "Kündigung erst ab zwei Fällen in 12 Monaten"),
+     "transparenz_ein_werk": (True, None, "ARB mit Tarifbestimmungen in einem Dokument"),
+     "transparenz_uebersicht": (False, None, "keine Leistungsübersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+ADAC_SRC = dict(url="https://www.adac.de/-/media/pdf/versicherungen/brs/verbraucherinfo_rechtschutzversicherung.pdf",
+                dokument="ADAC Rechtsschutz Verbraucherinformation, ADAC RB 2018 (Stand 01.03.2022), Grundschutz und Premium + Tarifseite adac.de", stand="2022-03", abgerufen="2026-12-16")
+def adac(p):
+    L = lambda a, b: b if p else a
+    return {
+     "arbeitsrecht": (True, "Teil B Nr. 2", None),
+     "aufhebungsvertrag": (p, "Teil B Nr. 2a", L("nicht versichert", "bis 1.000 € ohne Rechtsschutzfall")),
+     "sozialrecht_widerspruch": (p, "Teil B Nr. 6", L("erst ab Gericht", "ab außergerichtlichem Verfahren")),
+     "steuerrecht_vorgericht": (p, "Teil B Nr. 5", L("erst ab Gericht", "ab außergerichtlichem Verfahren")),
+     "verwaltungsrecht": (True, "Teil B Nr. 7", L("erst ab Gericht", "ab außergerichtlichem Verfahren")),
+     "vorsatz_straf": (p, "Teil B Nr. 8", L("nur vorsätzlich begehbare Vergehen nicht versichert", "bis zur rechtskräftigen Vorsatzverurteilung")),
+     "opferschutz": (True, "Teil B Nr. 12", None),
+     "familie_erbe": (True, "Teil B Nr. 11a", L("Erstberatung bis 250 €", "bis 1.000 €")),
+     "internet": (p, "Tarifseite", L("nicht versichert", "Premiumleistung?")),
+     "urheberrecht": (True, "Teil B Nr. 11d", L("Erstberatung bis 250 €", "bis 1.000 €")),
+     "mediation": (p, "Tarifseite; Teil B Nr. 11a", L("nur Premium?", "bis 1.000 € je Fall")),
+     "weltweit": (True, "Tarifseite", "außerhalb Europas bis 300.000 €"),
+     "deckungssumme": (999999999, "Tarifseite", "unbegrenzt in Europa"),
+     "strafkaution": (O, None, "nicht gelesen"),
+     "ausland_summe": (300000, "Tarifseite", None),
+     "selbstbeteiligung": (0, "Tarifseite", "ohne, 150 € oder 250 € wählbar"),
+     "wartezeit": (3, "Teil A", "Verkehr ohne Wartezeit"),
+     "baurisiko": (False, "Teil B Nr. 2 (2)", None),
+     "kapitalanlage": (p, "Teil B Nr. 3 (1) bb", L("ausgeschlossen", "bis 10.000 € je Fall")),
+     "vorvertraglich": (O, None, "nicht gelesen"),
+     "kostenminderung": (O, None, "nicht gelesen"),
+     "scheidung": (False, None, "nur Beratung Familienrecht?"),
+     "telefonberatung": (True, "Teil B Nr. 1 (2)", "telefonische oder Online-Erstberatung"),
+     "innovationsklausel": (O, None, "nicht gelesen"),
+     "wartezeit_verzicht": (O, None, "nicht gelesen"),
+     "stichentscheid": (O, None, "nicht gelesen"),
+     "sb_rueckstufung": (True, "Teil A", "SB sinkt bis zum Wegfall bei schadenfreiem Verlauf"),
+     "kuendigungsverzicht": (True, "Teil A", "Kündigung erst ab zwei Fällen in 12 Monaten"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk"),
+     "transparenz_uebersicht": (False, None, "Tarifseite ohne vollständige Übersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-rechtsschutz-basis", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Grundschutz", stufe="komfort", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-rechtsschutz-plus", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="mit Rechtsschutz PLUS", stufe="premium", quelle=HUK_SRC, k=huk(True)),
@@ -132,6 +207,9 @@ TARIFE = [
  T(id="arag-rechtsschutz-premium", gesellschaft="arag-se", anbieter="ARAG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Premium", stufe="premium", quelle=ARAG_SRC, k=arag("premium")),
  T(id="wuerttembergische-rechtsschutz-komfort", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Rechtsschutzversicherung", tarif="Komfort", stufe="komfort", quelle=WU_SRC, k=wur(False)),
  T(id="wuerttembergische-rechtsschutz-premium", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Rechtsschutzversicherung", tarif="Premium", stufe="premium", quelle=WU_SRC, k=wur(True)),
+ T(id="verti-rechtsschutz", gesellschaft="verti-versicherung", anbieter="Verti", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Rechtsschutz", stufe="basis", quelle=VERTI_SRC, k=verti()),
+ T(id="adac-rechtsschutz-grundschutz", gesellschaft="adac-versicherung", anbieter="ADAC", produkt="Rechtsschutz Privat, Beruf, Verkehr", tarif="Grundschutz", stufe="komfort", quelle=ADAC_SRC, k=adac(False)),
+ T(id="adac-rechtsschutz-premium", gesellschaft="adac-versicherung", anbieter="ADAC", produkt="Rechtsschutz Privat, Beruf, Verkehr", tarif="Premium", stufe="premium", quelle=ADAC_SRC, k=adac(True)),
 ]
 
 def wandle(k):
