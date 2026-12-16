@@ -16168,6 +16168,195 @@
    }
   },
   {
+   "id": "adac-phv-basis",
+   "gesellschaft": "adac-versicherung",
+   "anbieter": "ADAC",
+   "produkt": "Privathaftpflicht-Versicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.adac.de/-/media/pdf/versicherungen/phv/adac_privathaftpflicht-versicherung-basis_informationsblatt_und_versicherungsdokumente_08_26.pdf",
+    "dokument": "ADAC Privathaftpflicht-Versicherung Basis: Informationsblatt und Versicherungsdokumente",
+    "stand": "08/2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 10,
+     "fundstelle": "Ziff. 6.1",
+     "hinweis": "Jahreshöchstleistung 2-fach"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "forderungsausfall_mindestschaden": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "forderungsausfall_vorsatz": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "mietsachen_beweglich": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mietsachen_beweglich_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "3.2 E 6, E 7",
+     "hinweis": "Mobiliar bis 30.000 € (100 € Selbstbeteiligung)"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "3.2 E 3",
+     "hinweis": "bis 30.000 €, 200 € Selbstbeteiligung"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "3.3.2.1 (3)",
+     "hinweis": "Nachwirkung bis ein Jahr, FSJ/FÖJ"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "3.2 E 8",
+     "hinweis": "100 € Selbstbeteiligung"
+    },
+    "schluessel_beruflich": {
+     "wert": false,
+     "fundstelle": "3.2 E 8.6",
+     "hinweis": "berufliche Schlüssel ausgeschlossen"
+    },
+    "schluessel_summe": {
+     "wert": 30000,
+     "fundstelle": "3.2 E 8",
+     "hinweis": "60.000 € je Jahr"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "3.2 A 7",
+     "hinweis": "bis 5 Mio. €"
+    },
+    "ehrenamt": {
+     "wert": false,
+     "fundstelle": "3.1",
+     "hinweis": "ehrenamtliche Tätigkeit nicht versichert"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "3.2 C 2"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "B 1.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "B 2",
+     "hinweis": "Vermietung einer Wohnung"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vermoegensschaeden": {
+     "wert": 10000000,
+     "fundstelle": "Ziff. 13",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine allgemeine Selbstbeteiligung; 100–200 € bei einzelnen Bausteinen"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "3.2 E 5.1"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde",
+     "fundstelle": "3.2 E 12.1",
+     "hinweis": "bis 100 l je Behälter, gesamt 1.000 l; Heizöltank ausgeschlossen"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "3.2 D 2.1"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "drohnen": {
+     "wert": false,
+     "fundstelle": "3.2 D 2.5",
+     "hinweis": "nur Flugmodelle ohne Motor bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "3.2 D 2.3",
+     "hinweis": "ohne Motor, keine Segelboote"
+    },
+    "ausland": {
+     "wert": 5,
+     "fundstelle": "3.2 E 1",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "3.3.1.2",
+     "hinweis": "Regress von Sozialversicherungsträgern wegen Personenschäden"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "Ziff. 4.3"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Ziff. 19",
+     "hinweis": "Kündigung nach Versicherungsfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Informationsblatt und alle Bedingungen in einem Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Besondere Informationen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "mecklenburgische-phv",
    "gesellschaft": "mecklenburgische-versicherung",
    "anbieter": "Mecklenburgische",
