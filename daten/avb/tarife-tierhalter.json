@@ -2450,6 +2450,429 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "ruv-tierhalter-classic",
+   "gesellschaft": "r-und-v-allgemeine-versicherung",
+   "anbieter": "R+V",
+   "produkt": "Hundehaftpflicht",
+   "tarif": "classic",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.ruv.de/tierversicherung/hundeversicherung/hundehaftpflicht",
+    "dokument": "R+V Hundehaftpflicht: Leistungstabelle classic/comfort/premium auf ruv.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "mietsach_beweglich": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nicht versichert"
+    },
+    "fremdhueter": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nicht gewerbsmäßig"
+    },
+    "welpen": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis Ende des Versicherungsjahres"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "leinenzwang": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Veranstaltungen, Wettbewerbe, Ausbildung"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierarzt_fremd": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "deckungssumme": {
+     "wert": 10,
+     "fundstelle": "Leistungstabelle"
+    },
+    "mietsach_summe": {
+     "wert": 10000000,
+     "fundstelle": "Leistungstabelle"
+    },
+    "ausland": {
+     "wert": 999,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "zeitlich unbegrenzt"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Assistenz-, Rettungs-, Therapiehund, Ehrenamt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "besserstellung": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis Versicherungssumme"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "ausführliche Leistungstabelle auf ruv.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ruv-tierhalter-comfort",
+   "gesellschaft": "r-und-v-allgemeine-versicherung",
+   "anbieter": "R+V",
+   "produkt": "Hundehaftpflicht",
+   "tarif": "comfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.ruv.de/tierversicherung/hundeversicherung/hundehaftpflicht",
+    "dokument": "R+V Hundehaftpflicht: Leistungstabelle classic/comfort/premium auf ruv.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Einrichtung Ferienunterkünfte"
+    },
+    "fremdhueter": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nicht gewerbsmäßig"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "12 Monate"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "leinenzwang": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Veranstaltungen, Wettbewerbe, Ausbildung"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 40 Mio. €"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierarzt_fremd": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "deckungssumme": {
+     "wert": 40,
+     "fundstelle": "Leistungstabelle"
+    },
+    "mietsach_summe": {
+     "wert": 40000000,
+     "fundstelle": "Leistungstabelle"
+    },
+    "ausland": {
+     "wert": 999,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "zeitlich unbegrenzt"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Assistenz-, Rettungs-, Therapiehund, Ehrenamt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "GDV und Arbeitskreis Beratungsprozesse"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis Versicherungssumme"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "ausführliche Leistungstabelle auf ruv.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ruv-tierhalter-premium",
+   "gesellschaft": "r-und-v-allgemeine-versicherung",
+   "anbieter": "R+V",
+   "produkt": "Hundehaftpflicht",
+   "tarif": "premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.ruv.de/tierversicherung/hundeversicherung/hundehaftpflicht",
+    "dokument": "R+V Hundehaftpflicht: Leistungstabelle classic/comfort/premium auf ruv.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "auch sonstige bewegliche Sachen"
+    },
+    "fremdhueter": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "nicht gewerbsmäßig"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "18 Monate"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "leinenzwang": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Veranstaltungen, Wettbewerbe, Ausbildung"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 100 Mio. €"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierarzt_fremd": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tierarztkosten-Ausfalldeckung bis 10.000 €"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle"
+    },
+    "mietsach_summe": {
+     "wert": 100000000,
+     "fundstelle": "Leistungstabelle"
+    },
+    "ausland": {
+     "wert": 999,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "zeitlich unbegrenzt"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Angehörige bis 10.000 €"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Assistenz-, Rettungs-, Therapiehund, Ehrenamt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "plus Besitzstandsgarantie"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis Versicherungssumme"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "ausführliche Leistungstabelle auf ruv.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
