@@ -9013,10 +9013,14 @@
      "hinweis": "bis 5.000 €"
     },
     "deliktunfaehige_kinder": {
-     "wert": null
+     "wert": true,
+     "fundstelle": "A1 Ziff. 11.11.1/11.11.4",
+     "hinweis": "bis 50.000 €, subsidiär"
     },
     "deliktunfaehige_erwachsene": {
-     "wert": null
+     "wert": true,
+     "fundstelle": "A1 Ziff. 11.11.2/11.11.4",
+     "hinweis": "bis 50.000 €, geistig behinderte mitversicherte Personen, subsidiär"
     },
     "kinder_ausbildung": {
      "wert": "inkl-wartezeit-und-dienst",
@@ -9089,7 +9093,9 @@
      "fundstelle": "Produktübersicht"
     },
     "fremde_kfz": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "A1 Ziff. 12.8",
+     "hinweis": "Mallorca-Police nur im Baustein Mobil Plus (sofern gesondert vereinbart)"
     },
     "drohnen": {
      "wert": false,
@@ -9205,10 +9211,14 @@
      "hinweis": "bis 10.000 €"
     },
     "deliktunfaehige_kinder": {
-     "wert": null
+     "wert": true,
+     "fundstelle": "A1 Ziff. 11.11.1/11.11.4",
+     "hinweis": "bis 100.000 €, subsidiär"
     },
     "deliktunfaehige_erwachsene": {
-     "wert": null
+     "wert": true,
+     "fundstelle": "A1 Ziff. 11.11.2/11.11.4",
+     "hinweis": "bis 100.000 €, geistig behinderte mitversicherte Personen, subsidiär"
     },
     "kinder_ausbildung": {
      "wert": "inkl-wartezeit-und-dienst",
@@ -9281,7 +9291,9 @@
      "fundstelle": "Produktübersicht"
     },
     "fremde_kfz": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "A1 Ziff. 12.8",
+     "hinweis": "Mallorca-Police nur im Baustein Mobil Plus (sofern gesondert vereinbart)"
     },
     "drohnen": {
      "wert": true,
@@ -9397,10 +9409,14 @@
      "hinweis": "bis 50.000 €"
     },
     "deliktunfaehige_kinder": {
-     "wert": null
+     "wert": true,
+     "fundstelle": "A1 Ziff. 11.11.1/11.11.4",
+     "hinweis": "bis 250.000 €, subsidiär"
     },
     "deliktunfaehige_erwachsene": {
-     "wert": null
+     "wert": true,
+     "fundstelle": "A1 Ziff. 11.11.2/11.11.4",
+     "hinweis": "bis 250.000 €, geistig behinderte mitversicherte Personen, subsidiär"
     },
     "kinder_ausbildung": {
      "wert": "inkl-wartezeit-und-dienst",
@@ -9472,7 +9488,9 @@
      "fundstelle": "Produktübersicht"
     },
     "fremde_kfz": {
-     "wert": null
+     "wert": false,
+     "fundstelle": "A1 Ziff. 12.8",
+     "hinweis": "Mallorca-Police nur im Baustein Mobil Plus (sofern gesondert vereinbart)"
     },
     "drohnen": {
      "wert": true,
