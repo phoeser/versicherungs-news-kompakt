@@ -294,6 +294,38 @@ def con():
      ausland=(O, P + " 2.3", "nur Kürzungsregel genannt?"),
      transparenz_ein_werk=(False, None, "Ergänzungstarif zu ZT/ZB"), transparenz_uebersicht=(False, None, "IPID"))
 
+SDK_SRC = dict(url="https://www.sdk.de/downloads/sdk/Tarifbeschreibung_ZP_1.671a_12.20.pdf",
+               dokument="Süddeutsche Krankenversicherung a.G., AVB Kranken-Zusatzversicherung Teil I (1.751/01.22) und Teil II Tarife ZP5/ZP7/ZP9/ZP1 (1.752a/12.20)", stand="2022-01", abgerufen="2026-12-16")
+def sdk(q):
+    P = "ZP Teil II"
+    pzr = {50: 50, 70: 100, 90: 150, 100: 200}[q]
+    kfo = {50: 1500, 70: 2100, 90: 2700, 100: 3000}[q]
+    return basis(
+     implantate=(True, P + " I.1", "keine Anzahlbegrenzung"),
+     inlays=(True, P + " I.2", "auch Cerec, Onlays"),
+     zahnbehandlung=(True, P + " I.2", "Füllungen, Wurzel-, Parodontalbehandlung"),
+     prophylaxe=(True, P + " I.3", None),
+     kfo_kinder=(True, P + " I.4", "%d %%, max. %s €, inkl. Mehrleistungen" % (q, f"{kfo:,}".replace(",", "."))),
+     kfo_erwachsene=(True, P + " I.4 Abs. 2", "nur nach Unfall"),
+     funktionsanalyse=(True, P + " I.1/I.2", "inkl. Aufbissschiene"),
+     knochenaufbau=(True, P + " I.1/I.6", "Narkose max. 200 € je Jahr"),
+     goz_hoechstsatz=(False, P + " I.8", "bis GOZ-Höchstsatz"),
+     ohne_gkv_vorleistung=(True, P + " I.7", "voll, wenn GKV nicht leistungspflichtig; ohne Kassenzulassung 35 % fiktiv"),
+     ersatz_quote=(q, P + " I.1", "inkl. GKV-Vorleistung"),
+     behandlung_quote=(q, P + " I.2", "inkl. GKV-Vorleistung"),
+     prophylaxe_betrag=(pzr, P + " I.3", None),
+     anfangsbegrenzung=(q * 40, P + " Leistungsübersicht", "kumuliert bis Jahr 4, danach unbegrenzt"),
+     wartezeit=(0, P + " II", "keine Wartezeiten"),
+     unfall_ohne_grenze=(True, P + " Leistungsübersicht", None),
+     fehlende_zaehne=(O, None, "nicht ausdrücklich geregelt?"),
+     laufende_behandlung_info=(True, "AVB Teil I I.8", "übliche Ausschlüsse"),
+     kuendigungsverzicht=(True, "AVB Teil I D.2", None),
+     kein_hkp_zwang=(True, P + " I.9", "fehlender HKP ohne Auswirkung"),
+     ausland=(True, P + " I.10", "Europa, bis deutsche Sätze"),
+     altersrueckstellungen=(False, P + " III.1", "Schadenversicherung, Altersgruppen"),
+     beitragsfrei_bei_kind=(False, P + " III.1 Abs. 3", "Kinderbeitrag"),
+     transparenz_ein_werk=(True, None, "AVB Teil I und II in einem Heft"), transparenz_uebersicht=(True, None, "Leistungsübersicht"))
+
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
  T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
@@ -312,6 +344,10 @@ TARIFE = [
  T(id="wuerttembergische-zahn-zz100", gesellschaft="wurttembergische-kranken", anbieter="Württembergische", produkt="Zahn-Zusatzversicherung", tarif="Zahnersatz100 + Zahnbehandlung", stufe="premium", quelle=WUE_SRC, k=wue(100)),
  T(id="bayerische-zahn-komfort", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Zusatzversicherung Zahn", tarif="Zahn Komfort 2023", stufe="komfort", quelle=BAY_SRC, k=bay()),
  T(id="concordia-zahn-plus", gesellschaft="concordia-kranken", anbieter="Concordia", produkt="ZT/ZB + ZAHN PLUS", tarif="ZAHN PLUS", stufe="premium", quelle=CON_SRC, k=con()),
+ T(id="sdk-zahn-zp5", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="Zahn-Zusatzversicherung ZP", tarif="ZP5", stufe="basis", quelle=SDK_SRC, k=sdk(50)),
+ T(id="sdk-zahn-zp7", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="Zahn-Zusatzversicherung ZP", tarif="ZP7", stufe="basis", quelle=SDK_SRC, k=sdk(70)),
+ T(id="sdk-zahn-zp9", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="Zahn-Zusatzversicherung ZP", tarif="ZP9", stufe="komfort", quelle=SDK_SRC, k=sdk(90)),
+ T(id="sdk-zahn-zp1", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="Zahn-Zusatzversicherung ZP", tarif="ZP1", stufe="premium", quelle=SDK_SRC, k=sdk(100)),
 ]
 
 def wandle(k):
