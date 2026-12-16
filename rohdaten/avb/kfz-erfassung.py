@@ -264,6 +264,76 @@ def cos(c):
      "transparenz_uebersicht": (True, None, "Leistungstabelle auf cosmosdirekt.de"),
      "transparenz_verstaendlich": ("mittel", None, None),
     }
+WGVK_SRC = dict(url="https://www.wgv.de/auto-mobilitaet/fahrzeuge/autoversicherung/",
+                dokument="WGV Kfz-Versicherung BASIS/OPTIMAL: Leistungen & Tarife im Vergleich auf wgv.de (Prospekt 4000-9101.0526)", stand="2026-05", abgerufen="2026-12-16")
+def wgvk(o):
+    L = lambda a, b: b if o else a
+    return {
+     "grobe_fahrlaessigkeit": (True, "Leistungsvergleich", "weitgehender Verzicht auf die Einrede der groben Fahrlässigkeit"),
+     "tierkollision": (o, "Leistungsvergleich", L("nur Haarwild nach Bundesjagdgesetz", "Wildschaden alle Tiere")),
+     "elementar_erweitert": (o, "Leistungsvergleich", L(None, "Lawinen, Muren, Erdsenkung, Erdbeben, Vulkanausbruch")),
+     "kurzschluss_folge": (True, "Leistungsvergleich", L("Verkabelung inkl. Folgeschäden bis 3.000 €", "Verkabelung inkl. Folgeschäden")),
+     "akku_allgefahren": (o, "Leistungsvergleich", "Allgefahrenversicherung für den Akku" if o else None),
+     "ladekabel_wallbox": (True, "Leistungsvergleich", "Wandladestation, Ladegerät, -kabel, Induktionsladeplatte, Ladekarte"),
+     "schluesselverlust": (o, "Leistungsvergleich", L(None, "Schlösseraustausch nach Entwendung der Schlüssel")),
+     "gap": (o, "Leistungsvergleich", None),
+     "mallorca": (o, "Leistungsvergleich", None),
+     "auslandsschadenschutz": (O, None, "nicht angegeben"),
+     "eigenschaden": (o, "Leistungsvergleich", None),
+     "fahrerschutz": (False, "Leistungsvergleich", "nur als Zusatzbaustein"),
+     "deckungssumme": (O, None, "nicht angegeben"),
+     "neuwert": (L(6, 24), "Leistungsvergleich", None),
+     "kaufpreis": (L(0, 24), "Leistungsvergleich", None),
+     "marder": (L(0, U), "Leistungsvergleich", L("Tierbiss nicht versichert", "Tierbiss inkl. Folgeschäden, keine Grenze genannt?")),
+     "zubehoer": (O, None, "Verzicht auf Abzug neu für alt, keine Summe genannt"),
+     "werkstattfrei": (True, "Leistungsvergleich", "Werkstattbindung nur bei Kasko SELECT (wählbar)"),
+     "abschlepp_verzicht": (O, None, "nicht angegeben"),
+     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
+     "fremdfahrer": (O, None, "nicht angegeben"),
+     "rabattschutz": (False, "Leistungsvergleich", "Baustein"),
+     "schutzbrief": (False, "Leistungsvergleich", "Schutzbrief möglich (Baustein)"),
+     "innovationsklausel": (O, None, "nicht angegeben"),
+     "besserstellung": (O, None, "nicht angegeben"),
+     "ersatzfahrzeug": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AKB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Leistungsvergleich BASIS/OPTIMAL auf wgv.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+WUEK_SRC = dict(url="https://www.wuerttembergische.de/mobilitaet/kfz-versicherung/",
+                dokument="Württembergische Kfz-Versicherung KompaktSchutz/PremiumSchutz: Leistungstabelle auf wuerttembergische.de", stand="2026", abgerufen="2026-12-16")
+def wuek(p):
+    L = lambda a, b: b if p else a
+    return {
+     "grobe_fahrlaessigkeit": (True, "Leistungstabelle", "Verzicht auf den Einwand grober Fahrlässigkeit (Ausnahmen u. a. Alkohol/Drogen)"),
+     "tierkollision": (True, "Leistungstabelle", "Zusammenstoß mit Tieren aller Art"),
+     "elementar_erweitert": (O, None, "nur Sturm, Hagel, Blitzschlag, Überschwemmung genannt"),
+     "kurzschluss_folge": (True, "Leistungstabelle", L("Folgeschäden an Aggregaten bis 5.000 €", "inkl. Folgeschäden")),
+     "akku_allgefahren": (p, "Leistungstabelle", None),
+     "ladekabel_wallbox": (O, None, "nicht angegeben"),
+     "schluesselverlust": (O, None, "nicht angegeben"),
+     "gap": (p, "Leistungstabelle", None),
+     "mallorca": (True, "Leistungstabelle", None),
+     "auslandsschadenschutz": (p, "Leistungstabelle", None),
+     "eigenschaden": (p, "Leistungstabelle", L(None, "bis 100.000 € inkl. Gebäudeschäden")),
+     "fahrerschutz": (O, None, "nicht angegeben"),
+     "deckungssumme": (100, "Leistungstabelle", "100 Mio. € pauschal, 15 Mio. € je geschädigte Person"),
+     "neuwert": (L(12, 24), "Leistungstabelle", "Verlängerung auf 48 Monate nur per Zusatzbaustein"),
+     "kaufpreis": (L(12, 24), "Leistungstabelle", "Neu- und Kaufpreisentschädigung nach Totalschaden"),
+     "marder": (L(5000, U), "Leistungstabelle", L("Tierbiss-Folgeschäden bis 5.000 €", "Tierbiss inkl. Folgeschäden ohne Grenze?")),
+     "zubehoer": (O, None, "nur mobile Navigationsgeräte bis 300 € genannt"),
+     "werkstattfrei": (O, None, "nicht angegeben"),
+     "abschlepp_verzicht": (O, None, "nicht angegeben"),
+     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
+     "fremdfahrer": (O, None, "nicht angegeben"),
+     "rabattschutz": (O, None, "nicht angegeben"),
+     "schutzbrief": (O, None, "nicht angegeben"),
+     "innovationsklausel": (O, None, "nicht angegeben"),
+     "besserstellung": (O, None, "nicht angegeben"),
+     "ersatzfahrzeug": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AKB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Leistungstabelle KompaktSchutz/PremiumSchutz auf wuerttembergische.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
 
 TARIFE = [
  T(id="arcd-kfz-basis", gesellschaft="signal-iduna-allgemeine", anbieter="ARCD (SIGNAL IDUNA)", produkt="Kfz-Versicherung", tarif="Basis", stufe="basis", quelle=ARCD_SRC, k=arcd(False)),
@@ -284,6 +354,10 @@ TARIFE = [
  T(id="hansemerkur-kfz-best", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Kfz-Versicherung", tarif="Drive Best", stufe="premium", quelle=HMK_SRC, k=hmk("best")),
  T(id="cosmosdirekt-kfz-basis", gesellschaft="cosmos-versicherung", anbieter="CosmosDirekt", produkt="Autoversicherung", tarif="Basis", stufe="basis", quelle=COS_SRC, k=cos(False)),
  T(id="cosmosdirekt-kfz-comfort", gesellschaft="cosmos-versicherung", anbieter="CosmosDirekt", produkt="Autoversicherung", tarif="Comfort", stufe="premium", quelle=COS_SRC, k=cos(True)),
+ T(id="wgv-kfz-basis", gesellschaft="wurttembergische-gemeinde-versicherung-wgv", anbieter="WGV", produkt="Kfz-Versicherung", tarif="BASIS", stufe="basis", quelle=WGVK_SRC, k=wgvk(False)),
+ T(id="wgv-kfz-optimal", gesellschaft="wurttembergische-gemeinde-versicherung-wgv", anbieter="WGV", produkt="Kfz-Versicherung", tarif="OPTIMAL", stufe="premium", quelle=WGVK_SRC, k=wgvk(True)),
+ T(id="wuerttembergische-kfz-kompakt", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Kfz-Versicherung", tarif="KompaktSchutz", stufe="basis", quelle=WUEK_SRC, k=wuek(False)),
+ T(id="wuerttembergische-kfz-premium", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Kfz-Versicherung", tarif="PremiumSchutz", stufe="premium", quelle=WUEK_SRC, k=wuek(True)),
 ]
 
 def wandle(k):

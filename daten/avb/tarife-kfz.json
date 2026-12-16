@@ -2570,6 +2570,572 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "wgv-kfz-basis",
+   "gesellschaft": "wurttembergische-gemeinde-versicherung-wgv",
+   "anbieter": "WGV",
+   "produkt": "Kfz-Versicherung",
+   "tarif": "BASIS",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.wgv.de/auto-mobilitaet/fahrzeuge/autoversicherung/",
+    "dokument": "WGV Kfz-Versicherung BASIS/OPTIMAL: Leistungen & Tarife im Vergleich auf wgv.de (Prospekt 4000-9101.0526)",
+    "stand": "2026-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "weitgehender Verzicht auf die Einrede der groben Fahrlässigkeit"
+    },
+    "tierkollision": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "nur Haarwild nach Bundesjagdgesetz"
+    },
+    "elementar_erweitert": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Verkabelung inkl. Folgeschäden bis 3.000 €"
+    },
+    "akku_allgefahren": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich"
+    },
+    "ladekabel_wallbox": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Wandladestation, Ladegerät, -kabel, Induktionsladeplatte, Ladekarte"
+    },
+    "schluesselverlust": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich"
+    },
+    "gap": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich"
+    },
+    "mallorca": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "nur als Zusatzbaustein"
+    },
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "neuwert": {
+     "wert": 6,
+     "fundstelle": "Leistungsvergleich"
+    },
+    "kaufpreis": {
+     "wert": 0,
+     "fundstelle": "Leistungsvergleich"
+    },
+    "marder": {
+     "wert": 0,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Tierbiss nicht versichert"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "Verzicht auf Abzug neu für alt, keine Summe genannt"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Werkstattbindung nur bei Kasko SELECT (wählbar)"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Baustein"
+    },
+    "schutzbrief": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Schutzbrief möglich (Baustein)"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsvergleich BASIS/OPTIMAL auf wgv.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wgv-kfz-optimal",
+   "gesellschaft": "wurttembergische-gemeinde-versicherung-wgv",
+   "anbieter": "WGV",
+   "produkt": "Kfz-Versicherung",
+   "tarif": "OPTIMAL",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wgv.de/auto-mobilitaet/fahrzeuge/autoversicherung/",
+    "dokument": "WGV Kfz-Versicherung BASIS/OPTIMAL: Leistungen & Tarife im Vergleich auf wgv.de (Prospekt 4000-9101.0526)",
+    "stand": "2026-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "weitgehender Verzicht auf die Einrede der groben Fahrlässigkeit"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Wildschaden alle Tiere"
+    },
+    "elementar_erweitert": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Lawinen, Muren, Erdsenkung, Erdbeben, Vulkanausbruch"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Verkabelung inkl. Folgeschäden"
+    },
+    "akku_allgefahren": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Allgefahrenversicherung für den Akku"
+    },
+    "ladekabel_wallbox": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Wandladestation, Ladegerät, -kabel, Induktionsladeplatte, Ladekarte"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Schlösseraustausch nach Entwendung der Schlüssel"
+    },
+    "gap": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich"
+    },
+    "auslandsschadenschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eigenschaden": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich"
+    },
+    "fahrerschutz": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "nur als Zusatzbaustein"
+    },
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "neuwert": {
+     "wert": 24,
+     "fundstelle": "Leistungsvergleich"
+    },
+    "kaufpreis": {
+     "wert": 24,
+     "fundstelle": "Leistungsvergleich"
+    },
+    "marder": {
+     "wert": 999999999,
+     "fundstelle": "Leistungsvergleich",
+     "pruefen": true,
+     "hinweis": "Tierbiss inkl. Folgeschäden, keine Grenze genannt"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "Verzicht auf Abzug neu für alt, keine Summe genannt"
+    },
+    "werkstattfrei": {
+     "wert": true,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Werkstattbindung nur bei Kasko SELECT (wählbar)"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Baustein"
+    },
+    "schutzbrief": {
+     "wert": false,
+     "fundstelle": "Leistungsvergleich",
+     "hinweis": "Schutzbrief möglich (Baustein)"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsvergleich BASIS/OPTIMAL auf wgv.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wuerttembergische-kfz-kompakt",
+   "gesellschaft": "wurttembergische-versicherung",
+   "anbieter": "Württembergische",
+   "produkt": "Kfz-Versicherung",
+   "tarif": "KompaktSchutz",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/mobilitaet/kfz-versicherung/",
+    "dokument": "Württembergische Kfz-Versicherung KompaktSchutz/PremiumSchutz: Leistungstabelle auf wuerttembergische.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Verzicht auf den Einwand grober Fahrlässigkeit (Ausnahmen u. a. Alkohol/Drogen)"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Zusammenstoß mit Tieren aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": null,
+     "hinweis": "nur Sturm, Hagel, Blitzschlag, Überschwemmung genannt"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Folgeschäden an Aggregaten bis 5.000 €"
+    },
+    "akku_allgefahren": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schluesselverlust": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gap": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "eigenschaden": {
+     "wert": false,
+     "fundstelle": "Leistungstabelle"
+    },
+    "fahrerschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "100 Mio. € pauschal, 15 Mio. € je geschädigte Person"
+    },
+    "neuwert": {
+     "wert": 12,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Verlängerung auf 48 Monate nur per Zusatzbaustein"
+    },
+    "kaufpreis": {
+     "wert": 12,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Neu- und Kaufpreisentschädigung nach Totalschaden"
+    },
+    "marder": {
+     "wert": 5000,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Tierbiss-Folgeschäden bis 5.000 €"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nur mobile Navigationsgeräte bis 300 € genannt"
+    },
+    "werkstattfrei": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle KompaktSchutz/PremiumSchutz auf wuerttembergische.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wuerttembergische-kfz-premium",
+   "gesellschaft": "wurttembergische-versicherung",
+   "anbieter": "Württembergische",
+   "produkt": "Kfz-Versicherung",
+   "tarif": "PremiumSchutz",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/mobilitaet/kfz-versicherung/",
+    "dokument": "Württembergische Kfz-Versicherung KompaktSchutz/PremiumSchutz: Leistungstabelle auf wuerttembergische.de",
+    "stand": "2026",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kfz",
+   "kriterien": {
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Verzicht auf den Einwand grober Fahrlässigkeit (Ausnahmen u. a. Alkohol/Drogen)"
+    },
+    "tierkollision": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Zusammenstoß mit Tieren aller Art"
+    },
+    "elementar_erweitert": {
+     "wert": null,
+     "hinweis": "nur Sturm, Hagel, Blitzschlag, Überschwemmung genannt"
+    },
+    "kurzschluss_folge": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "inkl. Folgeschäden"
+    },
+    "akku_allgefahren": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "ladekabel_wallbox": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schluesselverlust": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gap": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "mallorca": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "auslandsschadenschutz": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle"
+    },
+    "eigenschaden": {
+     "wert": true,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "bis 100.000 € inkl. Gebäudeschäden"
+    },
+    "fahrerschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "100 Mio. € pauschal, 15 Mio. € je geschädigte Person"
+    },
+    "neuwert": {
+     "wert": 24,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Verlängerung auf 48 Monate nur per Zusatzbaustein"
+    },
+    "kaufpreis": {
+     "wert": 24,
+     "fundstelle": "Leistungstabelle",
+     "hinweis": "Neu- und Kaufpreisentschädigung nach Totalschaden"
+    },
+    "marder": {
+     "wert": 999999999,
+     "fundstelle": "Leistungstabelle",
+     "pruefen": true,
+     "hinweis": "Tierbiss inkl. Folgeschäden ohne Grenze"
+    },
+    "zubehoer": {
+     "wert": null,
+     "hinweis": "nur mobile Navigationsgeräte bis 300 € genannt"
+    },
+    "werkstattfrei": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abschlepp_verzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fahrsicherheitstraining": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdfahrer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rabattschutz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "schutzbrief": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ersatzfahrzeug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AKB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle KompaktSchutz/PremiumSchutz auf wuerttembergische.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
