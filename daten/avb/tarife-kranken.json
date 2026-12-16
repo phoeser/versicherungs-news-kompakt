@@ -601,6 +601,158 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "arag-kranken-medbest",
+   "gesellschaft": "arag-kranken",
+   "anbieter": "ARAG",
+   "produkt": "MedBest",
+   "tarif": "MedBest MB0",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.arag.de/medien/pdf/bedingungen/gesundheit/arag-pkv-bedingungen.pdf",
+    "dokument": "ARAG Krankenversicherungs-AG, Bedingungsheft Unisex (Stand 5.2023), Tarif MedBest mit MB/KK 2009 und TB/KK 2019",
+    "stand": "2023-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "AVB § 4",
+     "hinweis": "freie Arztwahl"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "MedBest Ziff. 2 a",
+     "hinweis": "bei Honorarvereinbarung"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "MedBest Ziff. 2 b",
+     "hinweis": "100 %, max. 2.000 € je Jahr"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "TB/KK 2019 § 4 Teil II (2) 8",
+     "hinweis": "keine Sitzungsgrenze"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "TB/KK 2019 § 4 Teil II (2) 5",
+     "hinweis": "„zum Beispiel“"
+    },
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "MedBest Ziff. 3 a",
+     "hinweis": "Ein- oder Zweibettzimmer"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "MedBest Ziff. 3 b",
+     "hinweis": "auch über GOÄ-Höchstsatz"
+    },
+    "reha_ahb": {
+     "wert": true,
+     "fundstelle": "MedBest Ziff. 3 e",
+     "hinweis": "50 € je Tag bis 28 Tage"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "MedBest Ziff. 2 c",
+     "hinweis": "600 € in 24 Monaten; LASIK 4.000 € in 60 Monaten"
+    },
+    "ausland_weltweit": {
+     "wert": false,
+     "fundstelle": "MB/KK § 1 (4)",
+     "pruefen": true,
+     "hinweis": "Europa, außereuropäisch erster Monat"
+    },
+    "palliativ_hospiz": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht gelesen"
+    },
+    "zahnersatz_quote": {
+     "wert": 90,
+     "fundstelle": "MedBest Ziff. 4 b",
+     "hinweis": "inkl. Kieferorthopädie"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "MedBest Ziff. 4 b",
+     "hinweis": "inkl. Prophylaxe und Inlays"
+    },
+    "zahnstaffel": {
+     "wert": 999999999,
+     "fundstelle": "MedBest Ziff. 4 c",
+     "hinweis": "1.000/2.000/3.000 € in Jahr 1–3, ab Jahr 4 unbegrenzt"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "MedBest Ziff. 1 a",
+     "hinweis": "Stufen MB0 bis MB1500"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "MedBest Ziff. 2"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "MB/KK § 3",
+     "pruefen": true,
+     "hinweis": "allgemeine Wartezeit"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "MB/KK § 5",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kur_versichert": {
+     "wert": true,
+     "fundstelle": "MedBest Ziff. 3 e",
+     "hinweis": "50 € je Tag bis 28 Tage"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "nicht gelesen"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "MedBest Ziff. 1 b",
+     "hinweis": "Pauschalerstattung 900 € bei Leistungsfreiheit (MB0)"
+    },
+    "beitragsentlastung": {
+     "wert": true,
+     "fundstelle": "MedBest Ziff. 1 c",
+     "hinweis": "Beitragsentlastung vereinbar"
+    },
+    "optionsrecht": {
+     "wert": true,
+     "fundstelle": "MedBest Ziff. 5",
+     "hinweis": "zu Beginn des 6. Jahres in höherwertige Tarife"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Sammelheft mit vielen Tarifen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
