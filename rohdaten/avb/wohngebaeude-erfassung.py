@@ -372,6 +372,89 @@ def wgv(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+BAY_SRC = dict(url="https://www.diebayerische.de/dam/jcr:092a53f0-46a4-43ae-96be-caf259f7ed31/B333243_Wohngebaeude_EFH_Tarifuebersicht_bf.pdf",
+               dokument="Die Bayerische Einfamilienhauskonzept 2025, Tarifübersicht B 333243 (09.2026), Bedingungen ASS EFH LUE 2024/11", stand="2026-09", abgerufen="2026-12-16")
+def bay(st):
+    i = ["smart", "komfort", "prestige"].index(st)
+    V = lambda *w: w[i]
+    ko = i >= 1; pr = i == 2
+    return {
+     "ueberspannung": (True, "Tarifübersicht", "keine eigene Grenze genannt"),
+     "ableitungsrohre": (ko, "Tarifübersicht", V(None, "bis 5.000 € (Gebäude bis 30 Jahre oder Dichtheitsprüfung, sonst 1.000 €)", "unbegrenzt (Gebäude bis 30 Jahre oder Dichtheitsprüfung, sonst 20.000 €)")),
+     "rohre_ausserhalb": (False, "Tarifübersicht", "nur Rohre außerhalb des Grundstücks allgemein genannt, Ableitungsrohre nicht ausgewiesen?"),
+     "photovoltaik": (True, "Tarifübersicht", None),
+     "waermepumpe": (True, "Tarifübersicht", None),
+     "nebengebaeude": (False, "Tarifübersicht", "Nebengebäude bis 50 m²; Garagen und Carports nicht genannt"),
+     "verstopfung": (pr, "Tarifübersicht", None if pr else "nur Prestige"),
+     "regenfallrohre": (ko, "Tarifübersicht", None if ko else "nur Komfort und Prestige"),
+     "tierbiss": (pr, "Tarifübersicht", "Verbiss-, Wühl- und Verdrängungsschäden bis 5.000 €" if pr else "nur Prestige"),
+     "graffiti": (ko, "Tarifübersicht", V(None, "Vandalismus bis 10.000 €", "Vandalismus")),
+     "sengschaeden": (ko, "Tarifübersicht", None),
+     "rauch_russ": (ko, "Tarifübersicht", None),
+     "anprall": (True, "Tarifübersicht", None),
+     "baeume": (pr, "Tarifübersicht", None if pr else "nur Prestige"),
+     "elementar": (False, "Tarifübersicht", "optional"),
+     "mietausfall": (V(24, 24, 36), "Tarifübersicht", None),
+     "aufraeumkosten": (V(pz(50000), 100, 100), "Tarifübersicht", V("bis 50.000 €", "bis 1 Mio. €", "ohne Grenze")),
+     "mehrkosten_behoerde": (V(pz(50000), 100, 100), "Tarifübersicht", V("Mehrkosten bis 50.000 €?", "bis 1 Mio. €", "ohne Grenze")),
+     "ableitungsrohre_summe": (V("entfaellt", 5000, REF_WERT), None if i == 0 else "Tarifübersicht", V(None, None, "unbegrenzt")),
+     "ueberspannung_summe": (100, "Tarifübersicht", "keine eigene Grenze"),
+     "hotelkosten": (V(30, 200, 360), "Tarifübersicht", V("50 € je Tag", "100 € je Tag", "200 € je Tag")),
+     "grobe_fahrlaessigkeit": (V(0, 100, 100), "Tarifübersicht", V("kein Verzicht", "Herbeiführung", "Herbeiführung; Obliegenheiten bis 50.000 €")),
+     "unterversicherungsverzicht": (False, "Tarifübersicht", V("nicht versichert", "nur bei Schäden bis 2.500 €", "nur bei Schäden bis 5.000 €") + "?"),
+     "selbstbehalt": (O, None, "allgemeiner Selbstbehalt in der Übersicht nicht genannt"),
+     "innovationsklausel": (True, "Tarifübersicht", None),
+     "mindeststandard_garantie": (True, "Tarifübersicht", "GDV-Musterbedingungen"),
+     "besserstellung_vorversicherer": (pr, "Tarifübersicht", "Besitzstands-/Leistungsgarantie bis 250.000 €" if pr else None),
+     "vorsorge": (O, None, "in der Übersicht nicht genannt"),
+     "kuendigungsverzicht": (O, None, "in der Übersicht nicht genannt"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk für alle Linien"),
+     "transparenz_uebersicht": (True, None, "Tarifübersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+def ALZ_SRC(nr, name):
+    return dict(url=f"https://goa-cdeportale.allianz.de/PSV/--2/PSV--{nr}Z0.pdf.download.pdf",
+                dokument=f"Versicherungsbedingungen für Ihre Wohngebäudeversicherung {name} (PSV--{nr}Z0)", stand="2026-04", abgerufen="2026-12-16")
+def alz(st):
+    i = ["smart", "komfort", "premium"].index(st)
+    V = lambda *w: w[i]
+    ko = i >= 1
+    return {
+     "ueberspannung": (True, "2.2.1", "Kurzschluss und Überspannung infolge Gewitter"),
+     "ableitungsrohre": (True, "2.2.3", V(None, "bis 50.000 €", None)),
+     "rohre_ausserhalb": (True, "2.2.3", "nicht für Rohre, für die ein anderer verantwortlich ist (z. B. Gemeinde)"),
+     "photovoltaik": (True, "2.1", "Solaranlagen als Gebäudebestandteil" + V("", "", "; erweiterter Schutz bis 100.000 € (2.2.6)")),
+     "waermepumpe": (True, "2.1", "Wärmepumpen und Wallboxen als Gebäudebestandteile"),
+     "nebengebaeude": (False, "2.1", "Garagen und Carports mitversichert; Nebengebäude nur wenn im Versicherungsschein genannt"),
+     "verstopfung": (False, "2.3.1", "nur nach versichertem Rohrbruch- oder Frostschaden; Notfall-Rohrreinigung bis 500 €"),
+     "regenfallrohre": (True, "2.2.2", "Regenfallrohre gelten als wasserführend"),
+     "tierbiss": (False, None, "nur mit Baustein Haus- und Technikschutz"),
+     "graffiti": (False, None, "nur mit Baustein Haus- und Technikschutz"),
+     "sengschaeden": (True, "2.2.1", None),
+     "rauch_russ": (True, "2.2.1", None),
+     "anprall": (O if i == 0 else True, "2.2.1" if ko else None, None if ko else "im gelesenen Teil nicht gefunden"),
+     "baeume": (ko, "2.3.1" if ko else "2.2.4", "Entfernung und Wiederbepflanzung" if ko else "nicht geregelt"),
+     "elementar": (False, "2.2.5", "nur mit Extremwetterschutz"),
+     "mietausfall": (24, "2.3.1", None),
+     "aufraeumkosten": (100, "2.3.1", "keine eigene Grenze"),
+     "mehrkosten_behoerde": (100, "4.4.1", "keine eigene Grenze"),
+     "ableitungsrohre_summe": (V(O, 50000, REF_WERT), "2.2.3", V("Grenze nicht gefunden", None, "keine eigene Grenze")),
+     "ueberspannung_summe": (100, "2.2.1", "keine eigene Grenze"),
+     "hotelkosten": (730, "2.3.1", "bis 24 Monate, nur Übernachtung"),
+     "grobe_fahrlaessigkeit": (100, "2.4.3", "voller Verzicht bei Herbeiführung, nicht bei Obliegenheiten"),
+     "unterversicherungsverzicht": (True, "4.8", "Wohnflächenmodell, Abweichung bis 10 % ohne Kürzung"),
+     "selbstbehalt": (O, None, "Höhe laut Versicherungsschein"),
+     "innovationsklausel": (False, "8.4", "nur Umstellung auf neue Bedingungen, wenn insgesamt besser"),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (False, "4.13.3", "nur unklarer Schadenzeitpunkt nach Versichererwechsel"),
+     "vorsorge": (True, "4.7, 4.8", "Wohnflächen-Toleranz 10 %, neue Garagen und Carports mitversichert?"),
+     "kuendigungsverzicht": (False, "8.5", "jede Partei kann nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "eigenes Bedingungswerk je Tarif mit Bausteinen"),
+     "transparenz_uebersicht": (False, None, "keine Summentabelle"),
+     "transparenz_verstaendlich": ("gut", None, "Sie-Form mit Beispielen"),
+    }
+
 TARIFE = [
  T(id="mecklenburgische-wohngebaeude-grunddeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Grunddeckung", stufe="basis", quelle=MVG_SRC, k=mvg(False)),
  T(id="mecklenburgische-wohngebaeude-komfortdeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Komfortdeckung", stufe="komfort", quelle=MVG_SRC, k=mvg(True)),
@@ -398,6 +481,12 @@ TARIFE = [
  T(id="wgv-wohngebaeude-basis", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Wohngebäudeversicherung", tarif="BASIS", stufe="basis", quelle=WGV_SRC, k=wgv("basis")),
  T(id="wgv-wohngebaeude-optimal", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Wohngebäudeversicherung", tarif="OPTIMAL", stufe="komfort", quelle=WGV_SRC, k=wgv("optimal")),
  T(id="wgv-wohngebaeude-plus", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Wohngebäudeversicherung", tarif="PLUS", stufe="premium", quelle=WGV_SRC, k=wgv("plus")),
+ T(id="bayerische-wohngebaeude-smart", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="Die Bayerische", produkt="Wohngebäudeversicherung (Einfamilienhaus)", tarif="Smart", stufe="basis", quelle=BAY_SRC, k=bay("smart")),
+ T(id="bayerische-wohngebaeude-komfort", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="Die Bayerische", produkt="Wohngebäudeversicherung (Einfamilienhaus)", tarif="Komfort", stufe="komfort", quelle=BAY_SRC, k=bay("komfort")),
+ T(id="bayerische-wohngebaeude-prestige", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="Die Bayerische", produkt="Wohngebäudeversicherung (Einfamilienhaus)", tarif="Prestige", stufe="premium", quelle=BAY_SRC, k=bay("prestige")),
+ T(id="allianz-wohngebaeude-smart", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Wohngebäudeversicherung", tarif="Smart", stufe="basis", quelle=ALZ_SRC("2505", "Smart"), k=alz("smart")),
+ T(id="allianz-wohngebaeude-komfort", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Wohngebäudeversicherung", tarif="Komfort", stufe="komfort", quelle=ALZ_SRC("2506", "Komfort"), k=alz("komfort")),
+ T(id="allianz-wohngebaeude-premium", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Wohngebäudeversicherung", tarif="Premium", stufe="premium", quelle=ALZ_SRC("2507", "Premium"), k=alz("premium")),
 ]
 
 def wandle(k):
