@@ -10,9 +10,9 @@
    "tarif": "BestattungsSchutzbrief",
    "stufe": "premium",
    "quelle": {
-    "url": "https://www.allianz.de/vorsorge/sterbegeldversicherung/",
-    "dokument": "Allianz BestattungsSchutzbrief: Produktseite allianz.de",
-    "stand": "2026",
+    "url": "https://goa-eportale.allianz.de/E--/--0/E----0159Z0.pdf.download.pdf",
+    "dokument": "Allianz BestattungsSchutzbrief E159, Versicherungsbedingungen Teil A (12/2026), Teil B/C (12/2025); Eckdaten Produktseite allianz.de/vorsorge/sterbegeldversicherung/",
+    "stand": "2026-12",
     "abgerufen": "2026-12-16"
    },
    "sparte": "sterbegeld",
@@ -33,8 +33,10 @@
      "hinweis": "doppeltes Gesamtkapital bei Unfalltod"
     },
     "weltweit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "E159 Ziff. 1.3",
+     "pruefen": true,
+     "hinweis": "Rückholung aus dem Ausland, Krieg im Ausland gedeckt"
     },
     "ueberfuehrung": {
      "wert": true,
@@ -51,8 +53,9 @@
      "fundstelle": "Produktseite"
     },
     "pflege_vorziehen": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "E159",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "versicherungssumme": {
      "wert": 20000,
@@ -70,23 +73,26 @@
     },
     "beitragsende_alter": {
      "wert": null,
-     "hinweis": "nicht angegeben"
+     "fundstelle": "E159",
+     "hinweis": "Beitragsdauer laut Schein"
     },
     "mindestsumme": {
      "wert": 3000,
      "fundstelle": "Produktseite"
     },
     "suizid_karenz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 36,
+     "fundstelle": "E159 Ziff. 4.2"
     },
     "krieg_passiv": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "E159 Ziff. 1.3 Abs. 2 d",
+     "hinweis": "Ausland ohne aktive Beteiligung, mandatierte Einsätze"
     },
     "terror": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "E159 Ziff. 4.1 Abs. 2 b",
+     "hinweis": "uneingeschränkt bis 1.000 Tote; nur ABC-Einsatz mit Massenwirkung eingeschränkt"
     },
     "keine_vorerkrankung_ausschluss": {
      "wert": true,
@@ -94,12 +100,14 @@
      "hinweis": "keine Gesundheitsprüfung"
     },
     "abtretung_bestatter": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "E159 Ziff. 1.6/3.1",
+     "hinweis": "Bestattungsbevollmächtigter; Abtretung des Kapitalanspruchs"
     },
     "beitragspause": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "E159 Ziff. 7.1/7.2",
+     "hinweis": "Beitragsfreistellung bis 3 Jahre mit Wiederherstellung, keine Stundung"
     },
     "erhoehung_ohne_gp": {
      "wert": true,
@@ -112,16 +120,17 @@
      "fundstelle": "Produktseite"
     },
     "schnelle_auszahlung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "E159 Ziff. 1.2",
+     "hinweis": "keine Frist"
     },
     "rueckkauf_garantie": {
      "wert": null,
      "hinweis": "nicht angegeben"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "hinweis": "Bedingungen in Teilen A/B/C"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -1315,46 +1324,51 @@
    "tarif": "CRS.85",
    "stufe": "premium",
    "quelle": {
-    "url": "https://www.cosmosdirekt.de/sterbegeldversicherung/",
-    "dokument": "CosmosDirekt Sterbegeldversicherung (Tarif CRS.85): Produkt- und Vergleichsseite cosmosdirekt.de",
-    "stand": "2026",
+    "url": "https://anwendung.cosmosdirekt.de/resource/blob/11064/00449018b95697dddc831467d650cbc1/allgemeine-bedingungen-sterbegeldversicherung-la-1233-a--data.pdf",
+    "dokument": "Cosmos Lebensversicherungs-AG Allgemeine Bedingungen für die Sterbegeldversicherung LA 1233 A (11.22), Tarif CRS; Eckdaten Produktseite cosmosdirekt.de/sterbegeldversicherung/",
+    "stand": "2022-11",
     "abgerufen": "2026-12-16"
    },
    "sparte": "sterbegeld",
    "kriterien": {
     "unfall_sofort": {
      "wert": true,
-     "fundstelle": "Produktseite",
+     "fundstelle": "AVB LA 1233 A § 1 Abs. 1",
      "hinweis": "volle Summe auch in der Wartezeit"
     },
     "staffel_wartezeit": {
      "wert": true,
-     "fundstelle": "Produktseite",
+     "fundstelle": "AVB LA 1233 A § 1 Abs. 1",
      "hinweis": "gezahlte Beiträge"
     },
     "unfall_doppelt": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AVB LA 1233 A",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "weltweit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AVB LA 1233 A § 1 Abs. 6"
     },
     "ueberfuehrung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AVB LA 1233 A",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "bestattungsservice": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AVB LA 1233 A",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "ohne_gesundheitsfragen": {
      "wert": true,
-     "fundstelle": "Produktseite"
+     "fundstelle": "AVB LA 1233 A",
+     "hinweis": "vollständiger Verzicht auf Gesundheitsfragen"
     },
     "pflege_vorziehen": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AVB LA 1233 A § 11 Abs. 10",
+     "hinweis": "Vorauszahlungen ausgeschlossen"
     },
     "versicherungssumme": {
      "wert": 15000,
@@ -1366,7 +1380,7 @@
     },
     "wartezeit": {
      "wert": 24,
-     "fundstelle": "Produktseite"
+     "fundstelle": "AVB LA 1233 A § 1"
     },
     "beitragsende_alter": {
      "wert": null,
@@ -1377,49 +1391,58 @@
      "hinweis": "nicht angegeben"
     },
     "suizid_karenz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 36,
+     "fundstelle": "AVB LA 1233 A § 2 Abs. 2"
     },
     "krieg_passiv": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AVB LA 1233 A § 2 Abs. 6",
+     "hinweis": "Ausland ohne aktive Beteiligung"
     },
     "terror": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AVB LA 1233 A § 2 Abs. 7",
+     "pruefen": true,
+     "hinweis": "Ausschluss nur ABC-Einsatz mit Massenwirkung"
     },
     "keine_vorerkrankung_ausschluss": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AVB LA 1233 A § 1",
+     "hinweis": "kein Ausschluss; Wartezeit statt Gesundheitsfragen"
     },
     "abtretung_bestatter": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AVB LA 1233 A § 10 Abs. 3",
+     "pruefen": true,
+     "hinweis": "allgemeine Abtretung möglich"
     },
     "beitragspause": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AVB LA 1233 A § 7 Abs. 2",
+     "hinweis": "zinslose Stundung bis 24 Monate"
     },
     "erhoehung_ohne_gp": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AVB LA 1233 A",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "ueberschuss": {
      "wert": true,
-     "fundstelle": "Produktseite",
-     "hinweis": "Sofortrabatt"
+     "fundstelle": "AVB LA 1233 A § 3",
+     "hinweis": "Sofortrabatt/Todesfall-Bonus"
     },
     "schnelle_auszahlung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AVB LA 1233 A § 8 Abs. 5",
+     "hinweis": "keine Frist"
     },
     "rueckkauf_garantie": {
      "wert": null,
      "hinweis": "nicht angegeben"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
     },
     "transparenz_uebersicht": {
      "wert": true,

@@ -23,8 +23,8 @@ def basis(**kw):
         k[i] = v
     return k
 
-AZ_SRC = dict(url="https://www.allianz.de/vorsorge/sterbegeldversicherung/",
-              dokument="Allianz BestattungsSchutzbrief: Produktseite allianz.de", stand="2026", abgerufen="2026-12-16")
+AZ_SRC = dict(url="https://goa-eportale.allianz.de/E--/--0/E----0159Z0.pdf.download.pdf",
+              dokument="Allianz BestattungsSchutzbrief E159, Versicherungsbedingungen Teil A (12/2026), Teil B/C (12/2025); Eckdaten Produktseite allianz.de/vorsorge/sterbegeldversicherung/", stand="2026-12", abgerufen="2026-12-16")
 def az():
     P = "Produktseite"
     return basis(
@@ -40,6 +40,16 @@ def az():
      wartezeit=(12, P, "bei Einmalbeitrag 6 Monate"),
      erhoehung_ohne_gp=(True, P, "Dynamik 3 % jährlich, ohne Gesundheitsprüfung?"),
      ueberschuss=(True, P, None),
+     weltweit=(True, "E159 Ziff. 1.3", "Rückholung aus dem Ausland, Krieg im Ausland gedeckt?"),
+     pflege_vorziehen=(False, "E159", NG),
+     beitragsende_alter=(O, "E159", "Beitragsdauer laut Schein"),
+     suizid_karenz=(36, "E159 Ziff. 4.2", None),
+     krieg_passiv=(True, "E159 Ziff. 1.3 Abs. 2 d", "Ausland ohne aktive Beteiligung, mandatierte Einsätze"),
+     terror=(True, "E159 Ziff. 4.1 Abs. 2 b", "uneingeschränkt bis 1.000 Tote; nur ABC-Einsatz mit Massenwirkung eingeschränkt"),
+     abtretung_bestatter=(True, "E159 Ziff. 1.6/3.1", "Bestattungsbevollmächtigter; Abtretung des Kapitalanspruchs"),
+     beitragspause=(True, "E159 Ziff. 7.1/7.2", "Beitragsfreistellung bis 3 Jahre mit Wiederherstellung, keine Stundung"),
+     schnelle_auszahlung=(False, "E159 Ziff. 1.2", "keine Frist"),
+     transparenz_ein_werk=(False, None, "Bedingungen in Teilen A/B/C"),
      transparenz_uebersicht=(True, None, "Eckdaten auf der Produktseite"))
 
 LV_SRC = dict(url="https://www.lv1871.de/sterbegeldversicherung/",
@@ -137,17 +147,29 @@ def ideal(st):
      ueberschuss=(True, P, "Bonussumme" if orig else "Sofortrabatt"),
      transparenz_uebersicht=(True, None, "Vergleichstabelle im Flyer"))
 
-COS_SRC = dict(url="https://www.cosmosdirekt.de/sterbegeldversicherung/",
-               dokument="CosmosDirekt Sterbegeldversicherung (Tarif CRS.85): Produkt- und Vergleichsseite cosmosdirekt.de", stand="2026", abgerufen="2026-12-16")
+COS_SRC = dict(url="https://anwendung.cosmosdirekt.de/resource/blob/11064/00449018b95697dddc831467d650cbc1/allgemeine-bedingungen-sterbegeldversicherung-la-1233-a--data.pdf",
+               dokument="Cosmos Lebensversicherungs-AG Allgemeine Bedingungen für die Sterbegeldversicherung LA 1233 A (11.22), Tarif CRS; Eckdaten Produktseite cosmosdirekt.de/sterbegeldversicherung/", stand="2022-11", abgerufen="2026-12-16")
 def cos():
-    P = "Produktseite"
+    P = "AVB LA 1233 A"; NGc = "im Bedingungswerk nicht geregelt"
     return basis(
-     unfall_sofort=(True, P, "volle Summe auch in der Wartezeit"),
-     staffel_wartezeit=(True, P, "gezahlte Beiträge"),
-     ohne_gesundheitsfragen=(True, P, None),
-     versicherungssumme=(15000, P, None),
-     wartezeit=(24, P, None),
-     ueberschuss=(True, P, "Sofortrabatt"),
+     unfall_sofort=(True, P + " § 1 Abs. 1", "volle Summe auch in der Wartezeit"),
+     staffel_wartezeit=(True, P + " § 1 Abs. 1", "gezahlte Beiträge"),
+     unfall_doppelt=(False, P, NGc), weltweit=(True, P + " § 1 Abs. 6", None),
+     ueberfuehrung=(False, P, NGc), bestattungsservice=(False, P, NGc),
+     ohne_gesundheitsfragen=(True, P, "vollständiger Verzicht auf Gesundheitsfragen"),
+     pflege_vorziehen=(False, P + " § 11 Abs. 10", "Vorauszahlungen ausgeschlossen"),
+     versicherungssumme=(15000, "Produktseite", None),
+     wartezeit=(24, P + " § 1", None),
+     suizid_karenz=(36, P + " § 2 Abs. 2", None),
+     krieg_passiv=(True, P + " § 2 Abs. 6", "Ausland ohne aktive Beteiligung"),
+     terror=(True, P + " § 2 Abs. 7", "Ausschluss nur ABC-Einsatz mit Massenwirkung?"),
+     keine_vorerkrankung_ausschluss=(True, P + " § 1", "kein Ausschluss; Wartezeit statt Gesundheitsfragen"),
+     abtretung_bestatter=(True, P + " § 10 Abs. 3", "allgemeine Abtretung möglich?"),
+     beitragspause=(True, P + " § 7 Abs. 2", "zinslose Stundung bis 24 Monate"),
+     erhoehung_ohne_gp=(False, P, NGc),
+     ueberschuss=(True, P + " § 3", "Sofortrabatt/Todesfall-Bonus"),
+     schnelle_auszahlung=(False, P + " § 8 Abs. 5", "keine Frist"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"),
      transparenz_uebersicht=(True, None, "Eckdaten auf der Produktseite"))
 NG = "im Bedingungswerk nicht geregelt"
 HUKS_SRC = dict(url="https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_sterbegeld.pdf",
