@@ -3773,6 +3773,483 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "gothaer-unfall-basis",
+   "gesellschaft": "gothaer-allgemeine-ag",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Privat Kompakt Unfallversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.barmeniagothaer.de/private-unfallversicherung/",
+    "dokument": "Gothaer Privat Kompakt Unfallversicherung: AVB Klassik/Plus/Premium 216887 und Spar/Basis 216888 (Stand 07/2023) + Tarifvergleich barmeniagothaer.de + Synopse 2023",
+    "stand": "2023-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "Teil B § 1 Infektionen",
+     "hinweis": "Borreliose und FSME"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "infektionsbedingte Invalidität in allen Linien"
+    },
+    "kraftanstrengung": {
+     "wert": false,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "Eigenbewegung nicht versichert"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "Teil B § 4 4.2.5",
+     "hinweis": "wenn ein Unfall überwiegende Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": false,
+     "fundstelle": "Synopse",
+     "hinweis": "nur Epilepsie aus früherem Unfall"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "Synopse; Tarifvergleich",
+     "hinweis": "nur Alkohol und Epilepsie aus früherem Unfall"
+    },
+    "vergiftung": {
+     "wert": false,
+     "fundstelle": "Teil B 1.4.2; Tarifvergleich",
+     "hinweis": "nur Lebensmittelvergiftungen"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "Synopse",
+     "hinweis": "inkl. Dekompression"
+    },
+    "psyche": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "organe": {
+     "wert": false,
+     "fundstelle": "Teil C Gliedertaxen",
+     "hinweis": "Gliedertaxe S ohne Organe"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "20 %"
+    },
+    "luftsport": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "Teil B § 4"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "Teil B § 2"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "Teil C Gliedertaxen",
+     "hinweis": "Gliedertaxe S, M/XL wählbar"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "Teil C Gliedertaxen"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 15,
+     "fundstelle": "Synopse"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 21,
+     "fundstelle": "Synopse"
+    },
+    "bergungskosten": {
+     "wert": 15000,
+     "fundstelle": "Tarifvergleich"
+    },
+    "kosmetik": {
+     "wert": 15000,
+     "fundstelle": "Tarifvergleich"
+    },
+    "reha": {
+     "wert": 0,
+     "fundstelle": "Synopse",
+     "hinweis": "nicht versichert"
+    },
+    "mitwirkung": {
+     "wert": 40,
+     "fundstelle": "Synopse"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "Synopse",
+     "hinweis": "Grenze nur am Steuer (1,1 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "§ 17 Garantie-Paket",
+     "pruefen": true,
+     "hinweis": "Gothaer Innovationsklausel"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "fundstelle": "Garantie-Paket",
+     "hinweis": "nicht gefunden"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "zwei Bedingungswerke (Spar/Basis und Klassik/Plus/Premium)"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich auf barmeniagothaer.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "gothaer-unfall-klassik",
+   "gesellschaft": "gothaer-allgemeine-ag",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Privat Kompakt Unfallversicherung",
+   "tarif": "Klassik",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.barmeniagothaer.de/private-unfallversicherung/",
+    "dokument": "Gothaer Privat Kompakt Unfallversicherung: AVB Klassik/Plus/Premium 216887 und Spar/Basis 216888 (Stand 07/2023) + Tarifvergleich barmeniagothaer.de + Synopse 2023",
+    "stand": "2023-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "Teil B § 1 Infektionen",
+     "hinweis": "Borreliose und FSME"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "infektionsbedingte Invalidität in allen Linien"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "Teil B § 4 4.2.5",
+     "hinweis": "wenn ein Unfall überwiegende Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "Synopse"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "Synopse; Tarifvergleich"
+    },
+    "vergiftung": {
+     "wert": false,
+     "fundstelle": "Teil B 1.4.2; Tarifvergleich",
+     "hinweis": "nur Lebensmittelvergiftungen, Gase erst ab Plus"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "Synopse",
+     "hinweis": "inkl. Dekompression"
+    },
+    "psyche": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "organe": {
+     "wert": false,
+     "fundstelle": "Teil C Gliedertaxen",
+     "hinweis": "Gliedertaxe M ohne Organe"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "30 %, mind. 10.000 €"
+    },
+    "luftsport": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "Teil B § 4"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "Teil B § 2"
+    },
+    "gliedertaxe_hand": {
+     "wert": 70,
+     "fundstelle": "Teil C Gliedertaxen",
+     "hinweis": "Gliedertaxe M, L/XL wählbar"
+    },
+    "gliedertaxe_auge": {
+     "wert": 55,
+     "fundstelle": "Teil C Gliedertaxen"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 18,
+     "fundstelle": "Synopse"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 24,
+     "fundstelle": "Synopse"
+    },
+    "bergungskosten": {
+     "wert": 50000,
+     "fundstelle": "Tarifvergleich"
+    },
+    "kosmetik": {
+     "wert": 50000,
+     "fundstelle": "Tarifvergleich"
+    },
+    "reha": {
+     "wert": 2500,
+     "fundstelle": "Synopse"
+    },
+    "mitwirkung": {
+     "wert": 50,
+     "fundstelle": "Synopse"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "Synopse",
+     "hinweis": "Grenze nur am Steuer (1,3 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "§ 17 Garantie-Paket",
+     "hinweis": "Gothaer Innovationsklausel"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Garantie-Paket",
+     "hinweis": "GDV AUB 2020 und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "zwei Bedingungswerke (Spar/Basis und Klassik/Plus/Premium)"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich auf barmeniagothaer.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "gothaer-unfall-premium",
+   "gesellschaft": "gothaer-allgemeine-ag",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Privat Kompakt Unfallversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.barmeniagothaer.de/private-unfallversicherung/",
+    "dokument": "Gothaer Privat Kompakt Unfallversicherung: AVB Klassik/Plus/Premium 216887 und Spar/Basis 216888 (Stand 07/2023) + Tarifvergleich barmeniagothaer.de + Synopse 2023",
+    "stand": "2023-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "Teil B § 1 Infektionen",
+     "hinweis": "Borreliose und FSME"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "infektionsbedingte Invalidität in allen Linien"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "Teil B § 4 4.2.5",
+     "hinweis": "wenn ein Unfall überwiegende Ursache ist"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "Synopse"
+    },
+    "bewusstsein": {
+     "wert": true,
+     "fundstelle": "Synopse; Tarifvergleich"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "Teil B 1.4.2; Tarifvergleich",
+     "hinweis": "Gase und Lebensmittel"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "Synopse",
+     "hinweis": "inkl. Dekompression"
+    },
+    "psyche": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "organe": {
+     "wert": true,
+     "fundstelle": "Teil C Gliedertaxen",
+     "hinweis": "Gliedertaxe XL mit Organen"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "Tarifvergleich",
+     "hinweis": "40 %, mind. 15.000 €"
+    },
+    "luftsport": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "Teil B § 4"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "Teil B § 2"
+    },
+    "gliedertaxe_hand": {
+     "wert": 75,
+     "fundstelle": "Teil C Gliedertaxen",
+     "hinweis": "Gliedertaxe XL, XXL wählbar"
+    },
+    "gliedertaxe_auge": {
+     "wert": 65,
+     "fundstelle": "Teil C Gliedertaxen"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 24,
+     "fundstelle": "Synopse"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 30,
+     "fundstelle": "Synopse"
+    },
+    "bergungskosten": {
+     "wert": 1000000,
+     "fundstelle": "Tarifvergleich"
+    },
+    "kosmetik": {
+     "wert": 1000000,
+     "fundstelle": "Tarifvergleich"
+    },
+    "reha": {
+     "wert": 25000,
+     "fundstelle": "Synopse"
+    },
+    "mitwirkung": {
+     "wert": 100,
+     "fundstelle": "Synopse",
+     "hinweis": "keine Kürzung außer bei festgelegten Krankheiten"
+    },
+    "alkohol": {
+     "wert": 9,
+     "fundstelle": "Synopse",
+     "hinweis": "Grenze nur am Steuer (1,5 ‰)"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "§ 17 Garantie-Paket",
+     "hinweis": "Gothaer Innovationsklausel"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Garantie-Paket",
+     "hinweis": "GDV AUB 2020 und Arbeitskreis Beratungsprozesse"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": null,
+     "hinweis": "nicht gefunden"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "zwei Bedingungswerke (Spar/Basis und Klassik/Plus/Premium)"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich auf barmeniagothaer.de"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
