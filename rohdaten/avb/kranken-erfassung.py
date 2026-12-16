@@ -524,6 +524,38 @@ def bpr():
      online_einreichung=(False, None, NG),
      transparenz_ein_werk=(False, None, "Tarif plus MB/KK und TB/KK"), transparenz_uebersicht=(True, None, "Kurzübersicht"))
 
+SIG_SRC = dict(url="https://www.online-pkv.de/wp-content/uploads/2025/09/AVB_Signal_Iduna_1395301_Okt25_EXKLUSIV-SI.pdf",
+               dokument="SIGNAL IDUNA Krankenversicherung a. G., Tarife EXKLUSIV-SI 0/1/2 (Produktlinie privat-SI), 1395301 Okt25, Fassung 10.2025, Kopie von online-pkv.de", stand="2025-10", abgerufen="2026-12-16")
+def sig():
+    P = "EXKLUSIV-SI"
+    return basis(
+     ohne_primaerarzt=(True, P + " B 1.1", "keine Primärarzt-Regel genannt"),
+     ueber_hoechstsatz=(True, P + " B 1.1", "auch GOÄ-basierte Individualvereinbarungen 100 %"),
+     heilpraktiker=(True, P + " B 1.12", "nach GebüH, Naturheilverfahren bis 2.250 € je Jahr"),
+     psychotherapie_unbegrenzt=(True, P + " B 1.11", "ab 31. Sitzung Zusage nötig"),
+     hilfsmittel_offen=(True, P + " B 1.6", "keine Liste; über 1.000 € Zusage"),
+     zimmer=("einbett", P + " B 3.2", None),
+     chefarzt=(True, P + " B 3.2", None),
+     reha_ahb=(False, P + " B 3.7/3.10", "nur Begleitperson und Übergangspflege"),
+     sehhilfen=(True, P + " B 1.7", "600 € je 2 Jahre"),
+     ausland_weltweit=(True, P + " B 6", "keine Dauerbegrenzung genannt?"),
+     palliativ_hospiz=(O, None, "nicht im Tarif genannt?"),
+     zahnersatz_quote=(90, P + " B 2.4", None),
+     zahnbehandlung_quote=(100, P + " B 2.2", None),
+     zahnstaffel=(6000, P + " B 2.6", "1.500/2.500/4.000/6.000 € kumuliert, ab Jahr 5 unbegrenzt"),
+     selbstbehalt=(0, P + " B 5", "Stufen 0/500/1.000 €"),
+     ambulant_quote=(100, P + " B 1.1", None),
+     wartezeit=(0, P + " A 2", "entfällt, außer Kuren 24 Monate"),
+     keine_sonderausschluesse=(True, P + " B 1.5 / B 6.3", "übliche Ausschlüsse"),
+     kur_versichert=(True, P + " B 1.21 / B 3.9", "je 2.500 € in 3 Jahren"),
+     keine_kuerzung_heilmittel=(False, P + " B 1.9", "100 % bis 150 % der BBhV-Höchstbeträge"),
+     beitragsrueckerstattung=(True, "Teil II § 8 Abs. 7", "Details nicht im Tarif?"),
+     beitragsentlastung=(True, P + " E 1/E 2", "Beitragsfreiheit bei Pflegegrad 5, 50 % bei Pflegegrad 4"),
+     optionsrecht=(True, P + " D 1.1", "nach 36/60/84 Monaten ohne Prüfung"),
+     direktabrechnung=(False, None, NG),
+     online_einreichung=(True, P + " C 3", "Einreichung über die SIGNAL-IDUNA-App"),
+     transparenz_ein_werk=(False, None, "Teil I bis III"), transparenz_uebersicht=(True, None, "Kurzübersicht"))
+
 
 TARIFE = [
  T(id="allianz-kranken-plus-70", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz", tarif="Plus 70", stufe="komfort", quelle=AZ_SRC, k=az()),
@@ -542,6 +574,7 @@ TARIFE = [
  T(id="devk-kranken-am-v0", gesellschaft="devk-krankenversicherung-ag", anbieter="DEVK", produkt="Krankenvoll", tarif="AM-V0 + ZE-V + ST-V2", stufe="basis", quelle=DEVK_SRC, k=devk()),
  T(id="inter-kranken-qualimed-basis", gesellschaft="inter-kv-ag", anbieter="INTER", produkt="QualiMed", tarif="QualiMed Basis 300", stufe="basis", quelle=INT_SRC, k=inter()),
  T(id="barmenia-kranken-einsa-prima", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="einsA", tarif="einsA prima 300", stufe="basis", quelle=BPR_SRC, k=bpr()),
+ T(id="signal-iduna-kranken-exklusiv-si", gesellschaft="signal-iduna-kranken", anbieter="SIGNAL IDUNA", produkt="privat-SI", tarif="EXKLUSIV-SI 0", stufe="premium", quelle=SIG_SRC, k=sig()),
 ]
 
 def wandle(k):
