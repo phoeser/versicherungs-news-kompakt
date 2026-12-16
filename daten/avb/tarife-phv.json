@@ -11904,6 +11904,581 @@
    }
   },
   {
+   "id": "nuernberger-phv-kompakt",
+   "gesellschaft": "nurnberger-allgemeine",
+   "anbieter": "Nürnberger",
+   "produkt": "Privathaftpflichtversicherung Private Line",
+   "tarif": "Kompakt",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.nuernberger.de/medien/4allportal/ah204_p.pdf",
+    "dokument": "Nürnberger Produktübersicht Privathaftpflichtversicherung Private Line (AH204_202505); Bedingungen PHV 23 Fassung 2023.07 (AH271), AVB Privat 23",
+    "stand": "05/2025",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Werte aus der Produktübersicht AH204 (05/2025) und den Bedingungen PHV 23 (Fassung 2023.07).",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 50,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "Personenschäden je Person max. 15 Mio. €"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "in Kompakt nicht enthalten"
+    },
+    "forderungsausfall_mindestschaden": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "entfällt ohne Forderungsausfalldeckung"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 25000,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "Selbstbeteiligung 150 €"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.21"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.18",
+     "hinweis": "bis 500.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.18",
+     "hinweis": "bis 100.000 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "auch Wehr-/Freiwilligendienst und Wartezeiten"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "schluessel_summe": {
+     "wert": 50000,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "nur ohne verantwortliche Funktion"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "nur im Inland"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "bis 3 Räume bzw. Eigentumswohnungen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.4.3",
+     "hinweis": "inklusive Einspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": 50000000,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "PHV 23 Ziff. 1.5.4",
+     "hinweis": "nur falls vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "Kleingebinde bis 50 l, Heizöltank bis 5.000 l"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "fremde_kfz": {
+     "wert": false,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "Mallorca-Deckung erst ab Komfort"
+    },
+    "drohnen": {
+     "wert": false,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "Flugdrohnen erst ab Komfort"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "ausland": {
+     "wert": 5,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "nur Differenzdeckung ab Komfort"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.29"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.30",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "vorsorge": {
+     "wert": "begrenzt",
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "bis 20 Mio. €"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "PHV 23 Ziff. 1.10",
+     "hinweis": "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AVB Privat 23 Ziff. 2.2.2.2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen (geprüft in Fassung 2023.04)"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Allgemeine AVB Privat 23 und PHV 23 getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "nuernberger-phv-komfort",
+   "gesellschaft": "nurnberger-allgemeine",
+   "anbieter": "Nürnberger",
+   "produkt": "Privathaftpflichtversicherung Private Line",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.nuernberger.de/medien/4allportal/ah204_p.pdf",
+    "dokument": "Nürnberger Produktübersicht Privathaftpflichtversicherung Private Line (AH204_202505); Bedingungen PHV 23 Fassung 2023.07 (AH271), AVB Privat 23",
+    "stand": "05/2025",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Werte aus der Produktübersicht AH204 (05/2025) und den Bedingungen PHV 23 (Fassung 2023.07).",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 75,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "Personenschäden je Person max. 15 Mio. €"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 3"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "PHV 23 Ziff. 3",
+     "hinweis": "keine Mindestschadenhöhe"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": false,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "vorsätzlich zugefügte Schäden nur in Premium"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 50000,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "Selbstbeteiligung 150 €"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.21"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.18"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.18"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "auch Wehr-/Freiwilligendienst und Wartezeiten"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "schluessel_summe": {
+     "wert": 100000,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "europaweit"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "bis 3 Räume bzw. Eigentumswohnungen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.4.3",
+     "hinweis": "inklusive Einspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": 75000000,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "PHV 23 Ziff. 1.5.4",
+     "hinweis": "nur falls vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "Kleingebinde bis 100 l, Heizöltank bis 10.000 l"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "Mallorca-Deckung"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.11.2",
+     "hinweis": "Kategorie Open A1/A2"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "ausland": {
+     "wert": 7,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.28",
+     "hinweis": "maximal 3 Jahre"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.29"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.30",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "PHV 23 Ziff. 1.10",
+     "hinweis": "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AVB Privat 23 Ziff. 2.2.2.2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen (geprüft in Fassung 2023.04)"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Allgemeine AVB Privat 23 und PHV 23 getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "nuernberger-phv-premium",
+   "gesellschaft": "nurnberger-allgemeine",
+   "anbieter": "Nürnberger",
+   "produkt": "Privathaftpflichtversicherung Private Line",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.nuernberger.de/medien/4allportal/ah204_p.pdf",
+    "dokument": "Nürnberger Produktübersicht Privathaftpflichtversicherung Private Line (AH204_202505); Bedingungen PHV 23 Fassung 2023.07 (AH271), AVB Privat 23",
+    "stand": "05/2025",
+    "abgerufen": "2026-12-16"
+   },
+   "hinweis": "Werte aus der Produktübersicht AH204 (05/2025) und den Bedingungen PHV 23 (Fassung 2023.07).",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "Personenschäden je Person max. 15 Mio. €"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 3"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "PHV 23 Ziff. 3",
+     "hinweis": "keine Mindestschadenhöhe"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 3.1.3 Nr. 3"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 50000,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.21"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.18"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.18"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "auch Wehr-/Freiwilligendienst und Wartezeiten"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "schluessel_summe": {
+     "wert": 100000000,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "bis zur Deckungssumme"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "europaweit"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "bis 5 Räume bzw. Eigentumswohnungen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.4.3",
+     "hinweis": "inklusive Einspeisung"
+    },
+    "vermoegensschaeden": {
+     "wert": 100000000,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "kein Sublimit, bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "PHV 23 Ziff. 1.5.4",
+     "hinweis": "nur falls vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "Mallorca-Deckung"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.11.2",
+     "hinweis": "Kategorie Open A1/A2"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "ausland": {
+     "wert": 99,
+     "fundstelle": "Produktübersicht AH204",
+     "hinweis": "weltweit ohne Höchstdauer"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.28",
+     "hinweis": "maximal 3 Jahre"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.29"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "PHV 23 Ziff. 1.6.30",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "PHV 23 Ziff. 1.10",
+     "hinweis": "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AVB Privat 23 Ziff. 2.2.2.2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen (geprüft in Fassung 2023.04)"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Allgemeine AVB Privat 23 und PHV 23 getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Produktübersicht AH204"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "mecklenburgische-phv",
    "gesellschaft": "mecklenburgische-versicherung",
    "anbieter": "Mecklenburgische",

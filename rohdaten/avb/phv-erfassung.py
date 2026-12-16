@@ -1683,6 +1683,55 @@ def con(stufe):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+# ---- Nürnberger Private Line Kompakt / Komfort / Premium (PHV 23 Fassung 2023.07, Produktübersicht AH204 05/2025) ----
+NUE_SRC = dict(url="https://www.nuernberger.de/medien/4allportal/ah204_p.pdf", dokument="Nürnberger Produktübersicht Privathaftpflichtversicherung Private Line (AH204_202505); Bedingungen PHV 23 Fassung 2023.07 (AH271), AVB Privat 23", stand="05/2025", abgerufen="2026-12-16")
+NUE_PHV = "https://www.bllv-wd.de/images/web/pdf/Bedingungen_PHV_Pirvateline_2023_07.pdf"
+def nue(stufe):
+    i = ["kompakt", "komfort", "premium"].index(stufe)
+    ds = [50, 75, 100][i]
+    PU = "Produktübersicht AH204"
+    return {
+     "deckungssumme": (ds, PU, "Personenschäden je Person max. 15 Mio. €"),
+     "forderungsausfall": (False, PU, "in Kompakt nicht enthalten") if i == 0 else (True, "PHV 23 Ziff. 3", None),
+     "forderungsausfall_mindestschaden": ("entfaellt", None, None) if i == 0 else (0, "PHV 23 Ziff. 3", "keine Mindestschadenhöhe"),
+     "forderungsausfall_vorsatz": (False, PU, "entfällt ohne Forderungsausfalldeckung") if i == 0 else ((True, "PHV 23 Ziff. 3.1.3 Nr. 3", None) if i == 2 else (False, PU, "vorsätzlich zugefügte Schäden nur in Premium")),
+     "mietsachen_beweglich": (True, PU, None),
+     "mietsachen_beweglich_summe": ([25000, 50000, 50000][i], PU, None if i == 2 else "Selbstbeteiligung 150 €"),
+     "mietsachen_immobilie": ("wohnraum+urlaub-inventar", PU, None),
+     "gefaelligkeit": (True, "PHV 23 Ziff. 1.6.21", None),
+     "deliktunfaehige_kinder": (True, "PHV 23 Ziff. 1.6.18", "bis 500.000 €" if i == 0 else None),
+     "deliktunfaehige_erwachsene": (True, "PHV 23 Ziff. 1.6.18", "bis 100.000 €" if i == 0 else None),
+     "kinder_ausbildung": ("inkl-wartezeit-und-dienst", PU, "auch Wehr-/Freiwilligendienst und Wartezeiten"),
+     "schluessel_privat": (True, PU, None),
+     "schluessel_beruflich": (True, PU, None),
+     "schluessel_summe": ([50000, 100000, ds * 1000000][i], PU, None if i < 2 else "bis zur Deckungssumme"),
+     "internet": (True, PU, None),
+     "ehrenamt": (True, PU, "nur ohne verantwortliche Funktion" if i == 0 else None),
+     "fremde_hunde_pferde": (True, PU, None),
+     "immobilie_selbstgenutzt": (True, PU, "nur im Inland" if i == 0 else "europaweit"),
+     "vermietung": (True, PU, "bis " + ["3", "3", "5"][i] + " Räume bzw. Eigentumswohnungen"),
+     "photovoltaik": (True, "PHV 23 Ziff. 1.6.4.3", "inklusive Einspeisung"),
+     "vermoegensschaeden": (ds * 1000000, PU, "kein Sublimit, bis zur Deckungssumme"),
+     "selbstbehalt": (0, "PHV 23 Ziff. 1.5.4", "nur falls vereinbart"),
+     "allmaehlichkeit": (True, PU, None),
+     "gewaesser": ("kleingebinde+tank", PU, ["Kleingebinde bis 50 l, Heizöltank bis 5.000 l", "Kleingebinde bis 100 l, Heizöltank bis 10.000 l", None][i]),
+     "kfz_klein": (True, PU, None),
+     "fremde_kfz": (False, PU, "Mallorca-Deckung erst ab Komfort") if i == 0 else (True, PU, "Mallorca-Deckung"),
+     "drohnen": (False, PU, "Flugdrohnen erst ab Komfort") if i == 0 else (True, "PHV 23 Ziff. 1.6.11.2", "Kategorie Open A1/A2"),
+     "wassersport": (True, PU, None),
+     "ausland": ([5, 7, 99][i], PU, "Europa unbegrenzt" if i < 2 else "weltweit ohne Höchstdauer"),
+     "regress_angehoerige": (True, PU, None),
+     "besserstellung_vorversicherer": (False, PU, "nur Differenzdeckung ab Komfort") if i == 0 else (True, "PHV 23 Ziff. 1.6.28", "maximal 3 Jahre"),
+     "innovationsklausel": (True, "PHV 23 Ziff. 1.6.29", None),
+     "mindeststandard_garantie": (True, "PHV 23 Ziff. 1.6.30", "GDV-Musterbedingungen"),
+     "vorsorge": ("begrenzt", PU, "bis 20 Mio. €") if i == 0 else ("bis-deckungssumme", PU, None),
+     "fortsetzung_tod": (False, "PHV 23 Ziff. 1.10", "nur bis zur nächsten Beitragsfälligkeit (Marktstandard)"),
+     "kuendigungsverzicht": (False, "AVB Privat 23 Ziff. 2.2.2.2", "beide Seiten können nach Versicherungsfall kündigen (geprüft in Fassung 2023.04)"),
+     "transparenz_ein_werk": (False, None, "Allgemeine AVB Privat 23 und PHV 23 getrennt"),
+     "transparenz_uebersicht": (True, PU, None),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -1746,6 +1795,9 @@ TARIFE = [
  T(id="wgv-phv-basis", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Privathaftpflicht", tarif="BASIS", stufe="basis", quelle=WGV_SRC, k=wgv("basis")),
  T(id="wgv-phv-optimal", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Privathaftpflicht", tarif="OPTIMAL", stufe="komfort", quelle=WGV_SRC, k=wgv("optimal")),
  T(id="wgv-phv-plus", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Privathaftpflicht", tarif="PLUS", stufe="premium", quelle=WGV_SRC, k=wgv("plus")),
+ T(id="nuernberger-phv-kompakt", gesellschaft="nurnberger-allgemeine", anbieter="Nürnberger", produkt="Privathaftpflichtversicherung Private Line", tarif="Kompakt", stufe="basis", quelle=NUE_SRC, k=nue("kompakt"), hinweis="Werte aus der Produktübersicht AH204 (05/2025) und den Bedingungen PHV 23 (Fassung 2023.07)."),
+ T(id="nuernberger-phv-komfort", gesellschaft="nurnberger-allgemeine", anbieter="Nürnberger", produkt="Privathaftpflichtversicherung Private Line", tarif="Komfort", stufe="komfort", quelle=NUE_SRC, k=nue("komfort"), hinweis="Werte aus der Produktübersicht AH204 (05/2025) und den Bedingungen PHV 23 (Fassung 2023.07)."),
+ T(id="nuernberger-phv-premium", gesellschaft="nurnberger-allgemeine", anbieter="Nürnberger", produkt="Privathaftpflichtversicherung Private Line", tarif="Premium", stufe="premium", quelle=NUE_SRC, k=nue("premium"), hinweis="Werte aus der Produktübersicht AH204 (05/2025) und den Bedingungen PHV 23 (Fassung 2023.07)."),
  T(id="mecklenburgische-phv", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Privat-Haftpflichtversicherung", tarif="Grunddeckung", stufe="komfort", quelle=MECK_SRC, k=meck, hinweis="Ohne Zusatzbausteine Eigenschäden (Forderungsausfall) und Kraftfahrzeuge."),
 ]
 
