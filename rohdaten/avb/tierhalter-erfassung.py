@@ -404,6 +404,43 @@ def vhvt():
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+AZT_SRC = dict(url="https://goa-cdeportale.allianz.de/MMS/--9/MMS--9156Z0.pdf.open.pdf",
+               dokument="Allianz Kurzinformation Tier-/Hundehalter-Haftpflicht MMS-9156Z0 (12.23): Tierhalter Smart/Komfort/Premium 10/2020 inkl. Update 09/2023", stand="2023-12", abgerufen="2026-12-16")
+def azt(st):
+    s_, k = st == "smart", st == "komfort"
+    S = lambda x, y, z: x if s_ else (y if k else z)
+    return {
+     "mietsach_immobilie": (True, "Kurzinformation", None),
+     "mietsach_beweglich": (True, "Kurzinformation", S("bis 50.000 €", "bis 75.000 €", "ohne eigene Grenze")),
+     "fremdhueter": (True, "Kurzinformation", S(None, None, "Verzicht auf Mithaftung des Hüters")),
+     "welpen": (True, "Kurzinformation", "beitragsfrei bis Ende des Folgejahres"),
+     "deckschaden_ungewollt": (True, "Kurzinformation", None),
+     "deckschaden_gewollt": (True, "Kurzinformation", None),
+     "flurschaden": (True, "Kurzinformation", None),
+     "leinenzwang": (O, None, "nicht angegeben"),
+     "hundesport": (True, "Kurzinformation", None),
+     "forderungsausfall": (True, "Kurzinformation", "ab 0 €"),
+     "allmaehlichkeit": (O, None, "nicht angegeben"),
+     "gefaelligkeit": (O, None, "nicht angegeben"),
+     "tierarzt_fremd": (O, None, "nicht angegeben"),
+     "deckungssumme": (S(50, 75, 100), "Kurzinformation", None),
+     "mietsach_summe": (U, "Kurzinformation", "keine eigene Grenze genannt?"),
+     "ausland": (999, "Kurzinformation", "zeitlich unbegrenzt"),
+     "selbstbeteiligung": (O, None, "nicht zuordenbar"),
+     "listenhunde": (O, None, "nicht angegeben"),
+     "vorsatz_dritter": (O, None, "nicht angegeben"),
+     "haftung_angehoerige": (True, "Kurzinformation", "Regressansprüche"),
+     "nutztier": (True, "Kurzinformation", "Therapiehund"),
+     "innovationsklausel": (O, None, "nicht angegeben"),
+     "besserstellung": (O, None, "nicht angegeben"),
+     "kuendigungsverzicht": (O, None, "nicht angegeben"),
+     "vorsorge": (O, None, "nicht angegeben"),
+     "mehrere_hunde": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AVB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Tarifvergleich in der Kurzinformation"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="alte-leipziger-tierhalter-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al(False)),
  T(id="alte-leipziger-tierhalter-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al(True)),
@@ -426,6 +463,9 @@ TARIFE = [
  T(id="ruv-tierhalter-comfort", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Hundehaftpflicht", tarif="comfort", stufe="komfort", quelle=RUVT_SRC, k=ruvt("comfort")),
  T(id="ruv-tierhalter-premium", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Hundehaftpflicht", tarif="premium", stufe="premium", quelle=RUVT_SRC, k=ruvt("premium")),
  T(id="vhv-tierhalter-klassik-garant", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="Tierhalterhaftpflicht Hund", tarif="KLASSIK-GARANT", stufe="premium", quelle=VHVT_SRC, k=vhvt()),
+ T(id="allianz-tierhalter-smart", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Tierhalter-Haftpflicht", tarif="Smart", stufe="basis", quelle=AZT_SRC, k=azt("smart")),
+ T(id="allianz-tierhalter-komfort", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Tierhalter-Haftpflicht", tarif="Komfort", stufe="komfort", quelle=AZT_SRC, k=azt("komfort")),
+ T(id="allianz-tierhalter-premium", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Tierhalter-Haftpflicht", tarif="Premium", stufe="premium", quelle=AZT_SRC, k=azt("premium")),
 ]
 
 def wandle(k):

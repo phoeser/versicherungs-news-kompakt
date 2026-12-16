@@ -3019,6 +3019,427 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "allianz-tierhalter-smart",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Tierhalter-Haftpflicht",
+   "tarif": "Smart",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--9/MMS--9156Z0.pdf.open.pdf",
+    "dokument": "Allianz Kurzinformation Tier-/Hundehalter-Haftpflicht MMS-9156Z0 (12.23): Tierhalter Smart/Komfort/Premium 10/2020 inkl. Update 09/2023",
+    "stand": "2023-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "bis 50.000 €"
+    },
+    "fremdhueter": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "beitragsfrei bis Ende des Folgejahres"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "leinenzwang": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "ab 0 €"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierarzt_fremd": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 50,
+     "fundstelle": "Kurzinformation"
+    },
+    "mietsach_summe": {
+     "wert": 999999999,
+     "fundstelle": "Kurzinformation",
+     "pruefen": true,
+     "hinweis": "keine eigene Grenze genannt"
+    },
+    "ausland": {
+     "wert": 999,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "zeitlich unbegrenzt"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht zuordenbar"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "Regressansprüche"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "Therapiehund"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich in der Kurzinformation"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-tierhalter-komfort",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Tierhalter-Haftpflicht",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--9/MMS--9156Z0.pdf.open.pdf",
+    "dokument": "Allianz Kurzinformation Tier-/Hundehalter-Haftpflicht MMS-9156Z0 (12.23): Tierhalter Smart/Komfort/Premium 10/2020 inkl. Update 09/2023",
+    "stand": "2023-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "bis 75.000 €"
+    },
+    "fremdhueter": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "beitragsfrei bis Ende des Folgejahres"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "leinenzwang": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "ab 0 €"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierarzt_fremd": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 75,
+     "fundstelle": "Kurzinformation"
+    },
+    "mietsach_summe": {
+     "wert": 999999999,
+     "fundstelle": "Kurzinformation",
+     "pruefen": true,
+     "hinweis": "keine eigene Grenze genannt"
+    },
+    "ausland": {
+     "wert": 999,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "zeitlich unbegrenzt"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht zuordenbar"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "Regressansprüche"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "Therapiehund"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich in der Kurzinformation"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-tierhalter-premium",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Tierhalter-Haftpflicht",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--9/MMS--9156Z0.pdf.open.pdf",
+    "dokument": "Allianz Kurzinformation Tier-/Hundehalter-Haftpflicht MMS-9156Z0 (12.23): Tierhalter Smart/Komfort/Premium 10/2020 inkl. Update 09/2023",
+    "stand": "2023-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "ohne eigene Grenze"
+    },
+    "fremdhueter": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "Verzicht auf Mithaftung des Hüters"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "beitragsfrei bis Ende des Folgejahres"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "leinenzwang": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "Kurzinformation"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "ab 0 €"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gefaelligkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "tierarzt_fremd": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 100,
+     "fundstelle": "Kurzinformation"
+    },
+    "mietsach_summe": {
+     "wert": 999999999,
+     "fundstelle": "Kurzinformation",
+     "pruefen": true,
+     "hinweis": "keine eigene Grenze genannt"
+    },
+    "ausland": {
+     "wert": 999,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "zeitlich unbegrenzt"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht zuordenbar"
+    },
+    "listenhunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsatz_dritter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftung_angehoerige": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "Regressansprüche"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "Kurzinformation",
+     "hinweis": "Therapiehund"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mehrere_hunde": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifvergleich in der Kurzinformation"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
