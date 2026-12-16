@@ -2767,19 +2767,19 @@
      "fundstelle": "LVB-001 01.25 § 2 Abs. 4"
     },
     "nachversicherung_ereignis": {
-     "wert": null,
-     "fundstelle": "LVB-002 § 21",
-     "hinweis": "nicht gelesen"
+     "wert": true,
+     "fundstelle": "LVB-002 § 21 Abs. 1",
+     "hinweis": "21 Anlässe, bis Alter 48"
     },
     "nachversicherung_ohne_anlass": {
-     "wert": null,
-     "fundstelle": "LVB-002 § 21",
-     "hinweis": "nicht gelesen"
+     "wert": true,
+     "fundstelle": "LVB-002 § 21 Abs. 2",
+     "hinweis": "alle 5 Versicherungsjahre"
     },
     "verlaengerung_ohne_gp": {
-     "wert": null,
+     "wert": true,
      "fundstelle": "LVB-002 § 23",
-     "hinweis": "nicht gelesen"
+     "hinweis": "bei Anhebung der Regelaltersgrenze, bis 70"
     },
     "weltweit": {
      "wert": true,
@@ -2803,9 +2803,9 @@
      "hinweis": "Annahmegrenze, nicht in den AVB"
     },
     "nachversicherung_rente": {
-     "wert": null,
-     "fundstelle": "LVB-002 § 21",
-     "hinweis": "nicht gelesen"
+     "wert": 500,
+     "fundstelle": "LVB-002 § 21 Abs. 4",
+     "hinweis": "max. 50 % bzw. 6.000 € Jahresrente je Anlass"
     },
     "umorganisation_ma": {
      "wert": 11,
@@ -2813,8 +2813,9 @@
      "hinweis": "Verzicht bei weniger als 11 Mitarbeitern inkl. Inhaber"
     },
     "rente_max": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": 2500,
+     "fundstelle": "LVB-002 § 21 Abs. 4",
+     "hinweis": "30.000 € Jahresrente gesamt, Karrieregarantie 60.000 €"
     },
     "keine_arztanordnung": {
      "wert": true,
