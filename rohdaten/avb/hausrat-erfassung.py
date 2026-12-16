@@ -306,6 +306,48 @@ def wue(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+WGV_SRC = dict(url="https://www.wgv.de/docs/vertragsunterlagen/hausrat.pdf",
+               dokument="WGV Vertragsunterlagen Hausratversicherung (Teil A/B) und Infobroschüre Hausrat mit Leistungsübersicht BASIS/OPTIMAL/PLUS (Druck 4000-2501)", stand="2025-01", abgerufen="2026-12-16")
+def wgv(st):
+    i = ["basis", "optimal", "plus"].index(st)
+    L = lambda *a: a[i]; LU = "Leistungsübersicht"
+    return {
+     "ueberspannung": (True, LU, L("durch Blitz", "durch Blitz", "auch Spannungsschwankungen")),
+     "fahrrad": (False, LU, "nur mit Zusatzbaustein Fahrraddiebstahl"),
+     "diebstahl_kfz": (i >= 1, LU if i else None, L(NG, "weltweit, Elektronik bis 2.500 €", "weltweit, Elektronik bis 5.000 €, Wertsachen 100 €")),
+     "einfacher_diebstahl": (i >= 1, LU if i else None, L("nicht versichert", "Wäsche, Gartenmöbel, Kinderwagen, Krankenzimmer; weitere Sachen bis 1.000 €", "Wäsche, Gartenmöbel, Kinderwagen, Krankenzimmer, Arbeitsplatz; weitere Sachen bis 3.000 €")),
+     "trickdiebstahl": (i >= 2, LU if i == 2 else None, L(NG, NG, "am Versicherungsort bis 5.000 €; Taschendiebstahl bis 2.000 €")),
+     "phishing": (i >= 2, LU if i == 2 else None, L(NG, NG, "Pharming, Phishing, Skimming bis 10.000 €")),
+     "kartenmissbrauch": (i >= 2, LU if i == 2 else None, L(NG, NG, "nach Einbruch oder Raub")),
+     "sengschaeden": (i >= 1, LU if i else None, L(NG, None, None)),
+     "rauch_russ": (i >= 1, LU if i else None, L(NG, None, None)),
+     "anprall": (True, "AVB A.2", "Anprall oder Absturz von Luftfahrzeugen"),
+     "aquarium_wasserbett": (True, "AVB A.5.1", "Leitungswasser aus Wasserbetten und Aquarien"),
+     "gefriergut": (i >= 1, LU if i else None, L(NG, None, None)),
+     "rueckreise": (i >= 1, LU if i else None, L(NG, None, None)),
+     "elementar": (False, LU, "nur mit Baustein Weitere Elementargefahren"),
+     "wertsachen": (L(20, 40, 50), LU, None),
+     "bargeld": (L(1500, 3000, 5000), LU, None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (100, LU, "keine eigene Grenze"),
+     "aussenversicherung": (L(10, 40, 100), LU, None),
+     "aussen_dauer": (L(3, 12, 12), LU, None),
+     "hotelkosten": (L(100, 999, 999), LU, L("bis 100 Tage, max. 100 € je Tag", "bis zur Wiederherstellung, max. 200 € je Tag", "bis zur Wiederherstellung, max. 200 € je Tag")),
+     "diebstahl_kfz_summe": (L("entfaellt", REF_VS, REF_VS), LU if i else None, L(None, "keine eigene Grenze, Elektronik 2.500 €", "keine eigene Grenze, Elektronik 5.000 €")),
+     "grobe_fahrlaessigkeit": (100, "AVB B.4.13.1", "voller Verzicht"),
+     "unterversicherungsverzicht": (True, "AVB A.13.6", "bei korrekter Wohnfläche und mind. 650 € je m²"),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, "AVB A.6.4", "Selbstbeteiligung nur bei Weiteren Elementargefahren"),
+     "innovationsklausel": (i >= 2, "AVB A.21" if i == 2 else None, L(NG, NG, "Leistungs-Update-Garantie 5 Jahre")),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (False, "AVB B.4.2", "nur Vorleistung bei Streit mit dem Vorversicherer, keine Besserstellung"),
+     "umzug": (2, "AVB A.12.1", None),
+     "kuendigungsverzicht": (False, "AVB B.2.2.1", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "BASIS bis PLUS in einem Bedingungswerk"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht je Tarif in der Infobroschüre"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -330,6 +372,9 @@ TARIFE = [
  T(id="wuerttembergische-hausrat-kompakt", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Hausratversicherung", tarif="KompaktSchutz", stufe="basis", quelle=WUE_SRC, k=wue("kompakt")),
  T(id="wuerttembergische-hausrat-komfort", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Hausratversicherung", tarif="KomfortSchutz", stufe="komfort", quelle=WUE_SRC, k=wue("komfort")),
  T(id="wuerttembergische-hausrat-premium", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Hausratversicherung", tarif="PremiumSchutz", stufe="premium", quelle=WUE_SRC, k=wue("premium")),
+ T(id="wgv-hausrat-basis", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Hausratversicherung", tarif="BASIS", stufe="basis", quelle=WGV_SRC, k=wgv("basis")),
+ T(id="wgv-hausrat-optimal", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Hausratversicherung", tarif="OPTIMAL", stufe="komfort", quelle=WGV_SRC, k=wgv("optimal")),
+ T(id="wgv-hausrat-plus", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Hausratversicherung", tarif="PLUS", stufe="premium", quelle=WGV_SRC, k=wgv("plus")),
 ]
 
 def wandle(k):
