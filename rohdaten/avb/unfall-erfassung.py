@@ -565,6 +565,45 @@ def lvmu():
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+ZU_SRC = dict(url="https://edge.sitecorecloud.io/zurichinsur2cd7-zwpde6f08-prodd5db-4bb2/media/project/zurich-headless/germany/docs/downloads/zas/zurich-leistungsuebersicht-unfallversicherung.pdf",
+              dokument="Zurich Leistungsübersicht Unfallversicherung (Basis, Top); ergänzend Klauseln Top-Tarif 2026-07", stand="2026-07", abgerufen="2026-12-16")
+def zu(top):
+    L = lambda a, b: b if top else a
+    return {
+     "zecken": (True, "Leistungsübersicht", "Insektenstiche und Tierbisse?"),
+     "infektion_haut": (True, "Leistungsübersicht", "Wundinfektionen?"),
+     "kraftanstrengung": (True, "Leistungsübersicht", L("nur erhöhte Kraftanstrengung", "inkl. Eigenbewegung")),
+     "bandscheibe": (top, "Leistungsübersicht", None),
+     "herzinfarkt": (top, "Leistungsübersicht", None),
+     "bewusstsein": (False, "Leistungsübersicht", "Krampfanfälle erst im Premium-Tarif"),
+     "vergiftung": (top, "Leistungsübersicht", L("nur Gase", "Gase und Nahrungsmittel")),
+     "ertrinken": (True, "Leistungsübersicht", "inkl. Tauchen"),
+     "psyche": (top, "Leistungsübersicht", L(None, "psychologische Therapie bis 1.000 €?")),
+     "organe": (O, None, "Tarifzuordnung unklar"),
+     "sofortleistung": (L(O, True), "Leistungsübersicht", L("Zuordnung unklar", "Knochenbruch 1.000 €; Schwerverletzung?")),
+     "luftsport": (O, None, "nicht angegeben"),
+     "kriegsausland": (True, "Leistungsübersicht", L("7 Tage", "30 Tage")),
+     "leistung_ab_grad": (1, "Leistungsübersicht", "Rente ab 50 %"),
+     "gliedertaxe_hand": (L(55, 70), "Leistungsübersicht", None),
+     "gliedertaxe_auge": (L(50, 60), "Leistungsübersicht", None),
+     "invaliditaet_eintritt": (L(18, 30), "Leistungsübersicht", None),
+     "invaliditaet_feststellung": (L(18, 30), "Leistungsübersicht", None),
+     "bergungskosten": (L(20000, 75000), "Leistungsübersicht", None),
+     "kosmetik": (L(20000, 75000), "Leistungsübersicht", "Spaltenzuordnung?"),
+     "reha": (L(0, 10000), "Leistungsübersicht", L("nicht versichert", "Rehamaßnahmen; Kurgeld 5.000 €")),
+     "mitwirkung": (L(25, 50), "Leistungsübersicht", None),
+     "alkohol": (2, "Leistungsübersicht", L("2,0 ‰; Kfz 0,5 ‰, Fahrrad 1,6 ‰", "2,0 ‰; Kfz 1,1 ‰, Fahrrad 1,6 ‰")),
+     "innovationsklausel": (True, "Leistungsübersicht", "Innovationsversprechen"),
+     "mindeststandard_garantie": (True, "Leistungsübersicht", "GDV-Musterbedingungen Stand 12/2020"),
+     "besserstellung_vorversicherer": (False, None, NG + "?"),
+     "kuendigungsverzicht": (False, None, NG + "?"),
+     "vorsorge": (True, "Leistungsübersicht", L("Familienvorsorge 50.000 €", "Familienvorsorge 100.000 €")),
+     "beitragsfreiheit_kinder": (True, "Leistungsübersicht", None),
+     "transparenz_ein_werk": (False, None, "Bedingungen mit Klauseln je Tarif"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht Basis/Top/Premium"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-unfall-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-unfall-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk(True)),
@@ -604,6 +643,8 @@ TARIFE = [
  T(id="sv-unfall-komfort", gesellschaft="sv-sparkassenversicherung-gebaudeversicherung", anbieter="SV SparkassenVersicherung", produkt="SV PrivatSchutz Unfall", tarif="Komfort", stufe="komfort", quelle=SV_SRC, k=sv("komfort")),
  T(id="sv-unfall-top", gesellschaft="sv-sparkassenversicherung-gebaudeversicherung", anbieter="SV SparkassenVersicherung", produkt="SV PrivatSchutz Unfall", tarif="Top", stufe="premium", quelle=SV_SRC, k=sv("top")),
  T(id="lvm-unfall-basis", gesellschaft="lvm-sach", anbieter="LVM", produkt="Unfallversicherung", tarif="Basis", stufe="komfort", quelle=LVMU_SRC, k=lvmu()),
+ T(id="zurich-unfall-basis", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="Unfallversicherung", tarif="Basis", stufe="basis", quelle=ZU_SRC, k=zu(False)),
+ T(id="zurich-unfall-top", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="Unfallversicherung", tarif="Top", stufe="komfort", quelle=ZU_SRC, k=zu(True)),
 ]
 
 def wandle(k):

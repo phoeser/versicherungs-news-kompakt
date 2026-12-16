@@ -6206,6 +6206,337 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "zurich-unfall-basis",
+   "gesellschaft": "zurich-insurance-europe-ag",
+   "anbieter": "Zurich",
+   "produkt": "Unfallversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://edge.sitecorecloud.io/zurichinsur2cd7-zwpde6f08-prodd5db-4bb2/media/project/zurich-headless/germany/docs/downloads/zas/zurich-leistungsuebersicht-unfallversicherung.pdf",
+    "dokument": "Zurich Leistungsübersicht Unfallversicherung (Basis, Top); ergänzend Klauseln Top-Tarif 2026-07",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Insektenstiche und Tierbisse"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Wundinfektionen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur erhöhte Kraftanstrengung"
+    },
+    "bandscheibe": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "herzinfarkt": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Krampfanfälle erst im Premium-Tarif"
+    },
+    "vergiftung": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur Gase"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "inkl. Tauchen"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "organe": {
+     "wert": null,
+     "hinweis": "Tarifzuordnung unklar"
+    },
+    "sofortleistung": {
+     "wert": null,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Zuordnung unklar"
+    },
+    "luftsport": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "7 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Rente ab 50 %"
+    },
+    "gliedertaxe_hand": {
+     "wert": 55,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "gliedertaxe_auge": {
+     "wert": 50,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 18,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 18,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bergungskosten": {
+     "wert": 20000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kosmetik": {
+     "wert": 20000,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Spaltenzuordnung"
+    },
+    "reha": {
+     "wert": 0,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nicht versichert"
+    },
+    "mitwirkung": {
+     "wert": 25,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "alkohol": {
+     "wert": 2,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "2,0 ‰; Kfz 0,5 ‰, Fahrrad 1,6 ‰"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Innovationsversprechen"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "GDV-Musterbedingungen Stand 12/2020"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Familienvorsorge 50.000 €"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Bedingungen mit Klauseln je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht Basis/Top/Premium"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "zurich-unfall-top",
+   "gesellschaft": "zurich-insurance-europe-ag",
+   "anbieter": "Zurich",
+   "produkt": "Unfallversicherung",
+   "tarif": "Top",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://edge.sitecorecloud.io/zurichinsur2cd7-zwpde6f08-prodd5db-4bb2/media/project/zurich-headless/germany/docs/downloads/zas/zurich-leistungsuebersicht-unfallversicherung.pdf",
+    "dokument": "Zurich Leistungsübersicht Unfallversicherung (Basis, Top); ergänzend Klauseln Top-Tarif 2026-07",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "unfall",
+   "kriterien": {
+    "zecken": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Insektenstiche und Tierbisse"
+    },
+    "infektion_haut": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Wundinfektionen"
+    },
+    "kraftanstrengung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "inkl. Eigenbewegung"
+    },
+    "bandscheibe": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "herzinfarkt": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bewusstsein": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Krampfanfälle erst im Premium-Tarif"
+    },
+    "vergiftung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Gase und Nahrungsmittel"
+    },
+    "ertrinken": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "inkl. Tauchen"
+    },
+    "psyche": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "psychologische Therapie bis 1.000 €"
+    },
+    "organe": {
+     "wert": null,
+     "hinweis": "Tarifzuordnung unklar"
+    },
+    "sofortleistung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Knochenbruch 1.000 €; Schwerverletzung"
+    },
+    "luftsport": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kriegsausland": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "30 Tage"
+    },
+    "leistung_ab_grad": {
+     "wert": 1,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Rente ab 50 %"
+    },
+    "gliedertaxe_hand": {
+     "wert": 70,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "gliedertaxe_auge": {
+     "wert": 60,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "invaliditaet_eintritt": {
+     "wert": 30,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "invaliditaet_feststellung": {
+     "wert": 30,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "bergungskosten": {
+     "wert": 75000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "kosmetik": {
+     "wert": 75000,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Spaltenzuordnung"
+    },
+    "reha": {
+     "wert": 10000,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Rehamaßnahmen; Kurgeld 5.000 €"
+    },
+    "mitwirkung": {
+     "wert": 50,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "alkohol": {
+     "wert": 2,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "2,0 ‰; Kfz 1,1 ‰, Fahrrad 1,6 ‰"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Innovationsversprechen"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "GDV-Musterbedingungen Stand 12/2020"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Familienvorsorge 100.000 €"
+    },
+    "beitragsfreiheit_kinder": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Bedingungen mit Klauseln je Tarif"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht Basis/Top/Premium"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
