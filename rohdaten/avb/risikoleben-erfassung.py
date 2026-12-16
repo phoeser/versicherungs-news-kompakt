@@ -126,6 +126,33 @@ def uni():
      kinder_option=(False, P, "nur Geburt als Nachversicherungsanlass"),
      transparenz_ein_werk=(False, None, "ALB, Tarifbedingungen und Besondere Bedingungen getrennt"),
      transparenz_uebersicht=(False, None, "keine tabellarische Übersicht"))
+NG = "im Bedingungswerk nicht geregelt"
+GOR_SRC = dict(url="https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bl/bedingungen_3/216810.pdf",
+               dokument="Gothaer Risikolebensversicherung AVB 216810 (Stand 16.12.2024), Tarife Basis/Plus/Premium", stand="2024-12", abgerufen="2026-12-16")
+def gor(st):
+    b, pr = st == "basis", st == "premium"; P = "AVB 216810"
+    return basis(
+     vorgezogene_leistung=(not b, P + " Teil A § 3 II", None if b else "Lebenserwartung unter 12 Monaten"),
+     nachversicherung_ereignis=(not b, P + " § 3 III", None if b else "Heirat, Kind, Immobilie, Einkommenssprung u. a."),
+     nachversicherung_summe=(0 if b else (60000 if pr else 30000), P + " § 3 III", None),
+     nachversicherung_ohne_anlass=(not b, P + " § 3 III", None if b else "einmalig nach 5 Jahren, max. 30.000 €"),
+     verlaengerung_ohne_gp=(pr, P + " § 3 V", "bis 15 Jahre, Endalter 70, Gesamtlaufzeit 50" if pr else None),
+     umtausch=(True, P + " § 3 VI", "in Altersvorsorge bis Ende 10. Jahr, unter 67"),
+     sofortschutz=(False, P, NG), weltweit=(True, P + " § 4", "keine räumliche Begrenzung?"),
+     summe_fallend_waehlbar=(True, P + " § 2", "eigener Tarif"), verbundene_leben=(True, P + " § 3 I", "Zwei-Personen-Tarif"),
+     laufzeit_max=(50, P + " § 3 V", "Gesamtlaufzeit mit Verlängerung?"),
+     suizid_karenz=(36 if b else 24, P + " § 4 I", None),
+     krieg_passiv=(True, P + " § 4 I", "Ausland ohne aktive Beteiligung"),
+     terror=(True, P + " § 4 I", "Ausschluss nur bei ABC-Einsatz mit Massenwirkung (Treuhänder)?"),
+     ruecktritt_frist=(5, P + " § 5 V", "10 Jahre bei Vorsatz/Arglist"),
+     keine_gefahrerhoehung=(not b, P + " § 6 II/§ 7", "Basis: Raucherwechsel anzeigepflichtig" if b else "Verzicht auf Meldepflicht nach § 23 VVG"),
+     beitragsstundung=(True, P + " Teil A § 7 VII", "bis 12 Monate gegen Zinsen"),
+     verzicht_163=(False, P, NG),
+     raucher_umstellung=(False, P + " § 6 I", "nur Nachfragerecht des Versicherers geregelt"),
+     auszahlung_schnell=(False, P, "keine Frist"),
+     beitragsdynamik=(True, P + " Teil B § 4", "bis 67, max. 250 % der Anfangssumme"),
+     kinder_option=(False, P, "nur Familienbonus bei Antrag; Geburt als Nachversicherungsanlass"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk Teil A/B für alle Tarife"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
 TARIFE = [
  T(id="cosmosdirekt-risikoleben-basis", gesellschaft="cosmos-leben", anbieter="CosmosDirekt", produkt="Risikolebensversicherung", tarif="Basis", stufe="basis", quelle=COS_SRC, k=cos("basis")),
@@ -137,6 +164,9 @@ TARIFE = [
  T(id="huk-risikoleben-premium", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Risikolebensversicherung", tarif="Premium", stufe="komfort", quelle=HUK_SRC, k=huk("premium")),
  T(id="huk-risikoleben-premiumplus", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Risikolebensversicherung", tarif="Premium Plus", stufe="premium", quelle=HUK_SRC, k=huk("premiumplus")),
  T(id="universa-risikoleben-unirisk", gesellschaft="universa-leben", anbieter="uniVersa", produkt="Risikoversicherung", tarif="uniRISK (Tarif 7280)", stufe="premium", quelle=UNI_SRC, k=uni()),
+ T(id="gothaer-risikoleben-basis", gesellschaft="gothaer-leben-ag", anbieter="BarmeniaGothaer", produkt="Gothaer Risikolebensversicherung", tarif="Basis", stufe="basis", quelle=GOR_SRC, k=gor("basis")),
+ T(id="gothaer-risikoleben-komfort", gesellschaft="gothaer-leben-ag", anbieter="BarmeniaGothaer", produkt="Gothaer Risikolebensversicherung", tarif="Plus", stufe="komfort", quelle=GOR_SRC, k=gor("komfort")),
+ T(id="gothaer-risikoleben-premium", gesellschaft="gothaer-leben-ag", anbieter="BarmeniaGothaer", produkt="Gothaer Risikolebensversicherung", tarif="Premium", stufe="premium", quelle=GOR_SRC, k=gor("premium")),
 ]
 
 def wandle(k):

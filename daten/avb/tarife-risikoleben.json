@@ -1276,6 +1276,454 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "gothaer-risikoleben-basis",
+   "gesellschaft": "gothaer-leben-ag",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Gothaer Risikolebensversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bl/bedingungen_3/216810.pdf",
+    "dokument": "Gothaer Risikolebensversicherung AVB 216810 (Stand 16.12.2024), Tarife Basis/Plus/Premium",
+    "stand": "2024-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "risikoleben",
+   "kriterien": {
+    "vorgezogene_leistung": {
+     "wert": false,
+     "fundstelle": "AVB 216810 Teil A § 3 II"
+    },
+    "nachversicherung_ereignis": {
+     "wert": false,
+     "fundstelle": "AVB 216810 § 3 III"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": false,
+     "fundstelle": "AVB 216810 § 3 III"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": false,
+     "fundstelle": "AVB 216810 § 3 V"
+    },
+    "umtausch": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 3 VI",
+     "hinweis": "in Altersvorsorge bis Ende 10. Jahr, unter 67"
+    },
+    "sofortschutz": {
+     "wert": false,
+     "fundstelle": "AVB 216810",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 4",
+     "pruefen": true,
+     "hinweis": "keine räumliche Begrenzung"
+    },
+    "summe_fallend_waehlbar": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 2",
+     "hinweis": "eigener Tarif"
+    },
+    "verbundene_leben": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 3 I",
+     "hinweis": "Zwei-Personen-Tarif"
+    },
+    "hoechstsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachversicherung_summe": {
+     "wert": 0,
+     "fundstelle": "AVB 216810 § 3 III"
+    },
+    "laufzeit_max": {
+     "wert": 50,
+     "fundstelle": "AVB 216810 § 3 V",
+     "pruefen": true,
+     "hinweis": "Gesamtlaufzeit mit Verlängerung"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "AVB 216810 § 4 I"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 4 I",
+     "hinweis": "Ausland ohne aktive Beteiligung"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 4 I",
+     "pruefen": true,
+     "hinweis": "Ausschluss nur bei ABC-Einsatz mit Massenwirkung (Treuhänder)"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "AVB 216810 § 5 V",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": false,
+     "fundstelle": "AVB 216810 § 6 II/§ 7",
+     "hinweis": "Basis: Raucherwechsel anzeigepflichtig"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "AVB 216810 Teil A § 7 VII",
+     "hinweis": "bis 12 Monate gegen Zinsen"
+    },
+    "verzicht_163": {
+     "wert": false,
+     "fundstelle": "AVB 216810",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "raucher_umstellung": {
+     "wert": false,
+     "fundstelle": "AVB 216810 § 6 I",
+     "hinweis": "nur Nachfragerecht des Versicherers geregelt"
+    },
+    "auszahlung_schnell": {
+     "wert": false,
+     "fundstelle": "AVB 216810",
+     "hinweis": "keine Frist"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "AVB 216810 Teil B § 4",
+     "hinweis": "bis 67, max. 250 % der Anfangssumme"
+    },
+    "kinder_option": {
+     "wert": false,
+     "fundstelle": "AVB 216810",
+     "hinweis": "nur Familienbonus bei Antrag; Geburt als Nachversicherungsanlass"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk Teil A/B für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "gothaer-risikoleben-komfort",
+   "gesellschaft": "gothaer-leben-ag",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Gothaer Risikolebensversicherung",
+   "tarif": "Plus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bl/bedingungen_3/216810.pdf",
+    "dokument": "Gothaer Risikolebensversicherung AVB 216810 (Stand 16.12.2024), Tarife Basis/Plus/Premium",
+    "stand": "2024-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "risikoleben",
+   "kriterien": {
+    "vorgezogene_leistung": {
+     "wert": true,
+     "fundstelle": "AVB 216810 Teil A § 3 II",
+     "hinweis": "Lebenserwartung unter 12 Monaten"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 3 III",
+     "hinweis": "Heirat, Kind, Immobilie, Einkommenssprung u. a."
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 3 III",
+     "hinweis": "einmalig nach 5 Jahren, max. 30.000 €"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": false,
+     "fundstelle": "AVB 216810 § 3 V"
+    },
+    "umtausch": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 3 VI",
+     "hinweis": "in Altersvorsorge bis Ende 10. Jahr, unter 67"
+    },
+    "sofortschutz": {
+     "wert": false,
+     "fundstelle": "AVB 216810",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 4",
+     "pruefen": true,
+     "hinweis": "keine räumliche Begrenzung"
+    },
+    "summe_fallend_waehlbar": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 2",
+     "hinweis": "eigener Tarif"
+    },
+    "verbundene_leben": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 3 I",
+     "hinweis": "Zwei-Personen-Tarif"
+    },
+    "hoechstsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachversicherung_summe": {
+     "wert": 30000,
+     "fundstelle": "AVB 216810 § 3 III"
+    },
+    "laufzeit_max": {
+     "wert": 50,
+     "fundstelle": "AVB 216810 § 3 V",
+     "pruefen": true,
+     "hinweis": "Gesamtlaufzeit mit Verlängerung"
+    },
+    "suizid_karenz": {
+     "wert": 24,
+     "fundstelle": "AVB 216810 § 4 I"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 4 I",
+     "hinweis": "Ausland ohne aktive Beteiligung"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 4 I",
+     "pruefen": true,
+     "hinweis": "Ausschluss nur bei ABC-Einsatz mit Massenwirkung (Treuhänder)"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "AVB 216810 § 5 V",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 6 II/§ 7",
+     "hinweis": "Verzicht auf Meldepflicht nach § 23 VVG"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "AVB 216810 Teil A § 7 VII",
+     "hinweis": "bis 12 Monate gegen Zinsen"
+    },
+    "verzicht_163": {
+     "wert": false,
+     "fundstelle": "AVB 216810",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "raucher_umstellung": {
+     "wert": false,
+     "fundstelle": "AVB 216810 § 6 I",
+     "hinweis": "nur Nachfragerecht des Versicherers geregelt"
+    },
+    "auszahlung_schnell": {
+     "wert": false,
+     "fundstelle": "AVB 216810",
+     "hinweis": "keine Frist"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "AVB 216810 Teil B § 4",
+     "hinweis": "bis 67, max. 250 % der Anfangssumme"
+    },
+    "kinder_option": {
+     "wert": false,
+     "fundstelle": "AVB 216810",
+     "hinweis": "nur Familienbonus bei Antrag; Geburt als Nachversicherungsanlass"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk Teil A/B für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "gothaer-risikoleben-premium",
+   "gesellschaft": "gothaer-leben-ag",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Gothaer Risikolebensversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bl/bedingungen_3/216810.pdf",
+    "dokument": "Gothaer Risikolebensversicherung AVB 216810 (Stand 16.12.2024), Tarife Basis/Plus/Premium",
+    "stand": "2024-12",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "risikoleben",
+   "kriterien": {
+    "vorgezogene_leistung": {
+     "wert": true,
+     "fundstelle": "AVB 216810 Teil A § 3 II",
+     "hinweis": "Lebenserwartung unter 12 Monaten"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 3 III",
+     "hinweis": "Heirat, Kind, Immobilie, Einkommenssprung u. a."
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 3 III",
+     "hinweis": "einmalig nach 5 Jahren, max. 30.000 €"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 3 V",
+     "hinweis": "bis 15 Jahre, Endalter 70, Gesamtlaufzeit 50"
+    },
+    "umtausch": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 3 VI",
+     "hinweis": "in Altersvorsorge bis Ende 10. Jahr, unter 67"
+    },
+    "sofortschutz": {
+     "wert": false,
+     "fundstelle": "AVB 216810",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 4",
+     "pruefen": true,
+     "hinweis": "keine räumliche Begrenzung"
+    },
+    "summe_fallend_waehlbar": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 2",
+     "hinweis": "eigener Tarif"
+    },
+    "verbundene_leben": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 3 I",
+     "hinweis": "Zwei-Personen-Tarif"
+    },
+    "hoechstsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachversicherung_summe": {
+     "wert": 60000,
+     "fundstelle": "AVB 216810 § 3 III"
+    },
+    "laufzeit_max": {
+     "wert": 50,
+     "fundstelle": "AVB 216810 § 3 V",
+     "pruefen": true,
+     "hinweis": "Gesamtlaufzeit mit Verlängerung"
+    },
+    "suizid_karenz": {
+     "wert": 24,
+     "fundstelle": "AVB 216810 § 4 I"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 4 I",
+     "hinweis": "Ausland ohne aktive Beteiligung"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 4 I",
+     "pruefen": true,
+     "hinweis": "Ausschluss nur bei ABC-Einsatz mit Massenwirkung (Treuhänder)"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "AVB 216810 § 5 V",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "AVB 216810 § 6 II/§ 7",
+     "hinweis": "Verzicht auf Meldepflicht nach § 23 VVG"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "AVB 216810 Teil A § 7 VII",
+     "hinweis": "bis 12 Monate gegen Zinsen"
+    },
+    "verzicht_163": {
+     "wert": false,
+     "fundstelle": "AVB 216810",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "raucher_umstellung": {
+     "wert": false,
+     "fundstelle": "AVB 216810 § 6 I",
+     "hinweis": "nur Nachfragerecht des Versicherers geregelt"
+    },
+    "auszahlung_schnell": {
+     "wert": false,
+     "fundstelle": "AVB 216810",
+     "hinweis": "keine Frist"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "AVB 216810 Teil B § 4",
+     "hinweis": "bis 67, max. 250 % der Anfangssumme"
+    },
+    "kinder_option": {
+     "wert": false,
+     "fundstelle": "AVB 216810",
+     "hinweis": "nur Familienbonus bei Antrag; Geburt als Nachversicherungsanlass"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk Teil A/B für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
