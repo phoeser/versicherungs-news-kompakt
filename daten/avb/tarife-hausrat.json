@@ -8828,6 +8828,350 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "lvm-hausrat-meineklassik",
+   "gesellschaft": "lvm-sach",
+   "anbieter": "LVM",
+   "produkt": "Hausratversicherung",
+   "tarif": "MeineKlassik",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.lvm.de/versicherungen-und-finanzen/wohnen/hausratversicherung",
+    "dokument": "LVM Hausratversicherung MeineKlassik (S233) und MeinPremium (S234): Vertragsgrundlagen mit VHB 2025 und Klauseln",
+    "stand": "2025",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "Überspannung durch Blitz oder atmosphärische Elektrizität"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Klausel 7110",
+     "hinweis": "Fahrraddiebstahl nur als Zusatzbaustein"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "Gartenmöbel, Kinderwagen, Wäsche bis 5.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": false,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "Phishing/Pharming bis 5.000 €"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "Missbrauch von Debit- oder Kreditkarten"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "bis 1.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "bis 5.000 €"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "Kraft-, Schienen- und Wasserfahrzeuge"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeineKlassik"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "nach öffentlichem Stromausfall"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeineKlassik"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "weitere Naturgefahren nur als Zusatzbaustein"
+    },
+    "wertsachen": {
+     "wert": 30,
+     "fundstelle": "VHB 2025 MeineKlassik § 18 Nr. 3"
+    },
+    "bargeld": {
+     "wert": 1500,
+     "fundstelle": "VHB 2025 MeineKlassik § 18 Nr. 3"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 20,
+     "fundstelle": "VHB 2025 MeineKlassik"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "länger als zwölf Monate gilt nicht als vorübergehend"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "150 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "Verzicht auf den Einwand der groben Fahrlässigkeit"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Klausel 7712",
+     "hinweis": "wenn vereinbart"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "alte Wohnung bis 2 Monate nach Umzugsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 2025 MeineKlassik",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk je Produktlinie"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht der Grenzen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Sie-Ansprache, Begriffe mit Beispielen erklärt"
+    }
+   }
+  },
+  {
+   "id": "lvm-hausrat-meinpremium",
+   "gesellschaft": "lvm-sach",
+   "anbieter": "LVM",
+   "produkt": "Hausratversicherung",
+   "tarif": "MeinPremium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.lvm.de/versicherungen-und-finanzen/wohnen/hausratversicherung",
+    "dokument": "LVM Hausratversicherung MeineKlassik (S233) und MeinPremium (S234): Vertragsgrundlagen mit VHB 2025 und Klauseln",
+    "stand": "2025",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "Überspannung durch Blitz oder atmosphärische Elektrizität"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Klausel 7110",
+     "hinweis": "Fahrraddiebstahl nur als Zusatzbaustein"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "Gartenmöbel, Kinderwagen, Wäsche bis 10.000 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "bis 2.000 €"
+    },
+    "phishing": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "Phishing/Pharming bis 5.000 €"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "Missbrauch von Debit- oder Kreditkarten"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "bis 5.000 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "bis 10.000 €"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "Kraft-, Schienen- und Wasserfahrzeuge"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeinPremium"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "nach öffentlichem Stromausfall"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "VHB 2025 MeinPremium"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "weitere Naturgefahren nur als Zusatzbaustein"
+    },
+    "wertsachen": {
+     "wert": 30,
+     "fundstelle": "VHB 2025 MeinPremium § 18 Nr. 3"
+    },
+    "bargeld": {
+     "wert": 3000,
+     "fundstelle": "VHB 2025 MeinPremium § 18 Nr. 3"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "keine eigene Grenze"
+    },
+    "aussenversicherung": {
+     "wert": 30,
+     "fundstelle": "VHB 2025 MeinPremium"
+    },
+    "aussen_dauer": {
+     "wert": 12,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "länger als zwölf Monate gilt nicht als vorübergehend"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "150 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "Verzicht auf den Einwand der groben Fahrlässigkeit"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Klausel 7712",
+     "hinweis": "wenn vereinbart"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "hinweis": "keine Selbstbeteiligung im Standard"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "alte Wohnung bis 2 Monate nach Umzugsbeginn"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 2025 MeinPremium",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk je Produktlinie"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht der Grenzen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Sie-Ansprache, Begriffe mit Beispielen erklärt"
+    }
+   }
   }
  ]
 }
