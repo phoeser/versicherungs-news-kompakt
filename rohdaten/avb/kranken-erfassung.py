@@ -156,11 +156,45 @@ def utp():
      transparenz_ein_werk=(False, None, "Tarif plus MB/KK und AVB"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
 
+ARAG_SRC = dict(url="https://www.arag.de/medien/pdf/bedingungen/gesundheit/arag-pkv-bedingungen.pdf",
+                dokument="ARAG Krankenversicherungs-AG, Bedingungsheft Unisex (Stand 5.2023), Tarif MedBest mit MB/KK 2009 und TB/KK 2019", stand="2023-05", abgerufen="2026-12-16")
+def arag():
+    P = "MedBest Ziff."
+    return basis(
+     ohne_primaerarzt=(True, "AVB § 4", "freie Arztwahl"),
+     ueber_hoechstsatz=(True, P + " 2 a", "bei Honorarvereinbarung"),
+     heilpraktiker=(True, P + " 2 b", "100 %, max. 2.000 € je Jahr"),
+     psychotherapie_unbegrenzt=(True, "TB/KK 2019 § 4 Teil II (2) 8", "keine Sitzungsgrenze"),
+     hilfsmittel_offen=(True, "TB/KK 2019 § 4 Teil II (2) 5", "„zum Beispiel“"),
+     zimmer=("einbett", P + " 3 a", "Ein- oder Zweibettzimmer"),
+     chefarzt=(True, P + " 3 b", "auch über GOÄ-Höchstsatz"),
+     reha_ahb=(True, P + " 3 e", "50 € je Tag bis 28 Tage"),
+     sehhilfen=(True, P + " 2 c", "600 € in 24 Monaten; LASIK 4.000 € in 60 Monaten"),
+     ausland_weltweit=(False, "MB/KK § 1 (4)", "Europa, außereuropäisch erster Monat?"),
+     palliativ_hospiz=(O, None, "nicht gelesen?"),
+     zahnersatz_quote=(90, P + " 4 b", "inkl. Kieferorthopädie"),
+     zahnbehandlung_quote=(100, P + " 4 b", "inkl. Prophylaxe und Inlays"),
+     zahnstaffel=(U, P + " 4 c", "1.000/2.000/3.000 € in Jahr 1–3, ab Jahr 4 unbegrenzt"),
+     selbstbehalt=(0, P + " 1 a", "Stufen MB0 bis MB1500"),
+     ambulant_quote=(100, P + " 2", None),
+     wartezeit=(3, "MB/KK § 3", "allgemeine Wartezeit?"),
+     keine_sonderausschluesse=(True, "MB/KK § 5", "übliche Ausschlüsse"),
+     kur_versichert=(True, P + " 3 e", "50 € je Tag bis 28 Tage"),
+     keine_kuerzung_heilmittel=(O, None, "nicht gelesen?"),
+     beitragsrueckerstattung=(True, P + " 1 b", "Pauschalerstattung 900 € bei Leistungsfreiheit (MB0)"),
+     beitragsentlastung=(True, P + " 1 c", "Beitragsentlastung vereinbar"),
+     optionsrecht=(True, P + " 5", "zu Beginn des 6. Jahres in höherwertige Tarife"),
+     direktabrechnung=(False, None, NG),
+     online_einreichung=(False, None, NG),
+     transparenz_ein_werk=(False, None, "Sammelheft mit vielen Tarifen"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+
 TARIFE = [
  T(id="allianz-kranken-plus-70", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz", tarif="Plus 70", stufe="komfort", quelle=AZ_SRC, k=az()),
  T(id="universa-kranken-classic", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="Classic", tarif="uni-A 155 + uni-ST 1 + uni-ZA 100", stufe="komfort", quelle=UNI_SRC, k=uni()),
  T(id="muenchener-verein-bestensgesund-premium", gesellschaft="munchener-verein-krankenversicherung", anbieter="Münchener Verein", produkt="BestensGesund", tarif="Premium SB 0", stufe="premium", quelle=MV_SRC, k=mv()),
  T(id="universa-kranken-top-privat", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-Top|Privat", tarif="uni-Top|Privat 300", stufe="premium", quelle=UTP_SRC, k=utp()),
+ T(id="arag-kranken-medbest", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedBest", tarif="MedBest MB0", stufe="premium", quelle=ARAG_SRC, k=arag()),
 ]
 
 def wandle(k):
