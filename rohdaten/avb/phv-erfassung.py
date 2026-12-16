@@ -357,7 +357,7 @@ verti = {
 }
 
 HK_SRC = dict(url="https://landingpage.vema-eg.de/MWY5Nnw%3D/hk-phv/prod/hk-phv/media/verbraucherinformationen.pdf",
-              dokument="Die Haftpflichtkasse: Vertragsunterlagen und Verbraucherinformationen zur Privathaftpflicht-Versicherung (Einfach Gut, Einfach Besser, Einfach Komplett)", stand="2025-01", abgerufen="2026-12-15")
+              dokument="Die Haftpflichtkasse: Vertragsunterlagen und Verbraucherinformationen zur Privathaftpflicht-Versicherung (Einfach Gut, Einfach Besser, Einfach Komplett)", stand="2025-01", abgerufen="2026-12-16")
 hk_gut = {
  "deckungssumme": (O, "A1-5.1", "steht im Versicherungsschein"),
  "forderungsausfall": (O, "A3", "Abschnitt noch nicht ausgewertet"),
@@ -1381,6 +1381,53 @@ gothaer_basis.update({
  "vermietung": (True, "B1-6.3.2 b", "Einliegerwohnung, einzelne Räume, Ferienwohnungen in Deutschland"),
 })
 
+
+# ---- Haftpflichtkasse: gemeinsame Abschnitte A2 (Gewässer) und A3 (Forderungsausfall), Tarife Einfach Besser (A4) und Komplett (A5) ----
+hk_gut.update({
+ "forderungsausfall": (True, "A3-1", "gilt für alle Tarife"),
+ "forderungsausfall_mindestschaden": (0, "A3-3.1", "kein Mindestschaden"),
+ "forderungsausfall_vorsatz": (True, "A3-1.2", None),
+ "mietsachen_beweglich": (False, "A1-6.6.2", "nur Einrichtung in Ferienunterkünften"),
+ "mietsachen_beweglich_summe": ("entfaellt", None, None),
+ "vermoegensschaeden": (O, "A1-6.23", "kein Sublimit, bis zur Versicherungssumme (steht im Versicherungsschein)"),
+ "gewaesser": ("kleingebinde+tank", "A2-1.1", "Heizöltank bis 3 Mio. €"),
+})
+def hk(stufe):
+    k = dict(hk_gut)
+    P = "A4" if stufe == "besser" else "A5"
+    kp = stufe == "komplett"
+    vs = "bis zur Versicherungssumme (steht im Versicherungsschein)"
+    k.update({
+ "mietsachen_beweglich": (True, P + "-6.6.3", None),
+ "mietsachen_beweglich_summe": (O, P + "-6.6.3", vs) if kp else (500000, P + "-6.6.3", None),
+ "mietsachen_immobilie": ("wohnraum+urlaub-inventar", P + "-6.6.1, " + P + "-6.6.2", None if kp else "Inventar Ferienunterkunft bis 500.000 €"),
+ "gefaelligkeit": (True, P + "-6.22", None),
+ "deliktunfaehige_kinder": (True, P + "-6.21", None if kp else "Sach- und Vermögensschäden bis 500.000 €"),
+ "deliktunfaehige_erwachsene": (True, P + "-6.21", "alle mitversicherten Personen" + ("" if kp else ", bis 500.000 €")),
+ "kinder_ausbildung": ("inkl-wartezeit-und-dienst", P + "-2.1.2", "Wartezeit bis ein Jahr"),
+ "schluessel_privat": (True, P + "-6.23.1", None),
+ "schluessel_beruflich": (True, P + "-6.23.2", None),
+ "schluessel_summe": (O, P + "-6.23", vs + "; Folgeschäden privat bis 5.000 €") if kp else (500000, P + "-6.23", "privat und beruflich"),
+ "internet": (True, P + "-6.26", None),
+ "fremde_hunde_pferde": (True, P + "-6.9", None),
+ "immobilie_selbstgenutzt": (True, P + "-6.3.1", None),
+ "vermietung": (True, P + "-6.3.2", None),
+ "photovoltaik": (True, P + "-6.3.2", None),
+ "vermoegensschaeden": (O, P + "-6.25", "kein Sublimit, " + vs),
+ "selbstbehalt": (0, P + "-5.3", "nur wenn vereinbart"),
+ "gewaesser": ("kleingebinde+tank", "A2-1.1", "Heizöltank bis zur Versicherungssumme" if kp else "Heizöltank bis 3 Mio. €"),
+ "kfz_klein": (True, P + "-6.10", None),
+ "fremde_kfz": (True, P + "-6.11.1", "Mallorca-Deckung"),
+ "drohnen": (True, P + "-6.12", "bis 5 kg"),
+ "wassersport": (True, P + "-6.13", None),
+ "ausland": (99 if kp else 5, P + "-6.24", "außerhalb Europas ohne zeitliche Begrenzung" if kp else "Europa unbegrenzt"),
+ "regress_angehoerige": (True, P + "-2.1.5", None),
+ "besserstellung_vorversicherer": (True, P + "-6.31", "Besitzstandsgarantie; zusätzlich Best-Leistungs-Garantie " + P + "-6.30"),
+ "vorsorge": ("bis-deckungssumme", P + "-9.2", None) if kp else ("begrenzt", P + "-9.2", "bis 10 Mio. € bis zur Einigung"),
+ "fortsetzung_tod": (True, P + "-10", None),
+    })
+    return k
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -1392,6 +1439,8 @@ TARIFE = [
  T(id="gev-phv-protect-premium", gesellschaft="grundeigentumer-versicherung", anbieter="GEV", produkt="Privathaftpflicht Protect+", tarif="Premium", stufe="premium", quelle=GEV_SRC, k=gev),
  T(id="verti-phv-klassik", gesellschaft="verti-versicherung", anbieter="Verti", produkt="Privathaftpflicht", tarif="Klassik", stufe="komfort", quelle=VERTI_SRC, k=verti),
  T(id="haftpflichtkasse-phv-einfach-gut", gesellschaft="haftpflichtkasse", anbieter="Die Haftpflichtkasse", produkt="Privathaftpflicht", tarif="Einfach Gut", stufe="basis", quelle=HK_SRC, k=hk_gut),
+ T(id="haftpflichtkasse-phv-einfach-besser", gesellschaft="haftpflichtkasse", anbieter="Die Haftpflichtkasse", produkt="Privathaftpflicht", tarif="Einfach Besser", stufe="komfort", quelle=HK_SRC, k=hk("besser")),
+ T(id="haftpflichtkasse-phv-einfach-komplett", gesellschaft="haftpflichtkasse", anbieter="Die Haftpflichtkasse", produkt="Privathaftpflicht", tarif="Einfach Komplett", stufe="premium", quelle=HK_SRC, k=hk("komplett")),
  T(id="bayerische-phv-smart", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Private Haftpflichtversicherung", tarif="Smart", stufe="basis", quelle=BAY_SRC, k=bay("smart")),
  T(id="bayerische-phv-komfort", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Private Haftpflichtversicherung", tarif="Komfort", stufe="komfort", quelle=BAY_SRC, k=bay("komfort")),
  T(id="bayerische-phv-prestige", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Private Haftpflichtversicherung", tarif="Prestige", stufe="premium", quelle=BAY_SRC, k=bay("prestige")),
