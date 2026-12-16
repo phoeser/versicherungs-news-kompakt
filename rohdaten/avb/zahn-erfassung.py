@@ -1,0 +1,126 @@
+# Erfassung der Zahnzusatz-Tarife für den AVB-Check.
+# Je Kriterium: (wert, fundstelle, hinweis) – wert None = offen. "?" am Ende = Zweitprüfung offen.
+# Quoten in % inkl. GKV, Beträge in €, Anfangsbegrenzung kumuliert bis Ende Jahr 4 (U = keine).
+# Erwachsenentarif ohne Zusatzbausteine.
+# Erzeugt daten/avb/tarife-zahn.json.
+import json, sys, os
+O = None
+def T(**k): return k
+NA = (O, None, "nicht angegeben")
+NG = "im Bedingungswerk nicht geregelt"
+
+def basis(**kw):
+    """Alle Kriterien offen, dann die angegebenen Werte setzen; Transparenz-Standard."""
+    root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    kat = json.load(open(os.path.join(root, "daten/avb/kriterien-zahn.json")))
+    k = {c["id"]: NA for c in kat["kriterien"]}
+    k["transparenz_ein_werk"] = (O, None, "AVB nicht gelesen")
+    k["transparenz_uebersicht"] = (O, None, "nicht geprüft")
+    k["transparenz_verstaendlich"] = ("mittel", None, None)
+    for i, v in kw.items():
+        if i not in k: sys.exit(f"unbekanntes Kriterium {i}")
+        k[i] = v
+    return k
+
+U = 999999999
+
+UNI_SRC = dict(url="https://www.universa.de/site/assets/files/164167/bedingungen-private_zusatzversicherung-zahn-uni_dent_top.pdf",
+               dokument="uniVersa Tarifbedingungen uni-dent|Top 100/90/75 (KVB-124 01.26) mit AVB KVB-085 05.25", stand="2026-01", abgerufen="2026-12-16")
+def uni(q):
+    P = "KVB-124"; pz = {100: 250, 90: 200, 75: 150}[q]; ab = {100: 6000, 90: 5500, 75: 4000}[q]
+    return basis(
+     implantate=(True, P + " II.1.2.1", "keine Anzahlbegrenzung"),
+     inlays=(True, P + " II.1.1.1/II.1.2.1", "inkl. Keramik, Veneers"),
+     zahnbehandlung=(True, P + " II.1.1", "Füllungen, Wurzel- und PA-Behandlung"),
+     prophylaxe=(True, P + " II.1.6.2", None),
+     kfo_kinder=(True, P + " II.1.3", "bis 21, max. %d € Laufzeit" % {100: 3000, 90: 2500, 75: 2000}[q]),
+     kfo_erwachsene=(True, P + " II.1.3.1", "nur nach Unfall"),
+     funktionsanalyse=(True, P + " II.1.4", None),
+     knochenaufbau=(True, P + " II.1.2.1/II.1.5", "inkl. Narkose, Lachgas"),
+     goz_hoechstsatz=(False, P + " II.1", "bis GOZ-Höchstsatz"),
+     ohne_gkv_vorleistung=(True, P + " II.1.1.2 b", "20 % GKV-Pauschale angerechnet"),
+     ersatz_quote=(q, P + " II.1.2.2", "inkl. GKV-Vorleistung; Regelversorgung 100 %"),
+     behandlung_quote=(100, P + " II.1.1.2", None),
+     prophylaxe_betrag=(pz, P + " II.1.6.2", None),
+     anfangsbegrenzung=(ab, P + " II.2.1", "kumuliert, ab Jahr 5 unbegrenzt"),
+     wartezeit=(0, P + " IV.1", "keine Wartezeit"),
+     unfall_ohne_grenze=(True, P + " II.2.1", None),
+     fehlende_zaehne=(False, P + " II.1", "nicht versichert"),
+     laufende_behandlung_info=(True, P + " II.1", "nur angeratene/begonnene Behandlungen"),
+     kuendigungsverzicht=(True, "AVB KVB-085 § 14 Abs. 2.1", None),
+     kein_hkp_zwang=(True, P, "keine Kürzungsregel?"),
+     ausland=(True, P + " II.4", "weltweit nach ortsüblichen Kosten"),
+     altersrueckstellungen=(True, P + " III", "Eintrittsalter, Alterungsrückstellung"),
+     beitragsfrei_bei_kind=(False, "AVB § 8a", "eigener Kinderbeitrag"),
+     transparenz_ein_werk=(False, None, "Tarifbedingungen plus AVB"), transparenz_uebersicht=(True, None, "Highlightblatt"))
+
+ARAG_SRC = dict(url="https://www.arag.de/assets/document/arag-bedingungen-zahnzusatz.pdf",
+                dokument="ARAG Zahn-Zusatzversicherung Bedingungsheft Unisex A899 (Tarife Dent70/Dent90/Dent90+/Dent100)", stand="2026-04", abgerufen="2026-12-16")
+def arag(t):
+    P = "A899 Tarif " + t
+    q = {"Dent70": 70, "Dent90": 80, "Dent90+": 90, "Dent100": 90}[t]
+    pz = {"Dent70": 70, "Dent90": 160, "Dent90+": 160, "Dent100": 200}[t]
+    ab = {"Dent70": 2000, "Dent90": 4000, "Dent90+": 4000, "Dent100": 6000}[t]
+    return basis(
+     implantate=(True, "A899 § 4 Teil II Abs. 4 Nr. 2 c", "Begrenzung nicht gelesen?"),
+     inlays=(True, P, "%d %%" % q),
+     zahnbehandlung=(True, P, "Wurzelbehandlung privat 50 %" if t != "Dent70" else "75 %"),
+     prophylaxe=(True, P, None),
+     kfo_kinder=(True, P, "Mehrleistungen begrenzt"),
+     kfo_erwachsene=(t != "Dent70", P, "nur Unfall" if t in ("Dent90", "Dent90+") else (None if t == "Dent100" else "nicht versichert")),
+     funktionsanalyse=(True, "A899 § 4 Teil II Abs. 4 Nr. 1 g/2 d", "Erstattung im Zahnersatz-Satz?"),
+     knochenaufbau=(t in ("Dent90+", "Dent100"), P, "Narkose bis 250/350 € je Jahr" if t in ("Dent90+", "Dent100") else "Narkose nicht versichert"),
+     goz_hoechstsatz=(False, P, "nicht geregelt?"),
+     ohne_gkv_vorleistung=(True, P, "ohne GKV-Anspruch volle Leistung"),
+     ersatz_quote=(q, P, {"Dent90": "90 % mit Vorsorgenachweis", "Dent100": "100 % mit Vorsorgenachweis"}.get(t, "inkl. GKV")),
+     behandlung_quote=(75 if t == "Dent70" else 100, P, None),
+     prophylaxe_betrag=(pz, P, None),
+     anfangsbegrenzung=(ab, P, "kumuliert bis Jahr 4, ab Jahr 6 unbegrenzt"),
+     wartezeit=(0, P, "entfällt beim Erstabschluss"),
+     unfall_ohne_grenze=(True, P, None),
+     fehlende_zaehne=(O, None, "nicht gelesen"),
+     laufende_behandlung_info=(True, "A899 § 5", "allgemeine Ausschlüsse"),
+     kuendigungsverzicht=(True, "A899 Teil II § 14", None),
+     kein_hkp_zwang=(True, "A899 § 4", "keine Kürzungsregel?"),
+     ausland=(True, "A899 § 4 Teil II Abs. 4", "ortsübliches Honorar"),
+     altersrueckstellungen=(True, "A899 § 8a", "Altersstufen Kind/Jugend/Erwachsener?"),
+     beitragsfrei_bei_kind=(False, "A899 § 8a Teil II", "Kinderbeitrag"),
+     transparenz_ein_werk=(True, None, "ein Bedingungsheft"), transparenz_uebersicht=(True, None, "Leistungstabelle im Tarif"))
+
+TARIFE = [
+ T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
+ T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
+ T(id="universa-zahn-unident-top-100", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 100", stufe="premium", quelle=UNI_SRC, k=uni(100)),
+ T(id="arag-zahn-dent70", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Zahn-Zusatzversicherung", tarif="Dent70", stufe="basis", quelle=ARAG_SRC, k=arag("Dent70")),
+ T(id="arag-zahn-dent90", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Zahn-Zusatzversicherung", tarif="Dent90", stufe="komfort", quelle=ARAG_SRC, k=arag("Dent90")),
+ T(id="arag-zahn-dent90plus", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Zahn-Zusatzversicherung", tarif="Dent90+", stufe="komfort", quelle=ARAG_SRC, k=arag("Dent90+")),
+ T(id="arag-zahn-dent100", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Zahn-Zusatzversicherung", tarif="Dent100", stufe="premium", quelle=ARAG_SRC, k=arag("Dent100")),
+]
+
+def wandle(k):
+    out = {}
+    for kid, (w, f, h) in k.items():
+        e = {}
+        if w == "entfaellt": e["entfaellt"] = True; w = None
+        e["wert"] = w
+        if f:
+            if f.endswith("?"): e["pruefen"] = True; f = f[:-1]
+            e["fundstelle"] = f
+        if h:
+            if h.endswith("?"): e["pruefen"] = True; h = h[:-1]
+            e["hinweis"] = h
+        out[kid] = e
+    return out
+
+root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+kat = json.load(open(os.path.join(root, "daten/avb/kriterien-zahn.json")))
+ids = {k["id"] for k in kat["kriterien"]}
+res = []
+for t in TARIFE:
+    miss = ids - set(t["k"]); extra = set(t["k"]) - ids
+    if miss or extra: sys.exit(f"{t['id']}: fehlt {miss} zuviel {extra}")
+    d = {k: v for k, v in t.items() if k != "k"}
+    d["sparte"] = "zahn"; d["kriterien"] = wandle(t["k"])
+    res.append(d)
+json.dump({"sparte": "zahn", "stand": "2026-12-16", "tarife": res}, open(os.path.join(root, "daten/avb/tarife-zahn.json"), "w"), ensure_ascii=False, indent=1)
+print(len(res), "Tarife")
