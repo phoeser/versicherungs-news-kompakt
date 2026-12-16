@@ -735,6 +735,45 @@ def bgv(ex):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+ZUR_SRC = dict(url="https://www.deutsche-bank.de/dam/deutschebank/de/shared/pdf/versichern-vorsorge/Zurich_Leistungsuebersicht_Wohngebaeude.pdf",
+               dokument="Zurich Deckungskonzept Wohngebäude PrivatSchutz 04/2024 (Leistungsübersicht) und Versicherungsbedingungen 2024_04 (21223142)", stand="2024-04", abgerufen="2026-12-16")
+def zur(top):
+    L = lambda a, b: b if top else a
+    return {
+     "ueberspannung": (True, "Leistungsübersicht", "unbegrenzt"),
+     "ableitungsrohre": (False, "VB 2.6.5", "nur aufgrund besonderer Vereinbarung"),
+     "rohre_ausserhalb": (False, "VB 2.6.5.2", "nur aufgrund besonderer Vereinbarung"),
+     "photovoltaik": (False, "Leistungsübersicht", "nur einschließbar"),
+     "waermepumpe": (True, "Leistungsübersicht", "Klima-, Wärmepumpen- und Solarheizungsanlagen"),
+     "nebengebaeude": (True, "VB 1.2.1", "Nebengebäude bis 25 m²; Garagen und Carports"),
+     "verstopfung": (True, "Leistungsübersicht", "Rohrverstopfungen unbegrenzt"),
+     "regenfallrohre": (top, "Leistungsübersicht", L("nicht versichert", "innenliegend unbegrenzt, unterirdisch bis 5.000 €")),
+     "tierbiss": (top, "Leistungsübersicht", L("nicht versichert", "an elektrischen Anlagen")),
+     "graffiti": (False, "Leistungsübersicht", "nur einschließbar (150 € SB)"),
+     "sengschaeden": (top, "Leistungsübersicht", L("nicht versichert", "unbegrenzt")),
+     "rauch_russ": (top, "Leistungsübersicht", L("nicht versichert", "unbegrenzt")),
+     "anprall": (top, "Leistungsübersicht", L("Fahrzeuganprall nicht versichert", "unbegrenzt")),
+     "baeume": (top, "Leistungsübersicht", L("nicht versichert", "bis 10.000 €")),
+     "elementar": (False, "Leistungsübersicht", "Elementar nur einschließbar"),
+     "mietausfall": (L(12, 24), "Leistungsübersicht", None),
+     "aufraeumkosten": (L(pz(25000), 100), "Leistungsübersicht", L("bis 25.000 €", "unbegrenzt")),
+     "mehrkosten_behoerde": (100, "Leistungsübersicht", "unbegrenzt"),
+     "ableitungsrohre_summe": EF,
+     "ueberspannung_summe": (100, "Leistungsübersicht", "unbegrenzt"),
+     "hotelkosten": (L(0, 730), "Leistungsübersicht", L("nur Top", "200 € je Tag, max. 24 Monate")),
+     "grobe_fahrlaessigkeit": (L(0, 100), "Leistungsübersicht; VB 9.3.2", L("kein Verzicht, Quotelung", "unbegrenzt")),
+     "unterversicherungsverzicht": (True, "VB 4.1; 11.9", "Wohnflächenmodell ohne Versicherungssumme, Kürzung nur bei falschen Angaben"),
+     "selbstbehalt": (0, "Leistungsübersicht", "ohne, 250, 500 oder 1.000 € wählbar"),
+     "innovationsklausel": (True, "Leistungsübersicht", None),
+     "mindeststandard_garantie": (True, "Leistungsübersicht", None),
+     "besserstellung_vorversicherer": (top, "Leistungsübersicht", L("Besitzstandsklausel nur Top", "Besitzstandsklausel")),
+     "vorsorge": (True, "VB 4.1", "Umbauvorsorge bis Ende des Versicherungsjahres"),
+     "kuendigungsverzicht": (False, "VB 18.1", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "Basis und Top in einem Bedingungswerk"),
+     "transparenz_uebersicht": (True, None, "Leistungsübersicht Basis/Top"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="mecklenburgische-wohngebaeude-grunddeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Grunddeckung", stufe="basis", quelle=MVG_SRC, k=mvg(False)),
  T(id="mecklenburgische-wohngebaeude-komfortdeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Komfortdeckung", stufe="komfort", quelle=MVG_SRC, k=mvg(True)),
@@ -786,6 +825,8 @@ TARIFE = [
  T(id="universa-wohngebaeude-best", gesellschaft="universa-allgemeine-versicherung", anbieter="uniVersa", produkt="FLEXXhouse", tarif="best", stufe="premium", quelle=UNI_SRC, k=uni("best")),
  T(id="bgv-wohngebaeude-klassik", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Wohngebäudeversicherung", tarif="Klassik", stufe="komfort", quelle=BGV_SRC, k=bgv(False)),
  T(id="bgv-wohngebaeude-exklusiv", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Wohngebäudeversicherung", tarif="Exklusiv", stufe="premium", quelle=BGV_SRC, k=bgv(True)),
+ T(id="zurich-wohngebaeude-basis", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="PrivatSchutz Wohngebäude", tarif="Basis", stufe="basis", quelle=ZUR_SRC, k=zur(False)),
+ T(id="zurich-wohngebaeude-top", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="PrivatSchutz Wohngebäude", tarif="Top", stufe="premium", quelle=ZUR_SRC, k=zur(True)),
 ]
 
 def wandle(k):
