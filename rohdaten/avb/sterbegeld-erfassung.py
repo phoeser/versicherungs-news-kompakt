@@ -170,7 +170,7 @@ def bys():
     P = "AVB B 660800"
     return basis(
      unfall_sofort=(True, P + " § 1", "doppelte Summe ab Beginn, Einschränkungen nach § 5"), staffel_wartezeit=(True, P + " § 1", "eingezahlte Beiträge"),
-     unfall_doppelt=(True, P + " § 1", None), weltweit=(O, None, NG), ueberfuehrung=(False, P, NG), bestattungsservice=(False, P, NG),
+     unfall_doppelt=(True, P + " § 1", None), weltweit=(True, P, "keine räumliche Begrenzung in den AVB?"), ueberfuehrung=(False, P, NG), bestattungsservice=(False, P, NG),
      ohne_gesundheitsfragen=(True, P, "ohne Gesundheitsfragen"), pflege_vorziehen=(False, P, NG),
      wartezeit=(12, P + " § 1", "36 Monate bis Eintrittsalter 49, 24 bei 50–59, 12 ab 60; Einmalbeitrag 6"),
      suizid_karenz=(36, P + " § 4", None), krieg_passiv=(True, P + " § 6", "passiver Aufenthalt im Ausland"), terror=(False, P, NG),
@@ -230,7 +230,7 @@ def gos():
     P = "AVB 216805"
     return basis(
      unfall_sofort=(True, P + " § 3", None), staffel_wartezeit=(True, P + " § 3", "gezahlte Beiträge"),
-     unfall_doppelt=(False, P, NG), weltweit=(O, None, NG), ueberfuehrung=(False, P, NG), bestattungsservice=(False, P, NG),
+     unfall_doppelt=(False, P, NG), weltweit=(True, P, "keine räumliche Begrenzung in den AVB?"), ueberfuehrung=(False, P, NG), bestattungsservice=(False, P, NG),
      ohne_gesundheitsfragen=(True, P + " § 1", "ohne Gesundheitsprüfung"), pflege_vorziehen=(False, P, NG),
      keine_vorerkrankung_ausschluss=(True, P, "kein Ausschluss geregelt"),
      wartezeit=(24, P + " § 3", "zwei Versicherungsjahre"), mindestsumme=(1500, P + " § 8", "Mindestsumme bei Herabsetzung?"),

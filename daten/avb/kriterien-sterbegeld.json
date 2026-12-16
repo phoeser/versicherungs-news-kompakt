@@ -153,7 +153,8 @@
      "ab": 1,
      "punkte": 20
     }
-   ]
+   ],
+   "annahme": true
   },
   {
    "id": "eintrittsalter",
@@ -183,7 +184,8 @@
      "ab": 1,
      "punkte": 20
     }
-   ]
+   ],
+   "annahme": true
   },
   {
    "id": "wartezeit",
@@ -245,7 +247,8 @@
      "bis": 998,
      "punkte": 20
     }
-   ]
+   ],
+   "annahme": true
   },
   {
    "id": "mindestsumme",
@@ -268,7 +271,8 @@
      "bis": 5000,
      "punkte": 30
     }
-   ]
+   ],
+   "annahme": true
   },
   {
    "id": "suizid_karenz",
@@ -374,7 +378,8 @@
      "bis": 5,
      "punkte": 30
     }
-   ]
+   ],
+   "annahme": true
   },
   {
    "id": "transparenz_ein_werk",

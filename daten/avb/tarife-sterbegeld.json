@@ -1592,8 +1592,10 @@
      "fundstelle": "AVB B 660800 § 1"
     },
     "weltweit": {
-     "wert": null,
-     "hinweis": "im Bedingungswerk nicht geregelt"
+     "wert": true,
+     "fundstelle": "AVB B 660800",
+     "pruefen": true,
+     "hinweis": "keine räumliche Begrenzung in den AVB"
     },
     "ueberfuehrung": {
      "wert": false,
@@ -2397,8 +2399,10 @@
      "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "weltweit": {
-     "wert": null,
-     "hinweis": "im Bedingungswerk nicht geregelt"
+     "wert": true,
+     "fundstelle": "AVB 216805",
+     "pruefen": true,
+     "hinweis": "keine räumliche Begrenzung in den AVB"
     },
     "ueberfuehrung": {
      "wert": false,
