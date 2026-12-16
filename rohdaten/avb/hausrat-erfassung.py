@@ -767,6 +767,48 @@ def con(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+# ---- LVM Hausrat MeineKlassik / MeinPremium (VHB 2025, Vertragsgrundlagen S233/S234) ----
+LVM_SRC = dict(url="https://www.lvm.de/versicherungen-und-finanzen/wohnen/hausratversicherung",
+               dokument="LVM Hausratversicherung MeineKlassik (S233) und MeinPremium (S234): Vertragsgrundlagen mit VHB 2025 und Klauseln", stand="2025", abgerufen="2026-12-16")
+def lvm(p):
+    L = lambda a, b: b if p else a; V = "VHB 2025 " + L("MeineKlassik", "MeinPremium")
+    return {
+     "ueberspannung": (True, V, "Überspannung durch Blitz oder atmosphärische Elektrizität"),
+     "fahrrad": (False, "Klausel 7110", "Fahrraddiebstahl nur als Zusatzbaustein"),
+     "diebstahl_kfz": (False, V, NG),
+     "einfacher_diebstahl": (True, V, L("Gartenmöbel, Kinderwagen, Wäsche bis 5.000 €", "Gartenmöbel, Kinderwagen, Wäsche bis 10.000 €")),
+     "trickdiebstahl": (p, V if p else V, L(NG, "bis 2.000 €")),
+     "phishing": (True, V, "Phishing/Pharming bis 5.000 €"),
+     "kartenmissbrauch": (True, V, "Missbrauch von Debit- oder Kreditkarten"),
+     "sengschaeden": (True, V, L("bis 1.000 €", "bis 5.000 €")),
+     "rauch_russ": (True, V, L("bis 5.000 €", "bis 10.000 €")),
+     "anprall": (True, V, "Kraft-, Schienen- und Wasserfahrzeuge"),
+     "aquarium_wasserbett": (True, V, None),
+     "gefriergut": (True, V, "nach öffentlichem Stromausfall"),
+     "rueckreise": (True, V, None),
+     "elementar": (False, V, "weitere Naturgefahren nur als Zusatzbaustein"),
+     "wertsachen": (30, V + " § 18 Nr. 3", None),
+     "bargeld": (L(1500, 3000), V + " § 18 Nr. 3", None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (100, V, "keine eigene Grenze"),
+     "aussenversicherung": (L(20, 30), V, None),
+     "aussen_dauer": (12, V, "länger als zwölf Monate gilt nicht als vorübergehend"),
+     "hotelkosten": (L(200, 365), V, "150 € je Tag"),
+     "diebstahl_kfz_summe": ("entfaellt", None, None),
+     "grobe_fahrlaessigkeit": (100, V, "Verzicht auf den Einwand der groben Fahrlässigkeit"),
+     "unterversicherungsverzicht": (True, "Klausel 7712", "wenn vereinbart"),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, None, "keine Selbstbeteiligung im Standard"),
+     "innovationsklausel": (False, None, NG),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (False, None, NG),
+     "umzug": (2, V, "alte Wohnung bis 2 Monate nach Umzugsbeginn"),
+     "kuendigungsverzicht": (False, V, "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk je Produktlinie"),
+     "transparenz_uebersicht": (False, None, "keine tabellarische Übersicht der Grenzen"),
+     "transparenz_verstaendlich": ("gut", None, "Sie-Ansprache, Begriffe mit Beispielen erklärt"),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -820,6 +862,8 @@ TARIFE = [
  T(id="continentale-hausrat-xl", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="CasaSecura Hausratversicherung", tarif="XL", stufe="basis", quelle=CON_SRC, k=con("xl")),
  T(id="continentale-hausrat-xxl", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="CasaSecura Hausratversicherung", tarif="XXL", stufe="komfort", quelle=CON_SRC, k=con("xxl")),
  T(id="continentale-hausrat-top", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="CasaSecura Hausratversicherung", tarif="TOP", stufe="premium", quelle=CON_SRC, k=con("top")),
+ T(id="lvm-hausrat-meineklassik", gesellschaft="lvm-sach", anbieter="LVM", produkt="Hausratversicherung", tarif="MeineKlassik", stufe="komfort", quelle=LVM_SRC, k=lvm(False)),
+ T(id="lvm-hausrat-meinpremium", gesellschaft="lvm-sach", anbieter="LVM", produkt="Hausratversicherung", tarif="MeinPremium", stufe="premium", quelle=LVM_SRC, k=lvm(True)),
 ]
 
 def wandle(k):
