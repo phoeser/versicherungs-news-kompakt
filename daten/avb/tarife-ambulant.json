@@ -888,6 +888,260 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "barmenia-ambulant-mehr-gesundheit-500",
+   "gesellschaft": "barmenia-kv-ag",
+   "anbieter": "Barmenia",
+   "produkt": "Mehr Gesundheit",
+   "tarif": "Mehr Gesundheit 500",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bk/bedingungen_2/K5286.pdf",
+    "dokument": "Barmenia Krankenversicherung AG, Tarif Mehr Gesundheit 500 D (G500D), K 5286 0525 DT, Stand 01.08.2023",
+    "stand": "2023-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "ambulant",
+   "kriterien": {
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 B1",
+     "hinweis": "Naturheilverfahren und Heilpraktiker"
+    },
+    "osteopathie": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 Anhang 1",
+     "hinweis": "als Naturheilverfahren"
+    },
+    "sehhilfen": {
+     "wert": false,
+     "fundstelle": "Mehr Gesundheit 500 B2",
+     "hinweis": "Hilfsmittel außer Sehhilfen"
+    },
+    "lasik": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 B4",
+     "hinweis": "Check-ups, Krebs- und Demenzvorsorge"
+    },
+    "impfungen": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 B6",
+     "hinweis": "inkl. Reiseimpfungen"
+    },
+    "hoergeraete": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 B2",
+     "hinweis": "100 % als Hilfsmittel"
+    },
+    "zuzahlungen": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 B5",
+     "hinweis": "100 %"
+    },
+    "auslandsreise": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "heilpraktiker_betrag": {
+     "wert": 500,
+     "fundstelle": "Mehr Gesundheit 500 B",
+     "hinweis": "gemeinsamer Jahreshöchstbetrag aller Leistungen"
+    },
+    "heilpraktiker_quote": {
+     "wert": 80,
+     "fundstelle": "Mehr Gesundheit 500 B1"
+    },
+    "sehhilfe_betrag": {
+     "wert": 0,
+     "fundstelle": "Mehr Gesundheit 500 B2",
+     "hinweis": "nicht versichert"
+    },
+    "lasik_betrag": {
+     "wert": 0,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge_betrag": {
+     "wert": 500,
+     "fundstelle": "Mehr Gesundheit 500 B4",
+     "hinweis": "im gemeinsamen Jahreshöchstbetrag"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "Mehr Gesundheit 500 D1",
+     "hinweis": "nur Naturheilverfahren und Arzneimittel, sonst keine"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 B",
+     "hinweis": "Leistung auch, wenn die GKV nicht zahlt"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 B3",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Mehr Gesundheit 500 D2",
+     "hinweis": "kein Verzicht genannt"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "nicht genannt, Beitrag nach Eintrittsalter"
+    },
+    "beitragsrueckerstattung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Tarif auf 5 Seiten"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Kurzübersicht S. 1"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "barmenia-ambulant-mehr-gesundheit-2000",
+   "gesellschaft": "barmenia-kv-ag",
+   "anbieter": "Barmenia",
+   "produkt": "Mehr Gesundheit",
+   "tarif": "Mehr Gesundheit 2.000",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bk/bedingungen_2/K5288.pdf",
+    "dokument": "Barmenia Krankenversicherung AG, Tarif Mehr Gesundheit 2.000 D (G2000D), K 5288 0525 DT, Stand 01.08.2023",
+    "stand": "2023-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "ambulant",
+   "kriterien": {
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 B1",
+     "hinweis": "Naturheilverfahren und Heilpraktiker"
+    },
+    "osteopathie": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 Anhang 1",
+     "hinweis": "als Naturheilverfahren"
+    },
+    "sehhilfen": {
+     "wert": false,
+     "fundstelle": "Mehr Gesundheit 500 B2",
+     "hinweis": "Hilfsmittel außer Sehhilfen"
+    },
+    "lasik": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 B4",
+     "hinweis": "Check-ups, Krebs- und Demenzvorsorge"
+    },
+    "impfungen": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 B6",
+     "hinweis": "inkl. Reiseimpfungen"
+    },
+    "hoergeraete": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 B2",
+     "hinweis": "100 % als Hilfsmittel"
+    },
+    "zuzahlungen": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 B5",
+     "hinweis": "100 %"
+    },
+    "auslandsreise": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "heilpraktiker_betrag": {
+     "wert": 2000,
+     "fundstelle": "Mehr Gesundheit 2.000 S. 3",
+     "hinweis": "gemeinsamer Jahreshöchstbetrag aller Leistungen"
+    },
+    "heilpraktiker_quote": {
+     "wert": 80,
+     "fundstelle": "Mehr Gesundheit 500 B1"
+    },
+    "sehhilfe_betrag": {
+     "wert": 0,
+     "fundstelle": "Mehr Gesundheit 500 B2",
+     "hinweis": "nicht versichert"
+    },
+    "lasik_betrag": {
+     "wert": 0,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge_betrag": {
+     "wert": 2000,
+     "fundstelle": "Mehr Gesundheit 2.000 Ziff. 4",
+     "hinweis": "im gemeinsamen Jahreshöchstbetrag"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "Mehr Gesundheit 500 D1",
+     "hinweis": "nur Naturheilverfahren und Arzneimittel, sonst keine"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 B",
+     "hinweis": "Leistung auch, wenn die GKV nicht zahlt"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "Mehr Gesundheit 500 B3",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Mehr Gesundheit 500 D2",
+     "hinweis": "kein Verzicht genannt"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "nicht genannt, Beitrag nach Eintrittsalter"
+    },
+    "beitragsrueckerstattung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Tarif auf 5 Seiten"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Kurzübersicht S. 1"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

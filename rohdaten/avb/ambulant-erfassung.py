@@ -166,6 +166,44 @@ def mv():
      online_einreichung=(False, "AVB § 6 Teil II Nr. 1", "Belege in Urschrift"),
      transparenz_ein_werk=(True, None, "alle Unterlagen in einem Heft"), transparenz_uebersicht=(True, None, "Informationsblatt"))
 
+BAR_SRC = dict(url="https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bk/bedingungen_2/K5286.pdf",
+               dokument="Barmenia Krankenversicherung AG, Tarif Mehr Gesundheit 500 D (G500D), K 5286 0525 DT, Stand 01.08.2023", stand="2023-08", abgerufen="2026-12-16")
+def bar():
+    P = "Mehr Gesundheit 500"
+    return basis(
+     heilpraktiker=(True, P + " B1", "Naturheilverfahren und Heilpraktiker"),
+     osteopathie=(True, P + " Anhang 1", "als Naturheilverfahren"),
+     sehhilfen=(False, P + " B2", "Hilfsmittel außer Sehhilfen"),
+     lasik=(False, None, NG),
+     vorsorge=(True, P + " B4", "Check-ups, Krebs- und Demenzvorsorge"),
+     impfungen=(True, P + " B6", "inkl. Reiseimpfungen"),
+     hoergeraete=(True, P + " B2", "100 % als Hilfsmittel"),
+     zuzahlungen=(True, P + " B5", "100 %"),
+     auslandsreise=(False, None, NG),
+     heilpraktiker_betrag=(500, P + " B", "gemeinsamer Jahreshöchstbetrag aller Leistungen"),
+     heilpraktiker_quote=(80, P + " B1", None),
+     sehhilfe_betrag=(0, P + " B2", "nicht versichert"),
+     lasik_betrag=(0, None, NG),
+     vorsorge_betrag=(500, P + " B4", "im gemeinsamen Jahreshöchstbetrag"),
+     wartezeit=(3, P + " D1", "nur Naturheilverfahren und Arzneimittel, sonst keine"),
+     ohne_gkv_vorleistung=(True, P + " B", "Leistung auch, wenn die GKV nicht zahlt"),
+     keine_sonderausschluesse=(True, P + " B3", "übliche Ausschlüsse"),
+     kuendigungsverzicht=(False, P + " D2", "kein Verzicht genannt"),
+     altersrueckstellungen=(False, None, "nicht genannt, Beitrag nach Eintrittsalter?"),
+     beitragsrueckerstattung=(False, None, NG),
+     online_einreichung=(False, None, NG),
+     transparenz_ein_werk=(True, None, "Tarif auf 5 Seiten"), transparenz_uebersicht=(True, None, "Kurzübersicht S. 1"))
+
+BAR2_SRC = dict(url="https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bk/bedingungen_2/K5288.pdf",
+                dokument="Barmenia Krankenversicherung AG, Tarif Mehr Gesundheit 2.000 D (G2000D), K 5288 0525 DT, Stand 01.08.2023", stand="2023-08", abgerufen="2026-12-16")
+def bar2():
+    k = bar()
+    P = "Mehr Gesundheit 2.000"
+    k.update(
+     heilpraktiker_betrag=(2000, P + " S. 3", "gemeinsamer Jahreshöchstbetrag aller Leistungen"),
+     vorsorge_betrag=(2000, P + " Ziff. 4", "im gemeinsamen Jahreshöchstbetrag"))
+    return k
+
 
 TARIFE = [
  T(id="universa-ambulant-uni-med-a-komfort", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-med|A", tarif="uni-med|A Komfort", stufe="basis", quelle=UNI_SRC, k=uni("Komfort")),
@@ -175,6 +213,8 @@ TARIFE = [
  T(id="arag-ambulant-483", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Ergänzungstarif für GKV-Versicherte", tarif="Tarif 483", stufe="premium", quelle=ARAG_SRC, k=arag()),
  T(id="huk-ambulant-azplus", gesellschaft="huk-coburg-kranken", anbieter="HUK-COBURG", produkt="Ambulanter Zusatzschutz", tarif="AZplus", stufe="komfort", quelle=HUK_SRC, k=huk()),
  T(id="muenchener-verein-ambulant-172-173-178", gesellschaft="munchener-verein-krankenversicherung", anbieter="Münchener Verein", produkt="Deutsche AmbulantVersicherung", tarif="172 + 173 + 178", stufe="premium", quelle=MV_SRC, k=mv()),
+ T(id="barmenia-ambulant-mehr-gesundheit-500", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="Mehr Gesundheit", tarif="Mehr Gesundheit 500", stufe="basis", quelle=BAR_SRC, k=bar()),
+ T(id="barmenia-ambulant-mehr-gesundheit-2000", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="Mehr Gesundheit", tarif="Mehr Gesundheit 2.000", stufe="komfort", quelle=BAR2_SRC, k=bar2()),
 ]
 
 def wandle(k):
