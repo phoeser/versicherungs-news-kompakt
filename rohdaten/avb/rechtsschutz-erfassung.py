@@ -500,6 +500,44 @@ def auxr():
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+ROL_SRC = dict(url="https://www.roland-rechtsschutz.de/privat/rechtsschutzversicherung/",
+               dokument="ROLAND Rechtsschutz Tarifkarten Starter/Komfort/Premium auf roland-rechtsschutz.de + Leistungsübersicht Top-Rechtsschutz W 1331 10.2023 (ARB 2024, Vertrieb Die Bayerische)", stand="2026", abgerufen="2026-12-16")
+def rolr(p):
+    L = lambda a, b: b if p else a
+    return {
+     "arbeitsrecht": (True, "Tarifkarte", None),
+     "aufhebungsvertrag": (True, "Tarifkarte", L("Beratung bis 1.250 €/Jahr", "Beratung bis 5.000 €/Jahr")),
+     "sozialrecht_widerspruch": (O, None, "nicht angegeben"),
+     "steuerrecht_vorgericht": (O, None, "nicht angegeben"),
+     "verwaltungsrecht": (O, None, "nicht angegeben"),
+     "vorsatz_straf": (False, "Tarifkarte", "nur mit Baustein StrafrechtPlus"),
+     "opferschutz": (O, None, "nicht angegeben"),
+     "familie_erbe": (True, "Tarifkarte", L("bis 1.250 €/Fall", "bis 5.000 €/Fall")),
+     "internet": (L(O, True), "Tarifkarte", L("nicht angegeben", "Online-Schutz-Radar")),
+     "urheberrecht": (O, None, "nicht angegeben"),
+     "mediation": (True, "W 1331", None),
+     "weltweit": (True, "W 1331", None),
+     "deckungssumme": (999999999, "Tarifkarte", None),
+     "strafkaution": (O, None, "nicht angegeben"),
+     "ausland_summe": (L(400000, 500000), "W 1331", None),
+     "selbstbeteiligung": (O, None, "Flex-SB 200/400 € im Beispiel, Optionen nicht veröffentlicht"),
+     "wartezeit": (3, "W 1331", "Arbeits-RS 3 Monate, Vertragsrecht ohne Wartezeit"),
+     "baurisiko": (L(False, True), "Tarifkarte", L(None, "Bauherrenrecht bis 5.000 €/Fall")),
+     "kapitalanlage": (True, "Tarifkarte", L("risikoarme Kapitalanlagen", "auch risikoreiche bis 100.000 € Anlagesumme")),
+     "vorvertraglich": (O, None, "nicht angegeben"),
+     "kostenminderung": (O, None, "nicht angegeben"),
+     "scheidung": (O, None, "nicht angegeben"),
+     "telefonberatung": (O, None, "nur Online-Rechtsberatung genannt"),
+     "innovationsklausel": (O, None, "nicht angegeben"),
+     "wartezeit_verzicht": (O, None, "nicht angegeben"),
+     "stichentscheid": (O, None, "nicht angegeben"),
+     "sb_rueckstufung": (O, None, "nicht angegeben"),
+     "kuendigungsverzicht": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "ARB nicht gelesen"),
+     "transparenz_uebersicht": (False, None, "Tarifvergleich-PDF nur mit Grafik-Haken"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-rechtsschutz-basis", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Grundschutz", stufe="komfort", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-rechtsschutz-plus", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="mit Rechtsschutz PLUS", stufe="premium", quelle=HUK_SRC, k=huk(True)),
@@ -524,6 +562,8 @@ TARIFE = [
  T(id="ruv-rechtsschutz-classic", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Privat-Rechtsschutz", tarif="classic", stufe="komfort", quelle=RUV_SRC, k=ruvr(False)),
  T(id="ruv-rechtsschutz-comfort", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Privat-Rechtsschutz", tarif="comfort", stufe="premium", quelle=RUV_SRC, k=ruvr(True)),
  T(id="auxilia-rechtsschutz-jurprivat", gesellschaft="auxilia-rs", anbieter="AUXILIA", produkt="JURPRIVAT", tarif="JURPRIVAT", stufe="premium", quelle=AUX_SRC, k=auxr()),
+ T(id="roland-rechtsschutz-komfort", gesellschaft="roland-rechtsschutz", anbieter="ROLAND", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Komfort", stufe="komfort", quelle=ROL_SRC, k=rolr(False)),
+ T(id="roland-rechtsschutz-premium", gesellschaft="roland-rechtsschutz", anbieter="ROLAND", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Premium", stufe="premium", quelle=ROL_SRC, k=rolr(True)),
 ]
 
 def wandle(k):
