@@ -328,6 +328,46 @@ def arag(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+GO_SRC = dict(url="https://www.barmeniagothaer.de/private-unfallversicherung/",
+              dokument="Gothaer Privat Kompakt Unfallversicherung: AVB Klassik/Plus/Premium 216887 und Spar/Basis 216888 (Stand 07/2023) + Tarifvergleich barmeniagothaer.de + Synopse 2023", stand="2023-07", abgerufen="2026-12-16")
+def go(st):
+    b, k = st == "basis", st == "klassik"
+    S = lambda x, y, z: x if b else (y if k else z)
+    return {
+     "zecken": (True, "Teil B § 1 Infektionen", "Borreliose und FSME"),
+     "infektion_haut": (True, "Tarifvergleich", "infektionsbedingte Invalidität in allen Linien"),
+     "kraftanstrengung": (not b, "Tarifvergleich", S("Eigenbewegung nicht versichert", None, None)),
+     "bandscheibe": (True, "Teil B § 4 4.2.5", "wenn ein Unfall überwiegende Ursache ist"),
+     "herzinfarkt": (not b, "Synopse", S("nur Epilepsie aus früherem Unfall", None, None)),
+     "bewusstsein": (not b, "Synopse; Tarifvergleich", S("nur Alkohol und Epilepsie aus früherem Unfall", None, None)),
+     "vergiftung": (not (b or k), "Teil B 1.4.2; Tarifvergleich", S("nur Lebensmittelvergiftungen", "nur Lebensmittelvergiftungen, Gase erst ab Plus", "Gase und Lebensmittel")),
+     "ertrinken": (True, "Synopse", "inkl. Dekompression"),
+     "psyche": (False, None, NG + "?"),
+     "organe": (not (b or k), "Teil C Gliedertaxen", S("Gliedertaxe S ohne Organe", "Gliedertaxe M ohne Organe", "Gliedertaxe XL mit Organen")),
+     "sofortleistung": (True, "Tarifvergleich", S("20 %", "30 %, mind. 10.000 €", "40 %, mind. 15.000 €")),
+     "luftsport": (False, None, NG + "?"),
+     "kriegsausland": (True, "Teil B § 4", None),
+     "leistung_ab_grad": (1, "Teil B § 2", None),
+     "gliedertaxe_hand": (S(55, 70, 75), "Teil C Gliedertaxen", S("Gliedertaxe S, M/XL wählbar", "Gliedertaxe M, L/XL wählbar", "Gliedertaxe XL, XXL wählbar")),
+     "gliedertaxe_auge": (S(50, 55, 65), "Teil C Gliedertaxen", None),
+     "invaliditaet_eintritt": (S(15, 18, 24), "Synopse", None),
+     "invaliditaet_feststellung": (S(21, 24, 30), "Synopse", None),
+     "bergungskosten": (S(15000, 50000, 1000000), "Tarifvergleich", None),
+     "kosmetik": (S(15000, 50000, 1000000), "Tarifvergleich", None),
+     "reha": (S(0, 2500, 25000), "Synopse", S("nicht versichert", None, None)),
+     "mitwirkung": (S(40, 50, 100), "Synopse", S(None, None, "keine Kürzung außer bei festgelegten Krankheiten")),
+     "alkohol": (9, "Synopse", S("Grenze nur am Steuer (1,1 ‰)", "Grenze nur am Steuer (1,3 ‰)", "Grenze nur am Steuer (1,5 ‰)")),
+     "innovationsklausel": (True, "§ 17 Garantie-Paket", "Gothaer Innovationsklausel" + ("?" if b else "")),
+     "mindeststandard_garantie": (not b, "Garantie-Paket", S("nicht gefunden", "GDV AUB 2020 und Arbeitskreis Beratungsprozesse", "GDV AUB 2020 und Arbeitskreis Beratungsprozesse")),
+     "besserstellung_vorversicherer": (False, None, NG),
+     "kuendigungsverzicht": (False, None, NG),
+     "vorsorge": (O, None, "nicht gefunden"),
+     "beitragsfreiheit_kinder": (O, None, "nicht gefunden"),
+     "transparenz_ein_werk": (False, None, "zwei Bedingungswerke (Spar/Basis und Klassik/Plus/Premium)"),
+     "transparenz_uebersicht": (True, None, "Tarifvergleich auf barmeniagothaer.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-unfall-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-unfall-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk(True)),
@@ -352,6 +392,9 @@ TARIFE = [
  T(id="arag-unfall-basis", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Unfall-Schutz", tarif="Basis", stufe="basis", quelle=ARAG_SRC, k=arag("basis")),
  T(id="arag-unfall-komfort", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Unfall-Schutz", tarif="Komfort", stufe="komfort", quelle=ARAG_SRC, k=arag("komfort")),
  T(id="arag-unfall-premium", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Unfall-Schutz", tarif="Premium", stufe="premium", quelle=ARAG_SRC, k=arag("premium")),
+ T(id="gothaer-unfall-basis", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Privat Kompakt Unfallversicherung", tarif="Basis", stufe="basis", quelle=GO_SRC, k=go("basis")),
+ T(id="gothaer-unfall-klassik", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Privat Kompakt Unfallversicherung", tarif="Klassik", stufe="komfort", quelle=GO_SRC, k=go("klassik")),
+ T(id="gothaer-unfall-premium", gesellschaft="gothaer-allgemeine-ag", anbieter="BarmeniaGothaer", produkt="Privat Kompakt Unfallversicherung", tarif="Premium", stufe="premium", quelle=GO_SRC, k=go("premium")),
 ]
 
 def wandle(k):
