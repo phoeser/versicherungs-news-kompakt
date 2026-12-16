@@ -425,6 +425,44 @@ def zur(top):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+RUV_SRC = dict(url="https://www.ruv.de/rechtsschutzversicherung/privatrechtsschutz",
+               dokument="R+V Privat-Rechtsschutz: Tariftabelle classic/comfort auf ruv.de + R+V Rechtsschutz Kundeninformation 01/2023 (Leistungsübersicht 01/2021)", stand="2023-01", abgerufen="2026-12-16")
+def ruvr(c):
+    L = lambda a, b: b if c else a
+    return {
+     "arbeitsrecht": (True, "Leistungsübersicht", "abwählbar"),
+     "aufhebungsvertrag": (True, "Leistungsübersicht", "bis 500 €"),
+     "sozialrecht_widerspruch": (True, "Leistungsübersicht", "auch außergerichtlich"),
+     "steuerrecht_vorgericht": (True, "Leistungsübersicht", "auch außergerichtlich"),
+     "verwaltungsrecht": (True, "Leistungsübersicht", "auch außergerichtlich, Privatbereich"),
+     "vorsatz_straf": (False, "Leistungsübersicht", "nur mit Baustein Spezial-Straf-RS"),
+     "opferschutz": (True, "Leistungsübersicht", None),
+     "familie_erbe": (True, "Leistungsübersicht", "bis 500 €, mit Baustein (nur comfort) 1.000 €"),
+     "internet": (True, "ruv.de Tariftabelle", L("weltweiter Internetvertrags-RS bis 30.000 €", "bis 300.000 €")),
+     "urheberrecht": (False, "Leistungsübersicht", "nur mit Baustein (comfort)"),
+     "mediation": (True, "Leistungsübersicht", "ohne SB"),
+     "weltweit": (True, "Leistungsübersicht", L("6 Monate", "3 Jahre")),
+     "deckungssumme": (L(1000000, 4000000), "ruv.de Tariftabelle", None),
+     "strafkaution": (L(100000, 300000), "ruv.de Tariftabelle", "zinsloses Darlehen"),
+     "ausland_summe": (L(30000, 300000), "Leistungsübersicht", None),
+     "selbstbeteiligung": (O, None, "nicht angegeben"),
+     "wartezeit": (O, None, "nicht angegeben"),
+     "baurisiko": (O, None, "nicht angegeben"),
+     "kapitalanlage": (False, "Leistungsübersicht", "nur per Baustein (comfort)"),
+     "vorvertraglich": (O, None, "nicht angegeben"),
+     "kostenminderung": (O, None, "nicht angegeben"),
+     "scheidung": (False, "Leistungsübersicht", "nur Familienrecht bis 500 €?"),
+     "telefonberatung": (True, "Leistungsübersicht", "R+V-Anwaltstelefon"),
+     "innovationsklausel": (True, "Leistungsübersicht", "Innovationsgarantie"),
+     "wartezeit_verzicht": (O, None, "nicht angegeben"),
+     "stichentscheid": (O, None, "nicht angegeben"),
+     "sb_rueckstufung": (O, None, "nicht angegeben"),
+     "kuendigungsverzicht": (O, None, "nicht angegeben"),
+     "transparenz_ein_werk": (O, None, "AVB nicht öffentlich verlinkt"),
+     "transparenz_uebersicht": (True, None, "Tariftabelle auf ruv.de"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-rechtsschutz-basis", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Grundschutz", stufe="komfort", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-rechtsschutz-plus", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="mit Rechtsschutz PLUS", stufe="premium", quelle=HUK_SRC, k=huk(True)),
@@ -446,6 +484,8 @@ TARIFE = [
  T(id="devk-rechtsschutz-premium", gesellschaft="devk-rechtsschutz", anbieter="DEVK", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Premium-Schutz", stufe="premium", quelle=DEVK_SRC, k=devk(True)),
  T(id="zurich-rechtsschutz-basis", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="PrivatSchutz Rechtsschutz", tarif="Basis", stufe="basis", quelle=ZU_SRC, k=zur(False)),
  T(id="zurich-rechtsschutz-top", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="PrivatSchutz Rechtsschutz", tarif="Top", stufe="premium", quelle=ZU_SRC, k=zur(True)),
+ T(id="ruv-rechtsschutz-classic", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Privat-Rechtsschutz", tarif="classic", stufe="komfort", quelle=RUV_SRC, k=ruvr(False)),
+ T(id="ruv-rechtsschutz-comfort", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Privat-Rechtsschutz", tarif="comfort", stufe="premium", quelle=RUV_SRC, k=ruvr(True)),
 ]
 
 def wandle(k):
