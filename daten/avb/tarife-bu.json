@@ -863,6 +863,861 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "universa-bu-exklusiv",
+   "gesellschaft": "universa-leben",
+   "anbieter": "uniVersa",
+   "produkt": "Exklusiv SBU",
+   "tarif": "Exklusiv SBU 25",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://universa.de/site/assets/files/112016/lvb-001_avb_exklusivsbu.pdf",
+    "dokument": "uniVersa Allgemeine Versicherungsbedingungen Exklusiv SBU 25 (LVB-001 01.25)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 2 Abs. 3",
+     "hinweis": "Einkommensminderung über 20 % unzumutbar"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 2 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 2 Abs. 22",
+     "hinweis": "keine Meldefrist"
+    },
+    "au_klausel": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 1 Abs. 1 b, § 18",
+     "pruefen": true,
+     "hinweis": "Dauer nicht gelesen"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 1 Abs. 2",
+     "hinweis": "auch unter 50 % BU"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 2 Abs. 4"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 20 Abs. 1",
+     "hinweis": "viele Anlässe, bis Alter 47"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 20 Abs. 2",
+     "hinweis": "nach 5 und 10 Jahren"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 22",
+     "hinweis": "bei Anhebung der Regelaltersgrenze, bis 70"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 1 Abs. 10",
+     "hinweis": "auch bei Wohnsitz im Ausland"
+    },
+    "wiedereingliederung": {
+     "wert": false,
+     "fundstelle": "LVB-001 01.25",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 2 Abs. 5"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "LVB-001 01.25 § 1 Abs. 1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": 500,
+     "fundstelle": "LVB-001 01.25 § 20 Abs. 4",
+     "hinweis": "max. 50 % bzw. 6.000 € Jahresrente je Anlass"
+    },
+    "umorganisation_ma": {
+     "wert": 11,
+     "fundstelle": "LVB-001 01.25 § 2 Abs. 1",
+     "hinweis": "Verzicht bei weniger als 11 Mitarbeitern inkl. Inhaber"
+    },
+    "rente_max": {
+     "wert": 2500,
+     "fundstelle": "LVB-001 01.25 § 20 Abs. 4",
+     "pruefen": true,
+     "hinweis": "30.000 € Jahresrente gesamt"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 12 Abs. 4",
+     "hinweis": "keine Operationen, keine Diäten"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 6 Abs. 2 a"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 6 Abs. 2 e",
+     "hinweis": "Ausschluss nur ABC mit Massenwirkung"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "LVB-001 01.25 § 7 Abs. 14",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 2 Abs. 21",
+     "hinweis": "Berufswechsel nicht anzeigepflichtig"
+    },
+    "nachpruefung_fair": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 15 Abs. 1",
+     "hinweis": "Verweisung nur bei gleicher Lebensstellung"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 1 Abs. 8"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 10 Abs. 6",
+     "hinweis": "einmal bis 24 Monate zinslos"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 0,
+     "fundstelle": "LVB-001 01.25 § 14 Abs. 1",
+     "hinweis": "Verzicht"
+    },
+    "entscheidung_frist": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 14 Abs. 1",
+     "hinweis": "3 Wochen nach vollständigen Unterlagen"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 1 Abs. 1 c",
+     "hinweis": "wählbar"
+    },
+    "beitragsdynamik": {
+     "wert": false,
+     "fundstelle": "LVB-001 01.25",
+     "pruefen": true,
+     "hinweis": "nicht im gelesenen Teil"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 12 Abs. 3"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "bayerische-bu-protect",
+   "gesellschaft": "by-die-bayerische-lebensversicherung-vvag",
+   "anbieter": "Die Bayerische",
+   "produkt": "BU PROTECT",
+   "tarif": "BU PROTECT",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://diebayerische.de/dam/jcr:c558b98c-36b0-4ce5-9f14-f4778af12ff3/660110_avb_bu-protect.pdf",
+    "dokument": "Die Bayerische BU PROTECT, Allgemeine Bedingungen für die Berufsunfähigkeits-Versicherung mit erweiterten Leistungen (B 660110, 25L07)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "B 660110 § 2 Abs. 1"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "B 660110 § 2 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "B 660110 § 1 Abs. 1, § 22",
+     "pruefen": true,
+     "hinweis": "Kürzung nur bei grober Fahrlässigkeit nach Hinweis"
+    },
+    "au_klausel": {
+     "wert": false,
+     "fundstelle": "B 660110 §§ 6–8",
+     "hinweis": "nur als Option AU-Schutz"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "B 660110 § 1 Abs. 2",
+     "hinweis": "auch unter 50 % BU"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "B 660110 § 2 Abs. 4"
+    },
+    "nachversicherung_ereignis": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "B 660110 § 1 Abs. 8"
+    },
+    "wiedereingliederung": {
+     "wert": false,
+     "fundstelle": "B 660110 § 9",
+     "hinweis": "nur mit Prestige-Schutz"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "B 660110 § 2 Abs. 11"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "B 660110 § 2 Abs. 1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "umorganisation_ma": {
+     "wert": 5,
+     "fundstelle": "B 660110 § 2 Abs. 2",
+     "hinweis": "bis 5 Mitarbeiter inkl. Inhaber"
+    },
+    "rente_max": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_arztanordnung": {
+     "wert": false,
+     "fundstelle": "B 660110",
+     "pruefen": true,
+     "hinweis": "im gelesenen Teil nicht geregelt"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "B 660110 § 14 a"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "B 660110 § 14 g",
+     "hinweis": "ABC nur bei Massenereignis ausgeschlossen"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "B 660110 § 15 Abs. 16",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "B 660110 § 16",
+     "hinweis": "Verzicht auf Anzeige gefahrerhöhender Umstände"
+    },
+    "nachpruefung_fair": {
+     "wert": false,
+     "fundstelle": "B 660110 § 21 Abs. 1",
+     "hinweis": "neu erworbene Fähigkeiten zählen"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "B 660110 § 1 Abs. 7"
+    },
+    "beitragsstundung": {
+     "wert": false,
+     "fundstelle": "B 660110 § 25 Abs. 5",
+     "hinweis": "nur nach Vereinbarung"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 12,
+     "fundstelle": "B 660110 § 20 Abs. 2",
+     "hinweis": "einmalig bis 12 Monate"
+    },
+    "entscheidung_frist": {
+     "wert": false,
+     "fundstelle": "B 660110 § 20 Abs. 1",
+     "hinweis": "keine Frist"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "B 660110 § 1 Abs. 1 c",
+     "hinweis": "wählbar"
+    },
+    "beitragsdynamik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "B 660110 § 17 Abs. 2"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk, Optionen enthalten"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hannoversche-bu-premium",
+   "gesellschaft": "hannoversche-lv-ag",
+   "anbieter": "Hannoversche",
+   "produkt": "Berufsunfähigkeitsversicherung",
+   "tarif": "Premium",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.hannoversche.de/dam/bu-eu/bedingungen/bedingungen-einkommensabsicherung-aktuell.pdf",
+    "dokument": "Hannoversche Allgemeine Bedingungen für die Berufsunfähigkeitsversicherung SBU26 (Einkommensabsicherung BEDE26, 700.0005.36), Tarife Premium/Premium-Plus/Premium-Exklusiv",
+    "stand": "2026-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "SBU26 § 14 Abs. 4, § 15",
+     "pruefen": true,
+     "hinweis": "rückwirkend ab Eintritt; Kürzung nur bei grober Fahrlässigkeit nach Hinweis"
+    },
+    "au_klausel": {
+     "wert": false,
+     "fundstelle": "SBU26 § 2"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5 Abs. 4–7",
+     "hinweis": "täglicher Hilfebedarf ab 90 Minuten"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5 Abs. 3"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "SBU26 § 7 Abs. 1 a",
+     "hinweis": "bis Alter 50"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "SBU26 § 7 Abs. 1 b",
+     "hinweis": "zum 5. Stichtag, max. 6.000 € Jahresrente"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "SBU26 § 7 Abs. 8–9",
+     "hinweis": "bei Anhebung der Regelaltersgrenze, bis 70"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "SBU26 § 1 Abs. 1"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "SBU26 § 1 Abs. 4",
+     "hinweis": "12 Monatsrenten nach 3 Jahren Leistung, max. 15.000 €"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "SBU26 § 1 Abs. 1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": null,
+     "fundstelle": "SBU26 § 7 Abs. 2",
+     "pruefen": true,
+     "hinweis": "max. 50 % der Ausgangsrente je Erhöhung, kein fester Eurobetrag"
+    },
+    "umorganisation_ma": {
+     "wert": 10,
+     "fundstelle": "SBU26 § 5",
+     "hinweis": "Verzicht bei weniger als 10 Vollzeitmitarbeitern"
+    },
+    "rente_max": {
+     "wert": 4000,
+     "fundstelle": "SBU26 § 7 Abs. 1 Nr. 5",
+     "pruefen": true,
+     "hinweis": "48.000 € Jahresrente nach Nachversicherung"
+    },
+    "keine_arztanordnung": {
+     "wert": false,
+     "fundstelle": "SBU26",
+     "pruefen": true,
+     "hinweis": "im gelesenen Text nicht geregelt"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "SBU26 § 9 b"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "SBU26 § 9 g",
+     "hinweis": "ABC nur über 1.000 Gefährdete ausgeschlossen"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "SBU26 § 11 Abs. 13",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "SBU26",
+     "pruefen": true,
+     "hinweis": "keine Gefahrerhöhungsregel"
+    },
+    "nachpruefung_fair": {
+     "wert": false,
+     "fundstelle": "SBU26 § 14 Abs. 1",
+     "hinweis": "neu erworbene Fähigkeiten zählen"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "SBU26 § 23 Abs. 3"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "SBU26 § 23 Abs. 1",
+     "hinweis": "zinslos bis 24 Monate, insgesamt 36"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 0,
+     "fundstelle": "SBU26 § 13 Abs. 2",
+     "hinweis": "Verzicht"
+    },
+    "entscheidung_frist": {
+     "wert": true,
+     "fundstelle": "SBU26 § 13",
+     "hinweis": "5 Arbeitstage nach Unterlagen: Entscheidung oder nächste Schritte"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "SBU26 § 6 Abs. 14",
+     "hinweis": "Tarif-Option L"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "SBU26 § 6 Abs. 3–5",
+     "hinweis": "Tarif-Option D"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "SBU26 § 12 Abs. 2, § 14 Abs. 2"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hannoversche-bu-plus",
+   "gesellschaft": "hannoversche-lv-ag",
+   "anbieter": "Hannoversche",
+   "produkt": "Berufsunfähigkeitsversicherung",
+   "tarif": "Premium-Plus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.hannoversche.de/dam/bu-eu/bedingungen/bedingungen-einkommensabsicherung-aktuell.pdf",
+    "dokument": "Hannoversche Allgemeine Bedingungen für die Berufsunfähigkeitsversicherung SBU26 (Einkommensabsicherung BEDE26, 700.0005.36), Tarife Premium/Premium-Plus/Premium-Exklusiv",
+    "stand": "2026-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "SBU26 § 14 Abs. 4, § 15",
+     "pruefen": true,
+     "hinweis": "rückwirkend ab Eintritt; Kürzung nur bei grober Fahrlässigkeit nach Hinweis"
+    },
+    "au_klausel": {
+     "wert": true,
+     "fundstelle": "SBU26 § 2",
+     "hinweis": "bis 24 Monatsrenten"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5 Abs. 4–7",
+     "hinweis": "täglicher Hilfebedarf ab 90 Minuten"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5 Abs. 3"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "SBU26 § 7 Abs. 1 a",
+     "hinweis": "bis Alter 50"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "SBU26 § 7 Abs. 1 b",
+     "hinweis": "zum 5. Stichtag, max. 6.000 € Jahresrente"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "SBU26 § 7 Abs. 8–9",
+     "hinweis": "bei Anhebung der Regelaltersgrenze, bis 70"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "SBU26 § 1 Abs. 1"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "SBU26 § 1 Abs. 4",
+     "hinweis": "12 Monatsrenten nach 3 Jahren Leistung, max. 15.000 €"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "SBU26 § 1 Abs. 1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": null,
+     "fundstelle": "SBU26 § 7 Abs. 2",
+     "pruefen": true,
+     "hinweis": "max. 50 % der Ausgangsrente je Erhöhung, kein fester Eurobetrag"
+    },
+    "umorganisation_ma": {
+     "wert": 10,
+     "fundstelle": "SBU26 § 5",
+     "hinweis": "Verzicht bei weniger als 10 Vollzeitmitarbeitern"
+    },
+    "rente_max": {
+     "wert": 4000,
+     "fundstelle": "SBU26 § 7 Abs. 1 Nr. 5",
+     "pruefen": true,
+     "hinweis": "48.000 € Jahresrente nach Nachversicherung"
+    },
+    "keine_arztanordnung": {
+     "wert": false,
+     "fundstelle": "SBU26",
+     "pruefen": true,
+     "hinweis": "im gelesenen Text nicht geregelt"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "SBU26 § 9 b"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "SBU26 § 9 g",
+     "hinweis": "ABC nur über 1.000 Gefährdete ausgeschlossen"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "SBU26 § 11 Abs. 13",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "SBU26",
+     "pruefen": true,
+     "hinweis": "keine Gefahrerhöhungsregel"
+    },
+    "nachpruefung_fair": {
+     "wert": false,
+     "fundstelle": "SBU26 § 14 Abs. 1",
+     "hinweis": "neu erworbene Fähigkeiten zählen"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "SBU26 § 23 Abs. 3"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "SBU26 § 23 Abs. 1",
+     "hinweis": "zinslos bis 24 Monate, insgesamt 36"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 0,
+     "fundstelle": "SBU26 § 13 Abs. 2",
+     "hinweis": "Verzicht"
+    },
+    "entscheidung_frist": {
+     "wert": true,
+     "fundstelle": "SBU26 § 13",
+     "hinweis": "5 Arbeitstage nach Unterlagen: Entscheidung oder nächste Schritte"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "SBU26 § 6 Abs. 14",
+     "hinweis": "Tarif-Option L"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "SBU26 § 6 Abs. 3–5",
+     "hinweis": "Tarif-Option D"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "SBU26 § 12 Abs. 2, § 14 Abs. 2"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hannoversche-bu-exklusiv",
+   "gesellschaft": "hannoversche-lv-ag",
+   "anbieter": "Hannoversche",
+   "produkt": "Berufsunfähigkeitsversicherung",
+   "tarif": "Premium-Exklusiv",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.hannoversche.de/dam/bu-eu/bedingungen/bedingungen-einkommensabsicherung-aktuell.pdf",
+    "dokument": "Hannoversche Allgemeine Bedingungen für die Berufsunfähigkeitsversicherung SBU26 (Einkommensabsicherung BEDE26, 700.0005.36), Tarife Premium/Premium-Plus/Premium-Exklusiv",
+    "stand": "2026-08",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "SBU26 § 14 Abs. 4, § 15",
+     "pruefen": true,
+     "hinweis": "rückwirkend ab Eintritt; Kürzung nur bei grober Fahrlässigkeit nach Hinweis"
+    },
+    "au_klausel": {
+     "wert": true,
+     "fundstelle": "SBU26 § 3",
+     "hinweis": "bis 36 Monatsrenten"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5 Abs. 4–7",
+     "hinweis": "täglicher Hilfebedarf ab 90 Minuten"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5 Abs. 3"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "SBU26 § 7 Abs. 1 a",
+     "hinweis": "bis Alter 50"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "SBU26 § 7 Abs. 1 b",
+     "hinweis": "zum 5. Stichtag, max. 6.000 € Jahresrente"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "SBU26 § 7 Abs. 8–9",
+     "hinweis": "bei Anhebung der Regelaltersgrenze, bis 70"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "SBU26 § 1 Abs. 1"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "SBU26 § 1 Abs. 4",
+     "hinweis": "12 Monatsrenten nach 3 Jahren Leistung, max. 15.000 €"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "SBU26 § 5"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "SBU26 § 1 Abs. 1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": null,
+     "fundstelle": "SBU26 § 7 Abs. 2",
+     "pruefen": true,
+     "hinweis": "max. 50 % der Ausgangsrente je Erhöhung, kein fester Eurobetrag"
+    },
+    "umorganisation_ma": {
+     "wert": 10,
+     "fundstelle": "SBU26 § 5",
+     "hinweis": "Verzicht bei weniger als 10 Vollzeitmitarbeitern"
+    },
+    "rente_max": {
+     "wert": 4000,
+     "fundstelle": "SBU26 § 7 Abs. 1 Nr. 5",
+     "pruefen": true,
+     "hinweis": "48.000 € Jahresrente nach Nachversicherung"
+    },
+    "keine_arztanordnung": {
+     "wert": false,
+     "fundstelle": "SBU26",
+     "pruefen": true,
+     "hinweis": "im gelesenen Text nicht geregelt"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "SBU26 § 9 b"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "SBU26 § 9 g",
+     "hinweis": "ABC nur über 1.000 Gefährdete ausgeschlossen"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "SBU26 § 11 Abs. 13",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "SBU26",
+     "pruefen": true,
+     "hinweis": "keine Gefahrerhöhungsregel"
+    },
+    "nachpruefung_fair": {
+     "wert": false,
+     "fundstelle": "SBU26 § 14 Abs. 1",
+     "hinweis": "neu erworbene Fähigkeiten zählen"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "SBU26 § 23 Abs. 3"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "SBU26 § 23 Abs. 1",
+     "hinweis": "zinslos bis 24 Monate, insgesamt 36"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 0,
+     "fundstelle": "SBU26 § 13 Abs. 2",
+     "hinweis": "Verzicht"
+    },
+    "entscheidung_frist": {
+     "wert": true,
+     "fundstelle": "SBU26 § 13",
+     "hinweis": "5 Arbeitstage nach Unterlagen: Entscheidung oder nächste Schritte"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "SBU26 § 6 Abs. 14",
+     "hinweis": "Tarif-Option L"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "SBU26 § 6 Abs. 3–5",
+     "hinweis": "Tarif-Option D"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "SBU26 § 12 Abs. 2, § 14 Abs. 2"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk für alle Tarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

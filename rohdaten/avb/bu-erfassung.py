@@ -132,12 +132,122 @@ def wgv():
      gutachten_kosten=(True, P + " § 7 Abs. 2, § 9 Abs. 2", None),
      transparenz_ein_werk=(False, None, "Dynamik in Besonderen Bedingungen"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+UNI_SRC = dict(url="https://universa.de/site/assets/files/112016/lvb-001_avb_exklusivsbu.pdf",
+               dokument="uniVersa Allgemeine Versicherungsbedingungen Exklusiv SBU 25 (LVB-001 01.25)", stand="2025-01", abgerufen="2026-12-16")
+def uni():
+    P = "LVB-001 01.25"
+    return basis(
+     verzicht_abstrakte_verweisung=(True, P + " § 2 Abs. 3", "Einkommensminderung über 20 % unzumutbar"),
+     prognose_6_monate=(True, P + " § 2 Abs. 1", None),
+     rueckwirkend=(True, P + " § 2 Abs. 22", "keine Meldefrist"),
+     au_klausel=(True, P + " § 1 Abs. 1 b, § 18", "Dauer nicht gelesen?"),
+     pflege_bu=(True, P + " § 1 Abs. 2", "auch unter 50 % BU"),
+     ausscheiden_beruf=(True, P + " § 2 Abs. 4", None),
+     nachversicherung_ereignis=(True, P + " § 20 Abs. 1", "viele Anlässe, bis Alter 47"),
+     nachversicherung_rente=(500, P + " § 20 Abs. 4", "max. 50 % bzw. 6.000 € Jahresrente je Anlass"),
+     nachversicherung_ohne_anlass=(True, P + " § 20 Abs. 2", "nach 5 und 10 Jahren"),
+     verlaengerung_ohne_gp=(True, P + " § 22", "bei Anhebung der Regelaltersgrenze, bis 70"),
+     weltweit=(True, P + " § 1 Abs. 10", "auch bei Wohnsitz im Ausland"),
+     wiedereingliederung=(False, P, NG),
+     infektionsklausel=(True, P + " § 2 Abs. 5", None),
+     bu_grad=(50, P + " § 1 Abs. 1", None),
+     endalter=(O, None, "Annahmegrenze, nicht in den AVB"),
+     umorganisation_ma=(11, P + " § 2 Abs. 1", "Verzicht bei weniger als 11 Mitarbeitern inkl. Inhaber"),
+     rente_max=(2500, P + " § 20 Abs. 4", "30.000 € Jahresrente gesamt?"),
+     keine_arztanordnung=(True, P + " § 12 Abs. 4", "keine Operationen, keine Diäten"),
+     krieg_passiv=(True, P + " § 6 Abs. 2 a", None),
+     terror=(True, P + " § 6 Abs. 2 e", "Ausschluss nur ABC mit Massenwirkung"),
+     ruecktritt_frist=(5, P + " § 7 Abs. 14", "10 Jahre bei Vorsatz/Arglist"),
+     keine_gefahrerhoehung=(True, P + " § 2 Abs. 21", "Berufswechsel nicht anzeigepflichtig"),
+     nachpruefung_fair=(True, P + " § 15 Abs. 1", "Verweisung nur bei gleicher Lebensstellung"),
+     stundung_pruefung=(True, P + " § 1 Abs. 8", None),
+     beitragsstundung=(True, P + " § 10 Abs. 6", "einmal bis 24 Monate zinslos"),
+     befristung_anerkenntnis=(0, P + " § 14 Abs. 1", "Verzicht"),
+     entscheidung_frist=(True, P + " § 14 Abs. 1", "3 Wochen nach vollständigen Unterlagen"),
+     leistungsdynamik=(True, P + " § 1 Abs. 1 c", "wählbar"),
+     beitragsdynamik=(False, P, "nicht im gelesenen Teil?"),
+     gutachten_kosten=(True, P + " § 12 Abs. 3", None),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+BY_SRC = dict(url="https://diebayerische.de/dam/jcr:c558b98c-36b0-4ce5-9f14-f4778af12ff3/660110_avb_bu-protect.pdf",
+              dokument="Die Bayerische BU PROTECT, Allgemeine Bedingungen für die Berufsunfähigkeits-Versicherung mit erweiterten Leistungen (B 660110, 25L07)", stand="2025-01", abgerufen="2026-12-16")
+def bay():
+    P = "B 660110"
+    return basis(
+     verzicht_abstrakte_verweisung=(True, P + " § 2 Abs. 1", None),
+     prognose_6_monate=(True, P + " § 2 Abs. 1", None),
+     rueckwirkend=(True, P + " § 1 Abs. 1, § 22", "Kürzung nur bei grober Fahrlässigkeit nach Hinweis?"),
+     au_klausel=(False, P + " §§ 6–8", "nur als Option AU-Schutz"),
+     pflege_bu=(True, P + " § 1 Abs. 2", "auch unter 50 % BU"),
+     ausscheiden_beruf=(True, P + " § 2 Abs. 4", None),
+     weltweit=(True, P + " § 1 Abs. 8", None),
+     wiedereingliederung=(False, P + " § 9", "nur mit Prestige-Schutz"),
+     infektionsklausel=(True, P + " § 2 Abs. 11", None),
+     bu_grad=(50, P + " § 2 Abs. 1", None),
+     endalter=(O, None, "Annahmegrenze, nicht in den AVB"),
+     umorganisation_ma=(5, P + " § 2 Abs. 2", "bis 5 Mitarbeiter inkl. Inhaber"),
+     keine_arztanordnung=(False, P, "im gelesenen Teil nicht geregelt?"),
+     krieg_passiv=(True, P + " § 14 a", None),
+     terror=(True, P + " § 14 g", "ABC nur bei Massenereignis ausgeschlossen"),
+     ruecktritt_frist=(5, P + " § 15 Abs. 16", "10 Jahre bei Vorsatz/Arglist"),
+     keine_gefahrerhoehung=(True, P + " § 16", "Verzicht auf Anzeige gefahrerhöhender Umstände"),
+     nachpruefung_fair=(False, P + " § 21 Abs. 1", "neu erworbene Fähigkeiten zählen"),
+     stundung_pruefung=(True, P + " § 1 Abs. 7", None),
+     beitragsstundung=(False, P + " § 25 Abs. 5", "nur nach Vereinbarung"),
+     befristung_anerkenntnis=(12, P + " § 20 Abs. 2", "einmalig bis 12 Monate"),
+     entscheidung_frist=(False, P + " § 20 Abs. 1", "keine Frist"),
+     leistungsdynamik=(True, P + " § 1 Abs. 1 c", "wählbar"),
+     gutachten_kosten=(True, P + " § 17 Abs. 2", None),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk, Optionen enthalten"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+HAN_SRC = dict(url="https://www.hannoversche.de/dam/bu-eu/bedingungen/bedingungen-einkommensabsicherung-aktuell.pdf",
+               dokument="Hannoversche Allgemeine Bedingungen für die Berufsunfähigkeitsversicherung SBU26 (Einkommensabsicherung BEDE26, 700.0005.36), Tarife Premium/Premium-Plus/Premium-Exklusiv", stand="2026-08", abgerufen="2026-12-16")
+def han(st):
+    p = st == "premium"; ex = st == "exklusiv"; P = "SBU26"
+    return basis(
+     verzicht_abstrakte_verweisung=(True, P + " § 5", None),
+     prognose_6_monate=(True, P + " § 5 Abs. 1", None),
+     rueckwirkend=(True, P + " § 14 Abs. 4, § 15", "rückwirkend ab Eintritt; Kürzung nur bei grober Fahrlässigkeit nach Hinweis?"),
+     au_klausel=(not p, P + (" § 3" if ex else " § 2"), None if p else ("bis 36 Monatsrenten" if ex else "bis 24 Monatsrenten")),
+     pflege_bu=(True, P + " § 5 Abs. 4–7", "täglicher Hilfebedarf ab 90 Minuten"),
+     ausscheiden_beruf=(True, P + " § 5 Abs. 3", None),
+     nachversicherung_ereignis=(True, P + " § 7 Abs. 1 a", "bis Alter 50"),
+     nachversicherung_rente=(O, P + " § 7 Abs. 2", "max. 50 % der Ausgangsrente je Erhöhung, kein fester Eurobetrag?"),
+     nachversicherung_ohne_anlass=(True, P + " § 7 Abs. 1 b", "zum 5. Stichtag, max. 6.000 € Jahresrente"),
+     verlaengerung_ohne_gp=(True, P + " § 7 Abs. 8–9", "bei Anhebung der Regelaltersgrenze, bis 70"),
+     weltweit=(True, P + " § 1 Abs. 1", None),
+     wiedereingliederung=(True, P + " § 1 Abs. 4", "12 Monatsrenten nach 3 Jahren Leistung, max. 15.000 €"),
+     infektionsklausel=(True, P + " § 5", None),
+     bu_grad=(50, P + " § 1 Abs. 1", None),
+     endalter=(O, None, "Annahmegrenze, nicht in den AVB"),
+     umorganisation_ma=(10, P + " § 5", "Verzicht bei weniger als 10 Vollzeitmitarbeitern"),
+     rente_max=(4000, P + " § 7 Abs. 1 Nr. 5", "48.000 € Jahresrente nach Nachversicherung?"),
+     keine_arztanordnung=(False, P, "im gelesenen Text nicht geregelt?"),
+     krieg_passiv=(True, P + " § 9 b", None),
+     terror=(True, P + " § 9 g", "ABC nur über 1.000 Gefährdete ausgeschlossen"),
+     ruecktritt_frist=(5, P + " § 11 Abs. 13", "10 Jahre bei Vorsatz/Arglist"),
+     keine_gefahrerhoehung=(True, P, "keine Gefahrerhöhungsregel?"),
+     nachpruefung_fair=(False, P + " § 14 Abs. 1", "neu erworbene Fähigkeiten zählen"),
+     stundung_pruefung=(True, P + " § 23 Abs. 3", None),
+     beitragsstundung=(True, P + " § 23 Abs. 1", "zinslos bis 24 Monate, insgesamt 36"),
+     befristung_anerkenntnis=(0, P + " § 13 Abs. 2", "Verzicht"),
+     entscheidung_frist=(True, P + " § 13", "5 Arbeitstage nach Unterlagen: Entscheidung oder nächste Schritte"),
+     leistungsdynamik=(True, P + " § 6 Abs. 14", "Tarif-Option L"),
+     beitragsdynamik=(True, P + " § 6 Abs. 3–5", "Tarif-Option D"),
+     gutachten_kosten=(True, P + " § 12 Abs. 2, § 14 Abs. 2", None),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk für alle Tarife"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="huk-bu-classic", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Berufsunfähigkeitsversicherung", tarif="Classic", stufe="basis", quelle=HUK_SRC, k=huk("classic")),
  T(id="huk-bu-premium", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Berufsunfähigkeitsversicherung", tarif="Premium Schutz", stufe="komfort", quelle=HUK_SRC, k=huk("premium")),
  T(id="huk-bu-premiumplus", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Berufsunfähigkeitsversicherung", tarif="Premium Plus Schutz", stufe="premium", quelle=HUK_SRC, k=huk("premiumplus")),
  T(id="cosmosdirekt-bu", gesellschaft="cosmos-leben", anbieter="CosmosDirekt", produkt="Berufsunfähigkeits-Versicherung", tarif="SBU", stufe="komfort", quelle=COS_SRC, k=cos()),
  T(id="wgv-bu", gesellschaft="wgv-leben", anbieter="WGV", produkt="Berufsunfähigkeitsversicherung", tarif="BU", stufe="komfort", quelle=WGV_SRC, k=wgv()),
+ T(id="universa-bu-exklusiv", gesellschaft="universa-leben", anbieter="uniVersa", produkt="Exklusiv SBU", tarif="Exklusiv SBU 25", stufe="premium", quelle=UNI_SRC, k=uni()),
+ T(id="bayerische-bu-protect", gesellschaft="by-die-bayerische-lebensversicherung-vvag", anbieter="Die Bayerische", produkt="BU PROTECT", tarif="BU PROTECT", stufe="komfort", quelle=BY_SRC, k=bay()),
+ T(id="hannoversche-bu-premium", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Berufsunfähigkeitsversicherung", tarif="Premium", stufe="basis", quelle=HAN_SRC, k=han("premium")),
+ T(id="hannoversche-bu-plus", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Berufsunfähigkeitsversicherung", tarif="Premium-Plus", stufe="komfort", quelle=HAN_SRC, k=han("plus")),
+ T(id="hannoversche-bu-exklusiv", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Berufsunfähigkeitsversicherung", tarif="Premium-Exklusiv", stufe="premium", quelle=HAN_SRC, k=han("exklusiv")),
 ]
 
 def wandle(k):
