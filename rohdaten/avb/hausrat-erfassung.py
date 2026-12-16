@@ -937,6 +937,49 @@ def vpvh(ex):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+# ---- Concordia Hausrat Basis / Basis-Plus / Sorglos (Kundeninformation VH-210 2023-07, VHB 2021, Pauschaldeklaration) ----
+CCD_SRC = dict(url="https://www.concordia.de/fileadmin/user_upload/Website/Unternehmen/Dateien/Umwelt-Nachhaltigkeit/VH-210-2023-07.pdf",
+               dokument="Concordia Kundeninformation zu Ihrer Hausratversicherung (VH-210-2023-07): Pauschaldeklaration Sorglos/Basis-Plus/Basis, VHB 2021, Besondere Bedingungen", stand="2023-07", abgerufen="2026-12-16")
+def ccd(st):
+    i = ["basis", "basis-plus", "sorglos"].index(st)
+    L = lambda *a: a[i]; D = "Pauschaldeklaration"
+    return {
+     "ueberspannung": (i == 2, D + " II.2", L("nur soweit vereinbart", "nur soweit vereinbart", None)),
+     "fahrrad": (i == 2, D + " III.35", L("nur soweit vereinbart", "nur soweit vereinbart", "je Fahrrad bis 1 % der VS")),
+     "diebstahl_kfz": (i >= 1, D + " III.34", L("nicht versichert", "bis 2.000 €, ohne Wertsachen", "weltweit bis 3.000 €")),
+     "einfacher_diebstahl": (i >= 1, D + " III.41", L("nicht versichert", "Gartenmöbel u. a. bis 2.000 €", "bis 5.000 €")),
+     "trickdiebstahl": (i == 2, D + " III.32", L("nicht versichert", "nicht versichert", "in der Wohnung bis 5.000 €")),
+     "phishing": (False, D + " III.70", "nur mit Baustein Internet"),
+     "kartenmissbrauch": (i >= 1, D + " III.22", L("nicht versichert", "bis 1.500 €", "bis 2.000 €")),
+     "sengschaeden": (i >= 1, D + " III.29", L("nicht versichert", "bis 1.000 €", None)),
+     "rauch_russ": (i >= 1, D + " II.7", L("nicht versichert", None, None)),
+     "anprall": (i >= 1, D + " II.7", L("nicht versichert", None, None)),
+     "aquarium_wasserbett": (True, D + " II.4", None),
+     "gefriergut": (i >= 1, D + " III.21", L("nicht versichert", "bis 2.000 €, öffentliche Stromversorgung", "bis 2.000 €, auch technisches Versagen")),
+     "rueckreise": (i >= 1, D + " III.14", L("nicht versichert", "ab 5.000 € Schaden", "ab 5.000 € Schaden, auch Dienstreisen")),
+     "elementar": (False, D + " II.6", "nur soweit vereinbart"),
+     "wertsachen": (L(20, 20, 40), D + " III.61", None),
+     "bargeld": (L(1200, 1500, 2000), D + " III.61", None),
+     "fahrrad_summe": L(("entfaellt", None, None), ("entfaellt", None, None), (1, D + " III.35", "je Fahrrad")),
+     "ueberspannung_summe": L(("entfaellt", None, None), ("entfaellt", None, None), (100, D, "keine eigene Grenze")),
+     "aussenversicherung": (L(10, pz(20000), pz(30000)), D + " III.53", L(None, "bis 20.000 €", "bis 30.000 €")),
+     "aussen_dauer": (L(3, 6, 12), D + " III.54", None),
+     "hotelkosten": (L(100, 150, 365), D + " III.2", L("1 ‰ der VS je Tag", "2 ‰ der VS je Tag", "2 ‰ der VS je Tag")),
+     "diebstahl_kfz_summe": (L("entfaellt", 2000, 3000), D + " III.34" if i else None, None),
+     "grobe_fahrlaessigkeit": (L(0, pz(5000), 100), D + " II.8", L("nicht versichert", "bis 5.000 € Gesamtschaden", "ohne Begrenzung")),
+     "unterversicherungsverzicht": (True, D + " III.58", L("soweit vereinbart", "soweit vereinbart", None)),
+     "fahrrad_nachtzeit": L(("entfaellt", None, None), ("entfaellt", None, None), (O, None, None)),
+     "selbstbehalt": (0, None, "keine Selbstbeteiligung im Standard"),
+     "innovationsklausel": (i >= 1, D + " III.65" if i else None, L(NG, "Leistungsverbesserungs-Garantie", "Leistungsverbesserungs-Garantie")),
+     "mindeststandard_garantie": (i == 2, D + " III.66" if i == 2 else None, L(NG, NG, "Leistungs-Garantie gegenüber GDV-Musterbedingungen")),
+     "besserstellung_vorversicherer": (i == 2, D + " III.68" if i == 2 else None, L(NG, NG, "Besserstellungs-Garantie")),
+     "umzug": (L(2, 2, 6), D + " III.60", None),
+     "kuendigungsverzicht": (False, "VHB 2021 B 14", "Kündigung nach Versicherungsfall nicht abbedungen"),
+     "transparenz_ein_werk": (False, None, "VHB plus Besondere Bedingungen je Tarif"),
+     "transparenz_uebersicht": (True, None, "Pauschaldeklaration mit allen Grenzen"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
@@ -1001,6 +1044,9 @@ TARIFE = [
  T(id="interlloyd-hausrat-infinitus", gesellschaft="interlloyd-versicherung-ag", anbieter="Interlloyd", produkt="Hausratversicherung", tarif="Infinitus", stufe="premium", quelle=IL_SRC, k=il("infinitus")),
  T(id="vpv-hausrat-kompakt", gesellschaft="vpv-allgemeine-versicherung", anbieter="VPV", produkt="Hausratversicherung", tarif="Kompakt", stufe="komfort", quelle=VPVH_SRC, k=vpvh(False)),
  T(id="vpv-hausrat-exklusiv", gesellschaft="vpv-allgemeine-versicherung", anbieter="VPV", produkt="Hausratversicherung", tarif="Exklusiv", stufe="premium", quelle=VPVH_SRC, k=vpvh(True)),
+ T(id="concordia-hausrat-basis", gesellschaft="concordia-versicherung", anbieter="Concordia", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=CCD_SRC, k=ccd("basis")),
+ T(id="concordia-hausrat-basis-plus", gesellschaft="concordia-versicherung", anbieter="Concordia", produkt="Hausratversicherung", tarif="Basis-Plus", stufe="komfort", quelle=CCD_SRC, k=ccd("basis-plus")),
+ T(id="concordia-hausrat-sorglos", gesellschaft="concordia-versicherung", anbieter="Concordia", produkt="Hausratversicherung", tarif="Sorglos", stufe="premium", quelle=CCD_SRC, k=ccd("sorglos")),
 ]
 
 def wandle(k):
