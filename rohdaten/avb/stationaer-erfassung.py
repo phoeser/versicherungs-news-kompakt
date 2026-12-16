@@ -84,10 +84,42 @@ def hal():
      beitragsrueckerstattung=(True, P + " VII/VIII", "Gesundheitsbonus (AR), Beitragsgutschrift nach 8 Wochen KH"),
      transparenz_ein_werk=(True, None, "eigenständiges Tarifwerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+WGV_SRC = dict(url="https://www.wgv.de/docs/vertragsunterlagen/krankenzusatz.pdf",
+               dokument="WGV-Versicherung AG, Vertragsunterlagen Krankenzusatzversicherung 4000-4502.0626 (AVB/Kranken 2019), stationäre Tarifbeschreibung", stand="2026-06", abgerufen="2026-12-16")
+def wgv():
+    P = "Tarif stationär Ziff."
+    return basis(
+     zimmer=("einbett", P + " 2.1.1", "100 % der Restkosten nach GKV"),
+     chefarzt=(True, P + " 2.1.2", "wahl- und belegärztlich"),
+     ueber_hoechstsatz=(True, P + " 4.1", "bei wirksamer Honorarvereinbarung"),
+     freie_krankenhauswahl=(True, P + " 2.6", "§ 39 Abs. 2 SGB V"),
+     privatklinik=(False, P + " 4.3", "nur bis fiktive BPflV/KHEntgG-Höhe"),
+     ambulante_op=(True, P + " 2.3/2.5", "AOP-Katalog, vor- und nachstationär"),
+     rooming_in=(True, P + " 2.2", "Kinder unter 14"),
+     anschlussheilbehandlung=(False, "AVB 5.1.4", "Reha ausgeschlossen"),
+     psychiatrie=(True, None, "keine gesonderte Begrenzung"),
+     weltweit=(True, "AVB 1.4", "Europa und Mittelmeer-Anrainer"),
+     transport=(True, P + " 2.7/2.8", "Rettungstransport bis 100 km, Zuzahlungen"),
+     erstattung_quote=(100, P + " 4", None),
+     ersatztagegeld=(50, P + " 2.1", "30 € Zweibett, 50 € Mehrbett, 50 € ohne Wahlarzt"),
+     selbstbehalt=(0, P + " 4.2", None),
+     ohne_jahreshoechstbetrag=(True, P + " 5", "keine Höchstbeträge für Wahlleistungen"),
+     wartezeit=(3, "AVB 3.2", "Tarifstufe PLUS ohne Wartezeit?"),
+     unfall_ohne_wartezeit=(True, "AVB 3.2.1", None),
+     kein_gkv_vorleistungszwang=(False, P + " 2.1", "keine Leistung, wenn GKV nicht leistet"),
+     keine_sonderausschluesse=(True, "AVB 5.1", "übliche Ausschlüsse"),
+     kuendigungsverzicht=(O, "AVB 13", "Abschnitt nicht vollständig gelesen?"),
+     altersrueckstellungen=(False, "AVB 8.2.1", "Schadenversicherung"),
+     optionsrecht=(False, "AVB 1.6", "nur § 204 VVG, Höherversicherung mit Prüfung"),
+     direktabrechnung=(False, P + " 4", "Originalrechnungen einreichen"),
+     beitragsrueckerstattung=(False, None, NG),
+     transparenz_ein_werk=(True, None, "Vertragsunterlagen in einem Heft"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="arag-stationaer-medklinik-1bett", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedKlinik", tarif="MedKlinik 1-Bett S", stufe="premium", quelle=ARAG_SRC, k=arag(1)),
  T(id="arag-stationaer-medklinik-2bett", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedKlinik", tarif="MedKlinik 2-Bett S", stufe="komfort", quelle=ARAG_SRC, k=arag(2)),
  T(id="hallesche-stationaer-giga-clinic", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="GIGA.Clinic", tarif="GIGA.ClinicRi", stufe="premium", quelle=HAL_SRC, k=hal()),
+ T(id="wgv-stationaer", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Krankenzusatzversicherung", tarif="Stationär", stufe="premium", quelle=WGV_SRC, k=wgv()),
 ]
 
 def wandle(k):

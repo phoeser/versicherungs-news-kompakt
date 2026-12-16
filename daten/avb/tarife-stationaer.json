@@ -431,6 +431,151 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "wgv-stationaer",
+   "gesellschaft": "wgv-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Krankenzusatzversicherung",
+   "tarif": "Stationär",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/krankenzusatz.pdf",
+    "dokument": "WGV-Versicherung AG, Vertragsunterlagen Krankenzusatzversicherung 4000-4502.0626 (AVB/Kranken 2019), stationäre Tarifbeschreibung",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "stationaer",
+   "kriterien": {
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "Tarif stationär Ziff. 2.1.1",
+     "hinweis": "100 % der Restkosten nach GKV"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "Tarif stationär Ziff. 2.1.2",
+     "hinweis": "wahl- und belegärztlich"
+    },
+    "ueber_hoechstsatz": {
+     "wert": true,
+     "fundstelle": "Tarif stationär Ziff. 4.1",
+     "hinweis": "bei wirksamer Honorarvereinbarung"
+    },
+    "freie_krankenhauswahl": {
+     "wert": true,
+     "fundstelle": "Tarif stationär Ziff. 2.6",
+     "hinweis": "§ 39 Abs. 2 SGB V"
+    },
+    "privatklinik": {
+     "wert": false,
+     "fundstelle": "Tarif stationär Ziff. 4.3",
+     "hinweis": "nur bis fiktive BPflV/KHEntgG-Höhe"
+    },
+    "ambulante_op": {
+     "wert": true,
+     "fundstelle": "Tarif stationär Ziff. 2.3/2.5",
+     "hinweis": "AOP-Katalog, vor- und nachstationär"
+    },
+    "rooming_in": {
+     "wert": true,
+     "fundstelle": "Tarif stationär Ziff. 2.2",
+     "hinweis": "Kinder unter 14"
+    },
+    "anschlussheilbehandlung": {
+     "wert": false,
+     "fundstelle": "AVB 5.1.4",
+     "hinweis": "Reha ausgeschlossen"
+    },
+    "psychiatrie": {
+     "wert": true,
+     "hinweis": "keine gesonderte Begrenzung"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "AVB 1.4",
+     "hinweis": "Europa und Mittelmeer-Anrainer"
+    },
+    "transport": {
+     "wert": true,
+     "fundstelle": "Tarif stationär Ziff. 2.7/2.8",
+     "hinweis": "Rettungstransport bis 100 km, Zuzahlungen"
+    },
+    "erstattung_quote": {
+     "wert": 100,
+     "fundstelle": "Tarif stationär Ziff. 4"
+    },
+    "ersatztagegeld": {
+     "wert": 50,
+     "fundstelle": "Tarif stationär Ziff. 2.1",
+     "hinweis": "30 € Zweibett, 50 € Mehrbett, 50 € ohne Wahlarzt"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Tarif stationär Ziff. 4.2"
+    },
+    "ohne_jahreshoechstbetrag": {
+     "wert": true,
+     "fundstelle": "Tarif stationär Ziff. 5",
+     "hinweis": "keine Höchstbeträge für Wahlleistungen"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "AVB 3.2",
+     "pruefen": true,
+     "hinweis": "Tarifstufe PLUS ohne Wartezeit"
+    },
+    "unfall_ohne_wartezeit": {
+     "wert": true,
+     "fundstelle": "AVB 3.2.1"
+    },
+    "kein_gkv_vorleistungszwang": {
+     "wert": false,
+     "fundstelle": "Tarif stationär Ziff. 2.1",
+     "hinweis": "keine Leistung, wenn GKV nicht leistet"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "AVB 5.1",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "fundstelle": "AVB 13",
+     "pruefen": true,
+     "hinweis": "Abschnitt nicht vollständig gelesen"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "AVB 8.2.1",
+     "hinweis": "Schadenversicherung"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "fundstelle": "AVB 1.6",
+     "hinweis": "nur § 204 VVG, Höherversicherung mit Prüfung"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "fundstelle": "Tarif stationär Ziff. 4",
+     "hinweis": "Originalrechnungen einreichen"
+    },
+    "beitragsrueckerstattung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Vertragsunterlagen in einem Heft"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
