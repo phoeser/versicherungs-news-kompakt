@@ -90,9 +90,43 @@ def uni():
      transparenz_ein_werk=(True, None, "AVB und Tarife in einem Heft"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
 
+MV_SRC = dict(url="https://www.muenchener-verein.de/fileadmin/mediadb/Homepage/07-Uebergreifend/10-AVB/BestensGesund/KK2026_Bedingungen_MuenchenerVerein_Krankheitskostenvoll-und-Krankenhaustagegeldversicherung.pdf",
+              dokument="Münchener Verein Krankenversicherung a.G., BestensGesund Premium (Tarife 895/896/897), Formular 1004032/00, Stand 05/2026", stand="2026-05", abgerufen="2026-12-16")
+def mv():
+    P = "BestensGesund Premium"
+    return basis(
+     ohne_primaerarzt=(True, P, "keine Primärarzt-Regel"),
+     ueber_hoechstsatz=(True, P + " A.1 a", "bei Honorarvereinbarung"),
+     heilpraktiker=(True, P + " A.3 g", "max. 2.000 € je Jahr"),
+     psychotherapie_unbegrenzt=(True, P + " A.3 b", "100 %, keine Sitzungsgrenze"),
+     hilfsmittel_offen=(True, P + " A.3 f", "„insbesondere“; über 1.000 € 100 % nur über Hilfsmittelservice"),
+     zimmer=("einbett", P + " A.5 b", "Ein-/Zweibettzimmer 100 %"),
+     chefarzt=(True, P + " A.5 c", None),
+     reha_ahb=(True, P + " A.6", "mit Zusage"),
+     sehhilfen=(True, P + " A.3 f", "600 € in 2 Jahren; LASIK 5.000 € in 60 Monaten"),
+     ausland_weltweit=(True, P + " A.2 a", "erste 6 Monate"),
+     palliativ_hospiz=(True, P + " A.3 k", None),
+     zahnersatz_quote=(90, P + " A.8 b", "100 % bis 21"),
+     zahnbehandlung_quote=(100, P + " A.8 g", None),
+     zahnstaffel=(6000, P + " A.8 j", "1.500/3.000/4.500/6.000 € kumuliert"),
+     selbstbehalt=(0, P + " A.10", "Stufen 0/500/1.000 €"),
+     ambulant_quote=(100, P + " A.3 a", None),
+     wartezeit=(O, None, "nicht im Tarifteil?"),
+     keine_sonderausschluesse=(True, P + " A.3", "Grenzen bei Kinderwunsch, Verhütung"),
+     kur_versichert=(True, P + " A.4", "Kurtagegeld 30 € bis 28 Tage"),
+     keine_kuerzung_heilmittel=(False, P + " A.1 e", "Beihilfe-Höchstbeträge plus 20 %"),
+     beitragsrueckerstattung=(True, P + " A.11", "Pauschalerstattung 1.000 € bei Leistungsfreiheit (SB 0)"),
+     beitragsentlastung=(False, P + " C.1", "nur separate Option erwähnt?"),
+     optionsrecht=(False, P + " A.10", "nur Wechsel der SB-Stufe"),
+     direktabrechnung=(False, None, NG),
+     online_einreichung=(False, None, NG),
+     transparenz_ein_werk=(True, None, "Bedingungen in einem Heft"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
+
 TARIFE = [
  T(id="allianz-kranken-plus-70", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz", tarif="Plus 70", stufe="komfort", quelle=AZ_SRC, k=az()),
  T(id="universa-kranken-classic", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="Classic", tarif="uni-A 155 + uni-ST 1 + uni-ZA 100", stufe="premium", quelle=UNI_SRC, k=uni()),
+ T(id="muenchener-verein-bestensgesund-premium", gesellschaft="munchener-verein-krankenversicherung", anbieter="Münchener Verein", produkt="BestensGesund", tarif="Premium SB 0", stufe="premium", quelle=MV_SRC, k=mv()),
 ]
 
 def wandle(k):
