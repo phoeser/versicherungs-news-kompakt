@@ -5904,6 +5904,656 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "continentale-wohngebaeude-xl",
+   "gesellschaft": "continentale-sachversicherung",
+   "anbieter": "Continentale",
+   "produkt": "ImmoGuard Wohngebäudeversicherung",
+   "tarif": "XL",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://continentale.de/documents/39054/16670358/Vertragsinformation+ImmoGuard+%E2%80%93+die+Wohngeba%CC%88udeversicherung.pdf/Vertragsinformation%20ImmoGuard%20%E2%80%93%20die%20Wohngeba%CC%88udeversicherung.pdf",
+    "dokument": "Continentale Vertragsinformation ImmoGuard – die Wohngebäudeversicherung, Stand 01.10.2021 (Gegenüberstellung S. 4–5)",
+    "stand": "2021-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "S. 4; A 3.3"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "S. 5; A 4.5.11",
+     "hinweis": "nur XXL und höher"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "Ableitungsrohre außerhalb des Grundstücks nicht ausgewiesen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "S. 4; A 7.5.1"
+    },
+    "waermepumpe": {
+     "wert": false,
+     "fundstelle": "S. 4",
+     "hinweis": "nur XXL und höher"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "in der Gegenüberstellung nicht genannt"
+    },
+    "verstopfung": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "in der Gegenüberstellung nicht genannt"
+    },
+    "regenfallrohre": {
+     "wert": false,
+     "fundstelle": "S. 5",
+     "hinweis": "nur XXL und höher"
+    },
+    "tierbiss": {
+     "wert": false,
+     "fundstelle": "S. 4"
+    },
+    "graffiti": {
+     "wert": false,
+     "fundstelle": "S. 4"
+    },
+    "sengschaeden": {
+     "wert": false,
+     "fundstelle": "S. 4; A 3.7.2",
+     "hinweis": "nur XXL und höher"
+    },
+    "rauch_russ": {
+     "wert": false,
+     "fundstelle": "S. 4",
+     "hinweis": "nur XXL und höher"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "S. 4"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "S. 4–5",
+     "hinweis": "bis 10.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 5",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "mietausfall": {
+     "wert": 12,
+     "fundstelle": "S. 4"
+    },
+    "aufraeumkosten": {
+     "wert": 25.0,
+     "fundstelle": "S. 4",
+     "hinweis": "bis 100.000 €"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 15.0,
+     "fundstelle": "S. 4",
+     "hinweis": "bis 60.000 €"
+    },
+    "ableitungsrohre_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "S. 4",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": null,
+     "fundstelle": "S. 4",
+     "hinweis": "100 € je Tag, Dauer nicht genannt"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "S. 5",
+     "hinweis": "Verzicht auf den Einwand"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A 16.2",
+     "hinweis": "bei Wert 1914; zusätzlich genereller Verzicht bis 2.000 €"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A 9",
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "S. 4",
+     "hinweis": "nur XXL und höher"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "S. 4",
+     "hinweis": "mindestens GDV-Musterbedingungen VGB 2010"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "S. 5"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B 2.2",
+     "hinweis": "jede Partei kann nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Vertragsinformation mit allen Tarifen und Bedingungen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Gegenüberstellung der Tarife"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "continentale-wohngebaeude-xxl",
+   "gesellschaft": "continentale-sachversicherung",
+   "anbieter": "Continentale",
+   "produkt": "ImmoGuard Wohngebäudeversicherung",
+   "tarif": "XXL",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://continentale.de/documents/39054/16670358/Vertragsinformation+ImmoGuard+%E2%80%93+die+Wohngeba%CC%88udeversicherung.pdf/Vertragsinformation%20ImmoGuard%20%E2%80%93%20die%20Wohngeba%CC%88udeversicherung.pdf",
+    "dokument": "Continentale Vertragsinformation ImmoGuard – die Wohngebäudeversicherung, Stand 01.10.2021 (Gegenüberstellung S. 4–5)",
+    "stand": "2021-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "S. 4; A 3.3"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "S. 5; A 4.5.11",
+     "hinweis": "bis 2.000 €, Erhöhung gegen Zuschlag"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "Ableitungsrohre außerhalb des Grundstücks nicht ausgewiesen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "S. 4; A 7.5.1"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "S. 4",
+     "hinweis": "inkl. Einhausung"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "in der Gegenüberstellung nicht genannt"
+    },
+    "verstopfung": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "in der Gegenüberstellung nicht genannt"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "S. 5"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "S. 4",
+     "hinweis": "an elektrischen Leitungen bis 5.000 €"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "S. 4",
+     "hinweis": "bis 6.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "S. 4; A 3.7.2"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "S. 4"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "S. 4"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "S. 4–5",
+     "hinweis": "bis 15.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 5",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "mietausfall": {
+     "wert": 36,
+     "fundstelle": "S. 4"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "S. 4",
+     "hinweis": "ohne Betragsgrenze"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "S. 4",
+     "hinweis": "ohne Betragsgrenze"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 2000,
+     "fundstelle": "S. 5"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "S. 4",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": null,
+     "fundstelle": "S. 4",
+     "hinweis": "150 € je Tag, Dauer nicht genannt"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "S. 5",
+     "hinweis": "Verzicht auf den Einwand"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A 16.2",
+     "hinweis": "bei Wert 1914; zusätzlich genereller Verzicht bis 2.000 €"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A 9",
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "S. 4"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "S. 4",
+     "hinweis": "mindestens GDV-Musterbedingungen VGB 2010"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "S. 5"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B 2.2",
+     "hinweis": "jede Partei kann nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Vertragsinformation mit allen Tarifen und Bedingungen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Gegenüberstellung der Tarife"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "continentale-wohngebaeude-top",
+   "gesellschaft": "continentale-sachversicherung",
+   "anbieter": "Continentale",
+   "produkt": "ImmoGuard Wohngebäudeversicherung",
+   "tarif": "TOP",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://continentale.de/documents/39054/16670358/Vertragsinformation+ImmoGuard+%E2%80%93+die+Wohngeba%CC%88udeversicherung.pdf/Vertragsinformation%20ImmoGuard%20%E2%80%93%20die%20Wohngeba%CC%88udeversicherung.pdf",
+    "dokument": "Continentale Vertragsinformation ImmoGuard – die Wohngebäudeversicherung, Stand 01.10.2021 (Gegenüberstellung S. 4–5)",
+    "stand": "2021-10",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "S. 4; A 3.3"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "S. 5; A 4.5.11",
+     "hinweis": "bis 2.000 €, Erhöhung gegen Zuschlag"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "Ableitungsrohre außerhalb des Grundstücks nicht ausgewiesen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "S. 4; A 7.5.1"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "S. 4",
+     "hinweis": "inkl. Einhausung"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "in der Gegenüberstellung nicht genannt"
+    },
+    "verstopfung": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "in der Gegenüberstellung nicht genannt"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "S. 5"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "S. 4",
+     "hinweis": "an elektrischen Leitungen bis 10.000 €"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "S. 4",
+     "hinweis": "bis 10.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "S. 4; A 3.7.2"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "S. 4"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "S. 4"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "S. 4–5",
+     "hinweis": "bis 25.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 5",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "mietausfall": {
+     "wert": 60,
+     "fundstelle": "S. 4"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "S. 4",
+     "hinweis": "ohne Betragsgrenze"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "S. 4",
+     "hinweis": "ohne Betragsgrenze"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 2000,
+     "fundstelle": "S. 5"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "S. 4",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "S. 4",
+     "hinweis": "200 € je Tag, bis 1 Jahr"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "S. 5",
+     "hinweis": "Verzicht auf den Einwand"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A 16.2",
+     "hinweis": "bei Wert 1914; zusätzlich genereller Verzicht bis 2.000 €"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A 9",
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "S. 4"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "S. 4",
+     "hinweis": "mindestens GDV-Musterbedingungen VGB 2010"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "S. 5"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B 2.2",
+     "hinweis": "jede Partei kann nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Vertragsinformation mit allen Tarifen und Bedingungen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Gegenüberstellung der Tarife"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "oeffentliche-braunschweig-wohngebaeude-gebaeudeschutz",
+   "gesellschaft": "offentliche-sachversicherung-braunschweig",
+   "anbieter": "Öffentliche Braunschweig",
+   "produkt": "GebäudeSchutz 2025",
+   "tarif": "GebäudeSchutz",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.oeffentliche.de/dam/jcr:805bd8b9-b792-4f3e-8732-b9f1d61847b6/Leistungs%C3%BCbersicht%20Geb%C3%A4udeSchutz%202025.pdf",
+    "dokument": "Öffentliche Braunschweig Leistungsübersicht GebäudeSchutz 2025 (HUS LWG 2025-04)",
+    "stand": "2025-04",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "wohngebaeude",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 10.000 € bzw. 5 % der Versicherungssumme"
+    },
+    "rohre_ausserhalb": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 10.000 € bzw. 5 % der Versicherungssumme"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur wenn vereinbart; Paket Photovoltaik+"
+    },
+    "waermepumpe": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "nur Diebstahl von Wärmepumpen und Ladestationen bis 10.000 € genannt"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Nebengebäude bis 30 m²; Garagen und Carports nicht genannt"
+    },
+    "verstopfung": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur wenn daraus ein Schaden entstanden ist"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "wildlebende Tiere bis 10.000 € bzw. 1 % der Versicherungssumme"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 10.000 € bzw. 1 % der Versicherungssumme"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bis 10.000 € bzw. 5 % der Versicherungssumme"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "nur eindringende Niederschläge und Dachlawinen bis 10.000 €"
+    },
+    "mietausfall": {
+     "wert": 36,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "keine Grenze genannt"
+    },
+    "mehrkosten_behoerde": {
+     "wert": null,
+     "hinweis": "in der Übersicht nicht genannt"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 10000,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "bzw. 5 % der Versicherungssumme"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "keine Grenze genannt"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "200 € je Tag"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "ohne Obergrenze"
+    },
+    "unterversicherungsverzicht": {
+     "wert": null,
+     "hinweis": "in der Übersicht nicht genannt"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "hinweis": "in der Übersicht nicht genannt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Leistungsverbesserungs-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": null,
+     "hinweis": "in der Übersicht nicht genannt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "BesserVersichert-Versprechen = Differenzdeckung"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "in der Übersicht nicht genannt"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "in der Übersicht nicht genannt"
+    },
+    "transparenz_ein_werk": {
+     "wert": null
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
