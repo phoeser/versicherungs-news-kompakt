@@ -1,0 +1,381 @@
+{
+ "sparte": "ambulant",
+ "stand": "2026-12-16",
+ "tarife": [
+  {
+   "id": "universa-ambulant-uni-med-a-komfort",
+   "gesellschaft": "universa-kranken",
+   "anbieter": "uniVersa",
+   "produkt": "uni-med|A",
+   "tarif": "uni-med|A Komfort",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.universa.de/site/assets/files/133630/bedingungen-private_zusatzversicherung-ambulant-uni_med_a.pdf",
+    "dokument": "uniVersa Krankenversicherung a.G., Tarif uni-med|A KVB-066 (07.15) mit MB/KK 2009 und TB/KK (KVB-085 05.25)",
+    "stand": "2025-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "ambulant",
+   "kriterien": {
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.1.2"
+    },
+    "osteopathie": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.1.1.1",
+     "hinweis": "mit Privatrezept und Qualitätsnachweis"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.3.2"
+    },
+    "lasik": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.4.2",
+     "hinweis": "ab 3. Versicherungsjahr, einmal je Auge"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.2.1 a"
+    },
+    "impfungen": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.2.1 b",
+     "hinweis": "gemeinsamer Höchstbetrag mit Vorsorge"
+    },
+    "hoergeraete": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "zuzahlungen": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "auslandsreise": {
+     "wert": false,
+     "hinweis": "keine eigene Reisekrankenversicherung"
+    },
+    "heilpraktiker_betrag": {
+     "wert": 300,
+     "fundstelle": "uni-med|A Ziff. II.1.2",
+     "hinweis": "600 € in zwei Kalenderjahren"
+    },
+    "heilpraktiker_quote": {
+     "wert": 50,
+     "fundstelle": "uni-med|A Ziff. II.1.2"
+    },
+    "sehhilfe_betrag": {
+     "wert": 200,
+     "fundstelle": "uni-med|A Ziff. II.3.2",
+     "hinweis": "100 %"
+    },
+    "lasik_betrag": {
+     "wert": 500,
+     "fundstelle": "uni-med|A Ziff. II.4.2",
+     "hinweis": "nach dem 4. Versicherungsjahr; vorher die Hälfte"
+    },
+    "vorsorge_betrag": {
+     "wert": 62,
+     "fundstelle": "uni-med|A Ziff. II.2.2",
+     "hinweis": "125 € in zwei Jahren inkl. Impfungen"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "TB/KK § 3 Abs. 2",
+     "hinweis": "allgemeine Wartezeit, entfällt bei Unfall"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.2.1",
+     "hinweis": "Vorsorge nach GKV-Vorleistung, sonst keine Vorleistung nötig"
+    },
+    "keine_sonderausschluesse": {
+     "wert": false,
+     "fundstelle": "uni-med|A Ziff. II.1.1.3",
+     "hinweis": "Psychotherapie und zahlreiche Mittel ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "TB/KK § 14 Abs. 2.1",
+     "pruefen": true,
+     "hinweis": "frühestens zum Ende der Vertragsdauer"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "TB/KK § 8 Abs. 2"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "TB/KK § 4 Abs. 9",
+     "hinweis": "erfolgsabhängig"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarif plus MB/KK und TB/KK"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "universa-ambulant-uni-med-a-premium",
+   "gesellschaft": "universa-kranken",
+   "anbieter": "uniVersa",
+   "produkt": "uni-med|A",
+   "tarif": "uni-med|A Premium",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.universa.de/site/assets/files/133630/bedingungen-private_zusatzversicherung-ambulant-uni_med_a.pdf",
+    "dokument": "uniVersa Krankenversicherung a.G., Tarif uni-med|A KVB-066 (07.15) mit MB/KK 2009 und TB/KK (KVB-085 05.25)",
+    "stand": "2025-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "ambulant",
+   "kriterien": {
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.1.2"
+    },
+    "osteopathie": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.1.1.1",
+     "hinweis": "mit Privatrezept und Qualitätsnachweis"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.3.2"
+    },
+    "lasik": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.4.2",
+     "hinweis": "ab 3. Versicherungsjahr, einmal je Auge"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.2.1 a"
+    },
+    "impfungen": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.2.1 b",
+     "hinweis": "gemeinsamer Höchstbetrag mit Vorsorge"
+    },
+    "hoergeraete": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "zuzahlungen": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "auslandsreise": {
+     "wert": false,
+     "hinweis": "keine eigene Reisekrankenversicherung"
+    },
+    "heilpraktiker_betrag": {
+     "wert": 600,
+     "fundstelle": "uni-med|A Ziff. II.1.2",
+     "hinweis": "1.200 € in zwei Kalenderjahren"
+    },
+    "heilpraktiker_quote": {
+     "wert": 70,
+     "fundstelle": "uni-med|A Ziff. II.1.2"
+    },
+    "sehhilfe_betrag": {
+     "wert": 250,
+     "fundstelle": "uni-med|A Ziff. II.3.2",
+     "hinweis": "100 %"
+    },
+    "lasik_betrag": {
+     "wert": 1000,
+     "fundstelle": "uni-med|A Ziff. II.4.2",
+     "hinweis": "nach dem 4. Versicherungsjahr; vorher die Hälfte"
+    },
+    "vorsorge_betrag": {
+     "wert": 125,
+     "fundstelle": "uni-med|A Ziff. II.2.2",
+     "hinweis": "250 € in zwei Jahren inkl. Impfungen"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "TB/KK § 3 Abs. 2",
+     "hinweis": "allgemeine Wartezeit, entfällt bei Unfall"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.2.1",
+     "hinweis": "Vorsorge nach GKV-Vorleistung, sonst keine Vorleistung nötig"
+    },
+    "keine_sonderausschluesse": {
+     "wert": false,
+     "fundstelle": "uni-med|A Ziff. II.1.1.3",
+     "hinweis": "Psychotherapie und zahlreiche Mittel ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "TB/KK § 14 Abs. 2.1",
+     "pruefen": true,
+     "hinweis": "frühestens zum Ende der Vertragsdauer"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "TB/KK § 8 Abs. 2"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "TB/KK § 4 Abs. 9",
+     "hinweis": "erfolgsabhängig"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarif plus MB/KK und TB/KK"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "universa-ambulant-uni-med-a-exklusiv",
+   "gesellschaft": "universa-kranken",
+   "anbieter": "uniVersa",
+   "produkt": "uni-med|A",
+   "tarif": "uni-med|A Exklusiv",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.universa.de/site/assets/files/133630/bedingungen-private_zusatzversicherung-ambulant-uni_med_a.pdf",
+    "dokument": "uniVersa Krankenversicherung a.G., Tarif uni-med|A KVB-066 (07.15) mit MB/KK 2009 und TB/KK (KVB-085 05.25)",
+    "stand": "2025-05",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "ambulant",
+   "kriterien": {
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.1.2"
+    },
+    "osteopathie": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.1.1.1",
+     "hinweis": "mit Privatrezept und Qualitätsnachweis"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.3.2"
+    },
+    "lasik": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.4.2",
+     "hinweis": "ab 3. Versicherungsjahr, einmal je Auge"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.2.1 a"
+    },
+    "impfungen": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.2.1 b",
+     "hinweis": "gemeinsamer Höchstbetrag mit Vorsorge"
+    },
+    "hoergeraete": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "zuzahlungen": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "auslandsreise": {
+     "wert": false,
+     "hinweis": "keine eigene Reisekrankenversicherung"
+    },
+    "heilpraktiker_betrag": {
+     "wert": 900,
+     "fundstelle": "uni-med|A Ziff. II.1.2",
+     "hinweis": "1.800 € in zwei Kalenderjahren"
+    },
+    "heilpraktiker_quote": {
+     "wert": 90,
+     "fundstelle": "uni-med|A Ziff. II.1.2"
+    },
+    "sehhilfe_betrag": {
+     "wert": 300,
+     "fundstelle": "uni-med|A Ziff. II.3.2",
+     "hinweis": "100 %"
+    },
+    "lasik_betrag": {
+     "wert": 1500,
+     "fundstelle": "uni-med|A Ziff. II.4.2",
+     "hinweis": "nach dem 4. Versicherungsjahr; vorher die Hälfte"
+    },
+    "vorsorge_betrag": {
+     "wert": 187,
+     "fundstelle": "uni-med|A Ziff. II.2.2",
+     "hinweis": "375 € in zwei Jahren inkl. Impfungen"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "TB/KK § 3 Abs. 2",
+     "hinweis": "allgemeine Wartezeit, entfällt bei Unfall"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "uni-med|A Ziff. II.2.1",
+     "hinweis": "Vorsorge nach GKV-Vorleistung, sonst keine Vorleistung nötig"
+    },
+    "keine_sonderausschluesse": {
+     "wert": false,
+     "fundstelle": "uni-med|A Ziff. II.1.1.3",
+     "hinweis": "Psychotherapie und zahlreiche Mittel ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "TB/KK § 14 Abs. 2.1",
+     "pruefen": true,
+     "hinweis": "frühestens zum Ende der Vertragsdauer"
+    },
+    "altersrueckstellungen": {
+     "wert": true,
+     "fundstelle": "TB/KK § 8 Abs. 2"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "TB/KK § 4 Abs. 9",
+     "hinweis": "erfolgsabhängig"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarif plus MB/KK und TB/KK"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
