@@ -982,6 +982,140 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "vrk-zahn-professional",
+   "gesellschaft": "vrk-krankenversicherung-ag",
+   "anbieter": "VRK",
+   "produkt": "Zahn-Zusatzversicherung",
+   "tarif": "ZZ Professional",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.vrk.de/content/dam/vrk/pdfs/produkte/zahnzusatzversicherung-professional_avb.pdf",
+    "dokument": "VRK Krankenversicherung AG Zahn-Zusatzversicherung, Tarifbedingungen Teil III Tarif ZZ Professional",
+    "stand": "2022-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "ZZ Professional Ziff. 4.5",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "ZZ Professional Ziff. 4.3",
+     "hinweis": "90 %"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "ZZ Professional Ziff. 4.1",
+     "hinweis": "max. 200 € je Jahr"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "ZZ Professional Ziff. 4.2"
+    },
+    "kfo_kinder": {
+     "wert": false,
+     "fundstelle": "ZZ Professional Ziff. 4.6",
+     "hinweis": "nur nach Unfall"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "ZZ Professional Ziff. 4.6",
+     "hinweis": "nur nach Unfall, max. 1.500 €"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "ZZ Professional Ziff. 4.5",
+     "hinweis": "als Zahnersatz"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "ZZ Professional Ziff. 4.4/4.5",
+     "hinweis": "Narkose max. 200 € je Jahr"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "ZZ Professional Ziff. 3.1",
+     "hinweis": "bis GOZ-Höchstsatz"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "ZZ Professional Ziff. 3.3/4.5",
+     "hinweis": "ZE: 40 % fiktive GKV-Leistung abgezogen"
+    },
+    "ersatz_quote": {
+     "wert": 90,
+     "fundstelle": "ZZ Professional Ziff. 4.5",
+     "hinweis": "90 % abzüglich GKV; Regelversorgung 100 %"
+    },
+    "behandlung_quote": {
+     "wert": 100,
+     "fundstelle": "ZZ Professional Ziff. 4.1",
+     "hinweis": "max. 200 € je Jahr"
+    },
+    "prophylaxe_betrag": {
+     "wert": 200,
+     "fundstelle": "ZZ Professional Ziff. 4.2"
+    },
+    "anfangsbegrenzung": {
+     "wert": 4000,
+     "fundstelle": "ZZ Professional Ziff. 5.5",
+     "hinweis": "kumuliert, ab Jahr 6 unbegrenzt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "ZZ Professional Ziff. 2"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "ZZ Professional Ziff. 5.5"
+    },
+    "fehlende_zaehne": {
+     "wert": false,
+     "fundstelle": "ZZ Professional Ziff. 5.1"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "ZZ Professional Ziff. 5.2"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "ZZ Professional Ziff. 5.4"
+    },
+    "ausland": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "ZZ Professional Ziff. 7",
+     "hinweis": "Schadenversicherung, Altersgruppen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "ZZ Professional Ziff. 7",
+     "hinweis": "6,50 € bis 20 Jahre"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "AVB Teil I/II plus Tarif Teil III"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
