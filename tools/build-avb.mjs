@@ -10,7 +10,7 @@ const lies = p => JSON.parse(readFileSync(ROOT + p, 'utf8'));
 const schreib = (p, s) => { mkdirSync(ROOT + p.replace(/[^/]+$/, ''), { recursive: true }); writeFileSync(ROOT + p, s); };
 
 const GES = Object.fromEntries(lies('daten/gesellschaften.json').gesellschaften.map(g => [g.id, g]));
-const REIHE = ['phv', 'hausrat', 'wohngebaeude', 'unfall', 'rechtsschutz', 'tierhalter', 'kfz', 'bu', 'risikoleben', 'kranken']; // Anzeigereihenfolge
+const REIHE = ['phv', 'hausrat', 'wohngebaeude', 'unfall', 'rechtsschutz', 'tierhalter', 'kfz', 'sterbegeld', 'risikoleben', 'bu', 'kranken']; // Anzeigereihenfolge
 const SPARTEN = readdirSync(ROOT + 'daten/avb').filter(f => /^kriterien-.+\.json$/.test(f)).map(f => f.slice(10, -5))
   .sort((a, b) => (REIHE.indexOf(a) + 1 || 99) - (REIHE.indexOf(b) + 1 || 99) || a.localeCompare(b));
 const ABDECKUNG_MIN = 0.9; // ab diesem Anteil erfasster Gewichte gibt es eine Klasse
@@ -207,7 +207,8 @@ const startSeite = (daten) => {
 </section>
 <div class="vsp-grid">
 ${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Bester Score: ${s.tarife[0]?.bewertung.score ?? '–'} (${esc(s.tarife[0] ? `${s.tarife[0].anbieter} ${s.tarife[0].tarif}` : '–')})</p></a>`).join('\n')}
-<div class="scard"><h2>Als Nächstes</h2><p>Weitere Kfz-Tarife; danach Berufsunfähigkeit, Risikoleben und Kranken.</p></div>
+<a class="scard" href="anbieter/"><h2>Anbieter-Score</h2><p>Welcher Versicherer hat über alle Sparten die stärksten Bedingungen?</p><p class="meta">Platz 1: ${esc(daten.anbieter?.[0] ? `${daten.anbieter[0].name} (${daten.anbieter[0].score})` : '–')}</p></a>
+<div class="scard"><h2>Als Nächstes</h2><p>Weitere Kfz-Tarife; danach Sterbegeld, Risikoleben, Berufsunfähigkeit und Kranken.</p></div>
 </div>
 <h2 id="methode">So bewerten wir</h2>
 <p>Jede Sparte hat einen Katalog von rund 30 bis 40 Kriterien in fünf Gruppen. Jedes Kriterium bekommt 0 bis 100 Punkte, gemessen an der besten Regelung im Markt; Referenz für den Marktstandard sind die GDV-Musterbedingungen. Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert.</p>
@@ -222,6 +223,67 @@ ${kat0.klassen.map((c, i, a) => `<tr><th scope="row"><span class="avb-kl ${KL_CS
 <p class="meta vfoot">${esc(HINWEIS)} Alle Daten als <a href="../daten/avb.json">JSON</a>, Kriterien und Gewichte offen im <a href="https://github.com/phoeser/versicherungs-news-kompakt/tree/main/daten/avb">Repository</a>.</p>
 </main>
 ${fuss(1)}</body></html>
+`;
+};
+
+// ---------- Anbieter-Score (AVB-Stärke je Versicherer) ----------
+const ALIAS = { 'die Bayerische': 'Die Bayerische', 'Gothaer': 'BarmeniaGothaer', 'Haftpflichtkasse': 'Die Haftpflichtkasse' };
+const anbName = a => ALIAS[a] || a;
+const slug = s => s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/\+/g, 'und').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const MIN_SPARTEN = 2; // Rangliste erst ab so vielen Sparten mit Klasse
+function anbieterScores(daten) {
+  const M = new Map();
+  for (const s of daten.sparten) for (const t of s.tarife) {
+    const n = anbName(t.anbieter);
+    if (!M.has(n)) M.set(n, { name: n, sp: new Map() });
+    const e = M.get(n).sp; if (!e.has(s.id)) e.set(s.id, { sparte: s.id, name: s.name, tarife: [] });
+    e.get(s.id).tarife.push(t);
+  }
+  const kl = daten.sparten[0].klassen;
+  const L = [...M.values()].map(a => {
+    const sparten = [...a.sp.values()].map(x => {
+      const fin = x.tarife.filter(t => !t.bewertung.vorlaeufig && t.bewertung.score != null);
+      const basis = fin.length ? fin : x.tarife.filter(t => t.bewertung.score != null);
+      const best = [...basis].sort((p, q) => q.bewertung.score - p.bewertung.score)[0];
+      const low = [...basis].sort((p, q) => p.bewertung.score - q.bewertung.score)[0];
+      return { sparte: x.sparte, name: x.name, tarife: x.tarife.length, vorlaeufig: !fin.length, spitze: best ? { id: best.id, tarif: best.tarif, score: best.bewertung.score, klasse: best.bewertung.klasse, rang: best.rang, von: best.rang_von, seite: best.seite } : null, einstieg: low ? { id: low.id, tarif: low.tarif, score: low.bewertung.score } : null };
+    });
+    const fin = sparten.filter(x => !x.vorlaeufig && x.spitze);
+    const mw = arr => arr.length ? Math.round(arr.reduce((p, q) => p + q, 0) / arr.length) : null;
+    const score = mw(fin.map(x => x.spitze.score));
+    const einstieg = mw(fin.map(x => x.einstieg.score));
+    const gewertet = fin.length >= MIN_SPARTEN;
+    return { id: slug(a.name), name: a.name, score, klasse: score != null && gewertet ? kl.find(c => score >= c.ab).name : null, einstieg_score: einstieg, gewertet, sparten_gewertet: fin.length, sparten_gesamt: sparten.length, tarife: sparten.reduce((p, q) => p + q.tarife, 0), sparten };
+  }).sort((a, b) => (b.gewertet - a.gewertet) || (b.score ?? -1) - (a.score ?? -1) || b.sparten_gewertet - a.sparten_gewertet || a.name.localeCompare(b.name));
+  let r = 0; for (const a of L) a.rang = a.gewertet ? ++r : null;
+  return L;
+}
+const ANB_METHODE = `Der Anbieter-Score fasst die Bedingungsstärke eines Versicherers über alle Sparten zusammen: je Sparte zählt der beste Tarif des Anbieters (sein Spitzentarif), daraus bilden wir den Mittelwert. In die Rangliste kommen Anbieter mit mindestens ${MIN_SPARTEN} Sparten, in denen ein Tarif eine Klasse hat; vorläufig bewertete Sparten zählen nicht. Der Einstiegswert ist der Mittelwert der jeweils günstigsten Tarifstufe und zeigt, wie gut schon die Grunddeckung ist.`;
+const anbieterSeite = (daten) => {
+  const sp = daten.sparten;
+  const zelle = (a, s) => { const x = a.sparten.find(y => y.sparte === s.id); return x?.spitze ? `<a href="../tarif/${x.spitze.id}/" title="${esc(x.spitze.tarif)}${x.vorlaeufig ? ' (vorläufig)' : ''}">${x.vorlaeufig ? '(' + x.spitze.score + ')' : x.spitze.score}</a>` : '–'; };
+  const zeile = a => `<tr id="${a.id}"><td class="num" data-l="Rang">${a.rang ?? '–'}</td><th scope="row">${esc(a.name)}<span>${a.tarife} Tarife in ${a.sparten_gesamt} Sparten</span></th><td class="num" data-l="Anbieter-Score"><b>${a.score ?? '–'}</b></td><td data-l="Klasse">${a.klasse ? `<span class="avb-kl ${KL_CSS[a.klasse]}">${esc(a.klasse)}</span>` : `<span class="avb-kl k0">${a.score == null ? 'vorläufig' : 'zu wenig Sparten'}</span>`}</td><td class="num vmute" data-l="Einstieg">${a.einstieg_score ?? '–'}</td>${sp.map(s => `<td class="num vmute" data-l="${esc(s.name)}">${zelle(a, s)}</td>`).join('')}</tr>`;
+  const G = daten.anbieter.filter(a => a.gewertet), R = daten.anbieter.filter(a => !a.gewertet);
+  const tab = (L) => `<div class="vtab-wrap"><table class="vtab gtab rl"><thead><tr><th scope="col" class="num">Rang</th><th scope="col">Anbieter</th><th scope="col" class="num">Score</th><th scope="col">Klasse</th><th scope="col" class="num" title="Mittelwert der günstigsten Tarifstufen">Einstieg</th>${sp.map(s => `<th scope="col" class="num" title="${esc(s.name)}: Score des besten Tarifs">${esc(s.name.split(/[ -]/)[0])}</th>`).join('')}</tr></thead><tbody>
+${L.map(zeile).join('\n')}
+</tbody></table></div>`;
+  return kopf('Anbieter-Score: Wer hat die stärksten Versicherungsbedingungen? – AVB-Check', 'Rangliste der Versicherer nach der Stärke ihrer Versicherungsbedingungen über alle Sparten: Mittelwert der besten Tarife je Sparte, aus dem VNK-Bedingungsscore.', 2, `<link rel="canonical" href="${SITE}/avb/anbieter/">\n`, 'avb') + `
+<main class="wrap">
+<section class="vhero">
+<p class="meta crumbs"><a href="../../">Start</a> › <a href="../">AVB-Check</a> › Anbieter-Score</p>
+<p class="kicker">AVB-Check · Beta</p>
+<h1>Anbieter-Score: Wer hat die stärksten Bedingungen?</h1>
+<p class="lead">${esc(ANB_METHODE)}</p>
+<ul class="stats vstats"><li><b>${G.length}</b><span>Anbieter in der Rangliste</span></li><li><b>${daten.anbieter.length}</b><span>Anbieter erfasst</span></li><li><b>${sp.length}</b><span>Sparten</span></li></ul>
+</section>
+${tab(G)}
+<p class="meta">Zahlen je Sparte: Score des besten Tarifs, verlinkt auf seine Bewertung; in Klammern = vorläufig, zählt nicht mit.</p>
+<h2>Noch nicht in der Rangliste</h2>
+<p class="meta">Diese Anbieter haben erst in weniger als ${MIN_SPARTEN} Sparten einen Tarif mit Klasse. Ihr Wert ist nur ein Zwischenstand.</p>
+${tab(R)}
+<p class="meta vfoot">${esc(HINWEIS)} Daten als <a href="../../daten/avb.json">JSON</a> (Feld „anbieter“).</p>
+</main>
+${fuss(2)}</body></html>
 `;
 };
 
@@ -249,6 +311,10 @@ for (const sp of SPARTEN) {
   for (const t of tarife) schreib(`avb/tarif/${t.id}/index.html`, tarifSeite(sp, kat, t));
   console.log(`${kat.name}: ${tarife.length} Tarife`, tarife.map(t => `${t.id}=${t.bewertung.score}${t.bewertung.klasse ? '/' + t.bewertung.klasse : ''} (${t.bewertung.abdeckung}%)`).join(', '));
 }
+daten.anbieter = anbieterScores(daten);
+daten.anbieter_methode = ANB_METHODE;
+schreib('avb/anbieter/index.html', anbieterSeite(daten));
 schreib('avb/index.html', startSeite(daten));
+console.log('Anbieter-Score:', daten.anbieter.filter(a => a.gewertet).map(a => `${a.rang}. ${a.name} ${a.score}/${a.klasse} (${a.sparten_gewertet})`).join(', '));
 schreib('avb/avb.js', readFileSync(ROOT + 'tools/avb-client.js', 'utf8'));
 schreib('daten/avb.json', JSON.stringify(daten));
