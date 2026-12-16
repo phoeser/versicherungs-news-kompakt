@@ -1126,6 +1126,156 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "universa-risikoleben-unirisk",
+   "gesellschaft": "universa-leben",
+   "anbieter": "uniVersa",
+   "produkt": "Risikoversicherung",
+   "tarif": "uniRISK (Tarif 7280)",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.universa.de/site/assets/files/112013/lvb-010.pdf",
+    "dokument": "uniVersa Tarifbedingungen Risikoversicherung Nichtraucher Tarif 7280 – uniRISK (LVB-010 01.22) mit ALB und Besonderen Bedingungen",
+    "stand": "2022-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "risikoleben",
+   "kriterien": {
+    "vorgezogene_leistung": {
+     "wert": false,
+     "fundstelle": "LVB-010",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "LVB-010 NVG §§ 2, 4",
+     "hinweis": "Heirat, Geburt, Selbstständigkeit, Immobilie u. a.; bis Alter 48"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "LVB-010 NVG",
+     "pruefen": true,
+     "hinweis": "alle fünf Jahre zum Jahrestag"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "LVB-010 Tarif § 10",
+     "hinweis": "einmal in den ersten 10 Jahren, Endalter 70, Gesamtdauer 35 Jahre"
+    },
+    "umtausch": {
+     "wert": false,
+     "fundstelle": "LVB-010",
+     "hinweis": "nur Umtausch in Risikoversicherung"
+    },
+    "sofortschutz": {
+     "wert": true,
+     "fundstelle": "LVB-010 vorl. Schutz",
+     "hinweis": "bis 100.000 €"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "LVB-010 ALB § 7",
+     "hinweis": "keine räumliche Begrenzung"
+    },
+    "summe_fallend_waehlbar": {
+     "wert": false,
+     "fundstelle": "LVB-010",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "verbundene_leben": {
+     "wert": false,
+     "fundstelle": "LVB-010",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "hoechstsumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": 70,
+     "fundstelle": "LVB-010 Tarif § 10",
+     "pruefen": true,
+     "hinweis": "Endalter bei Verlängerung"
+    },
+    "nachversicherung_summe": {
+     "wert": 25000,
+     "fundstelle": "LVB-010 NVG § 4",
+     "hinweis": "max. 100 % der Ursprungssumme, in 5 Jahren max. 35.000 €"
+    },
+    "laufzeit_max": {
+     "wert": 35,
+     "fundstelle": "LVB-010 Tarif § 10"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "LVB-010 ALB § 8"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "LVB-010 ALB § 7",
+     "hinweis": "passiv außerhalb Deutschlands versichert"
+    },
+    "terror": {
+     "wert": false,
+     "fundstelle": "LVB-010 ALB § 7",
+     "hinweis": "ABC-Einsatz nur Rückkaufswert; Terror nicht gesondert geregelt"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "LVB-010 ALB § 6",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": false,
+     "fundstelle": "LVB-010 Tarif §§ 3, 4",
+     "hinweis": "Rauchbeginn anzeigepflichtig, sonst nur ein Drittel der Summe"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "LVB-010 ALB § 3",
+     "hinweis": "einmal bis 24 Monate gegen Stundungszins"
+    },
+    "verzicht_163": {
+     "wert": false,
+     "fundstelle": "LVB-010",
+     "hinweis": "nicht geregelt"
+    },
+    "raucher_umstellung": {
+     "wert": false,
+     "fundstelle": "LVB-010",
+     "hinweis": "nur Umstellung auf Raucherbeitrag geregelt"
+    },
+    "auszahlung_schnell": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "LVB-010 BB Dynamik",
+     "hinweis": "jährlich ohne Gesundheitsprüfung (Vereinbarung)"
+    },
+    "kinder_option": {
+     "wert": false,
+     "fundstelle": "LVB-010",
+     "hinweis": "nur Geburt als Nachversicherungsanlass"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "ALB, Tarifbedingungen und Besondere Bedingungen getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

@@ -97,6 +97,35 @@ def ruv(st):
      kinder_option=(not c, P, None if c else "Kinder-Bonus 25.000 € bei Tod binnen 6 Monaten nach Geburt"),
      auszahlung_schnell=(O, None, "nur „schnelle Auszahlung“ ohne Frist"),
      transparenz_uebersicht=(True, None, "Tarifvergleich classic/comfort/premium"))
+UNI_SRC = dict(url="https://www.universa.de/site/assets/files/112013/lvb-010.pdf",
+               dokument="uniVersa Tarifbedingungen Risikoversicherung Nichtraucher Tarif 7280 – uniRISK (LVB-010 01.22) mit ALB und Besonderen Bedingungen", stand="2022-01", abgerufen="2026-12-16")
+def uni():
+    P = "LVB-010"
+    return basis(
+     vorgezogene_leistung=(False, P, "im Bedingungswerk nicht geregelt"),
+     nachversicherung_ereignis=(True, P + " NVG §§ 2, 4", "Heirat, Geburt, Selbstständigkeit, Immobilie u. a.; bis Alter 48"),
+     nachversicherung_summe=(25000, P + " NVG § 4", "max. 100 % der Ursprungssumme, in 5 Jahren max. 35.000 €"),
+     nachversicherung_ohne_anlass=(True, P + " NVG", "alle fünf Jahre zum Jahrestag?"),
+     verlaengerung_ohne_gp=(True, P + " Tarif § 10", "einmal in den ersten 10 Jahren, Endalter 70, Gesamtdauer 35 Jahre"),
+     umtausch=(False, P, "nur Umtausch in Risikoversicherung"),
+     sofortschutz=(True, P + " vorl. Schutz", "bis 100.000 €"),
+     weltweit=(True, P + " ALB § 7", "keine räumliche Begrenzung"),
+     summe_fallend_waehlbar=(False, P, "im Bedingungswerk nicht geregelt"),
+     verbundene_leben=(False, P, "im Bedingungswerk nicht geregelt"),
+     endalter=(70, P + " Tarif § 10", "Endalter bei Verlängerung?"),
+     laufzeit_max=(35, P + " Tarif § 10", None),
+     suizid_karenz=(36, P + " ALB § 8", None),
+     krieg_passiv=(True, P + " ALB § 7", "passiv außerhalb Deutschlands versichert"),
+     terror=(False, P + " ALB § 7", "ABC-Einsatz nur Rückkaufswert; Terror nicht gesondert geregelt"),
+     ruecktritt_frist=(5, P + " ALB § 6", "10 Jahre bei Vorsatz/Arglist"),
+     keine_gefahrerhoehung=(False, P + " Tarif §§ 3, 4", "Rauchbeginn anzeigepflichtig, sonst nur ein Drittel der Summe"),
+     beitragsstundung=(True, P + " ALB § 3", "einmal bis 24 Monate gegen Stundungszins"),
+     verzicht_163=(False, P, "nicht geregelt"),
+     raucher_umstellung=(False, P, "nur Umstellung auf Raucherbeitrag geregelt"),
+     beitragsdynamik=(True, P + " BB Dynamik", "jährlich ohne Gesundheitsprüfung (Vereinbarung)"),
+     kinder_option=(False, P, "nur Geburt als Nachversicherungsanlass"),
+     transparenz_ein_werk=(False, None, "ALB, Tarifbedingungen und Besondere Bedingungen getrennt"),
+     transparenz_uebersicht=(False, None, "keine tabellarische Übersicht"))
 
 TARIFE = [
  T(id="cosmosdirekt-risikoleben-basis", gesellschaft="cosmos-leben", anbieter="CosmosDirekt", produkt="Risikolebensversicherung", tarif="Basis", stufe="basis", quelle=COS_SRC, k=cos("basis")),
@@ -107,6 +136,7 @@ TARIFE = [
  T(id="huk-risikoleben-classic", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Risikolebensversicherung", tarif="Classic", stufe="basis", quelle=HUK_SRC, k=huk("classic")),
  T(id="huk-risikoleben-premium", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Risikolebensversicherung", tarif="Premium", stufe="komfort", quelle=HUK_SRC, k=huk("premium")),
  T(id="huk-risikoleben-premiumplus", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Risikolebensversicherung", tarif="Premium Plus", stufe="premium", quelle=HUK_SRC, k=huk("premiumplus")),
+ T(id="universa-risikoleben-unirisk", gesellschaft="universa-leben", anbieter="uniVersa", produkt="Risikoversicherung", tarif="uniRISK (Tarif 7280)", stufe="premium", quelle=UNI_SRC, k=uni()),
 ]
 
 def wandle(k):
