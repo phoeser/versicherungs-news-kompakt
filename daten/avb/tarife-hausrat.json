@@ -11535,6 +11535,343 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "mecklenburgische-hausrat-grunddeckung",
+   "gesellschaft": "mecklenburgische-versicherung",
+   "anbieter": "Mecklenburgische",
+   "produkt": "Hausratversicherung",
+   "tarif": "Grunddeckung",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/hausratversicherung_vertragsinformationen.pdf",
+    "dokument": "Mecklenburgische Vertragsinformationen zur Hausrat- und Glas-Versicherung (84-VH1-0923, VHB 2023) mit Leistungsauszug Grund-/Komfortdeckung",
+    "stand": "2023-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 3.3",
+     "hinweis": "bis 5 % der VS"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Klausel PK 7110",
+     "hinweis": "nur mit Baustein Fahrrad-Schutz"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "hinweis": "nicht versichert"
+    },
+    "einfacher_diebstahl": {
+     "wert": false,
+     "hinweis": "nicht versichert"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 4.2.2",
+     "hinweis": "bis 250 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Klausel PK 7980",
+     "hinweis": "nur mit Baustein Internet-Schutz"
+    },
+    "kartenmissbrauch": {
+     "wert": false,
+     "hinweis": "nicht versichert"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 3.10.2",
+     "hinweis": "bis 250 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 3.11"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 3.7"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 5.2.5",
+     "hinweis": "Inhalt von Aquarien ausgeschlossen"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 13.2.12",
+     "hinweis": "bis 1.000 €"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 13.2.11",
+     "hinweis": "bis 1.000 €, ab 5.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "VHB 2023 A 6",
+     "hinweis": "nur wenn ausdrücklich vereinbart"
+    },
+    "wertsachen": {
+     "wert": 20,
+     "fundstelle": "Vertragsinformationen Leistungsauszug"
+    },
+    "bargeld": {
+     "wert": 1500,
+     "fundstelle": "Vertragsinformationen Leistungsauszug"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 5,
+     "fundstelle": "VHB 2023 A 3.3"
+    },
+    "aussenversicherung": {
+     "wert": 15.0,
+     "fundstelle": "Vertragsinformationen Leistungsauszug",
+     "hinweis": "15 % der VS, max. 10.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 3,
+     "fundstelle": "Vertragsinformationen Leistungsauszug"
+    },
+    "hotelkosten": {
+     "wert": 100,
+     "fundstelle": "Vertragsinformationen Leistungsauszug",
+     "hinweis": "100 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 0,
+     "hinweis": "kein Verzicht"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Klausel PK 7712",
+     "hinweis": "wenn vereinbart"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "VHB 2023 A 11",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "VHB 2023 A 16.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 2023 B 2.2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB plus zahlreiche PK-Klauseln"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsauszug Grund-/Komfortdeckung"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "mecklenburgische-hausrat-komfortdeckung",
+   "gesellschaft": "mecklenburgische-versicherung",
+   "anbieter": "Mecklenburgische",
+   "produkt": "Hausratversicherung",
+   "tarif": "Komfortdeckung",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/hausratversicherung_vertragsinformationen.pdf",
+    "dokument": "Mecklenburgische Vertragsinformationen zur Hausrat- und Glas-Versicherung (84-VH1-0923, VHB 2023) mit Leistungsauszug Grund-/Komfortdeckung",
+    "stand": "2023-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "hausrat",
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 3.3",
+     "hinweis": "bis 5 % der VS"
+    },
+    "fahrrad": {
+     "wert": false,
+     "fundstelle": "Klausel PK 7110",
+     "hinweis": "nur mit Baustein Fahrrad-Schutz"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Klausel PK 7513",
+     "hinweis": "bis 2.500 €, Wertsachen bis 1.000 €"
+    },
+    "einfacher_diebstahl": {
+     "wert": true,
+     "fundstelle": "Klausel PK 7510",
+     "hinweis": "Diebstahl im Freien bis 2.500 €"
+    },
+    "trickdiebstahl": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 4.2.2",
+     "hinweis": "bis 2.500 €"
+    },
+    "phishing": {
+     "wert": false,
+     "fundstelle": "Klausel PK 7980",
+     "hinweis": "nur mit Baustein Internet-Schutz"
+    },
+    "kartenmissbrauch": {
+     "wert": true,
+     "fundstelle": "Klausel PK 7530",
+     "hinweis": "bis 1.000 €"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 3.10.2",
+     "hinweis": "bis 2.500 €"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 3.11"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 3.7"
+    },
+    "aquarium_wasserbett": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 5.2.5",
+     "hinweis": "Inhalt von Aquarien ausgeschlossen"
+    },
+    "gefriergut": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 13.2.12",
+     "hinweis": "bis 1.000 €"
+    },
+    "rueckreise": {
+     "wert": true,
+     "fundstelle": "VHB 2023 A 13.2.11",
+     "hinweis": "bis 2.500 €, ab 5.000 € Schaden"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "VHB 2023 A 6",
+     "hinweis": "nur wenn ausdrücklich vereinbart"
+    },
+    "wertsachen": {
+     "wert": 25,
+     "fundstelle": "Vertragsinformationen Leistungsauszug"
+    },
+    "bargeld": {
+     "wert": 2000,
+     "fundstelle": "Vertragsinformationen Leistungsauszug"
+    },
+    "fahrrad_summe": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "ueberspannung_summe": {
+     "wert": 5,
+     "fundstelle": "VHB 2023 A 3.3",
+     "hinweis": "100 % wählbar"
+    },
+    "aussenversicherung": {
+     "wert": 25,
+     "fundstelle": "Vertragsinformationen Leistungsauszug",
+     "hinweis": "25 % der VS, max. 25.000 €"
+    },
+    "aussen_dauer": {
+     "wert": 6,
+     "fundstelle": "Vertragsinformationen Leistungsauszug"
+    },
+    "hotelkosten": {
+     "wert": 200,
+     "fundstelle": "Vertragsinformationen Leistungsauszug",
+     "hinweis": "200 € je Tag"
+    },
+    "diebstahl_kfz_summe": {
+     "wert": 2500,
+     "fundstelle": "Klausel PK 7513"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "Klausel PK 7852",
+     "hinweis": "bis zur VS"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "Klausel PK 7712",
+     "hinweis": "wenn vereinbart"
+    },
+    "fahrrad_nachtzeit": {
+     "entfaellt": true,
+     "wert": null
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "VHB 2023 A 11",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mindeststandard_garantie": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "umzug": {
+     "wert": 2,
+     "fundstelle": "VHB 2023 A 16.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHB 2023 B 2.2",
+     "hinweis": "beide Seiten können nach Versicherungsfall kündigen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "VHB plus zahlreiche PK-Klauseln"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsauszug Grund-/Komfortdeckung"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
