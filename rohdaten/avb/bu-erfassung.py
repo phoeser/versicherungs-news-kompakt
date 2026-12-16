@@ -140,7 +140,7 @@ def uni():
      verzicht_abstrakte_verweisung=(True, P + " § 2 Abs. 3", "Einkommensminderung über 20 % unzumutbar"),
      prognose_6_monate=(True, P + " § 2 Abs. 1", None),
      rueckwirkend=(True, P + " § 2 Abs. 22", "keine Meldefrist"),
-     au_klausel=(True, P + " § 1 Abs. 1 b, § 18", "Dauer nicht gelesen?"),
+     au_klausel=(False, P + " § 3", "§ 3 (AU) unbesetzt"),
      pflege_bu=(True, P + " § 1 Abs. 2", "auch unter 50 % BU"),
      ausscheiden_beruf=(True, P + " § 2 Abs. 4", None),
      nachversicherung_ereignis=(True, P + " § 20 Abs. 1", "viele Anlässe, bis Alter 47"),
@@ -165,7 +165,7 @@ def uni():
      befristung_anerkenntnis=(0, P + " § 14 Abs. 1", "Verzicht"),
      entscheidung_frist=(True, P + " § 14 Abs. 1", "3 Wochen nach vollständigen Unterlagen"),
      leistungsdynamik=(True, P + " § 1 Abs. 1 c", "wählbar"),
-     beitragsdynamik=(False, P, "nicht im gelesenen Teil?"),
+     beitragsdynamik=(True, P + " Abschnitt 3", "Besondere Bedingungen BU mit Dynamik?"),
      gutachten_kosten=(True, P + " § 12 Abs. 3", None),
      transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
@@ -401,6 +401,27 @@ def vb(plus):
      gutachten_kosten=(True, P + " § 8 Abs. 5", "auch Reise- und Unterbringungskosten"),
      transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+UNIP_SRC = dict(url="https://universa.de/site/assets/files/112017/lvb-002_avb_premium_sbu.pdf",
+                dokument="uniVersa Allgemeine Versicherungsbedingungen Premium SBU 25 (LVB-002)", stand="2025-01", abgerufen="2026-12-16")
+def unip():
+    P = "LVB-002"; k = uni()
+    k.update(
+     au_klausel=(True, P + " § 1 Abs. 4, § 3", "max. 36 Monate"),
+     wiedereingliederung=(True, P + " § 1 Abs. 15", "6 Monatsrenten, max. 9.000 €, nach 2 Jahren Rente"),
+     nachversicherung_ereignis=(O, P + " § 21", "nicht gelesen"), nachversicherung_rente=(O, P + " § 21", "nicht gelesen"),
+     nachversicherung_ohne_anlass=(O, P + " § 21", "nicht gelesen"), verlaengerung_ohne_gp=(O, P + " § 23", "nicht gelesen"),
+     rente_max=(O, None, "nicht gelesen"),
+     keine_arztanordnung=(True, P + " § 13 Abs. 5", "keine Operationen, keine Diäten"),
+     beitragsstundung=(True, P + " § 11 Abs. 6", "einmal bis 24 Monate"),
+     stundung_pruefung=(True, P + " § 1 Abs. 12", None),
+     befristung_anerkenntnis=(0, P + " § 15 Abs. 1", "Verzicht"),
+     entscheidung_frist=(True, P + " § 15 Abs. 1", "3 Wochen"),
+     nachpruefung_fair=(True, P + " § 16 Abs. 1", "Verweisung nur bei gleicher Lebensstellung"),
+     krieg_passiv=(True, P + " § 7 Abs. 2 a", None),
+     ruecktritt_frist=(5, P + " § 8 Abs. 14", "10 Jahre bei Vorsatz/Arglist"),
+     weltweit=(True, P + " § 1 Abs. 14", None))
+    return k
+
 TARIFE = [
  T(id="huk-bu-classic", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Berufsunfähigkeitsversicherung", tarif="Classic", stufe="basis", quelle=HUK_SRC, k=huk("classic")),
  T(id="huk-bu-premium", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Berufsunfähigkeitsversicherung", tarif="Premium Schutz", stufe="komfort", quelle=HUK_SRC, k=huk("premium")),
@@ -418,6 +439,7 @@ TARIFE = [
  T(id="signal-bu-worklife-exklusiv-plus", gesellschaft="signal-iduna-lebensversicherung-a-g", anbieter="SIGNAL IDUNA", produkt="SI WorkLife", tarif="EXKLUSIV-PLUS", stufe="premium", quelle=SI_SRC, k=si()),
  T(id="volkswohl-bu-sbu", gesellschaft="volkswohl-bund-leben", anbieter="VOLKSWOHL BUND", produkt="Selbstständige Berufsunfähigkeits-Versicherung", tarif="SBU", stufe="komfort", quelle=VB_SRC, k=vb(False)),
  T(id="volkswohl-bu-sbu-plus", gesellschaft="volkswohl-bund-leben", anbieter="VOLKSWOHL BUND", produkt="Selbstständige Berufsunfähigkeits-Versicherung", tarif="SBU+ (BU PLUS)", stufe="premium", quelle=VB_SRC, k=vb(True)),
+ T(id="universa-bu-premium", gesellschaft="universa-leben", anbieter="uniVersa", produkt="Premium SBU", tarif="Premium SBU 25", stufe="komfort", quelle=UNIP_SRC, k=unip()),
 ]
 
 def wandle(k):

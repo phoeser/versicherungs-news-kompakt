@@ -894,10 +894,9 @@
      "hinweis": "keine Meldefrist"
     },
     "au_klausel": {
-     "wert": true,
-     "fundstelle": "LVB-001 01.25 § 1 Abs. 1 b, § 18",
-     "pruefen": true,
-     "hinweis": "Dauer nicht gelesen"
+     "wert": false,
+     "fundstelle": "LVB-001 01.25 § 3",
+     "hinweis": "§ 3 (AU) unbesetzt"
     },
     "pflege_bu": {
      "wert": true,
@@ -1015,10 +1014,10 @@
      "hinweis": "wählbar"
     },
     "beitragsdynamik": {
-     "wert": false,
-     "fundstelle": "LVB-001 01.25",
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 Abschnitt 3",
      "pruefen": true,
-     "hinweis": "nicht im gelesenen Teil"
+     "hinweis": "Besondere Bedingungen BU mit Dynamik"
     },
     "gutachten_kosten": {
      "wert": true,
@@ -2710,6 +2709,175 @@
      "wert": true,
      "fundstelle": "BED.SBU.0625 § 8 Abs. 5",
      "hinweis": "auch Reise- und Unterbringungskosten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "universa-bu-premium",
+   "gesellschaft": "universa-leben",
+   "anbieter": "uniVersa",
+   "produkt": "Premium SBU",
+   "tarif": "Premium SBU 25",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://universa.de/site/assets/files/112017/lvb-002_avb_premium_sbu.pdf",
+    "dokument": "uniVersa Allgemeine Versicherungsbedingungen Premium SBU 25 (LVB-002)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 2 Abs. 3",
+     "hinweis": "Einkommensminderung über 20 % unzumutbar"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 2 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 2 Abs. 22",
+     "hinweis": "keine Meldefrist"
+    },
+    "au_klausel": {
+     "wert": true,
+     "fundstelle": "LVB-002 § 1 Abs. 4, § 3",
+     "hinweis": "max. 36 Monate"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 1 Abs. 2",
+     "hinweis": "auch unter 50 % BU"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 2 Abs. 4"
+    },
+    "nachversicherung_ereignis": {
+     "wert": null,
+     "fundstelle": "LVB-002 § 21",
+     "hinweis": "nicht gelesen"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": null,
+     "fundstelle": "LVB-002 § 21",
+     "hinweis": "nicht gelesen"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": null,
+     "fundstelle": "LVB-002 § 23",
+     "hinweis": "nicht gelesen"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "LVB-002 § 1 Abs. 14"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "LVB-002 § 1 Abs. 15",
+     "hinweis": "6 Monatsrenten, max. 9.000 €, nach 2 Jahren Rente"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 2 Abs. 5"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "LVB-001 01.25 § 1 Abs. 1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": null,
+     "fundstelle": "LVB-002 § 21",
+     "hinweis": "nicht gelesen"
+    },
+    "umorganisation_ma": {
+     "wert": 11,
+     "fundstelle": "LVB-001 01.25 § 2 Abs. 1",
+     "hinweis": "Verzicht bei weniger als 11 Mitarbeitern inkl. Inhaber"
+    },
+    "rente_max": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "LVB-002 § 13 Abs. 5",
+     "hinweis": "keine Operationen, keine Diäten"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "LVB-002 § 7 Abs. 2 a"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 6 Abs. 2 e",
+     "hinweis": "Ausschluss nur ABC mit Massenwirkung"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "LVB-002 § 8 Abs. 14",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 2 Abs. 21",
+     "hinweis": "Berufswechsel nicht anzeigepflichtig"
+    },
+    "nachpruefung_fair": {
+     "wert": true,
+     "fundstelle": "LVB-002 § 16 Abs. 1",
+     "hinweis": "Verweisung nur bei gleicher Lebensstellung"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "LVB-002 § 1 Abs. 12"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "LVB-002 § 11 Abs. 6",
+     "hinweis": "einmal bis 24 Monate"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 0,
+     "fundstelle": "LVB-002 § 15 Abs. 1",
+     "hinweis": "Verzicht"
+    },
+    "entscheidung_frist": {
+     "wert": true,
+     "fundstelle": "LVB-002 § 15 Abs. 1",
+     "hinweis": "3 Wochen"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 1 Abs. 1 c",
+     "hinweis": "wählbar"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 Abschnitt 3",
+     "pruefen": true,
+     "hinweis": "Besondere Bedingungen BU mit Dynamik"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "LVB-001 01.25 § 12 Abs. 3"
     },
     "transparenz_ein_werk": {
      "wert": true,
