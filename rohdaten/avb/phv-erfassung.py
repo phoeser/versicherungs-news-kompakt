@@ -1881,6 +1881,52 @@ def vhv(ex):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+ARAG_SRC = dict(url="https://www.arag.de/assets/document/arag-bedingungen-phv-thv.pdf", dokument="ARAG Haftpflicht-Schutz 2021: Leistungsübersicht und Allgemeine Versicherungsbedingungen Privathaftpflicht-Schutz (Dokument A071)", stand="07/2025", abgerufen="2026-12-16")
+def arag(st):
+    b, k, p = st == "basis", st == "komfort", st == "premium"
+    ds = {"basis": 15, "komfort": 30, "premium": 60}[st]
+    return {
+     "deckungssumme": (ds, "Leistungsübersicht, arag.de", {"basis": None, "komfort": "Personenschäden je Person max. 15 Mio. €", "premium": "Personenschäden je Person max. 20 Mio. €"}[st]),
+     "forderungsausfall": (True, "B3-1", "alle Tarife"),
+     "forderungsausfall_mindestschaden": (0, "B3", "keine Mindestschadenhöhe"),
+     "forderungsausfall_vorsatz": (True, "B3-1.2", "auch vorsätzliches Handeln des Schädigers"),
+     "mietsachen_beweglich": (not b, "B1-6.6.3", "nur Komfort und Premium" if b else ("Abhandenkommen bis 20.000 €" if p else None)),
+     "mietsachen_beweglich_summe": (0 if b else (100000 if k else ds * 1000000), "B1-6.6.3", None if k else ("nicht versichert" if b else "kein Sublimit, bis zur Deckungssumme")),
+     "mietsachen_immobilie": ("wohnraum" if b else "wohnraum+urlaub-inventar", "B1-6.6.1, B1-6.6.2", "Ferieninventar nur Komfort und Premium" if b else None),
+     "gefaelligkeit": (not b, "B1-6.21", "nur Komfort und Premium" if b else None),
+     "deliktunfaehige_kinder": (True, "B1-6.19", {"basis": "bis 50.000 €", "komfort": "bis 100.000 €", "premium": "bis zur Deckungssumme"}[st]),
+     "deliktunfaehige_erwachsene": (True, "B1-6.19", "alle mitversicherten Personen"),
+     "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "B1-2.3.2", "inkl. Wartezeit und Freiwilligendienst"),
+     "schluessel_privat": (True, "B1-6.18", None),
+     "schluessel_beruflich": (True, "B1-6.18", None),
+     "schluessel_summe": ({"basis": 50000, "komfort": 100000, "premium": ds * 1000000}[st], "B1-6.18", "bis zur Deckungssumme" if p else None),
+     "internet": (True, "B1-6.16", None),
+     "ehrenamt": (True, "B1-6.2.1", "subsidiär"),
+     "fremde_hunde_pferde": (True, "B1-6.9.2", None),
+     "immobilie_selbstgenutzt": (True, "B1-6.3.1, B1-6.3.2", None),
+     "vermietung": (not b, "B1-6.3.8", "nur Komfort und Premium" if b else "bis 2 Wohneinheiten und 1 Ferienwohnung, Jahresmietwert bis 30.000 €"),
+     "photovoltaik": (True, "B1-6.3.9", "inklusive Einspeisung"),
+     "vermoegensschaeden": (ds * 1000000, "B1-6.15", "kein Sublimit, bis zur Deckungssumme"),
+     "selbstbehalt": (0, "Leistungsübersicht", "nur falls vereinbart"),
+     "allmaehlichkeit": (True, "B1-6.20", None),
+     "gewaesser": ("kleingebinde+tank", "B2-1.1", "Kleingebinde bis 100 l (gesamt 5.000 l), oberirdische Tanks bis 10.000 l"),
+     "kfz_klein": (True, "B1-6.10.1", None),
+     "fremde_kfz": (p, "B1-6.10.3", "Mallorca-Deckung bis 10 Mio. €" if p else "nur Premium"),
+     "drohnen": (True, "B1-6.11.3", "Flugmodelle bis 4 kg (Klasse C2)"),
+     "wassersport": (True, "B1-6.12.1", "eigene Segelboote bis 25 m² nur Premium" if not p else "auch eigene Segelboote bis 25 m²"),
+     "ausland": (99, "B1-6.14.1", "weltweit ohne zeitliche Begrenzung"),
+     "regress_angehoerige": (not b, "B1-7.3, B1-7.4", "nur Komfort und Premium" if b else None),
+     "besserstellung_vorversicherer": (False, None, "im Bedingungswerk nicht geregelt"),
+     "innovationsklausel": (True, "A4-9", None),
+     "mindeststandard_garantie": (True, "A4-8.1, A4-8.2", "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"),
+     "vorsorge": ("bis-deckungssumme", "B1-9.1", None),
+     "fortsetzung_tod": (False, "B1-10", "bis zum nächsten Beitragsfälligkeitstermin"),
+     "kuendigungsverzicht": (False, "A2-2.1", "Kündigung nach Versicherungsfall möglich"),
+     "transparenz_ein_werk": (True, None, "Leistungsübersicht und AVB in einem Dokument"),
+     "transparenz_uebersicht": (True, "Leistungsübersicht", None),
+     "transparenz_verstaendlich": ("gut", None, "persönliche Ansprache (Sie/wir)"),
+    }
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -1955,6 +2001,9 @@ TARIFE = [
  T(id="ruv-phv-premium", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="PrivatPolice Privathaftpflicht", tarif="premium", stufe="premium", quelle=RUVP_SRC, k=ruv("premium"), hinweis="Deckungssummen laut Produktseite; Sublimits und Bausteinumfang laut Leistungsübersicht 01/2023 (dvrb.de), da die Bedingungen 07/2026 keine Summen nennen."),
  T(id="vhv-phv-klassik-garant", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="Privat-Haftpflichtversicherung", tarif="KLASSIK-GARANT", stufe="komfort", quelle=VHV_SRC, k=vhv(False)),
  T(id="vhv-phv-klassik-garant-exklusiv", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="Privat-Haftpflichtversicherung", tarif="KLASSIK-GARANT mit EXKLUSIV", stufe="premium", quelle=VHV_SRC, k=vhv(True), hinweis="KLASSIK-GARANT mit Zusatzbaustein EXKLUSIV."),
+ T(id="arag-phv-basis", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Privathaftpflicht-Schutz", tarif="Basis", stufe="basis", quelle=ARAG_SRC, k=arag("basis")),
+ T(id="arag-phv-komfort", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Privathaftpflicht-Schutz", tarif="Komfort", stufe="komfort", quelle=ARAG_SRC, k=arag("komfort")),
+ T(id="arag-phv-premium", gesellschaft="arag-allgemeine-versicherung", anbieter="ARAG", produkt="Privathaftpflicht-Schutz", tarif="Premium", stufe="premium", quelle=ARAG_SRC, k=arag("premium")),
  T(id="mecklenburgische-phv", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Privat-Haftpflichtversicherung", tarif="Grunddeckung", stufe="komfort", quelle=MECK_SRC, k=meck, hinweis="Ohne Zusatzbausteine Eigenschäden (Forderungsausfall) und Kraftfahrzeuge."),
 ]
 
