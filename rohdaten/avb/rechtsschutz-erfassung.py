@@ -463,6 +463,43 @@ def ruvr(c):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+AUX_SRC = dict(url="https://www.ks-auxilia.de/fileadmin/Dokumente/Produktblaetter/I-100_GK_JURPRIVAT.pdf",
+               dokument="AUXILIA Produktblatt I-100 JURPRIVAT (ARB 01.10.2023)", stand="2023-10", abgerufen="2026-12-16")
+def auxr():
+    return {
+     "arbeitsrecht": (True, "Produktblatt", None),
+     "aufhebungsvertrag": (True, "Produktblatt", "bis 1.000 €"),
+     "sozialrecht_widerspruch": (True, "Produktblatt", "auch Widerspruchsverfahren"),
+     "steuerrecht_vorgericht": (True, "Produktblatt", "auch Einspruchsverfahren"),
+     "verwaltungsrecht": (True, "Produktblatt", "auch Widerspruchsverfahren, privat"),
+     "vorsatz_straf": (True, "Produktblatt", "Spezial-Straf-RS enthalten"),
+     "opferschutz": (True, "Produktblatt", None),
+     "familie_erbe": (True, "Produktblatt", "erweiterter Beratungs-RS bis 1.500 €"),
+     "internet": (True, "Produktblatt", "Identitäts- und Zahlungsmittelmissbrauch"),
+     "urheberrecht": (True, "Produktblatt", "Abmahnungen mitversichert"),
+     "mediation": (True, "Produktblatt", "MediationXL"),
+     "weltweit": (True, "Produktblatt", "Reisen, Auslandsstudium bis 1 Jahr"),
+     "deckungssumme": (999999999, "Produktblatt", "unbegrenzt weltweit"),
+     "strafkaution": (O, None, "nicht genannt"),
+     "ausland_summe": (999999999, "Produktblatt", "unbegrenzt weltweit"),
+     "selbstbeteiligung": (O, None, "nicht angegeben"),
+     "wartezeit": (O, None, "nicht angegeben"),
+     "baurisiko": (O, None, "nicht genannt"),
+     "kapitalanlage": (O, None, "nur Altersvorsorge-/Sparer-RS genannt"),
+     "vorvertraglich": (O, None, "nur: nach 5 Jahren kein Einwand der Vorvertraglichkeit"),
+     "kostenminderung": (O, None, "nicht genannt"),
+     "scheidung": (O, None, "nicht gesondert genannt"),
+     "telefonberatung": (True, "Produktblatt", "unabhängige Anwälte"),
+     "innovationsklausel": (O, None, "nicht genannt"),
+     "wartezeit_verzicht": (O, None, "nicht genannt"),
+     "stichentscheid": (O, None, "nicht genannt"),
+     "sb_rueckstufung": (O, None, "nur: keine Hochstufung bei Serviceleistungen"),
+     "kuendigungsverzicht": (O, None, "nicht genannt"),
+     "transparenz_ein_werk": (O, None, "ARB nicht gelesen"),
+     "transparenz_uebersicht": (True, None, "Produktblatt"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-rechtsschutz-basis", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Grundschutz", stufe="komfort", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-rechtsschutz-plus", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="mit Rechtsschutz PLUS", stufe="premium", quelle=HUK_SRC, k=huk(True)),
@@ -486,6 +523,7 @@ TARIFE = [
  T(id="zurich-rechtsschutz-top", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="PrivatSchutz Rechtsschutz", tarif="Top", stufe="premium", quelle=ZU_SRC, k=zur(True)),
  T(id="ruv-rechtsschutz-classic", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Privat-Rechtsschutz", tarif="classic", stufe="komfort", quelle=RUV_SRC, k=ruvr(False)),
  T(id="ruv-rechtsschutz-comfort", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Privat-Rechtsschutz", tarif="comfort", stufe="premium", quelle=RUV_SRC, k=ruvr(True)),
+ T(id="auxilia-rechtsschutz-jurprivat", gesellschaft="auxilia-rs", anbieter="AUXILIA", produkt="JURPRIVAT", tarif="JURPRIVAT", stufe="premium", quelle=AUX_SRC, k=auxr()),
 ]
 
 def wandle(k):
