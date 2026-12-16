@@ -774,6 +774,45 @@ def zur(top):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+LVM_SRC = dict(url="https://www.lvm.de/dam/jcr:5d0b7dc5-717f-49c7-9eaf-2ef6ab6a5a3b/051-vertragsgrundlagen-wohngebaeude-s230.6e5aeacce37183e58f30ebab13a9a1c3.pdf",
+               dokument="LVM Vertragsgrundlagen Wohngebäude S230 (VGB 2022 mit Klauseln, u. a. 6600 Wohngebäude Plus)", stand="2025", abgerufen="2026-12-16")
+def lvm(plus):
+    L = lambda a, b: b if plus else a
+    return {
+     "ueberspannung": (True, "Teil A § 2 Nr. 3", None),
+     "ableitungsrohre": (plus, "Klausel 7550", L("nur mit Wohngebäude Plus", "außerhalb versicherter Gebäude bis 10.000 €")),
+     "rohre_ausserhalb": (False, "Klausel 7550", "außerhalb des Grundstücks nicht ausdrücklich genannt"),
+     "photovoltaik": (False, "Teil A § 5 Nr. 3a; Klausel 6690", "nur wenn gesondert vereinbart"),
+     "waermepumpe": (True, "Teil A § 3 Nr. 4b; § 9 Nr. 22", "Diebstahl/Vandalismus an Außengeräten bis 5.000 €"),
+     "nebengebaeude": (O, None, "laut Versicherungsschein"),
+     "verstopfung": (False, "Teil A § 9 Nr. 25", "nur bei ersatzpflichtigem Leitungswasserschaden"),
+     "regenfallrohre": (True, "Teil A § 3 Nr. 3a dd", "innenliegende Regenentwässerungsrohre"),
+     "tierbiss": (True, "Teil A § 9 Nr. 18", "Marder/Waschbären an Kabeln, Dämmung, Unterspannbahnen bis 10.000 €"),
+     "graffiti": (plus, "Klausel 7366", L("nur mit Wohngebäude Plus", "bis 10.000 €")),
+     "sengschaeden": (True, "Teil A § 2 Nr. 9", "ohne versicherte Gefahr bis 5.000 €"),
+     "rauch_russ": (True, "Teil A § 9 Nr. 24", None),
+     "anprall": (True, "Teil A § 2 Nr. 8", "nicht durch eigene Fahrzeuge"),
+     "baeume": (True, "Teil A § 9 Nr. 13", "Wiederaufforstung bis 10.000 €"),
+     "elementar": (False, "Teil A § 4", "Elementar nur als Einschluss"),
+     "mietausfall": (24, "Teil A § 10 Nr. 3a", None),
+     "aufraeumkosten": (100, "Teil A § 9 Nr. 1b", "bis zur Versicherungssumme"),
+     "mehrkosten_behoerde": (100, "Teil A § 11 Nr. 1a", "im Gleitenden Neuwert enthalten"),
+     "ableitungsrohre_summe": (10000, "Klausel 7550", None) if plus else EF,
+     "ueberspannung_summe": (100, "Teil A § 2 Nr. 3", "keine eigene Grenze"),
+     "hotelkosten": (200, "Teil A § 9 Nr. 9e", "150 € je Tag, max. 200 Tage"),
+     "grobe_fahrlaessigkeit": (100, "Teil B, Herbeiführung des Versicherungsfalls Nr. 1b", "voller Verzicht bei Herbeiführung; Obliegenheiten bis 3.000 €"),
+     "unterversicherungsverzicht": (True, "Teil A § 12 Nr. 2a", "Wert 1914 nach zutreffenden Angaben"),
+     "selbstbehalt": (O, "Teil A § 7", "laut Versicherungsschein"),
+     "innovationsklausel": (False, None, NG),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (False, None, NG),
+     "vorsorge": (True, "Teil A § 11 Nr. 1a", "wertsteigernde Maßnahmen bis Jahresende"),
+     "kuendigungsverzicht": (False, "Teil B", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (True, None, "VGB und Klauseln in einem Dokument"),
+     "transparenz_uebersicht": (False, None, "keine tabellarische Übersicht"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="mecklenburgische-wohngebaeude-grunddeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Grunddeckung", stufe="basis", quelle=MVG_SRC, k=mvg(False)),
  T(id="mecklenburgische-wohngebaeude-komfortdeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Komfortdeckung", stufe="komfort", quelle=MVG_SRC, k=mvg(True)),
@@ -827,6 +866,8 @@ TARIFE = [
  T(id="bgv-wohngebaeude-exklusiv", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Wohngebäudeversicherung", tarif="Exklusiv", stufe="premium", quelle=BGV_SRC, k=bgv(True)),
  T(id="zurich-wohngebaeude-basis", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="PrivatSchutz Wohngebäude", tarif="Basis", stufe="basis", quelle=ZUR_SRC, k=zur(False)),
  T(id="zurich-wohngebaeude-top", gesellschaft="zurich-insurance-europe-ag", anbieter="Zurich", produkt="PrivatSchutz Wohngebäude", tarif="Top", stufe="premium", quelle=ZUR_SRC, k=zur(True)),
+ T(id="lvm-wohngebaeude-basis", gesellschaft="lvm-sach", anbieter="LVM", produkt="Wohngebäudeversicherung", tarif="Basisschutz", stufe="basis", quelle=LVM_SRC, k=lvm(False)),
+ T(id="lvm-wohngebaeude-plus", gesellschaft="lvm-sach", anbieter="LVM", produkt="Wohngebäudeversicherung", tarif="Wohngebäude Plus", stufe="premium", quelle=LVM_SRC, k=lvm(True)),
 ]
 
 def wandle(k):
