@@ -408,6 +408,46 @@ def wu(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+DEVK_SRC = dict(url="https://www.devk.de/media/content/download/produkte/unfall/DEVK-Unfall-Kundeninfo-41070-2024-03.pdf",
+                dokument="DEVK Unfallversicherung Kundeninformation 41070 (Druck 03/2024, AUB Stand 08/2021) + Produktinfo 08506-904 03/2024", stand="2024-03", abgerufen="2026-12-16")
+def devk(st):
+    b, k = st == "basis", st == "komfort"
+    S = lambda x, y, z: x if b else (y if k else z)
+    return {
+     "zecken": (True, "5.2.4", "Borreliose und FSME"),
+     "infektion_haut": (False, "5.2.4", "nur Infektion durch Unfallverletzung"),
+     "kraftanstrengung": (True, "1.4.1", S("Eigenbewegung erst im Premium", "Eigenbewegung erst im Premium", "inkl. Eigenbewegung")),
+     "bandscheibe": (False, "5.2.1", "ausgeschlossen"),
+     "herzinfarkt": (not b, "Leistungstabelle", None),
+     "bewusstsein": (not b, "Leistungstabelle", S("nur Alkohol bis 1,1 ‰", "inkl. Anfälle", "inkl. Anfälle und Medikamente")),
+     "vergiftung": (True, "Leistungstabelle", "Gase, Säuren, Nahrungsmittel"),
+     "ertrinken": (True, "Leistungstabelle", "inkl. tauchtypischer Schäden"),
+     "psyche": (False, None, S("nicht versichert", "nur psychologische Betreuung bis 1.000 €", "nur psychologische Betreuung bis 2.000 €")),
+     "organe": (O, None, "nicht gefunden"),
+     "sofortleistung": (True, "Produktinfo", "bis 10.000 € bei Schwerverletzungen?"),
+     "luftsport": (False, "5.1.4", "Piloten ausgeschlossen?"),
+     "kriegsausland": (True, "Leistungstabelle", S("10 Tage", "21 Tage", "30 Tage")),
+     "leistung_ab_grad": (1, "Leistungstabelle", None),
+     "gliedertaxe_hand": (S(55, 65, 75), "Leistungstabelle", None),
+     "gliedertaxe_auge": (S(50, 50, 70), "Leistungstabelle", None),
+     "invaliditaet_eintritt": (S(15, 24, 24), "Leistungstabelle", None),
+     "invaliditaet_feststellung": (S(15, 24, 36), "Leistungstabelle", None),
+     "bergungskosten": (S(25000, 50000, 100000), "Leistungstabelle", None),
+     "kosmetik": (S(15000, 50000, 100000), "Leistungstabelle", None),
+     "reha": (O, "9.11; Produktinfo", "Kurkostenbeihilfe bis 10.000 € und Reha-Paket bis 7.500 €, Tarifzuordnung offen"),
+     "mitwirkung": (S(25, 50, 60), "Leistungstabelle", None),
+     "alkohol": (S(1.1, 1.2, 1.3), "Leistungstabelle", "Promillegrenze für Bewusstseinsstörungen"),
+     "innovationsklausel": (False, None, NG),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (False, None, NG),
+     "kuendigungsverzicht": (False, None, NG),
+     "vorsorge": (False, None, NG),
+     "beitragsfreiheit_kinder": (True, "Leistungstabelle", None),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk mit Leistungstabelle"),
+     "transparenz_uebersicht": (True, None, "Leistungstabelle mit allen Tarifen"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-unfall-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-unfall-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Unfallversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk(True)),
@@ -438,6 +478,9 @@ TARIFE = [
  T(id="wuerttembergische-unfall-kompakt", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Unfallversicherung", tarif="Kompakt", stufe="basis", quelle=WU_SRC, k=wu("kompakt")),
  T(id="wuerttembergische-unfall-komfort", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Unfallversicherung", tarif="Komfort", stufe="komfort", quelle=WU_SRC, k=wu("komfort")),
  T(id="wuerttembergische-unfall-premium", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Unfallversicherung", tarif="Premium", stufe="premium", quelle=WU_SRC, k=wu("premium")),
+ T(id="devk-unfall-basis", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Unfallversicherung", tarif="Basis", stufe="basis", quelle=DEVK_SRC, k=devk("basis")),
+ T(id="devk-unfall-komfort", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Unfallversicherung", tarif="Komfort", stufe="komfort", quelle=DEVK_SRC, k=devk("komfort")),
+ T(id="devk-unfall-premium", gesellschaft="devk-allgemeine-versicherung", anbieter="DEVK", produkt="Unfallversicherung", tarif="Premium", stufe="premium", quelle=DEVK_SRC, k=devk("premium")),
 ]
 
 def wandle(k):
