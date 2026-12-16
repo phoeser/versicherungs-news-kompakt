@@ -254,6 +254,25 @@ def bar():
      transparenz_ein_werk=(False, None, "Tarif plus MB/KK und TB/KK"), transparenz_uebersicht=(True, None, "Kurzübersicht"))
 
 
+HXL_SRC = dict(url="https://www.hallesche.de/tarif-nk-select-xl-pm253u.pdf",
+               dokument="Hallesche Krankenversicherung a.G., Tarif NK.select XL (Krankheitskosten-Vollversicherung), PM 253u 09.26, Fassung 01.2027", stand="2026-09", abgerufen="2026-12-16")
+def hxl():
+    k = hal()
+    P = "NK.select XL"
+    k.update(
+     heilpraktiker=(True, P + " II.1.20", "80 %, max. 2.400 € je Jahr"),
+     psychotherapie_unbegrenzt=(True, P + " II.1.10", "90 %, keine Sitzungsgrenze"),
+     zimmer=("einbett", P + " II.4.2", "Ein-, Zwei- oder Mehrbettzimmer"),
+     sehhilfen=(True, P + " II.1.6", "450 € je 2 Jahre, LASIK 2.500 € je Auge"),
+     zahnersatz_quote=(90, P + " II.3.2", None),
+     zahnbehandlung_quote=(100, P + " II.3.1", None),
+     zahnstaffel=(4000, P + " II.3.6", "1.000/2.000/3.000/4.000 € kumuliert"),
+     kur_versichert=(True, P + " II.2", "ambulant, Kurtagegeld 20 € bis 28 Tage"),
+     ueber_hoechstsatz=(False, None, NG),
+     keine_kuerzung_heilmittel=(False, P + " Anhang 1", "Höchstbeträge je Heilmittel"))
+    return k
+
+
 TARIFE = [
  T(id="allianz-kranken-plus-70", gesellschaft="allianz-private-krankenversicherung", anbieter="Allianz", produkt="MeinGesundheitsschutz", tarif="Plus 70", stufe="komfort", quelle=AZ_SRC, k=az()),
  T(id="universa-kranken-classic", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="Classic", tarif="uni-A 155 + uni-ST 1 + uni-ZA 100", stufe="komfort", quelle=UNI_SRC, k=uni()),
@@ -262,6 +281,7 @@ TARIFE = [
  T(id="arag-kranken-medbest", gesellschaft="arag-kranken", anbieter="ARAG", produkt="MedBest", tarif="MedBest MB0", stufe="premium", quelle=ARAG_SRC, k=arag()),
  T(id="hallesche-kranken-nk-select-l", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="NK.select", tarif="NK.select L 600", stufe="komfort", quelle=HAL_SRC, k=hal()),
  T(id="barmenia-kranken-einsa-expert-plus", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="einsA", tarif="einsA expert+ Stufe 1", stufe="premium", quelle=BAR_SRC, k=bar()),
+ T(id="hallesche-kranken-nk-select-xl", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="NK.select", tarif="NK.select XL 600", stufe="premium", quelle=HXL_SRC, k=hxl()),
 ]
 
 def wandle(k):

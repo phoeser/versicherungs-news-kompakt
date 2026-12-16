@@ -1045,6 +1045,151 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "hallesche-kranken-nk-select-xl",
+   "gesellschaft": "hallesche-kranken",
+   "anbieter": "Hallesche",
+   "produkt": "NK.select",
+   "tarif": "NK.select XL 600",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.hallesche.de/tarif-nk-select-xl-pm253u.pdf",
+    "dokument": "Hallesche Krankenversicherung a.G., Tarif NK.select XL (Krankheitskosten-Vollversicherung), PM 253u 09.26, Fassung 01.2027",
+    "stand": "2026-09",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "kranken",
+   "kriterien": {
+    "ohne_primaerarzt": {
+     "wert": true,
+     "fundstelle": "NK.select L",
+     "hinweis": "keine Primärarzt-Regel"
+    },
+    "ueber_hoechstsatz": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "heilpraktiker": {
+     "wert": true,
+     "fundstelle": "NK.select XL II.1.20",
+     "hinweis": "80 %, max. 2.400 € je Jahr"
+    },
+    "psychotherapie_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "NK.select XL II.1.10",
+     "hinweis": "90 %, keine Sitzungsgrenze"
+    },
+    "hilfsmittel_offen": {
+     "wert": true,
+     "fundstelle": "NK.select L II.1.8",
+     "hinweis": "Kriterien statt Liste"
+    },
+    "zimmer": {
+     "wert": "einbett",
+     "fundstelle": "NK.select XL II.4.2",
+     "hinweis": "Ein-, Zwei- oder Mehrbettzimmer"
+    },
+    "chefarzt": {
+     "wert": true,
+     "fundstelle": "NK.select L II.4.2"
+    },
+    "reha_ahb": {
+     "wert": false,
+     "fundstelle": "NK.select L II.4.4.3",
+     "hinweis": "keine eigene Leistung"
+    },
+    "sehhilfen": {
+     "wert": true,
+     "fundstelle": "NK.select XL II.1.6",
+     "hinweis": "450 € je 2 Jahre, LASIK 2.500 € je Auge"
+    },
+    "ausland_weltweit": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "keine Dauer genannt"
+    },
+    "palliativ_hospiz": {
+     "wert": true,
+     "fundstelle": "NK.select L II.1.22 / II.4.9",
+     "hinweis": "bis GKV-Höhe"
+    },
+    "zahnersatz_quote": {
+     "wert": 90,
+     "fundstelle": "NK.select XL II.3.2"
+    },
+    "zahnbehandlung_quote": {
+     "wert": 100,
+     "fundstelle": "NK.select XL II.3.1"
+    },
+    "zahnstaffel": {
+     "wert": 4000,
+     "fundstelle": "NK.select XL II.3.6",
+     "hinweis": "1.000/2.000/3.000/4.000 € kumuliert"
+    },
+    "selbstbehalt": {
+     "wert": 600,
+     "fundstelle": "NK.select L III.1",
+     "hinweis": "Stufen 600/1.200/3.000 € oder Bonus"
+    },
+    "ambulant_quote": {
+     "wert": 100,
+     "fundstelle": "NK.select L II.1.2"
+    },
+    "wartezeit": {
+     "wert": null,
+     "pruefen": true,
+     "hinweis": "Verweis auf MB/KK 2009"
+    },
+    "keine_sonderausschluesse": {
+     "wert": true,
+     "fundstelle": "NK.select L",
+     "hinweis": "übliche Ausschlüsse"
+    },
+    "kur_versichert": {
+     "wert": true,
+     "fundstelle": "NK.select XL II.2",
+     "hinweis": "ambulant, Kurtagegeld 20 € bis 28 Tage"
+    },
+    "keine_kuerzung_heilmittel": {
+     "wert": false,
+     "fundstelle": "NK.select XL Anhang 1",
+     "hinweis": "Höchstbeträge je Heilmittel"
+    },
+    "beitragsrueckerstattung": {
+     "wert": true,
+     "fundstelle": "NK.select L II.1.9",
+     "pruefen": true,
+     "hinweis": "erfolgsabhängig"
+    },
+    "beitragsentlastung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "optionsrecht": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "online_einreichung": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarif plus MB/KK"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "Anhang mit Heilmittelbeträgen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
