@@ -1,0 +1,38 @@
+// Liest den Text eines PDF im Browser (Chrome, Seite der Versicherer-Domain), für die AVB-Erfassung.
+// Nutzung: Code einfügen, dann: await __load2(url); __all('Regex', 200, 10); __w(index, 450)
+window.__inf=async function(u){const ds=new DecompressionStream('deflate');const w=ds.writable.getWriter();w.write(u).catch(()=>{});w.close().catch(()=>{});const rd=ds.readable.getReader();let ch=[],tot=0;try{while(true){const {value,done}=await rd.read();if(done)break;ch.push(value);tot+=value.length}}catch(e){}let o=new Uint8Array(tot),p=0;for(const c of ch){o.set(c,p);p+=c.length}return o};
+window.__load2=async function(url){
+const L=x=>new TextDecoder('latin1').decode(x);
+const b=new Uint8Array(await (await fetch(url)).arrayBuffer());const s=L(b);
+const O={};const re=/(\d+)\s+0\s+obj\b/g;let m;
+while((m=re.exec(s))){const st=m.index+m[0].length;const e=s.indexOf('endobj',st);const body=s.slice(st,e);const si=body.search(/stream\r?\n/);
+ if(si>=0){const ds=st+si+body.slice(si).match(/stream\r?\n/)[0].length;const de=s.indexOf('endstream',ds);O[m[1]]={d:body.slice(0,si),raw:b.slice(ds,de)}}else O[m[1]]={d:body}}
+const dec=async o=>{if(o.dec!==undefined)return o.dec;o.dec=/FlateDecode/.test(o.d)?L(await __inf(o.raw)):L(o.raw);return o.dec};
+for(const k of Object.keys(O)){const o=O[k];if(/\/Type\s*\/ObjStm/.test(o.d)){const t=await dec(o);const n=+o.d.match(/\/N\s+(\d+)/)[1],f=+o.d.match(/\/First\s+(\d+)/)[1];const hdr=t.slice(0,f).trim().split(/\s+/).map(Number);for(let i=0;i<n;i++){const num=hdr[2*i],off=hdr[2*i+1],end=i+1<n?hdr[2*i+3]:t.length-f;if(!O[num])O[num]={d:t.slice(f+off,f+end)}}}}
+const ref=(d,key)=>{const r=d.match(new RegExp('/'+key+'\\s+(\\d+)\\s+0\\s+R'));return r?r[1]:null};
+const dictOf=(d,key)=>{const i=d.search(new RegExp('/'+key+'\\s*<<'));if(i<0){const r=ref(d,key);return r&&O[r]?O[r].d:null}let j=d.indexOf('<<',i),dep=0,k=j;for(;k<d.length;k++){if(d.startsWith('<<',k)){dep++;k++}else if(d.startsWith('>>',k)){dep--;k++;if(!dep)break}}return d.slice(j,k+1)};
+const cm={};const cmap=async id=>{if(cm[id])return cm[id];const t=await dec(O[id]);const map={};let len=2;const cs=t.match(/begincodespacerange\s*<([0-9a-fA-F]+)>/);if(cs)len=cs[1].length/2;
+ for(const blk of t.match(/beginbfchar[\s\S]*?endbfchar/g)||[])for(const p of blk.matchAll(/<([0-9a-fA-F]+)>\s*<([0-9a-fA-F]+)>/g))map[parseInt(p[1],16)]=hx(p[2]);
+ for(const blk of t.match(/beginbfrange[\s\S]*?endbfrange/g)||[])for(const p of blk.matchAll(/<([0-9a-fA-F]+)>\s*<([0-9a-fA-F]+)>\s*(<([0-9a-fA-F]+)>|\[([^\]]*)\])/g)){const a=parseInt(p[1],16),z=parseInt(p[2],16);if(p[4]){const base=parseInt(p[4],16);for(let c=a;c<=z;c++)map[c]=String.fromCodePoint(base+c-a)}else{const arr=[...p[5].matchAll(/<([0-9a-fA-F]+)>/g)];for(let c=a;c<=z;c++)map[c]=arr[c-a]?hx(arr[c-a][1]):''}}
+ return cm[id]={map,len}};
+function hx(h){let o='';for(let i=0;i+3<h.length+0;i+=4)o+=String.fromCharCode(parseInt(h.substr(i,4),16));return o}
+const cat=Object.values(O).find(o=>/\/Type\s*\/Catalog/.test(o.d));const pages=[];const walk=id=>{const d=O[id].d;if(/\/Type\s*\/Pages/.test(d)){const k=d.match(/\/Kids\s*\[([^\]]*)\]/)[1];for(const x of k.matchAll(/(\d+)\s+0\s+R/g))walk(x[1])}else pages.push(id)};walk(ref(cat.d,'Pages'));
+let out=[];
+const fontsOf=async res=>{const fd=res?dictOf(res,'Font'):null;const fonts={};if(fd)for(const f of fd.matchAll(/\/([^\s\/<>]+)\s+(\d+)\s+0\s+R/g)){const fo=O[f[2]];const tu=fo&&ref(fo.d,'ToUnicode');fonts[f[1]]=tu&&O[tu]?await cmap(tu):null}return fonts};
+const xobOf=res=>{const xd=res?dictOf(res,'XObject'):null;const x={};if(xd)for(const f of xd.matchAll(/\/([^\s\/<>]+)\s+(\d+)\s+0\s+R/g))x[f[1]]=f[2];return x};
+const run=async(txt,fonts,xobs,depth)=>{let cur=null,page='';const tre=/\/([^\s\/\[\]()<>]+)\s+[\d.]+\s+Tf|\/([^\s\/\[\]()<>]+)\s+Do\b|\[((?:[^\]\\]|\\[\s\S])*)\]\s*TJ|(\((?:[^)\\]|\\[\s\S])*\)|<[0-9a-fA-F\s]*>)\s*(Tj|'|")|\b(T\*|Td|TD|ET)\b/g;let t;
+ const str=p=>{let bytes;if(p[0]==='<'){const h=p.slice(1,-1).replace(/\s/g,'');bytes=[];for(let i=0;i<h.length;i+=2)bytes.push(parseInt(h.substr(i,2).padEnd(2,'0'),16))}else{const raw=p.slice(1,-1).replace(/\\(\d{1,3})/g,(a,o)=>String.fromCharCode(parseInt(o,8))).replace(/\\([()\\])/g,'$1').replace(/\\[nrt]/g,' ');bytes=[...raw].map(c=>c.charCodeAt(0)&255)}
+  if(!cur)return String.fromCharCode(...bytes);let o='';for(let i=0;i<bytes.length;i+=cur.len){let c=0;for(let j=0;j<cur.len;j++)c=c*256+(bytes[i+j]||0);o+=cur.map[c]!==undefined?cur.map[c]:''}return o};
+ while((t=tre.exec(txt))){if(t[1]){cur=fonts[t[1]]||null;continue}
+  if(t[2]){const id=xobs[t[2]];const xo=id&&O[id];if(xo&&depth<4&&/\/Subtype\s*\/Form/.test(xo.d)){const r2=dictOf(xo.d,'Resources');const f2=r2?await fontsOf(r2):fonts;page+=' '+await run(await dec(xo),Object.keys(f2).length?f2:fonts,r2?xobOf(r2):{},depth+1)+' '}continue}
+  if(t[6]){page+=t[6]==='ET'?'\n':' ';continue}
+  if(t[4]){page+=str(t[4]);continue}
+  for(const p of t[3].match(/\((?:[^)\\]|\\[\s\S])*\)|<[0-9a-fA-F\s]*>|-?\d+\.?\d*/g)||[]){if(p[0]==='('||p[0]==='<')page+=str(p);else if(parseFloat(p)<-200)page+=' '}}
+ return page};
+for(const pid of pages){const pd=O[pid].d;let res=dictOf(pd,'Resources');const fonts=await fontsOf(res);
+ let cids=[];const cr=pd.match(/\/Contents\s*\[([^\]]*)\]/);if(cr)cids=[...cr[1].matchAll(/(\d+)\s+0\s+R/g)].map(x=>x[1]);else{const c=ref(pd,'Contents');if(c)cids=[c]}
+ let txt='';for(const c of cids)if(O[c])txt+=await dec(O[c])+'\n';
+ out.push(await run(txt,fonts,xobOf(res),0))}
+window.__P=out;window.__TT=out.join(' ').replace(/\s+/g,' ');return [b.length,pages.length,window.__TT.length]};
+window.__all=(re,n=200,max=20,from=0)=>{const T=window.__TT;const out=[];const r=new RegExp(re,'g');let m;while((m=r.exec(T))&&out.length<max){if(m.index>=from)out.push(m.index+': '+T.slice(Math.max(0,m.index-n/2),m.index+n).replace(/[^A-Za-zÄÖÜäöüß0-9 .,;:()\-%€]/g,' '))}return out};
+window.__w=(i,n=450)=>i+': '+window.__TT.slice(i,i+n).replace(/[^A-Za-zÄÖÜäöüß0-9 .,;:()\-%€]/g,' ');

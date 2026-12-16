@@ -1708,7 +1708,7 @@
     "url": "https://landingpage.vema-eg.de/MWY5Nnw%3D/hk-phv/prod/hk-phv/media/verbraucherinformationen.pdf",
     "dokument": "Die Haftpflichtkasse: Vertragsunterlagen und Verbraucherinformationen zur Privathaftpflicht-Versicherung (Einfach Gut, Einfach Besser, Einfach Komplett)",
     "stand": "2025-01",
-    "abgerufen": "2026-12-15"
+    "abgerufen": "2026-12-16"
    },
    "sparte": "phv",
    "kriterien": {
@@ -1718,21 +1718,26 @@
      "hinweis": "steht im Versicherungsschein"
     },
     "forderungsausfall": {
-     "wert": null,
-     "fundstelle": "A3",
-     "hinweis": "Abschnitt noch nicht ausgewertet"
+     "wert": true,
+     "fundstelle": "A3-1",
+     "hinweis": "gilt für alle Tarife"
     },
     "forderungsausfall_mindestschaden": {
-     "wert": null
+     "wert": 0,
+     "fundstelle": "A3-3.1",
+     "hinweis": "kein Mindestschaden"
     },
     "forderungsausfall_vorsatz": {
-     "wert": null
+     "wert": true,
+     "fundstelle": "A3-1.2"
     },
     "mietsachen_beweglich": {
-     "wert": null,
-     "hinweis": "noch nicht gefunden"
+     "wert": false,
+     "fundstelle": "A1-6.6.2",
+     "hinweis": "nur Einrichtung in Ferienunterkünften"
     },
     "mietsachen_beweglich_summe": {
+     "entfaellt": true,
      "wert": null
     },
     "mietsachen_immobilie": {
@@ -1800,7 +1805,7 @@
     "vermoegensschaeden": {
      "wert": null,
      "fundstelle": "A1-6.23",
-     "hinweis": "Höchstbetrag nicht gefunden"
+     "hinweis": "kein Sublimit, bis zur Versicherungssumme (steht im Versicherungsschein)"
     },
     "selbstbehalt": {
      "wert": 0,
@@ -1813,9 +1818,9 @@
      "hinweis": "nicht ausdrücklich geregelt"
     },
     "gewaesser": {
-     "wert": null,
-     "fundstelle": "A2",
-     "hinweis": "Abschnitt noch nicht ausgewertet"
+     "wert": "kleingebinde+tank",
+     "fundstelle": "A2-1.1",
+     "hinweis": "Heizöltank bis 3 Mio. €"
     },
     "kfz_klein": {
      "wert": true,
@@ -1865,6 +1870,380 @@
     "fortsetzung_tod": {
      "wert": true,
      "fundstelle": "A1-10"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "laut Produktinformationsblatt Kündigung nach Schadenfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": true
+    },
+    "transparenz_uebersicht": {
+     "wert": false
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "haftpflichtkasse-phv-einfach-besser",
+   "gesellschaft": "haftpflichtkasse",
+   "anbieter": "Die Haftpflichtkasse",
+   "produkt": "Privathaftpflicht",
+   "tarif": "Einfach Besser",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://landingpage.vema-eg.de/MWY5Nnw%3D/hk-phv/prod/hk-phv/media/verbraucherinformationen.pdf",
+    "dokument": "Die Haftpflichtkasse: Vertragsunterlagen und Verbraucherinformationen zur Privathaftpflicht-Versicherung (Einfach Gut, Einfach Besser, Einfach Komplett)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": null,
+     "fundstelle": "A1-5.1",
+     "hinweis": "steht im Versicherungsschein"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A3-1",
+     "hinweis": "gilt für alle Tarife"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "A3-3.1",
+     "hinweis": "kein Mindestschaden"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": true,
+     "fundstelle": "A3-1.2"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A4-6.6.3"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 500000,
+     "fundstelle": "A4-6.6.3"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A4-6.6.1, A4-6.6.2",
+     "hinweis": "Inventar Ferienunterkunft bis 500.000 €"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A4-6.22"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "A4-6.21",
+     "hinweis": "Sach- und Vermögensschäden bis 500.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "A4-6.21",
+     "hinweis": "alle mitversicherten Personen, bis 500.000 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A4-2.1.2",
+     "hinweis": "Wartezeit bis ein Jahr"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A4-6.23.1"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A4-6.23.2"
+    },
+    "schluessel_summe": {
+     "wert": 500000,
+     "fundstelle": "A4-6.23",
+     "hinweis": "privat und beruflich"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A4-6.26"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A4-6.9"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A4-6.3.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A4-6.3.2"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A4-6.3.2"
+    },
+    "vermoegensschaeden": {
+     "wert": null,
+     "fundstelle": "A4-6.25",
+     "hinweis": "kein Sublimit, bis zur Versicherungssumme (steht im Versicherungsschein)"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A4-5.3",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "nicht ausdrücklich geregelt"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "A2-1.1",
+     "hinweis": "Heizöltank bis 3 Mio. €"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A4-6.10"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "fundstelle": "A4-6.11.1",
+     "hinweis": "Mallorca-Deckung"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "A4-6.12",
+     "hinweis": "bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A4-6.13"
+    },
+    "ausland": {
+     "wert": 5,
+     "fundstelle": "A4-6.24",
+     "hinweis": "Europa unbegrenzt"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A4-2.1.5"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "A4-6.31",
+     "hinweis": "Besitzstandsgarantie; zusätzlich Best-Leistungs-Garantie A4-6.30"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Präambel"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Präambel",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "vorsorge": {
+     "wert": "begrenzt",
+     "fundstelle": "A4-9.2",
+     "hinweis": "bis 10 Mio. € bis zur Einigung"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "A4-10"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "hinweis": "laut Produktinformationsblatt Kündigung nach Schadenfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": true
+    },
+    "transparenz_uebersicht": {
+     "wert": false
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "haftpflichtkasse-phv-einfach-komplett",
+   "gesellschaft": "haftpflichtkasse",
+   "anbieter": "Die Haftpflichtkasse",
+   "produkt": "Privathaftpflicht",
+   "tarif": "Einfach Komplett",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://landingpage.vema-eg.de/MWY5Nnw%3D/hk-phv/prod/hk-phv/media/verbraucherinformationen.pdf",
+    "dokument": "Die Haftpflichtkasse: Vertragsunterlagen und Verbraucherinformationen zur Privathaftpflicht-Versicherung (Einfach Gut, Einfach Besser, Einfach Komplett)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-16"
+   },
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": null,
+     "fundstelle": "A1-5.1",
+     "hinweis": "steht im Versicherungsschein"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A3-1",
+     "hinweis": "gilt für alle Tarife"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "A3-3.1",
+     "hinweis": "kein Mindestschaden"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": true,
+     "fundstelle": "A3-1.2"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A5-6.6.3"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": null,
+     "fundstelle": "A5-6.6.3",
+     "hinweis": "bis zur Versicherungssumme (steht im Versicherungsschein)"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A5-6.6.1, A5-6.6.2"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A5-6.22"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "A5-6.21"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "A5-6.21",
+     "hinweis": "alle mitversicherten Personen"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A5-2.1.2",
+     "hinweis": "Wartezeit bis ein Jahr"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A5-6.23.1"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A5-6.23.2"
+    },
+    "schluessel_summe": {
+     "wert": null,
+     "fundstelle": "A5-6.23",
+     "hinweis": "bis zur Versicherungssumme (steht im Versicherungsschein); Folgeschäden privat bis 5.000 €"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A5-6.26"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A5-6.9"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A5-6.3.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A5-6.3.2"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A5-6.3.2"
+    },
+    "vermoegensschaeden": {
+     "wert": null,
+     "fundstelle": "A5-6.25",
+     "hinweis": "kein Sublimit, bis zur Versicherungssumme (steht im Versicherungsschein)"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A5-5.3",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "nicht ausdrücklich geregelt"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "A2-1.1",
+     "hinweis": "Heizöltank bis zur Versicherungssumme"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A5-6.10"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "fundstelle": "A5-6.11.1",
+     "hinweis": "Mallorca-Deckung"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "A5-6.12",
+     "hinweis": "bis 5 kg"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A5-6.13"
+    },
+    "ausland": {
+     "wert": 99,
+     "fundstelle": "A5-6.24",
+     "hinweis": "außerhalb Europas ohne zeitliche Begrenzung"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A5-2.1.5"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": true,
+     "fundstelle": "A5-6.31",
+     "hinweis": "Besitzstandsgarantie; zusätzlich Best-Leistungs-Garantie A5-6.30"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Präambel"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "Präambel",
+     "hinweis": "GDV-Musterbedingungen"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A5-9.2"
+    },
+    "fortsetzung_tod": {
+     "wert": true,
+     "fundstelle": "A5-10"
     },
     "kuendigungsverzicht": {
      "wert": false,
