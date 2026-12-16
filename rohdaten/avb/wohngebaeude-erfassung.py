@@ -253,6 +253,84 @@ def wue(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+VHV_SRC = dict(url="https://www.vhv.de/ds/660.0005.130.pdf",
+               dokument="VHV Wohngebäudeversicherung Wohnfläche (WGW 0926 PC): VGB, BB KLASSIK-GARANT (K-Klauseln), ZB EXKLUSIV (E-Klauseln)", stand="2026-09", abgerufen="2026-12-16")
+def vhv(ex):
+    E = lambda a, b: a if ex else b
+    return {
+     "ueberspannung": (True, "VGB A 3.3", "Stromschwankungen und Kurzschluss zusätzlich mit EXKLUSIV (E 1)" if ex else None),
+     "ableitungsrohre": (ex, E("ZB E 3", "ZB E 3 (nur EXKLUSIV)"), E("bis 10.000 €, inkl. Wurzeleinwuchs und Muffenversatz", None)),
+     "rohre_ausserhalb": (ex, E("ZB E 4", "ZB E 4 (nur EXKLUSIV)"), None),
+     "photovoltaik": (True, "BB K 7", "auf Dächern oder Fassaden versicherter Gebäude"),
+     "waermepumpe": (True, "BB K 9; VGB A 7.5.5", "Wärmepumpen und Ladestationen" + E("; Diebstahl Wärmepumpe bis 35.000 € (E 11)", "")),
+     "nebengebaeude": (False, "VGB A 7.5.1", "Nebengebäude bis 25 m²; größere Nebengebäude, Garagen und Carports nur wenn beantragt"),
+     "verstopfung": (ex, E("ZB E 27", "ZB E 27 (nur EXKLUSIV)"), E("bis 600 €", None)),
+     "regenfallrohre": (True, "Produktübersicht", "innenliegende Regenfallrohre"),
+     "tierbiss": (ex, E("ZB E 40", "ZB E 40 (nur EXKLUSIV)"), E("bis 5.000 €, inkl. Spechtschläge", None)),
+     "graffiti": (True, "BB K 31", "Ein- und Zweifamilienhäuser bis 10.000 €"),
+     "sengschaeden": (True, "VGB A 3.8", None),
+     "rauch_russ": (True, "VGB A 3.9", "nicht allmähliche Einwirkung"),
+     "anprall": (True, "VGB A 3.7", "nicht durch eigene Fahrzeuge"),
+     "baeume": (ex, E("ZB E 25", "ZB E 25 (nur EXKLUSIV)"), None),
+     "elementar": (False, "VGB A 5", "nur mit Baustein ELEMENTAR"),
+     "mietausfall": (E(36, 24), E("ZB E 33", "BB K 35"), None),
+     "aufraeumkosten": (100, "BB K 12", "bis zum vereinbarten Versicherungswert"),
+     "mehrkosten_behoerde": (100, "VGB A 11; BB K 20", "keine eigene Grenze genannt?"),
+     "ableitungsrohre_summe": (E(10000, "entfaellt"), E("ZB E 3", None), None),
+     "ueberspannung_summe": (100, "VGB A 3.3", "keine eigene Grenze"),
+     "hotelkosten": (E(730, 365), E("ZB E 15", "BB K 22"), E("bis 24 Monate, 150 € je Tag", "bis 12 Monate, 100 € je Tag")),
+     "grobe_fahrlaessigkeit": (100, "BB K 40", "voller Verzicht" + E("; Obliegenheiten bis 5.000 €", "")),
+     "unterversicherungsverzicht": (True, "VGB A 17.3; BB K 38", "Wohnflächenmodell: Unterversicherung nur bei falscher Wohnfläche; sonst Verzicht bis 5.000 €"),
+     "selbstbehalt": (O, "VGB A 9", "Höhe laut Versicherungsschein"),
+     "innovationsklausel": (True, "BB KLASSIK-GARANT Vorbemerkung", "Leistungs-Update-Garantie"),
+     "mindeststandard_garantie": (True, "BB KLASSIK-GARANT Vorbemerkung", "Arbeitskreis Beratungsprozesse, Stand 10.10.2022"),
+     "besserstellung_vorversicherer": (ex, E("ZB E 44", None), E("Besitzstandsgarantie zum Vorvertrag", "nur mit EXKLUSIV")),
+     "vorsorge": (False, None, NG),
+     "kuendigungsverzicht": (False, "VGB B 2.2", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (False, None, "VGB plus BB KLASSIK-GARANT und ZB EXKLUSIV"),
+     "transparenz_uebersicht": (True, None, "Produktübersicht beider Tarife"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
+WWK_SRC = dict(url="https://www.wwk.de/medien/dokumente/vertrieb-verkaufsunterlagen/sach/produktuebersicht-wwk-wohngebaeudeversicherung.pdf",
+               dokument="Produktübersicht WWK Wohngebäudeversicherung / plus, Stand 01.01.2023 (VGB 2015, Wohngebäude AVB 2023-01-01)", stand="2023-01", abgerufen="2026-12-16")
+def wwk(p):
+    E = lambda a, b: a if p else b
+    return {
+     "ueberspannung": (True, "Produktübersicht S. 1", None),
+     "ableitungsrohre": (p, "Produktübersicht S. 2", E("Rohrleitungspaket Ableitungen bis 5.000 €", "nicht versichert")),
+     "rohre_ausserhalb": (p, "Produktübersicht S. 2", E("im Rohrleitungspaket Ableitungen", "nicht versichert")),
+     "photovoltaik": (True, "Produktübersicht S. 3", "als Gebäudebestandteil" + E("; als Grundstücksbestandteil bis 10.000 €", "")),
+     "waermepumpe": (True, "Produktübersicht S. 3", "Geothermie- und Solaranlagen als Gebäudebestandteil?"),
+     "nebengebaeude": (False, "Produktübersicht S. 4", "Gewächs- und Gartenhäuser als Grundstücksbestandteile bis " + E("10.000 €", "5.000 €") + "; Garagen nicht genannt"),
+     "verstopfung": (p, "Produktübersicht S. 2", E("bis 1.000 €, auch auf dem Grundstück", "nicht versichert")),
+     "regenfallrohre": (True, "Produktübersicht S. 1", None),
+     "tierbiss": (p, "Produktübersicht S. 4", E("Leitungen, Dämmung, Unterspannbahnen bis 5.000 €", "nicht versichert")),
+     "graffiti": (p, "Produktübersicht S. 4", E("bis 1.000 €", "nicht versichert")),
+     "sengschaeden": (True, "Produktübersicht S. 1", "bis 5.000 € (Erstes Risiko)"),
+     "rauch_russ": (True, "Produktübersicht S. 1", "bis 5.000 € (Erstes Risiko)"),
+     "anprall": (True, "Produktübersicht S. 1", None),
+     "baeume": (p, "Produktübersicht S. 4", E("bis 10.000 €", "nicht versichert")),
+     "elementar": (False, "Produktübersicht S. 3", "nur wenn die Gefahr Elementar vereinbart ist"),
+     "mietausfall": (24, "Produktübersicht S. 4", None),
+     "aufraeumkosten": (100, "Produktübersicht S. 4", "bis zur Versicherungssumme"),
+     "mehrkosten_behoerde": (100, "Produktübersicht S. 4", "bis zur Versicherungssumme"),
+     "ableitungsrohre_summe": (E(5000, "entfaellt"), E("Produktübersicht S. 2", None), None),
+     "ueberspannung_summe": (100, "Produktübersicht S. 1", "bis zur Versicherungssumme"),
+     "hotelkosten": (E(100, 0), "Produktübersicht S. 4", E("100 € je Tag, bis 100 Tage", "nicht versichert")),
+     "grobe_fahrlaessigkeit": (E(100, pz(10000)), "Produktübersicht S. 5", E(None, "bis 10.000 €")),
+     "unterversicherungsverzicht": (True, "Produktübersicht S. 5", "genereller Unterversicherungsverzicht"),
+     "selbstbehalt": (O, None, "in der Übersicht nicht genannt"),
+     "innovationsklausel": (False, None, NG),
+     "mindeststandard_garantie": (False, None, NG),
+     "besserstellung_vorversicherer": (False, "Produktübersicht S. 5", "nur Differenzdeckung"),
+     "vorsorge": (True, "Produktübersicht S. 5", "bis Ende des Versicherungsjahres"),
+     "kuendigungsverzicht": (False, "AVB A § 16", "jede Vertragspartei kann nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (False, None, "VGB plus Klauseln und Besondere Bedingungen"),
+     "transparenz_uebersicht": (True, None, "Produktübersicht beider Varianten"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="mecklenburgische-wohngebaeude-grunddeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Grunddeckung", stufe="basis", quelle=MVG_SRC, k=mvg(False)),
  T(id="mecklenburgische-wohngebaeude-komfortdeckung", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Wohngebäudeversicherung", tarif="Komfortdeckung", stufe="komfort", quelle=MVG_SRC, k=mvg(True)),
@@ -272,6 +350,10 @@ TARIFE = [
  T(id="wuerttembergische-wohngebaeude-kompakt", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Wohngebäudeversicherung", tarif="Kompakt", stufe="basis", quelle=WUE_SRC, k=wue("kompakt")),
  T(id="wuerttembergische-wohngebaeude-komfort", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Wohngebäudeversicherung", tarif="KomfortSchutz", stufe="komfort", quelle=WUE_SRC, k=wue("komfort")),
  T(id="wuerttembergische-wohngebaeude-premium", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Wohngebäudeversicherung", tarif="PremiumSchutz", stufe="premium", quelle=WUE_SRC, k=wue("premium")),
+ T(id="vhv-wohngebaeude-klassik-garant", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="Wohngebäudeversicherung", tarif="KLASSIK-GARANT", stufe="komfort", quelle=VHV_SRC, k=vhv(False)),
+ T(id="vhv-wohngebaeude-klassik-garant-exklusiv", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="Wohngebäudeversicherung", tarif="KLASSIK-GARANT mit EXKLUSIV", stufe="premium", quelle=VHV_SRC, k=vhv(True)),
+ T(id="wwk-wohngebaeude-standard", gesellschaft="wwk-allgemeine-versicherung", anbieter="WWK", produkt="Wohngebäudeversicherung", tarif="Wohngebäudeversicherung", stufe="basis", quelle=WWK_SRC, k=wwk(False)),
+ T(id="wwk-wohngebaeude-plus", gesellschaft="wwk-allgemeine-versicherung", anbieter="WWK", produkt="Wohngebäudeversicherung", tarif="Wohngebäudeversicherung plus", stufe="premium", quelle=WWK_SRC, k=wwk(True)),
 ]
 
 def wandle(k):
