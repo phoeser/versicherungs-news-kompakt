@@ -400,11 +400,7 @@
    "gruppe": "ausschluesse",
    "frage": "Unterversicherungsverzicht (Wohnflächen-Pauschale)",
    "typ": "janein",
-   "gewicht": 5,
-   "mindest": {
-    "wert": true,
-    "text": "Unterversicherungsverzicht"
-   }
+   "gewicht": 5
   },
   {
    "id": "fahrrad_nachtzeit",

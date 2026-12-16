@@ -28,8 +28,8 @@ def huk(st):
      "gefriergut": (True, "A 3.2.11", "nach Stromausfall oder technischem Defekt"),
      "rueckreise": (True, "A 3.2.14", "voraussichtlicher Schaden über 5.000 €"),
      "elementar": (False, "A 2.6", "nur gegen Zusatzbeitrag, 500 € Selbstbeteiligung"),
-     "wertsachen": (50 if classic else 20, "A 1.1.1 b, B 1.2", "Bargeld, Urkunden, Schmuck mit eigenen Grenzen"),
-     "bargeld": (3000 if classic else 1000, "B 1.2", None),
+     "wertsachen": (50 if classic else 20, "A 1.1.1 b", "Bargeld, Urkunden, Schmuck mit eigenen Grenzen"),
+     "bargeld": (3000 if classic else 1000, "A 1.1.1 b", None),
      "fahrrad_summe": ("entfaellt", None, None),
      "ueberspannung_summe": (100, "A 2.2.2", "keine eigene Grenze, bis zur Versicherungssumme"),
      "aussenversicherung": (100 if classic else 20, "A 1.2.2 c", "bis zur Versicherungssumme" if classic else None),
@@ -51,10 +51,59 @@ def huk(st):
     }
     return k
 
+VRK_SRC = dict(url="https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_hausratversicherung.pdf",
+               dokument="Versicherungsbedingungen für Ihre Hausratversicherung, VHB 2024 (VRK)", stand="2024-05", abgerufen="2026-12-16")
+
+VHV_SRC = dict(url="https://www.vhv.de/ds/650.0005.73.pdf",
+               dokument="VHV Verbraucherinformation Hausrat (650.0005.73): VHB 2025, BB KLASSIK-GARANT, ZB EXKLUSIV", stand="2026-09", abgerufen="2026-12-16")
+def vhv(ex):
+    E = lambda a, b: a if ex else b
+    return {
+     "ueberspannung": (True, "VHB A 3.3", "Stromschwankungen/Kurzschluss zusätzlich mit EXKLUSIV (E 5)" if ex else None),
+     "fahrrad": (False, None, "nur mit Baustein Fahrraddiebstahl"),
+     "diebstahl_kfz": (True, E("ZB E 6", "VHB A 4.2.1"), E("weltweit, auch Elektronik im Kofferraum", "innerhalb Europas, nachts nur 600 €")),
+     "einfacher_diebstahl": (True, "BB K 7, K 9", "Gartenmöbel/Spielgeräte bis 5 % der Versicherungssumme, Waschmaschinen aus Gemeinschaftsräumen"),
+     "trickdiebstahl": (True, "VHB A 4.2.3", "in der Wohnung, Wertsachen bis 1.000 €" + ("; außerhalb Taschendiebstahl bis 1.000 € (E 8)" if ex else "")),
+     "phishing": (E(True, False), E("ZB E 3", None), E(None, "nur mit EXKLUSIV oder Online- und Digitalschutz")),
+     "kartenmissbrauch": (True, E("ZB E 2", "BB K 3"), None),
+     "sengschaeden": (True, "VHB A 3.8", None),
+     "rauch_russ": (True, "VHB A 3.9", None),
+     "anprall": (True, "VHB A 3.7", None),
+     "aquarium_wasserbett": (True, "VHB A 5.2.5", None),
+     "gefriergut": (True, "VHB A 13.2.12", "nach Ausfall der öffentlichen Stromversorgung"),
+     "rueckreise": (True, "VHB A 13.2.11", "bis 5.000 €, voraussichtlicher Schaden über 5.000 €"),
+     "elementar": (False, "VHB A 6", "nur mit Baustein ELEMENTAR"),
+     "wertsachen": (E(100, 30), E("ZB E 20", "BB K 41"), E("bis zur Versicherungssumme", None)),
+     "bargeld": (E(3500, 3000), E("ZB E 20 Nr. 2 a", "VHB A 18.3.2.1"), None),
+     "fahrrad_summe": ("entfaellt", None, None),
+     "ueberspannung_summe": (100, "VHB A 3.3", "keine eigene Grenze, bis zur Versicherungssumme"),
+     "aussenversicherung": (E(100, 25), E("ZB E 21", "BB K 26"), E("bis zur Versicherungssumme", None)),
+     "aussen_dauer": (12, E("ZB E 21", "BB K 26"), None),
+     "hotelkosten": (200, "BB K 29", E("4 ‰ der Versicherungssumme je Tag (E 25)", "2 ‰ der Versicherungssumme je Tag")),
+     "diebstahl_kfz_summe": (E(3000, 2000), E("ZB E 6", "VHB A 4.2.1"), E(None, "nachts (22–6 Uhr) nur 600 €")),
+     "grobe_fahrlaessigkeit": (100, E("BB K 44, ZB E 34", "BB K 44"), E("voller Verzicht, auch bei Verletzung von Sicherheitsvorschriften", "voller Verzicht, nicht bei Verletzung von Sicherheitsvorschriften")),
+     "unterversicherungsverzicht": (False, "BB K 43", "kein Unterversicherungsverzicht, nur keine Kürzung bis 5.000 € Gesamtentschädigung"),
+     "fahrrad_nachtzeit": ("entfaellt", None, None),
+     "selbstbehalt": (0, "VHB A 11", "Selbstbeteiligung wählbar"),
+     "innovationsklausel": (True, "BB Präambel", "Leistungs-Update-Garantie"),
+     "mindeststandard_garantie": (True, "BB Präambel", "GDV-Empfehlung VHB 2022 und Arbeitskreis Beratungsprozesse"),
+     "besserstellung_vorversicherer": (E(True, False), E("ZB E 39", None), E("Besitzstandsgarantie zum Vorvertrag", "nur mit EXKLUSIV")),
+     "umzug": (2, "VHB A 16", "alte Wohnung bis 2 Monate nach Umzugsbeginn"),
+     "kuendigungsverzicht": (False, "VHB B 2.2.1", "beide Seiten können nach Versicherungsfall kündigen"),
+     "transparenz_ein_werk": (False, None, "VHB, Besondere Bedingungen und Zusatzbedingungen getrennt"),
+     "transparenz_uebersicht": (True, None, "Produktübersicht mit Summen je Tarif"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-hausrat-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk("basis")),
  T(id="huk-hausrat-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk("classic")),
  T(id="huk-hausrat-classic-plus", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Hausratversicherung", tarif="Classic mit HR PLUS", stufe="premium", quelle=HUK_SRC, k=huk("plus"), hinweis="Classic mit Zusatzbaustein Hausrat PLUS."),
+ T(id="vrk-hausrat-basis", gesellschaft="vrk-sachversicherung-ag", anbieter="VRK", produkt="Hausratversicherung", tarif="Basis", stufe="basis", quelle=VRK_SRC, k=huk("basis"), hinweis="Gleicher Bedingungsaufbau wie HUK-COBURG (VHB 2024)."),
+ T(id="vrk-hausrat-classic", gesellschaft="vrk-sachversicherung-ag", anbieter="VRK", produkt="Hausratversicherung", tarif="Classic", stufe="komfort", quelle=VRK_SRC, k=huk("classic"), hinweis="Gleicher Bedingungsaufbau wie HUK-COBURG (VHB 2024)."),
+ T(id="vrk-hausrat-classic-plus", gesellschaft="vrk-sachversicherung-ag", anbieter="VRK", produkt="Hausratversicherung", tarif="Classic mit HR PLUS", stufe="premium", quelle=VRK_SRC, k=huk("plus"), hinweis="Classic mit Zusatzbaustein Hausrat PLUS; gleicher Bedingungsaufbau wie HUK-COBURG (VHB 2024)."),
+ T(id="vhv-hausrat-klassik-garant", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="Hausratversicherung", tarif="KLASSIK-GARANT", stufe="komfort", quelle=VHV_SRC, k=vhv(False)),
+ T(id="vhv-hausrat-klassik-garant-exklusiv", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="Hausratversicherung", tarif="KLASSIK-GARANT mit EXKLUSIV", stufe="premium", quelle=VHV_SRC, k=vhv(True), hinweis="KLASSIK-GARANT mit Zusatzbaustein EXKLUSIV."),
 ]
 
 def wandle(k):
