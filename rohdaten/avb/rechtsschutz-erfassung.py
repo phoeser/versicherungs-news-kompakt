@@ -219,7 +219,7 @@ def wgvr(o):
      "deckungssumme": (L(5000000, 999999999), "Informationsblatt", None),
      "strafkaution": (L(300000, 999999999), "2.3.3.5; Informationsblatt", L(None, "unbegrenzt in Europa")),
      "ausland_summe": (L(300000, 500000), "Informationsblatt", None),
-     "selbstbeteiligung": (O, None, "nicht gelesen"),
+     "selbstbeteiligung": (L(O, 150), "3.3.4", L("feste SB laut Versicherungsschein, sinkt nicht", "Start 150 oder 300 €, sinkt je schadenfreiem Jahr bis 0 €")),
      "wartezeit": (3, "3.1.5", L(None, "ohne Wartezeit für Steuer und Sozial")),
      "baurisiko": (o, "3.2.2", L("ausgeschlossen", "nur Erstberatung bis 500 €/Jahr")),
      "kapitalanlage": (o, "Leistungsübersicht", L("ausgeschlossen", "bis 10.000 €")),
