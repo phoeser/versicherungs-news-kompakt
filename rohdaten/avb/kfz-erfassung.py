@@ -335,7 +335,7 @@ def wuek(p):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 LVMK_SRC = dict(url="https://www.lvm.de/dam/jcr:7ab82ff3-4f1f-45f8-a27b-38e37011a494/041-kfz-w4141.75e2b068f13384de49ef5e98c1942463.pdf",
-                dokument="LVM Kraftfahrtversicherung, Broschüre W 4141 (11/2026)", stand="2026-11", abgerufen="2026-12-16")
+                dokument="LVM Kraftfahrtversicherung, Broschüre W 4141 (11/2026) und AKB K 050 (04/2025, lvm.de/dam/jcr:1608ac2b-…/041-kfz-vertrgsgrundenlagen-k050.pdf)", stand="2026-11", abgerufen="2026-12-16")
 def lvmk(p):
     L = lambda a, b: b if p else a
     return {
@@ -345,7 +345,7 @@ def lvmk(p):
      "kurzschluss_folge": (True, "W 4141 Teilkasko", "Verkabelung unbegrenzt, Folgeschäden bis 10.000 € (E-Auto 20.000 €)"),
      "akku_allgefahren": (True, "W 4141 E-Auto", "Vollkasko für E-Autos, außer Alterung/Materialfehler"),
      "ladekabel_wallbox": (True, "W 4141 E-Auto", "Ladekabel mitversichert, Wallbox bis 3.000 €"),
-     "schluesselverlust": (O, None, "nur Direkthilfe im Schutzbrief genannt"),
+     "schluesselverlust": (False, "AKB K 050 A.2.5.1.5", "Schlossaustausch nur nach Einbruchdiebstahl oder Raub der Schlüssel, nicht bei Verlust"),
      "gap": (True, "W 4141 Vollkasko", "Ergänzungskasko für Leasing/Finanzierung"),
      "mallorca": (p, "W 4141 AutoPlus", None if p else "nur mit AutoPlus"),
      "auslandsschadenschutz": (False, "W 4141", "Baustein AuslandPlus"),
@@ -355,15 +355,15 @@ def lvmk(p):
      "neuwert": (36, "W 4141 Kasko", "Neupreiserstattung bei Totalschaden/Diebstahl, Ersterwerber"),
      "kaufpreis": (24, "W 4141 Vollkasko", "Kaufwertentschädigung"),
      "marder": (10000, "W 4141 Teilkasko", "Tierbiss unbegrenzt, Folgeschäden bis 10.000 € (E-Auto 20.000 €)"),
-     "zubehoer": (O, None, "nicht angegeben"),
+     "zubehoer": (999999999, "AKB K 050 A.2.1.2.1", "Zubehör meist ohne Betragsgrenze; Teile bis 15.000 € Gesamtneuwert"),
      "werkstattfrei": (True, "W 4141", "keine Werkstattbindung genannt?"),
-     "abschlepp_verzicht": (O, None, "nicht angegeben"),
-     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
+     "abschlepp_verzicht": (False, "AKB K 050 A.2.5.3.2", "in der Kasko nur bei Fahrzeugschaden; Panne nur über Schutzbrief"),
+     "fahrsicherheitstraining": (True, "AKB K 050 A.2.8.2", "Fahrsicherheitstrainings nach DVR-Richtlinien versichert, Rennstrecke nicht"),
      "fremdfahrer": (O, None, "nicht angegeben"),
      "rabattschutz": (False, "W 4141", "Baustein RabattSchutz"),
      "schutzbrief": (p, "W 4141 AutoPlus", None if p else "nur mit AutoPlus"),
      "innovationsklausel": (True, "W 4141", "LVM-Update-Garantie"),
-     "besserstellung": (O, None, "nicht angegeben"),
+     "besserstellung": (False, "AKB K 050", NG),
      "ersatzfahrzeug": (p, "W 4141", L("nur über SchadenService-Werkstatt?", "Mietwagen im Schutzbrief")),
      "transparenz_ein_werk": (O, None, "AKB K 050 nicht gelesen"),
      "transparenz_uebersicht": (True, None, "Broschüre W 4141 mit Leistungsübersicht"),
