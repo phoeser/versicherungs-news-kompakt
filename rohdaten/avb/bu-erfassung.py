@@ -424,6 +424,43 @@ def unip():
      weltweit=(True, P + " § 1 Abs. 14", None))
     return k
 
+IRB_SRC = dict(url="https://interrisk.de/wMedia/docs/berufsunfaehigkeit-downloads/versicherungsbedingungen/B922_pdf-12.25.19.pdf",
+               dokument="InterRisk Lebensversicherungs-AG, Bedingungen zur Berufsunfähigkeitsversicherung XXL, Formular B922 (12.2026)", stand="2026-12", abgerufen="2026-12-17")
+def irb():
+    P = "B922"
+    return basis(
+     verzicht_abstrakte_verweisung=(True, P + " § 3 Nr. 1", None),
+     prognose_6_monate=(True, P + " § 3 Nr. 1/12", "Prognose 6 Monate, Leistung ab Beginn"),
+     rueckwirkend=(True, P + " § 1 Nr. 12", "keine Meldefrist"),
+     au_klausel=(True, P + " § 4", "optional: ab 4 Monaten AU mit Prognose 6 Monate, max. 36 Monatsrenten"),
+     pflege_bu=(True, P + " § 3 Nr. 13", "Pflegebedürftigkeit gilt als BU"),
+     ausscheiden_beruf=(True, P + " § 3 Nr. 5", "zuletzt ausgeübte Tätigkeit, ohne Frist"),
+     nachversicherung_ereignis=(True, P + " Abschnitt III Nr. 2/7", "viele Anlässe bis Alter 50, plus Karrieregarantie"),
+     nachversicherung_rente=(1500, P + " Abschnitt III Nr. 2/4", "je Ereignis bis 50 % der Anfangsrente, insgesamt bis 100 %; Ausbildungsbeginn bis 1.500 €"),
+     nachversicherung_ohne_anlass=(True, P + " Abschnitt III Nr. 3", "in den ersten 5 Jahren, bis Alter 40"),
+     verlaengerung_ohne_gp=(True, P + " § 8", "einmal bis 12 Jahre (bis 67), bei Anhebung der Regelaltersgrenze"),
+     weltweit=(True, P + " § 1 Nr. 24", None),
+     wiedereingliederung=(True, P + " § 2 Nr. 1d", "6 Monatsrenten, zweimal, max. 30.000 €; Umschulungskosten"),
+     infektionsklausel=(True, P + " § 3 Nr. 3", None),
+     bu_grad=(50, P + " § 1 Nr. 1", None),
+     endalter=(O, None, "Annahmegrenze, nicht in den AVB"),
+     umorganisation_ma=(5, P + " § 3 Nr. 10", "Verzicht bei weniger als 5 Mitarbeitern"),
+     rente_max=(3000, P + " Abschnitt III Nr. 4", "36.000 € Jahresrente inkl. Nachversicherung; Karrieregarantie bis 6.000 € monatlich"),
+     keine_arztanordnung=(True, P + " § 17 Nr. 3", "Operationen nicht zumutbar"),
+     krieg_passiv=(True, P + " § 9 a", "Ausland ohne aktive Beteiligung"),
+     terror=(True, P + " § 9 f", "Ausschluss nur ABC mit Massenwirkung"),
+     ruecktritt_frist=(3, P + " § 10 Nr. 13", "10 Jahre bei Vorsatz/Arglist"),
+     keine_gefahrerhoehung=(True, P + " § 3 Nr. 8", "Berufswechsel vor BU nicht anzeigepflichtig"),
+     nachpruefung_fair=(False, P + " § 19 Nr. 1", "kein Verzicht auf neu erworbene Fähigkeiten genannt"),
+     stundung_pruefung=(True, P + " § 1 Nr. 14", "bis Entscheidung bzw. rechtskräftigem Urteil"),
+     beitragsstundung=(True, P + " § 11 Nr. 7", "zinsfrei bis 36 Monate"),
+     befristung_anerkenntnis=(12, P + " § 18 Nr. 2", "einmalig, nur in Ausnahmefällen"),
+     entscheidung_frist=(True, P + " § 18 Nr. 1", "10 Arbeitstage nach vollständigen Unterlagen"),
+     leistungsdynamik=(True, P + " § 5", "optional"),
+     beitragsdynamik=(O, None, "Abschnitt IV (planmäßige Erhöhung) noch nicht gelesen"),
+     gutachten_kosten=(True, P + " § 17 Nr. 2", None),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="huk-bu-classic", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Berufsunfähigkeitsversicherung", tarif="Classic", stufe="basis", quelle=HUK_SRC, k=huk("classic")),
  T(id="huk-bu-premium", gesellschaft="huk-coburg-leben", anbieter="HUK-COBURG", produkt="Berufsunfähigkeitsversicherung", tarif="Premium Schutz", stufe="komfort", quelle=HUK_SRC, k=huk("premium")),
@@ -442,6 +479,7 @@ TARIFE = [
  T(id="volkswohl-bu-sbu", gesellschaft="volkswohl-bund-leben", anbieter="VOLKSWOHL BUND", produkt="Selbstständige Berufsunfähigkeits-Versicherung", tarif="SBU", stufe="komfort", quelle=VB_SRC, k=vb(False)),
  T(id="volkswohl-bu-sbu-plus", gesellschaft="volkswohl-bund-leben", anbieter="VOLKSWOHL BUND", produkt="Selbstständige Berufsunfähigkeits-Versicherung", tarif="SBU+ (BU PLUS)", stufe="premium", quelle=VB_SRC, k=vb(True)),
  T(id="universa-bu-premium", gesellschaft="universa-leben", anbieter="uniVersa", produkt="Premium SBU", tarif="Premium SBU 25", stufe="komfort", quelle=UNIP_SRC, k=unip()),
+ T(id="interrisk-bu-xxl", gesellschaft="interrisk-lebensversicherung", anbieter="InterRisk", produkt="Berufsunfähigkeitsversicherung", tarif="XXL", stufe="premium", quelle=IRB_SRC, k=irb()),
 ]
 
 def wandle(k):
