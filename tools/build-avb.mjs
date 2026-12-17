@@ -208,11 +208,12 @@ const startSeite = (daten) => {
 <p class="lead">Wir lesen die Allgemeinen Versicherungsbedingungen (AVB) der Tarife und bewerten sie nach festen Kriterien. Ergebnis ist der VNK-Bedingungsscore von 0 bis 100 mit einer Klasse. Jede Regelung steht mit Fundstelle und Link zum Originaldokument.</p>
 </section>
 <div class="vsp-grid">
-${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Bester Score: ${s.tarife[0]?.bewertung.score ?? '–'} (${esc(s.tarife[0] ? `${s.tarife[0].anbieter} ${s.tarife[0].tarif}` : '–')})</p></a>`).join('\n')}
+${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Top 3: ${s.tarife.slice(0, 3).map(t => esc(`${t.anbieter} ${t.tarif} (${t.bewertung.score})`)).join(' · ')}</p></a>`).join('\n')}
 <a class="scard" href="anbieter/"><h2>Anbieter-Score</h2><p>Welcher Versicherer hat über alle Sparten die stärksten Bedingungen?</p><p class="meta">Platz 1: ${esc(daten.anbieter?.[0] ? `${daten.anbieter[0].name} (${daten.anbieter[0].score})` : '–')}</p></a>
 <a class="scard" href="datenbank/"><h2>Offene Datenbank</h2><p>Alle Daten frei als JSON-Schnittstelle und über den MCP-Server für KI-Assistenten, Lizenz CC BY 4.0.</p><p class="meta">${de(daten.kennzahlen.tarife)} Tarife · ${de(daten.kennzahlen.erfasste_regelungen)} Regelungen</p></a>
 <div class="scard"><h2>Als Nächstes</h2><p>Neu: Kranken-Sparten (Zahnzusatz, Krankenhaus, ambulant, Vollversicherung). Als Nächstes weitere Tarife in allen Kranken-Sparten.</p></div>
 </div>
+<p class="meta"><a href="datenbank/#top20">Ranglisten: Top 20 je Sparte</a></p>
 <h2 id="methode">So bewerten wir</h2>
 <p>Jede Sparte hat einen Katalog von rund 30 bis 40 Kriterien in fünf Gruppen. Jedes Kriterium bekommt 0 bis 100 Punkte, gemessen an der besten Regelung im Markt; Referenz für den Marktstandard sind die GDV-Musterbedingungen. Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert.</p>
 <div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Gruppe</th><th scope="col" class="num">Anteil am Score</th></tr></thead><tbody>
@@ -291,6 +292,7 @@ ${fuss(2)}</body></html>
 };
 
 // ---------- Offene AVB-Datenbank (Projektseite mit API- und MCP-Doku) ----------
+const TOP_N = 20; // Länge der Ranglisten auf der Datenbank-Seite
 const MCP_URL = 'https://mcp.versicherungs-news-kompakt.de/mcp';
 const MCP_TOOLS = [
   ['vnk_avb_sparten', 'Überblick: Sparten, Tarifzahl, Gewichte, Klassen und beste Tarife je Sparte'],
@@ -345,10 +347,19 @@ console.log(phv.tarife.slice(0, 5).map(t => \`\${t.rang}. \${t.anbieter} \${t.ta
 </section>
 
 <h2>Was drin ist</h2>
-<div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Sparte</th><th scope="col" class="num">Tarife</th><th scope="col" class="num">mit Klasse</th><th scope="col" class="num">Kriterien</th><th scope="col">Bester Tarif</th></tr></thead><tbody>
-${daten.sparten.map(s => `<tr><th scope="row"><a href="../${s.id}/">${esc(s.name)}</a></th><td class="num" data-l="Tarife">${s.tarife.length}</td><td class="num" data-l="mit Klasse">${s.tarife.filter(t => !t.bewertung.vorlaeufig).length}</td><td class="num" data-l="Kriterien">${s.kriterien.length}</td><td data-l="Bester Tarif">${s.tarife[0] ? `<a href="../tarif/${s.tarife[0].id}/">${esc(s.tarife[0].anbieter + ' ' + s.tarife[0].tarif)}</a> (${s.tarife[0].bewertung.score})` : '–'}</td></tr>`).join('\n')}
+<div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Sparte</th><th scope="col" class="num">Tarife</th><th scope="col" class="num">mit Klasse</th><th scope="col" class="num">Kriterien</th><th scope="col">Bester Tarif</th><th scope="col">Rangliste</th></tr></thead><tbody>
+${daten.sparten.map(s => `<tr><th scope="row"><a href="../${s.id}/">${esc(s.name)}</a></th><td class="num" data-l="Tarife">${s.tarife.length}</td><td class="num" data-l="mit Klasse">${s.tarife.filter(t => !t.bewertung.vorlaeufig).length}</td><td class="num" data-l="Kriterien">${s.kriterien.length}</td><td data-l="Bester Tarif">${s.tarife[0] ? `<a href="../tarif/${s.tarife[0].id}/">${esc(s.tarife[0].anbieter + ' ' + s.tarife[0].tarif)}</a> (${s.tarife[0].bewertung.score})` : '–'}</td><td data-l="Rangliste"><a href="#top-${s.id}">Top ${Math.min(TOP_N, s.tarife.length)}</a></td></tr>`).join('\n')}
 </tbody></table></div>
 <p>Jeder Tarifeintrag enthält für jedes Kriterium die Regelung, die Punkte, die Fundstelle in den Bedingungen (Paragraf oder Ziffer), den Bedingungsstand und den Link zum Originaldokument des Versicherers. ${n(k.regelungen_mit_fundstelle)} der ${n(k.erfasste_regelungen)} erfassten Regelungen haben eine wörtliche Fundstelle, der Rest einen Hinweis, woher der Wert stammt. Wir bewerten nur aktuelle Tarife im Neugeschäft. Preise, Service und Finanzstärke zählen nicht in den Score.</p>
+
+<h2 id="top20">Ranglisten: Top 20 je Sparte</h2>
+<p>Die besten Tarife jeder Sparte nach VNK-Bedingungsscore. Zuerst stehen Tarife mit Klasse; vorläufig bewertete Tarife (unter 90 % der Kriterien erfasst) folgen danach und sind markiert. Die vollständige Liste mit Filtern steht jeweils auf der Seite der Sparte.</p>
+${daten.sparten.map((s, i) => `<details class="vtop"${i === 0 ? ' open' : ''} id="top-${s.id}"><summary><b>${esc(s.name)}</b> <span class="meta">Top ${Math.min(TOP_N, s.tarife.length)} von ${s.tarife.length}</span></summary>
+<div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col" class="num">Rang</th><th scope="col">Tarif</th><th scope="col" class="num">Score</th><th scope="col">Klasse</th></tr></thead><tbody>
+${s.tarife.slice(0, TOP_N).map(t => `<tr><td class="num" data-l="Rang">${t.rang}</td><th scope="row"><a href="../tarif/${t.id}/">${esc(t.anbieter + ' ' + t.tarif)}</a></th><td class="num" data-l="Score"><b>${t.bewertung.score ?? '–'}</b></td><td data-l="Klasse">${t.bewertung.klasse ? `<span class="avb-kl ${KL_CSS[t.bewertung.klasse]}">${esc(t.bewertung.klasse)}</span>` : '<span class="avb-kl k0">vorläufig</span>'}</td></tr>`).join('\n')}
+</tbody></table></div>
+<p class="meta"><a href="../${s.id}/">Alle ${s.tarife.length} Tarife der Sparte ${esc(s.name)}</a> · <a href="../${s.id}/vergleich/">Tarife vergleichen</a></p>
+</details>`).join('\n')}
 
 <h2 id="methode">Methode in Kürze</h2>
 <p>Jede Sparte hat einen festen Kriterienkatalog in fünf Gruppen: Deckungsumfang, Summen und Grenzen, Ausschlüsse, Kundenfreundlichkeit und Transparenz. Jedes Kriterium bekommt 0 bis 100 Punkte, gemessen an der besten Regelung im Markt; Referenz für den Marktstandard sind die GDV-Musterbedingungen. Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert. Daraus entsteht der VNK-Bedingungsscore von 0 bis 100 mit den Klassen Top, Stark, Gut, Solide und Basis. Eine Klasse gibt es erst, wenn mindestens 90 % der gewichteten Kriterien erfasst sind. Die ausführliche Methode steht auf der <a href="../#methode">AVB-Check-Startseite</a>, die Kataloge mit allen Gewichten liegen offen im <a href="https://github.com/phoeser/versicherungs-news-kompakt/tree/main/daten/avb">Repository</a>.</p>
