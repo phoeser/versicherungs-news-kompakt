@@ -210,6 +210,7 @@ const startSeite = (daten) => {
 <div class="vsp-grid">
 ${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Top 3: ${s.tarife.slice(0, 3).map(t => esc(`${t.anbieter} ${t.tarif} (${t.bewertung.score})`)).join(' · ')}</p></a>`).join('\n')}
 <a class="scard" href="anbieter/"><h2>Anbieter-Score</h2><p>Welcher Versicherer hat über alle Sparten die stärksten Bedingungen?</p><p class="meta">Platz 1: ${esc(daten.anbieter?.[0] ? `${daten.anbieter[0].name} (${daten.anbieter[0].score})` : '–')}</p></a>
+<a class="scard" href="report/"><h2>AVB-Report</h2><p>Sieger je Sparte, auffällige Klauseln, Basis gegen Premium und die stärksten Anbieter, monatlich aktualisiert.</p></a>
 <a class="scard" href="datenbank/"><h2>Offene Datenbank</h2><p>Alle Daten frei als JSON-Schnittstelle und über den MCP-Server für KI-Assistenten, Lizenz CC BY 4.0.</p><p class="meta">${de(daten.kennzahlen.tarife)} Tarife · ${de(daten.kennzahlen.erfasste_regelungen)} Regelungen</p></a>
 <div class="scard"><h2>Als Nächstes</h2><p>Neu: Kranken-Sparten (Zahnzusatz, Krankenhaus, ambulant, Vollversicherung). Als Nächstes weitere Tarife in allen Kranken-Sparten.</p></div>
 </div>
@@ -352,6 +353,7 @@ ${daten.sparten.map(s => `<tr><th scope="row"><a href="../${s.id}/">${esc(s.name
 </tbody></table></div>
 <p>Jeder Tarifeintrag enthält für jedes Kriterium die Regelung, die Punkte, die Fundstelle in den Bedingungen (Paragraf oder Ziffer), den Bedingungsstand und den Link zum Originaldokument des Versicherers. ${n(k.regelungen_mit_fundstelle)} der ${n(k.erfasste_regelungen)} erfassten Regelungen haben eine wörtliche Fundstelle, der Rest einen Hinweis, woher der Wert stammt. Wir bewerten nur aktuelle Tarife im Neugeschäft. Preise, Service und Finanzstärke zählen nicht in den Score.</p>
 
+<p class="meta">Zusammenfassung mit auffälligen Klauseln: <a href="../report/">AVB-Report</a>.</p>
 <h2 id="top20">Ranglisten: Top 20 je Sparte</h2>
 <p>Die besten Tarife jeder Sparte nach VNK-Bedingungsscore. Zuerst stehen Tarife mit Klasse; vorläufig bewertete Tarife (unter 90 % der Kriterien erfasst) folgen danach und sind markiert. Die vollständige Liste mit Filtern steht jeweils auf der Seite der Sparte.</p>
 ${daten.sparten.map((s, i) => `<details class="vtop"${i === 0 ? ' open' : ''} id="top-${s.id}"><summary><b>${esc(s.name)}</b> <span class="meta">Top ${Math.min(TOP_N, s.tarife.length)} von ${s.tarife.length}</span></summary>
@@ -409,6 +411,98 @@ ${fuss(2)}</body></html>
 `;
 };
 
+// ---------- AVB-Report (automatisch aus den Daten) ----------
+const MIN_AUFF = 8; // mindestens so viele Tarife mit Klasse und Wert, damit eine Klausel als auffällig gilt
+function auffaellig(daten) {
+  const staerken = [], ausreisser = [];
+  for (const s of daten.sparten) {
+    const T = s.tarife.filter(t => !t.bewertung.vorlaeufig);
+    for (const k of s.kriterien) {
+      if (k.typ !== 'janein' || k.gruppe === 'transparenz') continue;
+      const mit = T.filter(t => t.kriterien[k.id] && t.kriterien[k.id].wert != null && !t.kriterien[k.id].entfaellt);
+      if (mit.length < MIN_AUFF) continue;
+      const ja = mit.filter(t => t.kriterien[k.id].wert === true), nein = mit.filter(t => t.kriterien[k.id].wert === false);
+      const eintrag = (L) => ({ sparte: s.id, sparte_name: s.name, kriterium: k.id, frage: k.frage, gewicht: k.gewicht, von: mit.length, tarife: L.map(t => ({ id: t.id, anbieter: t.anbieter, tarif: t.tarif, score: t.bewertung.score, fundstelle: t.kriterien[k.id].fundstelle || null, hinweis: t.kriterien[k.id].hinweis || null, seite: t.seite })) });
+      if (ja.length >= 1 && ja.length <= 2) staerken.push({ ...eintrag(ja), anzahl: ja.length });
+      if (nein.length >= 1 && nein.length <= 2 && ja.length >= MIN_AUFF - 2) ausreisser.push({ ...eintrag(nein), anzahl: nein.length });
+    }
+  }
+  const sort = (a, b) => b.gewicht - a.gewicht || b.von - a.von;
+  return { min_tarife: MIN_AUFF, staerken: staerken.sort(sort), ausreisser: ausreisser.sort(sort) };
+}
+function spannen(daten) {
+  const L = [];
+  for (const s of daten.sparten) {
+    const by = new Map();
+    for (const t of s.tarife) { if (t.bewertung.vorlaeufig) continue; if (!by.has(t.anbieter)) by.set(t.anbieter, []); by.get(t.anbieter).push(t); }
+    for (const [a, T] of by) {
+      if (T.length < 2) continue;
+      T.sort((p, q) => p.bewertung.score - q.bewertung.score);
+      const lo = T[0], hi = T.at(-1);
+      L.push({ sparte: s.name, anbieter: a, basis: lo, top: hi, abstand: hi.bewertung.score - lo.bewertung.score });
+    }
+  }
+  return L.sort((a, b) => b.abstand - a.abstand);
+}
+const MONATE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
+const reportSeite = (daten) => {
+  const k = daten.kennzahlen, n = x => de(x), A = daten.auffaellig;
+  const [jj, mm] = (k.stand || '2026-12').split('-');
+  const monat = `${MONATE[+mm - 1]} ${jj}`;
+  const mw = arr => arr.length ? Math.round(arr.reduce((p, q) => p + q, 0) / arr.length) : null;
+  const spRows = daten.sparten.map(s => { const T = s.tarife.filter(t => !t.bewertung.vorlaeufig); return { s, T, avg: mw(T.map(t => t.bewertung.score)) }; });
+  const fertig = spRows.filter(r => r.T.length >= 3).sort((a, b) => b.avg - a.avg);
+  const offen = spRows.filter(r => r.T.length < 3);
+  const tl = t => `<a href="../tarif/${t.id}/">${esc(t.anbieter + ' ' + t.tarif)}</a> (${t.score ?? t.bewertung?.score})`;
+  const kl = (x) => `<li><b>${esc(x.sparte_name)}:</b> ${esc(x.frage)} – ${x.tarife.map(t => `<a href="../tarif/${t.id}/">${esc(t.anbieter + ' ' + t.tarif)}</a>${t.fundstelle ? ` (${esc(t.fundstelle)})` : ''}${t.hinweis ? `: ${esc(t.hinweis)}` : ''}`).join('; ')} <span class="meta">${x.anzahl} von ${x.von} Tarifen mit Klasse</span></li>`;
+  const sp = spannen(daten).slice(0, 8);
+  const anb = daten.anbieter.filter(a => a.gewertet).slice(0, 10);
+  return kopf(`AVB-Report ${monat}: Versicherungsbedingungen im Marktvergleich – AVB-Check`, `Der monatliche AVB-Report: ${n(k.tarife)} Tarife in ${k.sparten} Sparten, Sieger je Sparte, auffällige Klauseln, Basis gegen Premium und die stärksten Anbieter.`, 2, `<link rel="canonical" href="${SITE}/avb/report/">\n`, 'avb') + `
+<main class="wrap">
+<section class="vhero">
+<p class="meta crumbs"><a href="../../">Start</a> › <a href="../">AVB-Check</a> › AVB-Report</p>
+<p class="kicker">AVB-Report · ${esc(monat)}</p>
+<h1>AVB-Report ${esc(monat)}</h1>
+<p class="lead">Was steht in den Bedingungen der Versicherer, und wo liegen die Unterschiede? Der Report fasst die offene AVB-Datenbank zusammen. Alle Zahlen entstehen automatisch aus den erfassten Regelungen, jede mit Fundstelle im Bedingungswerk.</p>
+<ul class="stats vstats"><li><b>${n(k.tarife)}</b><span>Tarife</span></li><li><b>${n(k.gesellschaften)}</b><span>Gesellschaften</span></li><li><b>${k.sparten}</b><span>Sparten</span></li><li><b>${n(k.tarife_mit_klasse)}</b><span>mit Klasse</span></li><li><b>${n(k.erfasste_regelungen)}</b><span>Regelungen</span></li></ul>
+<p class="meta">Datenstand ${esc((k.stand || '').split('-').reverse().join('.'))}</p>
+</section>
+
+<h2>Die Sieger je Sparte</h2>
+<p>Sparten mit mindestens drei vollständig bewerteten Tarifen, sortiert nach dem durchschnittlichen Score.</p>
+<div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Sparte</th><th scope="col" class="num">Tarife mit Klasse</th><th scope="col" class="num">Ø Score</th><th scope="col">Platz 1</th><th scope="col">Platz 2</th><th scope="col">Platz 3</th></tr></thead><tbody>
+${fertig.map(r => `<tr><th scope="row"><a href="../${r.s.id}/">${esc(r.s.name)}</a></th><td class="num" data-l="Tarife mit Klasse">${r.T.length} von ${r.s.tarife.length}</td><td class="num" data-l="Ø Score">${r.avg}</td>${[0, 1, 2].map(i => `<td data-l="Platz ${i + 1}">${r.T[i] ? tl(r.T[i]) : '–'}</td>`).join('')}</tr>`).join('\n')}
+</tbody></table></div>
+${offen.length ? `<p class="meta">Noch zu wenige vollständig bewertete Tarife: ${offen.map(r => `${esc(r.s.name)} (${r.T.length} von ${r.s.tarife.length})`).join(', ')}.</p>` : ''}
+
+<h2 id="klauseln">Auffällige Klauseln</h2>
+<h3>Seltene Stärken</h3>
+<p>Leistungen, die nur ein oder zwei von mindestens ${A.min_tarife} vollständig bewerteten Tarifen einer Sparte bieten.</p>
+<ul class="vq">${A.staerken.slice(0, 12).map(kl).join('\n')}</ul>
+<h3>Ausreißer nach unten</h3>
+<p>Regelungen, die fast alle Tarife einer Sparte bieten, nur ein oder zwei nicht.</p>
+<ul class="vq">${A.ausreisser.slice(0, 15).map(kl).join('\n')}</ul>
+
+<h2 id="stufen">Basis oder Premium: der Unterschied im selben Haus</h2>
+<p>Der größte Unterschied liegt oft nicht zwischen den Versicherern, sondern zwischen den Tarifstufen eines Versicherers.</p>
+<div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Anbieter</th><th scope="col">Sparte</th><th scope="col">Einstiegstarif</th><th scope="col">Top-Tarif</th><th scope="col" class="num">Abstand</th></tr></thead><tbody>
+${sp.map(x => `<tr><th scope="row">${esc(x.anbieter)}</th><td data-l="Sparte">${esc(x.sparte)}</td><td data-l="Einstieg">${tl(x.basis)}</td><td data-l="Top">${tl(x.top)}</td><td class="num" data-l="Abstand"><b>${x.abstand}</b></td></tr>`).join('\n')}
+</tbody></table></div>
+
+<h2>Die stärksten Anbieter</h2>
+<div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col" class="num">Rang</th><th scope="col">Anbieter</th><th scope="col" class="num">Score</th><th scope="col">Klasse</th><th scope="col" class="num">Sparten</th></tr></thead><tbody>
+${anb.map(a => `<tr><td class="num" data-l="Rang">${a.rang}</td><th scope="row"><a href="../anbieter/#${a.id}">${esc(a.name)}</a></th><td class="num" data-l="Score"><b>${a.score}</b></td><td data-l="Klasse"><span class="avb-kl ${KL_CSS[a.klasse]}">${esc(a.klasse)}</span></td><td class="num" data-l="Sparten">${a.sparten_gewertet}</td></tr>`).join('\n')}
+</tbody></table></div>
+<p class="meta">Anbieter mit nur zwei gewerteten Sparten können durch wenige starke Tarife weit oben stehen. Methode: <a href="../anbieter/">Anbieter-Score</a>.</p>
+
+<h2>Daten und Methode</h2>
+<p>Alle Werte stammen aus der <a href="../datenbank/">offenen AVB-Datenbank</a> (JSON und MCP-Server, Lizenz CC BY 4.0). Zitieren mit: ${esc(LIZENZ.namensnennung)}. Methode und Gewichte: <a href="../#methode">AVB-Check</a>.</p>
+<p class="meta vfoot">${esc(HINWEIS)}</p>
+</main>
+${fuss(2)}</body></html>
+`;
+};
+
 // ---------- Lauf ----------
 const daten = { titel: 'AVB-Check – VNK-Bedingungsscore', stand: null, hinweis: HINWEIS, methode: `${SITE}/avb/#methode`, sparten: [] };
 if (existsSync(ROOT + 'avb')) rmSync(ROOT + 'avb', { recursive: true });
@@ -437,6 +531,8 @@ daten.anbieter = anbieterScores(daten);
 daten.anbieter_methode = ANB_METHODE;
 daten.kennzahlen = kennzahlen(daten);
 daten.lizenz = LIZENZ;
+daten.auffaellig = auffaellig(daten);
+schreib('avb/report/index.html', reportSeite(daten));
 schreib('avb/datenbank/index.html', datenbankSeite(daten));
 schreib('avb/anbieter/index.html', anbieterSeite(daten));
 schreib('avb/index.html', startSeite(daten));
