@@ -289,9 +289,9 @@ def con():
      unfall_ohne_grenze=(True, P + " 4", None),
      fehlende_zaehne=(True, P + " 1/8", "bis 4 fehlende Zähne, Erstversorgung wählbar"),
      laufende_behandlung_info=(True, P + " 8", "nur angeratene/geplante Behandlung"),
-     kuendigungsverzicht=(O, P + " 7", "im Tarifteil nicht geregelt?"),
+     kuendigungsverzicht=(False, P + " 7", "kein Verzicht des Versicherers geregelt"),
      kein_hkp_zwang=(True, P + " 6", "fehlender HKP ohne Auswirkung"),
-     ausland=(O, P + " 2.3", "nur Kürzungsregel genannt?"),
+     ausland=(False, P + " 2.3", "kein Geltungsbereich; Auslandsbehandlung mit 30 % Kürzung"),
      transparenz_ein_werk=(False, None, "Ergänzungstarif zu ZT/ZB"), transparenz_uebersicht=(False, None, "IPID"))
 
 SDK_SRC = dict(url="https://www.sdk.de/downloads/sdk/Tarifbeschreibung_ZP_1.671a_12.20.pdf",

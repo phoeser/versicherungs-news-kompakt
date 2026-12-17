@@ -244,6 +244,8 @@ def sl():
     return basis(
      verzicht_abstrakte_verweisung=(True, P + " Ziff. 9.1", None),
      prognose_6_monate=(True, P + " Ziff. 9.1", None),
+     rueckwirkend=(True, P + " Ziff. 16.1/16.3", "keine Meldefrist; Kürzung nur bei grober Fahrlässigkeit"),
+     keine_arztanordnung=(True, P + " Ziff. 16.1.4", "nur harmlose Hilfsmittel/Behandlungen, Operationen nicht"),
      au_klausel=(False, P + " Ziff. 9.5", "nur gegen Mehrbeitrag"),
      pflege_bu=(True, P + " Ziff. 9.4", "ab Pflegegrad 2 bzw. 3 von 6 Verrichtungen"),
      ausscheiden_beruf=(True, P + " Ziff. 11", "letzte Tätigkeit und Lebensstellung"),

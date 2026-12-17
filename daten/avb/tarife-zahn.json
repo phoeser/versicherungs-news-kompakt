@@ -2357,10 +2357,9 @@
      "hinweis": "nur angeratene/geplante Behandlung"
     },
     "kuendigungsverzicht": {
-     "wert": null,
+     "wert": false,
      "fundstelle": "ZAHN PLUS Ziff. 7",
-     "pruefen": true,
-     "hinweis": "im Tarifteil nicht geregelt"
+     "hinweis": "kein Verzicht des Versicherers geregelt"
     },
     "kein_hkp_zwang": {
      "wert": true,
@@ -2368,10 +2367,9 @@
      "hinweis": "fehlender HKP ohne Auswirkung"
     },
     "ausland": {
-     "wert": null,
+     "wert": false,
      "fundstelle": "ZAHN PLUS Ziff. 2.3",
-     "pruefen": true,
-     "hinweis": "nur Kürzungsregel genannt"
+     "hinweis": "kein Geltungsbereich; Auslandsbehandlung mit 30 % Kürzung"
     },
     "altersrueckstellungen": {
      "wert": null,

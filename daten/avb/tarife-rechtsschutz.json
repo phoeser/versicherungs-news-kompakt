@@ -1691,7 +1691,8 @@
     },
     "selbstbeteiligung": {
      "wert": null,
-     "hinweis": "nicht gelesen"
+     "fundstelle": "3.3.4",
+     "hinweis": "feste SB laut Versicherungsschein, sinkt nicht"
     },
     "wartezeit": {
      "wert": 3,
@@ -1843,8 +1844,9 @@
      "fundstelle": "Informationsblatt"
     },
     "selbstbeteiligung": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": 150,
+     "fundstelle": "3.3.4",
+     "hinweis": "Start 150 oder 300 €, sinkt je schadenfreiem Jahr bis 0 €"
     },
     "wartezeit": {
      "wert": 3,
