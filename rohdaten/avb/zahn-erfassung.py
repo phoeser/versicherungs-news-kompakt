@@ -506,6 +506,36 @@ def ergo(q):
      beitragsfrei_bei_kind=(False, "AVB DS, Anhang Beiträge", "Kinder zahlen Beitrag ihrer Altersgruppe"),
      transparenz_ein_werk=(False, None, "zwei Bedingungswerke (Dental-Schutz und Dental-Vorsorge)"), transparenz_uebersicht=(True, None, "Informationsblätter je Tarif"))
 
+DFV_SRC = dict(url="https://www.deutsche-familienversicherung.de/fileadmin/media/pdf/produkte/zahnzusatz/versicherungsbedingungen.pdf",
+               dokument="DFV Deutsche Familienversicherung AG, Versicherungsbedingungen DFV-ZahnSchutz KV_DFV_VB_0838_2507 (01.08.2025); Tarifwerte aus Anhang ZZV_DFV_VB_1039_2411 (01.11.2024, waizmanntabelle.de/download/218_1733152965.pdf)", stand="2025-08", abgerufen="2026-12-17")
+def dfv(q):
+    P = "VB DFV-ZahnSchutz Ziff."; A = "Anhang Leistungshöhen"
+    return basis(
+     implantate=(True, P + " 2.3.1", "keine Anzahlbegrenzung"),
+     inlays=(True, P + " 2.3.1", "Inlays, Onlays, Overlays und Keramikverblendungen"),
+     zahnbehandlung=(True, P + " 2.3.1", "Kunststofffüllungen, Wurzel- und Parodontosebehandlung"),
+     prophylaxe=(True, P + " 2.3.3", None),
+     kfo_kinder=(True, P + " 2.3.2", f"KIG 1–5; ohne GKV-Vorleistung {q} % bis {q*20} € je Versicherungsfall"),
+     kfo_erwachsene=(True, P + " 2.3.2", "nach Unfall ohne Höchstbetrag; Krankheit nicht gesondert geregelt"),
+     funktionsanalyse=(True, P + " 2.3.1/2.3.2", "Funktionsanalyse, Aufbissbehelfe und Schienen"),
+     knochenaufbau=(True, P + " 2.3.1", "Knochenaufbau bei Implantaten, Anästhesie mitversichert"),
+     goz_hoechstsatz=(False, P + " 2.3", "bis 3,5-fach GOZ/GOÄ"),
+     ohne_gkv_vorleistung=(True, P + " 2.3.1", "ohne GKV-Vorleistung pauschal 30 % Abzug (nicht bei Implantaten)"),
+     ersatz_quote=(q, A, f"{q} % der Restkosten nach GKV-Vorleistung"),
+     behandlung_quote=(q, A, f"{q} % der Restkosten"),
+     prophylaxe_betrag=(q * 2, A, "je Kalenderjahr"),
+     anfangsbegrenzung=(q * 70, P + " 5 / " + A, f"kumuliert {q*70//4:,}/{q*70//2:,}/{q*70*3//4:,}/{q*70:,} € (Jahre 1–4)".replace(",", ".")),
+     wartezeit=(0, P + " 3", "keine Wartezeiten"),
+     unfall_ohne_grenze=(True, P + " 5", "Unfälle 100 % ohne Begrenzung"),
+     fehlende_zaehne=(False, P + " 6", "bei Abschluss fehlende Zähne ausgeschlossen"),
+     laufende_behandlung_info=(True, P + " 6", None),
+     kuendigungsverzicht=(True, P + " 13.2", "Verzicht auf ordentliches Kündigungsrecht"),
+     kein_hkp_zwang=(True, None, "kein Heil- und Kostenplan als Leistungsvoraussetzung geregelt"),
+     ausland=(True, P + " 4", "weltweit"),
+     altersrueckstellungen=(False, P + " 8", "Beitrag nach Altersstufen, keine Alterungsrückstellungen genannt"),
+     beitragsfrei_bei_kind=(False, P + " 8", NG),
+     transparenz_ein_werk=(True, None, "Bedingungen mit Anhang"), transparenz_uebersicht=(True, None, "Leistungsübersicht im Anhang"))
+
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
  T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
@@ -537,6 +567,9 @@ TARIFE = [
  T(id="ergo-zahn-ds75-dvb", gesellschaft="ergo-kranken", anbieter="ERGO", produkt="Dental-Schutz + Dental-Vorsorge", tarif="DS75 + DVB", stufe="basis", quelle=ERGO_SRC, k=ergo(75)),
  T(id="ergo-zahn-ds90-dvb", gesellschaft="ergo-kranken", anbieter="ERGO", produkt="Dental-Schutz + Dental-Vorsorge", tarif="DS75 + DS90 + DVB", stufe="komfort", quelle=ERGO_SRC, k=ergo(90)),
  T(id="ergo-zahn-ds100-dvb-dve", gesellschaft="ergo-kranken", anbieter="ERGO", produkt="Dental-Schutz + Dental-Vorsorge", tarif="DS75 + DS90 + DS100 + DVB + DVE", stufe="premium", quelle=ERGO_SRC, k=ergo(100)),
+ T(id="dfv-zahn-komfort", gesellschaft="dfv-deutsche-familienversicherung", anbieter="DFV", produkt="DFV-ZahnSchutz", tarif="ZahnSchutz Komfort (70 %)", stufe="basis", quelle=DFV_SRC, k=dfv(70)),
+ T(id="dfv-zahn-premium", gesellschaft="dfv-deutsche-familienversicherung", anbieter="DFV", produkt="DFV-ZahnSchutz", tarif="ZahnSchutz Premium (90 %)", stufe="komfort", quelle=DFV_SRC, k=dfv(90)),
+ T(id="dfv-zahn-exklusiv", gesellschaft="dfv-deutsche-familienversicherung", anbieter="DFV", produkt="DFV-ZahnSchutz", tarif="ZahnSchutz Exklusiv (100 %)", stufe="premium", quelle=DFV_SRC, k=dfv(100)),
 ]
 
 def wandle(k):
