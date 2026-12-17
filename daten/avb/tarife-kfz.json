@@ -2580,7 +2580,7 @@
    "stufe": "basis",
    "quelle": {
     "url": "https://www.wgv.de/auto-mobilitaet/fahrzeuge/autoversicherung/",
-    "dokument": "WGV Kfz-Versicherung BASIS/OPTIMAL: Leistungen & Tarife im Vergleich auf wgv.de (Prospekt 4000-9101.0526)",
+    "dokument": "WGV Kfz-Versicherung BASIS/OPTIMAL: Leistungsvergleich auf wgv.de (Prospekt 4000-9101.0526) und AKB 05.2026 (wgv.de/docs/vertragsunterlagen/kfz.pdf)",
     "stand": "2026-05",
     "abgerufen": "2026-12-16"
    },
@@ -2666,8 +2666,9 @@
      "hinweis": "Werkstattbindung nur bei Kasko SELECT (wählbar)"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 05.2026 A.2.5.2.2",
+     "hinweis": "Abschleppen nur bei Fahrzeugschaden, begrenzt"
     },
     "fahrsicherheitstraining": {
      "wert": null,
@@ -2696,8 +2697,9 @@
      "hinweis": "nicht angegeben"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 05.2026 A.2.5.1.6 a",
+     "hinweis": "nicht versichert"
     },
     "transparenz_ein_werk": {
      "wert": null,
@@ -2721,7 +2723,7 @@
    "stufe": "premium",
    "quelle": {
     "url": "https://www.wgv.de/auto-mobilitaet/fahrzeuge/autoversicherung/",
-    "dokument": "WGV Kfz-Versicherung BASIS/OPTIMAL: Leistungen & Tarife im Vergleich auf wgv.de (Prospekt 4000-9101.0526)",
+    "dokument": "WGV Kfz-Versicherung BASIS/OPTIMAL: Leistungsvergleich auf wgv.de (Prospekt 4000-9101.0526) und AKB 05.2026 (wgv.de/docs/vertragsunterlagen/kfz.pdf)",
     "stand": "2026-05",
     "abgerufen": "2026-12-16"
    },
@@ -2811,8 +2813,9 @@
      "hinweis": "Werkstattbindung nur bei Kasko SELECT (wählbar)"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 05.2026 A.2.5.2.2",
+     "hinweis": "Abschleppen nur bei Fahrzeugschaden, begrenzt"
     },
     "fahrsicherheitstraining": {
      "wert": null,
@@ -2841,8 +2844,9 @@
      "hinweis": "nicht angegeben"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 05.2026 A.2.5.1.6 a",
+     "hinweis": "kein Mietwagen; nur Überführungs-/Zulassungskosten bis 500 €"
     },
     "transparenz_ein_werk": {
      "wert": null,
