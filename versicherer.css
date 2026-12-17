@@ -169,3 +169,6 @@ td.wahl b{display:block}td.wahl span{display:block;font-size:12px;color:var(--mu
 .avb-vgl td.p-lo{background:color-mix(in srgb,#e5484d 14%,transparent)}
 .avb-vgl td.p-off{color:var(--mute)}
 .avb-vgl tr.avb-gh th{background:var(--card2);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+pre.code{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45;margin:8px 0 16px}
+pre.code code{background:none;padding:0;white-space:pre-wrap;overflow-wrap:anywhere}
+td code,th code,li code{font-size:.92em;background:var(--card2);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}

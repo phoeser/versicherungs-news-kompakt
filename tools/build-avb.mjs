@@ -210,6 +210,7 @@ const startSeite = (daten) => {
 <div class="vsp-grid">
 ${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Bester Score: ${s.tarife[0]?.bewertung.score ?? '–'} (${esc(s.tarife[0] ? `${s.tarife[0].anbieter} ${s.tarife[0].tarif}` : '–')})</p></a>`).join('\n')}
 <a class="scard" href="anbieter/"><h2>Anbieter-Score</h2><p>Welcher Versicherer hat über alle Sparten die stärksten Bedingungen?</p><p class="meta">Platz 1: ${esc(daten.anbieter?.[0] ? `${daten.anbieter[0].name} (${daten.anbieter[0].score})` : '–')}</p></a>
+<a class="scard" href="datenbank/"><h2>Offene Datenbank</h2><p>Alle Daten frei als JSON-Schnittstelle und über den MCP-Server für KI-Assistenten, Lizenz CC BY 4.0.</p><p class="meta">${de(daten.kennzahlen.tarife)} Tarife · ${de(daten.kennzahlen.erfasste_regelungen)} Regelungen</p></a>
 <div class="scard"><h2>Als Nächstes</h2><p>Neu: Kranken-Sparten (Zahnzusatz, Krankenhaus, ambulant, Vollversicherung). Als Nächstes weitere Tarife in allen Kranken-Sparten.</p></div>
 </div>
 <h2 id="methode">So bewerten wir</h2>
@@ -222,7 +223,7 @@ ${kat0.klassen.map((c, i, a) => `<tr><th scope="row"><span class="avb-kl ${KL_CS
 </tbody></table></div>
 <p>Erfüllt ein Tarif einen Mindeststandard seiner Sparte nicht (in der Privathaftpflicht etwa mindestens 10 Mio. € Deckungssumme und eine Forderungsausfalldeckung, in der Hausrat ein zumindest teilweiser Verzicht auf Kürzung bei grober Fahrlässigkeit), ist die Klasse höchstens „Solide“. Eine Klasse gibt es erst, wenn mindestens 90 % der gewichteten Kriterien erfasst sind; vorher heißt die Bewertung „vorläufig“. Annahmegrenzen wie Höchstsumme oder höchstes Eintrittsalter stehen meist nicht in den Bedingungen, sondern in den Annahmerichtlinien: Sie zählen in den Score, wenn sie bekannt sind, verhindern aber keine Klasse, wenn sie fehlen.</p>
 <p>Wir veröffentlichen keine Bedingungstexte, nur unsere Auswertung, kurze Fundstellen und den Link zum Dokument des Versicherers. Preise, Service und Finanzstärke fließen nicht ein; Solvenz- und Beschwerdequote stehen getrennt daneben. Fehler gefunden? Bitte über das <a href="../impressum/">Impressum</a> melden, Korrekturen erscheinen mit Datum.</p>
-<p class="meta vfoot">${esc(HINWEIS)} Alle Daten als <a href="../daten/avb.json">JSON</a>, Kriterien und Gewichte offen im <a href="https://github.com/phoeser/versicherungs-news-kompakt/tree/main/daten/avb">Repository</a>.</p>
+<p class="meta vfoot">${esc(HINWEIS)} Alle Daten als <a href="../daten/avb.json">JSON</a> (<a href="datenbank/#api">Doku</a>), Kriterien und Gewichte offen im <a href="https://github.com/phoeser/versicherungs-news-kompakt/tree/main/daten/avb">Repository</a>.</p>
 </main>
 ${fuss(1)}</body></html>
 `;
@@ -289,6 +290,114 @@ ${fuss(2)}</body></html>
 `;
 };
 
+// ---------- Offene AVB-Datenbank (Projektseite mit API- und MCP-Doku) ----------
+const MCP_URL = 'https://mcp.versicherungs-news-kompakt.de/mcp';
+const MCP_TOOLS = [
+  ['vnk_avb_sparten', 'Überblick: Sparten, Tarifzahl, Gewichte, Klassen und beste Tarife je Sparte'],
+  ['vnk_avb_kriterien', 'Kriterienkatalog einer Sparte mit Gruppen, Gewichten und Punkteregeln'],
+  ['vnk_avb_tarif', 'Ein Tarif mit Score, Klasse, Rang und jeder Regelung samt Fundstelle'],
+  ['vnk_avb_suche', 'Tarife nach Anbieter, Mindestscore, Klasse und erfüllten Kriterien filtern'],
+  ['vnk_avb_vergleich', 'Zwei bis vier Tarife Kriterium für Kriterium nebeneinander'],
+  ['vnk_avb_rangliste', 'Rangliste einer Sparte, auch nach Gruppe oder Tarifstufe'],
+  ['vnk_avb_anbieter', 'Anbieter-Score: Bedingungsstärke je Versicherer über alle Sparten'],
+];
+function kennzahlen(daten) {
+  const T = daten.sparten.flatMap(s => s.tarife);
+  let werte = 0, fund = 0;
+  for (const t of T) for (const e of Object.values(t.kriterien)) if (e && (e.wert != null || e.entfaellt)) { werte++; if (e.fundstelle) fund++; }
+  return {
+    tarife: T.length,
+    tarife_mit_klasse: T.filter(t => !t.bewertung.vorlaeufig).length,
+    gesellschaften: new Set(T.map(t => t.gesellschaft)).size,
+    anbieter: daten.anbieter.length,
+    sparten: daten.sparten.length,
+    kriterien: daten.sparten.reduce((p, s) => p + s.kriterien.length, 0),
+    erfasste_regelungen: werte,
+    regelungen_mit_fundstelle: fund,
+    stand: daten.stand,
+  };
+}
+const LIZENZ = { name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/deed.de', namensnennung: 'Quelle: AVB-Check von Versicherungs News Kompakt (versicherungs-news-kompakt.de/avb/)' };
+const datenbankSeite = (daten) => {
+  const k = daten.kennzahlen, n = x => de(x);
+  const t0 = daten.sparten[0].tarife[0];
+  const beispiel = JSON.stringify({ id: t0.id, anbieter: t0.anbieter, tarif: t0.tarif, gesellschaft: t0.gesellschaft, stufe: t0.stufe, bewertung: { score: t0.bewertung.score, klasse: t0.bewertung.klasse, vorlaeufig: t0.bewertung.vorlaeufig, abdeckung: t0.bewertung.abdeckung }, rang: t0.rang, rang_von: t0.rang_von, seite: t0.seite, kriterien: { [Object.keys(t0.kriterien)[0]]: Object.values(t0.kriterien)[0] } }, null, 2);
+  const js = `const r = await fetch('${SITE}/daten/avb.json');
+const db = await r.json();
+const phv = db.sparten.find(s => s.id === 'phv');
+console.log(phv.tarife.slice(0, 5).map(t => \`\${t.rang}. \${t.anbieter} \${t.tarif}: \${t.bewertung.score}\`));`;
+  return kopf('Die offene AVB-Datenbank: Versicherungsbedingungen mit Score, frei per API und MCP – AVB-Check', `Erste offene Datenbank für Versicherungsbedingungen in Deutschland mit Bedingungsscore: ${n(k.tarife)} Tarife, ${k.sparten} Sparten, jede Regelung mit Fundstelle. Frei abrufbar als JSON und über einen MCP-Server.`, 2, `<link rel="canonical" href="${SITE}/avb/datenbank/">\n`, 'avb') + `
+<main class="wrap">
+<section class="vhero">
+<p class="meta crumbs"><a href="../../">Start</a> › <a href="../">AVB-Check</a> › Offene Datenbank</p>
+<p class="kicker">AVB-Check · Offene Daten · Beta</p>
+<h1>Die offene AVB-Datenbank</h1>
+<p class="lead">Versicherungsbedingungen entscheiden im Schadenfall, aber kaum jemand liest sie. Wir lesen sie, bewerten jede Regelung nach offenen Kriterien und stellen das Ergebnis frei zur Verfügung: als Website, als JSON-Schnittstelle und über einen MCP-Server für KI-Assistenten. Nach unserer Recherche ist das die erste offene AVB-Datenbank mit Bedingungsscore in Deutschland.</p>
+<ul class="stats vstats">
+<li><b>${n(k.tarife)}</b><span>Tarife bewertet</span></li>
+<li><b>${n(k.gesellschaften)}</b><span>Versicherungsgesellschaften</span></li>
+<li><b>${k.sparten}</b><span>Sparten</span></li>
+<li><b>${n(k.kriterien)}</b><span>Kriterien</span></li>
+<li><b>${n(k.erfasste_regelungen)}</b><span>erfasste Regelungen</span></li>
+<li><b>${n(k.tarife_mit_klasse)}</b><span>Tarife mit Klasse</span></li>
+</ul>
+<p class="meta">Stand ${esc((k.stand || '–').split('-').reverse().join('.'))}. Die Zahlen werden bei jeder Aktualisierung automatisch neu berechnet.</p>
+</section>
+
+<h2>Was drin ist</h2>
+<div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Sparte</th><th scope="col" class="num">Tarife</th><th scope="col" class="num">mit Klasse</th><th scope="col" class="num">Kriterien</th><th scope="col">Bester Tarif</th></tr></thead><tbody>
+${daten.sparten.map(s => `<tr><th scope="row"><a href="../${s.id}/">${esc(s.name)}</a></th><td class="num" data-l="Tarife">${s.tarife.length}</td><td class="num" data-l="mit Klasse">${s.tarife.filter(t => !t.bewertung.vorlaeufig).length}</td><td class="num" data-l="Kriterien">${s.kriterien.length}</td><td data-l="Bester Tarif">${s.tarife[0] ? `<a href="../tarif/${s.tarife[0].id}/">${esc(s.tarife[0].anbieter + ' ' + s.tarife[0].tarif)}</a> (${s.tarife[0].bewertung.score})` : '–'}</td></tr>`).join('\n')}
+</tbody></table></div>
+<p>Jeder Tarifeintrag enthält für jedes Kriterium die Regelung, die Punkte, die Fundstelle in den Bedingungen (Paragraf oder Ziffer), den Bedingungsstand und den Link zum Originaldokument des Versicherers. ${n(k.regelungen_mit_fundstelle)} der ${n(k.erfasste_regelungen)} erfassten Regelungen haben eine wörtliche Fundstelle, der Rest einen Hinweis, woher der Wert stammt. Wir bewerten nur aktuelle Tarife im Neugeschäft. Preise, Service und Finanzstärke zählen nicht in den Score.</p>
+
+<h2 id="methode">Methode in Kürze</h2>
+<p>Jede Sparte hat einen festen Kriterienkatalog in fünf Gruppen: Deckungsumfang, Summen und Grenzen, Ausschlüsse, Kundenfreundlichkeit und Transparenz. Jedes Kriterium bekommt 0 bis 100 Punkte, gemessen an der besten Regelung im Markt; Referenz für den Marktstandard sind die GDV-Musterbedingungen. Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert. Daraus entsteht der VNK-Bedingungsscore von 0 bis 100 mit den Klassen Top, Stark, Gut, Solide und Basis. Eine Klasse gibt es erst, wenn mindestens 90 % der gewichteten Kriterien erfasst sind. Die ausführliche Methode steht auf der <a href="../#methode">AVB-Check-Startseite</a>, die Kataloge mit allen Gewichten liegen offen im <a href="https://github.com/phoeser/versicherungs-news-kompakt/tree/main/daten/avb">Repository</a>.</p>
+
+<h2 id="api">Offene Schnittstelle (JSON)</h2>
+<p>Die gesamte Datenbank ist eine einzige JSON-Datei, ohne Anmeldung und ohne Schlüssel abrufbar:</p>
+<pre class="code"><code>GET ${SITE}/daten/avb.json</code></pre>
+<p>Die Datei wird von GitHub Pages ausgeliefert und darf auch direkt aus dem Browser anderer Websites geladen werden (CORS offen). Aufbau:</p>
+<div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Feld</th><th scope="col">Inhalt</th></tr></thead><tbody>
+<tr><th scope="row"><code>stand</code></th><td data-l="Inhalt">Datum der jüngsten Erfassung</td></tr>
+<tr><th scope="row"><code>kennzahlen</code></th><td data-l="Inhalt">Zähler wie auf dieser Seite (Tarife, Gesellschaften, Sparten, Kriterien, erfasste Regelungen)</td></tr>
+<tr><th scope="row"><code>lizenz</code></th><td data-l="Inhalt">Lizenz und gewünschte Quellenangabe</td></tr>
+<tr><th scope="row"><code>sparten[]</code></th><td data-l="Inhalt">je Sparte <code>id</code>, <code>name</code>, <code>katalog_version</code>, <code>gruppen</code> (mit Anteil am Score), <code>klassen</code>, <code>regeln</code>, <code>kriterien</code> (Katalog) und <code>tarife</code></td></tr>
+<tr><th scope="row"><code>sparten[].tarife[]</code></th><td data-l="Inhalt"><code>id</code>, <code>anbieter</code>, <code>tarif</code>, <code>gesellschaft</code>, <code>stufe</code>, <code>bewertung</code> (score, klasse, vorlaeufig, abdeckung, Gruppenwerte), <code>rang</code>, <code>rang_von</code>, <code>seite</code>, <code>quelle</code> (Dokument, Stand, Link) und <code>kriterien</code></td></tr>
+<tr><th scope="row"><code>…kriterien.&lt;id&gt;</code></th><td data-l="Inhalt"><code>wert</code> (Zahl, ja/nein oder Stufe; <code>null</code> = noch nicht erfasst), <code>fundstelle</code>, <code>hinweis</code>, bei Bedarf <code>entfaellt</code></td></tr>
+<tr><th scope="row"><code>anbieter[]</code></th><td data-l="Inhalt">Anbieter-Score je Versicherer: <code>rang</code>, <code>score</code>, <code>klasse</code>, <code>einstieg_score</code>, <code>sparten</code> mit Spitzen- und Einstiegstarif</td></tr>
+</tbody></table></div>
+<p>Beispiel für einen Tarifeintrag (gekürzt):</p>
+<pre class="code"><code>${esc(beispiel)}</code></pre>
+<p>Beispiel in JavaScript:</p>
+<pre class="code"><code>${esc(js)}</code></pre>
+
+<h2 id="mcp">MCP-Server für KI-Assistenten</h2>
+<p>Über das Model Context Protocol (MCP) können KI-Assistenten wie Claude die Datenbank direkt abfragen, etwa „Welche Hausrat-Tarife ersetzen Fahrraddiebstahl rund um die Uhr?“ oder „Vergleiche HUK Classic und ADAC Exklusiv in der Privathaftpflicht“. Der Server ist öffentlich, nur lesend und braucht keine Anmeldung.</p>
+<pre class="code"><code>${MCP_URL}</code></pre>
+<ul>
+<li><b>Claude.ai und Claude Desktop:</b> Einstellungen › Konnektoren › Eigenen Konnektor hinzufügen › URL oben eintragen.</li>
+<li><b>Claude Code:</b> <code>/plugin marketplace add phoeser/versicherungs-news-kompakt-plugin</code>, danach <code>/plugin install versicherungs-news-kompakt@versicherungs-news-kompakt</code>.</li>
+<li><b>Gemini CLI:</b> <code>gemini extensions install https://github.com/phoeser/versicherungs-news-kompakt-plugin</code></li>
+<li><b>Andere MCP-Clients:</b> Streamable-HTTP-Transport mit der URL oben.</li>
+</ul>
+<div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Werkzeug</th><th scope="col">Wofür</th></tr></thead><tbody>
+${MCP_TOOLS.map(([a, b]) => `<tr><th scope="row"><code>${a}</code></th><td data-l="Wofür">${esc(b)}</td></tr>`).join('\n')}
+</tbody></table></div>
+<p class="meta">Derselbe Server liefert auch die Versicherer-Datenbank (Kennzahlen, Solvenz, Beschwerden, Ranglisten). Plugin und Doku: <a href="https://github.com/phoeser/versicherungs-news-kompakt-plugin">GitHub</a>.</p>
+
+<h2 id="lizenz">Lizenz und Quellenangabe</h2>
+<p>Unsere Auswertungen (Scores, Klassen, Ranglisten, erfasste Werte und Kriterienkataloge) stehen unter der Lizenz <a href="${LIZENZ.url}">${LIZENZ.name}</a>. Sie dürfen sie für eigene Vergleiche, Artikel, Studien, Apps und Beratungstools nutzen, auch gewerblich, wenn Sie die Quelle nennen:</p>
+<pre class="code"><code>${esc(LIZENZ.namensnennung)}</code></pre>
+<p>Die Bedingungstexte selbst gehören den Versicherern. Wir veröffentlichen sie nicht, sondern verlinken das Originaldokument und zitieren nur kurze Fundstellen. Die Daten sind Information und keine Versicherungsberatung; maßgeblich ist immer das Bedingungswerk des Versicherers in der vereinbarten Fassung.</p>
+
+<h2>Mitmachen und Fehler melden</h2>
+<p>Die Datenbank wächst laufend, Sparte für Sparte. Sie haben eine Regelung gefunden, die wir falsch erfasst haben, oder kennen aktuelle Bedingungen eines Tarifs, der noch fehlt? Schreiben Sie uns über das <a href="../../impressum/">Impressum</a>. Korrekturen erscheinen mit Datum, die Änderungen sind im <a href="https://github.com/phoeser/versicherungs-news-kompakt/commits/main/daten/avb">Repository</a> nachvollziehbar.</p>
+<p class="meta vfoot">${esc(HINWEIS)}</p>
+</main>
+${fuss(2)}</body></html>
+`;
+};
+
 // ---------- Lauf ----------
 const daten = { titel: 'AVB-Check – VNK-Bedingungsscore', stand: null, hinweis: HINWEIS, methode: `${SITE}/avb/#methode`, sparten: [] };
 if (existsSync(ROOT + 'avb')) rmSync(ROOT + 'avb', { recursive: true });
@@ -315,6 +424,9 @@ for (const sp of SPARTEN) {
 }
 daten.anbieter = anbieterScores(daten);
 daten.anbieter_methode = ANB_METHODE;
+daten.kennzahlen = kennzahlen(daten);
+daten.lizenz = LIZENZ;
+schreib('avb/datenbank/index.html', datenbankSeite(daten));
 schreib('avb/anbieter/index.html', anbieterSeite(daten));
 schreib('avb/index.html', startSeite(daten));
 console.log('Anbieter-Score:', daten.anbieter.filter(a => a.gewertet).map(a => `${a.rang}. ${a.name} ${a.score}/${a.klasse} (${a.sparten_gewertet})`).join(', '));
