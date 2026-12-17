@@ -2156,6 +2156,51 @@ def rhion(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+WWK_SRC = dict(url="https://www.wwk.de/medien/dokumente/bedingungen/privathaftpflicht_bedingungen.pdf", dokument="WWK Allgemeine Versicherungsbedingungen Privathaftpflicht (AVB PHV 2018, Fassung 01.02.2022) und Produktübersicht WWK Privathaftpflichtversicherung / plus (vertrieb.wwk.de)", stand="02/2022", abgerufen="2026-12-17")
+def wwk(plus):
+    PU = "Produktübersicht S. "
+    return {
+     "deckungssumme": (15, PU + "1", "15 oder 50 Mio. € wählbar; bewertet mit 15 Mio. €"),
+     "forderungsausfall": (True, "A3", None),
+     "forderungsausfall_mindestschaden": (0, PU + "2", "kein Mindestschaden genannt?"),
+     "forderungsausfall_vorsatz": (True, PU + "2", "auch bei Vorsatztaten"),
+     "mietsachen_beweglich": (True, "A1-6.7.3", None),
+     "mietsachen_beweglich_summe": (50000 if plus else 5000, PU + "4", None),
+     "mietsachen_immobilie": ("wohnraum+urlaub-inventar", "A1-6.7.1, A1-6.7.2", "5 Mio. €" if plus else "500.000 €"),
+     "gefaelligkeit": (True, "A1-6.20" + (", A4-1.11" if plus else ""), "bis 50.000 €" if plus else "bis 25.000 €"),
+     "deliktunfaehige_kinder": (True, "A1-6.21" + (", A4-1.12" if plus else ""), "bis 100.000 €" if plus else "bis 5.000 €"),
+     "deliktunfaehige_erwachsene": (True, "A1-6.21" + (", A4-1.12" if plus else ""), "bis 100.000 €" if plus else "bis 5.000 €"),
+     "kinder_ausbildung": ("inkl-wartezeit-und-dienst", "A1-2.1.3", "Wartezeit A1-2.1.3 (4), Freiwilligendienst A1-2.1.3 (3)"),
+     "schluessel_privat": (True, "A1-6.19" + (", A4-1.10" if plus else ""), None if plus else "150 € Selbstbeteiligung"),
+     "schluessel_beruflich": (True, "A1-6.19.1", "privat und beruflich"),
+     "schluessel_summe": (100000 if plus else 25000, PU + "2", None),
+     "internet": (True, "A1-6.17", "Ausland nur Europa"),
+     "ehrenamt": (True, "A1-6.2.1", None),
+     "fremde_hunde_pferde": (True, "A1-6.10.2", "Hüten fremder Hunde, Reiten fremder Pferde"),
+     "immobilie_selbstgenutzt": (True, "A1-6.3.1", "Zweifamilienhaus nur plus" if not plus else None),
+     "vermietung": (True, "A1-6.3.2", "Einliegerwohnung, bis 2 Eigentumswohnungen" if plus else "bis 3 einzeln vermietete Wohnräume"),
+     "photovoltaik": (plus, "A4-1.18" if plus else "A1-6.3.2", "bis 15 kWp" if plus else "nur mit PHV plus"),
+     "vermoegensschaeden": (15000000, PU + "1", "bis zur Deckungssumme"),
+     "selbstbehalt": (0, "A1-5.4", "nur falls vereinbart"),
+     "allmaehlichkeit": (True, "A1-6.6", None),
+     "gewaesser": ("kleingebinde+tank" if plus else "kleingebinde", "A2-1.1" + (", A4-1.19" if plus else ""), "Kleingebinde bis 100 l, gesamt 1.000 l" + ("; Heizöltank bis 15.000 l" if plus else "")),
+     "kfz_klein": (True, "A1-6.11", None),
+     "fremde_kfz": (True, "A1-6.22" + (", A4-1.20" if plus else ""), "Mallorca-Police" + ("; Falschbetankung bis 2.500 €" if plus else "")),
+     "drohnen": (plus, "A4-1.23" if plus else "A1-6.14", "bis 250 g" if plus else "nur mit PHV plus"),
+     "wassersport": (True, "A1-6.13", "eigene Segelboote bis 25 m² nur plus" if not plus else "eigene Segelboote bis 25 m²"),
+     "ausland": (5, "A1-6.15", "Europa unbegrenzt, außerhalb Europas 5 Jahre"),
+     "regress_angehoerige": (True, "A1-2.1.9", None),
+     "besserstellung_vorversicherer": (False, None, "im Bedingungswerk nicht geregelt; Differenzdeckung B4-10"),
+     "innovationsklausel": (True, "B4-9", "Update-Garantie"),
+     "mindeststandard_garantie": (True, "B4-8", "Leistungsgarantie gegenüber GDV-Musterbedingungen; Arbeitskreis nicht genannt"),
+     "vorsorge": ("bis-deckungssumme", "A1-9", "15 Mio. €"),
+     "fortsetzung_tod": (False, "A1-10", "bis zum nächsten Beitragsfälligkeitstermin"),
+     "kuendigungsverzicht": (False, "B2-2", "Kündigung nach Versicherungsfall nicht ausgeschlossen?"),
+     "transparenz_ein_werk": (True, None, "PHV plus als Teil A4 im selben Werk"),
+     "transparenz_uebersicht": (True, "Produktübersicht", "Übersicht Basis/plus"),
+     "transparenz_verstaendlich": ("mittel", None, None),
+    }
+
 TARIFE = [
  T(id="huk-coburg-phv-basis", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Basis", stufe="basis", quelle=HUK_SRC, k=huk_basis),
  T(id="huk-coburg-phv-classic", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Privat-Haftpflicht", tarif="Classic", stufe="komfort", quelle=HUK_SRC, k=huk_classic),
@@ -2247,6 +2292,8 @@ TARIFE = [
  T(id="rhion-phv-plus", gesellschaft="rhion-versicherung", anbieter="Rhion", produkt="Privathaftpflichtversicherung", tarif="Plus", stufe="komfort", quelle=RHION_SRC, k=rhion("plus"), hinweis="Bewertet mit der kleinsten wählbaren Versicherungssumme 10 Mio. €."),
  T(id="rhion-phv-premium", gesellschaft="rhion-versicherung", anbieter="Rhion", produkt="Privathaftpflichtversicherung", tarif="Premium", stufe="premium", quelle=RHION_SRC, k=rhion("premium"), hinweis="Bewertet mit der kleinsten wählbaren Versicherungssumme 10 Mio. €."),
  T(id="mecklenburgische-phv", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Privat-Haftpflichtversicherung", tarif="Grunddeckung", stufe="komfort", quelle=MECK_SRC, k=meck, hinweis="Ohne Zusatzbausteine Eigenschäden (Forderungsausfall) und Kraftfahrzeuge."),
+ T(id="wwk-phv", gesellschaft="wwk-allgemeine-versicherung", anbieter="WWK", produkt="Privathaftpflichtversicherung", tarif="Basis", stufe="basis", quelle=WWK_SRC, k=wwk(False), hinweis="Bewertet mit der kleineren wählbaren Versicherungssumme 15 Mio. €."),
+ T(id="wwk-phv-plus", gesellschaft="wwk-allgemeine-versicherung", anbieter="WWK", produkt="Privathaftpflichtversicherung", tarif="plus", stufe="premium", quelle=WWK_SRC, k=wwk(True), hinweis="Bewertet mit der kleineren wählbaren Versicherungssumme 15 Mio. €."),
 ]
 
 def wandle(k):
