@@ -4196,6 +4196,426 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "dfv-zahn-komfort",
+   "gesellschaft": "dfv-deutsche-familienversicherung",
+   "anbieter": "DFV",
+   "produkt": "DFV-ZahnSchutz",
+   "tarif": "ZahnSchutz Komfort (70 %)",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.deutsche-familienversicherung.de/fileadmin/media/pdf/produkte/zahnzusatz/versicherungsbedingungen.pdf",
+    "dokument": "DFV Deutsche Familienversicherung AG, Versicherungsbedingungen DFV-ZahnSchutz KV_DFV_VB_0838_2507 (01.08.2025); Tarifwerte aus Anhang ZZV_DFV_VB_1039_2411 (01.11.2024, waizmanntabelle.de/download/218_1733152965.pdf)",
+    "stand": "2025-08",
+    "abgerufen": "2026-12-17"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "Inlays, Onlays, Overlays und Keramikverblendungen"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "Kunststofffüllungen, Wurzel- und Parodontosebehandlung"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.3"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.2",
+     "hinweis": "KIG 1–5; ohne GKV-Vorleistung 70 % bis 1400 € je Versicherungsfall"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.2",
+     "hinweis": "nach Unfall ohne Höchstbetrag; Krankheit nicht gesondert geregelt"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1/2.3.2",
+     "hinweis": "Funktionsanalyse, Aufbissbehelfe und Schienen"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "Knochenaufbau bei Implantaten, Anästhesie mitversichert"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3",
+     "hinweis": "bis 3,5-fach GOZ/GOÄ"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "ohne GKV-Vorleistung pauschal 30 % Abzug (nicht bei Implantaten)"
+    },
+    "ersatz_quote": {
+     "wert": 70,
+     "fundstelle": "Anhang Leistungshöhen",
+     "hinweis": "70 % der Restkosten nach GKV-Vorleistung"
+    },
+    "behandlung_quote": {
+     "wert": 70,
+     "fundstelle": "Anhang Leistungshöhen",
+     "hinweis": "70 % der Restkosten"
+    },
+    "prophylaxe_betrag": {
+     "wert": 140,
+     "fundstelle": "Anhang Leistungshöhen",
+     "hinweis": "je Kalenderjahr"
+    },
+    "anfangsbegrenzung": {
+     "wert": 4900,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 5 / Anhang Leistungshöhen",
+     "hinweis": "kumuliert 1.225/2.450/3.675/4.900 € (Jahre 1–4)"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 3",
+     "hinweis": "keine Wartezeiten"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 5",
+     "hinweis": "Unfälle 100 % ohne Begrenzung"
+    },
+    "fehlende_zaehne": {
+     "wert": false,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 6",
+     "hinweis": "bei Abschluss fehlende Zähne ausgeschlossen"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 6"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 13.2",
+     "hinweis": "Verzicht auf ordentliches Kündigungsrecht"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "hinweis": "kein Heil- und Kostenplan als Leistungsvoraussetzung geregelt"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 4",
+     "hinweis": "weltweit"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 8",
+     "hinweis": "Beitrag nach Altersstufen, keine Alterungsrückstellungen genannt"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 8",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Bedingungen mit Anhang"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht im Anhang"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "dfv-zahn-premium",
+   "gesellschaft": "dfv-deutsche-familienversicherung",
+   "anbieter": "DFV",
+   "produkt": "DFV-ZahnSchutz",
+   "tarif": "ZahnSchutz Premium (90 %)",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.deutsche-familienversicherung.de/fileadmin/media/pdf/produkte/zahnzusatz/versicherungsbedingungen.pdf",
+    "dokument": "DFV Deutsche Familienversicherung AG, Versicherungsbedingungen DFV-ZahnSchutz KV_DFV_VB_0838_2507 (01.08.2025); Tarifwerte aus Anhang ZZV_DFV_VB_1039_2411 (01.11.2024, waizmanntabelle.de/download/218_1733152965.pdf)",
+    "stand": "2025-08",
+    "abgerufen": "2026-12-17"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "Inlays, Onlays, Overlays und Keramikverblendungen"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "Kunststofffüllungen, Wurzel- und Parodontosebehandlung"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.3"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.2",
+     "hinweis": "KIG 1–5; ohne GKV-Vorleistung 90 % bis 1800 € je Versicherungsfall"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.2",
+     "hinweis": "nach Unfall ohne Höchstbetrag; Krankheit nicht gesondert geregelt"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1/2.3.2",
+     "hinweis": "Funktionsanalyse, Aufbissbehelfe und Schienen"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "Knochenaufbau bei Implantaten, Anästhesie mitversichert"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3",
+     "hinweis": "bis 3,5-fach GOZ/GOÄ"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "ohne GKV-Vorleistung pauschal 30 % Abzug (nicht bei Implantaten)"
+    },
+    "ersatz_quote": {
+     "wert": 90,
+     "fundstelle": "Anhang Leistungshöhen",
+     "hinweis": "90 % der Restkosten nach GKV-Vorleistung"
+    },
+    "behandlung_quote": {
+     "wert": 90,
+     "fundstelle": "Anhang Leistungshöhen",
+     "hinweis": "90 % der Restkosten"
+    },
+    "prophylaxe_betrag": {
+     "wert": 180,
+     "fundstelle": "Anhang Leistungshöhen",
+     "hinweis": "je Kalenderjahr"
+    },
+    "anfangsbegrenzung": {
+     "wert": 6300,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 5 / Anhang Leistungshöhen",
+     "hinweis": "kumuliert 1.575/3.150/4.725/6.300 € (Jahre 1–4)"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 3",
+     "hinweis": "keine Wartezeiten"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 5",
+     "hinweis": "Unfälle 100 % ohne Begrenzung"
+    },
+    "fehlende_zaehne": {
+     "wert": false,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 6",
+     "hinweis": "bei Abschluss fehlende Zähne ausgeschlossen"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 6"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 13.2",
+     "hinweis": "Verzicht auf ordentliches Kündigungsrecht"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "hinweis": "kein Heil- und Kostenplan als Leistungsvoraussetzung geregelt"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 4",
+     "hinweis": "weltweit"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 8",
+     "hinweis": "Beitrag nach Altersstufen, keine Alterungsrückstellungen genannt"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 8",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Bedingungen mit Anhang"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht im Anhang"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "dfv-zahn-exklusiv",
+   "gesellschaft": "dfv-deutsche-familienversicherung",
+   "anbieter": "DFV",
+   "produkt": "DFV-ZahnSchutz",
+   "tarif": "ZahnSchutz Exklusiv (100 %)",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.deutsche-familienversicherung.de/fileadmin/media/pdf/produkte/zahnzusatz/versicherungsbedingungen.pdf",
+    "dokument": "DFV Deutsche Familienversicherung AG, Versicherungsbedingungen DFV-ZahnSchutz KV_DFV_VB_0838_2507 (01.08.2025); Tarifwerte aus Anhang ZZV_DFV_VB_1039_2411 (01.11.2024, waizmanntabelle.de/download/218_1733152965.pdf)",
+    "stand": "2025-08",
+    "abgerufen": "2026-12-17"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "keine Anzahlbegrenzung"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "Inlays, Onlays, Overlays und Keramikverblendungen"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "Kunststofffüllungen, Wurzel- und Parodontosebehandlung"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.3"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.2",
+     "hinweis": "KIG 1–5; ohne GKV-Vorleistung 100 % bis 2000 € je Versicherungsfall"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.2",
+     "hinweis": "nach Unfall ohne Höchstbetrag; Krankheit nicht gesondert geregelt"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1/2.3.2",
+     "hinweis": "Funktionsanalyse, Aufbissbehelfe und Schienen"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "Knochenaufbau bei Implantaten, Anästhesie mitversichert"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3",
+     "hinweis": "bis 3,5-fach GOZ/GOÄ"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 2.3.1",
+     "hinweis": "ohne GKV-Vorleistung pauschal 30 % Abzug (nicht bei Implantaten)"
+    },
+    "ersatz_quote": {
+     "wert": 100,
+     "fundstelle": "Anhang Leistungshöhen",
+     "hinweis": "100 % der Restkosten nach GKV-Vorleistung"
+    },
+    "behandlung_quote": {
+     "wert": 100,
+     "fundstelle": "Anhang Leistungshöhen",
+     "hinweis": "100 % der Restkosten"
+    },
+    "prophylaxe_betrag": {
+     "wert": 200,
+     "fundstelle": "Anhang Leistungshöhen",
+     "hinweis": "je Kalenderjahr"
+    },
+    "anfangsbegrenzung": {
+     "wert": 7000,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 5 / Anhang Leistungshöhen",
+     "hinweis": "kumuliert 1.750/3.500/5.250/7.000 € (Jahre 1–4)"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 3",
+     "hinweis": "keine Wartezeiten"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 5",
+     "hinweis": "Unfälle 100 % ohne Begrenzung"
+    },
+    "fehlende_zaehne": {
+     "wert": false,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 6",
+     "hinweis": "bei Abschluss fehlende Zähne ausgeschlossen"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 6"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 13.2",
+     "hinweis": "Verzicht auf ordentliches Kündigungsrecht"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "hinweis": "kein Heil- und Kostenplan als Leistungsvoraussetzung geregelt"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 4",
+     "hinweis": "weltweit"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 8",
+     "hinweis": "Beitrag nach Altersstufen, keine Alterungsrückstellungen genannt"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "VB DFV-ZahnSchutz Ziff. 8",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Bedingungen mit Anhang"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht im Anhang"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
