@@ -17331,6 +17331,410 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "wwk-phv",
+   "gesellschaft": "wwk-allgemeine-versicherung",
+   "anbieter": "WWK",
+   "produkt": "Privathaftpflichtversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.wwk.de/medien/dokumente/bedingungen/privathaftpflicht_bedingungen.pdf",
+    "dokument": "WWK Allgemeine Versicherungsbedingungen Privathaftpflicht (AVB PHV 2018, Fassung 01.02.2022) und Produktübersicht WWK Privathaftpflichtversicherung / plus (vertrieb.wwk.de)",
+    "stand": "02/2022",
+    "abgerufen": "2026-12-17"
+   },
+   "hinweis": "Bewertet mit der kleineren wählbaren Versicherungssumme 15 Mio. €.",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 15,
+     "fundstelle": "Produktübersicht S. 1",
+     "hinweis": "15 oder 50 Mio. € wählbar; bewertet mit 15 Mio. €"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A3"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "Produktübersicht S. 2",
+     "pruefen": true,
+     "hinweis": "kein Mindestschaden genannt"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": true,
+     "fundstelle": "Produktübersicht S. 2",
+     "hinweis": "auch bei Vorsatztaten"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.7.3"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 5000,
+     "fundstelle": "Produktübersicht S. 4"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.7.1, A1-6.7.2",
+     "hinweis": "500.000 €"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.20",
+     "hinweis": "bis 25.000 €"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "A1-6.21",
+     "hinweis": "bis 5.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "A1-6.21",
+     "hinweis": "bis 5.000 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.3",
+     "hinweis": "Wartezeit A1-2.1.3 (4), Freiwilligendienst A1-2.1.3 (3)"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-6.19",
+     "hinweis": "150 € Selbstbeteiligung"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A1-6.19.1",
+     "hinweis": "privat und beruflich"
+    },
+    "schluessel_summe": {
+     "wert": 25000,
+     "fundstelle": "Produktübersicht S. 2"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.17",
+     "hinweis": "Ausland nur Europa"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2.1"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.10.2",
+     "hinweis": "Hüten fremder Hunde, Reiten fremder Pferde"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1",
+     "hinweis": "Zweifamilienhaus nur plus"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.2",
+     "hinweis": "bis 3 einzeln vermietete Wohnräume"
+    },
+    "photovoltaik": {
+     "wert": false,
+     "fundstelle": "A1-6.3.2",
+     "hinweis": "nur mit PHV plus"
+    },
+    "vermoegensschaeden": {
+     "wert": 15000000,
+     "fundstelle": "Produktübersicht S. 1",
+     "hinweis": "bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur falls vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.6"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde",
+     "fundstelle": "A2-1.1",
+     "hinweis": "Kleingebinde bis 100 l, gesamt 1.000 l"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.11"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "fundstelle": "A1-6.22",
+     "hinweis": "Mallorca-Police"
+    },
+    "drohnen": {
+     "wert": false,
+     "fundstelle": "A1-6.14",
+     "hinweis": "nur mit PHV plus"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.13",
+     "hinweis": "eigene Segelboote bis 25 m² nur plus"
+    },
+    "ausland": {
+     "wert": 5,
+     "fundstelle": "A1-6.15",
+     "hinweis": "Europa unbegrenzt, außerhalb Europas 5 Jahre"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-2.1.9"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt; Differenzdeckung B4-10"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "B4-9",
+     "hinweis": "Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "B4-8",
+     "hinweis": "Leistungsgarantie gegenüber GDV-Musterbedingungen; Arbeitskreis nicht genannt"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A1-9",
+     "hinweis": "15 Mio. €"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "A1-10",
+     "hinweis": "bis zum nächsten Beitragsfälligkeitstermin"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B2-2",
+     "pruefen": true,
+     "hinweis": "Kündigung nach Versicherungsfall nicht ausgeschlossen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "PHV plus als Teil A4 im selben Werk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Übersicht Basis/plus"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wwk-phv-plus",
+   "gesellschaft": "wwk-allgemeine-versicherung",
+   "anbieter": "WWK",
+   "produkt": "Privathaftpflichtversicherung",
+   "tarif": "plus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wwk.de/medien/dokumente/bedingungen/privathaftpflicht_bedingungen.pdf",
+    "dokument": "WWK Allgemeine Versicherungsbedingungen Privathaftpflicht (AVB PHV 2018, Fassung 01.02.2022) und Produktübersicht WWK Privathaftpflichtversicherung / plus (vertrieb.wwk.de)",
+    "stand": "02/2022",
+    "abgerufen": "2026-12-17"
+   },
+   "hinweis": "Bewertet mit der kleineren wählbaren Versicherungssumme 15 Mio. €.",
+   "sparte": "phv",
+   "kriterien": {
+    "deckungssumme": {
+     "wert": 15,
+     "fundstelle": "Produktübersicht S. 1",
+     "hinweis": "15 oder 50 Mio. € wählbar; bewertet mit 15 Mio. €"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A3"
+    },
+    "forderungsausfall_mindestschaden": {
+     "wert": 0,
+     "fundstelle": "Produktübersicht S. 2",
+     "pruefen": true,
+     "hinweis": "kein Mindestschaden genannt"
+    },
+    "forderungsausfall_vorsatz": {
+     "wert": true,
+     "fundstelle": "Produktübersicht S. 2",
+     "hinweis": "auch bei Vorsatztaten"
+    },
+    "mietsachen_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.7.3"
+    },
+    "mietsachen_beweglich_summe": {
+     "wert": 50000,
+     "fundstelle": "Produktübersicht S. 4"
+    },
+    "mietsachen_immobilie": {
+     "wert": "wohnraum+urlaub-inventar",
+     "fundstelle": "A1-6.7.1, A1-6.7.2",
+     "hinweis": "5 Mio. €"
+    },
+    "gefaelligkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.20, A4-1.11",
+     "hinweis": "bis 50.000 €"
+    },
+    "deliktunfaehige_kinder": {
+     "wert": true,
+     "fundstelle": "A1-6.21, A4-1.12",
+     "hinweis": "bis 100.000 €"
+    },
+    "deliktunfaehige_erwachsene": {
+     "wert": true,
+     "fundstelle": "A1-6.21, A4-1.12",
+     "hinweis": "bis 100.000 €"
+    },
+    "kinder_ausbildung": {
+     "wert": "inkl-wartezeit-und-dienst",
+     "fundstelle": "A1-2.1.3",
+     "hinweis": "Wartezeit A1-2.1.3 (4), Freiwilligendienst A1-2.1.3 (3)"
+    },
+    "schluessel_privat": {
+     "wert": true,
+     "fundstelle": "A1-6.19, A4-1.10"
+    },
+    "schluessel_beruflich": {
+     "wert": true,
+     "fundstelle": "A1-6.19.1",
+     "hinweis": "privat und beruflich"
+    },
+    "schluessel_summe": {
+     "wert": 100000,
+     "fundstelle": "Produktübersicht S. 2"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "A1-6.17",
+     "hinweis": "Ausland nur Europa"
+    },
+    "ehrenamt": {
+     "wert": true,
+     "fundstelle": "A1-6.2.1"
+    },
+    "fremde_hunde_pferde": {
+     "wert": true,
+     "fundstelle": "A1-6.10.2",
+     "hinweis": "Hüten fremder Hunde, Reiten fremder Pferde"
+    },
+    "immobilie_selbstgenutzt": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1"
+    },
+    "vermietung": {
+     "wert": true,
+     "fundstelle": "A1-6.3.2",
+     "hinweis": "Einliegerwohnung, bis 2 Eigentumswohnungen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "A4-1.18",
+     "hinweis": "bis 15 kWp"
+    },
+    "vermoegensschaeden": {
+     "wert": 15000000,
+     "fundstelle": "Produktübersicht S. 1",
+     "hinweis": "bis zur Deckungssumme"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur falls vereinbart"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.6"
+    },
+    "gewaesser": {
+     "wert": "kleingebinde+tank",
+     "fundstelle": "A2-1.1, A4-1.19",
+     "hinweis": "Kleingebinde bis 100 l, gesamt 1.000 l; Heizöltank bis 15.000 l"
+    },
+    "kfz_klein": {
+     "wert": true,
+     "fundstelle": "A1-6.11"
+    },
+    "fremde_kfz": {
+     "wert": true,
+     "fundstelle": "A1-6.22, A4-1.20",
+     "hinweis": "Mallorca-Police; Falschbetankung bis 2.500 €"
+    },
+    "drohnen": {
+     "wert": true,
+     "fundstelle": "A4-1.23",
+     "hinweis": "bis 250 g"
+    },
+    "wassersport": {
+     "wert": true,
+     "fundstelle": "A1-6.13",
+     "hinweis": "eigene Segelboote bis 25 m²"
+    },
+    "ausland": {
+     "wert": 5,
+     "fundstelle": "A1-6.15",
+     "hinweis": "Europa unbegrenzt, außerhalb Europas 5 Jahre"
+    },
+    "regress_angehoerige": {
+     "wert": true,
+     "fundstelle": "A1-2.1.9"
+    },
+    "besserstellung_vorversicherer": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt; Differenzdeckung B4-10"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "B4-9",
+     "hinweis": "Update-Garantie"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "B4-8",
+     "hinweis": "Leistungsgarantie gegenüber GDV-Musterbedingungen; Arbeitskreis nicht genannt"
+    },
+    "vorsorge": {
+     "wert": "bis-deckungssumme",
+     "fundstelle": "A1-9",
+     "hinweis": "15 Mio. €"
+    },
+    "fortsetzung_tod": {
+     "wert": false,
+     "fundstelle": "A1-10",
+     "hinweis": "bis zum nächsten Beitragsfälligkeitstermin"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B2-2",
+     "pruefen": true,
+     "hinweis": "Kündigung nach Versicherungsfall nicht ausgeschlossen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "PHV plus als Teil A4 im selben Werk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "hinweis": "Übersicht Basis/plus"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
