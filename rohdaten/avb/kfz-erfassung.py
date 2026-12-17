@@ -265,7 +265,7 @@ def cos(c):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 WGVK_SRC = dict(url="https://www.wgv.de/auto-mobilitaet/fahrzeuge/autoversicherung/",
-                dokument="WGV Kfz-Versicherung BASIS/OPTIMAL: Leistungen & Tarife im Vergleich auf wgv.de (Prospekt 4000-9101.0526)", stand="2026-05", abgerufen="2026-12-16")
+                dokument="WGV Kfz-Versicherung BASIS/OPTIMAL: Leistungsvergleich auf wgv.de (Prospekt 4000-9101.0526) und AKB 05.2026 (wgv.de/docs/vertragsunterlagen/kfz.pdf)", stand="2026-05", abgerufen="2026-12-16")
 def wgvk(o):
     L = lambda a, b: b if o else a
     return {
@@ -287,14 +287,14 @@ def wgvk(o):
      "marder": (L(0, U), "Leistungsvergleich", L("Tierbiss nicht versichert", "Tierbiss inkl. Folgeschäden, keine Grenze genannt?")),
      "zubehoer": (O, None, "Verzicht auf Abzug neu für alt, keine Summe genannt"),
      "werkstattfrei": (True, "Leistungsvergleich", "Werkstattbindung nur bei Kasko SELECT (wählbar)"),
-     "abschlepp_verzicht": (O, None, "nicht angegeben"),
+     "abschlepp_verzicht": (False, "AKB 05.2026 A.2.5.2.2", "Abschleppen nur bei Fahrzeugschaden, begrenzt"),
      "fahrsicherheitstraining": (O, None, "nicht angegeben"),
      "fremdfahrer": (O, None, "nicht angegeben"),
      "rabattschutz": (False, "Leistungsvergleich", "Baustein"),
      "schutzbrief": (False, "Leistungsvergleich", "Schutzbrief möglich (Baustein)"),
      "innovationsklausel": (O, None, "nicht angegeben"),
      "besserstellung": (O, None, "nicht angegeben"),
-     "ersatzfahrzeug": (O, None, "nicht angegeben"),
+     "ersatzfahrzeug": (False, "AKB 05.2026 A.2.5.1.6 a", L("nicht versichert", "kein Mietwagen; nur Überführungs-/Zulassungskosten bis 500 €")),
      "transparenz_ein_werk": (O, None, "AKB nicht gelesen"),
      "transparenz_uebersicht": (True, None, "Leistungsvergleich BASIS/OPTIMAL auf wgv.de"),
      "transparenz_verstaendlich": ("mittel", None, None),
