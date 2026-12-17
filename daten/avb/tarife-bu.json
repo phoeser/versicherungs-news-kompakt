@@ -2892,6 +2892,177 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "interrisk-bu-xxl",
+   "gesellschaft": "interrisk-lebensversicherung",
+   "anbieter": "InterRisk",
+   "produkt": "Berufsunfähigkeitsversicherung",
+   "tarif": "XXL",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://interrisk.de/wMedia/docs/berufsunfaehigkeit-downloads/versicherungsbedingungen/B922_pdf-12.25.19.pdf",
+    "dokument": "InterRisk Lebensversicherungs-AG, Bedingungen zur Berufsunfähigkeitsversicherung XXL, Formular B922 (12.2026)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-17"
+   },
+   "sparte": "bu",
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "B922 § 3 Nr. 1"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "B922 § 3 Nr. 1/12",
+     "hinweis": "Prognose 6 Monate, Leistung ab Beginn"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "B922 § 1 Nr. 12",
+     "hinweis": "keine Meldefrist"
+    },
+    "au_klausel": {
+     "wert": true,
+     "fundstelle": "B922 § 4",
+     "hinweis": "optional: ab 4 Monaten AU mit Prognose 6 Monate, max. 36 Monatsrenten"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "B922 § 3 Nr. 13",
+     "hinweis": "Pflegebedürftigkeit gilt als BU"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "B922 § 3 Nr. 5",
+     "hinweis": "zuletzt ausgeübte Tätigkeit, ohne Frist"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "B922 Abschnitt III Nr. 2/7",
+     "hinweis": "viele Anlässe bis Alter 50, plus Karrieregarantie"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "B922 Abschnitt III Nr. 3",
+     "hinweis": "in den ersten 5 Jahren, bis Alter 40"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "B922 § 8",
+     "hinweis": "einmal bis 12 Jahre (bis 67), bei Anhebung der Regelaltersgrenze"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "B922 § 1 Nr. 24"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "B922 § 2 Nr. 1d",
+     "hinweis": "6 Monatsrenten, zweimal, max. 30.000 €; Umschulungskosten"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "B922 § 3 Nr. 3"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "B922 § 1 Nr. 1"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "Annahmegrenze, nicht in den AVB"
+    },
+    "nachversicherung_rente": {
+     "wert": 1500,
+     "fundstelle": "B922 Abschnitt III Nr. 2/4",
+     "hinweis": "je Ereignis bis 50 % der Anfangsrente, insgesamt bis 100 %; Ausbildungsbeginn bis 1.500 €"
+    },
+    "umorganisation_ma": {
+     "wert": 5,
+     "fundstelle": "B922 § 3 Nr. 10",
+     "hinweis": "Verzicht bei weniger als 5 Mitarbeitern"
+    },
+    "rente_max": {
+     "wert": 3000,
+     "fundstelle": "B922 Abschnitt III Nr. 4",
+     "hinweis": "36.000 € Jahresrente inkl. Nachversicherung; Karrieregarantie bis 6.000 € monatlich"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "B922 § 17 Nr. 3",
+     "hinweis": "Operationen nicht zumutbar"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "B922 § 9 a",
+     "hinweis": "Ausland ohne aktive Beteiligung"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "B922 § 9 f",
+     "hinweis": "Ausschluss nur ABC mit Massenwirkung"
+    },
+    "ruecktritt_frist": {
+     "wert": 3,
+     "fundstelle": "B922 § 10 Nr. 13",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "B922 § 3 Nr. 8",
+     "hinweis": "Berufswechsel vor BU nicht anzeigepflichtig"
+    },
+    "nachpruefung_fair": {
+     "wert": false,
+     "fundstelle": "B922 § 19 Nr. 1",
+     "hinweis": "kein Verzicht auf neu erworbene Fähigkeiten genannt"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "B922 § 1 Nr. 14",
+     "hinweis": "bis Entscheidung bzw. rechtskräftigem Urteil"
+    },
+    "beitragsstundung": {
+     "wert": true,
+     "fundstelle": "B922 § 11 Nr. 7",
+     "hinweis": "zinsfrei bis 36 Monate"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 12,
+     "fundstelle": "B922 § 18 Nr. 2",
+     "hinweis": "einmalig, nur in Ausnahmefällen"
+    },
+    "entscheidung_frist": {
+     "wert": true,
+     "fundstelle": "B922 § 18 Nr. 1",
+     "hinweis": "10 Arbeitstage nach vollständigen Unterlagen"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "B922 § 5",
+     "hinweis": "optional"
+    },
+    "beitragsdynamik": {
+     "wert": null,
+     "hinweis": "Abschnitt IV (planmäßige Erhöhung) noch nicht gelesen"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "B922 § 17 Nr. 2"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
