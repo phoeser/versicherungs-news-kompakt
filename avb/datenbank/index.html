@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Die offene AVB-Datenbank: Versicherungsbedingungen mit Score, frei per API und MCP – AVB-Check</title><meta name="description" content="Erste offene Datenbank für Versicherungsbedingungen in Deutschland mit Bedingungsscore: 462 Tarife, 14 Sparten, jede Regelung mit Fundstelle. Frei abrufbar als JSON und über einen MCP-Server."><meta name="theme-color" content="#0c0a16">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Versicherungs News Kompakt"><meta property="og:title" content="Die offene AVB-Datenbank: Versicherungsbedingungen mit Score, frei per API und MCP – AVB-Check"><meta property="og:description" content="Erste offene Datenbank für Versicherungsbedingungen in Deutschland mit Bedingungsscore: 462 Tarife, 14 Sparten, jede Regelung mit Fundstelle. Frei abrufbar als JSON und über einen MCP-Server."><meta property="og:image" content="https://versicherungs-news-kompakt.de/img/cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%230c0a16%22/%3E%3Cpath d=%22M8 9.5a2.5 2.5 0 0 1 2.5-2.5h11a2.5 2.5 0 0 1 2.5 2.5v9a2.5 2.5 0 0 1-2.5 2.5H15l-4.6 3.8V21a2.4 2.4 0 0 1-2.4-2.5z%22 fill=%22none%22 stroke=%22%238f6bff%22 stroke-width=%222.3%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M12 12.4h8M12 16.2h5%22 stroke=%22%23c38bff%22 stroke-width=%222.1%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2224.4%22 cy=%2224.2%22 r=%222.7%22 fill=%22%238f6bff%22 stroke=%22%230c0a16%22 stroke-width=%221.4%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../versicherer.css"><script>try{var t=localStorage.getItem('vnk-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="canonical" href="https://versicherungs-news-kompakt.de/avb/datenbank/">
+</head><body>
+<header class="top"><div class="wrap"><a class="brand" href="../../"><img src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%230c0a16%22/%3E%3Cpath d=%22M8 9.5a2.5 2.5 0 0 1 2.5-2.5h11a2.5 2.5 0 0 1 2.5 2.5v9a2.5 2.5 0 0 1-2.5 2.5H15l-4.6 3.8V21a2.4 2.4 0 0 1-2.4-2.5z%22 fill=%22none%22 stroke=%22%238f6bff%22 stroke-width=%222.3%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M12 12.4h8M12 16.2h5%22 stroke=%22%23c38bff%22 stroke-width=%222.1%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2224.4%22 cy=%2224.2%22 r=%222.7%22 fill=%22%238f6bff%22 stroke=%22%230c0a16%22 stroke-width=%221.4%22/%3E%3C/svg%3E" alt=""><span>Versicherungs News <b>Kompakt</b></span></a>
+<nav class="links"><a href="../../#meldungen">Nachrichten</a><a href="../../#folgen">Folgen</a><a href="../../versicherer/">Versicherer</a><a href="../../avb/" aria-current="page">AVB-Check</a><a href="../../#weitere-podcasts" class=hide-s>Weitere Podcasts</a></nav>
+<button class="theme" onclick="vnkTheme()" aria-label="Hell/Dunkel umschalten" title="Hell/Dunkel"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button></div></header>
+
+<main class="wrap">
+<section class="vhero">
+<p class="meta crumbs"><a href="../../">Start</a> › <a href="../">AVB-Check</a> › Offene Datenbank</p>
+<p class="kicker">AVB-Check · Offene Daten · Beta</p>
+<h1>Die offene AVB-Datenbank</h1>
+<p class="lead">Versicherungsbedingungen entscheiden im Schadenfall, aber kaum jemand liest sie. Wir lesen sie, bewerten jede Regelung nach offenen Kriterien und stellen das Ergebnis frei zur Verfügung: als Website, als JSON-Schnittstelle und über einen MCP-Server für KI-Assistenten. Nach unserer Recherche ist das die erste offene AVB-Datenbank mit Bedingungsscore in Deutschland.</p>
+<ul class="stats vstats">
+<li><b>462</b><span>Tarife bewertet</span></li>
+<li><b>89</b><span>Versicherungsgesellschaften</span></li>
+<li><b>14</b><span>Sparten</span></li>
+<li><b>418</b><span>Kriterien</span></li>
+<li><b>13.427</b><span>erfasste Regelungen</span></li>
+<li><b>353</b><span>Tarife mit Klasse</span></li>
+</ul>
+<p class="meta">Stand 16.12.2026. Die Zahlen werden bei jeder Aktualisierung automatisch neu berechnet.</p>
+</section>
+
+<h2>Was drin ist</h2>
+<div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Sparte</th><th scope="col" class="num">Tarife</th><th scope="col" class="num">mit Klasse</th><th scope="col" class="num">Kriterien</th><th scope="col">Bester Tarif</th></tr></thead><tbody>
+<tr><th scope="row"><a href="../phv/">Privathaftpflicht</a></th><td class="num" data-l="Tarife">90</td><td class="num" data-l="mit Klasse">85</td><td class="num" data-l="Kriterien">39</td><td data-l="Bester Tarif"><a href="../tarif/vhv-phv-klassik-garant-exklusiv/">VHV KLASSIK-GARANT mit EXKLUSIV</a> (97)</td></tr>
+<tr><th scope="row"><a href="../hausrat/">Hausrat</a></th><td class="num" data-l="Tarife">70</td><td class="num" data-l="mit Klasse">70</td><td class="num" data-l="Kriterien">34</td><td data-l="Bester Tarif"><a href="../tarif/interlloyd-hausrat-infinitus/">Interlloyd Infinitus</a> (93)</td></tr>
+<tr><th scope="row"><a href="../wohngebaeude/">Wohngebäude</a></th><td class="num" data-l="Tarife">54</td><td class="num" data-l="mit Klasse">53</td><td class="num" data-l="Kriterien">32</td><td data-l="Bester Tarif"><a href="../tarif/interlloyd-wohngebaeude-infinitus/">Interlloyd Infinitus</a> (93)</td></tr>
+<tr><th scope="row"><a href="../unfall/">Unfall</a></th><td class="num" data-l="Tarife">43</td><td class="num" data-l="mit Klasse">39</td><td class="num" data-l="Kriterien">32</td><td data-l="Bester Tarif"><a href="../tarif/alte-leipziger-unfall-comfort/">Alte Leipziger comfort</a> (93)</td></tr>
+<tr><th scope="row"><a href="../rechtsschutz/">Rechtsschutz</a></th><td class="num" data-l="Tarife">27</td><td class="num" data-l="mit Klasse">9</td><td class="num" data-l="Kriterien">31</td><td data-l="Bester Tarif"><a href="../tarif/arag-rechtsschutz-premium/">ARAG Premium</a> (93)</td></tr>
+<tr><th scope="row"><a href="../tierhalter/">Tierhalter-Haftpflicht</a></th><td class="num" data-l="Tarife">24</td><td class="num" data-l="mit Klasse">2</td><td class="num" data-l="Kriterien">29</td><td data-l="Bester Tarif"><a href="../tarif/uelzener-tierhalter-hund/">Uelzener Hundehalter-Haftpflicht</a> (94)</td></tr>
+<tr><th scope="row"><a href="../kfz/">Kfz</a></th><td class="num" data-l="Tarife">30</td><td class="num" data-l="mit Klasse">0</td><td class="num" data-l="Kriterien">29</td><td data-l="Bester Tarif"><a href="../tarif/verti-kfz-premium/">Verti Premium</a> (98)</td></tr>
+<tr><th scope="row"><a href="../sterbegeld/">Sterbegeld</a></th><td class="num" data-l="Tarife">19</td><td class="num" data-l="mit Klasse">8</td><td class="num" data-l="Kriterien">26</td><td data-l="Bester Tarif"><a href="../tarif/allianz-sterbegeld-bestattungsschutzbrief/">Allianz BestattungsSchutzbrief</a> (80)</td></tr>
+<tr><th scope="row"><a href="../risikoleben/">Risikoleben</a></th><td class="num" data-l="Tarife">19</td><td class="num" data-l="mit Klasse">9</td><td class="num" data-l="Kriterien">28</td><td data-l="Bester Tarif"><a href="../tarif/hannoversche-risikoleben-plus/">Hannoversche Plus</a> (79)</td></tr>
+<tr><th scope="row"><a href="../bu/">Berufsunfähigkeit</a></th><td class="num" data-l="Tarife">17</td><td class="num" data-l="mit Klasse">13</td><td class="num" data-l="Kriterien">33</td><td data-l="Bester Tarif"><a href="../tarif/alteleipziger-bu-bv10/">Alte Leipziger BV10</a> (91)</td></tr>
+<tr><th scope="row"><a href="../zahn/">Zahnzusatz</a></th><td class="num" data-l="Tarife">27</td><td class="num" data-l="mit Klasse">26</td><td class="num" data-l="Kriterien">26</td><td data-l="Bester Tarif"><a href="../tarif/arag-zahn-dent100/">ARAG Dent100</a> (90)</td></tr>
+<tr><th scope="row"><a href="../stationaer/">Krankenhauszusatz</a></th><td class="num" data-l="Tarife">13</td><td class="num" data-l="mit Klasse">13</td><td class="num" data-l="Kriterien">27</td><td data-l="Bester Tarif"><a href="../tarif/envivas-stationaer-klinikflex-max/">Envivas KlinikFlex.MAX</a> (91)</td></tr>
+<tr><th scope="row"><a href="../ambulant/">Ambulante Zusatzversicherung</a></th><td class="num" data-l="Tarife">10</td><td class="num" data-l="mit Klasse">10</td><td class="num" data-l="Kriterien">24</td><td data-l="Bester Tarif"><a href="../tarif/muenchener-verein-ambulant-172-173-178/">Münchener Verein 172 + 173 + 178</a> (80)</td></tr>
+<tr><th scope="row"><a href="../kranken/">Krankenvollversicherung</a></th><td class="num" data-l="Tarife">19</td><td class="num" data-l="mit Klasse">16</td><td class="num" data-l="Kriterien">28</td><td data-l="Bester Tarif"><a href="../tarif/signal-iduna-kranken-exklusiv-si/">SIGNAL IDUNA EXKLUSIV-SI 0</a> (84)</td></tr>
+</tbody></table></div>
+<p>Jeder Tarifeintrag enthält für jedes Kriterium die Regelung, die Punkte, die Fundstelle in den Bedingungen (Paragraf oder Ziffer), den Bedingungsstand und den Link zum Originaldokument des Versicherers. 11.245 der 13.427 erfassten Regelungen haben eine wörtliche Fundstelle, der Rest einen Hinweis, woher der Wert stammt. Wir bewerten nur aktuelle Tarife im Neugeschäft. Preise, Service und Finanzstärke zählen nicht in den Score.</p>
+
+<h2 id="methode">Methode in Kürze</h2>
+<p>Jede Sparte hat einen festen Kriterienkatalog in fünf Gruppen: Deckungsumfang, Summen und Grenzen, Ausschlüsse, Kundenfreundlichkeit und Transparenz. Jedes Kriterium bekommt 0 bis 100 Punkte, gemessen an der besten Regelung im Markt; Referenz für den Marktstandard sind die GDV-Musterbedingungen. Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert. Daraus entsteht der VNK-Bedingungsscore von 0 bis 100 mit den Klassen Top, Stark, Gut, Solide und Basis. Eine Klasse gibt es erst, wenn mindestens 90 % der gewichteten Kriterien erfasst sind. Die ausführliche Methode steht auf der <a href="../#methode">AVB-Check-Startseite</a>, die Kataloge mit allen Gewichten liegen offen im <a href="https://github.com/phoeser/versicherungs-news-kompakt/tree/main/daten/avb">Repository</a>.</p>
+
+<h2 id="api">Offene Schnittstelle (JSON)</h2>
+<p>Die gesamte Datenbank ist eine einzige JSON-Datei, ohne Anmeldung und ohne Schlüssel abrufbar:</p>
+<pre class="code"><code>GET https://versicherungs-news-kompakt.de/daten/avb.json</code></pre>
+<p>Die Datei wird von GitHub Pages ausgeliefert und darf auch direkt aus dem Browser anderer Websites geladen werden (CORS offen). Aufbau:</p>
+<div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Feld</th><th scope="col">Inhalt</th></tr></thead><tbody>
+<tr><th scope="row"><code>stand</code></th><td data-l="Inhalt">Datum der jüngsten Erfassung</td></tr>
+<tr><th scope="row"><code>kennzahlen</code></th><td data-l="Inhalt">Zähler wie auf dieser Seite (Tarife, Gesellschaften, Sparten, Kriterien, erfasste Regelungen)</td></tr>
+<tr><th scope="row"><code>lizenz</code></th><td data-l="Inhalt">Lizenz und gewünschte Quellenangabe</td></tr>
+<tr><th scope="row"><code>sparten[]</code></th><td data-l="Inhalt">je Sparte <code>id</code>, <code>name</code>, <code>katalog_version</code>, <code>gruppen</code> (mit Anteil am Score), <code>klassen</code>, <code>regeln</code>, <code>kriterien</code> (Katalog) und <code>tarife</code></td></tr>
+<tr><th scope="row"><code>sparten[].tarife[]</code></th><td data-l="Inhalt"><code>id</code>, <code>anbieter</code>, <code>tarif</code>, <code>gesellschaft</code>, <code>stufe</code>, <code>bewertung</code> (score, klasse, vorlaeufig, abdeckung, Gruppenwerte), <code>rang</code>, <code>rang_von</code>, <code>seite</code>, <code>quelle</code> (Dokument, Stand, Link) und <code>kriterien</code></td></tr>
+<tr><th scope="row"><code>…kriterien.&lt;id&gt;</code></th><td data-l="Inhalt"><code>wert</code> (Zahl, ja/nein oder Stufe; <code>null</code> = noch nicht erfasst), <code>fundstelle</code>, <code>hinweis</code>, bei Bedarf <code>entfaellt</code></td></tr>
+<tr><th scope="row"><code>anbieter[]</code></th><td data-l="Inhalt">Anbieter-Score je Versicherer: <code>rang</code>, <code>score</code>, <code>klasse</code>, <code>einstieg_score</code>, <code>sparten</code> mit Spitzen- und Einstiegstarif</td></tr>
+</tbody></table></div>
+<p>Beispiel für einen Tarifeintrag (gekürzt):</p>
+<pre class="code"><code>{
+  &quot;id&quot;: &quot;vhv-phv-klassik-garant-exklusiv&quot;,
+  &quot;anbieter&quot;: &quot;VHV&quot;,
+  &quot;tarif&quot;: &quot;KLASSIK-GARANT mit EXKLUSIV&quot;,
+  &quot;gesellschaft&quot;: &quot;vhv-allgemeine-versicherung&quot;,
+  &quot;stufe&quot;: &quot;premium&quot;,
+  &quot;bewertung&quot;: {
+    &quot;score&quot;: 97,
+    &quot;klasse&quot;: &quot;Top&quot;,
+    &quot;vorlaeufig&quot;: false,
+    &quot;abdeckung&quot;: 100
+  },
+  &quot;rang&quot;: 1,
+  &quot;rang_von&quot;: 90,
+  &quot;seite&quot;: &quot;https://versicherungs-news-kompakt.de/avb/tarif/vhv-phv-klassik-garant-exklusiv/&quot;,
+  &quot;kriterien&quot;: {
+    &quot;deckungssumme&quot;: {
+      &quot;wert&quot;: 50,
+      &quot;fundstelle&quot;: &quot;Produktübersicht&quot;,
+      &quot;hinweis&quot;: &quot;Personenschäden je Person max. 15 Mio. €&quot;
+    }
+  }
+}</code></pre>
+<p>Beispiel in JavaScript:</p>
+<pre class="code"><code>const r = await fetch(&#39;https://versicherungs-news-kompakt.de/daten/avb.json&#39;);
+const db = await r.json();
+const phv = db.sparten.find(s =&gt; s.id === &#39;phv&#39;);
+console.log(phv.tarife.slice(0, 5).map(t =&gt; `${t.rang}. ${t.anbieter} ${t.tarif}: ${t.bewertung.score}`));</code></pre>
+
+<h2 id="mcp">MCP-Server für KI-Assistenten</h2>
+<p>Über das Model Context Protocol (MCP) können KI-Assistenten wie Claude die Datenbank direkt abfragen, etwa „Welche Hausrat-Tarife ersetzen Fahrraddiebstahl rund um die Uhr?“ oder „Vergleiche HUK Classic und ADAC Exklusiv in der Privathaftpflicht“. Der Server ist öffentlich, nur lesend und braucht keine Anmeldung.</p>
+<pre class="code"><code>https://mcp.versicherungs-news-kompakt.de/mcp</code></pre>
+<ul>
+<li><b>Claude.ai und Claude Desktop:</b> Einstellungen › Konnektoren › Eigenen Konnektor hinzufügen › URL oben eintragen.</li>
+<li><b>Claude Code:</b> <code>/plugin marketplace add phoeser/versicherungs-news-kompakt-plugin</code>, danach <code>/plugin install versicherungs-news-kompakt@versicherungs-news-kompakt</code>.</li>
+<li><b>Gemini CLI:</b> <code>gemini extensions install https://github.com/phoeser/versicherungs-news-kompakt-plugin</code></li>
+<li><b>Andere MCP-Clients:</b> Streamable-HTTP-Transport mit der URL oben.</li>
+</ul>
+<div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Werkzeug</th><th scope="col">Wofür</th></tr></thead><tbody>
+<tr><th scope="row"><code>vnk_avb_sparten</code></th><td data-l="Wofür">Überblick: Sparten, Tarifzahl, Gewichte, Klassen und beste Tarife je Sparte</td></tr>
+<tr><th scope="row"><code>vnk_avb_kriterien</code></th><td data-l="Wofür">Kriterienkatalog einer Sparte mit Gruppen, Gewichten und Punkteregeln</td></tr>
+<tr><th scope="row"><code>vnk_avb_tarif</code></th><td data-l="Wofür">Ein Tarif mit Score, Klasse, Rang und jeder Regelung samt Fundstelle</td></tr>
+<tr><th scope="row"><code>vnk_avb_suche</code></th><td data-l="Wofür">Tarife nach Anbieter, Mindestscore, Klasse und erfüllten Kriterien filtern</td></tr>
+<tr><th scope="row"><code>vnk_avb_vergleich</code></th><td data-l="Wofür">Zwei bis vier Tarife Kriterium für Kriterium nebeneinander</td></tr>
+<tr><th scope="row"><code>vnk_avb_rangliste</code></th><td data-l="Wofür">Rangliste einer Sparte, auch nach Gruppe oder Tarifstufe</td></tr>
+<tr><th scope="row"><code>vnk_avb_anbieter</code></th><td data-l="Wofür">Anbieter-Score: Bedingungsstärke je Versicherer über alle Sparten</td></tr>
+</tbody></table></div>
+<p class="meta">Derselbe Server liefert auch die Versicherer-Datenbank (Kennzahlen, Solvenz, Beschwerden, Ranglisten). Plugin und Doku: <a href="https://github.com/phoeser/versicherungs-news-kompakt-plugin">GitHub</a>.</p>
+
+<h2 id="lizenz">Lizenz und Quellenangabe</h2>
+<p>Unsere Auswertungen (Scores, Klassen, Ranglisten, erfasste Werte und Kriterienkataloge) stehen unter der Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>. Sie dürfen sie für eigene Vergleiche, Artikel, Studien, Apps und Beratungstools nutzen, auch gewerblich, wenn Sie die Quelle nennen:</p>
+<pre class="code"><code>Quelle: AVB-Check von Versicherungs News Kompakt (versicherungs-news-kompakt.de/avb/)</code></pre>
+<p>Die Bedingungstexte selbst gehören den Versicherern. Wir veröffentlichen sie nicht, sondern verlinken das Originaldokument und zitieren nur kurze Fundstellen. Die Daten sind Information und keine Versicherungsberatung; maßgeblich ist immer das Bedingungswerk des Versicherers in der vereinbarten Fassung.</p>
+
+<h2>Mitmachen und Fehler melden</h2>
+<p>Die Datenbank wächst laufend, Sparte für Sparte. Sie haben eine Regelung gefunden, die wir falsch erfasst haben, oder kennen aktuelle Bedingungen eines Tarifs, der noch fehlt? Schreiben Sie uns über das <a href="../../impressum/">Impressum</a>. Korrekturen erscheinen mit Datum, die Änderungen sind im <a href="https://github.com/phoeser/versicherungs-news-kompakt/commits/main/daten/avb">Repository</a> nachvollziehbar.</p>
+<p class="meta vfoot">Der VNK-Bedingungsscore bewertet nur die Versicherungsbedingungen, nicht Preis, Service oder Finanzstärke. Er ersetzt keine individuelle Beratung. Maßgeblich sind allein die Originalbedingungen des Versicherers.</p>
+</main>
+<footer><div class="wrap"><div class="cols">
+<div><a class="brand" href="../../" style="margin-bottom:10px"><span>Versicherungs News <b>Kompakt</b></span></a><p style="margin:8px 0 0;max-width:38ch">Die Nachrichten der Versicherungswirtschaft, dienstags und freitags als Podcast, dazu das Portal. Jede Meldung mit Quelle.</p></div>
+<div><h4>Entdecken</h4><ul><li><a href="../../#meldungen">Nachrichten</a></li><li><a href="../../#folgen">Folgen</a></li><li><a href="../../versicherer/">Versicherer-Datenbank</a></li><li><a href="../../avb/">AVB-Check</a></li><li><a href="../../daten/versicherer.json">Rohdaten als JSON</a></li></ul></div>
+<div><h4>Rechtliches</h4><ul><li><a href="../../impressum/">Impressum</a></li><li><a href="../../datenschutz/">Datenschutz</a></li></ul></div>
+</div><div class="copy">© 2026 Paul Höser · Versicherungs News Kompakt</div></div></footer>
+<script>function vnkTheme(){var r=document.documentElement,n=(r.getAttribute('data-theme')||'dark')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('vnk-theme',n)}catch(e){}}</script>
+</body></html>
