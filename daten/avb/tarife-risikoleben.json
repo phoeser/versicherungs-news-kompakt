@@ -2765,6 +2765,156 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "verti-risikoleben-premium",
+   "gesellschaft": "verti-versicherung",
+   "anbieter": "Verti",
+   "produkt": "Risikolebensversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.verti.de/info/b2b/download/RLV_Premium_AVB.pdf",
+    "dokument": "Verti Versicherung AG, Allgemeine Versicherungsbedingungen Risikolebensversicherung Premium DE/TL/TC/0001/0718",
+    "stand": "2018-07",
+    "abgerufen": "2026-12-17"
+   },
+   "sparte": "risikoleben",
+   "kriterien": {
+    "vorgezogene_leistung": {
+     "wert": true,
+     "fundstelle": "AVB RLV Premium § 4 Abs. 2/6",
+     "hinweis": "Lebenserwartung unter 12 Monaten"
+    },
+    "nachversicherung_ereignis": {
+     "wert": true,
+     "fundstelle": "AVB RLV Premium § 11 Abs. 1"
+    },
+    "nachversicherung_ohne_anlass": {
+     "wert": true,
+     "fundstelle": "AVB RLV Premium § 11 Abs. 7–8",
+     "hinweis": "einmal in den ersten 3 Jahren, max. 20 % bzw. 30.000 €"
+    },
+    "verlaengerung_ohne_gp": {
+     "wert": true,
+     "fundstelle": "AVB RLV Premium § 25 Abs. 4",
+     "hinweis": "einmal in den ersten 5 Jahren, max. 15 Jahre, bis Alter 75"
+    },
+    "umtausch": {
+     "wert": false,
+     "fundstelle": "AVB RLV Premium § 1 Abs. 4",
+     "hinweis": "nur Wechsel der Deckungsart, kein Umtausch in Kapitalversicherung"
+    },
+    "sofortschutz": {
+     "wert": false,
+     "fundstelle": "AVB RLV Premium § 6 Abs. 1",
+     "hinweis": "Schutz erst ab Versicherungsbeginn"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "AVB RLV Premium § 2",
+     "hinweis": "keine räumliche Begrenzung des Todesfallschutzes; Abschluss nur mit Wohnsitz in Deutschland"
+    },
+    "summe_fallend_waehlbar": {
+     "wert": true,
+     "fundstelle": "AVB RLV Premium § 1 Abs. 4",
+     "hinweis": "gleichbleibend, fallend oder steigend"
+    },
+    "verbundene_leben": {
+     "wert": false,
+     "fundstelle": "AVB RLV Premium § 1 Abs. 5",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "hoechstsumme": {
+     "wert": 5000000,
+     "fundstelle": "AVB RLV Premium § 1 Abs. 3",
+     "hinweis": "Höchstsumme laut Tarif"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": 75,
+     "fundstelle": "AVB RLV Premium § 25 Abs. 4",
+     "hinweis": "bei Verlängerung"
+    },
+    "nachversicherung_summe": {
+     "wert": 30000,
+     "fundstelle": "AVB RLV Premium § 11 Abs. 1/4",
+     "hinweis": "insgesamt 100.000 €, max. 50 % der Ursprungssumme"
+    },
+    "laufzeit_max": {
+     "wert": 35,
+     "fundstelle": "AVB RLV Premium § 25 Abs. 4",
+     "hinweis": "inkl. Verlängerung"
+    },
+    "suizid_karenz": {
+     "wert": 36,
+     "fundstelle": "AVB RLV Premium § 2"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB RLV Premium § 2",
+     "hinweis": "Ausland ohne aktive Beteiligung"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "AVB RLV Premium § 2",
+     "hinweis": "Ausschluss nur ABC-Einsatz mit Massenwirkung"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "AVB RLV Premium § 21 Abs. 15",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "AVB RLV Premium § 13",
+     "hinweis": "keine Gefahrerhöhungsregel; Rauchen über Tarifwahl"
+    },
+    "beitragsstundung": {
+     "wert": false,
+     "fundstelle": "AVB RLV Premium",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "verzicht_163": {
+     "wert": true,
+     "fundstelle": "AVB RLV Premium § 18 Abs. 3",
+     "hinweis": "Beitragsanpassung nach § 163 VVG ausgeschlossen"
+    },
+    "raucher_umstellung": {
+     "wert": true,
+     "fundstelle": "AVB RLV Premium § 13 Abs. 3",
+     "hinweis": "nach 12 Monaten Rauchfreiheit"
+    },
+    "auszahlung_schnell": {
+     "wert": false,
+     "fundstelle": "AVB RLV Premium § 14 Abs. 2/6",
+     "hinweis": "keine Frist, Erbnachweis ohne Bezugsrecht"
+    },
+    "beitragsdynamik": {
+     "wert": true,
+     "fundstelle": "AVB RLV Premium § 12",
+     "hinweis": "3 % jährlich ohne Gesundheitsprüfung"
+    },
+    "kinder_option": {
+     "wert": true,
+     "fundstelle": "AVB RLV Premium § 5",
+     "hinweis": "5.000 € bei Tod eines mitversicherten Kindes"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

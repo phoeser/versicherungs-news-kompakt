@@ -290,6 +290,36 @@ def han(plus):
      kinder_option=(plus, P + " § 2 Abs. 4", "Kinder-Bonus 20 %, max. 100.000 €, plus Extra-Kindergeld" if plus else "Geburt nur als Nachversicherungsanlass"),
      transparenz_ein_werk=(True, None, "ein Bedingungswerk für alle Linien"), transparenz_uebersicht=(True, None, "Produktübersicht Basis/Plus/Exklusiv"))
 
+VER_SRC = dict(url="https://www.verti.de/info/b2b/download/RLV_Premium_AVB.pdf", dokument="Verti Versicherung AG, Allgemeine Versicherungsbedingungen Risikolebensversicherung Premium DE/TL/TC/0001/0718", stand="2018-07", abgerufen="2026-12-17")
+
+def ver():
+    P = "AVB RLV Premium"
+    return basis(
+     vorgezogene_leistung=(True, P + " § 4 Abs. 2/6", "Lebenserwartung unter 12 Monaten"),
+     nachversicherung_ereignis=(True, P + " § 11 Abs. 1", None),
+     nachversicherung_summe=(30000, P + " § 11 Abs. 1/4", "insgesamt 100.000 €, max. 50 % der Ursprungssumme"),
+     nachversicherung_ohne_anlass=(True, P + " § 11 Abs. 7–8", "einmal in den ersten 3 Jahren, max. 20 % bzw. 30.000 €"),
+     verlaengerung_ohne_gp=(True, P + " § 25 Abs. 4", "einmal in den ersten 5 Jahren, max. 15 Jahre, bis Alter 75"),
+     umtausch=(False, P + " § 1 Abs. 4", "nur Wechsel der Deckungsart, kein Umtausch in Kapitalversicherung"),
+     sofortschutz=(False, P + " § 6 Abs. 1", "Schutz erst ab Versicherungsbeginn"),
+     weltweit=(True, P + " § 2", "keine räumliche Begrenzung des Todesfallschutzes; Abschluss nur mit Wohnsitz in Deutschland"),
+     summe_fallend_waehlbar=(True, P + " § 1 Abs. 4", "gleichbleibend, fallend oder steigend"),
+     verbundene_leben=(False, P + " § 1 Abs. 5", NG),
+     hoechstsumme=(5000000, P + " § 1 Abs. 3", "Höchstsumme laut Tarif"),
+     laufzeit_max=(35, P + " § 25 Abs. 4", "inkl. Verlängerung"), endalter=(75, P + " § 25 Abs. 4", "bei Verlängerung"),
+     suizid_karenz=(36, P + " § 2", None),
+     krieg_passiv=(True, P + " § 2", "Ausland ohne aktive Beteiligung"),
+     terror=(True, P + " § 2", "Ausschluss nur ABC-Einsatz mit Massenwirkung"),
+     ruecktritt_frist=(5, P + " § 21 Abs. 15", "10 Jahre bei Vorsatz/Arglist"),
+     keine_gefahrerhoehung=(True, P + " § 13", "keine Gefahrerhöhungsregel; Rauchen über Tarifwahl"),
+     beitragsstundung=(False, P, NG),
+     verzicht_163=(True, P + " § 18 Abs. 3", "Beitragsanpassung nach § 163 VVG ausgeschlossen"),
+     raucher_umstellung=(True, P + " § 13 Abs. 3", "nach 12 Monaten Rauchfreiheit"),
+     auszahlung_schnell=(False, P + " § 14 Abs. 2/6", "keine Frist, Erbnachweis ohne Bezugsrecht"),
+     beitragsdynamik=(True, P + " § 12", "3 % jährlich ohne Gesundheitsprüfung"),
+     kinder_option=(True, P + " § 5", "5.000 € bei Tod eines mitversicherten Kindes"),
+     transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
+
 TARIFE = [
  T(id="cosmosdirekt-risikoleben-basis", gesellschaft="cosmos-leben", anbieter="CosmosDirekt", produkt="Risikolebensversicherung", tarif="Basis", stufe="basis", quelle=COS_SRC, k=cos("basis")),
  T(id="cosmosdirekt-risikoleben-comfort", gesellschaft="cosmos-leben", anbieter="CosmosDirekt", produkt="Risikolebensversicherung", tarif="Comfort", stufe="komfort", quelle=COS_SRC, k=cos("comfort")),
@@ -310,6 +340,7 @@ TARIFE = [
  T(id="interrisk-risikoleben-xxl-plus", gesellschaft="interrisk-lebensversicherung", anbieter="InterRisk", produkt="Risikolebensversicherung", tarif="XXL plus", stufe="premium", quelle=IR_SRC, k=ir()),
  T(id="hannoversche-risikoleben-basis", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Risikolebensversicherung", tarif="Basis", stufe="basis", quelle=HAN_SRC, k=han(False)),
  T(id="hannoversche-risikoleben-plus", gesellschaft="hannoversche-lv-ag", anbieter="Hannoversche", produkt="Risikolebensversicherung", tarif="Plus", stufe="komfort", quelle=HAN_SRC, k=han(True)),
+ T(id="verti-risikoleben-premium", gesellschaft="verti-versicherung", anbieter="Verti", produkt="Risikolebensversicherung", tarif="Premium", stufe="premium", quelle=VER_SRC, k=ver()),
 ]
 
 def wandle(k):
