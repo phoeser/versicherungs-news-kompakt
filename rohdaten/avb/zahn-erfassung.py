@@ -536,6 +536,38 @@ def dfv(q):
      beitragsfrei_bei_kind=(False, P + " 8", NG),
      transparenz_ein_werk=(True, None, "Bedingungen mit Anhang"), transparenz_uebersicht=(True, None, "Leistungsübersicht im Anhang"))
 
+DAD_SRC = dict(url="https://www.da-direkt.de/-/media/Project/DADirekt/Website/dateien-pdf/Versicherungen-PDS/Zahnzusatz/DA-Direkt-Zahnschutz_AZB_Tarifblatt-V3-NL.pdf",
+               dokument="DA Deutsche Allgemeine Versicherung AG, DA Direkt Zahnschutz: Allgemeine Zahnschutz-Bedingungen AZB (01.10.2019) mit Tarifblatt (01.03.2025)", stand="2025-03", abgerufen="2026-12-17")
+def dad(t):
+    P = "AZB Ziff."; TB = "Tarifblatt"
+    q, pzr, kum = {"Komfort": (75, 150, 3000), "Premium": (90, 180, 4400), "Premium Plus": (100, 200, 6000)}[t]
+    netz = {"Komfort": "90", "Premium": "100", "Premium Plus": "100"}[t]
+    return basis(
+     implantate=(True, P + " 3.5", "keine Anzahlbegrenzung genannt"),
+     inlays=(True, P + " 3.5", "Inlays; Verblendungen bis Zahn 8, Veneers bei medizinischer Notwendigkeit"),
+     zahnbehandlung=(True, TB, f"zahnerhaltende Maßnahmen mit {q} %"),
+     prophylaxe=(True, TB, "bis 2 PZR je Jahr, im Zahnarztnetzwerk ohne Betragsgrenze"),
+     kfo_kinder=(t != "Komfort", TB, "keine KFO-Leistung" if t == "Komfort" else f"{q} % (ohne GKV-Pflicht bis {1800 if q == 90 else 2000} €)"),
+     kfo_erwachsene=(True, P + " 3.6 / " + TB, "nach Unfall 100 %"),
+     funktionsanalyse=(True, P + " 3.5", "Funktionsanalyse und Aufbissschienen"),
+     knochenaufbau=(True, P + " 3.5/3.7", "Knochenaufbau implantologisch; Narkose im Umfang der Maßnahme"),
+     goz_hoechstsatz=(False, P + " 3.2", "bis zu den Höchstsätzen GOZ/GOÄ"),
+     ohne_gkv_vorleistung=(True, P + " 3.1", "ohne GKV-Vorleistung pauschal 35 % angerechnet"),
+     ersatz_quote=(q, TB, f"{q} % inkl. GKV außerhalb des Zahnarztnetzwerks, im Netzwerk {netz} %"),
+     behandlung_quote=(q, TB, f"außerhalb Netzwerk; im Netzwerk {netz} %"),
+     prophylaxe_betrag=(pzr, TB, f"außerhalb Netzwerk {pzr} € je Jahr (2 × {pzr//2} €)"),
+     anfangsbegrenzung=(kum, TB, f"kumuliert {kum//4:,}/{kum//2:,}/{kum*3//4:,}/{kum:,} € (Jahre 1–4)".replace(",", ".")),
+     wartezeit=(0, TB, "keine Wartezeit"),
+     unfall_ohne_grenze=(True, TB, "Unfall 100 %, Zahnstaffel entfällt"),
+     fehlende_zaehne=(False, TB, "vor Vertragsbeginn fehlende, nicht ersetzte Zähne ausgeschlossen"),
+     laufende_behandlung_info=(True, P + " 6.1", None),
+     kuendigungsverzicht=(True, P + " 5.6", "Verzicht auf ordentliches Kündigungsrecht"),
+     kein_hkp_zwang=(True, P + " 3.3", "Heil- und Kostenplan nur empfohlen, keine Kürzung"),
+     ausland=(True, P + " 1.3", "weltweit, Leistung im Umfang wie in Deutschland"),
+     altersrueckstellungen=(False, P + " 8.1", "Schadenversicherung, Beitrag nach Altersstufen"),
+     beitragsfrei_bei_kind=(False, P + " 5.4", "beitragsfreie Kindermitversicherung nur für Unfallbehandlung"),
+     transparenz_ein_werk=(True, None, "AZB und Tarifblatt in einem Dokument"), transparenz_uebersicht=(True, None, "Tarifblatt mit Leistungstabelle"))
+
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
  T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
@@ -570,6 +602,9 @@ TARIFE = [
  T(id="dfv-zahn-komfort", gesellschaft="dfv-deutsche-familienversicherung", anbieter="DFV", produkt="DFV-ZahnSchutz", tarif="ZahnSchutz Komfort (70 %)", stufe="basis", quelle=DFV_SRC, k=dfv(70)),
  T(id="dfv-zahn-premium", gesellschaft="dfv-deutsche-familienversicherung", anbieter="DFV", produkt="DFV-ZahnSchutz", tarif="ZahnSchutz Premium (90 %)", stufe="komfort", quelle=DFV_SRC, k=dfv(90)),
  T(id="dfv-zahn-exklusiv", gesellschaft="dfv-deutsche-familienversicherung", anbieter="DFV", produkt="DFV-ZahnSchutz", tarif="ZahnSchutz Exklusiv (100 %)", stufe="premium", quelle=DFV_SRC, k=dfv(100)),
+ T(id="da-direkt-zahn-komfort", gesellschaft="da-deutsche-allgemeine-versicherung", anbieter="DA Direkt", produkt="Zahnschutz", tarif="Zahnschutz Komfort", stufe="basis", quelle=DAD_SRC, k=dad("Komfort")),
+ T(id="da-direkt-zahn-premium", gesellschaft="da-deutsche-allgemeine-versicherung", anbieter="DA Direkt", produkt="Zahnschutz", tarif="Zahnschutz Premium", stufe="komfort", quelle=DAD_SRC, k=dad("Premium")),
+ T(id="da-direkt-zahn-premium-plus", gesellschaft="da-deutsche-allgemeine-versicherung", anbieter="DA Direkt", produkt="Zahnschutz", tarif="Zahnschutz Premium Plus", stufe="premium", quelle=DAD_SRC, k=dad("Premium Plus")),
 ]
 
 def wandle(k):
