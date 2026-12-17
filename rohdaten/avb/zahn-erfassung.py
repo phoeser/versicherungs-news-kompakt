@@ -475,6 +475,37 @@ def dkv():
      beitragsfrei_bei_kind=(False, None, NG),
      transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+ERGO_SRC = dict(url="https://www.waizmanntabelle.de/download/407_1707485959.pdf",
+               dokument="ERGO Krankenversicherung AG, Zahnzusatz ohne Gesundheitsfragen: Versicherungsbedingungen Dental-Schutz DS75/DS90/DS100 und Dental-Vorsorge DVB/DVE (07/2022), Kundeninformation 12/2023", stand="2022-07", abgerufen="2026-12-17")
+def ergo(q):
+    P = "AVB DS Ziff."; V = "AVB DVB/DVE Ziff."
+    kum = {75: 2000, 90: 3000, 100: 4000}[q]
+    return basis(
+     implantate=(True, P + " 1.1", "Implantate und implantatgetragener Zahnersatz, keine Anzahlbegrenzung genannt"),
+     inlays=(True, P + " 1.1", "Inlays/Onlays als Zahnersatz, Verblendungen bis Zahn 8"),
+     zahnbehandlung=(True, V + " 1.1", "über Dental-Vorsorge DVB: Kunststofffüllungen, Wurzel- und Parodontosebehandlung 100 %"),
+     prophylaxe=(True, V + " 1.1", "DVB: eine Individualprophylaxe je Versicherungsjahr" + ("; DVE: weitere Prophylaxe" if q == 100 else "")),
+     kfo_kinder=(True, V + " 1.1", "DVB: 100 % bis 1.000 € je Vertragslaufzeit (Beginn vor 18), Jahre 1–3 begrenzt" + ("; DVE weitere 1.000 €" if q == 100 else "")),
+     kfo_erwachsene=(True, V + " 1.1", "nur nach Unfall"),
+     funktionsanalyse=(True, V + " 1.1", "DVB: Funktionsanalyse und Knirscherschienen"),
+     knochenaufbau=(True, P + " 1.1", "Knochenaufbau im Zusammenhang mit Zahnersatz; Narkose bei notwendiger Behandlung"),
+     goz_hoechstsatz=(q == 100, P + " 1.1", "DS100/DVE bis 5,0-fach" if q == 100 else "bis zu den Gebührenhöchstsätzen"),
+     ohne_gkv_vorleistung=(True, P + " 1.1", "ohne GKV-Leistung werden pauschal 35 % als Vorleistung angerechnet"),
+     ersatz_quote=(q, P + " 1.1", f"{q} % inkl. GKV-Vorleistung" + ("; Regelversorgung und Unfall 100 %" if q == 75 else "")),
+     behandlung_quote=(100, V + " 1.1", "über DVB"),
+     prophylaxe_betrag=(O, V + " 1.1", "kein Eurobetrag, eine Maßnahme je Versicherungsjahr"),
+     anfangsbegrenzung=(kum, P + " 1.1", "kumuliert bis Jahr 4: DS75 2.000 €, Zusatztarife DS90/DS100 je 1.000 € (250 € je Jahr); Summe der Bausteine, Unfälle ausgenommen"),
+     wartezeit=(0, P + " 1.1", "keine Wartezeit; nur nach Vertragsschluss erstmals angeratene Maßnahmen"),
+     unfall_ohne_grenze=(True, P + " 1.1", "100 %, Begrenzungen entfallen"),
+     fehlende_zaehne=(False, "AVB DS, Leistungsausschlüsse", "bei Vertragsschluss fehlende, nicht ersetzte Zähne nicht versichert"),
+     laufende_behandlung_info=(True, "AVB DS, Leistungsausschlüsse", "angeratene oder begonnene Behandlungen ausgeschlossen"),
+     kuendigungsverzicht=(True, P + " 7.6", "Verzicht auf ordentliches Kündigungsrecht"),
+     kein_hkp_zwang=(True, P + " 2.6", "keine Kürzung wegen fehlendem Heil- und Kostenplan geregelt"),
+     ausland=(True, P + " 1.4", "vorübergehend EU, EWR, Schweiz"),
+     altersrueckstellungen=(False, "AVB DS, Anhang Beiträge", "keine Alterungsrückstellungen, Altersgruppen"),
+     beitragsfrei_bei_kind=(False, "AVB DS, Anhang Beiträge", "Kinder zahlen Beitrag ihrer Altersgruppe"),
+     transparenz_ein_werk=(False, None, "zwei Bedingungswerke (Dental-Schutz und Dental-Vorsorge)"), transparenz_uebersicht=(True, None, "Informationsblätter je Tarif"))
+
 TARIFE = [
  T(id="universa-zahn-unident-top-75", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 75", stufe="basis", quelle=UNI_SRC, k=uni(75)),
  T(id="universa-zahn-unident-top-90", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="uni-dent|Top", tarif="uni-dent|Top 90", stufe="komfort", quelle=UNI_SRC, k=uni(90)),
@@ -503,6 +534,9 @@ TARIFE = [
  T(id="huk-zahn-zz-pro90", gesellschaft="huk-coburg-kranken", anbieter="HUK-COBURG", produkt="Zahn-Zusatzversicherung", tarif="ZZ Pro90", stufe="premium", quelle=HUKZ_SRC, k=hukz()),
  T(id="continentale-zahn-cezp", gesellschaft="continentale-kranken", anbieter="Continentale", produkt="Zahnzusatz CEZP", tarif="CEZP-U", stufe="premium", quelle=CONT_SRC, k=cont()),
  T(id="dkv-zahn-kombimed-z90", gesellschaft="dkv-deutsche-krankenversicherung", anbieter="DKV", produkt="KombiMed Zahn", tarif="Z90", stufe="premium", quelle=DKV_SRC, k=dkv()),
+ T(id="ergo-zahn-ds75-dvb", gesellschaft="ergo-kranken", anbieter="ERGO", produkt="Dental-Schutz + Dental-Vorsorge", tarif="DS75 + DVB", stufe="basis", quelle=ERGO_SRC, k=ergo(75)),
+ T(id="ergo-zahn-ds90-dvb", gesellschaft="ergo-kranken", anbieter="ERGO", produkt="Dental-Schutz + Dental-Vorsorge", tarif="DS75 + DS90 + DVB", stufe="komfort", quelle=ERGO_SRC, k=ergo(90)),
+ T(id="ergo-zahn-ds100-dvb-dve", gesellschaft="ergo-kranken", anbieter="ERGO", produkt="Dental-Schutz + Dental-Vorsorge", tarif="DS75 + DS90 + DS100 + DVB + DVE", stufe="premium", quelle=ERGO_SRC, k=ergo(100)),
 ]
 
 def wandle(k):
