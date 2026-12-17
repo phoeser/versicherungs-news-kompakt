@@ -4616,6 +4616,432 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "da-direkt-zahn-komfort",
+   "gesellschaft": "da-deutsche-allgemeine-versicherung",
+   "anbieter": "DA Direkt",
+   "produkt": "Zahnschutz",
+   "tarif": "Zahnschutz Komfort",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.da-direkt.de/-/media/Project/DADirekt/Website/dateien-pdf/Versicherungen-PDS/Zahnzusatz/DA-Direkt-Zahnschutz_AZB_Tarifblatt-V3-NL.pdf",
+    "dokument": "DA Deutsche Allgemeine Versicherung AG, DA Direkt Zahnschutz: Allgemeine Zahnschutz-Bedingungen AZB (01.10.2019) mit Tarifblatt (01.03.2025)",
+    "stand": "2025-03",
+    "abgerufen": "2026-12-17"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.5",
+     "hinweis": "keine Anzahlbegrenzung genannt"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.5",
+     "hinweis": "Inlays; Verblendungen bis Zahn 8, Veneers bei medizinischer Notwendigkeit"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "zahnerhaltende Maßnahmen mit 75 %"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "bis 2 PZR je Jahr, im Zahnarztnetzwerk ohne Betragsgrenze"
+    },
+    "kfo_kinder": {
+     "wert": false,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "keine KFO-Leistung"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.6 / Tarifblatt",
+     "hinweis": "nach Unfall 100 %"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.5",
+     "hinweis": "Funktionsanalyse und Aufbissschienen"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.5/3.7",
+     "hinweis": "Knochenaufbau implantologisch; Narkose im Umfang der Maßnahme"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "AZB Ziff. 3.2",
+     "hinweis": "bis zu den Höchstsätzen GOZ/GOÄ"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.1",
+     "hinweis": "ohne GKV-Vorleistung pauschal 35 % angerechnet"
+    },
+    "ersatz_quote": {
+     "wert": 75,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "75 % inkl. GKV außerhalb des Zahnarztnetzwerks, im Netzwerk 90 %"
+    },
+    "behandlung_quote": {
+     "wert": 75,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "außerhalb Netzwerk; im Netzwerk 90 %"
+    },
+    "prophylaxe_betrag": {
+     "wert": 150,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "außerhalb Netzwerk 150 € je Jahr (2 × 75 €)"
+    },
+    "anfangsbegrenzung": {
+     "wert": 3000,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "kumuliert 750/1.500/2.250/3.000 € (Jahre 1–4)"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "keine Wartezeit"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "Unfall 100 %, Zahnstaffel entfällt"
+    },
+    "fehlende_zaehne": {
+     "wert": false,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "vor Vertragsbeginn fehlende, nicht ersetzte Zähne ausgeschlossen"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 6.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 5.6",
+     "hinweis": "Verzicht auf ordentliches Kündigungsrecht"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.3",
+     "hinweis": "Heil- und Kostenplan nur empfohlen, keine Kürzung"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 1.3",
+     "hinweis": "weltweit, Leistung im Umfang wie in Deutschland"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "AZB Ziff. 8.1",
+     "hinweis": "Schadenversicherung, Beitrag nach Altersstufen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "AZB Ziff. 5.4",
+     "hinweis": "beitragsfreie Kindermitversicherung nur für Unfallbehandlung"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AZB und Tarifblatt in einem Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifblatt mit Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "da-direkt-zahn-premium",
+   "gesellschaft": "da-deutsche-allgemeine-versicherung",
+   "anbieter": "DA Direkt",
+   "produkt": "Zahnschutz",
+   "tarif": "Zahnschutz Premium",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.da-direkt.de/-/media/Project/DADirekt/Website/dateien-pdf/Versicherungen-PDS/Zahnzusatz/DA-Direkt-Zahnschutz_AZB_Tarifblatt-V3-NL.pdf",
+    "dokument": "DA Deutsche Allgemeine Versicherung AG, DA Direkt Zahnschutz: Allgemeine Zahnschutz-Bedingungen AZB (01.10.2019) mit Tarifblatt (01.03.2025)",
+    "stand": "2025-03",
+    "abgerufen": "2026-12-17"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.5",
+     "hinweis": "keine Anzahlbegrenzung genannt"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.5",
+     "hinweis": "Inlays; Verblendungen bis Zahn 8, Veneers bei medizinischer Notwendigkeit"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "zahnerhaltende Maßnahmen mit 90 %"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "bis 2 PZR je Jahr, im Zahnarztnetzwerk ohne Betragsgrenze"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "90 % (ohne GKV-Pflicht bis 1800 €)"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.6 / Tarifblatt",
+     "hinweis": "nach Unfall 100 %"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.5",
+     "hinweis": "Funktionsanalyse und Aufbissschienen"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.5/3.7",
+     "hinweis": "Knochenaufbau implantologisch; Narkose im Umfang der Maßnahme"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "AZB Ziff. 3.2",
+     "hinweis": "bis zu den Höchstsätzen GOZ/GOÄ"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.1",
+     "hinweis": "ohne GKV-Vorleistung pauschal 35 % angerechnet"
+    },
+    "ersatz_quote": {
+     "wert": 90,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "90 % inkl. GKV außerhalb des Zahnarztnetzwerks, im Netzwerk 100 %"
+    },
+    "behandlung_quote": {
+     "wert": 90,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "außerhalb Netzwerk; im Netzwerk 100 %"
+    },
+    "prophylaxe_betrag": {
+     "wert": 180,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "außerhalb Netzwerk 180 € je Jahr (2 × 90 €)"
+    },
+    "anfangsbegrenzung": {
+     "wert": 4400,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "kumuliert 1.100/2.200/3.300/4.400 € (Jahre 1–4)"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "keine Wartezeit"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "Unfall 100 %, Zahnstaffel entfällt"
+    },
+    "fehlende_zaehne": {
+     "wert": false,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "vor Vertragsbeginn fehlende, nicht ersetzte Zähne ausgeschlossen"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 6.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 5.6",
+     "hinweis": "Verzicht auf ordentliches Kündigungsrecht"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.3",
+     "hinweis": "Heil- und Kostenplan nur empfohlen, keine Kürzung"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 1.3",
+     "hinweis": "weltweit, Leistung im Umfang wie in Deutschland"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "AZB Ziff. 8.1",
+     "hinweis": "Schadenversicherung, Beitrag nach Altersstufen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "AZB Ziff. 5.4",
+     "hinweis": "beitragsfreie Kindermitversicherung nur für Unfallbehandlung"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AZB und Tarifblatt in einem Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifblatt mit Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "da-direkt-zahn-premium-plus",
+   "gesellschaft": "da-deutsche-allgemeine-versicherung",
+   "anbieter": "DA Direkt",
+   "produkt": "Zahnschutz",
+   "tarif": "Zahnschutz Premium Plus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.da-direkt.de/-/media/Project/DADirekt/Website/dateien-pdf/Versicherungen-PDS/Zahnzusatz/DA-Direkt-Zahnschutz_AZB_Tarifblatt-V3-NL.pdf",
+    "dokument": "DA Deutsche Allgemeine Versicherung AG, DA Direkt Zahnschutz: Allgemeine Zahnschutz-Bedingungen AZB (01.10.2019) mit Tarifblatt (01.03.2025)",
+    "stand": "2025-03",
+    "abgerufen": "2026-12-17"
+   },
+   "sparte": "zahn",
+   "kriterien": {
+    "implantate": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.5",
+     "hinweis": "keine Anzahlbegrenzung genannt"
+    },
+    "inlays": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.5",
+     "hinweis": "Inlays; Verblendungen bis Zahn 8, Veneers bei medizinischer Notwendigkeit"
+    },
+    "zahnbehandlung": {
+     "wert": true,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "zahnerhaltende Maßnahmen mit 100 %"
+    },
+    "prophylaxe": {
+     "wert": true,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "bis 2 PZR je Jahr, im Zahnarztnetzwerk ohne Betragsgrenze"
+    },
+    "kfo_kinder": {
+     "wert": true,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "100 % (ohne GKV-Pflicht bis 2000 €)"
+    },
+    "kfo_erwachsene": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.6 / Tarifblatt",
+     "hinweis": "nach Unfall 100 %"
+    },
+    "funktionsanalyse": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.5",
+     "hinweis": "Funktionsanalyse und Aufbissschienen"
+    },
+    "knochenaufbau": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.5/3.7",
+     "hinweis": "Knochenaufbau implantologisch; Narkose im Umfang der Maßnahme"
+    },
+    "goz_hoechstsatz": {
+     "wert": false,
+     "fundstelle": "AZB Ziff. 3.2",
+     "hinweis": "bis zu den Höchstsätzen GOZ/GOÄ"
+    },
+    "ohne_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.1",
+     "hinweis": "ohne GKV-Vorleistung pauschal 35 % angerechnet"
+    },
+    "ersatz_quote": {
+     "wert": 100,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "100 % inkl. GKV außerhalb des Zahnarztnetzwerks, im Netzwerk 100 %"
+    },
+    "behandlung_quote": {
+     "wert": 100,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "außerhalb Netzwerk; im Netzwerk 100 %"
+    },
+    "prophylaxe_betrag": {
+     "wert": 200,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "außerhalb Netzwerk 200 € je Jahr (2 × 100 €)"
+    },
+    "anfangsbegrenzung": {
+     "wert": 6000,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "kumuliert 1.500/3.000/4.500/6.000 € (Jahre 1–4)"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "keine Wartezeit"
+    },
+    "unfall_ohne_grenze": {
+     "wert": true,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "Unfall 100 %, Zahnstaffel entfällt"
+    },
+    "fehlende_zaehne": {
+     "wert": false,
+     "fundstelle": "Tarifblatt",
+     "hinweis": "vor Vertragsbeginn fehlende, nicht ersetzte Zähne ausgeschlossen"
+    },
+    "laufende_behandlung_info": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 6.1"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 5.6",
+     "hinweis": "Verzicht auf ordentliches Kündigungsrecht"
+    },
+    "kein_hkp_zwang": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 3.3",
+     "hinweis": "Heil- und Kostenplan nur empfohlen, keine Kürzung"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "AZB Ziff. 1.3",
+     "hinweis": "weltweit, Leistung im Umfang wie in Deutschland"
+    },
+    "altersrueckstellungen": {
+     "wert": false,
+     "fundstelle": "AZB Ziff. 8.1",
+     "hinweis": "Schadenversicherung, Beitrag nach Altersstufen"
+    },
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "AZB Ziff. 5.4",
+     "hinweis": "beitragsfreie Kindermitversicherung nur für Unfallbehandlung"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "AZB und Tarifblatt in einem Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifblatt mit Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
