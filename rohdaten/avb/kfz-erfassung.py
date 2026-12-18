@@ -194,38 +194,38 @@ def hukk(p):
     }
 
 HMK_SRC = dict(url="https://www.hansemerkur.de/kfz-versicherung",
-                dokument="HanseMerkur Kfz-Versicherung Drive Smart/Easy/Best: Leistungstabelle auf hansemerkur.de", stand="2026", abgerufen="2026-12-16")
+                dokument="HanseMerkur Kfz-Versicherung Drive Smart/Easy/Best: Leistungstabelle auf hansemerkur.de und Kundeninformation Drive Pkw August 2026 je Tarif (AK 010/011/012, hansemerkur.de/resource/blob/35658…/ak-010-kundeninformation-drive-smart-data.pdf)", stand="2026-08", abgerufen="2026-12-16")
 def hmk(st):
     s_, e = st == "smart", st == "easy"
     S = lambda x, y, z: x if s_ else (y if e else z)
     return {
      "grobe_fahrlaessigkeit": (True, "Leistungstabelle", None),
      "tierkollision": (True, "Leistungstabelle", "Tiere aller Art"),
-     "elementar_erweitert": (O, None, "nur Sturm, Hagel, Blitz, Überschwemmung genannt?"),
+     "elementar_erweitert": (True, "Kundeninformation Drive 08.2026 § 2", "Lawinen, Erdbeben, Erdsenkung, Erdrutsch, Vulkanausbruch"),
      "kurzschluss_folge": (True, "Leistungstabelle", S("bis 5.000 €", "bis 20.000 €", "unbegrenzt")),
      "akku_allgefahren": (not s_, "Leistungstabelle", S(None, "bis 10.000 €", None)),
      "ladekabel_wallbox": (True, "Leistungstabelle", S("nur Ladekabel", "inkl. Wallbox", "inkl. Wallbox und mobilem Ladegerät")),
      "schluesselverlust": (not s_, "Leistungstabelle", S(None, "Austausch/Umcodierung", "Austausch/Umcodierung")),
      "gap": (not s_, "Leistungstabelle", None),
      "mallorca": (True, "Leistungstabelle", None),
-     "auslandsschadenschutz": (O, None, "nicht angegeben"),
+     "auslandsschadenschutz": (False, "Kundeninformation Drive 08.2026 § 1", "Ausland-Schadenschutz als Baustein, nur wenn vereinbart"),
      "eigenschaden": (True, "Leistungstabelle", S("bis 50.000 €", "bis 100.000 €", "bis 100.000 €")),
-     "fahrerschutz": (O, None, "nicht angegeben"),
+     "fahrerschutz": (False, "Kundeninformation Drive 08.2026 § 1", "Fahrerschutz als Baustein, nur wenn vereinbart"),
      "deckungssumme": (100, "Leistungstabelle", None),
      "neuwert": (S(12, 24, 36), "Leistungstabelle", None),
      "kaufpreis": (S(6, 24, 36), "Leistungstabelle", None),
      "marder": (S(5000, 20000, U), "Leistungstabelle", "inkl. Folgeschäden"),
      "zubehoer": (S(5000, U, U), "Leistungstabelle", S(None, "bis Neuwert", "bis Neuwert")),
-     "werkstattfrei": (O, None, "nicht angegeben"),
-     "abschlepp_verzicht": (O, None, "nicht angegeben"),
-     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
-     "fremdfahrer": (O, None, "nicht angegeben"),
-     "rabattschutz": (O, None, "nur Schadenrückkauf bis 1.500 €"),
-     "schutzbrief": (O, None, "nicht angegeben"),
-     "innovationsklausel": (O, None, "nicht angegeben"),
-     "besserstellung": (O, None, "nicht angegeben"),
-     "ersatzfahrzeug": (O, None, "nicht angegeben"),
-     "transparenz_ein_werk": (O, None, "AKB nicht gelesen"),
+     "werkstattfrei": (not s_, "Kundeninformation Drive 08.2026 § 1", "Werkstattbindung bei Kasko verpflichtend" if s_ else "freie Werkstattwahl, Werkstattbonus wählbar"),
+     "abschlepp_verzicht": (False, "Kundeninformation Drive 08.2026", "nur bei Beschädigung des Fahrzeugs"),
+     "fahrsicherheitstraining": (True, "Kundeninformation Drive 08.2026", "Fahrsicherheitstrainings ausdrücklich versichert, Rennstrecken sonst ausgeschlossen"),
+     "fremdfahrer": (True, "Kundeninformation Drive 08.2026 Beitragsmerkmale (8)/(9)", "Beitragsnachberechnung; Vertragsstrafe nur bei Vorsatz"),
+     "rabattschutz": (False, "Kundeninformation Drive 08.2026 § 1", "Rabattschutz als Baustein, nur wenn vereinbart"),
+     "schutzbrief": (False, "Kundeninformation Drive 08.2026 § 1", "Schutzbrief als Baustein, nur wenn vereinbart"),
+     "innovationsklausel": (False, "Kundeninformation Drive 08.2026", NG),
+     "besserstellung": (False, "Kundeninformation Drive 08.2026", NG),
+     "ersatzfahrzeug": (False, "Kundeninformation Drive 08.2026", "Mietfahrzeugkosten nicht ersetzt; nur Überführung/Zulassung"),
+     "transparenz_ein_werk": (True, None, "je Tarif eine vollständige Kundeninformation"),
      "transparenz_uebersicht": (True, None, "ausführliche Leistungstabelle auf hansemerkur.de"),
      "transparenz_verstaendlich": ("mittel", None, None),
     }
