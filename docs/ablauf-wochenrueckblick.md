@@ -32,7 +32,10 @@ Schreibt `daten/zahl-der-woche.json` (Archiv). Jeder Eintrag hat Zahl, Überschr
 
 - Länge: **nie unter 8 Minuten, Ziel 8 bis 10 Minuten.** Paul und Paula sprechen rund 125 Wörter pro Minute (gemessen 17.12.: 1.633 Wörter = 12:46), das Skript braucht also **1.050 bis 1.250 Wörter**. Wörter vor der Vorlage zählen.
 - Nach dem Zusammenbau Länge mit ffprobe prüfen. Unter 8:00 wird nicht eingeplant: Skript um eine Meldung oder mehr Einordnung ergänzen, nur die neuen Zeilen vertonen und neu zusammensetzen.
-- Aufbau: Begrüßung mit Datum und drei Themen; Thema 1 bis 3 der Woche (je ca. 2 Min.); Zahl der Woche (ca. 1 Min.); Kurzmeldungen inkl. Deals & Bestände und Insurtech (immer mit einer Personalie); Ausblick auf die nächste Woche; Abschied mit Hinweis auf die Webseite.
+- Aufbau: Begrüßung mit Datum und drei Themen; Thema 1 bis 3 der Woche (je ca. 2 Min.); Zahl der Woche (ca. 1 Min.); Kurzmeldungen inkl. Deals & Bestände und Insurtech (immer mit einer Personalie); Ausblick auf die nächste Woche; fester Abspann zum AVB-Check (siehe unten); Abschied mit Hinweis auf die Webseite.
+- Fester Abspann vor der Verabschiedung (seit 21.12.2026, Wunsch Paul; nie „größte“ sagen, das ist nicht belegt):
+  - PAULA: Übrigens: Auf versicherungs-news-kompakt.de findet ihr den AVB-Check, nach unserer Recherche die erste offene AVB-Datenbank Deutschlands.
+  - PAUL: Über 450 Tarife aus 14 Sparten, jede Regelung mit Fundstelle. Kostenlos, und euer KI-Assistent kann sie direkt abfragen.
 - Abkürzungen ausschreiben, die die Stimme falsch liest (z. B. „W&W“ → „Wüstenrot und Württembergische“).
 
 ## Website eintragen (seit 18.12.2026)
