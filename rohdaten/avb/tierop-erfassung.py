@@ -59,6 +59,8 @@ def dfvt():
      notdienst=(False, P, NG),
      ausland=(True, P, "Europa unbegrenzt, sonst 12 Monate"),
      got_satz=(O, P, "bis zu den Höchstsätzen, Faktor nicht genannt"),
+     jahreshoechstleistung=(5000, P + " Anhang SV_DFV_VB_1041_2501", "1.000 € im 1., 2.000 € im 2., 5.000 € ab 3. Jahr"),
+     selbstbeteiligung=(100, P + " Anhang", "10 % (umgerechnet)"),
      wartezeit=(30, P, "1 Monat"),
      erbkrankheiten=(False, P, "HD/ED ausgeschlossen"),
      keine_altersminderung=(True, P, "keine Leistungsminderung im Alter"),
@@ -118,6 +120,34 @@ def uelt():
      transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
     )
 
+RUVT_SRC = dict(url="https://www.ruv.de/tierversicherung/hundeversicherung/hunde-op-versicherung",
+                dokument="R+V Hunde-OP-Versicherung, Tarifvergleich Basis/Premium/Exzellent (Produktseite) und AVB OP-Kostenversicherung Hund (opk-hund-avb-erweitert, Datei 06/2026)", stand="2026-06", abgerufen="2026-12-18")
+def ruvt(st):
+    P = "R+V Tarifvergleich Hunde-OP"
+    A = "R+V AVB OPK Hund"
+    b, ex = st == "basis", st == "exzellent"
+    return basis(
+     vor_nachbehandlung=(True, P, "14 Tage" if b else "1 Monat"),
+     unterbringung_klinik=(True, P, "in der Nachsorge"),
+     physiotherapie=(True, P, "in der Nachsorge"),
+     kastration_medizinisch=(not b, P, "nicht versichert" if b else "6 Monate Wartezeit"),
+     zahn_op=(True, P + " FAQ", "Zahnextraktion und Wurzelbehandlung?"),
+     ausland=(True, P, "Europa" if b else "weltweit"),
+     jahreshoechstleistung=(1000 if b else U, P, "max. 1.000 € je OP" if b else "unbegrenzt"),
+     got_satz=(4, P, "Kosten unabhängig vom GOT-Satz?"),
+     selbstbeteiligung=(100 if st == "premium" else 0, P, "10 % (umgerechnet)" if st == "premium" else "keine"),
+     wartezeit=(28, P, "28 Tage, Unfall " + ("keine" if ex else "1 Woche")),
+     eintrittsalter=(8, P, "Neuabschluss bis 8 Jahre"),
+     erbkrankheiten=(ex, P, "angeborene Fehlentwicklungen nach 1 Jahr" if ex else "angeborene Fehlentwicklungen nicht versichert"),
+     keine_sonderwartezeit=(False, P, "1 Jahr für angeborene Fehlentwicklungen") if ex else NA,
+     keine_rasseausschluesse=(True, P, "alle gesunden Hunde versicherbar"),
+     keine_altersminderung=(False, P, "Erstattung ab Eintrittsalter 6 nur 75 %, ab 8 nur 60 %"),
+     freie_tierarztwahl=(True, P, None),
+     direktabrechnung=(True, P, "mit Abtretung"),
+     kein_kuendigungsrecht_schaden=(False, A + " § A 15", "Kündigung nach Versicherungsfall für beide Seiten"),
+     transparenz_uebersicht=(True, P, "Tarifvergleich online"),
+    )
+
 TARIFE = [
  T(id="agila-hundeop-ops", gesellschaft="agila-haustier-ag", anbieter="AGILA", produkt="Hunde-OP-Schutz", tarif="OPS", stufe="komfort", quelle=AGILA_SRC, k=agila()),
  T(id="dfv-hundeop", gesellschaft="dfv-deutsche-familienversicherung", anbieter="DFV", produkt="DFV-TierkrankenSchutz OP", tarif="OP-Schutz", stufe="komfort", quelle=DFVT_SRC, k=dfvt()),
@@ -126,6 +156,9 @@ TARIFE = [
  T(id="allianz-hundeop-komfort", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Hunde-OP-Versicherung", tarif="Komfort", stufe="komfort", quelle=ALLT_SRC, k=allt("komfort")),
  T(id="allianz-hundeop-premium", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Hunde-OP-Versicherung", tarif="Premium", stufe="premium", quelle=ALLT_SRC, k=allt("premium")),
  T(id="uelzener-hundeop-premium", gesellschaft="uelzener-allgemeine-versicherung", anbieter="Uelzener", produkt="Hunde-OP-Versicherung", tarif="PREMIUM", stufe="komfort", quelle=UELT_SRC, k=uelt()),
+ T(id="ruv-hundeop-basis", gesellschaft="vereinigte-tierversicherung", anbieter="R+V", produkt="Hunde-OP-Versicherung", tarif="Basis", stufe="basis", quelle=RUVT_SRC, k=ruvt("basis")),
+ T(id="ruv-hundeop-premium", gesellschaft="vereinigte-tierversicherung", anbieter="R+V", produkt="Hunde-OP-Versicherung", tarif="Premium", stufe="komfort", quelle=RUVT_SRC, k=ruvt("premium")),
+ T(id="ruv-hundeop-exzellent", gesellschaft="vereinigte-tierversicherung", anbieter="R+V", produkt="Hunde-OP-Versicherung", tarif="Exzellent", stufe="premium", quelle=RUVT_SRC, k=ruvt("exzellent")),
 ]
 
 def wandle(k):

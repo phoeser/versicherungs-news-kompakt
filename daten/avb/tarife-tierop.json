@@ -191,8 +191,9 @@
      "hinweis": "Europa unbegrenzt, sonst 12 Monate"
     },
     "jahreshoechstleistung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 5000,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025 Anhang SV_DFV_VB_1041_2501",
+     "hinweis": "1.000 € im 1., 2.000 € im 2., 5.000 € ab 3. Jahr"
     },
     "got_satz": {
      "wert": null,
@@ -200,8 +201,9 @@
      "hinweis": "bis zu den Höchstsätzen, Faktor nicht genannt"
     },
     "selbstbeteiligung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 100,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025 Anhang",
+     "hinweis": "10 % (umgerechnet)"
     },
     "wartezeit": {
      "wert": 30,
@@ -931,6 +933,412 @@
     "transparenz_uebersicht": {
      "wert": null,
      "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ruv-hundeop-basis",
+   "gesellschaft": "vereinigte-tierversicherung",
+   "anbieter": "R+V",
+   "produkt": "Hunde-OP-Versicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.ruv.de/tierversicherung/hundeversicherung/hunde-op-versicherung",
+    "dokument": "R+V Hunde-OP-Versicherung, Tarifvergleich Basis/Premium/Exzellent (Produktseite) und AVB OP-Kostenversicherung Hund (opk-hund-avb-erweitert, Datei 06/2026)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "14 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "in der Nachsorge"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "in der Nachsorge"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "nicht versichert"
+    },
+    "zahn_op": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP FAQ",
+     "pruefen": true,
+     "hinweis": "Zahnextraktion und Wurzelbehandlung"
+    },
+    "notdienst": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "Europa"
+    },
+    "jahreshoechstleistung": {
+     "wert": 1000,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "max. 1.000 € je OP"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "pruefen": true,
+     "hinweis": "Kosten unabhängig vom GOT-Satz"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "keine"
+    },
+    "wartezeit": {
+     "wert": 28,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "28 Tage, Unfall 1 Woche"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "Neuabschluss bis 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "angeborene Fehlentwicklungen nicht versichert"
+    },
+    "keine_sonderwartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "alle gesunden Hunde versicherbar"
+    },
+    "keine_altersminderung": {
+     "wert": false,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "Erstattung ab Eintrittsalter 6 nur 75 %, ab 8 nur 60 %"
+    },
+    "fremdkoerper_unfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP"
+    },
+    "direktabrechnung": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "mit Abtretung"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": false,
+     "fundstelle": "R+V AVB OPK Hund § A 15",
+     "hinweis": "Kündigung nach Versicherungsfall für beide Seiten"
+    },
+    "lebenslang": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "Tarifvergleich online"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ruv-hundeop-premium",
+   "gesellschaft": "vereinigte-tierversicherung",
+   "anbieter": "R+V",
+   "produkt": "Hunde-OP-Versicherung",
+   "tarif": "Premium",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.ruv.de/tierversicherung/hundeversicherung/hunde-op-versicherung",
+    "dokument": "R+V Hunde-OP-Versicherung, Tarifvergleich Basis/Premium/Exzellent (Produktseite) und AVB OP-Kostenversicherung Hund (opk-hund-avb-erweitert, Datei 06/2026)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "1 Monat"
+    },
+    "diagnostik_bildgebung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "in der Nachsorge"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "in der Nachsorge"
+    },
+    "kastration_medizinisch": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "6 Monate Wartezeit"
+    },
+    "zahn_op": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP FAQ",
+     "pruefen": true,
+     "hinweis": "Zahnextraktion und Wurzelbehandlung"
+    },
+    "notdienst": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "weltweit"
+    },
+    "jahreshoechstleistung": {
+     "wert": 999999999,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "unbegrenzt"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "pruefen": true,
+     "hinweis": "Kosten unabhängig vom GOT-Satz"
+    },
+    "selbstbeteiligung": {
+     "wert": 100,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "10 % (umgerechnet)"
+    },
+    "wartezeit": {
+     "wert": 28,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "28 Tage, Unfall 1 Woche"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "Neuabschluss bis 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "angeborene Fehlentwicklungen nicht versichert"
+    },
+    "keine_sonderwartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "alle gesunden Hunde versicherbar"
+    },
+    "keine_altersminderung": {
+     "wert": false,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "Erstattung ab Eintrittsalter 6 nur 75 %, ab 8 nur 60 %"
+    },
+    "fremdkoerper_unfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP"
+    },
+    "direktabrechnung": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "mit Abtretung"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": false,
+     "fundstelle": "R+V AVB OPK Hund § A 15",
+     "hinweis": "Kündigung nach Versicherungsfall für beide Seiten"
+    },
+    "lebenslang": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "Tarifvergleich online"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ruv-hundeop-exzellent",
+   "gesellschaft": "vereinigte-tierversicherung",
+   "anbieter": "R+V",
+   "produkt": "Hunde-OP-Versicherung",
+   "tarif": "Exzellent",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.ruv.de/tierversicherung/hundeversicherung/hunde-op-versicherung",
+    "dokument": "R+V Hunde-OP-Versicherung, Tarifvergleich Basis/Premium/Exzellent (Produktseite) und AVB OP-Kostenversicherung Hund (opk-hund-avb-erweitert, Datei 06/2026)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "1 Monat"
+    },
+    "diagnostik_bildgebung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "in der Nachsorge"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "in der Nachsorge"
+    },
+    "kastration_medizinisch": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "6 Monate Wartezeit"
+    },
+    "zahn_op": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP FAQ",
+     "pruefen": true,
+     "hinweis": "Zahnextraktion und Wurzelbehandlung"
+    },
+    "notdienst": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "weltweit"
+    },
+    "jahreshoechstleistung": {
+     "wert": 999999999,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "unbegrenzt"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "pruefen": true,
+     "hinweis": "Kosten unabhängig vom GOT-Satz"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "keine"
+    },
+    "wartezeit": {
+     "wert": 28,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "28 Tage, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "Neuabschluss bis 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "angeborene Fehlentwicklungen nach 1 Jahr"
+    },
+    "keine_sonderwartezeit": {
+     "wert": false,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "1 Jahr für angeborene Fehlentwicklungen"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "alle gesunden Hunde versicherbar"
+    },
+    "keine_altersminderung": {
+     "wert": false,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "Erstattung ab Eintrittsalter 6 nur 75 %, ab 8 nur 60 %"
+    },
+    "fremdkoerper_unfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP"
+    },
+    "direktabrechnung": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "mit Abtretung"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": false,
+     "fundstelle": "R+V AVB OPK Hund § A 15",
+     "hinweis": "Kündigung nach Versicherungsfall für beide Seiten"
+    },
+    "lebenslang": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "R+V Tarifvergleich Hunde-OP",
+     "hinweis": "Tarifvergleich online"
     },
     "transparenz_verstaendlich": {
      "wert": "mittel"
