@@ -3,6 +3,306 @@
  "stand": "2026-12-16",
  "tarife": [
   {
+   "id": "adam-riese-tierhalter-besser",
+   "gesellschaft": "wurttembergische-versicherung",
+   "anbieter": "Adam Riese",
+   "produkt": "Hundehalterhaftpflicht",
+   "tarif": "Besser",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.adam-riese.de/downloads/AVB_HHV_Besser.pdf",
+    "dokument": "Adam Riese AVB HHV 2025 (Stand 01.10.2025, Version 2.0), Tarife Besser und Riesig (AVB_HHV_Riesig.pdf)",
+    "stand": "2025-10",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1",
+     "hinweis": "Wohnräume, Ferienunterkünfte, Hotels"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.3.3",
+     "hinweis": "bis 200.000 €"
+    },
+    "fremdhueter": {
+     "wert": true,
+     "fundstelle": "A1-2.1",
+     "hinweis": "nicht gewerbsmäßige Hüter; Schäden am Hüter nicht geregelt"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "A1-6.10",
+     "hinweis": "bis 12 Monate"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "A1-6.8"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "A1-6.8"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "A1-6.1"
+    },
+    "leinenzwang": {
+     "wert": true,
+     "fundstelle": "A1-6.12",
+     "hinweis": "auch ohne Leine und Maulkorb"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "A1-6.7",
+     "hinweis": "Veranstaltungen, Hundeschule, Rennen"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A3",
+     "hinweis": "bis 500.000 €, ohne Mindestschaden"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "A1-6.16"
+    },
+    "gefaelligkeit": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "tierarzt_fremd": {
+     "wert": false,
+     "hinweis": "nur eigener Hund nach Biss: bis 1.500 €"
+    },
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "Versicherungssumme laut Versicherungsschein"
+    },
+    "mietsach_summe": {
+     "wert": 999999999,
+     "fundstelle": "A1-6.3.1",
+     "hinweis": "keine eigene Grenze, bis zur Versicherungssumme"
+    },
+    "ausland": {
+     "wert": 60,
+     "fundstelle": "A1-6.5",
+     "hinweis": "EU/EFTA unbegrenzt, weltweit 5 Jahre"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur wenn besonders vereinbart"
+    },
+    "listenhunde": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsatz_dritter": {
+     "wert": true,
+     "fundstelle": "§ 103 VVG, AHB Ziff. 7.1",
+     "hinweis": "nur Vorsatz ausgeschlossen, grobe Fahrlässigkeit gedeckt"
+    },
+    "haftung_angehoerige": {
+     "wert": false,
+     "fundstelle": "A1-7.3, 7.4",
+     "hinweis": "Ansprüche Angehöriger im Haushalt ausgeschlossen"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "A1-6.9",
+     "hinweis": "Therapie-, Assistenz-, Rettungs- und Suchhunde im Ehrenamt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A1-6.18"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "A1-6.17, 6.19",
+     "hinweis": "Arbeitskreis Beratungsprozesse, Abweichung von GDV nur zum Vorteil"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "C-2.2.1",
+     "hinweis": "Kündigungsrecht nach Schadenfall nur für den Kunden"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A1-9"
+    },
+    "mehrere_hunde": {
+     "wert": false,
+     "fundstelle": "B-4",
+     "hinweis": "Anzahl Hunde nur Tarifmerkmal, kein Rabatt geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk AVB HHV 2025"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Du-Ansprache, klare Gliederung"
+    }
+   }
+  },
+  {
+   "id": "adam-riese-tierhalter-riesig",
+   "gesellschaft": "wurttembergische-versicherung",
+   "anbieter": "Adam Riese",
+   "produkt": "Hundehalterhaftpflicht",
+   "tarif": "Riesig",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.adam-riese.de/downloads/AVB_HHV_Riesig.pdf",
+    "dokument": "Adam Riese AVB HHV 2025 (Stand 01.10.2025, Version 2.0), Tarife Besser und Riesig (AVB_HHV_Riesig.pdf)",
+    "stand": "2025-10",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierhalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "A1-6.3.1",
+     "hinweis": "Wohnräume, Ferienunterkünfte, Hotels"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "A1-6.3.3",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "fremdhueter": {
+     "wert": true,
+     "fundstelle": "A1-2.1",
+     "hinweis": "nicht gewerbsmäßige Hüter; Schäden am Hüter nicht geregelt"
+    },
+    "welpen": {
+     "wert": true,
+     "fundstelle": "A1-6.10",
+     "hinweis": "bis 18 Monate"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "A1-6.8"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "A1-6.8"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "A1-6.1"
+    },
+    "leinenzwang": {
+     "wert": true,
+     "fundstelle": "A1-6.12",
+     "hinweis": "auch ohne Leine und Maulkorb"
+    },
+    "hundesport": {
+     "wert": true,
+     "fundstelle": "A1-6.7",
+     "hinweis": "Veranstaltungen, Hundeschule, Rennen"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "A3",
+     "hinweis": "bis 1 Mio. €, ohne Mindestschaden"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "AVB HHV 2025",
+     "pruefen": true,
+     "hinweis": "wie Tarif Besser"
+    },
+    "gefaelligkeit": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "tierarzt_fremd": {
+     "wert": false,
+     "hinweis": "nur eigener Hund nach Biss: bis 10.000 €"
+    },
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "Versicherungssumme laut Versicherungsschein"
+    },
+    "mietsach_summe": {
+     "wert": 999999999,
+     "fundstelle": "A1-6.3.1",
+     "hinweis": "keine eigene Grenze, bis zur Versicherungssumme"
+    },
+    "ausland": {
+     "wert": 999,
+     "fundstelle": "A1-6.5",
+     "hinweis": "weltweit unbegrenzt"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "A1-5.4",
+     "hinweis": "nur wenn besonders vereinbart"
+    },
+    "listenhunde": {
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsatz_dritter": {
+     "wert": true,
+     "fundstelle": "§ 103 VVG, AHB Ziff. 7.1",
+     "hinweis": "nur Vorsatz ausgeschlossen, grobe Fahrlässigkeit gedeckt"
+    },
+    "haftung_angehoerige": {
+     "wert": false,
+     "fundstelle": "A1-7.3, 7.4",
+     "hinweis": "Ansprüche Angehöriger im Haushalt ausgeschlossen"
+    },
+    "nutztier": {
+     "wert": true,
+     "fundstelle": "A1-6.9",
+     "hinweis": "Therapie-, Assistenz-, Rettungs- und Suchhunde im Ehrenamt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A1-6.23"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "A1-6.20–6.22",
+     "hinweis": "Best-Leistungs- und Besitzstandsgarantie"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "C-2.2.1",
+     "hinweis": "Kündigungsrecht nach Schadenfall nur für den Kunden"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A1-9"
+    },
+    "mehrere_hunde": {
+     "wert": false,
+     "fundstelle": "B-4",
+     "hinweis": "Anzahl Hunde nur Tarifmerkmal, kein Rabatt geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungswerk AVB HHV 2025"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Summentabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "hinweis": "Du-Ansprache, klare Gliederung"
+    }
+   }
+  },
+  {
    "id": "alte-leipziger-tierhalter-classic",
    "gesellschaft": "alte-leipziger-versicherung",
    "anbieter": "Alte Leipziger",
