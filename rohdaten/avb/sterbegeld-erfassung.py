@@ -179,6 +179,8 @@ def huks():
     return basis(
      unfall_sofort=(True, P + " § 1", None), staffel_wartezeit=(True, P + " § 1", "Summe der gezahlten Beiträge"),
      unfall_doppelt=(False, P, NG), weltweit=(True, P + " § 1", None), ueberfuehrung=(False, P, NG), bestattungsservice=(False, P, NG),
+     ohne_gesundheitsfragen=(True, P, "keine vorvertragliche Anzeigepflicht zu Gesundheitsfragen im Bedingungswerk, Wartezeit 3 Jahre?"),
+     keine_vorerkrankung_ausschluss=(True, P + " § 1", "kein Ausschluss nach der Wartezeit"),
      pflege_vorziehen=(False, P, NG), wartezeit=(36, P + " § 1", None), suizid_karenz=(36, P + " § 1", None),
      krieg_passiv=(True, P + " § 4", "passiv außerhalb Deutschlands"), terror=(False, P, NG),
      abtretung_bestatter=(True, P + " § 13", "Bezugsrecht und Abtretung möglich, Bestatter nicht ausdrücklich?"),
@@ -209,6 +211,8 @@ def wgvs():
     return basis(
      unfall_sofort=(True, P + " § 1", "mit Ausnahmen bei bestimmten Unfallursachen"), staffel_wartezeit=(True, P + " § 1", "eingezahlte Beiträge, unverzinst"),
      unfall_doppelt=(False, P, NG), weltweit=(True, P + " § 4", "Krieg im Ausland nur Rückkaufswert"), ueberfuehrung=(False, P, NG), bestattungsservice=(False, P, NG),
+     ohne_gesundheitsfragen=(False, P + " § 6", "vorvertragliche Anzeigepflicht zu Gesundheitsfragen"),
+     keine_vorerkrankung_ausschluss=(True, P + " § 1", "kein Ausschluss nach 2 Jahren"),
      pflege_vorziehen=(False, P, NG), wartezeit=(24, P + " § 1", None), suizid_karenz=(36, P + " § 5", None),
      krieg_passiv=(False, P + " § 4", "Krieg im Ausland nur Rückkaufswert (Ausnahme überraschend, bis 10. Tag)"), terror=(False, P, NG),
      abtretung_bestatter=(True, P + " § 9", "Bezugsrecht und Abtretung möglich?"),
@@ -225,7 +229,8 @@ def hans(st):
      unfall_doppelt=(False, P + " § 1", "nur optional"), weltweit=(True, P + " § 1", "lebenslang und weltweit"),
      ueberfuehrung=(not b, P + " § 2", None if b else "Aufenthalt max. 45 Tage, bis 20.000 €"), bestattungsservice=(False, P, NG),
      pflege_vorziehen=(ex, P + " § 3", "Beitragsbefreiung ab Pflegegrad 3, vorgezogene Leistung bei Lebenserwartung unter 12 Monaten" if ex else None),
-     suizid_karenz=(36, P + " § 17", None), krieg_passiv=(True, P + " § 16", "im Ausland ohne aktive Beteiligung"), terror=(False, P + " § 16", "ABC-Ereignisse nur Rückkaufswert"),
+     ohne_gesundheitsfragen=(True, "Produktübersicht 03.2024", "keine Gesundheitsfragen"), wartezeit=(12, "Produktübersicht 03.2024, SG24 § 1 Abs. 2", "wählbar 12–36 Monate"),
+     suizid_karenz=(36, P + " § 17", None), keine_vorerkrankung_ausschluss=(True, P, "kein allgemeiner Ausschluss; Pflegeleistung ausgeschlossen bei Antrag auf Pflegegrad vor Abschluss (§ 3 Abs. 2)"), krieg_passiv=(True, P + " § 16", "im Ausland ohne aktive Beteiligung"), terror=(False, P + " § 16", "ABC-Ereignisse nur Rückkaufswert"),
      abtretung_bestatter=(True, P + " § 12", "Bezugsrecht z. B. für den Bestatter"),
      beitragspause=(True, P + " § 9", "zinslos bis 24 Monate"), erhoehung_ohne_gp=(True, P + " § 4", "Dynamik ohne neue Wartezeit?"),
      ueberschuss=(True, P + " § 18", None), schnelle_auszahlung=(False, P + " § 10", "keine Frist"),
