@@ -221,7 +221,8 @@
      "ab": 1,
      "punkte": 20
     }
-   ]
+   ],
+   "annahme": true
   },
   {
    "id": "nachversicherung_summe",
@@ -273,7 +274,8 @@
      "ab": 1,
      "punkte": 20
     }
-   ]
+   ],
+   "annahme": true
   },
   {
    "id": "suizid_karenz",
