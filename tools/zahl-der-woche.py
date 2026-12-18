@@ -178,7 +178,7 @@ def berechne(key):
 def linkedin(e):
     return (f"Zahl der Woche: {e['zahl']}\n\n{e['titel']}.\n\n{e['text']}\n\n"
             f"Quelle: {e['quelle']['titel']} ({e['quelle']['jahr']}). Alle Kennzahlen je Gesellschaft: {e['link']}\n\n"
-            "Mehr dazu dienstags und freitags um 6:30 Uhr im Podcast Versicherungs News Kompakt.\n\n"
+            "Mehr dazu montags bis freitags um 6:30 Uhr im Podcast Versicherungs News Kompakt.\n\n"
             "#Versicherung #Versicherungswirtschaft #ZahlDerWoche")
 
 
