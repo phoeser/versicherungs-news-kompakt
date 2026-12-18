@@ -83,8 +83,8 @@ Der VNK-Bedingungsscore bewertet nur die Versicherungsbedingungen, nicht Preis, 
 
 ### Kfz
 1. LVM Kasko mit AutoPlus: 82 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/lvm-kfz-autoplus/
-2. WGV OPTIMAL: 74 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/wgv-kfz-optimal/
-3. LVM Kasko: 73 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/lvm-kfz/
+2. CosmosDirekt Comfort: 77 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/cosmosdirekt-kfz-comfort/
+3. WGV OPTIMAL: 74 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/wgv-kfz-optimal/
 
 ### Sterbegeld
 1. Allianz BestattungsSchutzbrief: 80 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/allianz-sterbegeld-bestattungsschutzbrief/
@@ -129,7 +129,7 @@ Ein Nachrichtenportal und Podcast über die deutsche Versicherungswirtschaft von
 Montag bis Freitag um 6:30 Uhr. Freitags gibt es den Wochenrückblick mit der Zahl der Woche. Zu hören auf Spotify und direkt auf dieser Website.
 
 ### Was ist der AVB-Check?
-Der AVB-Check vergleicht die Versicherungsbedingungen (AVB) von 475 Tarifen aus 14 Sparten und 60 Anbietern mit dem VNK-Bedingungsscore von 0 bis 100. Jede Regelung ist mit Fundstelle im Originaldokument belegt (11.644 Fundstellen). Bewertet werden nur die Bedingungen, nicht Preis oder Service. Nach unserer Recherche ist das die erste offene AVB-Datenbank Deutschlands: kostenlos, unter CC BY 4.0 und per API und MCP-Server abrufbar.
+Der AVB-Check vergleicht die Versicherungsbedingungen (AVB) von 475 Tarifen aus 14 Sparten und 60 Anbietern mit dem VNK-Bedingungsscore von 0 bis 100. Jede Regelung ist mit Fundstelle im Originaldokument belegt (11.682 Fundstellen). Bewertet werden nur die Bedingungen, nicht Preis oder Service. Nach unserer Recherche ist das die erste offene AVB-Datenbank Deutschlands: kostenlos, unter CC BY 4.0 und per API und MCP-Server abrufbar.
 
 ### Welche Daten enthält die Versicherer-Datenbank?
 Steckbriefe für 544 Versicherungsunternehmen in Deutschland mit Kennzahlen aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik, Solvenzquoten aus den SFCR-Berichten, 24 Konzernsteckbriefe und 29 Ranglisten. Jede Zahl hat Quelle und Jahr.
