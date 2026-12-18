@@ -1116,6 +1116,142 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "barmenia-pflege-100",
+   "gesellschaft": "barmenia-kv-ag",
+   "anbieter": "Barmenia",
+   "produkt": "Pflege-Monatsgeld",
+   "tarif": "Pflege100",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bk/bedingungen_2/K4932.pdf",
+    "dokument": "Barmenia Krankenversicherung AG, Tarif Pflege100 (Pflege-Monatsgeld), AVB Teil III Stand 01.06.2017 (K 4932)",
+    "stand": "2017-06",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "pflege",
+   "kriterien": {
+    "anerkennung_spv": {
+     "wert": true,
+     "fundstelle": "Tarif Pflege100 K 4932",
+     "hinweis": "Gutachten der Pflegepflichtversicherung genügt"
+    },
+    "ambulant_gleich_stationaer": {
+     "wert": true,
+     "fundstelle": "Tarif Pflege100 K 4932",
+     "hinweis": "Pflegeform unerheblich"
+    },
+    "leistung_pg1": {
+     "wert": true,
+     "fundstelle": "Tarif Pflege100 K 4932",
+     "hinweis": "volles Monatsgeld ab Pflegegrad 1"
+    },
+    "einmalleistung": {
+     "wert": true,
+     "fundstelle": "Tarif Pflege100 K 4932",
+     "hinweis": "5-faches Monatsgeld bei erstmals PG4/5"
+    },
+    "leistung_ausland": {
+     "wert": true,
+     "fundstelle": "Tarif Pflege100 K 4932",
+     "hinweis": "weltweit"
+    },
+    "dynamik": {
+     "wert": true,
+     "fundstelle": "Tarif Pflege100 K 4932",
+     "hinweis": "alle 3 Jahre 10 %"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "Tarif Pflege100 K 4932",
+     "hinweis": "jährlich bis 25 % ohne Anlass bis 60"
+    },
+    "leistung_ohne_kostennachweis": {
+     "wert": true,
+     "fundstelle": "Tarif Pflege100 K 4932"
+    },
+    "leistung_pg2_prozent": {
+     "wert": 100,
+     "fundstelle": "Tarif Pflege100 K 4932",
+     "hinweis": "gleiche Leistung in jedem Pflegegrad"
+    },
+    "leistung_pg3_prozent": {
+     "wert": 100,
+     "fundstelle": "Tarif Pflege100 K 4932",
+     "hinweis": "gleiche Leistung in jedem Pflegegrad"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "Tarif Pflege100 K 4932",
+     "hinweis": "Verzicht auf Wartezeit"
+    },
+    "beitragsbefreiung_ab": {
+     "wert": 4,
+     "fundstelle": "Tarif Pflege100 K 4932",
+     "hinweis": "ab Pflegegrad 4"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Tarif Pflege100 K 4932",
+     "hinweis": "PM100 ohne Höchstalter"
+    },
+    "krieg": {
+     "wert": true,
+     "fundstelle": "Tarif Pflege100 K 4932 zu § 5 Abs. 1a",
+     "hinweis": "Leistung auch bei Kriegsereignissen"
+    },
+    "sucht": {
+     "wert": true,
+     "fundstelle": "Tarif Pflege100 K 4932 zu § 5 Abs. 1b"
+    },
+    "vorsatz_nur": {
+     "wert": true,
+     "fundstelle": "Tarif Pflege100 K 4932 zu § 5 Abs. 1b",
+     "hinweis": "auch Vorsatz eingeschlossen"
+    },
+    "keine_ruhen_ausland": {
+     "wert": true,
+     "fundstelle": "Tarif Pflege100 K 4932"
+    },
+    "keine_pflichtbegutachtung": {
+     "wert": true,
+     "fundstelle": "Tarif Pflege100 K 4932",
+     "hinweis": "keine eigene Untersuchung nötig"
+    },
+    "beitragspause": {
+     "wert": null,
+     "hinweis": "Teil I/II nicht gelesen"
+    },
+    "anwartschaft": {
+     "wert": null,
+     "hinweis": "Teil I/II nicht gelesen"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "Tarif Pflege100 K 4932 zu § 6 Abs. 1",
+     "hinweis": "ab Feststellung der Pflegebedürftigkeit"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": false,
+     "hinweis": "Gesundheitsangaben beim Abschluss"
+    },
+    "verzicht_kuendigung": {
+     "wert": null,
+     "hinweis": "Teil I/II nicht gelesen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Teil III getrennt von Teil I/II"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

@@ -239,6 +239,37 @@ def mvp():
      transparenz_ein_werk=(False, None, "Tarifbedingungen, Option, Anwartschaft, Informationsblatt getrennt"),
      transparenz_uebersicht=(True, None, "Tarifübersicht im Informationsblatt"))
 
+BARP_SRC = dict(url="https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bk/bedingungen_2/K4932.pdf",
+                dokument="Barmenia Krankenversicherung AG, Tarif Pflege100 (Pflege-Monatsgeld), AVB Teil III Stand 01.06.2017 (K 4932)", stand="2017-06", abgerufen="2026-12-18")
+def barp():
+    P = "Tarif Pflege100 K 4932"
+    return basis(
+     anerkennung_spv=(True, P, "Gutachten der Pflegepflichtversicherung genügt"),
+     ambulant_gleich_stationaer=(True, P, "Pflegeform unerheblich"),
+     leistung_pg1=(True, P, "volles Monatsgeld ab Pflegegrad 1"),
+     einmalleistung=(True, P, "5-faches Monatsgeld bei erstmals PG4/5"),
+     leistung_ausland=(True, P, "weltweit"),
+     dynamik=(True, P, "alle 3 Jahre 10 %"),
+     nachversicherung=(True, P, "jährlich bis 25 % ohne Anlass bis 60"),
+     leistung_ohne_kostennachweis=(True, P, None),
+     leistung_pg2_prozent=(100, P, "gleiche Leistung in jedem Pflegegrad"),
+     leistung_pg3_prozent=(100, P, "gleiche Leistung in jedem Pflegegrad"),
+     wartezeit=(0, P, "Verzicht auf Wartezeit"),
+     beitragsbefreiung_ab=(4, P, "ab Pflegegrad 4"),
+     eintrittsalter=(999, P, "PM100 ohne Höchstalter"),
+     krieg=(True, P + " zu § 5 Abs. 1a", "Leistung auch bei Kriegsereignissen"),
+     sucht=(True, P + " zu § 5 Abs. 1b", None),
+     vorsatz_nur=(True, P + " zu § 5 Abs. 1b", "auch Vorsatz eingeschlossen"),
+     keine_ruhen_ausland=(True, P, None),
+     keine_pflichtbegutachtung=(True, P, "keine eigene Untersuchung nötig"),
+     beitragspause=(O, None, "Teil I/II nicht gelesen"),
+     anwartschaft=(O, None, "Teil I/II nicht gelesen"),
+     rueckwirkend=(True, P + " zu § 6 Abs. 1", "ab Feststellung der Pflegebedürftigkeit"),
+     ohne_gesundheitsfragen=(False, None, "Gesundheitsangaben beim Abschluss"),
+     verzicht_kuendigung=(O, None, "Teil I/II nicht gelesen"),
+     transparenz_ein_werk=(False, None, "Teil III getrennt von Teil I/II"),
+     transparenz_uebersicht=(False, None, "keine Leistungstabelle"))
+
 TARIFE = [
  T(id="sdk-pflege-pg", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="Pflegeergänzung", tarif="PG", stufe="premium", quelle=SDKP_SRC, k=sdkp()),
  T(id="arag-pflege-pin", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Pflegezusatz", tarif="PIN", stufe="komfort", quelle=ARAGP_SRC, k=aragp()),
@@ -248,6 +279,7 @@ TARIFE = [
  T(id="vpv-pflege-basis", gesellschaft="dfv-deutsche-familienversicherung", anbieter="VPV", produkt="VolksPflege", tarif="Basis", stufe="basis", quelle=VPVP_SRC, k=vpvp(False)),
  T(id="vpv-pflege-exklusiv", gesellschaft="dfv-deutsche-familienversicherung", anbieter="VPV", produkt="VolksPflege", tarif="Exklusiv", stufe="premium", quelle=VPVP_SRC, k=vpvp(True)),
  T(id="muenchener-verein-pflege-dpp430", gesellschaft="munchener-verein-krankenversicherung", anbieter="Münchener Verein", produkt="Deutsche PrivatPflege", tarif="430", stufe="premium", quelle=MVP_SRC, k=mvp()),
+ T(id="barmenia-pflege-100", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="Pflege-Monatsgeld", tarif="Pflege100", stufe="premium", quelle=BARP_SRC, k=barp()),
 ]
 
 def wandle(k):
