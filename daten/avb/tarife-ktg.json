@@ -3,6 +3,138 @@
  "stand": "2026-12-18",
  "tarife": [
   {
+   "id": "arag-ktg-37",
+   "gesellschaft": "arag-kranken",
+   "anbieter": "ARAG",
+   "produkt": "Krankentagegeld",
+   "tarif": "37",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.arag.de/assets/document/arag-bedingungen-kv-zusatz.pdf",
+    "dokument": "ARAG Krankenzusatzversicherung, Bedingungen A842 04.2026: MB/KT 2009, TB/KT 2013 und Tarif 37 (Krankentagegeld)",
+    "stand": "2026-04",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "ktg",
+   "kriterien": {
+    "psychische_erkrankungen": {
+     "wert": true,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37",
+     "hinweis": "keine Sonderbegrenzung, nur 8 Monate Wartezeit Psychotherapie"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 TB § 1",
+     "pruefen": true,
+     "hinweis": "anteilig, mit vorheriger schriftlicher Zustimmung"
+    },
+    "kur_reha": {
+     "wert": false,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 § 5 Abs. 1 g",
+     "pruefen": true,
+     "hinweis": "Kur und Reha ausgeschlossen"
+    },
+    "mutterschutz": {
+     "wert": true,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 § 1a",
+     "hinweis": "Leistung in den Schutzfristen"
+    },
+    "leistung_ausland": {
+     "wert": false,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 § 1 Abs. 7",
+     "hinweis": "im Ausland nur bei stationärer Behandlung"
+    },
+    "aufenthalt_frei": {
+     "wert": false,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 § 5 Abs. 1 f",
+     "hinweis": "außerhalb des gewöhnlichen Aufenthalts nur stationär"
+    },
+    "nachversicherung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "sucht_entzug": {
+     "wert": false,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 § 5 Abs. 1 b",
+     "hinweis": "Entziehungsmaßnahmen ausgeschlossen"
+    },
+    "karenzzeit_min": {
+     "wert": 43,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 Tarif 37",
+     "hinweis": "erster Leistungstag = 43. Tag der AU"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 § 3 Abs. 2",
+     "hinweis": "3 Monate, Unfall keine"
+    },
+    "leistungsdauer_unbegrenzt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_herabsetzung": {
+     "wert": false,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 § 4 Abs. 4",
+     "hinweis": "Herabsetzung bei sinkendem Nettoeinkommen möglich"
+    },
+    "bu_nachleistung": {
+     "wert": true,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 § 15 Abs. 1 b",
+     "hinweis": "laufende AU bis 3 Monate nach Eintritt der BU"
+    },
+    "berufswechsel_frei": {
+     "wert": false,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 § 9 Abs. 5",
+     "hinweis": "Berufswechsel anzeigepflichtig"
+    },
+    "keine_bu_vermutung_kurz": {
+     "wert": true,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37",
+     "hinweis": "keine BU-Vermutung geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 TB § 14",
+     "hinweis": "Verzicht nur mit Krankheitskosten-Vollversicherung bei der ARAG"
+    },
+    "beitragsbefreiung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "anwartschaft": {
+     "wert": true,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 § 15 Abs. 2",
+     "hinweis": "Anwartschaft bzw. Ruhen möglich"
+    },
+    "au_rueckwirkend": {
+     "wert": false,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 § 9 Abs. 1",
+     "hinweis": "Kürzung bei verspäteter Anzeige möglich"
+    },
+    "rentenbeginn_flexibel": {
+     "wert": true,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 § 15 Abs. 1 c",
+     "hinweis": "Ende mit Bezug der Altersrente"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37",
+     "hinweis": "Sammelwerk aller Zusatztarife"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "hallesche-ktg",
    "gesellschaft": "hallesche-kranken",
    "anbieter": "Hallesche",

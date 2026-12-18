@@ -112,7 +112,20 @@ def unik():
      transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
     )
 
+ARAGK_SRC = dict(url="https://www.arag.de/assets/document/arag-bedingungen-kv-zusatz.pdf",
+                 dokument="ARAG Krankenzusatzversicherung, Bedingungen A842 04.2026: MB/KT 2009, TB/KT 2013 und Tarif 37 (Krankentagegeld)", stand="2026-04", abgerufen="2026-12-18")
+def aragk():
+    P = "ARAG A842 TB/KT 2013 Tarif 37"
+    return mbkt(P,
+     wiedereingliederung=(True, P + " TB § 1", "anteilig, mit vorheriger schriftlicher Zustimmung?"),
+     kur_reha=(False, P + " § 5 Abs. 1 g", "Kur und Reha ausgeschlossen?"),
+     karenzzeit_min=(43, P + " Tarif 37", "erster Leistungstag = 43. Tag der AU"),
+     kuendigungsverzicht=(False, P + " TB § 14", "Verzicht nur mit Krankheitskosten-Vollversicherung bei der ARAG"),
+     transparenz_ein_werk=(True, P, "Sammelwerk aller Zusatztarife"),
+    )
+
 TARIFE = [
+ T(id="arag-ktg-37", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Krankentagegeld", tarif="37", stufe="basis", quelle=ARAGK_SRC, k=aragk()),
  T(id="hallesche-ktg", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="Krankentagegeld", tarif="KT (PM 25u)", stufe="komfort", quelle=HALK_SRC, k=halk()),
  T(id="universa-ktg-uni-kt", gesellschaft="universa-kranken", anbieter="uniVersa", produkt="Krankentagegeld", tarif="uni-KT", stufe="komfort", quelle=UNIK_SRC, k=unik()),
  T(id="huk-ktg", gesellschaft="huk-coburg-kranken", anbieter="HUK-COBURG", produkt="Krankentagegeld", tarif="Krankentagegeld", stufe="komfort", quelle=HUKK_SRC, k=hukk()),
