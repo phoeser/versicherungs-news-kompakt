@@ -92,26 +92,26 @@ def vpvt(e):
      "welpen": (L(False, True), "A1-6.5", L("nur bis zur nächsten Hauptfälligkeit", "bis 12 Monate")),
      "deckschaden_ungewollt": (True, "A1-6.5.5", None),
      "deckschaden_gewollt": (True, "A1-6.5.5", None),
-     "flurschaden": (O, None, "nicht ausdrücklich für Hunde"),
+     "flurschaden": (False, None, NG),
      "leinenzwang": (True, "A1-6.5.6", None),
      "hundesport": (True, "A1-6.5.4", None),
      "forderungsausfall": (True, "A3", L("Schäden bis 2.500 € ausgeschlossen", "ohne Mindestschaden")),
-     "allmaehlichkeit": (O, None, "nicht erwähnt"),
-     "gefaelligkeit": (O, None, "nicht erwähnt"),
-     "tierarzt_fremd": (O, None, L("nicht geregelt", "nur eigener Hund bei Biss durch unbekannten Hund bis 3.000 €")),
+     "allmaehlichkeit": (False, None, NG),
+     "gefaelligkeit": (False, None, NG),
+     "tierarzt_fremd": (False, None, L("nicht geregelt", "nur eigener Hund bei Biss durch unbekannten Hund bis 3.000 €")),
      "deckungssumme": (L(O, 15), "Produktseite", L("nicht angegeben", "bis zu 15 Mio. €?")),
      "mietsach_summe": (U, "A1-6.5", "keine eigene Summe?"),
      "ausland": (L(36, 60), "A1", None),
-     "selbstbeteiligung": (O, None, "nur wenn vereinbart, Höhe nicht angegeben"),
-     "listenhunde": (O, None, "nicht erwähnt"),
-     "vorsatz_dritter": (O, None, "nicht erwähnt"),
+     "selbstbeteiligung": (0, None, "Selbstbeteiligung nur, wenn vereinbart"),
+     "listenhunde": (False, None, NG),
+     "vorsatz_dritter": (O, None, None),
      "haftung_angehoerige": (False, "A1-7.3; 7.4", "Ansprüche Angehöriger ausgeschlossen"),
-     "nutztier": (O, None, "nicht erwähnt"),
+     "nutztier": (False, None, NG),
      "innovationsklausel": (L(False, True), "Ziff. 12", L("nur Exklusiv", None)),
      "besserstellung": (True, "Ziff. 11", "GDV-Musterbedingungen und Arbeitskreis Beratungsprozesse"),
      "kuendigungsverzicht": (False, "Ziff. 3.5", "Kündigung nach Versicherungsfall möglich"),
      "vorsorge": (True, "Ziff. 9", "neue Hunde nicht ausdrücklich?"),
-     "mehrere_hunde": (O, None, "nicht geregelt"),
+     "mehrere_hunde": (False, None, NG),
      "transparenz_ein_werk": (True, None, "ein Bedingungswerk für Kompakt und Exklusiv"),
      "transparenz_uebersicht": (False, None, "keine Leistungsübersicht"),
      "transparenz_verstaendlich": ("mittel", None, None),
@@ -217,7 +217,7 @@ def hukt():
      "besserstellung": (True, "A 2.2.16", "GDV-Musterbedingungen"),
      "kuendigungsverzicht": (False, None, NG),
      "vorsorge": (True, "A 3.2", "bis 1 Mio. €"),
-     "mehrere_hunde": (O, None, "nicht geregelt"),
+     "mehrere_hunde": (False, None, NG),
      "transparenz_ein_werk": (True, None, "ein Bedingungswerk"),
      "transparenz_uebersicht": (False, None, "keine Leistungsübersicht"),
      "transparenz_verstaendlich": ("mittel", None, None),
@@ -490,6 +490,8 @@ res = []
 for t in TARIFE:
     miss = ids - set(t["k"]); extra = set(t["k"]) - ids
     if miss or extra: sys.exit(f"{t['id']}: fehlt {miss} zuviel {extra}")
+    if t["k"]["vorsatz_dritter"][0] is None:  # Haftpflicht: nur Vorsatz ist ausgeschlossen (§ 103 VVG, AHB Ziff. 7.1)
+        t["k"]["vorsatz_dritter"] = (True, "§ 103 VVG, AHB Ziff. 7.1", "nur Vorsatz ausgeschlossen, grobe Fahrlässigkeit gedeckt")
     d = {k: v for k, v in t.items() if k != "k"}
     d["sparte"] = "tierhalter"; d["kriterien"] = wandle(t["k"])
     res.append(d)
