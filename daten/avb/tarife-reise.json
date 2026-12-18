@@ -744,6 +744,899 @@
    }
   },
   {
+   "id": "dkv-reise-rd",
+   "gesellschaft": "dkv-deutsche-krankenversicherung",
+   "anbieter": "DKV",
+   "produkt": "ReiseMed",
+   "tarif": "RD",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.dkv.com/productdb_img/pdf/B546.pdf",
+    "dokument": "DKV ReiseMed Tarif RD, Allgemeine Versicherungsbedingungen, Formular B 546 (4.22)",
+    "stand": "2022-04",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.6",
+     "hinweis": "sinnvoll und vertretbar genügt"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.5, 6.4",
+     "hinweis": "bis zur Transportfähigkeit"
+    },
+    "usa_kanada": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.2",
+     "hinweis": "Ausland ohne Einschränkung"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.6"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.1",
+     "hinweis": "Frühgeburt bis Ende 36. Woche"
+    },
+    "hilfsmittel": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.6",
+     "hinweis": "erstmals auf der Reise nötig, ohne Seh- und Hörhilfen"
+    },
+    "begleitperson": {
+     "wert": false,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.6",
+     "hinweis": "nur bei minderjährigen Versicherten"
+    },
+    "kinderbetreuung": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.6"
+    },
+    "such_rettung": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.6"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.6"
+    },
+    "reisedauer": {
+     "wert": 56,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.5",
+     "hinweis": "erste 8 Wochen"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "AVB Tarif RD B 546",
+     "hinweis": "keine Selbstbeteiligung geregelt"
+    },
+    "such_rettung_summe": {
+     "wert": 10000,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.6"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 999999999,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.6",
+     "hinweis": "unmittelbare Kosten ohne Höchstbetrag"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 5.3",
+     "hinweis": "keine Altersgrenze, Beitrag ab 65/70 höher"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.7",
+     "hinweis": "ausgeschlossen nur, wenn die Behandlung feststand oder Reisegrund war"
+    },
+    "psychisch": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.7",
+     "hinweis": "nur Psychotherapie ausgeschlossen"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546",
+     "hinweis": "kein Pandemieausschluss"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.7",
+     "hinweis": "kein Kriegsausschluss"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 1.7",
+     "hinweis": "keine Sportausschlüsse"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Anlage",
+     "pruefen": true,
+     "hinweis": "24-h-Notruf, Kostenübernahme gegebenenfalls"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 4.2",
+     "pruefen": true,
+     "hinweis": "nur Antrag vor Reiseantritt"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 2.3",
+     "hinweis": "DKV tritt in Vorleistung"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "AVB Tarif RD B 546",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": true,
+     "fundstelle": "AVB Tarif RD B 546 Ziff. 6.1",
+     "hinweis": "kein Kündigungsrecht nach Leistungsfall"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Werk mit Anlage"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "Tabellen nur zu Assistance und Beiträgen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "dfv-reise",
+   "gesellschaft": "dfv-deutsche-familienversicherung",
+   "anbieter": "DFV",
+   "produkt": "Auslandsreisekrankenversicherung",
+   "tarif": "Jahresvertrag",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.deutsche-familienversicherung.de/fileadmin/media/pdf/produkte/stationaer/versicherungsbedingungen-auslandskranken.pdf",
+    "dokument": "DFV Auslandsreisekrankenversicherung, Versicherungsbedingungen Fassung 01.04.2014 (KV_DFV_VB_0006_2207)",
+    "stand": "2022-07",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": false,
+     "fundstelle": "VB DFV Auslandskranken Nr. 2.7",
+     "hinweis": "medizinisch notwendig und vertretbar"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": false,
+     "fundstelle": "VB DFV Auslandskranken Nr. 6.2",
+     "hinweis": "Schutz endet nach 2 Monaten; Verlängerung nur bei Vertragsende (12.8)"
+    },
+    "usa_kanada": {
+     "wert": true,
+     "fundstelle": "VB DFV Auslandskranken Nr. 6.1",
+     "hinweis": "weltweit"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "VB DFV Auslandskranken Nr. 2.7"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "VB DFV Auslandskranken Nr. 2.1",
+     "hinweis": "akut und unvorhersehbar"
+    },
+    "hilfsmittel": {
+     "wert": true,
+     "fundstelle": "VB DFV Auslandskranken Nr. 2.7",
+     "hinweis": "erstmals auf der Reise nötig"
+    },
+    "begleitperson": {
+     "wert": false,
+     "fundstelle": "VB DFV Auslandskranken Nr. 2.7",
+     "hinweis": "nur bei minderjährigen Versicherten"
+    },
+    "kinderbetreuung": {
+     "wert": true,
+     "fundstelle": "VB DFV Auslandskranken Nr. 2.7"
+    },
+    "such_rettung": {
+     "wert": false,
+     "fundstelle": "VB DFV Auslandskranken",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "VB DFV Auslandskranken Nr. 2.7"
+    },
+    "reisedauer": {
+     "wert": 61,
+     "fundstelle": "VB DFV Auslandskranken Nr. 2.1, 2.2",
+     "hinweis": "2 Monate"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "VB DFV Auslandskranken",
+     "hinweis": "keine Selbstbeteiligung geregelt"
+    },
+    "such_rettung_summe": {
+     "wert": 0,
+     "fundstelle": "VB DFV Auslandskranken",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 12000,
+     "fundstelle": "VB DFV Auslandskranken Nr. 2.7"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "VB DFV Auslandskranken Nr. 8.4",
+     "hinweis": "keine Altersgrenze, Beitrag ab 65/75 höher"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "VB DFV Auslandskranken Nr. 2.3, 4",
+     "hinweis": "akute unvorhersehbare Verschlechterung versichert"
+    },
+    "psychisch": {
+     "wert": true,
+     "fundstelle": "VB DFV Auslandskranken Nr. 4",
+     "hinweis": "nur Psychotherapie ausgeschlossen"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "VB DFV Auslandskranken",
+     "hinweis": "kein Pandemieausschluss"
+    },
+    "krieg_passiv": {
+     "wert": false,
+     "fundstelle": "VB DFV Auslandskranken Nr. 4",
+     "hinweis": "Kriegsereignisse ausgeschlossen"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "VB DFV Auslandskranken",
+     "hinweis": "keine Sportausschlüsse"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": false,
+     "fundstelle": "VB DFV Auslandskranken",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "VB DFV Auslandskranken Nr. 1.1",
+     "pruefen": true,
+     "hinweis": "nur GKV/PKV und Wohnsitz in Deutschland"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": false,
+     "fundstelle": "VB DFV Auslandskranken Nr. 2.5",
+     "hinweis": "Leistungen Dritter gehen vor"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "VB DFV Auslandskranken Nr. 5.4",
+     "hinweis": "Übersetzungskosten werden abgezogen"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": true,
+     "fundstelle": "VB DFV Auslandskranken Nr. 12.2",
+     "hinweis": "kein Kündigungsrecht nach Leistungsfall"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Werk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "muenchener-verein-reise-501",
+   "gesellschaft": "munchener-verein-krankenversicherung",
+   "anbieter": "Münchener Verein",
+   "produkt": "Auslandsreise-Krankenversicherung",
+   "tarif": "501 Einzelschutz",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://direkt.muenchener-verein.de/ARKV_T501T502_20240401_Bedingungen_MuenchenerVerein_PKV_Zusatz_Auslandsreise_KV.pdf",
+    "dokument": "Münchener Verein Auslandsreise-Krankenversicherung Tarif 501/502, AVB 01/2022 (100 32 70/02), Vertragsinformationen 04/2024",
+    "stand": "2024-04",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 5 Abs. 2a",
+     "hinweis": "sinnvoll und vertretbar genügt"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 8"
+    },
+    "usa_kanada": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 1 Abs. 1",
+     "hinweis": "weltweit außer Wohnsitzland"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 5 Abs. 1h, 1i"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 1 Abs. 2",
+     "hinweis": "Frühgeburt bis Ende 36. Woche"
+    },
+    "hilfsmittel": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 5 Abs. 1d",
+     "hinweis": "erstmals auf der Reise nötig"
+    },
+    "begleitperson": {
+     "wert": false,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 5 Abs. 1f",
+     "hinweis": "nur bei minderjährigen Versicherten"
+    },
+    "kinderbetreuung": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 5 Abs. 2b, 2c"
+    },
+    "such_rettung": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 5 Abs. 2d"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 5 Abs. 2e, 2f"
+    },
+    "reisedauer": {
+     "wert": 70,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 1 Abs. 3",
+     "hinweis": "erste 70 Tage"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "AVB ARKV 501/502 01/2022",
+     "hinweis": "keine Selbstbeteiligung geregelt"
+    },
+    "such_rettung_summe": {
+     "wert": 5000,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 5 Abs. 2d"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 999999999,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 5 Abs. 2e",
+     "hinweis": "ohne Höchstbetrag"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 9",
+     "hinweis": "keine Altersgrenze, Beitrag ab 65/75 höher"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 6 Abs. 1a, 1b",
+     "hinweis": "ausgeschlossen nur, wenn die Behandlung feststand oder Reisegrund war"
+    },
+    "psychisch": {
+     "wert": false,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 6 Abs. 1i",
+     "hinweis": "auch psychiatrische Behandlung ausgeschlossen"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022",
+     "hinweis": "kein Pandemieausschluss"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 6 Abs. 1c",
+     "hinweis": "versichert, wenn vom Krieg überrascht"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022",
+     "hinweis": "keine Sportausschlüsse"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": false,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 5 Abs. 1j",
+     "hinweis": "Kostenübernahmegarantie nicht geregelt"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": false,
+     "hinweis": "Gesundheitsdaten im Antrag, Zuschläge möglich"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 6 Abs. 3",
+     "hinweis": "zuerst eingereicht = Münchener Verein zahlt zuerst"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 7 Abs. 6",
+     "hinweis": "Übersetzungskosten werden abgezogen"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": true,
+     "fundstelle": "AVB ARKV 501/502 01/2022 § 11",
+     "hinweis": "kein Kündigungsrecht nach Leistungsfall"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "AVB, Informationsblatt und Vertragsinformationen getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "sdk-reise-ar",
+   "gesellschaft": "suddeutsche-kranken",
+   "anbieter": "SDK",
+   "produkt": "Auslandsreiseschutz",
+   "tarif": "AR",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.sdk.de/downloads/Bedingungen/AVB-Auslandsversicherung.pdf",
+    "dokument": "SDK Auslandsreiseschutz Tarif AR (mit Unfallbaustein ARU), AVB/AUB 1.538/10.26, Stand 08.10.2026",
+    "stand": "2026-10",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.4(4)",
+     "hinweis": "sinnvoll und vertretbar genügt"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.7(2)"
+    },
+    "usa_kanada": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.1(5)",
+     "hinweis": "jeder Staat außer Wohnsitzstaat"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.4(4)"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.1(2)",
+     "hinweis": "Frühgeburt bis Ende 36. Woche"
+    },
+    "hilfsmittel": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.4(2), (4)",
+     "hinweis": "erstmals auf der Reise nötig"
+    },
+    "begleitperson": {
+     "wert": false,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.4(4)",
+     "hinweis": "nur bei minderjährigen Versicherten"
+    },
+    "kinderbetreuung": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.4(4)",
+     "hinweis": "Notfallbetreuung von Kindern"
+    },
+    "such_rettung": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26 ARU 2.2",
+     "hinweis": "über den Unfallbaustein ARU"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.4(4)"
+    },
+    "reisedauer": {
+     "wert": 56,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.1(6)",
+     "hinweis": "Verlängerung gegen Zuschlag"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "AVB SDK AR 1.538/10.26",
+     "hinweis": "keine Selbstbeteiligung geregelt"
+    },
+    "such_rettung_summe": {
+     "wert": 5000,
+     "fundstelle": "AVB SDK AR 1.538/10.26 ARU 2.2"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 12000,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.4(4)"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.8(4)",
+     "hinweis": "keine Altersgrenze, ab 60 höherer Beitrag"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.1(2), A.5(1)a, b",
+     "hinweis": "akute Verschlechterung ausdrücklich Versicherungsfall"
+    },
+    "psychisch": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.5(1)e",
+     "hinweis": "nur Psychotherapie und Hypnose ausgeschlossen"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26",
+     "hinweis": "kein Pandemieausschluss"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.5(1)c",
+     "hinweis": "ausgeschlossen nur vorhersehbarer Krieg (Reisewarnung)"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26",
+     "hinweis": "keine Sportausschlüsse im Krankenteil"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": false,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.4(4)",
+     "hinweis": "Notrufservice genannt, Kostengarantie nicht geregelt"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": false,
+     "hinweis": "Vorerkrankungsprüfung im Online-Antrag"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": false,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.11(1)",
+     "pruefen": true,
+     "hinweis": "andere Versicherungen gehen vor"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "AVB SDK AR 1.538/10.26",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": true,
+     "fundstelle": "AVB SDK AR 1.538/10.26 A.3",
+     "hinweis": "Krankenteil ohne Kündigungsrecht nach Leistungsfall"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Informationsblatt, AVB/AUB und weitere Dokumente"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "barmenia-reise-travel-plus",
+   "gesellschaft": "barmenia-kv-ag",
+   "anbieter": "Barmenia",
+   "produkt": "Auslandsreise-Krankenversicherung",
+   "tarif": "Travel+ Single",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://cdn.barmeniagothaer.de/barmeniagothaer/media/tiere_freizeit/reise/reise_kranken/avb-auslandsreise-krankenversicherung-travelk9000.pdf",
+    "dokument": "Barmenia Auslandsreise-Krankenversicherung Travel+ (TRKS+/TRKF+), AVB K 9000 0625 DT, Stand 01.10.2025",
+    "stand": "2025-10",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000 § 4 h",
+     "hinweis": "sinnvoll und vertretbar genügt"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000 § 10 Abs. 2",
+     "hinweis": "längstens bis Vertragsende"
+    },
+    "usa_kanada": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000 § 1 Abs. 1",
+     "hinweis": "Ausland ohne Einschränkung"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000 § 4 a",
+     "pruefen": true,
+     "hinweis": "Füllungen und Reparatur; schmerzstillend nicht ausdrücklich"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000 § 1 Abs. 4"
+    },
+    "hilfsmittel": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000 § 4 a",
+     "hinweis": "erstmals auf der Reise nötig"
+    },
+    "begleitperson": {
+     "wert": false,
+     "fundstelle": "AVB Travel+ K 9000 § 4 h",
+     "hinweis": "Rooming-in nur für minderjährige Kinder"
+    },
+    "kinderbetreuung": {
+     "wert": false,
+     "fundstelle": "AVB Travel+ K 9000 § 4 e",
+     "hinweis": "Notfallbetreuung nur im Familientarif"
+    },
+    "such_rettung": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000 § 4 g"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000 § 4 i"
+    },
+    "reisedauer": {
+     "wert": 56,
+     "fundstelle": "AVB Travel+ K 9000 § 1 Abs. 3",
+     "hinweis": "8 Wochen"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "AVB Travel+ K 9000",
+     "hinweis": "keine Selbstbeteiligung geregelt"
+    },
+    "such_rettung_summe": {
+     "wert": 5000,
+     "fundstelle": "AVB Travel+ K 9000 § 4 g"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 10000,
+     "fundstelle": "AVB Travel+ K 9000 § 4 i"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "AVB Travel+ K 9000 § 11",
+     "hinweis": "keine Altersgrenze, ab 66 höherer Beitrag"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000 § 6 Abs. 1 a",
+     "hinweis": "Verschlechterung während der Reise versichert"
+    },
+    "psychisch": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000 § 6 e",
+     "hinweis": "nur Psychotherapie ausgeschlossen"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000 § 4 a",
+     "hinweis": "Pandemie ausdrücklich eingeschlossen"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000 § 6 b",
+     "hinweis": "nur aktive Teilnahme ausgeschlossen"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000 § 6 c",
+     "hinweis": "keine Sportausschlüsse"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": false,
+     "fundstelle": "AVB Travel+ K 9000 § 7",
+     "hinweis": "Kostenzusage nur auf Antrag"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000",
+     "pruefen": true,
+     "hinweis": "keine Gesundheitsfragen im Bedingungswerk"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": false,
+     "fundstelle": "AVB Travel+ K 9000 § 9 Abs. 2",
+     "hinweis": "gesetzliche Leistungen gehen vor"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "AVB Travel+ K 9000 § 8",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": true,
+     "fundstelle": "AVB Travel+ K 9000 § 17 Abs. 1",
+     "hinweis": "kein Kündigungsrecht nach Leistungsfall"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Werk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle auf S. 1–2"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "arag-reise-rkj",
+   "gesellschaft": "arag-kranken",
+   "anbieter": "ARAG",
+   "produkt": "Auslandsreise-Krankenversicherung",
+   "tarif": "RK-J",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.arag.de/assets/document/bedingungen-arag-auslandsreise-5.2024.pdf",
+    "dokument": "ARAG Auslandsreise-Krankenversicherung Tarife RK-J/RK-JF/RK-J70, Bedingungsheft A 826 (AVB Stand 4.2023, Heft 5.2024)",
+    "stand": "2024-05",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": true,
+     "fundstelle": "AVB ARAG RK-J A 826 § 4 Abs. 6 g",
+     "hinweis": "sinnvoll und vertretbar genügt"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": true,
+     "fundstelle": "AVB ARAG RK-J A 826 § 2 Abs. 6"
+    },
+    "usa_kanada": {
+     "wert": true,
+     "fundstelle": "AVB ARAG RK-J A 826 § 1 Abs. 4",
+     "hinweis": "Ausland ohne Einschränkung"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "AVB ARAG RK-J A 826 § 4 Abs. 6 c"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "AVB ARAG RK-J A 826 § 1 Abs. 2",
+     "hinweis": "Frühgeburt vor Ende 36. Woche"
+    },
+    "hilfsmittel": {
+     "wert": false,
+     "fundstelle": "AVB ARAG RK-J A 826 § 5 Abs. 1 h",
+     "hinweis": "ausgeschlossen bis auf Gehstützen, Bandagen u. Ä."
+    },
+    "begleitperson": {
+     "wert": false,
+     "fundstelle": "AVB ARAG RK-J A 826 § 4 Abs. 6 e",
+     "hinweis": "nur bei Kindern bis 12"
+    },
+    "kinderbetreuung": {
+     "wert": false,
+     "fundstelle": "AVB ARAG RK-J A 826",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "such_rettung": {
+     "wert": false,
+     "fundstelle": "AVB ARAG RK-J A 826",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "AVB ARAG RK-J A 826 § 4 Abs. 6 h"
+    },
+    "reisedauer": {
+     "wert": 42,
+     "fundstelle": "AVB ARAG RK-J A 826 § 1 Abs. 5",
+     "hinweis": "6 Wochen"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "AVB ARAG RK-J A 826",
+     "hinweis": "keine Selbstbeteiligung geregelt"
+    },
+    "such_rettung_summe": {
+     "wert": 0,
+     "fundstelle": "AVB ARAG RK-J A 826",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 10250,
+     "fundstelle": "AVB ARAG RK-J A 826 § 4 Abs. 6 h"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "AVB ARAG RK-J A 826 § 1 Abs. 6",
+     "hinweis": "ab 70 eigener Tarif RK-J70"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "AVB ARAG RK-J A 826 § 1 Abs. 2, § 5 Abs. 1 a, b",
+     "hinweis": "ausgeschlossen nur, wenn die Behandlung feststand oder Reisegrund war"
+    },
+    "psychisch": {
+     "wert": true,
+     "fundstelle": "AVB ARAG RK-J A 826 § 5 Abs. 1 e",
+     "hinweis": "nur ambulante Psychotherapie ausgeschlossen"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "AVB ARAG RK-J A 826",
+     "hinweis": "kein Pandemieausschluss"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB ARAG RK-J A 826 § 5 Abs. 1 c",
+     "hinweis": "ausgeschlossen nur bei Reisewarnung vor Antritt"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "AVB ARAG RK-J A 826 § 5 Abs. 1 d",
+     "hinweis": "keine Sportausschlüsse"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": false,
+     "fundstelle": "AVB ARAG RK-J A 826",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "Risikofragen im Antrag laut Datenschutzhinweis"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": false,
+     "fundstelle": "AVB ARAG RK-J A 826 § 5 Abs. 4",
+     "hinweis": "Ansprüche gegen Dritte gehen vor"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "AVB ARAG RK-J A 826",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": true,
+     "fundstelle": "AVB ARAG RK-J A 826 § 3 Abs. 1",
+     "hinweis": "kein Kündigungsrecht nach Leistungsfall"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Bedingungsheft A 826"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "wgv-reise",
    "gesellschaft": "wurzburger-versicherung",
    "anbieter": "WGV",
