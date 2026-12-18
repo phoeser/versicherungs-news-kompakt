@@ -930,8 +930,9 @@
      "hinweis": "Fälle in der Laufzeit des Vorversicherers gedeckt"
     },
     "kostenminderung": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": true,
+     "fundstelle": "17.1.3",
+     "hinweis": "nur Abstimmung Kosten verursachender Maßnahmen nach Möglichkeit"
     },
     "scheidung": {
      "wert": false,
@@ -1088,8 +1089,9 @@
      "hinweis": "Fälle in der Laufzeit des Vorversicherers gedeckt; Besserstellungs-Garantie 5.6"
     },
     "kostenminderung": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": true,
+     "fundstelle": "17.1.3",
+     "hinweis": "nur Abstimmung Kosten verursachender Maßnahmen nach Möglichkeit"
     },
     "scheidung": {
      "wert": false,
@@ -3954,8 +3956,9 @@
      "hinweis": "Widerspruchs- und Klageverfahren"
     },
     "vorsatz_straf": {
-     "wert": null,
-     "hinweis": "nicht geprüft"
+     "wert": false,
+     "fundstelle": "§ 2 i bb",
+     "hinweis": "bei Vorsatzvorwurf zunächst kein Schutz, rückwirkend nur ohne Vorsatzverurteilung"
     },
     "opferschutz": {
      "wert": true,
@@ -4038,8 +4041,8 @@
      "hinweis": "Anwalts-Hotline"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht gefunden"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "wartezeit_verzicht": {
      "wert": true,
@@ -4110,8 +4113,10 @@
      "hinweis": "Widerspruchs- und Klageverfahren"
     },
     "vorsatz_straf": {
-     "wert": null,
-     "hinweis": "erweiterter Straf-RS, Umfang nicht geprüft"
+     "wert": true,
+     "fundstelle": "Produktübersicht",
+     "pruefen": true,
+     "hinweis": "erweiterter Straf-Rechtsschutz"
     },
     "opferschutz": {
      "wert": true,
@@ -4194,8 +4199,8 @@
      "hinweis": "auch für nicht versicherte Fälle"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht gefunden"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "wartezeit_verzicht": {
      "wert": true,
