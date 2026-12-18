@@ -208,6 +208,37 @@ def vpvp(exkl):
      transparenz_ein_werk=(False, None, "Bedingungen, Anhang, Assistance-Beiblatt und Garantien getrennt"),
      transparenz_uebersicht=(True, None, "Leistungstabelle im Anhang"))
 
+MVP_SRC = dict(url="https://direkt.muenchener-verein.de/Pflege_tDPP_20240401_lokal_Bedingungen_MuenchenerVerein_PKV-Zusatz_DeutschePrivatPflege.pdf",
+               dokument="Münchener Verein Deutsche PrivatPflege, Tarifbedingungen Pflegetagegeld 06/2019 (100 45 51/05), Vertragsinformationen 04/2024, Tarif 430", stand="2024-04", abgerufen="2026-12-18")
+def mvp():
+    P = "Bedingungen DPP Tarif 430"
+    return basis(
+     anerkennung_spv=(True, P + " Ziff. 5.4", "Feststellung des Medizinischen Dienstes maßgeblich"),
+     ambulant_gleich_stationaer=(True, P + " Ziff. 2.1", None),
+     leistung_pg1=(True, P + " Ziff. 2.1", "50 %"),
+     einmalleistung=(False, P, "nur Zusatztarife 434/439"),
+     leistung_ausland=(True, P + " Ziff. 1", "weltweit"),
+     dynamik=(True, P + " Ziff. 7.1", "nach Verbraucherpreisindex bis 71"),
+     nachversicherung=(False, P, "nur über Optionstarif 499"),
+     leistung_ohne_kostennachweis=(True, P + " Ziff. 5.2", None),
+     leistung_pg2_prozent=(100, P + " Ziff. 2.1", None),
+     leistung_pg3_prozent=(100, P + " Ziff. 2.1", None),
+     wartezeit=(0, P + " Ziff. 1", "keine"),
+     beitragsbefreiung_ab=(9, P, "nur Zusatztarif 421 B"),
+     eintrittsalter=(999, P, "keine Altersgrenze geregelt"),
+     krieg=(False, P + " Ziff. 1", "nur bei Überraschung im Ausland versichert"),
+     sucht=(O, None, "AB/PV 2017 nicht gelesen"),
+     vorsatz_nur=(O, None, "AB/PV 2017 nicht gelesen"),
+     keine_ruhen_ausland=(True, P + " Ziff. 1", None),
+     keine_pflichtbegutachtung=(False, P + " Ziff. 6.1", "Untersuchung durch eigenen Arzt möglich"),
+     beitragspause=(False, P, NG),
+     anwartschaft=(True, None, "Anwartschaftsbedingungen 100 45 80/01"),
+     rueckwirkend=(False, P + " Ziff. 5.5", "ab Antrag"),
+     ohne_gesundheitsfragen=(False, None, "Gesundheitsdaten im Antrag"),
+     verzicht_kuendigung=(False, None, "Kündigung zum Versicherungsjahresende laut Vertragsinformationen?"),
+     transparenz_ein_werk=(False, None, "Tarifbedingungen, Option, Anwartschaft, Informationsblatt getrennt"),
+     transparenz_uebersicht=(True, None, "Tarifübersicht im Informationsblatt"))
+
 TARIFE = [
  T(id="sdk-pflege-pg", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="Pflegeergänzung", tarif="PG", stufe="premium", quelle=SDKP_SRC, k=sdkp()),
  T(id="arag-pflege-pin", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Pflegezusatz", tarif="PIN", stufe="komfort", quelle=ARAGP_SRC, k=aragp()),
@@ -216,6 +247,7 @@ TARIFE = [
  T(id="hallesche-pflege-olgaflex", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="Pflegetagegeld", tarif="OLGAflex", stufe="premium", quelle=HALP_SRC, k=halp()),
  T(id="vpv-pflege-basis", gesellschaft="dfv-deutsche-familienversicherung", anbieter="VPV", produkt="VolksPflege", tarif="Basis", stufe="basis", quelle=VPVP_SRC, k=vpvp(False)),
  T(id="vpv-pflege-exklusiv", gesellschaft="dfv-deutsche-familienversicherung", anbieter="VPV", produkt="VolksPflege", tarif="Exklusiv", stufe="premium", quelle=VPVP_SRC, k=vpvp(True)),
+ T(id="muenchener-verein-pflege-dpp430", gesellschaft="munchener-verein-krankenversicherung", anbieter="Münchener Verein", produkt="Deutsche PrivatPflege", tarif="430", stufe="premium", quelle=MVP_SRC, k=mvp()),
 ]
 
 def wandle(k):
