@@ -982,6 +982,140 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "muenchener-verein-pflege-dpp430",
+   "gesellschaft": "munchener-verein-krankenversicherung",
+   "anbieter": "Münchener Verein",
+   "produkt": "Deutsche PrivatPflege",
+   "tarif": "430",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://direkt.muenchener-verein.de/Pflege_tDPP_20240401_lokal_Bedingungen_MuenchenerVerein_PKV-Zusatz_DeutschePrivatPflege.pdf",
+    "dokument": "Münchener Verein Deutsche PrivatPflege, Tarifbedingungen Pflegetagegeld 06/2019 (100 45 51/05), Vertragsinformationen 04/2024, Tarif 430",
+    "stand": "2024-04",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "pflege",
+   "kriterien": {
+    "anerkennung_spv": {
+     "wert": true,
+     "fundstelle": "Bedingungen DPP Tarif 430 Ziff. 5.4",
+     "hinweis": "Feststellung des Medizinischen Dienstes maßgeblich"
+    },
+    "ambulant_gleich_stationaer": {
+     "wert": true,
+     "fundstelle": "Bedingungen DPP Tarif 430 Ziff. 2.1"
+    },
+    "leistung_pg1": {
+     "wert": true,
+     "fundstelle": "Bedingungen DPP Tarif 430 Ziff. 2.1",
+     "hinweis": "50 %"
+    },
+    "einmalleistung": {
+     "wert": false,
+     "fundstelle": "Bedingungen DPP Tarif 430",
+     "hinweis": "nur Zusatztarife 434/439"
+    },
+    "leistung_ausland": {
+     "wert": true,
+     "fundstelle": "Bedingungen DPP Tarif 430 Ziff. 1",
+     "hinweis": "weltweit"
+    },
+    "dynamik": {
+     "wert": true,
+     "fundstelle": "Bedingungen DPP Tarif 430 Ziff. 7.1",
+     "hinweis": "nach Verbraucherpreisindex bis 71"
+    },
+    "nachversicherung": {
+     "wert": false,
+     "fundstelle": "Bedingungen DPP Tarif 430",
+     "hinweis": "nur über Optionstarif 499"
+    },
+    "leistung_ohne_kostennachweis": {
+     "wert": true,
+     "fundstelle": "Bedingungen DPP Tarif 430 Ziff. 5.2"
+    },
+    "leistung_pg2_prozent": {
+     "wert": 100,
+     "fundstelle": "Bedingungen DPP Tarif 430 Ziff. 2.1"
+    },
+    "leistung_pg3_prozent": {
+     "wert": 100,
+     "fundstelle": "Bedingungen DPP Tarif 430 Ziff. 2.1"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "Bedingungen DPP Tarif 430 Ziff. 1",
+     "hinweis": "keine"
+    },
+    "beitragsbefreiung_ab": {
+     "wert": 9,
+     "fundstelle": "Bedingungen DPP Tarif 430",
+     "hinweis": "nur Zusatztarif 421 B"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Bedingungen DPP Tarif 430",
+     "hinweis": "keine Altersgrenze geregelt"
+    },
+    "krieg": {
+     "wert": false,
+     "fundstelle": "Bedingungen DPP Tarif 430 Ziff. 1",
+     "hinweis": "nur bei Überraschung im Ausland versichert"
+    },
+    "sucht": {
+     "wert": null,
+     "hinweis": "AB/PV 2017 nicht gelesen"
+    },
+    "vorsatz_nur": {
+     "wert": null,
+     "hinweis": "AB/PV 2017 nicht gelesen"
+    },
+    "keine_ruhen_ausland": {
+     "wert": true,
+     "fundstelle": "Bedingungen DPP Tarif 430 Ziff. 1"
+    },
+    "keine_pflichtbegutachtung": {
+     "wert": false,
+     "fundstelle": "Bedingungen DPP Tarif 430 Ziff. 6.1",
+     "hinweis": "Untersuchung durch eigenen Arzt möglich"
+    },
+    "beitragspause": {
+     "wert": false,
+     "fundstelle": "Bedingungen DPP Tarif 430",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "anwartschaft": {
+     "wert": true,
+     "hinweis": "Anwartschaftsbedingungen 100 45 80/01"
+    },
+    "rueckwirkend": {
+     "wert": false,
+     "fundstelle": "Bedingungen DPP Tarif 430 Ziff. 5.5",
+     "hinweis": "ab Antrag"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": false,
+     "hinweis": "Gesundheitsdaten im Antrag"
+    },
+    "verzicht_kuendigung": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "Kündigung zum Versicherungsjahresende laut Vertragsinformationen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarifbedingungen, Option, Anwartschaft, Informationsblatt getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Tarifübersicht im Informationsblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
