@@ -191,3 +191,10 @@ details.belege .bl{display:block;margin-top:3px}details.belege .an{display:block
 
 /* Audioplayer in den Folgenkarten */
 .ep audio{display:block;width:100%;margin-top:.7rem;height:36px}
+
+.claim{display:grid;gap:4px;margin:18px 0 0;padding:18px 22px;border-radius:16px;border:1px solid var(--lime);background:linear-gradient(90deg,var(--glow1),var(--glow2)),var(--card);color:inherit;text-decoration:none}
+.claim b{font-size:22px;line-height:1.2;font-weight:800}
+.claim .claim-k{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--lime)}
+.claim span{color:var(--mute)}
+.claim i{font-style:normal;font-weight:700;color:var(--lime)}
+.claim:hover{box-shadow:var(--shadow)}
