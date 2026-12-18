@@ -700,6 +700,288 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "vpv-pflege-basis",
+   "gesellschaft": "dfv-deutsche-familienversicherung",
+   "anbieter": "VPV",
+   "produkt": "VolksPflege",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://vpv.de/content/produkte/dokumente/prospekte-und-bedingungen/volkspflege-bedingungen.pdf",
+    "dokument": "VPV VolksPflege (Risikoträger DFV Deutsche Familienversicherung AG), Bedingungen und Anhang Fassung 01.10.2019",
+    "stand": "2019-10",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "pflege",
+   "kriterien": {
+    "anerkennung_spv": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.2",
+     "hinweis": "Anerkennung durch die Pflegekasse"
+    },
+    "ambulant_gleich_stationaer": {
+     "wert": false,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Anhang",
+     "hinweis": "stationär in allen Pflegegraden 100 %"
+    },
+    "leistung_pg1": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Anhang",
+     "hinweis": "rund 14 %"
+    },
+    "einmalleistung": {
+     "wert": false,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Anhang",
+     "hinweis": "nur Hospizpauschale 500 €"
+    },
+    "leistung_ausland": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 13",
+     "hinweis": "weltweit"
+    },
+    "dynamik": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.6",
+     "hinweis": "alle 3 Jahre 5 %"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.5",
+     "hinweis": "einmalig bis 30 %"
+    },
+    "leistung_ohne_kostennachweis": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.4",
+     "pruefen": true,
+     "hinweis": "Pflegemonatsgeld nach Einstufung"
+    },
+    "leistung_pg2_prozent": {
+     "wert": 35,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Anhang",
+     "hinweis": "ambulant 316 € von 901 € (Basis)"
+    },
+    "leistung_pg3_prozent": {
+     "wert": 60,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Anhang",
+     "hinweis": "ambulant 545 € von 901 € (Basis)"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 7",
+     "hinweis": "keine"
+    },
+    "beitragsbefreiung_ab": {
+     "wert": 1,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.8",
+     "hinweis": "ab Pflegegrad 1, auf Antrag"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "VB VPV VolksPflege 10/2019",
+     "hinweis": "keine Höchstgrenze geregelt"
+    },
+    "krieg": {
+     "wert": false,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 8",
+     "hinweis": "Krieg ausgeschlossen, Ausnahme ohne Reisewarnung"
+    },
+    "sucht": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 8",
+     "hinweis": "kein Suchtausschluss"
+    },
+    "vorsatz_nur": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 8",
+     "hinweis": "nur Krieg und Vorvertraglichkeit ausgeschlossen"
+    },
+    "keine_ruhen_ausland": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 13"
+    },
+    "keine_pflichtbegutachtung": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.2",
+     "hinweis": "eigenes Gutachten nur ohne Feststellung der Pflegekasse"
+    },
+    "beitragspause": {
+     "wert": false,
+     "fundstelle": "VB VPV VolksPflege 10/2019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "anwartschaft": {
+     "wert": false,
+     "fundstelle": "VB VPV VolksPflege 10/2019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.4",
+     "hinweis": "ab Beginn der festgestellten Pflegebedürftigkeit"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": false,
+     "hinweis": "eine Gesundheitsfrage"
+    },
+    "verzicht_kuendigung": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 12.1"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Bedingungen, Anhang, Assistance-Beiblatt und Garantien getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle im Anhang"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vpv-pflege-exklusiv",
+   "gesellschaft": "dfv-deutsche-familienversicherung",
+   "anbieter": "VPV",
+   "produkt": "VolksPflege",
+   "tarif": "Exklusiv",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://vpv.de/content/produkte/dokumente/prospekte-und-bedingungen/volkspflege-bedingungen.pdf",
+    "dokument": "VPV VolksPflege (Risikoträger DFV Deutsche Familienversicherung AG), Bedingungen und Anhang Fassung 01.10.2019",
+    "stand": "2019-10",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "pflege",
+   "kriterien": {
+    "anerkennung_spv": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.2",
+     "hinweis": "Anerkennung durch die Pflegekasse"
+    },
+    "ambulant_gleich_stationaer": {
+     "wert": false,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Anhang",
+     "hinweis": "stationär in allen Pflegegraden 100 %"
+    },
+    "leistung_pg1": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Anhang",
+     "hinweis": "rund 14 %"
+    },
+    "einmalleistung": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.3, Anhang",
+     "hinweis": "Unfall 40.000 €, je Pflegegradstufe 4.000 €"
+    },
+    "leistung_ausland": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 13",
+     "hinweis": "weltweit"
+    },
+    "dynamik": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.6",
+     "hinweis": "alle 3 Jahre 5 %"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.5",
+     "hinweis": "einmalig bis 30 %"
+    },
+    "leistung_ohne_kostennachweis": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.4",
+     "pruefen": true,
+     "hinweis": "Pflegemonatsgeld nach Einstufung"
+    },
+    "leistung_pg2_prozent": {
+     "wert": 35,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Anhang",
+     "hinweis": "ambulant 316 € von 901 € (Basis)"
+    },
+    "leistung_pg3_prozent": {
+     "wert": 60,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Anhang",
+     "hinweis": "ambulant 545 € von 901 € (Basis)"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 7",
+     "hinweis": "keine"
+    },
+    "beitragsbefreiung_ab": {
+     "wert": 1,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.8",
+     "hinweis": "ab Pflegegrad 1, auf Antrag"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "VB VPV VolksPflege 10/2019",
+     "hinweis": "keine Höchstgrenze geregelt"
+    },
+    "krieg": {
+     "wert": false,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 8",
+     "hinweis": "Krieg ausgeschlossen, Ausnahme ohne Reisewarnung"
+    },
+    "sucht": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 8",
+     "hinweis": "kein Suchtausschluss"
+    },
+    "vorsatz_nur": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 8",
+     "hinweis": "nur Krieg und Vorvertraglichkeit ausgeschlossen"
+    },
+    "keine_ruhen_ausland": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 13"
+    },
+    "keine_pflichtbegutachtung": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.2",
+     "hinweis": "eigenes Gutachten nur ohne Feststellung der Pflegekasse"
+    },
+    "beitragspause": {
+     "wert": false,
+     "fundstelle": "VB VPV VolksPflege 10/2019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "anwartschaft": {
+     "wert": false,
+     "fundstelle": "VB VPV VolksPflege 10/2019",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 2.4",
+     "hinweis": "ab Beginn der festgestellten Pflegebedürftigkeit"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": false,
+     "hinweis": "eine Gesundheitsfrage"
+    },
+    "verzicht_kuendigung": {
+     "wert": true,
+     "fundstelle": "VB VPV VolksPflege 10/2019 Nr. 12.1"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Bedingungen, Anhang, Assistance-Beiblatt und Garantien getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungstabelle im Anhang"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
