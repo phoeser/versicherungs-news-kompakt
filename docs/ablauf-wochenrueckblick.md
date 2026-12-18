@@ -36,6 +36,12 @@ Schreibt `daten/zahl-der-woche.json` (Archiv). Jeder Eintrag hat Zahl, Überschr
 - Aufbau: Begrüßung mit Datum und drei Themen; Thema 1 bis 3 der Woche (je ca. 2 Min.); Zahl der Woche (ca. 1 Min.); Kurzmeldungen inkl. Deals & Bestände und Insurtech (immer mit einer Personalie); Ausblick auf die nächste Woche; Abschied mit Hinweis auf die Webseite.
 - Abkürzungen ausschreiben, die die Stimme falsch liest (z. B. „W&W“ → „Wüstenrot und Württembergische“).
 
+## Website eintragen (seit 18.12.2026)
+
+- Meldungen in `daten/meldungen.json` eintragen (Datum im Format 2026-12-21, wichtigste mit `"top": true`), Folge in `daten/folgen.json` (neue Nummer oben, `slug` z. B. `wochenstart-21-dezember`, Skript als `daten/skripte/folge-NN.txt` ablegen und unter `skript` verlinken).
+- Danach `node tools/build-versicherer.mjs` (oder nur `node tools/build-start.mjs`) und die erzeugten Dateien committen. `index.html` nicht mehr von Hand bearbeiten.
+- Nach dem Merge `node tools/indexnow.mjs` laufen lassen, damit Bing (und damit ChatGPT-Suche/Copilot) die neue Folge sofort kennt.
+
 ## 4. Produktion nach Freigabe
 
 Stimmen, Bau der MP3 und der Weg nach Spotify stehen in der Projekt-Memory (podcast-produktion). Kurz: ElevenLabs mit den Stimmen von Paul und Paula, je Zeile eine Generierung, Zusammenbau per ffmpeg (−16 LUFS, MP3 192k), Upload ins Repo `audio/`, Spotify for Creators „Planen“ auf den nächsten Tag 6:30, Beschreibung im HTML-Modus mit allen Quellen.

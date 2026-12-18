@@ -1,0 +1,171 @@
+# Versicherungs News Kompakt
+
+> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check, der die Versicherungsbedingungen von 475 Tarifen in 14 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
+
+Stand: 2026-12-18. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
+
+## Nachrichten und Podcast
+- [Startseite mit aktuellen Meldungen](https://versicherungs-news-kompakt.de/): Briefing der Woche, Meldungen der letzten drei Wochen
+- [Nachrichtenarchiv](https://versicherungs-news-kompakt.de/meldungen/): alle 28 Meldungen, jede mit Link zur Originalquelle
+- [Alle Podcastfolgen](https://versicherungs-news-kompakt.de/folgen/): Shownotes und Transkripte
+- [Folge 3: Wochenrückblick KW 51](https://versicherungs-news-kompakt.de/folgen/3-wochenrueckblick-kw-51/) (2026-12-18): ruhiges Katastrophenjahr, Kampf ums Altersvorsorgedepot
+- [Folge 2: Ausblick 2027](https://versicherungs-news-kompakt.de/folgen/2-ausblick-2027/) (2026-12-14): was auf die Branche zukommt
+- [Folge 1: Rückblick KW 50](https://versicherungs-news-kompakt.de/folgen/1-rueckblick-kw-50/) (2026-12-14): Allianz-Rochade, Munich Re und 155 Vorsorgeverträge
+- [Folge 0: Trailer](https://versicherungs-news-kompakt.de/folgen/0-trailer/) (2026-12-14): das ist Versicherungs News Kompakt
+- [Podcast auf Spotify](https://open.spotify.com/show/5Zc1sP2PSvbGFGGc9mT791)
+
+## AVB-Check (Versicherungsbedingungen im Vergleich)
+- [Übersicht und Methode](https://versicherungs-news-kompakt.de/avb/): VNK-Bedingungsscore, Gruppen Deckungsumfang 35 %, Summen und Grenzen 25 %, Ausschlüsse 15 %, Kundenfreundlichkeit 15 %, Transparenz 10 %; Klassen Top ab 90, Stark 80–89, Gut 65–79, Solide 50–64, Basis unter 50
+- [Privathaftpflicht](https://versicherungs-news-kompakt.de/avb/phv/): 92 Tarife, 39 Kriterien
+- [Hausrat](https://versicherungs-news-kompakt.de/avb/hausrat/): 70 Tarife, 34 Kriterien
+- [Wohngebäude](https://versicherungs-news-kompakt.de/avb/wohngebaeude/): 54 Tarife, 32 Kriterien
+- [Unfall](https://versicherungs-news-kompakt.de/avb/unfall/): 43 Tarife, 32 Kriterien
+- [Rechtsschutz](https://versicherungs-news-kompakt.de/avb/rechtsschutz/): 27 Tarife, 31 Kriterien
+- [Tierhalter-Haftpflicht](https://versicherungs-news-kompakt.de/avb/tierhalter/): 24 Tarife, 29 Kriterien
+- [Kfz](https://versicherungs-news-kompakt.de/avb/kfz/): 30 Tarife, 29 Kriterien
+- [Sterbegeld](https://versicherungs-news-kompakt.de/avb/sterbegeld/): 19 Tarife, 26 Kriterien
+- [Risikoleben](https://versicherungs-news-kompakt.de/avb/risikoleben/): 20 Tarife, 28 Kriterien
+- [Berufsunfähigkeit](https://versicherungs-news-kompakt.de/avb/bu/): 18 Tarife, 33 Kriterien
+- [Zahnzusatz](https://versicherungs-news-kompakt.de/avb/zahn/): 36 Tarife, 26 Kriterien
+- [Krankenhauszusatz](https://versicherungs-news-kompakt.de/avb/stationaer/): 13 Tarife, 27 Kriterien
+- [Ambulante Zusatzversicherung](https://versicherungs-news-kompakt.de/avb/ambulant/): 10 Tarife, 24 Kriterien
+- [Krankenvollversicherung](https://versicherungs-news-kompakt.de/avb/kranken/): 19 Tarife, 28 Kriterien
+- [Anbieter-Score](https://versicherungs-news-kompakt.de/avb/anbieter/): Versicherer nach der Stärke ihrer Bedingungen über alle Sparten
+- [AVB-Report](https://versicherungs-news-kompakt.de/avb/report/): monatlicher Marktbericht
+- [Offene AVB-Datenbank, API und Lizenz](https://versicherungs-news-kompakt.de/avb/datenbank/)
+
+## Versicherer-Datenbank
+- [Versicherungsgruppen](https://versicherungs-news-kompakt.de/versicherer/): 24 Konzernsteckbriefe mit Beiträgen, Wachstum, Kunden
+- [Alle Gesellschaften](https://versicherungs-news-kompakt.de/versicherer/gesellschaften/): 544 Einzelgesellschaften mit BaFin-Kennzahlen
+- [Spartenvergleiche](https://versicherungs-news-kompakt.de/versicherer/sparten/): Combined Ratio, Schaden- und Kostenquoten je Sparte
+- [Ranglisten](https://versicherungs-news-kompakt.de/versicherer/ranglisten/): 29 Ranglisten (Solvenz, Kosten, Beschwerden, Wachstum)
+- [Versicherer vergleichen](https://versicherungs-news-kompakt.de/versicherer/vergleich/)
+
+## Daten und Schnittstellen
+- [MCP-Server](https://mcp.versicherungs-news-kompakt.de/mcp): Streamable HTTP, Werkzeuge vnk_* (Versicherer, Kennzahlen, Ranglisten, AVB-Tarife, Vergleiche)
+- [AVB-Daten als JSON](https://versicherungs-news-kompakt.de/daten/avb.json): CC BY 4.0
+- [Gesellschaften als JSON](https://versicherungs-news-kompakt.de/daten/gesellschaften.json)
+- [Konzernsteckbriefe als JSON](https://versicherungs-news-kompakt.de/daten/versicherer.json)
+- [Meldungen als JSON](https://versicherungs-news-kompakt.de/daten/meldungen.json)
+- [Rohdaten und Downloads](https://versicherungs-news-kompakt.de/versicherer/daten/)
+
+## Bestwerte im AVB-Check (Stand 2026-12-16)
+Der VNK-Bedingungsscore bewertet nur die Versicherungsbedingungen, nicht Preis, Service oder Finanzstärke. Er ersetzt keine individuelle Beratung. Maßgeblich sind allein die Originalbedingungen des Versicherers.
+
+### Privathaftpflicht
+1. VHV KLASSIK-GARANT mit EXKLUSIV: 97 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/vhv-phv-klassik-garant-exklusiv/
+2. die Bayerische Prestige Plus: 96 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/bayerische-phv-prestige-plus/
+3. HanseMerkur Premium plus: 96 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-phv-premium-plus/
+
+### Hausrat
+1. Interlloyd Infinitus: 93 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/interlloyd-hausrat-infinitus/
+2. Württembergische PremiumSchutz: 86 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-hausrat-premium/
+3. BarmeniaGothaer Premium: 86 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/gothaer-hausrat-premium/
+
+### Wohngebäude
+1. Interlloyd Infinitus: 93 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/interlloyd-wohngebaeude-infinitus/
+2. Interlloyd Eurosecure Plus: 91 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/interlloyd-wohngebaeude-eurosecure/
+3. uniVersa best: 91 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/universa-wohngebaeude-best/
+
+### Unfall
+1. Alte Leipziger comfort: 93 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/alte-leipziger-unfall-comfort/
+2. die Bayerische Prestige: 90 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/bayerische-unfall-prestige/
+3. Interlloyd Infinitus: 85 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/interlloyd-unfall-infinitus/
+
+### Rechtsschutz
+1. ARAG Premium: 93 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/arag-rechtsschutz-premium/
+2. WGV OPTIMAL: 91 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/wgv-rechtsschutz-optimal/
+3. BGV Exklusiv: 87 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/bgv-rechtsschutz-exklusiv/
+
+### Tierhalter-Haftpflicht
+1. Uelzener Hundehalter-Haftpflicht: 94 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/uelzener-tierhalter-hund/
+2. HUK-COBURG THV 2020: 71 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/huk-tierhalter-hund/
+
+### Kfz
+1. LVM Kasko mit AutoPlus: 80 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/lvm-kfz-autoplus/
+2. LVM Kasko: 71 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/lvm-kfz/
+
+### Sterbegeld
+1. Allianz BestattungsSchutzbrief: 80 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/allianz-sterbegeld-bestattungsschutzbrief/
+2. CosmosDirekt CRS.85: 66 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/cosmosdirekt-sterbegeld/
+3. HanseMerkur Senior Care: 64 von 100 (Klasse Solide), https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-sterbegeld-senior-care/
+
+### Risikoleben
+1. Hannoversche Plus: 79 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/hannoversche-risikoleben-plus/
+2. HUK-COBURG Premium: 74 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/huk-risikoleben-premium/
+3. HUK-COBURG Premium Plus: 74 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/huk-risikoleben-premiumplus/
+
+### Berufsunfähigkeit
+1. Alte Leipziger BV10: 91 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/alteleipziger-bu-bv10/
+2. uniVersa Premium SBU 25: 90 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/universa-bu-premium/
+3. InterRisk XXL: 90 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/interrisk-bu-xxl/
+
+### Zahnzusatz
+1. ARAG Dent100: 90 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/arag-zahn-dent100/
+2. ARAG Dent90+: 87 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/arag-zahn-dent90plus/
+3. Württembergische Zahnersatz100 + Zahnbehandlung: 87 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-zahn-zz100/
+
+### Krankenhauszusatz
+1. Envivas KlinikFlex.MAX: 91 von 100 (Klasse Top), https://versicherungs-news-kompakt.de/avb/tarif/envivas-stationaer-klinikflex-max/
+2. Continentale SG1: 82 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/continentale-stationaer-sg1/
+3. Envivas KlinikFlex.M: 80 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/envivas-stationaer-klinikflex-m/
+
+### Ambulante Zusatzversicherung
+1. Münchener Verein 172 + 173 + 178: 80 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/muenchener-verein-ambulant-172-173-178/
+2. Continentale CEK-PLUS-U: 73 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/continentale-ambulant-cek-plus/
+3. WGV Ambulant: 70 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/wgv-ambulant/
+
+### Krankenvollversicherung
+1. SIGNAL IDUNA EXKLUSIV-SI 0: 84 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/signal-iduna-kranken-exklusiv-si/
+2. ARAG MedBest MB0: 82 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/arag-kranken-medbest/
+3. Barmenia einsA expert+ Stufe 1: 80 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/barmenia-kranken-einsa-expert-plus/
+
+## Häufige Fragen
+### Was ist Versicherungs News Kompakt?
+Ein Nachrichtenportal und Podcast über die deutsche Versicherungswirtschaft von Paul Höser. Montag bis Freitag um 6:30 Uhr erscheint eine Folge mit Paul und Paula, dazu stehen hier alle Meldungen mit Link zur Originalquelle, eine Datenbank aller Versicherer in Deutschland und der AVB-Check.
+
+### Wann erscheint eine neue Folge?
+Montag bis Freitag um 6:30 Uhr. Freitags gibt es den Wochenrückblick mit der Zahl der Woche. Zu hören auf Spotify und direkt auf dieser Website.
+
+### Was ist der AVB-Check?
+Der AVB-Check vergleicht die Versicherungsbedingungen (AVB) von 475 Tarifen aus 14 Sparten und 60 Anbietern mit dem VNK-Bedingungsscore von 0 bis 100. Jede Regelung ist mit Fundstelle im Originaldokument belegt (11.589 Fundstellen). Bewertet werden nur die Bedingungen, nicht Preis oder Service.
+
+### Welche Daten enthält die Versicherer-Datenbank?
+Steckbriefe für 544 Versicherungsunternehmen in Deutschland mit Kennzahlen aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik, Solvenzquoten aus den SFCR-Berichten, 24 Konzernsteckbriefe und 29 Ranglisten. Jede Zahl hat Quelle und Jahr.
+
+### Kann ich die Daten weiterverwenden?
+Ja. Alle Daten gibt es offen als JSON (zum Beispiel https://versicherungs-news-kompakt.de/daten/avb.json und https://versicherungs-news-kompakt.de/daten/gesellschaften.json) und über den MCP-Server https://mcp.versicherungs-news-kompakt.de/mcp für KI-Assistenten. Die AVB-Daten stehen unter CC BY 4.0, bitte mit Quellenangabe „Versicherungs News Kompakt“.
+
+## Neueste Meldungen
+- 2026-12-11 · Leute · W&W stellt den Vorstand um: Wieland und Horgby gehen: Jens Wieland geht in den Ruhestand, Per-Johan Horgby verlässt die Gruppe zum Jahresende. Volker Löhr übernimmt das Ressort IT und Operations, auch Waschkowitz rückt auf. (Quelle: VWheute, https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-11/bewegung-in-ww-chefetage-wieland-und-horgby-gehen-lohr-und-waschkowitz-rucken-auf/)
+- 2026-12-11 · Leute · Robert Dallmann wechselt von Global zu Artus: Der Manager geht im kommenden Jahr als Chief Broking Officer in den Vorstand des Maklers Artus. (Quelle: Versicherungsmonitor, https://versicherungsmonitor.de/2026/12/11/robert-dallmann-wechselt-von-makler-global-zu-artus/)
+- 2026-12-11 · Leute · MLP-Gründer Manfred Lautenschläger ist gestorben: Der Mitgründer des Heidelberger Finanzvertriebs wurde 87 Jahre alt. Er war auch als Stifter in der Rhein-Neckar-Region bekannt. (Quelle: VersicherungsJournal, https://www.versicherungsjournal.de/unternehmen-und-personen/mlp-mitgruender-manfred-lautenschlaeger-verstorben-157426)
+- 2026-12-11 · Marketing & Marke · Disq und ntv: Diese Versicherer empfehlen Kunden am liebsten weiter: Eine Metaanalyse nennt zwölf Anbieter in vier Kategorien mit der höchsten Kundenzufriedenheit. (Quelle: VersicherungsJournal, https://www.versicherungsjournal.de/vertrieb-und-marketing/diese-versicherer-empfehlen-verbraucher-am-liebsten-weiter-157412)
+- 2026-12-11 · Produkte & Tarife · Grundfähigkeit: Schneller reguliert als die BU, aber seltener anerkannt: Franke und Bornberg hat Leistungspraxis und Antragsprozess der Grundfähigkeitsversicherer untersucht. (Quelle: VersicherungsJournal, https://www.versicherungsjournal.de/markt-und-politik/so-lang-dauert-die-regulierung-in-der-grundfaehigkeitsversicherung-157414)
+- 2026-12-11 · Produkte & Tarife · Handelsblatt kürt die besten Pflegetagegeld-Tarife: Bewertet wurden Leistungen, Zahlungshöhe je Pflegegrad und Beitrag. (Quelle: VersicherungsJournal, https://www.versicherungsjournal.de/versicherungen-und-finanzen/handelsblatt-kuert-die-besten-pflegetagegeldversicherungen-157413)
+- 2026-12-11 · Aufsicht & Regeln · Elementarversicherung wieder auf der Tagesordnung der Länder: Die Ministerpräsidentenkonferenz befasste sich mit Hochwasservorsorge, am Rande auch mit der Vergütung von Vermittlern. (Quelle: VersicherungsJournal, https://www.versicherungsjournal.de/markt-und-politik/elementarversicherung-zurueck-auf-politischer-tagesordnung-157384)
+- 2026-12-11 · Insurtech · Wefox läuft die Zeit davon: Das Insurtech sucht einen neuen Mehrheitseigner. Ohne Zwischenfinanzierung drohen laut Bericht ab Mitte Januar Probleme mit den Kreditgebern. (Quelle: Versicherungsmonitor, https://versicherungsmonitor.de/2026/12/11/wefox-laeuft-die-zeit-davon/)
+- 2026-12-11 · Cyber & Schaden · Cyber-Markt vor der Wende? Makler melden erste Preiserhöhungen: Mehr Angriffe treiben die Schäden. Einzelne Anbieter ziehen sich zurück, Baobab meldet eine Vervierfachung der Vorfälle im eigenen Bestand. (Quelle: Versicherungsmonitor, https://versicherungsmonitor.de/2026/12/11/hackerwelle-setzt-versicherer-unter-druck-schaeden-steigen-markt-kippt/)
+- 2026-12-10 · Leute · Allianz: Townsend geht, Tewes-Kampelmann wird Finanzvorstand: Coste-Lepoutre übernimmt zum 1. Mai 2027 das Ressort von Christopher Townsend, darunter Allianz Commercial, Allianz Trade und Allianz Re. Ihren CFO-Posten übernimmt Allianz-Re-Chef Holger Tewes-Kampelmann. (Quelle: Allianz SE, https://www.allianz.com/de/mediencenter/news/medienmitteilungen/announcements/261210-allianz-se-gibt-veraenderungen-im-vorstand-bekannt.html)
+- 2026-12-10 · Rückversicherer · Munich Re peilt 6,6 Milliarden Euro an und plant 2027 vorsichtiger: Für 2026 erwartet der Rückversicherer ein Rekordergebnis, für 2027 nennt er 6,4 Milliarden Euro als Ziel und verweist auf Preisdruck. (Quelle: VWheute, https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-10/munich-re-mit-vorsichtigem-gewinnziel-fur-2027-vollstandige-it-ruckkehr-nach-cyberangriff-kann-noch-betrachtliche-zeit-dauern/)
+- 2026-12-10 · Rückversicherer · Rückversicherer: DBRS erwartet 2027 schwächere Margen: Laut Morningstar DBRS dürften sinkende Prämien und Kumulrisiken die Ertragskraft belasten, trotz starker Bilanzen. (Quelle: VWheute, https://versicherungswirtschaft-heute.de/maerkte-und-vertrieb/2026-12-10/starke-bilanzen-sinkende-margen-wie-rueckversicherer-2027-auf-die-probe-gestellt-werden/)
+- 2026-12-10 · Versicherer & Bilanzen · Kfz-Schadenquoten der 50 größten Anbieter reichen bis knapp 92 Prozent: Die Schadenaufwendungen sind 2025 weiter gestiegen. Nur sieben große Kfz-Versicherer lagen unter 75 Prozent. (Quelle: VersicherungsJournal, https://www.versicherungsjournal.de/markt-und-politik/die-kfz-versicherer-mit-den-hoechsten-schadenquoten-157369)
+- 2026-12-10 · Marketing & Marke · Markenstudie: Allianz vorn, HUK-Coburg beim Image an der Spitze: Splendid Research sieht die Allianz mit 54,0 Punkten im Brand Score vorn. Beim Image zieht die HUK mit 67,5 vorbei. Wichtigster Treiber: ob die Marke zur eigenen Person passt. (Quelle: VWheute, https://versicherungswirtschaft-heute.de/maerkte-und-vertrieb/2026-12-10/markenstudie-2026-allianz-verteidigt-spitzenplatz-huk-coburg-zieht-beim-image-vorbei/)
+- 2026-12-10 · Produkte & Tarife · IVFP-Rating: 20 Basisrenten sind jetzt „exzellent“: Fast 100 Rürup-Tarife wurden nach Rendite, Sicherheit, Flexibilität und Transparenz geprüft. (Quelle: VersicherungsJournal, https://www.versicherungsjournal.de/markt-und-politik/ivfp-kuert-die-besten-basisrenten-157415)
+- 2026-12-10 · Produkte & Tarife · Ascore: Knapp jede fünfte Unfallversicherung erhält die Höchstnote: Analysiert wurden über 360 Tariflösungen. (Quelle: VersicherungsJournal, https://www.versicherungsjournal.de/markt-und-politik/die-besten-unfallversicherungen-im-ascore-urteil-157417)
+- 2026-12-10 · Aufsicht & Regeln · Arag rechnet mit dem Ende des Anwaltsmonopols: Der Rechtsschutzversicherer will Kunden künftig direkt rechtlich beraten und sieht die Nachfrage nach Policen weiter hoch. (Quelle: VWheute, https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-10/arag-liberalisierung-des-anwaltsmonopols-erwartet/)
+- 2026-12-10 · Aufsicht & Regeln · Lloyd’s-Chairman fordert getrennte EU-Regeln für Groß- und Privatkunden: Charles Roxburgh verspricht sich davon mehr Innovation und mehr Versicherungsschutz. (Quelle: VWheute, https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-10/lloyds-chairman-roxburgh-fordert-von-der-eu-getrennte-regeln-fuer-gross-und-privatkunden-das-wuerde-mehr-innovation-und-damit-mehr-versicherungsschutz-erlauben/)
+- 2026-12-10 · Makler & Vertrieb · Smart Insurtech startet Marktplatz für Maklerbestände: Die Hypoport-Tochter will Ende 2026 eine digitale Börse eröffnen, auf der Makler ihre Bestände verkaufen können. (Quelle: Versicherungsmonitor, https://versicherungsmonitor.de/2026/12/10/smart-insurtech-steigt-in-die-vermittlung-von-maklerbestaenden-ein/)
+- 2026-12-10 · Deals & Bestände · Siemens-BKK und Bosch BKK wollen fusionieren: Mit rund einer Million Mitgliedern entstünde die größte Betriebskrankenkasse. (Quelle: VersicherungsJournal, https://www.versicherungsjournal.de/unternehmen-und-personen/siemens-bkk-und-bosch-bkk-wollen-fusionieren-157408)
+- 2026-12-10 · Deals & Bestände · Helvetia verkauft früheren Frankfurter Hauptsitz: Käufer ist die Frankfurter Sparkasse. Den Standort hatte die Helvetia nach der Fusion mit Baloise aufgegeben. (Quelle: VWheute, https://versicherungswirtschaft-heute.de/politik-und-regulierung/2026-12-10/helvetia-deutschland-findet-kaeufer-fuer-ehemaligen-frankfurter-hauptsitz/)
+- 2026-12-10 · Rückversicherer · Munich Re: Cyberangriff bremst die Erneuerung nicht: Nach dem Angriff vom 8. Dezember kann die vollständige Rückkehr der IT laut Finanzvorstand noch beträchtliche Zeit dauern. (Quelle: Versicherungsmonitor, https://versicherungsmonitor.de/2026/12/10/munich-re-cyberangriff-beeinflusst-erneuerung-nicht/)
+- 2026-12-10 · Cyber & Schaden · Drei Cyberattacken auf Versicherer und Online-Makler: Kunden mehrerer deutscher Unternehmen sind betroffen. Welche Daten abflossen und woran man Missbrauch erkennt. (Quelle: VersicherungsJournal, https://www.versicherungsjournal.de/unternehmen-und-personen/drei-cyberattacken-auf-versicherer-und-online-makler-157409)
+- 2026-12-09 · Leute · Zurich macht Farmers-Chef Raul Vargas zum Europachef: Vargas übernimmt zum Jahreswechsel zusätzlich die weltweite Privatkundensparte. (Quelle: VWheute, https://versicherungswirtschaft-heute.de/koepfe-und-positionen/2026-12-09/zurich-macht-farmers-manager-raul-vargas-zum-neuen-europachef/)
+- 2026-12-09 · Leute · Swiss Re nominiert zwei Frauen für den Verwaltungsrat: Caroline Feeney und Christine Hurtsellers sollen nachrücken. Joerg Reinhardt und Jay Ralph treten nach zehn Jahren nicht mehr an. (Quelle: VWheute, https://versicherungswirtschaft-heute.de/koepfe-und-positionen/2026-12-09/swiss-re-nominiert-caroline-feeney-und-christine-hurtsellers-fuer-den-verwaltungsrat/)
+- 2026-12-09 · Makler & Vertrieb · Fondspolicen: Wie kompetent sich Vermittler selbst einschätzen: Eine Umfrage zeigt, welche Kriterien Makler bei Fondspolicen wichtig finden und wie sie ihr eigenes Wissen bewerten. (Quelle: VersicherungsJournal, https://www.versicherungsjournal.de/vertrieb-und-marketing/fuer-so-kompetent-halten-sich-vermittler-bei-fondspolicen-157393)
+- 2026-12-09 · Insurtech · Software-Anbieter Emil wird verkauft: Der Versicherungsmonitor berichtet über den Verkauf des Softwarehauses. (Quelle: Versicherungsmonitor, https://versicherungsmonitor.de/2026/12/09/software-anbieter-emil-wird-verkauft)
+- 2026-12-08 · Aufsicht & Regeln · 155 Verträge für die neue private Altersvorsorge zertifiziert: Zum Start am 1. Januar 2027 hat das Bundeszentralamt für Steuern 155 Produkte zugelassen. Banken, Fondsgesellschaften und Neobroker liegen inzwischen fast gleichauf mit den Lebensversicherern. (Quelle: VWheute, https://versicherungswirtschaft-heute.de/maerkte-und-vertrieb/2026-12-08/155-vertraege-fuer-den-avd-marktstart-2027-zertifiziert-banken-und-neobroker-ziehen-mit-versicherern-gleich/)
+
+## Optional
+- [Ausführliche Fassung mit Bestwerten je Sparte](https://versicherungs-news-kompakt.de/llms-full.txt)
+- [Impressum](https://versicherungs-news-kompakt.de/impressum/)

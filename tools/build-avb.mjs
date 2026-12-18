@@ -104,7 +104,18 @@ ${zeilen}
   }).join('\n');
   const kennz = g ? [g.solvenz?.quote != null ? `Solvenzquote ${de(g.solvenz.quote, 0)} % (${g.solvenz.jahr ?? ''})` : null,
     g.beschwerden?.quote != null ? `Beschwerden je 100.000 Verträge: ${de(g.beschwerden.quote, 2)}` : null].filter(Boolean) : [];
-  return kopf(`${titel} – AVB-Check – Versicherungs News Kompakt`, besch, 3, `<link rel="canonical" href="${SITE}/avb/tarif/${t.id}/">\n`, 'avb') + `
+  // Antwort zuerst (für Suchmaschinen und KI-Assistenten): ein Satz, der die Frage „Wie gut sind die Bedingungen?“ beantwortet.
+  const gr = kat.gruppen.filter(x => b.gruppen[x.id] != null).sort((x, y) => b.gruppen[y.id] - b.gruppen[x.id]);
+  const kurz = b.score == null ? `Für ${titel} sind noch nicht genug Kriterien erfasst, um einen Score zu berechnen.`
+    : `${titel} erreicht im VNK-Bedingungsscore ${b.score} von 100 Punkten${b.klasse ? ` (Klasse ${b.klasse})` : ' (vorläufig)'} und liegt damit auf Rang ${t.rang} von ${t.rang_von} bewerteten ${kat.name}-Tarifen.`
+      + (gr.length > 1 ? ` Am stärksten: ${gr[0].name} (${b.gruppen[gr[0].id]} Punkte), am schwächsten: ${gr[gr.length - 1].name} (${b.gruppen[gr[gr.length - 1].id]} Punkte).` : '')
+      + ` Grundlage: ${t.quelle.dokument}, Stand ${t.quelle.stand}.`;
+  const ld = { '@context': 'https://schema.org', '@type': 'FinancialProduct', name: titel, category: `${kat.name}versicherung`, url: `${SITE}/avb/tarif/${t.id}/`,
+    provider: { '@type': 'Organization', name: g?.name || t.anbieter, ...(g ? { url: `${SITE}/versicherer/gesellschaft/${g.id}/` } : {}) },
+    ...(b.score != null ? { review: { '@type': 'Review', name: `AVB-Check ${titel}`, reviewBody: kurz, datePublished: t.quelle.abgerufen,
+      author: { '@type': 'Organization', name: 'Versicherungs News Kompakt', url: `${SITE}/` },
+      reviewRating: { '@type': 'Rating', ratingValue: b.score, bestRating: 100, worstRating: 0, ...(b.klasse ? { ratingExplanation: `Klasse ${b.klasse}` } : {}) } } } : {}) };
+  return kopf(`${titel} – AVB-Check – Versicherungs News Kompakt`, besch, 3, `<link rel="canonical" href="${SITE}/avb/tarif/${t.id}/">\n<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`, 'avb') + `
 <main class="wrap">
 <section class="vhero">
 <p class="meta crumbs"><a href="../../../">Start</a> › <a href="../../">AVB-Check</a> › <a href="../../${sp}/">${esc(kat.name)}</a> › ${esc(t.tarif)}</p>
@@ -117,6 +128,7 @@ ${zeilen}
 <li><b>${b.abdeckung} %</b><span>der Kriterien erfasst</span></li>
 </ul>
 </section>
+<p class="lead avb-kurz"><b>Kurz gesagt:</b> ${esc(kurz)}</p>
 <div class="scard vkurz"><h2>Auf einen Blick</h2>
 ${kat.gruppen.map(gr => `<p class="avb-zeile"><span>${esc(gr.name)}</span>${bar(b.gruppen[gr.id], gr.name)}<b>${b.gruppen[gr.id] ?? 'offen'}</b></p>`).join('\n')}
 ${b.mindest_verfehlt.length ? `<p><b>Mindeststandard verfehlt:</b> ${esc(b.mindest_verfehlt.join(', '))}. Die Klasse ist deshalb höchstens „Solide“.</p>` : ''}
@@ -138,7 +150,17 @@ const spartenSeite = (sp, kat, tarife) => {
     return `<tr data-id="${t.id}" data-r="${t.rang}" data-s="${b.score ?? -1}" data-a="${b.abdeckung}" data-w="0"><td class="avb-cb" data-l="Vergleich"><input type="checkbox" data-korb value="${t.id}" aria-label="${esc(t.anbieter)} ${esc(t.tarif)} zum Vergleich hinzufügen"></td><td class="num" data-l="Rang">${t.rang}</td><th scope="row"><a href="../tarif/${t.id}/">${esc(t.anbieter)} ${esc(t.tarif)}</a><span>${esc(t.produkt)}</span></th><td class="num wahl" data-l="Ihre Auswahl" hidden></td><td class="num" data-l="Score"><b>${b.score ?? '–'}</b></td><td data-l="Klasse">${badge(b)}</td>${kat.gruppen.map(g => `<td class="num vmute" data-l="${esc(g.name)}">${b.gruppen[g.id] ?? '–'}</td>`).join('')}<td class="num vmute" data-l="erfasst">${b.abdeckung} %</td></tr>`;
   }).join('\n');
   const krit = kat.kriterien.map(k => `<tr><th scope="row">${esc(k.frage)}</th><td data-l="Gruppe">${esc(kat.gruppen.find(g => g.id === k.gruppe).name)}</td><td class="num" data-l="Gewicht">${k.gewicht}</td><td data-l="Mindeststandard">${k.mindest ? esc(k.mindest.text) : '–'}</td></tr>`).join('\n');
-  return kopf(`${kat.name}: Bedingungen im Vergleich – AVB-Check – Versicherungs News Kompakt`, `${kat.name}-Tarife nach ihren Versicherungsbedingungen bewertet: ${tarife.length} Tarife, ${kat.kriterien.length} Kriterien, jede Regelung mit Fundstelle.`, 2, `<link rel="canonical" href="${SITE}/avb/${sp}/">\n`, 'avb') + `
+  // Häufige Fragen je Sparte: sichtbar auf der Seite und als FAQPage für Suchmaschinen und KI-Assistenten.
+  const besten = tarife.filter(t => t.bewertung.score != null && !t.bewertung.vorlaeufig).sort((x, y) => y.bewertung.score - x.bewertung.score).slice(0, 3);
+  const nKl = tarife.filter(t => t.bewertung.klasse).length;
+  const faq = [
+    besten.length ? [`Welche ${kat.name}versicherung hat die besten Bedingungen?`, `Im AVB-Check liegen vorn: ${besten.map(t => `${t.anbieter} ${t.tarif} (${t.bewertung.score} von 100${t.bewertung.klasse ? `, ${t.bewertung.klasse}` : ''})`).join(', ')}. Bewertet sind ${tarife.length} Tarife von ${new Set(tarife.map(t => t.anbieter)).size} Anbietern, davon ${nKl} vollständig mit Klasse. Der Score bewertet nur die Bedingungen, nicht den Preis.`] : null,
+    [`Wie bewertet der AVB-Check ${kat.name}-Tarife?`, `Jeder Tarif wird an ${kat.kriterien.length} Kriterien gemessen, jeweils mit 0 bis 100 Punkten im Vergleich zur besten Regelung im Markt. Die Gruppen zählen so: ${kat.gruppen.map(g => `${g.name} ${g.anteil} %`).join(', ')}. Klassen: ${kat.klassen.map(k => `${k.name} ab ${k.ab}`).join(', ')}. Wer einen Mindeststandard verfehlt, kommt höchstens auf „Solide“.`],
+    [`Woher stammen die Angaben?`, `Aus den aktuellen Versicherungsbedingungen (AVB) und Produktinformationen der Versicherer. Zu jeder Regelung stehen Fundstelle, Bedingungsstand und Abrufdatum auf der Tarifseite. Die Daten sind offen als JSON und über den MCP-Server abrufbar.`],
+  ].filter(Boolean);
+  const faqLd = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })}</script>\n`;
+  const faqHtml = `<h2 id="fragen">Häufige Fragen</h2>\n${faq.map(([q, a]) => `<details class="scard"><summary><b>${esc(q)}</b></summary><p>${esc(a)}</p></details>`).join('\n')}\n`;
+  return kopf(`${kat.name}: Bedingungen im Vergleich – AVB-Check – Versicherungs News Kompakt`, `${kat.name}-Tarife nach ihren Versicherungsbedingungen bewertet: ${tarife.length} Tarife, ${kat.kriterien.length} Kriterien, jede Regelung mit Fundstelle.`, 2, `<link rel="canonical" href="${SITE}/avb/${sp}/">\n${faqLd}`, 'avb') + `
 <main class="wrap">
 <section class="vhero">
 <p class="meta crumbs"><a href="../../">Start</a> › <a href="../">AVB-Check</a> › ${esc(kat.name)}</p>
@@ -158,7 +180,7 @@ ${zeilen}
 </tbody></table></div>
 <div class="avb-korb" id="avb-korb" hidden><span><b>0</b> von 4 Tarifen im Vergleich</span><a class="btn" href="vergleich/">Jetzt vergleichen</a><button type="button" class="btn-ghost">Leeren</button></div>
 </div>
-<h2 id="kriterien">Die ${kat.kriterien.length} Kriterien</h2>
+${faqHtml}<h2 id="kriterien">Die ${kat.kriterien.length} Kriterien</h2>
 <p class="meta">Katalog ${esc(kat.version)}. ${kat.regeln.map(esc).join(' ')}</p>
 <div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Kriterium</th><th scope="col">Gruppe</th><th scope="col" class="num">Gewicht</th><th scope="col">Mindeststandard</th></tr></thead><tbody>
 ${krit}
