@@ -333,7 +333,7 @@ def aragt(st):
     }
 
 RUVT_SRC = dict(url="https://www.ruv.de/tierversicherung/hundeversicherung/hundehaftpflicht",
-               dokument="R+V Hundehaftpflicht: Leistungstabelle classic/comfort/premium auf ruv.de", stand="2026", abgerufen="2026-12-16")
+               dokument="R+V Hundehaftpflicht: Leistungstabelle classic/comfort/premium auf ruv.de und Verbraucherinformation PrivatPolice Ausgabe Juli 2026 (Abschnitt B1 Privates Hundehalterrisiko)", stand="2026-07", abgerufen="2026-12-18")
 def ruvt(st):
     c, k = st == "classic", st == "comfort"
     S = lambda x, y, z: x if c else (y if k else z)
@@ -349,22 +349,22 @@ def ruvt(st):
      "hundesport": (True, "Leistungstabelle", "Veranstaltungen, Wettbewerbe, Ausbildung"),
      "forderungsausfall": (not c, "Leistungstabelle", S(None, "bis 40 Mio. €", "bis 100 Mio. €")),
      "allmaehlichkeit": (True, "Leistungstabelle", None),
-     "gefaelligkeit": (O, None, "nicht angegeben"),
+     "gefaelligkeit": (False, "Verbraucherinformation Abschnitt B1", "im Hundehalter-Teil nicht geregelt"),
      "tierarzt_fremd": (S(False, False, True), "Leistungstabelle", S(None, None, "Tierarztkosten-Ausfalldeckung bis 10.000 €")),
      "deckungssumme": (S(10, 40, 100), "Leistungstabelle", None),
      "mietsach_summe": (S(10000000, 40000000, 100000000), "Leistungstabelle", None),
      "ausland": (999, "Leistungstabelle", "zeitlich unbegrenzt"),
-     "selbstbeteiligung": (O, None, "nicht angegeben"),
-     "listenhunde": (O, None, "nicht angegeben"),
-     "vorsatz_dritter": (O, None, "nicht angegeben"),
+     "selbstbeteiligung": (0, "Verbraucherinformation B1-5.3", "nur laut Versicherungsschein?"),
+     "listenhunde": (False, None, NG),
+     "vorsatz_dritter": (O, None, None),
      "haftung_angehoerige": (S(False, False, True), "Leistungstabelle", S(None, None, "Angehörige bis 10.000 €")),
      "nutztier": (True, "Leistungstabelle", "Assistenz-, Rettungs-, Therapiehund, Ehrenamt"),
      "innovationsklausel": (True, "Leistungstabelle", None),
      "besserstellung": (not c, "Leistungstabelle", S(None, "GDV und Arbeitskreis Beratungsprozesse", "plus Besitzstandsgarantie")),
-     "kuendigungsverzicht": (O, None, "nicht angegeben"),
+     "kuendigungsverzicht": (False, "Verbraucherinformation Allg. Teil Ziff. 2", "Kündigung nach Versicherungsfall möglich"),
      "vorsorge": (True, "Leistungstabelle", "bis Versicherungssumme"),
-     "mehrere_hunde": (O, None, "nicht angegeben"),
-     "transparenz_ein_werk": (O, None, "AVB nicht gelesen"),
+     "mehrere_hunde": (False, None, NG),
+     "transparenz_ein_werk": (False, None, "Sammelwerk PrivatPolice mit Hausrat, PHV und Zusatzklauseln"),
      "transparenz_uebersicht": (True, None, "ausführliche Leistungstabelle auf ruv.de"),
      "transparenz_verstaendlich": ("mittel", None, None),
     }
