@@ -1,17 +1,16 @@
 # Ablauf: Podcastfolgen (Montag bis Freitag) und Zahl der Woche
 
-Seit 18.12.2026 (Wunsch Paul) erscheint wieder **an jedem Werktag um 6:30 Uhr** eine Folge, die Meldungen dazu stehen täglich auf der Website. Keine Feiertagspause. Schwerpunkte: Mo Wochenstart/Personalien, Di Produkte & Tarife, Mi Marketing & Marke, Do Aufsicht & Regeln, Fr Wochenrückblick mit „Zahl der Woche“, Deals & Bestände, Insurtech. Die wichtigsten Meldungen des Tages haben Vorrang vor dem Schwerpunkt. Keine Meldung doppelt (der Freitagsrückblick darf Wichtiges knapp wieder aufgreifen). Paul gibt nur noch frei.
+Seit 18.12.2026 (Wunsch Paul) erscheint wieder **an jedem Werktag um 6:30 Uhr** eine Folge, die Meldungen dazu stehen täglich auf der Website. Keine Feiertagspause. Schwerpunkte: Mo Wochenstart/Personalien, Di Produkte & Tarife, Mi Marketing & Marke, Do Aufsicht & Regeln, Fr Wochenrückblick mit „Zahl der Woche“, Deals & Bestände, Insurtech. Die wichtigsten Meldungen des Tages haben Vorrang vor dem Schwerpunkt. Keine Meldung doppelt (der Freitagsrückblick darf Wichtiges knapp wieder aufgreifen). Seit 18.12.2026 Dauerfreigabe (Paul): Folgen und Meldungen gehen ohne Vorab-Freigabe live, Paul bekommt danach eine kurze Meldung und meldet sich, wenn etwas nicht passt. Deshalb gilt der Faktencheck streng.
 
 ## Zeitplan (Zeiten Europe/Berlin)
 
 | Wann | Was | Wer |
 |---|---|---|
-| Sonntag bis Donnerstag 15:30 | Meldungen seit der letzten Folge sammeln, Skript, Shownotes und LinkedIn-Post für den nächsten Morgen entwerfen, Paul zur Freigabe vorlegen (donnerstags mit Zahl der Woche) | Claude (geplante Aufgabe) |
-| am selben Abend | Lesen, ändern oder freigeben | Paul |
-| nach Freigabe | Vertonen, MP3 ins Repo, bei Spotify für den nächsten Tag 6:30 einplanen, Folge und Meldungen auf der Website eintragen | Claude |
+| Sonntag bis Donnerstag 15:30 | Meldungen seit der letzten Folge sammeln und prüfen, Skript, Shownotes und LinkedIn-Entwurf für den nächsten Morgen schreiben (donnerstags mit Zahl der Woche) | Claude (geplante Aufgabe) |
+| direkt danach | Vertonen, MP3 ins Repo, bei Spotify für den nächsten Tag 6:30 einplanen, Folge und Meldungen auf der Website eintragen | Claude, danach kurze Meldung an Paul |
 | Montag bis Freitag 6:30 | Folge geht live; LinkedIn-Post veröffentlicht Paul selbst (oder gibt ihn ausdrücklich frei) | Spotify / Paul |
 
-Ohne Freigabe geht nichts online.
+Paul meldet sich, wenn etwas nicht passt; Korrekturen dann sofort (Audio tauschen, Meldung ändern).
 
 ## 1. Meldungen der Woche
 
