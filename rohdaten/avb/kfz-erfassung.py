@@ -121,7 +121,7 @@ def ruvk(st):
     }
 
 ADACK_SRC = dict(url="https://www.adac.de/produkte/versicherungen/autoversicherung/tarife-und-leistungen/",
-                dokument="ADAC Autoversicherung Basis/Komfort/Premium: Leistungstabellen auf adac.de", stand="2026", abgerufen="2026-12-16")
+                dokument="ADAC Autoversicherung Basis/Komfort/Premium: Leistungstabellen auf adac.de und Versicherungsbedingungen AAV--0001/06 09.2026 je Tarif (adac.de/-/media/pdf/versicherungen/autoversicherung/adac-autoversicherungproduktmodell<tarif>.pdf)", stand="2026-09", abgerufen="2026-12-16")
 def adack(st):
     b, k = st == "basis", st == "komfort"
     S = lambda x, y, z: x if b else (y if k else z)
@@ -131,7 +131,7 @@ def adack(st):
      "elementar_erweitert": (True, "Leistungstabelle", "Elementarschäden und Naturkatastrophen?"),
      "kurzschluss_folge": (True, "Leistungstabelle", "zzgl. Folgeschaden"),
      "akku_allgefahren": (not b, "Leistungstabelle", "Elektro-Hybrid-Leistungen?"),
-     "ladekabel_wallbox": (O, None, "nicht einzeln angegeben"),
+     "ladekabel_wallbox": (False, "AKB AAV--0001/06 (09.2026) A.2.1.1.1 (1) e", "Ladekabel und mobile Ladestation mitversichert, fest installierte Wallbox nicht genannt"),
      "schluesselverlust": (True, "Leistungstabelle", "Diebstahl inkl. Schlossaustausch"),
      "gap": (not b, "Leistungstabelle", "Leasing-Differenzdeckung"),
      "mallorca": (True, "Leistungstabelle", None),
@@ -141,18 +141,18 @@ def adack(st):
      "deckungssumme": (100, "Leistungstabelle", "Personenschäden max. 15 Mio. €"),
      "neuwert": (S(12, 24, 36), "Leistungstabelle", "Neu-/Kaufpreisentschädigung"),
      "kaufpreis": (S(12, 24, 36), "Leistungstabelle", None),
-     "marder": (O, "Leistungstabelle", "Tierbiss zzgl. Folgeschäden, Summe nicht angegeben"),
-     "zubehoer": (O, None, "nicht angegeben"),
+     "marder": (U, "AKB AAV--0001/06 (09.2026) A.2.1.2.5", "Tierbiss inkl. Folgeschäden ohne Summengrenze"),
+     "zubehoer": (20000, "AKB AAV--0001/06 (09.2026) A.2.1.1.1 (2)", "Tuning/Sonderlackierung bis 20.000 € Gesamtneuwert ohne Zuschlag"),
      "werkstattfrei": (True, "Leistungstabelle", "Werkstattbonus optional"),
-     "abschlepp_verzicht": (O, None, "nicht angegeben"),
-     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
-     "fremdfahrer": (O, None, "nicht angegeben"),
+     "abschlepp_verzicht": (False, "AKB AAV--0001/06 (09.2026) A.2.1.6.3", "nur bei Beschädigung oder Totalschaden"),
+     "fahrsicherheitstraining": (True, "AKB AAV--0001/06 (09.2026) A.2.2", "Fahrsicherheitstrainings nach DVR-Richtlinien versichert"),
+     "fremdfahrer": (True, "AKB AAV--0001/06 (09.2026) B.8/C.13.3", "Beitragsnachberechnung; Vertragsstrafe nur bei Vorsatz"),
      "rabattschutz": (False, "Leistungstabelle", S("nicht buchbar", "Baustein", "Baustein")),
-     "schutzbrief": (O, None, "nicht angegeben"),
-     "innovationsklausel": (O, None, "nicht angegeben"),
-     "besserstellung": (O, None, "nicht angegeben"),
-     "ersatzfahrzeug": (O, None, "nicht angegeben"),
-     "transparenz_ein_werk": (O, None, "AKB nicht gelesen"),
+     "schutzbrief": (False, "AKB AAV--0001/06 (09.2026)", "kein Schutzbrief im Bedingungswerk; ADAC-Mitgliedschaft separat"),
+     "innovationsklausel": (True, "AKB AAV--0001/06 (09.2026) C.3", "Update-Garantie: Verbesserungen neuer Bedingungen gelten im Schadenfall automatisch"),
+     "besserstellung": (False, "AKB AAV--0001/06 (09.2026)", NG),
+     "ersatzfahrzeug": (False, "AKB AAV--0001/06 (09.2026) A.2.1.6.1 (4)", "nur Zulassungs-/Verwaltungskosten bis 200 €, kein Mietwagen"),
+     "transparenz_ein_werk": (True, None, "je Tarif ein vollständiges Bedingungswerk"),
      "transparenz_uebersicht": (True, None, "Leistungstabellen auf adac.de"),
      "transparenz_verstaendlich": ("gut", None, "mit Erläuterungen je Leistung"),
     }
