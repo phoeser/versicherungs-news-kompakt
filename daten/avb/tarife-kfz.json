@@ -2988,8 +2988,8 @@
    "stufe": "basis",
    "quelle": {
     "url": "https://www.wuerttembergische.de/mobilitaet/kfz-versicherung/",
-    "dokument": "Württembergische Kfz-Versicherung KompaktSchutz/PremiumSchutz: Leistungstabelle auf wuerttembergische.de",
-    "stand": "2026",
+    "dokument": "Württembergische Kfz-Versicherung KompaktSchutz/PremiumSchutz: Leistungstabelle auf wuerttembergische.de und AKB Pkw gültig ab 01.06.2025 (wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/kraftfahrt/Allgemeine-Bedingungen-Kfz-Versicherung-Pkw.pdf)",
+    "stand": "2025-06",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -3005,8 +3005,9 @@
      "hinweis": "Zusammenstoß mit Tieren aller Art"
     },
     "elementar_erweitert": {
-     "wert": null,
-     "hinweis": "nur Sturm, Hagel, Blitzschlag, Überschwemmung genannt"
+     "wert": true,
+     "fundstelle": "AKB Pkw 06.2025 A.2 1.3 (3)",
+     "hinweis": "Lawine, Erdrutsch, Erdbeben, Vulkanausbruch"
     },
     "kurzschluss_folge": {
      "wert": true,
@@ -3018,12 +3019,14 @@
      "fundstelle": "Leistungstabelle"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB Pkw 06.2025 A.2 1.3 (9)",
+     "hinweis": "Ladekabel; Wallbox bis 3.000 €"
     },
     "schluesselverlust": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB Pkw 06.2025 A.2 1.3 (6)",
+     "hinweis": "Schlossaustausch nur nach Einbruchdiebstahl oder Raub der Schlüssel"
     },
     "gap": {
      "wert": false,
@@ -3042,8 +3045,9 @@
      "fundstelle": "Leistungstabelle"
     },
     "fahrerschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB Pkw 06.2025 A.4",
+     "hinweis": "Fahrer-Schutz als Baustein"
     },
     "deckungssumme": {
      "wert": 100,
@@ -3070,44 +3074,53 @@
      "hinweis": "nur mobile Navigationsgeräte bis 300 € genannt"
     },
     "werkstattfrei": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB Pkw 06.2025 A.2 1.6",
+     "hinweis": "keine Werkstattbindung"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB Pkw 06.2025 A.2 1.6.1 (5)/1.6.2 (3)",
+     "hinweis": "nur nach Totalschaden oder Beschädigung, innerhalb der Grenzen"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB Pkw 06.2025 A.2 3.2 (3)",
+     "hinweis": "anerkannte Fahrsicherheitstrainings vom Rennstrecken-Ausschluss ausgenommen"
     },
     "fremdfahrer": {
      "wert": null,
      "hinweis": "nicht angegeben"
     },
     "rabattschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB Pkw 06.2025",
+     "hinweis": "Rabatt-Schutz optional"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB Pkw 06.2025 A.3",
+     "hinweis": "Schutzbrief als Baustein"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB Pkw 06.2025",
+     "hinweis": "Update-Garantie: verbesserte Leistungen gelten automatisch"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB Pkw 06.2025",
+     "pruefen": true,
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB Pkw 06.2025 A.2 3.1",
+     "hinweis": "Mietwagenkosten in der Kasko ausgeschlossen; nur über Schutzbrief"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "Kompakt- und PremiumSchutz samt Bausteinen in einem Werk"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -3127,8 +3140,8 @@
    "stufe": "premium",
    "quelle": {
     "url": "https://www.wuerttembergische.de/mobilitaet/kfz-versicherung/",
-    "dokument": "Württembergische Kfz-Versicherung KompaktSchutz/PremiumSchutz: Leistungstabelle auf wuerttembergische.de",
-    "stand": "2026",
+    "dokument": "Württembergische Kfz-Versicherung KompaktSchutz/PremiumSchutz: Leistungstabelle auf wuerttembergische.de und AKB Pkw gültig ab 01.06.2025 (wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/kraftfahrt/Allgemeine-Bedingungen-Kfz-Versicherung-Pkw.pdf)",
+    "stand": "2025-06",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -3144,8 +3157,9 @@
      "hinweis": "Zusammenstoß mit Tieren aller Art"
     },
     "elementar_erweitert": {
-     "wert": null,
-     "hinweis": "nur Sturm, Hagel, Blitzschlag, Überschwemmung genannt"
+     "wert": true,
+     "fundstelle": "AKB Pkw 06.2025 A.2 1.3 (3)",
+     "hinweis": "Lawine, Erdrutsch, Erdbeben, Vulkanausbruch"
     },
     "kurzschluss_folge": {
      "wert": true,
@@ -3157,12 +3171,14 @@
      "fundstelle": "Leistungstabelle"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB Pkw 06.2025 A.2 1.3 (9)",
+     "hinweis": "Ladekabel; Wallbox bis 3.000 €"
     },
     "schluesselverlust": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB Pkw 06.2025 A.2 1.3 (6)",
+     "hinweis": "Schlossaustausch nur nach Einbruchdiebstahl oder Raub der Schlüssel"
     },
     "gap": {
      "wert": true,
@@ -3182,8 +3198,9 @@
      "hinweis": "bis 100.000 € inkl. Gebäudeschäden"
     },
     "fahrerschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB Pkw 06.2025 A.4",
+     "hinweis": "Fahrer-Schutz als Baustein"
     },
     "deckungssumme": {
      "wert": 100,
@@ -3211,44 +3228,53 @@
      "hinweis": "nur mobile Navigationsgeräte bis 300 € genannt"
     },
     "werkstattfrei": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB Pkw 06.2025 A.2 1.6",
+     "hinweis": "keine Werkstattbindung"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB Pkw 06.2025 A.2 1.6.1 (5)/1.6.2 (3)",
+     "hinweis": "nur nach Totalschaden oder Beschädigung, innerhalb der Grenzen"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB Pkw 06.2025 A.2 3.2 (3)",
+     "hinweis": "anerkannte Fahrsicherheitstrainings vom Rennstrecken-Ausschluss ausgenommen"
     },
     "fremdfahrer": {
      "wert": null,
      "hinweis": "nicht angegeben"
     },
     "rabattschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB Pkw 06.2025",
+     "hinweis": "Rabatt-Schutz optional"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB Pkw 06.2025 A.3",
+     "hinweis": "Schutzbrief als Baustein"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB Pkw 06.2025",
+     "hinweis": "Update-Garantie: verbesserte Leistungen gelten automatisch"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB Pkw 06.2025",
+     "pruefen": true,
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB Pkw 06.2025 A.2 3.1",
+     "hinweis": "Mietwagenkosten in der Kasko ausgeschlossen; nur über Schutzbrief"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "Kompakt- und PremiumSchutz samt Bausteinen in einem Werk"
     },
     "transparenz_uebersicht": {
      "wert": true,
