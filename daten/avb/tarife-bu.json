@@ -1285,7 +1285,6 @@
     "nachversicherung_rente": {
      "wert": null,
      "fundstelle": "SBU26 § 7 Abs. 2",
-     "pruefen": true,
      "hinweis": "max. 50 % der Ausgangsrente je Erhöhung, kein fester Eurobetrag"
     },
     "umorganisation_ma": {
@@ -1458,7 +1457,6 @@
     "nachversicherung_rente": {
      "wert": null,
      "fundstelle": "SBU26 § 7 Abs. 2",
-     "pruefen": true,
      "hinweis": "max. 50 % der Ausgangsrente je Erhöhung, kein fester Eurobetrag"
     },
     "umorganisation_ma": {
@@ -1631,7 +1629,6 @@
     "nachversicherung_rente": {
      "wert": null,
      "fundstelle": "SBU26 § 7 Abs. 2",
-     "pruefen": true,
      "hinweis": "max. 50 % der Ausgangsrente je Erhöhung, kein fester Eurobetrag"
     },
     "umorganisation_ma": {
@@ -1767,19 +1764,18 @@
     },
     "nachversicherung_ereignis": {
      "wert": true,
-     "fundstelle": "AVB_EV_SBU_2025_01 Kapitel A/I",
-     "pruefen": true,
-     "hinweis": "Nachversicherungsgarantie; Grenzen nicht gelesen"
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 32",
+     "hinweis": "je Ereignis bis 50 % der Rente, insgesamt bis 3.000 € (Karriere 4.000 €) Monatsrente"
     },
     "nachversicherung_ohne_anlass": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AVB_EV_SBU_2025_01 Ziff. 32",
+     "hinweis": "ereignisunabhängig in den ersten 5 Versicherungsjahren"
     },
     "verlaengerung_ohne_gp": {
      "wert": true,
      "fundstelle": "AVB_EV_SBU_2025_01 Kapitel J",
-     "pruefen": true,
-     "hinweis": "Verlängerungsoption; Details nicht gelesen"
+     "hinweis": "bei Anhebung der Regelaltersgrenze ohne Risikoprüfung"
     },
     "weltweit": {
      "wert": true,
