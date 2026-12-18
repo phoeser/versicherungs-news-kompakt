@@ -170,7 +170,7 @@ def uni():
      transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
 BY_SRC = dict(url="https://diebayerische.de/dam/jcr:c558b98c-36b0-4ce5-9f14-f4778af12ff3/660110_avb_bu-protect.pdf",
-              dokument="Die Bayerische BU PROTECT, Allgemeine Bedingungen für die Berufsunfähigkeits-Versicherung mit erweiterten Leistungen (B 660110, 25L07)", stand="2025-01", abgerufen="2026-12-16")
+              dokument="Die Bayerische BU PROTECT, Allgemeine Bedingungen für die Berufsunfähigkeits-Versicherung mit erweiterten Leistungen (B 660110, 25L07) und Leistungsübersicht B 660302 (06.24)", stand="2025-01", abgerufen="2026-12-16")
 def bay():
     P = "B 660110"
     return basis(
@@ -180,6 +180,10 @@ def bay():
      au_klausel=(False, P + " §§ 6–8", "nur als Option AU-Schutz"),
      pflege_bu=(True, P + " § 1 Abs. 2", "auch unter 50 % BU"),
      ausscheiden_beruf=(True, P + " § 2 Abs. 4", None),
+     nachversicherung_ereignis=(True, "Leistungsübersicht B 660302 (06.24)", "20 Ereignisse bis Alter 50, insgesamt bis 48.000 € Jahresrente"),
+     nachversicherung_ohne_anlass=(True, "Leistungsübersicht B 660302 (06.24)", "einmal in den ersten 5 Jahren, bis Alter 45"),
+     verlaengerung_ohne_gp=(True, "Leistungsübersicht B 660302 (06.24)", "bei Anhebung der Regelaltersgrenze"),
+     beitragsdynamik=(True, "Leistungsübersicht B 660302 (06.24)", "wählbar 2–5 %"),
      weltweit=(True, P + " § 1 Abs. 8", None),
      wiedereingliederung=(False, P + " § 9", "nur mit Prestige-Schutz"),
      infektionsklausel=(True, P + " § 2 Abs. 11", None),
@@ -272,7 +276,7 @@ def sl():
      transparenz_ein_werk=(True, None, "ein Bedingungswerk für alle Varianten"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
 AZ_SRC = dict(url="https://goa-eportale.allianz.de/E-F/ID0/E-FID0356Z0.pdf.open.pdf",
-              dokument="Allianz Selbstständige BerufsunfähigkeitsPolice, Versicherungsbedingungen E356 (EFIDA0356Z0)", stand="2026-12", abgerufen="2026-12-16")
+              dokument="Allianz Selbstständige BerufsunfähigkeitsPolice, Versicherungsbedingungen E356 (EFIDA0356Z0, Version 37 vom 30.11.2026)", stand="2026-12", abgerufen="2026-12-18")
 def az():
     P = "E356"
     return basis(
@@ -282,7 +286,14 @@ def az():
      au_klausel=(False, P, "im gelesenen Teil nicht enthalten?"),
      pflege_bu=(True, P + " Ziff. 1.4 Abs. 4", "ab Pflegegrad 2"),
      ausscheiden_beruf=(True, P + " Ziff. 1.4 Abs. 3", None),
-     verlaengerung_ohne_gp=(True, P + " Ziff. 12.2", "Details nicht gelesen?"),
+     nachversicherung_ereignis=(True, P + " Ziff. 12.1 Abs. 2", "Anlässe wie Geburt, Heirat, Berufsstart; innerhalb 12 Monaten"),
+     nachversicherung_rente=(500, P + " Ziff. 12.1 Abs. 5", "600–6.000 € Jahresrente je Erhöhung, insgesamt 18.000 €"),
+     nachversicherung_ohne_anlass=(True, P + " Ziff. 12.1 Abs. 1", "in den ersten 5 Jahren"),
+     verlaengerung_ohne_gp=(True, P + " Ziff. 12.2", "bei Anhebung der Regelaltersgrenze, bis Alter 55 bei Verlängerung"),
+     ruecktritt_frist=(5, P + " Teil C Anzeigepflicht", "10 Jahre bei Vorsatz/Arglist"),
+     keine_gefahrerhoehung=(True, P, "keine Anzeigepflicht bei Berufswechsel geregelt"),
+     beitragsstundung=(True, P + " Ziff. 10", "zinslos bis 2 Jahre, anlassunabhängig"),
+     beitragsdynamik=(True, P + " Abänderung BSBV6", "dynamischer Zuwachs wählbar"),
      weltweit=(True, P + " Ziff. 1.6", None),
      wiedereingliederung=(True, P + " Ziff. 1.3", "bis eine halbe Jahresrente"),
      infektionsklausel=(True, P + " Ziff. 1.4 Abs. 2", None),
@@ -338,7 +349,7 @@ def al():
      transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(True, None, "Highlights mit Fundstellen (pv401)"))
 
 SI_SRC = dict(url="https://partner-dok.signal-iduna.de/content/dam/si-documents/2/23/23196xx.pdf.coredownload.inline.pdf",
-              dokument="SIGNAL IDUNA SI WorkLife EXKLUSIV-PLUS, Allgemeine Bedingungen Berufsunfähigkeit", stand="2026-01", abgerufen="2026-12-16")
+              dokument="SIGNAL IDUNA SI WorkLife EXKLUSIV-PLUS, Allgemeine Bedingungen Berufsunfähigkeit, mit Besonderen Bedingungen Ausbaugarantie und Beitragsdynamik (01.2026)", stand="2026-01", abgerufen="2026-12-16")
 def si():
     P = "SI WorkLife 01.2026"
     return basis(
@@ -347,6 +358,13 @@ def si():
      rueckwirkend=(False, P + " § 16", "nicht ausdrücklich geregelt?"),
      au_klausel=(False, P, "im gelesenen Teil nicht enthalten?"),
      pflege_bu=(True, P + " § 2 Abs. 13–16", "2 Verrichtungen"),
+     nachversicherung_ereignis=(True, "BB Ausbaugarantie 2320000 (01.2026)", "Ereignisse wie Heirat, Geburt, Immobilienkauf, Einkommensplus"),
+     nachversicherung_rente=(500, "BB Ausbaugarantie 2320000 (01.2026)" + " Ziff. 3", "max. 6.000 € Jahresrente je Ausbau"),
+     nachversicherung_ohne_anlass=(True, "BB Ausbaugarantie 2320000 (01.2026)", "in den ersten 5 Jahren, bis Alter 40"),
+     verlaengerung_ohne_gp=(True, "BB Ausbaugarantie 2320000 (01.2026)" + " Ziff. 5", None),
+     keine_arztanordnung=(True, P + " Mitwirkungspflichten", "nur zumutbare Hilfsmittel und gefahrlose Behandlungen"),
+     keine_gefahrerhoehung=(True, P, "Berufswechsel nicht anzeigepflichtig, Beitragsprüfung auf Wunsch"),
+     beitragsdynamik=(True, "BB Beitragsdynamik 2320100 (01.2026)", "wählbar"),
      ausscheiden_beruf=(True, P + " § 2 Abs. 11", None),
      weltweit=(True, P + " § 1 Abs. 8", None),
      wiedereingliederung=(True, P + " § 13", "bis 12 Monatsrenten, max. 12.000 €"),

@@ -1045,7 +1045,7 @@
    "stufe": "komfort",
    "quelle": {
     "url": "https://diebayerische.de/dam/jcr:c558b98c-36b0-4ce5-9f14-f4778af12ff3/660110_avb_bu-protect.pdf",
-    "dokument": "Die Bayerische BU PROTECT, Allgemeine Bedingungen für die Berufsunfähigkeits-Versicherung mit erweiterten Leistungen (B 660110, 25L07)",
+    "dokument": "Die Bayerische BU PROTECT, Allgemeine Bedingungen für die Berufsunfähigkeits-Versicherung mit erweiterten Leistungen (B 660110, 25L07) und Leistungsübersicht B 660302 (06.24)",
     "stand": "2025-01",
     "abgerufen": "2026-12-16"
    },
@@ -1080,16 +1080,19 @@
      "fundstelle": "B 660110 § 2 Abs. 4"
     },
     "nachversicherung_ereignis": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Leistungsübersicht B 660302 (06.24)",
+     "hinweis": "20 Ereignisse bis Alter 50, insgesamt bis 48.000 € Jahresrente"
     },
     "nachversicherung_ohne_anlass": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Leistungsübersicht B 660302 (06.24)",
+     "hinweis": "einmal in den ersten 5 Jahren, bis Alter 45"
     },
     "verlaengerung_ohne_gp": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Leistungsübersicht B 660302 (06.24)",
+     "hinweis": "bei Anhebung der Regelaltersgrenze"
     },
     "weltweit": {
      "wert": true,
@@ -1180,8 +1183,9 @@
      "hinweis": "wählbar"
     },
     "beitragsdynamik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Leistungsübersicht B 660302 (06.24)",
+     "hinweis": "wählbar 2–5 %"
     },
     "gutachten_kosten": {
      "wert": true,
@@ -1896,9 +1900,9 @@
    "stufe": "komfort",
    "quelle": {
     "url": "https://goa-eportale.allianz.de/E-F/ID0/E-FID0356Z0.pdf.open.pdf",
-    "dokument": "Allianz Selbstständige BerufsunfähigkeitsPolice, Versicherungsbedingungen E356 (EFIDA0356Z0)",
+    "dokument": "Allianz Selbstständige BerufsunfähigkeitsPolice, Versicherungsbedingungen E356 (EFIDA0356Z0, Version 37 vom 30.11.2026)",
     "stand": "2026-12",
-    "abgerufen": "2026-12-16"
+    "abgerufen": "2026-12-18"
    },
    "sparte": "bu",
    "kriterien": {
@@ -1931,18 +1935,19 @@
      "fundstelle": "E356 Ziff. 1.4 Abs. 3"
     },
     "nachversicherung_ereignis": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "E356 Ziff. 12.1 Abs. 2",
+     "hinweis": "Anlässe wie Geburt, Heirat, Berufsstart; innerhalb 12 Monaten"
     },
     "nachversicherung_ohne_anlass": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "E356 Ziff. 12.1 Abs. 1",
+     "hinweis": "in den ersten 5 Jahren"
     },
     "verlaengerung_ohne_gp": {
      "wert": true,
      "fundstelle": "E356 Ziff. 12.2",
-     "pruefen": true,
-     "hinweis": "Details nicht gelesen"
+     "hinweis": "bei Anhebung der Regelaltersgrenze, bis Alter 55 bei Verlängerung"
     },
     "weltweit": {
      "wert": true,
@@ -1966,8 +1971,9 @@
      "hinweis": "Annahmegrenze, nicht in den AVB"
     },
     "nachversicherung_rente": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 500,
+     "fundstelle": "E356 Ziff. 12.1 Abs. 5",
+     "hinweis": "600–6.000 € Jahresrente je Erhöhung, insgesamt 18.000 €"
     },
     "umorganisation_ma": {
      "wert": 10,
@@ -1993,12 +1999,14 @@
      "hinweis": "uneingeschränkt bis 1.000 Betroffene"
     },
     "ruecktritt_frist": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 5,
+     "fundstelle": "E356 Teil C Anzeigepflicht",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
     },
     "keine_gefahrerhoehung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "E356",
+     "hinweis": "keine Anzeigepflicht bei Berufswechsel geregelt"
     },
     "nachpruefung_fair": {
      "wert": false,
@@ -2011,8 +2019,9 @@
      "hinweis": "Nachzahlung bis 48 Monate"
     },
     "beitragsstundung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "E356 Ziff. 10",
+     "hinweis": "zinslos bis 2 Jahre, anlassunabhängig"
     },
     "befristung_anerkenntnis": {
      "wert": 0,
@@ -2030,8 +2039,9 @@
      "hinweis": "nur Erhöhungsrecht bei sinkender Überschussrente"
     },
     "beitragsdynamik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "E356 Abänderung BSBV6",
+     "hinweis": "dynamischer Zuwachs wählbar"
     },
     "gutachten_kosten": {
      "wert": true,
@@ -2231,7 +2241,7 @@
    "stufe": "premium",
    "quelle": {
     "url": "https://partner-dok.signal-iduna.de/content/dam/si-documents/2/23/23196xx.pdf.coredownload.inline.pdf",
-    "dokument": "SIGNAL IDUNA SI WorkLife EXKLUSIV-PLUS, Allgemeine Bedingungen Berufsunfähigkeit",
+    "dokument": "SIGNAL IDUNA SI WorkLife EXKLUSIV-PLUS, Allgemeine Bedingungen Berufsunfähigkeit, mit Besonderen Bedingungen Ausbaugarantie und Beitragsdynamik (01.2026)",
     "stand": "2026-01",
     "abgerufen": "2026-12-16"
    },
@@ -2267,16 +2277,18 @@
      "fundstelle": "SI WorkLife 01.2026 § 2 Abs. 11"
     },
     "nachversicherung_ereignis": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "BB Ausbaugarantie 2320000 (01.2026)",
+     "hinweis": "Ereignisse wie Heirat, Geburt, Immobilienkauf, Einkommensplus"
     },
     "nachversicherung_ohne_anlass": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "BB Ausbaugarantie 2320000 (01.2026)",
+     "hinweis": "in den ersten 5 Jahren, bis Alter 40"
     },
     "verlaengerung_ohne_gp": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "BB Ausbaugarantie 2320000 (01.2026) Ziff. 5"
     },
     "weltweit": {
      "wert": true,
@@ -2300,8 +2312,9 @@
      "hinweis": "Annahmegrenze, nicht in den AVB"
     },
     "nachversicherung_rente": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 500,
+     "fundstelle": "BB Ausbaugarantie 2320000 (01.2026) Ziff. 3",
+     "hinweis": "max. 6.000 € Jahresrente je Ausbau"
     },
     "umorganisation_ma": {
      "wert": 10,
@@ -2313,8 +2326,9 @@
      "hinweis": "nicht angegeben"
     },
     "keine_arztanordnung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026 Mitwirkungspflichten",
+     "hinweis": "nur zumutbare Hilfsmittel und gefahrlose Behandlungen"
     },
     "krieg_passiv": {
      "wert": true,
@@ -2331,8 +2345,9 @@
      "hinweis": "10 Jahre bei Vorsatz/Arglist"
     },
     "keine_gefahrerhoehung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "SI WorkLife 01.2026",
+     "hinweis": "Berufswechsel nicht anzeigepflichtig, Beitragsprüfung auf Wunsch"
     },
     "nachpruefung_fair": {
      "wert": false,
@@ -2364,8 +2379,9 @@
      "hinweis": "wählbar"
     },
     "beitragsdynamik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "BB Beitragsdynamik 2320100 (01.2026)",
+     "hinweis": "wählbar"
     },
     "gutachten_kosten": {
      "wert": true,
