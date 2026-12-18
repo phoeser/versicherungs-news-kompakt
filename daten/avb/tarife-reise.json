@@ -1637,6 +1637,453 @@
    }
   },
   {
+   "id": "devk-reise-r2",
+   "gesellschaft": "devk-krankenversicherung-ag",
+   "anbieter": "DEVK",
+   "produkt": "Auslandsreise-Krankenversicherung",
+   "tarif": "R2",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://arnd-pahl.devk.de/media/content/download/produkte/kranken/DEVK-ARK-Kundeninfo-90006-008-2024-05.pdf",
+    "dokument": "DEVK Auslandsreise-Krankenversicherung Tarif R2, Kundeninformation mit AVB/R2 2015, Formular 90 00 6-008/05/2024",
+    "stand": "2024-05",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": false,
+     "fundstelle": "AVB/R2 2015 § 4 Abs. 3",
+     "hinweis": "nur medizinisch notwendig und ärztlich angeordnet"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": true,
+     "fundstelle": "AVB/R2 2015 § 2 Abs. 4"
+    },
+    "usa_kanada": {
+     "wert": true,
+     "fundstelle": "AVB/R2 2015 § 1 Abs. 6",
+     "hinweis": "Ausland ohne Einschränkung"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "AVB/R2 2015 § 4 Abs. 1 Nr. 5"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "AVB/R2 2015 § 4 Abs. 1 Nr. 7",
+     "hinweis": "Frühgeburt nur vor Ende der 32. Woche"
+    },
+    "hilfsmittel": {
+     "wert": true,
+     "fundstelle": "AVB/R2 2015 § 4 Abs. 1 Nr. 8",
+     "hinweis": "Gehstützen, Leihgebühren"
+    },
+    "begleitperson": {
+     "wert": false,
+     "fundstelle": "AVB/R2 2015",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kinderbetreuung": {
+     "wert": false,
+     "fundstelle": "AVB/R2 2015",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "such_rettung": {
+     "wert": true,
+     "fundstelle": "AVB/R2 2015 § 4 Abs. 2"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "AVB/R2 2015 § 4 Abs. 4"
+    },
+    "reisedauer": {
+     "wert": 42,
+     "fundstelle": "AVB/R2 2015 § 1 Abs. 2",
+     "hinweis": "6 Wochen"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "AVB/R2 2015",
+     "hinweis": "keine Selbstbeteiligung geregelt"
+    },
+    "such_rettung_summe": {
+     "wert": 2500,
+     "fundstelle": "AVB/R2 2015 § 4 Abs. 2"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 10000,
+     "fundstelle": "AVB/R2 2015 § 4 Abs. 4",
+     "hinweis": "Europa 10.000 €, außerhalb 15.000 €"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "AVB/R2 2015 § 7 Abs. 1",
+     "hinweis": "keine Altersgrenze, Beitrag nach Altersstufen"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "AVB/R2 2015 § 5 Abs. 1 Nr. 1, 2",
+     "hinweis": "ausgeschlossen nur, wenn die Behandlung feststand oder Reisezweck war"
+    },
+    "psychisch": {
+     "wert": false,
+     "fundstelle": "AVB/R2 2015 § 5 Abs. 1 Nr. 5",
+     "hinweis": "geistige und seelische Störungen ausgeschlossen"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "AVB/R2 2015",
+     "hinweis": "kein Pandemieausschluss"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB/R2 2015 § 5 Abs. 1 Nr. 3",
+     "hinweis": "ausgeschlossen nur vorhersehbarer Krieg (Reisewarnung)"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "AVB/R2 2015",
+     "hinweis": "keine Sportausschlüsse"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": false,
+     "fundstelle": "AVB/R2 2015",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "AVB/R2 2015",
+     "pruefen": true,
+     "hinweis": "keine Gesundheitsfragen im Bedingungswerk"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AVB/R2 2015 § 6 Abs. 1",
+     "hinweis": "keine Pflicht, zuerst andere Träger in Anspruch zu nehmen"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "AVB/R2 2015",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": true,
+     "fundstelle": "AVB/R2 2015 § 3 Abs. 1",
+     "hinweis": "kein Kündigungsrecht nach Leistungsfall"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "signal-iduna-reise-jrk",
+   "gesellschaft": "signal-iduna-allgemeine",
+   "anbieter": "SIGNAL IDUNA",
+   "produkt": "Jahres-Reise-Krankenversicherung",
+   "tarif": "ohne Selbstbehalt",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://reisekranken.signal-iduna.de/assets/pdf/SI-JRK.pdf",
+    "dokument": "SIGNAL IDUNA Jahres-Reise-Krankenversicherung ohne Selbstbehalt, AB-JRK 2023 (1361207 Mrz25), Stand April 2025",
+    "stand": "2025-04",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.2.2.2.1 a",
+     "hinweis": "sinnvoll und vertretbar genügt"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.1.6",
+     "hinweis": "bis zur Transportfähigkeit"
+    },
+    "usa_kanada": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 B.2.1",
+     "hinweis": "weltweit"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.2.2.1 h"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.2.2.1 b",
+     "hinweis": "bis zur 36. Woche"
+    },
+    "hilfsmittel": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.2.2.1 g",
+     "hinweis": "erstmals auf der Reise nötig"
+    },
+    "begleitperson": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.2.2.1 m",
+     "hinweis": "Krankenbesuch bis 2.500 € ab 10 Tagen Klinik"
+    },
+    "kinderbetreuung": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.2.2.3",
+     "hinweis": "bis 14 Tage"
+    },
+    "such_rettung": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.2.2.1 p"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.2.2.4"
+    },
+    "reisedauer": {
+     "wert": 65,
+     "fundstelle": "AB-JRK 2023 B.3.1",
+     "hinweis": "65 Tage je Privatreise"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "hinweis": "Tarif ohne Selbstbehalt"
+    },
+    "such_rettung_summe": {
+     "wert": 15000,
+     "fundstelle": "AB-JRK 2023 A.2.2.1 p"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 999999999,
+     "fundstelle": "AB-JRK 2023 A.2.2.4",
+     "pruefen": true,
+     "hinweis": "kein Höchstbetrag genannt"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "AB-JRK 2023 B.6.7",
+     "hinweis": "keine Altersgrenze, Beitragsgruppe ab 67"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.3.1 c",
+     "hinweis": "unerwartete akute Verschlechterung ausdrücklich versichert"
+    },
+    "psychisch": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.3.1 l",
+     "hinweis": "nur Psychotherapie und Hypnose ausgeschlossen"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.3.1 i",
+     "hinweis": "kein Pandemieausschluss"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.3.1 i",
+     "hinweis": "versichert, wenn vom Krieg überrascht (14 Tage)"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.3.1 o",
+     "hinweis": "nur Berufssportler ausgeschlossen"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 A.2.2.6",
+     "hinweis": "Klinikgarantie bis 15.000 €"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": null,
+     "hinweis": "Antragsfragen nicht im Dokument"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AB-JRK 2023 B.11.1.2",
+     "hinweis": "SIGNAL IDUNA leistet vor, wenn zuerst gemeldet"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "AB-JRK 2023 A.4.3",
+     "hinweis": "Übersetzungskosten werden abgezogen"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": false,
+     "fundstelle": "AB-JRK 2023 B.5.2.6",
+     "hinweis": "Kündigung nach Versicherungsfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Informationsblatt, Kundeninformation und AB getrennt"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ergo-reise-rd",
+   "gesellschaft": "ergo-kranken",
+   "anbieter": "ERGO",
+   "produkt": "Jahres-Reisekrankenversicherung",
+   "tarif": "RD",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://reiseversicherung.com/fileadmin/user_upload/Versicherungsbedingungen_ERGO_Direkt_Jahresreisekrankenversicherung.pdf",
+    "dokument": "ERGO Krankenversicherung AG (Vertrieb ERGO Direkt), Jahres-Reisekrankenversicherung Tarif RD, Stand 12/2023 (Abruf über Vermittlerseite)",
+    "stand": "2023-12",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.5, 1.6",
+     "hinweis": "sinnvoll und vertretbar genügt"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.5, 6.4"
+    },
+    "usa_kanada": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.2",
+     "hinweis": "Ausland ohne Einschränkung"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.5"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.1",
+     "hinweis": "Frühgeburt bis Ende 36. Woche"
+    },
+    "hilfsmittel": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.5",
+     "hinweis": "erstmals auf der Reise nötig"
+    },
+    "begleitperson": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.5",
+     "hinweis": "Krankenbesuch bis 1.000 € ab 8 Tagen Klinik"
+    },
+    "kinderbetreuung": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.5"
+    },
+    "such_rettung": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.5",
+     "hinweis": "auch in Deutschland"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.5"
+    },
+    "reisedauer": {
+     "wert": 70,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.5",
+     "hinweis": "10 Wochen"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023",
+     "hinweis": "keine Selbstbeteiligung geregelt"
+    },
+    "such_rettung_summe": {
+     "wert": 20000,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.5"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 999999999,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.5",
+     "hinweis": "ohne Höchstbetrag"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 5.3",
+     "hinweis": "keine Altersgrenze, Beitrag ab 65/70 höher"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.7",
+     "hinweis": "ausgeschlossen nur, wenn die Behandlung feststand"
+    },
+    "psychisch": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.7",
+     "hinweis": "nur Psychotherapie ausgeschlossen"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023",
+     "hinweis": "kein Pandemieausschluss"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.7",
+     "hinweis": "kein Kriegsausschluss"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 1.7",
+     "hinweis": "keine Sportausschlüsse"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Anhang",
+     "pruefen": true,
+     "hinweis": "24-h-Notruf, Kostenübernahme gegebenenfalls"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023",
+     "pruefen": true,
+     "hinweis": "keine Gesundheitsprüfung im Bedingungswerk"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 2.3",
+     "hinweis": "ERGO tritt in Vorleistung"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": true,
+     "fundstelle": "AVB ERGO Tarif RD 12/2023 Ziff. 6.1",
+     "hinweis": "kein Kündigungsrecht nach Leistungsfall"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Werk mit Anhang"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "Tabellen nur zu Beiträgen und Assistance"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "wgv-reise",
    "gesellschaft": "wurzburger-versicherung",
    "anbieter": "WGV",
