@@ -3611,8 +3611,8 @@
    "stufe": "basis",
    "quelle": {
     "url": "https://www.verti.de/autoversicherung/",
-    "dokument": "Verti Autoversicherung Basis/Klassik/Premium: Leistungstabelle auf verti.de",
-    "stand": "2026",
+    "dokument": "Verti Autoversicherung Basis/Klassik/Premium: Leistungstabelle auf verti.de und AKB-PKW Stand 09.2024 (verti.de/info/legal/akb_auto.pdf)",
+    "stand": "2024-09",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -3636,36 +3636,41 @@
      "fundstelle": "Leistungstabelle"
     },
     "akku_allgefahren": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 C.5",
+     "hinweis": "nur mit Vollkasko, nicht im Basis-Tarif"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 C.1.1 e/C.2.2 a",
+     "hinweis": "Basis nur Ladekabel-Diebstahl, keine Wallbox"
     },
     "schluesselverlust": {
      "wert": false,
      "fundstelle": "Leistungstabelle"
     },
     "gap": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB-PKW 09.2024 C.3.2",
+     "hinweis": "in Verbindung mit Vollkasko"
     },
     "mallorca": {
      "wert": false,
      "fundstelle": "Leistungstabelle"
     },
     "auslandsschadenschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 B.6",
+     "hinweis": "nur Premium"
     },
     "eigenschaden": {
      "wert": false,
      "fundstelle": "Leistungstabelle"
     },
     "fahrerschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 E.2",
+     "hinweis": "eigene Kfz-Unfallversicherung, nur wenn vereinbart"
     },
     "deckungssumme": {
      "wert": 100,
@@ -3691,44 +3696,54 @@
      "hinweis": "fest verbaute Fahrzeugteile"
     },
     "werkstattfrei": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB-PKW 09.2024 C.1.8",
+     "hinweis": "Werkstattbindung nur bei Kasko Clever"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 C.1.9 b",
+     "hinweis": "nur bei Beschädigung, auf Kasko-Obergrenze angerechnet"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 A.2.6",
+     "hinweis": "Fahrten auf Rennstrecken ausgeschlossen, Fahrsicherheitstraining nicht genannt"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 A.3.1/A.3.2",
+     "hinweis": "Kasko-Selbstbeteiligung 2.500 € bei unbenanntem Fahrer unter 24, Kürzung möglich"
     },
     "rabattschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024",
+     "pruefen": true,
+     "hinweis": "nicht enthalten"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 D",
+     "hinweis": "Schutzbrief nur wenn vereinbart"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB-PKW 09.2024 I.1",
+     "hinweis": "Update-Garantie"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024",
+     "pruefen": true,
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
      "wert": false,
      "fundstelle": "Leistungstabelle"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "alle Produktlinien in einem Werk"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -3748,8 +3763,8 @@
    "stufe": "komfort",
    "quelle": {
     "url": "https://www.verti.de/autoversicherung/",
-    "dokument": "Verti Autoversicherung Basis/Klassik/Premium: Leistungstabelle auf verti.de",
-    "stand": "2026",
+    "dokument": "Verti Autoversicherung Basis/Klassik/Premium: Leistungstabelle auf verti.de und AKB-PKW Stand 09.2024 (verti.de/info/legal/akb_auto.pdf)",
+    "stand": "2024-09",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -3773,36 +3788,41 @@
      "fundstelle": "Leistungstabelle"
     },
     "akku_allgefahren": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB-PKW 09.2024 C.5",
+     "hinweis": "nur mit Vollkasko, nicht im Basis-Tarif"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB-PKW 09.2024 C.1.1 e/C.2.2 a",
+     "hinweis": "Wallbox und Ladekabel"
     },
     "schluesselverlust": {
      "wert": false,
      "fundstelle": "Leistungstabelle"
     },
     "gap": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB-PKW 09.2024 C.3.2",
+     "hinweis": "in Verbindung mit Vollkasko"
     },
     "mallorca": {
      "wert": true,
      "fundstelle": "Leistungstabelle"
     },
     "auslandsschadenschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 B.6",
+     "hinweis": "nur Premium"
     },
     "eigenschaden": {
      "wert": false,
      "fundstelle": "Leistungstabelle"
     },
     "fahrerschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 E.2",
+     "hinweis": "eigene Kfz-Unfallversicherung, nur wenn vereinbart"
     },
     "deckungssumme": {
      "wert": 100,
@@ -3828,44 +3848,54 @@
      "hinweis": "fest verbaute Fahrzeugteile"
     },
     "werkstattfrei": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB-PKW 09.2024 C.1.8",
+     "hinweis": "Werkstattbindung nur bei Kasko Clever"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 C.1.9 b",
+     "hinweis": "nur bei Beschädigung, auf Kasko-Obergrenze angerechnet"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 A.2.6",
+     "hinweis": "Fahrten auf Rennstrecken ausgeschlossen, Fahrsicherheitstraining nicht genannt"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 A.3.1/A.3.2",
+     "hinweis": "Kasko-Selbstbeteiligung 2.500 € bei unbenanntem Fahrer unter 24, Kürzung möglich"
     },
     "rabattschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024",
+     "pruefen": true,
+     "hinweis": "nicht enthalten"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 D",
+     "hinweis": "Schutzbrief nur wenn vereinbart"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB-PKW 09.2024 I.1",
+     "hinweis": "Update-Garantie"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024",
+     "pruefen": true,
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
      "wert": false,
      "fundstelle": "Leistungstabelle"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "alle Produktlinien in einem Werk"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -3885,8 +3915,8 @@
    "stufe": "premium",
    "quelle": {
     "url": "https://www.verti.de/autoversicherung/",
-    "dokument": "Verti Autoversicherung Basis/Klassik/Premium: Leistungstabelle auf verti.de",
-    "stand": "2026",
+    "dokument": "Verti Autoversicherung Basis/Klassik/Premium: Leistungstabelle auf verti.de und AKB-PKW Stand 09.2024 (verti.de/info/legal/akb_auto.pdf)",
+    "stand": "2024-09",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -3910,12 +3940,14 @@
      "fundstelle": "Leistungstabelle"
     },
     "akku_allgefahren": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB-PKW 09.2024 C.5",
+     "hinweis": "nur mit Vollkasko, nicht im Basis-Tarif"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB-PKW 09.2024 C.1.1 e/C.2.2 a",
+     "hinweis": "Wallbox und Ladekabel"
     },
     "schluesselverlust": {
      "wert": true,
@@ -3923,24 +3955,27 @@
      "hinweis": "Schlossänderungskosten bei Entwendung"
     },
     "gap": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB-PKW 09.2024 C.3.2",
+     "hinweis": "in Verbindung mit Vollkasko"
     },
     "mallorca": {
      "wert": true,
      "fundstelle": "Leistungstabelle"
     },
     "auslandsschadenschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB-PKW 09.2024 B.6",
+     "hinweis": "nur Premium"
     },
     "eigenschaden": {
      "wert": true,
      "fundstelle": "Leistungstabelle"
     },
     "fahrerschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 E.2",
+     "hinweis": "eigene Kfz-Unfallversicherung, nur wenn vereinbart"
     },
     "deckungssumme": {
      "wert": 100,
@@ -3966,36 +4001,46 @@
      "hinweis": "fest verbaute Fahrzeugteile"
     },
     "werkstattfrei": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB-PKW 09.2024 C.1.8",
+     "hinweis": "Werkstattbindung nur bei Kasko Clever"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 C.1.9 b",
+     "hinweis": "nur bei Beschädigung, auf Kasko-Obergrenze angerechnet"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 A.2.6",
+     "hinweis": "Fahrten auf Rennstrecken ausgeschlossen, Fahrsicherheitstraining nicht genannt"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 A.3.1/A.3.2",
+     "hinweis": "Kasko-Selbstbeteiligung 2.500 € bei unbenanntem Fahrer unter 24, Kürzung möglich"
     },
     "rabattschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024",
+     "pruefen": true,
+     "hinweis": "nicht enthalten"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024 D",
+     "hinweis": "Schutzbrief nur wenn vereinbart"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB-PKW 09.2024 I.1",
+     "hinweis": "Update-Garantie"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB-PKW 09.2024",
+     "pruefen": true,
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
      "wert": true,
@@ -4003,8 +4048,8 @@
      "hinweis": "Leihwagen nach Unfall"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "alle Produktlinien in einem Werk"
     },
     "transparenz_uebersicht": {
      "wert": true,
