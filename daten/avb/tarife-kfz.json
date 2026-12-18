@@ -4147,8 +4147,8 @@
    "stufe": "basis",
    "quelle": {
     "url": "https://www.da-direkt.de/autoversicherung/",
-    "dokument": "DA Direkt Autoversicherung Basis/Komfort/Komfort Plus: Tariftabelle auf da-direkt.de",
-    "stand": "2026",
+    "dokument": "DA Direkt Autoversicherung Basis/Komfort/Komfort Plus: Tariftabelle auf da-direkt.de und Kraftfahrt-Versicherungsbedingungen Stand 01.09.2026 (da-direkt.de, da-direkt-kraftfahrt-versicherungsbedingungen.pdf)",
+    "stand": "2026-09",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -4168,20 +4168,24 @@
      "fundstelle": "Tariftabelle"
     },
     "kurzschluss_folge": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.09.2026 A.2.2.6",
+     "hinweis": "Verkabelung inkl. Folgeschäden an Aggregaten bis 20.000 €"
     },
     "akku_allgefahren": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.2",
+     "hinweis": "nur Zustandsdiagnostik, Ausbau und Entsorgung des Akkus, keine Allgefahrendeckung"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.09.2026 A.2.1",
+     "hinweis": "Wallbox bis 3.000 €, mobiles Ladegerät mitversichert"
     },
     "schluesselverlust": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.18",
+     "hinweis": "nur nach Einbruchdiebstahl oder Raub der Schlüssel; Basis gar nicht"
     },
     "gap": {
      "wert": false,
@@ -4192,12 +4196,14 @@
      "fundstelle": "Tariftabelle"
     },
     "auslandsschadenschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "eigenschaden": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.1",
+     "hinweis": "im Tarif Basis kein Schutz bei Eigenschäden"
     },
     "fahrerschutz": {
      "wert": false,
@@ -4231,40 +4237,50 @@
      "hinweis": "Werkstattbindung Standard, abwählbar gegen Mehrbeitrag"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.6.3",
+     "hinweis": "nur bei Beschädigung des Fahrzeugs"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.16",
+     "hinweis": "Fahrten auf abgesperrten Strecken und Rennstreckentrainings ausgeschlossen"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.09.2026 K.4.3",
+     "hinweis": "nur Beitragsnachberechnung, keine Vertragsstrafe"
     },
     "rabattschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 I.5.4",
+     "pruefen": true,
+     "hinweis": "Rabattschutz nur wenn vereinbart"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.5",
+     "pruefen": true,
+     "hinweis": "Schutzbriefversicherung nur wenn vereinbart"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.19",
+     "hinweis": "Mietwagen nur mit Leistungs-Extra Ersatzwagen"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "alle Tarife in einem Bedingungswerk"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -4284,8 +4300,8 @@
    "stufe": "komfort",
    "quelle": {
     "url": "https://www.da-direkt.de/autoversicherung/",
-    "dokument": "DA Direkt Autoversicherung Basis/Komfort/Komfort Plus: Tariftabelle auf da-direkt.de",
-    "stand": "2026",
+    "dokument": "DA Direkt Autoversicherung Basis/Komfort/Komfort Plus: Tariftabelle auf da-direkt.de und Kraftfahrt-Versicherungsbedingungen Stand 01.09.2026 (da-direkt.de, da-direkt-kraftfahrt-versicherungsbedingungen.pdf)",
+    "stand": "2026-09",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -4306,20 +4322,24 @@
      "hinweis": "Schnee-/Dachlawinen, Erdrutsch, Erdbeben, Erdsenkung, Vulkanausbruch"
     },
     "kurzschluss_folge": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.09.2026 A.2.2.6",
+     "hinweis": "Verkabelung inkl. Folgeschäden an Aggregaten bis 20.000 €"
     },
     "akku_allgefahren": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.2",
+     "hinweis": "nur Zustandsdiagnostik, Ausbau und Entsorgung des Akkus, keine Allgefahrendeckung"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.09.2026 A.2.1",
+     "hinweis": "Wallbox bis 3.000 €, mobiles Ladegerät mitversichert"
     },
     "schluesselverlust": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.18",
+     "hinweis": "nur nach Einbruchdiebstahl oder Raub der Schlüssel; Basis gar nicht"
     },
     "gap": {
      "wert": true,
@@ -4330,12 +4350,14 @@
      "fundstelle": "Tariftabelle"
     },
     "auslandsschadenschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "eigenschaden": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.09.2026 A.1",
+     "hinweis": "Eigenschäden mitversichert"
     },
     "fahrerschutz": {
      "wert": false,
@@ -4371,40 +4393,50 @@
      "hinweis": "Werkstattbindung Standard, abwählbar gegen Mehrbeitrag"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.6.3",
+     "hinweis": "nur bei Beschädigung des Fahrzeugs"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.16",
+     "hinweis": "Fahrten auf abgesperrten Strecken und Rennstreckentrainings ausgeschlossen"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.09.2026 K.4.3",
+     "hinweis": "nur Beitragsnachberechnung, keine Vertragsstrafe"
     },
     "rabattschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 I.5.4",
+     "pruefen": true,
+     "hinweis": "Rabattschutz nur wenn vereinbart"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.5",
+     "pruefen": true,
+     "hinweis": "Schutzbriefversicherung nur wenn vereinbart"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.19",
+     "hinweis": "Mietwagen nur mit Leistungs-Extra Ersatzwagen"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "alle Tarife in einem Bedingungswerk"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -4424,8 +4456,8 @@
    "stufe": "premium",
    "quelle": {
     "url": "https://www.da-direkt.de/autoversicherung/",
-    "dokument": "DA Direkt Autoversicherung Basis/Komfort/Komfort Plus: Tariftabelle auf da-direkt.de",
-    "stand": "2026",
+    "dokument": "DA Direkt Autoversicherung Basis/Komfort/Komfort Plus: Tariftabelle auf da-direkt.de und Kraftfahrt-Versicherungsbedingungen Stand 01.09.2026 (da-direkt.de, da-direkt-kraftfahrt-versicherungsbedingungen.pdf)",
+    "stand": "2026-09",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -4446,20 +4478,24 @@
      "hinweis": "Schnee-/Dachlawinen, Erdrutsch, Erdbeben, Erdsenkung, Vulkanausbruch"
     },
     "kurzschluss_folge": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.09.2026 A.2.2.6",
+     "hinweis": "Verkabelung inkl. Folgeschäden an Aggregaten bis 20.000 €"
     },
     "akku_allgefahren": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.2",
+     "hinweis": "nur Zustandsdiagnostik, Ausbau und Entsorgung des Akkus, keine Allgefahrendeckung"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.09.2026 A.2.1",
+     "hinweis": "Wallbox bis 3.000 €, mobiles Ladegerät mitversichert"
     },
     "schluesselverlust": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.18",
+     "hinweis": "nur nach Einbruchdiebstahl oder Raub der Schlüssel; Basis gar nicht"
     },
     "gap": {
      "wert": true,
@@ -4470,12 +4506,14 @@
      "fundstelle": "Tariftabelle"
     },
     "auslandsschadenschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "eigenschaden": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.09.2026 A.1",
+     "hinweis": "Eigenschäden mitversichert"
     },
     "fahrerschutz": {
      "wert": true,
@@ -4512,40 +4550,50 @@
      "hinweis": "freie Werkstattwahl in Komfort Plus"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.6.3",
+     "hinweis": "nur bei Beschädigung des Fahrzeugs"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.16",
+     "hinweis": "Fahrten auf abgesperrten Strecken und Rennstreckentrainings ausgeschlossen"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.09.2026 K.4.3",
+     "hinweis": "nur Beitragsnachberechnung, keine Vertragsstrafe"
     },
     "rabattschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 I.5.4",
+     "pruefen": true,
+     "hinweis": "Rabattschutz nur wenn vereinbart"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.5",
+     "pruefen": true,
+     "hinweis": "Schutzbriefversicherung nur wenn vereinbart"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.09.2026 A.2.19",
+     "hinweis": "Mietwagen nur mit Leistungs-Extra Ersatzwagen"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "alle Tarife in einem Bedingungswerk"
     },
     "transparenz_uebersicht": {
      "wert": true,
