@@ -1,0 +1,667 @@
+{
+ "sparte": "ktg",
+ "stand": "2026-12-18",
+ "tarife": [
+  {
+   "id": "hallesche-ktg",
+   "gesellschaft": "hallesche-kranken",
+   "anbieter": "Hallesche",
+   "produkt": "Krankentagegeld",
+   "tarif": "KT (PM 25u)",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.hallesche.de/-/media/druckstuecke/bedingungen/pm/25/bedingungenmbktpm25pdf/bedingungen-mbkt-pm25.pdf",
+    "dokument": "Hallesche Krankentagegeld, AVB Teil I MB/KT 2009 und Teil II TB/KT 2013, PM 25u 06.25 (Fassung 01.2026); Teil III Tarif nicht enthalten",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "ktg",
+   "kriterien": {
+    "psychische_erkrankungen": {
+     "wert": true,
+     "fundstelle": "Hallesche AVB PM 25u",
+     "hinweis": "keine Sonderbegrenzung, nur 8 Monate Wartezeit Psychotherapie"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "Hallesche AVB PM 25u TB § 1 Abs. 3",
+     "pruefen": true,
+     "hinweis": "bis 8 Wochen, nur mit Vollversicherung bei der Hallesche"
+    },
+    "kur_reha": {
+     "wert": true,
+     "fundstelle": "Hallesche AVB PM 25u TB § 5",
+     "hinweis": "Sanatorium nach 4 Wochen AU und gesetzliche Reha"
+    },
+    "mutterschutz": {
+     "wert": true,
+     "fundstelle": "Hallesche AVB PM 25u § 1a",
+     "hinweis": "Leistung in den Schutzfristen"
+    },
+    "leistung_ausland": {
+     "wert": false,
+     "fundstelle": "Hallesche AVB PM 25u § 1 Abs. 7",
+     "hinweis": "im Ausland nur bei stationärer Behandlung"
+    },
+    "aufenthalt_frei": {
+     "wert": false,
+     "fundstelle": "Hallesche AVB PM 25u § 5 Abs. 1 f",
+     "hinweis": "außerhalb des gewöhnlichen Aufenthalts nur stationär"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "Hallesche AVB PM 25u TB § 4",
+     "hinweis": "binnen 2 Monaten nach Einkommenssteigerung"
+    },
+    "sucht_entzug": {
+     "wert": false,
+     "fundstelle": "Hallesche AVB PM 25u § 5 Abs. 1 b",
+     "hinweis": "Entziehungsmaßnahmen ausgeschlossen"
+    },
+    "karenzzeit_min": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "Hallesche AVB PM 25u § 3 Abs. 2",
+     "hinweis": "3 Monate, Unfall keine"
+    },
+    "leistungsdauer_unbegrenzt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_herabsetzung": {
+     "wert": false,
+     "fundstelle": "Hallesche AVB PM 25u § 4 Abs. 4",
+     "hinweis": "Herabsetzung bei sinkendem Nettoeinkommen möglich"
+    },
+    "bu_nachleistung": {
+     "wert": true,
+     "fundstelle": "Hallesche AVB PM 25u § 15 Abs. 1 b",
+     "hinweis": "laufende AU bis 3 Monate nach Eintritt der BU"
+    },
+    "berufswechsel_frei": {
+     "wert": false,
+     "fundstelle": "Hallesche AVB PM 25u § 9 Abs. 5",
+     "hinweis": "Berufswechsel anzeigepflichtig"
+    },
+    "keine_bu_vermutung_kurz": {
+     "wert": true,
+     "fundstelle": "Hallesche AVB PM 25u",
+     "hinweis": "keine BU-Vermutung geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "Hallesche AVB PM 25u TB § 14",
+     "hinweis": "Verzicht auf ordentliches Kündigungsrecht"
+    },
+    "beitragsbefreiung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "anwartschaft": {
+     "wert": true,
+     "fundstelle": "Hallesche AVB PM 25u § 15 Abs. 2",
+     "hinweis": "Anwartschaft bzw. Ruhen möglich"
+    },
+    "au_rueckwirkend": {
+     "wert": false,
+     "fundstelle": "Hallesche AVB PM 25u § 9 Abs. 1",
+     "hinweis": "Kürzung bei verspäteter Anzeige möglich"
+    },
+    "rentenbeginn_flexibel": {
+     "wert": true,
+     "fundstelle": "Hallesche AVB PM 25u § 15 Abs. 1 c",
+     "hinweis": "Ende mit Bezug der Altersrente"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "Hallesche AVB PM 25u",
+     "hinweis": "Tarifteil III separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "universa-ktg-uni-kt",
+   "gesellschaft": "universa-kranken",
+   "anbieter": "uniVersa",
+   "produkt": "Krankentagegeld",
+   "tarif": "uni-KT",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://universa.de/site/assets/files/133757/bedingungen-private_zusatzversicherung-krankentagegeld-uni_kt.pdf",
+    "dokument": "uniVersa Krankentagegeld uni-KT, MB/KT 2009 mit TB/KT KVB-086 05.25 und Tarif",
+    "stand": "2025-05",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "ktg",
+   "kriterien": {
+    "psychische_erkrankungen": {
+     "wert": true,
+     "fundstelle": "uniVersa uni-KT KVB-086",
+     "hinweis": "keine Sonderbegrenzung, nur 8 Monate Wartezeit Psychotherapie"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 1 Abs. 3",
+     "pruefen": true,
+     "hinweis": "anteilig bis 84 Tage, nur mit Vollversicherung bei uniVersa"
+    },
+    "kur_reha": {
+     "wert": true,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 5 Abs. 1.4",
+     "pruefen": true,
+     "hinweis": "mit vorheriger schriftlicher Zusage"
+    },
+    "mutterschutz": {
+     "wert": true,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 1a",
+     "hinweis": "Leistung in den Schutzfristen"
+    },
+    "leistung_ausland": {
+     "wert": false,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 1 Abs. 7",
+     "hinweis": "im Ausland nur bei stationärer Behandlung"
+    },
+    "aufenthalt_frei": {
+     "wert": false,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 5 Abs. 1 f",
+     "hinweis": "außerhalb des gewöhnlichen Aufenthalts nur stationär"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 4 Abs. 11",
+     "hinweis": "Anpassung alle 2 Jahre und bei Einkommenserhöhung"
+    },
+    "sucht_entzug": {
+     "wert": false,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 5 Abs. 1 b",
+     "hinweis": "Entziehungsmaßnahmen ausgeschlossen"
+    },
+    "karenzzeit_min": {
+     "wert": 15,
+     "fundstelle": "uniVersa uni-KT KVB-086 Tarif",
+     "hinweis": "Tarifstufen ab Tag 15"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 3 Abs. 2",
+     "hinweis": "3 Monate, Unfall keine"
+    },
+    "leistungsdauer_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 4 Abs. 1.1",
+     "hinweis": "unbegrenzt"
+    },
+    "eintrittsalter": {
+     "wert": 66,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 1 Abs. 1.2",
+     "hinweis": "Aufnahme 18 bis 66"
+    },
+    "keine_herabsetzung": {
+     "wert": false,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 4 Abs. 4",
+     "hinweis": "Herabsetzung bei sinkendem Nettoeinkommen möglich"
+    },
+    "bu_nachleistung": {
+     "wert": true,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 15 Abs. 1 b",
+     "hinweis": "laufende AU bis 3 Monate nach Eintritt der BU"
+    },
+    "berufswechsel_frei": {
+     "wert": false,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 9 Abs. 5",
+     "hinweis": "Berufswechsel anzeigepflichtig"
+    },
+    "keine_bu_vermutung_kurz": {
+     "wert": true,
+     "fundstelle": "uniVersa uni-KT KVB-086",
+     "hinweis": "keine BU-Vermutung geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 14 Abs. 1.1",
+     "hinweis": "Verzicht nur mit Vollversicherung"
+    },
+    "beitragsbefreiung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "anwartschaft": {
+     "wert": true,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 15 Abs. 2",
+     "hinweis": "Anwartschaft bzw. Ruhen möglich"
+    },
+    "au_rueckwirkend": {
+     "wert": false,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 9 Abs. 1",
+     "hinweis": "Kürzung bei verspäteter Anzeige möglich"
+    },
+    "rentenbeginn_flexibel": {
+     "wert": false,
+     "fundstelle": "uniVersa uni-KT KVB-086 § 15 Abs. 1 ca",
+     "hinweis": "Ende spätestens mit 67"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "uniVersa uni-KT KVB-086",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "huk-ktg",
+   "gesellschaft": "huk-coburg-kranken",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Krankentagegeld",
+   "tarif": "Krankentagegeld",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_krankentagegeld.pdf",
+    "dokument": "HUK-COBURG Krankentagegeld, AVB (MB/KT 2009 mit Tarifbedingungen), Stand 06.2024",
+    "stand": "2024-06",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "ktg",
+   "kriterien": {
+    "psychische_erkrankungen": {
+     "wert": true,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024",
+     "hinweis": "keine Sonderbegrenzung, nur 8 Monate Wartezeit Psychotherapie"
+    },
+    "wiedereingliederung": {
+     "wert": true,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 4 Abs. 2.2",
+     "hinweis": "Hamburger Modell, Arbeitnehmer bis 182 Tage"
+    },
+    "kur_reha": {
+     "wert": false,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 5 Abs. 1 g",
+     "hinweis": "Kur und Reha ausgeschlossen"
+    },
+    "mutterschutz": {
+     "wert": true,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 1a",
+     "hinweis": "Leistung in den Schutzfristen"
+    },
+    "leistung_ausland": {
+     "wert": false,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 1 Abs. 7",
+     "hinweis": "im Ausland nur bei stationärer Behandlung"
+    },
+    "aufenthalt_frei": {
+     "wert": false,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 5 Abs. 1 f",
+     "hinweis": "außerhalb des gewöhnlichen Aufenthalts nur stationär"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 4 Abs. 5.1",
+     "hinweis": "bis 10 % je Jahr ohne Risikoprüfung"
+    },
+    "sucht_entzug": {
+     "wert": false,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 5 Abs. 1 b",
+     "hinweis": "Entziehungsmaßnahmen ausgeschlossen"
+    },
+    "karenzzeit_min": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 3 Abs. 2",
+     "hinweis": "3 Monate, Unfall keine"
+    },
+    "leistungsdauer_unbegrenzt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_herabsetzung": {
+     "wert": false,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 4 Abs. 4",
+     "hinweis": "Herabsetzung bei sinkendem Nettoeinkommen möglich"
+    },
+    "bu_nachleistung": {
+     "wert": true,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 15 Abs. 1 b",
+     "hinweis": "bis 3 Monate"
+    },
+    "berufswechsel_frei": {
+     "wert": false,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 9 Abs. 5",
+     "hinweis": "Berufswechsel anzeigepflichtig"
+    },
+    "keine_bu_vermutung_kurz": {
+     "wert": true,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024",
+     "hinweis": "keine BU-Vermutung geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 14 Abs. 1.2",
+     "pruefen": true,
+     "hinweis": "Verzicht bei angerechneter Vorversicherung"
+    },
+    "beitragsbefreiung": {
+     "wert": false,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024",
+     "hinweis": "keine Beitragsbefreiung während der AU"
+    },
+    "anwartschaft": {
+     "wert": true,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 15 Abs. 2",
+     "hinweis": "Anwartschaft bzw. Ruhen möglich"
+    },
+    "au_rueckwirkend": {
+     "wert": false,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 9 Abs. 1",
+     "hinweis": "Kürzung bei verspäteter Anzeige möglich"
+    },
+    "rentenbeginn_flexibel": {
+     "wert": true,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024 § 15 Abs. 1 c",
+     "hinweis": "Ende mit Bezug der Altersrente"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "sdk-ktg-ta",
+   "gesellschaft": "suddeutsche-kranken",
+   "anbieter": "SDK",
+   "produkt": "Krankentagegeld",
+   "tarif": "TA",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.sdk.de/downloads/sdk/AVB_Krankentagegeld_TA_1.513_01.22.pdf",
+    "dokument": "SDK Krankentagegeld Tarif TA (TA2–TA52), AVB MB/KT 2009 mit Tarifbedingungen, Formular 1.513, Stand 01.2022",
+    "stand": "2022-01",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "ktg",
+   "kriterien": {
+    "psychische_erkrankungen": {
+     "wert": true,
+     "fundstelle": "SDK AVB TA 1.513",
+     "hinweis": "keine Sonderbegrenzung, nur 8 Monate Wartezeit Psychotherapie"
+    },
+    "wiedereingliederung": {
+     "wert": false,
+     "fundstelle": "SDK AVB TA 1.513 Tarif TA",
+     "hinweis": "nur bei völliger Arbeitsunfähigkeit"
+    },
+    "kur_reha": {
+     "wert": true,
+     "fundstelle": "SDK AVB TA 1.513 zu § 5 Abs. 1 g",
+     "pruefen": true,
+     "hinweis": "nach mind. 4 Wochen AU mit Attest"
+    },
+    "mutterschutz": {
+     "wert": true,
+     "fundstelle": "SDK AVB TA 1.513 § 1a",
+     "hinweis": "Leistung in den Schutzfristen"
+    },
+    "leistung_ausland": {
+     "wert": false,
+     "fundstelle": "SDK AVB TA 1.513 § 1 Abs. 7",
+     "hinweis": "im Ausland nur bei stationärer Behandlung"
+    },
+    "aufenthalt_frei": {
+     "wert": false,
+     "fundstelle": "SDK AVB TA 1.513 § 5 Abs. 1 f",
+     "hinweis": "außerhalb des gewöhnlichen Aufenthalts nur stationär"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "SDK AVB TA 1.513 zu § 2",
+     "hinweis": "Erhöhung bei Einkommenssteigerung ohne Risikoprüfung"
+    },
+    "sucht_entzug": {
+     "wert": false,
+     "fundstelle": "SDK AVB TA 1.513 § 5 Abs. 1 b",
+     "hinweis": "Entziehungsmaßnahmen ausgeschlossen"
+    },
+    "karenzzeit_min": {
+     "wert": 15,
+     "fundstelle": "SDK AVB TA 1.513 Tarif TA2",
+     "hinweis": "frühestens ab Tag 15"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "SDK AVB TA 1.513 § 3 Abs. 2",
+     "hinweis": "3 Monate, Unfall keine"
+    },
+    "leistungsdauer_unbegrenzt": {
+     "wert": true,
+     "fundstelle": "SDK AVB TA 1.513 Tarif TA",
+     "hinweis": "grundsätzlich ohne zeitliche Begrenzung"
+    },
+    "eintrittsalter": {
+     "wert": 60,
+     "fundstelle": "SDK AVB TA 1.513 Tarif TA",
+     "hinweis": "Eintrittsalter 16 bis 60"
+    },
+    "keine_herabsetzung": {
+     "wert": false,
+     "fundstelle": "SDK AVB TA 1.513 § 4 Abs. 4",
+     "hinweis": "Herabsetzung bei sinkendem Nettoeinkommen möglich"
+    },
+    "bu_nachleistung": {
+     "wert": true,
+     "fundstelle": "SDK AVB TA 1.513 Tarif TA",
+     "hinweis": "bis 6 Monate nach Eintritt der BU"
+    },
+    "berufswechsel_frei": {
+     "wert": false,
+     "fundstelle": "SDK AVB TA 1.513 § 9 Abs. 5",
+     "hinweis": "Berufswechsel anzeigepflichtig"
+    },
+    "keine_bu_vermutung_kurz": {
+     "wert": true,
+     "fundstelle": "SDK AVB TA 1.513",
+     "hinweis": "keine BU-Vermutung geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "SDK AVB TA 1.513 zu § 14 Abs. 1",
+     "hinweis": "Verzicht nur bei Krankheitskosten-Vollversicherung bei der SDK"
+    },
+    "beitragsbefreiung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "anwartschaft": {
+     "wert": true,
+     "fundstelle": "SDK AVB TA 1.513 § 15 Abs. 2",
+     "hinweis": "Anwartschaft bzw. Ruhen möglich"
+    },
+    "au_rueckwirkend": {
+     "wert": false,
+     "fundstelle": "SDK AVB TA 1.513 § 9 Abs. 1",
+     "hinweis": "Kürzung bei verspäteter Anzeige möglich"
+    },
+    "rentenbeginn_flexibel": {
+     "wert": true,
+     "fundstelle": "SDK AVB TA 1.513 § 15 Abs. 1 c",
+     "hinweis": "Ende mit Bezug der Altersrente"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "SDK AVB TA 1.513",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "barmenia-ktg",
+   "gesellschaft": "barmenia-kv-ag",
+   "anbieter": "Barmenia",
+   "produkt": "Krankentagegeld",
+   "tarif": "KT (K 3868)",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bk/bedingungen_2/K3868.pdf",
+    "dokument": "Barmenia Krankentagegeld, AVB Teil I MB/KT 09 und Teil II TB/KT 94, Formular K 3868 0125, Stand 01.01.2025",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "ktg",
+   "kriterien": {
+    "psychische_erkrankungen": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB K 3868",
+     "hinweis": "keine Sonderbegrenzung, nur 8 Monate Wartezeit Psychotherapie"
+    },
+    "wiedereingliederung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kur_reha": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB K 3868 § 5 Abs. 1 g",
+     "hinweis": "Kur und Reha ausgeschlossen"
+    },
+    "mutterschutz": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB K 3868 § 1a",
+     "hinweis": "Leistung in den Schutzfristen"
+    },
+    "leistung_ausland": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB K 3868 § 1 Abs. 7",
+     "hinweis": "im Ausland nur bei stationärer Behandlung"
+    },
+    "aufenthalt_frei": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB K 3868 § 5 Abs. 1 f",
+     "hinweis": "außerhalb des gewöhnlichen Aufenthalts nur stationär"
+    },
+    "nachversicherung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "sucht_entzug": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB K 3868 § 5 Abs. 1 b",
+     "hinweis": "Entziehungsmaßnahmen ausgeschlossen"
+    },
+    "karenzzeit_min": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "Barmenia AVB K 3868 § 3 Abs. 2",
+     "hinweis": "3 Monate, Unfall keine"
+    },
+    "leistungsdauer_unbegrenzt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_herabsetzung": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB K 3868 § 4 Abs. 4",
+     "hinweis": "Herabsetzung bei sinkendem Nettoeinkommen möglich"
+    },
+    "bu_nachleistung": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB K 3868 § 15 Abs. 1 b",
+     "hinweis": "laufende AU bis 3 Monate nach Eintritt der BU"
+    },
+    "berufswechsel_frei": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB K 3868 § 9 Abs. 5",
+     "hinweis": "Berufswechsel anzeigepflichtig"
+    },
+    "keine_bu_vermutung_kurz": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB K 3868",
+     "hinweis": "keine BU-Vermutung geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB K 3868 § 14 Abs. 1.1",
+     "pruefen": true,
+     "hinweis": "Verzicht für Wechsler aus GKV mit Vorversicherung"
+    },
+    "beitragsbefreiung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "anwartschaft": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB K 3868 § 15 Abs. 2",
+     "hinweis": "Anwartschaft bzw. Ruhen möglich"
+    },
+    "au_rueckwirkend": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB K 3868 § 9 Abs. 1",
+     "hinweis": "Kürzung bei verspäteter Anzeige möglich"
+    },
+    "rentenbeginn_flexibel": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB K 3868 § 15 Abs. 1 c",
+     "hinweis": "Ende mit Bezug der Altersrente"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB K 3868",
+     "hinweis": "Besondere Tarifbedingungen separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}

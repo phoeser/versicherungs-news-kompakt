@@ -13,7 +13,7 @@ const KRUMEN = { versicherer: 'Versicherer', avb: 'AVB-Check', gesellschaft: 'Ge
   ranglisten: 'Ranglisten', tarif: 'Tarife', anbieter: 'Anbieter-Score', datenbank: 'AVB-Datenbank', report: 'AVB-Report', vergleich: 'Vergleich', daten: 'Rohdaten',
   folgen: 'Podcastfolgen', meldungen: 'Nachrichten', phv: 'Privathaftpflicht', hausrat: 'Hausrat', wohngebaeude: 'Wohngebäude', unfall: 'Unfall', rechtsschutz: 'Rechtsschutz',
   tierhalter: 'Hundehalter-Haftpflicht', kfz: 'Kfz', sterbegeld: 'Sterbegeld', risikoleben: 'Risikoleben', bu: 'Berufsunfähigkeit', zahn: 'Zahnzusatz',
-  stationaer: 'Krankenhauszusatz', ambulant: 'Ambulante Zusatzversicherung', kranken: 'Krankenvollversicherung', reise: 'Auslandsreisekranken', pflege: 'Pflegezusatz', tierop: 'Hunde-OP' };
+  stationaer: 'Krankenhauszusatz', ambulant: 'Ambulante Zusatzversicherung', kranken: 'Krankenvollversicherung', reise: 'Auslandsreisekranken', pflege: 'Pflegezusatz', tierop: 'Hunde-OP', ktg: 'Krankentagegeld' };
 const MARKE = ' – Versicherungs News Kompakt';
 // Kurzer Seitenname (ohne Markenzusatz) für Brotkrumen und Suchergebnisse.
 const kurzTitel = t => t.replace(/ – (AVB-Check|Rangliste|Versicherer-Datenbank)?( – )?Versicherungs News Kompakt$/, '').replace(/ – (AVB-Check|Rangliste)$/, '');
