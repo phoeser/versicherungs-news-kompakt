@@ -323,6 +323,108 @@ def aragr():
      transparenz_uebersicht=(False, None, "keine Leistungstabelle"))
 
 
+DEVKR_SRC = dict(url="https://arnd-pahl.devk.de/media/content/download/produkte/kranken/DEVK-ARK-Kundeninfo-90006-008-2024-05.pdf",
+                 dokument="DEVK Auslandsreise-Krankenversicherung Tarif R2, Kundeninformation mit AVB/R2 2015, Formular 90 00 6-008/05/2024", stand="2024-05", abgerufen="2026-12-18")
+def devkr():
+    P = "AVB/R2 2015"
+    return basis(
+     ruecktransport_sinnvoll=(False, P + " § 4 Abs. 3", "nur medizinisch notwendig und ärztlich angeordnet"),
+     verlaengerung_transportunfaehig=(True, P + " § 2 Abs. 4", None),
+     usa_kanada=(True, P + " § 1 Abs. 6", "Ausland ohne Einschränkung"),
+     zahnersatz_reparatur=(True, P + " § 4 Abs. 1 Nr. 5", None),
+     schwangerschaft=(True, P + " § 4 Abs. 1 Nr. 7", "Frühgeburt nur vor Ende der 32. Woche"),
+     hilfsmittel=(True, P + " § 4 Abs. 1 Nr. 8", "Gehstützen, Leihgebühren"),
+     begleitperson=(False, P, NG),
+     kinderbetreuung=(False, P, NG),
+     such_rettung=(True, P + " § 4 Abs. 2", None),
+     ueberfuehrung_tod=(True, P + " § 4 Abs. 4", None),
+     reisedauer=(42, P + " § 1 Abs. 2", "6 Wochen"),
+     selbstbeteiligung=(0, P, "keine Selbstbeteiligung geregelt"),
+     such_rettung_summe=(2500, P + " § 4 Abs. 2", None),
+     ueberfuehrung_summe=(10000, P + " § 4 Abs. 4", "Europa 10.000 €, außerhalb 15.000 €"),
+     eintrittsalter=(999, P + " § 7 Abs. 1", "keine Altersgrenze, Beitrag nach Altersstufen"),
+     vorerkrankung_akut=(True, P + " § 5 Abs. 1 Nr. 1, 2", "ausgeschlossen nur, wenn die Behandlung feststand oder Reisezweck war"),
+     psychisch=(False, P + " § 5 Abs. 1 Nr. 5", "geistige und seelische Störungen ausgeschlossen"),
+     pandemie=(True, P, "kein Pandemieausschluss"),
+     krieg_passiv=(True, P + " § 5 Abs. 1 Nr. 3", "ausgeschlossen nur vorhersehbarer Krieg (Reisewarnung)"),
+     sport=(True, P, "keine Sportausschlüsse"),
+     notruf_kostenuebernahme=(False, P, NG),
+     ohne_gesundheitsfragen=(True, P, "keine Gesundheitsfragen im Bedingungswerk?"),
+     keine_gkv_vorleistung=(True, P + " § 6 Abs. 1", "keine Pflicht, zuerst andere Träger in Anspruch zu nehmen"),
+     rechnungen_ohne_uebersetzung=(False, P, NG),
+     beitragsrueckgewaehr_ohne_einfluss=(True, P + " § 3 Abs. 1", "kein Kündigungsrecht nach Leistungsfall"),
+     transparenz_ein_werk=(True, None, "ein Dokument"),
+     transparenz_uebersicht=(False, None, "keine Leistungstabelle"))
+
+
+SIR_SRC = dict(url="https://reisekranken.signal-iduna.de/assets/pdf/SI-JRK.pdf",
+               dokument="SIGNAL IDUNA Jahres-Reise-Krankenversicherung ohne Selbstbehalt, AB-JRK 2023 (1361207 Mrz25), Stand April 2025", stand="2025-04", abgerufen="2026-12-18")
+def sir():
+    P = "AB-JRK 2023"
+    return basis(
+     ruecktransport_sinnvoll=(True, P + " A.2.2.2.1 a", "sinnvoll und vertretbar genügt"),
+     verlaengerung_transportunfaehig=(True, P + " A.1.6", "bis zur Transportfähigkeit"),
+     usa_kanada=(True, P + " B.2.1", "weltweit"),
+     zahnersatz_reparatur=(True, P + " A.2.2.1 h", None),
+     schwangerschaft=(True, P + " A.2.2.1 b", "bis zur 36. Woche"),
+     hilfsmittel=(True, P + " A.2.2.1 g", "erstmals auf der Reise nötig"),
+     begleitperson=(True, P + " A.2.2.1 m", "Krankenbesuch bis 2.500 € ab 10 Tagen Klinik"),
+     kinderbetreuung=(True, P + " A.2.2.3", "bis 14 Tage"),
+     such_rettung=(True, P + " A.2.2.1 p", None),
+     ueberfuehrung_tod=(True, P + " A.2.2.4", None),
+     reisedauer=(65, P + " B.3.1", "65 Tage je Privatreise"),
+     selbstbeteiligung=(0, None, "Tarif ohne Selbstbehalt"),
+     such_rettung_summe=(15000, P + " A.2.2.1 p", None),
+     ueberfuehrung_summe=(U, P + " A.2.2.4", "kein Höchstbetrag genannt?"),
+     eintrittsalter=(999, P + " B.6.7", "keine Altersgrenze, Beitragsgruppe ab 67"),
+     vorerkrankung_akut=(True, P + " A.3.1 c", "unerwartete akute Verschlechterung ausdrücklich versichert"),
+     psychisch=(True, P + " A.3.1 l", "nur Psychotherapie und Hypnose ausgeschlossen"),
+     pandemie=(True, P + " A.3.1 i", "kein Pandemieausschluss"),
+     krieg_passiv=(True, P + " A.3.1 i", "versichert, wenn vom Krieg überrascht (14 Tage)"),
+     sport=(True, P + " A.3.1 o", "nur Berufssportler ausgeschlossen"),
+     notruf_kostenuebernahme=(True, P + " A.2.2.6", "Klinikgarantie bis 15.000 €"),
+     ohne_gesundheitsfragen=(O, None, "Antragsfragen nicht im Dokument"),
+     keine_gkv_vorleistung=(True, P + " B.11.1.2", "SIGNAL IDUNA leistet vor, wenn zuerst gemeldet"),
+     rechnungen_ohne_uebersetzung=(False, P + " A.4.3", "Übersetzungskosten werden abgezogen"),
+     beitragsrueckgewaehr_ohne_einfluss=(False, P + " B.5.2.6", "Kündigung nach Versicherungsfall möglich"),
+     transparenz_ein_werk=(False, None, "Informationsblatt, Kundeninformation und AB getrennt"),
+     transparenz_uebersicht=(False, None, "keine Leistungstabelle"))
+
+
+ERGOR_SRC = dict(url="https://reiseversicherung.com/fileadmin/user_upload/Versicherungsbedingungen_ERGO_Direkt_Jahresreisekrankenversicherung.pdf",
+                 dokument="ERGO Krankenversicherung AG (Vertrieb ERGO Direkt), Jahres-Reisekrankenversicherung Tarif RD, Stand 12/2023 (Abruf über Vermittlerseite)", stand="2023-12", abgerufen="2026-12-18")
+def ergor():
+    P = "AVB ERGO Tarif RD 12/2023"
+    return basis(
+     ruecktransport_sinnvoll=(True, P + " Ziff. 1.5, 1.6", "sinnvoll und vertretbar genügt"),
+     verlaengerung_transportunfaehig=(True, P + " Ziff. 1.5, 6.4", None),
+     usa_kanada=(True, P + " Ziff. 1.2", "Ausland ohne Einschränkung"),
+     zahnersatz_reparatur=(True, P + " Ziff. 1.5", None),
+     schwangerschaft=(True, P + " Ziff. 1.1", "Frühgeburt bis Ende 36. Woche"),
+     hilfsmittel=(True, P + " Ziff. 1.5", "erstmals auf der Reise nötig"),
+     begleitperson=(True, P + " Ziff. 1.5", "Krankenbesuch bis 1.000 € ab 8 Tagen Klinik"),
+     kinderbetreuung=(True, P + " Ziff. 1.5", None),
+     such_rettung=(True, P + " Ziff. 1.5", "auch in Deutschland"),
+     ueberfuehrung_tod=(True, P + " Ziff. 1.5", None),
+     reisedauer=(70, P + " Ziff. 1.5", "10 Wochen"),
+     selbstbeteiligung=(0, P, "keine Selbstbeteiligung geregelt"),
+     such_rettung_summe=(20000, P + " Ziff. 1.5", None),
+     ueberfuehrung_summe=(U, P + " Ziff. 1.5", "ohne Höchstbetrag"),
+     eintrittsalter=(999, P + " Ziff. 5.3", "keine Altersgrenze, Beitrag ab 65/70 höher"),
+     vorerkrankung_akut=(True, P + " Ziff. 1.7", "ausgeschlossen nur, wenn die Behandlung feststand"),
+     psychisch=(True, P + " Ziff. 1.7", "nur Psychotherapie ausgeschlossen"),
+     pandemie=(True, P, "kein Pandemieausschluss"),
+     krieg_passiv=(True, P + " Ziff. 1.7", "kein Kriegsausschluss"),
+     sport=(True, P + " Ziff. 1.7", "keine Sportausschlüsse"),
+     notruf_kostenuebernahme=(True, P + " Anhang", "24-h-Notruf, Kostenübernahme gegebenenfalls?"),
+     ohne_gesundheitsfragen=(True, P, "keine Gesundheitsprüfung im Bedingungswerk?"),
+     keine_gkv_vorleistung=(True, P + " Ziff. 2.3", "ERGO tritt in Vorleistung"),
+     rechnungen_ohne_uebersetzung=(False, P, NG),
+     beitragsrueckgewaehr_ohne_einfluss=(True, P + " Ziff. 6.1", "kein Kündigungsrecht nach Leistungsfall"),
+     transparenz_ein_werk=(True, None, "ein Werk mit Anhang"),
+     transparenz_uebersicht=(False, None, "Tabellen nur zu Beiträgen und Assistance"))
+
+
 TARIFE = [
  T(id="adac-reise-basis", gesellschaft="adac-versicherung", anbieter="ADAC", produkt="Auslandskrankenschutz", tarif="Basis", stufe="basis", quelle=adacr_src("basis"), k=adacr("basis")),
  T(id="adac-reise-exklusiv", gesellschaft="adac-versicherung", anbieter="ADAC", produkt="Auslandskrankenschutz", tarif="Exklusiv", stufe="komfort", quelle=adacr_src("exklusiv"), k=adacr("exklusiv")),
@@ -335,6 +437,9 @@ TARIFE = [
  T(id="sdk-reise-ar", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="Auslandsreiseschutz", tarif="AR", stufe="komfort", quelle=SDKR_SRC, k=sdkr()),
  T(id="barmenia-reise-travel-plus", gesellschaft="barmenia-kv-ag", anbieter="Barmenia", produkt="Auslandsreise-Krankenversicherung", tarif="Travel+ Single", stufe="komfort", quelle=BARR_SRC, k=barr()),
  T(id="arag-reise-rkj", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Auslandsreise-Krankenversicherung", tarif="RK-J", stufe="basis", quelle=ARAGR_SRC, k=aragr()),
+ T(id="devk-reise-r2", gesellschaft="devk-krankenversicherung-ag", anbieter="DEVK", produkt="Auslandsreise-Krankenversicherung", tarif="R2", stufe="basis", quelle=DEVKR_SRC, k=devkr()),
+ T(id="signal-iduna-reise-jrk", gesellschaft="signal-iduna-allgemeine", anbieter="SIGNAL IDUNA", produkt="Jahres-Reise-Krankenversicherung", tarif="ohne Selbstbehalt", stufe="komfort", quelle=SIR_SRC, k=sir()),
+ T(id="ergo-reise-rd", gesellschaft="ergo-kranken", anbieter="ERGO", produkt="Jahres-Reisekrankenversicherung", tarif="RD", stufe="komfort", quelle=ERGOR_SRC, k=ergor()),
  T(id="wgv-reise", gesellschaft="wurzburger-versicherung", anbieter="WGV", produkt="Auslandsreise-Krankenversicherung Urlaubsreisen", tarif="Urlaubsreisen bis 56 Tage", stufe="komfort", quelle=WGVR_SRC, k=wgvr()),
 ]
 
