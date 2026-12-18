@@ -115,10 +115,74 @@ def wuep():
      transparenz_ein_werk=(False, None, "Übersichtsblatt, Infoblätter, AVB, Tarife und Besondere Bedingungen"),
      transparenz_uebersicht=(True, None, "Übersichtsblatt"))
 
+DFVP_SRC = dict(url="https://www.deutsche-familienversicherung.de/fileadmin/media/pdf/produkte/pflege/versicherungsbedingungen.pdf",
+                dokument="DFV-DeutschlandPflege (Pflegemonatsgeld), Versicherungsbedingungen Fassung 01.10.2025 (PV_DFV_VB_1054_2510)", stand="2025-10", abgerufen="2026-12-18")
+def dfvp():
+    P = "VB DFV-DeutschlandPflege 10/2025"
+    return basis(
+     anerkennung_spv=(True, P + " B.3.2", "Feststellung der Pflegekasse ist Grundlage"),
+     ambulant_gleich_stationaer=(True, P + " B.4", "Monatsgeld unabhängig von der Pflegeform?"),
+     leistung_pg1=(O, None, "Leistungen je Pflegegrad nur im Versicherungsschein"),
+     einmalleistung=(False, P + " B.4.3", "nur monatliche Zahlung"),
+     leistung_ausland=(True, P + " B.9", "weltweit"),
+     dynamik=(True, P + " B.6", "alle 3 Jahre 5 %"),
+     nachversicherung=(True, P + " B.5", "einmalig bis 30 %"),
+     leistung_ohne_kostennachweis=(False, P + " B.11.2", "Nachweis der Sicherstellung der Pflege auf Verlangen"),
+     leistung_pg2_prozent=(O, None, "nur im Versicherungsschein"),
+     leistung_pg3_prozent=(O, None, "nur im Versicherungsschein"),
+     wartezeit=(0, P + " B.10", "keine Wartezeit"),
+     beitragsbefreiung_ab=(5, P + " B.7", "ab Pflegegrad 5"),
+     eintrittsalter=(999, P + " B.2", "keine Höchstgrenze geregelt"),
+     krieg=(False, P + " B.10", "Krieg im Ausland ausgeschlossen, Ausnahmen ohne Reisewarnung"),
+     sucht=(False, P + " B.3.1, B.10", "Sucht ausgeschlossen"),
+     vorsatz_nur=(False, P + " B.10", "Vorsatz und Sucht ausgeschlossen"),
+     keine_ruhen_ausland=(True, P + " B.9", None),
+     keine_pflichtbegutachtung=(False, P + " B.3.3", "eigene Überprüfung jederzeit möglich"),
+     beitragspause=(False, P, NG),
+     anwartschaft=(False, P, NG),
+     rueckwirkend=(True, P + " B.4.3", "bei Meldung binnen 6 Monaten"),
+     ohne_gesundheitsfragen=(False, P + " A.8.1", "Gesundheitsfragen"),
+     verzicht_kuendigung=(True, P + " A.7.1", None),
+     transparenz_ein_werk=(True, None, "ein Werk"),
+     transparenz_uebersicht=(False, None, "keine Leistungstabelle"))
+
+HALP_SRC = dict(url="https://www.vermittlerportal.de/-/media/druckstuecke/tarif/pm/94/tarifolgaflexpm94updf/tarif-olgaflex-pm94u.pdf",
+                dokument="Hallesche Krankenversicherung, Tarif OLGAflex (AVB Teil III, Fassung Januar 2017, PM 94u-09.16), gilt mit MB/EPV 2017 und TB/EPV 2013", stand="2017-01", abgerufen="2026-12-18")
+def halp():
+    P = "Tarif OLGAflex PM 94u"
+    return basis(
+     anerkennung_spv=(True, P + " II.2", "Pflegegrade nach SGB XI"),
+     ambulant_gleich_stationaer=(False, P + " II.1", "ambulant PG2 30 %, PG3 70 %; stationär ab PG2 100 %"),
+     leistung_pg1=(True, P + " II.1", "10 %"),
+     einmalleistung=(True, P + " II.5", "3-facher Tagessatz für 30 Tage bei erstmals PG4/5"),
+     leistung_ausland=(O, None, "Teil I/II nicht gelesen"),
+     dynamik=(True, P + " III.1.1", "alle 2 Jahre 5 %"),
+     nachversicherung=(False, P, NG),
+     leistung_ohne_kostennachweis=(True, P + " II.1", "ohne Kostennachweis und zeitliche Begrenzung"),
+     leistung_pg2_prozent=(30, P + " II.1", "ambulant"),
+     leistung_pg3_prozent=(70, P + " II.1", "ambulant"),
+     wartezeit=(O, None, "TB/EPV nicht gelesen"),
+     beitragsbefreiung_ab=(4, P + " II.6.1", "Beitragsgutschrift ab Pflegegrad 4"),
+     eintrittsalter=(999, P + " V.1.1", "Stufe AR ohne Grenze, Stufe Ri bis 60?"),
+     krieg=(O, None, "MB/EPV nicht gelesen"),
+     sucht=(True, P + " IV.1", "auch bei Sucht"),
+     vorsatz_nur=(True, P + " IV.1", None),
+     keine_ruhen_ausland=(O, None, "Teil I/II nicht gelesen"),
+     keine_pflichtbegutachtung=(False, P + " II.3.2", "weiterer Gutachter möglich"),
+     beitragspause=(O, None, "nicht gelesen"),
+     anwartschaft=(O, None, "nicht gelesen"),
+     rueckwirkend=(O, None, "nicht gelesen"),
+     ohne_gesundheitsfragen=(False, None, "Risikoprüfung"),
+     verzicht_kuendigung=(True, P + " IV.3", None),
+     transparenz_ein_werk=(False, None, "Tarif getrennt von MB/EPV und TB/EPV"),
+     transparenz_uebersicht=(False, None, "keine Leistungstabelle"))
+
 TARIFE = [
  T(id="sdk-pflege-pg", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="Pflegeergänzung", tarif="PG", stufe="premium", quelle=SDKP_SRC, k=sdkp()),
  T(id="arag-pflege-pin", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Pflegezusatz", tarif="PIN", stufe="komfort", quelle=ARAGP_SRC, k=aragp()),
  T(id="wuerttembergische-pflege-pz", gesellschaft="wurttembergische-kranken", anbieter="Württembergische", produkt="Pflegezusatzversicherung", tarif="PZ Pflegemonatsgeld", stufe="komfort", quelle=WUEP_SRC, k=wuep()),
+ T(id="dfv-pflege-deutschlandpflege", gesellschaft="dfv-deutsche-familienversicherung", anbieter="DFV", produkt="DFV-DeutschlandPflege", tarif="Pflegemonatsgeld", stufe="komfort", quelle=DFVP_SRC, k=dfvp()),
+ T(id="hallesche-pflege-olgaflex", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="Pflegetagegeld", tarif="OLGAflex", stufe="premium", quelle=HALP_SRC, k=halp()),
 ]
 
 def wandle(k):

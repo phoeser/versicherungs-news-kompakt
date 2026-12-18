@@ -427,6 +427,279 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "dfv-pflege-deutschlandpflege",
+   "gesellschaft": "dfv-deutsche-familienversicherung",
+   "anbieter": "DFV",
+   "produkt": "DFV-DeutschlandPflege",
+   "tarif": "Pflegemonatsgeld",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.deutsche-familienversicherung.de/fileadmin/media/pdf/produkte/pflege/versicherungsbedingungen.pdf",
+    "dokument": "DFV-DeutschlandPflege (Pflegemonatsgeld), Versicherungsbedingungen Fassung 01.10.2025 (PV_DFV_VB_1054_2510)",
+    "stand": "2025-10",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "pflege",
+   "kriterien": {
+    "anerkennung_spv": {
+     "wert": true,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.3.2",
+     "hinweis": "Feststellung der Pflegekasse ist Grundlage"
+    },
+    "ambulant_gleich_stationaer": {
+     "wert": true,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.4",
+     "pruefen": true,
+     "hinweis": "Monatsgeld unabhängig von der Pflegeform"
+    },
+    "leistung_pg1": {
+     "wert": null,
+     "hinweis": "Leistungen je Pflegegrad nur im Versicherungsschein"
+    },
+    "einmalleistung": {
+     "wert": false,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.4.3",
+     "hinweis": "nur monatliche Zahlung"
+    },
+    "leistung_ausland": {
+     "wert": true,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.9",
+     "hinweis": "weltweit"
+    },
+    "dynamik": {
+     "wert": true,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.6",
+     "hinweis": "alle 3 Jahre 5 %"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.5",
+     "hinweis": "einmalig bis 30 %"
+    },
+    "leistung_ohne_kostennachweis": {
+     "wert": false,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.11.2",
+     "hinweis": "Nachweis der Sicherstellung der Pflege auf Verlangen"
+    },
+    "leistung_pg2_prozent": {
+     "wert": null,
+     "hinweis": "nur im Versicherungsschein"
+    },
+    "leistung_pg3_prozent": {
+     "wert": null,
+     "hinweis": "nur im Versicherungsschein"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.10",
+     "hinweis": "keine Wartezeit"
+    },
+    "beitragsbefreiung_ab": {
+     "wert": 5,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.7",
+     "hinweis": "ab Pflegegrad 5"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.2",
+     "hinweis": "keine Höchstgrenze geregelt"
+    },
+    "krieg": {
+     "wert": false,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.10",
+     "hinweis": "Krieg im Ausland ausgeschlossen, Ausnahmen ohne Reisewarnung"
+    },
+    "sucht": {
+     "wert": false,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.3.1, B.10",
+     "hinweis": "Sucht ausgeschlossen"
+    },
+    "vorsatz_nur": {
+     "wert": false,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.10",
+     "hinweis": "Vorsatz und Sucht ausgeschlossen"
+    },
+    "keine_ruhen_ausland": {
+     "wert": true,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.9"
+    },
+    "keine_pflichtbegutachtung": {
+     "wert": false,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.3.3",
+     "hinweis": "eigene Überprüfung jederzeit möglich"
+    },
+    "beitragspause": {
+     "wert": false,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "anwartschaft": {
+     "wert": false,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 B.4.3",
+     "hinweis": "bei Meldung binnen 6 Monaten"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": false,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 A.8.1",
+     "hinweis": "Gesundheitsfragen"
+    },
+    "verzicht_kuendigung": {
+     "wert": true,
+     "fundstelle": "VB DFV-DeutschlandPflege 10/2025 A.7.1"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Werk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hallesche-pflege-olgaflex",
+   "gesellschaft": "hallesche-kranken",
+   "anbieter": "Hallesche",
+   "produkt": "Pflegetagegeld",
+   "tarif": "OLGAflex",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.vermittlerportal.de/-/media/druckstuecke/tarif/pm/94/tarifolgaflexpm94updf/tarif-olgaflex-pm94u.pdf",
+    "dokument": "Hallesche Krankenversicherung, Tarif OLGAflex (AVB Teil III, Fassung Januar 2017, PM 94u-09.16), gilt mit MB/EPV 2017 und TB/EPV 2013",
+    "stand": "2017-01",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "pflege",
+   "kriterien": {
+    "anerkennung_spv": {
+     "wert": true,
+     "fundstelle": "Tarif OLGAflex PM 94u II.2",
+     "hinweis": "Pflegegrade nach SGB XI"
+    },
+    "ambulant_gleich_stationaer": {
+     "wert": false,
+     "fundstelle": "Tarif OLGAflex PM 94u II.1",
+     "hinweis": "ambulant PG2 30 %, PG3 70 %; stationär ab PG2 100 %"
+    },
+    "leistung_pg1": {
+     "wert": true,
+     "fundstelle": "Tarif OLGAflex PM 94u II.1",
+     "hinweis": "10 %"
+    },
+    "einmalleistung": {
+     "wert": true,
+     "fundstelle": "Tarif OLGAflex PM 94u II.5",
+     "hinweis": "3-facher Tagessatz für 30 Tage bei erstmals PG4/5"
+    },
+    "leistung_ausland": {
+     "wert": null,
+     "hinweis": "Teil I/II nicht gelesen"
+    },
+    "dynamik": {
+     "wert": true,
+     "fundstelle": "Tarif OLGAflex PM 94u III.1.1",
+     "hinweis": "alle 2 Jahre 5 %"
+    },
+    "nachversicherung": {
+     "wert": false,
+     "fundstelle": "Tarif OLGAflex PM 94u",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "leistung_ohne_kostennachweis": {
+     "wert": true,
+     "fundstelle": "Tarif OLGAflex PM 94u II.1",
+     "hinweis": "ohne Kostennachweis und zeitliche Begrenzung"
+    },
+    "leistung_pg2_prozent": {
+     "wert": 30,
+     "fundstelle": "Tarif OLGAflex PM 94u II.1",
+     "hinweis": "ambulant"
+    },
+    "leistung_pg3_prozent": {
+     "wert": 70,
+     "fundstelle": "Tarif OLGAflex PM 94u II.1",
+     "hinweis": "ambulant"
+    },
+    "wartezeit": {
+     "wert": null,
+     "hinweis": "TB/EPV nicht gelesen"
+    },
+    "beitragsbefreiung_ab": {
+     "wert": 4,
+     "fundstelle": "Tarif OLGAflex PM 94u II.6.1",
+     "hinweis": "Beitragsgutschrift ab Pflegegrad 4"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Tarif OLGAflex PM 94u V.1.1",
+     "pruefen": true,
+     "hinweis": "Stufe AR ohne Grenze, Stufe Ri bis 60"
+    },
+    "krieg": {
+     "wert": null,
+     "hinweis": "MB/EPV nicht gelesen"
+    },
+    "sucht": {
+     "wert": true,
+     "fundstelle": "Tarif OLGAflex PM 94u IV.1",
+     "hinweis": "auch bei Sucht"
+    },
+    "vorsatz_nur": {
+     "wert": true,
+     "fundstelle": "Tarif OLGAflex PM 94u IV.1"
+    },
+    "keine_ruhen_ausland": {
+     "wert": null,
+     "hinweis": "Teil I/II nicht gelesen"
+    },
+    "keine_pflichtbegutachtung": {
+     "wert": false,
+     "fundstelle": "Tarif OLGAflex PM 94u II.3.2",
+     "hinweis": "weiterer Gutachter möglich"
+    },
+    "beitragspause": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "anwartschaft": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "rueckwirkend": {
+     "wert": null,
+     "hinweis": "nicht gelesen"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": false,
+     "hinweis": "Risikoprüfung"
+    },
+    "verzicht_kuendigung": {
+     "wert": true,
+     "fundstelle": "Tarif OLGAflex PM 94u IV.3"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Tarif getrennt von MB/EPV und TB/EPV"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
