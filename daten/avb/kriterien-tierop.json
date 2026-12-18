@@ -1,0 +1,362 @@
+{
+ "id": "tierop",
+ "name": "Hunde-OP-Versicherung",
+ "katalog_version": "2026-12-18 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die OP-Kostenversicherung für Hunde (Einzeltier). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der OP-Schutz für Hunde im Standard, ohne zubuchbare Bausteine. Bei wählbarer Selbstbeteiligung zählt die Variante ohne.",
+  "Prozentuale Selbstbeteiligung wird auf eine OP mit 1.000 € Kosten umgerechnet.",
+  "Eintrittsalter ist eine Annahmegrenze: es zählt, wenn bekannt, verhindert aber keine Klasse."
+ ],
+ "kriterien": [
+  {
+   "id": "vor_nachbehandlung",
+   "gruppe": "umfang",
+   "frage": "Vor- und Nachbehandlung rund um die Operation mitversichert (mindestens 10 Tage danach)",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "diagnostik_bildgebung",
+   "gruppe": "umfang",
+   "frage": "Diagnostik vor der OP einschließlich Röntgen, Ultraschall, CT/MRT",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "unterbringung_klinik",
+   "gruppe": "umfang",
+   "frage": "Unterbringung und Verpflegung in der Tierklinik",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "physiotherapie",
+   "gruppe": "umfang",
+   "frage": "Physiotherapie oder Reha nach der Operation",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "kastration_medizinisch",
+   "gruppe": "umfang",
+   "frage": "Medizinisch notwendige Kastration oder Sterilisation versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "zahn_op",
+   "gruppe": "umfang",
+   "frage": "Zahnoperationen bzw. Zahnextraktionen unter Narkose versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "notdienst",
+   "gruppe": "umfang",
+   "frage": "Notdienstgebühren und Zuschläge außerhalb der Sprechzeiten erstattet",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "ausland",
+   "gruppe": "umfang",
+   "frage": "Schutz bei Behandlung im Ausland (mindestens EU, mehrere Monate)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "jahreshoechstleistung",
+   "gruppe": "summen",
+   "frage": "Höchstleistung je Versicherungsjahr (€, unbegrenzt = 999999999)",
+   "typ": "zahl",
+   "gewicht": 5,
+   "einheit": "€",
+   "schwellen": [
+    {
+     "ab": 999999999,
+     "punkte": 100
+    },
+    {
+     "ab": 10000,
+     "punkte": 80
+    },
+    {
+     "ab": 5000,
+     "punkte": 60
+    },
+    {
+     "ab": 3000,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "got_satz",
+   "gruppe": "summen",
+   "frage": "Erstattung bis zum Vielfachen der Gebührenordnung für Tierärzte (GOT)",
+   "typ": "zahl",
+   "gewicht": 5,
+   "einheit": "-fach",
+   "schwellen": [
+    {
+     "ab": 4,
+     "punkte": 100
+    },
+    {
+     "ab": 3,
+     "punkte": 80
+    },
+    {
+     "ab": 2,
+     "punkte": 50
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "selbstbeteiligung",
+   "gruppe": "summen",
+   "frage": "Selbstbeteiligung im Standard (€ je Fall bzw. Prozent umgerechnet, 0 = keine)",
+   "typ": "zahl",
+   "gewicht": 3,
+   "einheit": "€",
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 100,
+     "punkte": 70
+    },
+    {
+     "bis": 250,
+     "punkte": 40
+    },
+    {
+     "bis": 999999,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "wartezeit",
+   "gruppe": "summen",
+   "frage": "Allgemeine Wartezeit bei Krankheit (Tage, 0 = keine)",
+   "typ": "zahl",
+   "gewicht": 3,
+   "einheit": "Tage",
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 30,
+     "punkte": 70
+    },
+    {
+     "bis": 90,
+     "punkte": 40
+    },
+    {
+     "bis": 999,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "eintrittsalter",
+   "gruppe": "summen",
+   "frage": "Höchstes Eintrittsalter des Hundes in Jahren (999 = ohne Grenze)",
+   "typ": "zahl",
+   "gewicht": 2,
+   "einheit": "Jahre",
+   "annahme": true,
+   "schwellen": [
+    {
+     "ab": 999,
+     "punkte": 100
+    },
+    {
+     "ab": 8,
+     "punkte": 70
+    },
+    {
+     "ab": 6,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "erbkrankheiten",
+   "gruppe": "ausschluesse",
+   "frage": "Angeborene und erbliche Erkrankungen (z. B. HD/ED) mitversichert",
+   "typ": "janein",
+   "gewicht": 5
+  },
+  {
+   "id": "keine_sonderwartezeit",
+   "gruppe": "ausschluesse",
+   "frage": "Keine verlängerte Sonderwartezeit für bestimmte Eingriffe (z. B. Kreuzband, HD)",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "keine_rasseausschluesse",
+   "gruppe": "ausschluesse",
+   "frage": "Keine Ausschlüsse oder Einschränkungen für bestimmte Rassen",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "keine_altersminderung",
+   "gruppe": "ausschluesse",
+   "frage": "Keine Leistungskürzung oder höhere Selbstbeteiligung ab einem bestimmten Alter des Tieres",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "fremdkoerper_unfall",
+   "gruppe": "ausschluesse",
+   "frage": "Fremdkörper-OPs und Unfälle ohne Einschränkung versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "freie_tierarztwahl",
+   "gruppe": "kunde",
+   "frage": "Freie Wahl von Tierarzt und Tierklinik",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "direktabrechnung",
+   "gruppe": "kunde",
+   "frage": "Direktabrechnung mit dem Tierarzt bzw. der Klinik möglich",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "kein_kuendigungsrecht_schaden",
+   "gruppe": "kunde",
+   "frage": "Versicherer kündigt nicht nach einem Schadenfall",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "lebenslang",
+   "gruppe": "kunde",
+   "frage": "Lebenslanger Schutz ohne Höchstalter für das Vertragsende",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}
