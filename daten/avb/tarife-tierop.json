@@ -1344,6 +1344,395 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "hansemerkur-hundeop-komfort",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Hunde-OP-Versicherung",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.hansemerkur.de/tierversicherung/hunde-op-versicherung",
+    "dokument": "HanseMerkur Hunde-OP-Versicherung, Tarifvergleich Komfort/Premium/Premium plus (Produktseite, Leistungsübersicht MS 125)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Nachbehandlung 15 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "letzter Vorbereitungstag und OP-Tag"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "15 Tage"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Physio/Osteopathie 15 Tage"
+    },
+    "kastration_medizinisch": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "nicht versichert"
+    },
+    "notdienst": {
+     "wert": null,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "nicht genannt"
+    },
+    "ausland": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "jahreshoechstleistung": {
+     "wert": 2500,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP"
+    },
+    "got_satz": {
+     "wert": 3,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "0/250/500 € wählbar"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "1 Monat, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Höchstalter 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_sonderwartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "alle Rassen versicherbar"
+    },
+    "keine_altersminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdkoerper_unfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP"
+    },
+    "direktabrechnung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Kündigungsschutz im Schadenfall ab Beginn"
+    },
+    "lebenslang": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Leistungsübersicht MS 125"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-hundeop-premium",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Hunde-OP-Versicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.hansemerkur.de/tierversicherung/hunde-op-versicherung",
+    "dokument": "HanseMerkur Hunde-OP-Versicherung, Tarifvergleich Komfort/Premium/Premium plus (Produktseite, Leistungsübersicht MS 125)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Nachbehandlung 30 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "letzter Vorbereitungstag und OP-Tag"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "30 Tage"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Physio/Osteopathie 30 Tage"
+    },
+    "kastration_medizinisch": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "nur optionaler Baustein"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Notdienstgebühren inkl."
+    },
+    "ausland": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "jahreshoechstleistung": {
+     "wert": 5000,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "0/250/500 € wählbar"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "1 Monat, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Höchstalter 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "pruefen": true,
+     "hinweis": "HD/ED begrenzt"
+    },
+    "keine_sonderwartezeit": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "besondere Erkrankungen 12 Monate"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "alle Rassen versicherbar"
+    },
+    "keine_altersminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdkoerper_unfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP"
+    },
+    "direktabrechnung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Kündigungsschutz im Schadenfall ab Beginn"
+    },
+    "lebenslang": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Leistungsübersicht MS 125"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-hundeop-premiumplus",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Hunde-OP-Versicherung",
+   "tarif": "Premium plus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.hansemerkur.de/tierversicherung/hunde-op-versicherung",
+    "dokument": "HanseMerkur Hunde-OP-Versicherung, Tarifvergleich Komfort/Premium/Premium plus (Produktseite, Leistungsübersicht MS 125)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Nachbehandlung 60 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "letzter Vorbereitungstag und OP-Tag"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "60 Tage"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Physio/Osteopathie 60 Tage"
+    },
+    "kastration_medizinisch": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "nur optionaler Baustein"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Notdienstgebühren inkl."
+    },
+    "ausland": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "jahreshoechstleistung": {
+     "wert": 999999999,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "0/250/500 € wählbar"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "1 Monat, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Höchstalter 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "HD/ED unbegrenzt"
+    },
+    "keine_sonderwartezeit": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "besondere Erkrankungen 6 Monate"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "alle Rassen versicherbar"
+    },
+    "keine_altersminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdkoerper_unfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP"
+    },
+    "direktabrechnung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Kündigungsschutz im Schadenfall ab Beginn"
+    },
+    "lebenslang": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
+     "hinweis": "Leistungsübersicht MS 125"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

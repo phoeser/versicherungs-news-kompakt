@@ -148,6 +148,32 @@ def ruvt(st):
      transparenz_uebersicht=(True, P, "Tarifvergleich online"),
     )
 
+HMT_SRC = dict(url="https://www.hansemerkur.de/tierversicherung/hunde-op-versicherung",
+               dokument="HanseMerkur Hunde-OP-Versicherung, Tarifvergleich Komfort/Premium/Premium plus (Produktseite, Leistungsübersicht MS 125)", stand="2026-12", abgerufen="2026-12-18")
+def hmt(st):
+    P = "HanseMerkur Tarifvergleich Hunde-OP"
+    k = st == "komfort"
+    tage = {"komfort": 15, "premium": 30, "premiumplus": 60}[st]
+    return basis(
+     vor_nachbehandlung=(True, P, f"Nachbehandlung {tage} Tage"),
+     diagnostik_bildgebung=(True, P, "letzter Vorbereitungstag und OP-Tag"),
+     unterbringung_klinik=(True, P, f"{tage} Tage"),
+     physiotherapie=(True, P, f"Physio/Osteopathie {tage} Tage"),
+     zahn_op=(False, P, "nicht versichert" if k else "nur optionaler Baustein"),
+     notdienst=(O, P, "nicht genannt") if k else (True, P, "Notdienstgebühren inkl."),
+     jahreshoechstleistung=({"komfort": 2500, "premium": 5000, "premiumplus": U}[st], P, None),
+     got_satz=(3 if k else 4, P, None),
+     selbstbeteiligung=(0, P, "0/250/500 € wählbar"),
+     wartezeit=(30, P, "1 Monat, Unfall keine"),
+     eintrittsalter=(8, P, "Höchstalter 8 Jahre"),
+     erbkrankheiten=NA if k else (True, P, "HD/ED begrenzt?" if st == "premium" else "HD/ED unbegrenzt"),
+     keine_sonderwartezeit=NA if k else (False, P, "besondere Erkrankungen " + ("12" if st == "premium" else "6") + " Monate"),
+     keine_rasseausschluesse=(True, P, "alle Rassen versicherbar"),
+     freie_tierarztwahl=(True, P, None),
+     kein_kuendigungsrecht_schaden=(True, P, "Kündigungsschutz im Schadenfall ab Beginn"),
+     transparenz_uebersicht=(True, P, "Leistungsübersicht MS 125"),
+    )
+
 TARIFE = [
  T(id="agila-hundeop-ops", gesellschaft="agila-haustier-ag", anbieter="AGILA", produkt="Hunde-OP-Schutz", tarif="OPS", stufe="komfort", quelle=AGILA_SRC, k=agila()),
  T(id="dfv-hundeop", gesellschaft="dfv-deutsche-familienversicherung", anbieter="DFV", produkt="DFV-TierkrankenSchutz OP", tarif="OP-Schutz", stufe="komfort", quelle=DFVT_SRC, k=dfvt()),
@@ -159,6 +185,9 @@ TARIFE = [
  T(id="ruv-hundeop-basis", gesellschaft="vereinigte-tierversicherung", anbieter="R+V", produkt="Hunde-OP-Versicherung", tarif="Basis", stufe="basis", quelle=RUVT_SRC, k=ruvt("basis")),
  T(id="ruv-hundeop-premium", gesellschaft="vereinigte-tierversicherung", anbieter="R+V", produkt="Hunde-OP-Versicherung", tarif="Premium", stufe="komfort", quelle=RUVT_SRC, k=ruvt("premium")),
  T(id="ruv-hundeop-exzellent", gesellschaft="vereinigte-tierversicherung", anbieter="R+V", produkt="Hunde-OP-Versicherung", tarif="Exzellent", stufe="premium", quelle=RUVT_SRC, k=ruvt("exzellent")),
+ T(id="hansemerkur-hundeop-komfort", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Hunde-OP-Versicherung", tarif="Komfort", stufe="komfort", quelle=HMT_SRC, k=hmt("komfort")),
+ T(id="hansemerkur-hundeop-premium", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Hunde-OP-Versicherung", tarif="Premium", stufe="premium", quelle=HMT_SRC, k=hmt("premium")),
+ T(id="hansemerkur-hundeop-premiumplus", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Hunde-OP-Versicherung", tarif="Premium plus", stufe="premium", quelle=HMT_SRC, k=hmt("premiumplus")),
 ]
 
 def wandle(k):
