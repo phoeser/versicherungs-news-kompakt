@@ -766,8 +766,8 @@
    "stufe": "basis",
    "quelle": {
     "url": "https://www.ruv.de/kfz-versicherung/versicherungsvergleich",
-    "dokument": "R+V KfzPolice classic/comfort/premium: Leistungstabelle auf ruv.de",
-    "stand": "2026",
+    "dokument": "R+V KfzPolice classic/comfort/premium: Leistungstabelle auf ruv.de und Verbraucherinformation für Pkw KRP0726 (Stand 07.2026, ruv.de/dam/jcr:94b61b07-18e6-464c-aa24-1e3f7c160e9e/Verbraucherinformation_RVA_Pkw_01.07.2026.pdf)",
+    "stand": "2026-07",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -790,36 +790,42 @@
      "fundstelle": "Leistungstabelle"
     },
     "akku_allgefahren": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 Anhang 5",
+     "hinweis": "nur mit Zusatzdeckung Kasko Spezial (premium)"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.1.3",
+     "hinweis": "classic: nur Ladekabel, keine Wallbox"
     },
     "schluesselverlust": {
      "wert": false,
      "fundstelle": "Leistungstabelle"
     },
     "gap": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.7",
+     "hinweis": "Differenzdeckung als eigene Versicherungsart, nur wenn vereinbart"
     },
     "mallorca": {
      "wert": true,
      "fundstelle": "Leistungstabelle"
     },
     "auslandsschadenschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.5",
+     "hinweis": "Auslandsschaden-Versicherung als eigene Versicherungsart, nur wenn vereinbart"
     },
     "eigenschaden": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.1.1.9",
+     "hinweis": "nur als Zusatzdeckung (Anhang 4)"
     },
     "fahrerschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.6",
+     "hinweis": "eigene Versicherungsart, nur wenn vereinbart"
     },
     "deckungssumme": {
      "wert": 100,
@@ -839,48 +845,57 @@
      "fundstelle": "Leistungstabelle"
     },
     "zubehoer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 999999999,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.1.3",
+     "hinweis": "Teile und Zubehör zuschlagsfrei, Einzelgrenzen nur für einzelne Gegenstände"
     },
     "werkstattfrei": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.6.2 a",
+     "hinweis": "Werkstattservice optional; nur dann 80 % außerhalb"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.6.1 d/A.2.6.2 b",
+     "hinweis": "nur bei Kaskoschaden"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.10.2",
+     "hinweis": "DVR-Fahrsicherheitstrainings versichert, Rennstrecken sonst ausgeschlossen"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 K.4.3/K.4.4",
+     "hinweis": "Beitragsnachberechnung; Vertragsstrafe nur bei Vorsatz"
     },
     "rabattschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 G.4",
+     "hinweis": "Rabattschutz nur wenn vereinbart"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.3",
+     "hinweis": "eigene Versicherungsart, nur wenn vereinbart"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 M",
+     "hinweis": "Leistungsverbesserungsgarantie"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
      "wert": false,
      "fundstelle": "Leistungstabelle"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "alle KfzPolicen in einer Verbraucherinformation (111 Seiten)"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -900,8 +915,8 @@
    "stufe": "komfort",
    "quelle": {
     "url": "https://www.ruv.de/kfz-versicherung/versicherungsvergleich",
-    "dokument": "R+V KfzPolice classic/comfort/premium: Leistungstabelle auf ruv.de",
-    "stand": "2026",
+    "dokument": "R+V KfzPolice classic/comfort/premium: Leistungstabelle auf ruv.de und Verbraucherinformation für Pkw KRP0726 (Stand 07.2026, ruv.de/dam/jcr:94b61b07-18e6-464c-aa24-1e3f7c160e9e/Verbraucherinformation_RVA_Pkw_01.07.2026.pdf)",
+    "stand": "2026-07",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -924,36 +939,42 @@
      "hinweis": "bis 500 €"
     },
     "akku_allgefahren": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 Anhang 5",
+     "hinweis": "nur mit Zusatzdeckung Kasko Spezial (premium)"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.1.3",
+     "hinweis": "Ladekabel; Wallbox bis 1.000 €"
     },
     "schluesselverlust": {
      "wert": false,
      "fundstelle": "Leistungstabelle"
     },
     "gap": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.7",
+     "hinweis": "Differenzdeckung als eigene Versicherungsart, nur wenn vereinbart"
     },
     "mallorca": {
      "wert": true,
      "fundstelle": "Leistungstabelle"
     },
     "auslandsschadenschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.5",
+     "hinweis": "Auslandsschaden-Versicherung als eigene Versicherungsart, nur wenn vereinbart"
     },
     "eigenschaden": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.1.1.9",
+     "hinweis": "nur als Zusatzdeckung (Anhang 4)"
     },
     "fahrerschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.6",
+     "hinweis": "eigene Versicherungsart, nur wenn vereinbart"
     },
     "deckungssumme": {
      "wert": 100,
@@ -973,48 +994,57 @@
      "fundstelle": "Leistungstabelle"
     },
     "zubehoer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 999999999,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.1.3",
+     "hinweis": "Teile und Zubehör zuschlagsfrei, Einzelgrenzen nur für einzelne Gegenstände"
     },
     "werkstattfrei": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.6.2 a",
+     "hinweis": "Werkstattservice optional; nur dann 80 % außerhalb"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.6.1 d/A.2.6.2 b",
+     "hinweis": "nur bei Kaskoschaden"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.10.2",
+     "hinweis": "DVR-Fahrsicherheitstrainings versichert, Rennstrecken sonst ausgeschlossen"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 K.4.3/K.4.4",
+     "hinweis": "Beitragsnachberechnung; Vertragsstrafe nur bei Vorsatz"
     },
     "rabattschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 G.4",
+     "hinweis": "Rabattschutz nur wenn vereinbart"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.3",
+     "hinweis": "eigene Versicherungsart, nur wenn vereinbart"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 M",
+     "hinweis": "Leistungsverbesserungsgarantie"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
      "wert": false,
      "fundstelle": "Leistungstabelle"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "alle KfzPolicen in einer Verbraucherinformation (111 Seiten)"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -1034,8 +1064,8 @@
    "stufe": "premium",
    "quelle": {
     "url": "https://www.ruv.de/kfz-versicherung/versicherungsvergleich",
-    "dokument": "R+V KfzPolice classic/comfort/premium: Leistungstabelle auf ruv.de",
-    "stand": "2026",
+    "dokument": "R+V KfzPolice classic/comfort/premium: Leistungstabelle auf ruv.de und Verbraucherinformation für Pkw KRP0726 (Stand 07.2026, ruv.de/dam/jcr:94b61b07-18e6-464c-aa24-1e3f7c160e9e/Verbraucherinformation_RVA_Pkw_01.07.2026.pdf)",
+    "stand": "2026-07",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -1059,36 +1089,42 @@
      "hinweis": "bis 3.000 €"
     },
     "akku_allgefahren": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 Anhang 5",
+     "hinweis": "nur mit Zusatzdeckung Kasko Spezial (premium)"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.1.3",
+     "hinweis": "Ladekabel; Wallbox bis 1.000 €"
     },
     "schluesselverlust": {
      "wert": true,
      "fundstelle": "Leistungstabelle"
     },
     "gap": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.7",
+     "hinweis": "Differenzdeckung als eigene Versicherungsart, nur wenn vereinbart"
     },
     "mallorca": {
      "wert": true,
      "fundstelle": "Leistungstabelle"
     },
     "auslandsschadenschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.5",
+     "hinweis": "Auslandsschaden-Versicherung als eigene Versicherungsart, nur wenn vereinbart"
     },
     "eigenschaden": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.1.1.9",
+     "hinweis": "premium: Sachschäden an eigenen Fahrzeugen bis 30.000 €/Jahr, 1.000 € SB"
     },
     "fahrerschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.6",
+     "hinweis": "eigene Versicherungsart, nur wenn vereinbart"
     },
     "deckungssumme": {
      "wert": 100,
@@ -1109,40 +1145,49 @@
      "hinweis": "unmittelbare Schäden unbegrenzt, Folgeschäden bis 5.000 €"
     },
     "zubehoer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 999999999,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.1.3",
+     "hinweis": "Teile und Zubehör zuschlagsfrei, Einzelgrenzen nur für einzelne Gegenstände"
     },
     "werkstattfrei": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.6.2 a",
+     "hinweis": "Werkstattservice optional; nur dann 80 % außerhalb"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.6.1 d/A.2.6.2 b",
+     "hinweis": "nur bei Kaskoschaden"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.2.10.2",
+     "hinweis": "DVR-Fahrsicherheitstrainings versichert, Rennstrecken sonst ausgeschlossen"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 K.4.3/K.4.4",
+     "hinweis": "Beitragsnachberechnung; Vertragsstrafe nur bei Vorsatz"
     },
     "rabattschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 G.4",
+     "hinweis": "Rabattschutz nur wenn vereinbart"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 A.3",
+     "hinweis": "eigene Versicherungsart, nur wenn vereinbart"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726 M",
+     "hinweis": "Leistungsverbesserungsgarantie"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Verbraucherinformation Pkw KRP0726",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
      "wert": true,
@@ -1150,8 +1195,8 @@
      "hinweis": "Mobilitätspauschale"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "alle KfzPolicen in einer Verbraucherinformation (111 Seiten)"
     },
     "transparenz_uebersicht": {
      "wert": true,
