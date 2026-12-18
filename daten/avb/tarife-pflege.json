@@ -1,0 +1,432 @@
+{
+ "sparte": "pflege",
+ "stand": "2026-12-18",
+ "tarife": [
+  {
+   "id": "sdk-pflege-pg",
+   "gesellschaft": "suddeutsche-kranken",
+   "anbieter": "SDK",
+   "produkt": "Pflegeergänzung",
+   "tarif": "PG",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.sdk.de/downloads/Bedingungen/AVB-Pflegeergaenzung-Tarif-PG-1.519.pdf",
+    "dokument": "SDK Pflegeergänzung, AVB Teil I–III mit Tarif PG (PG1–PG5) und PEV, Formular 1.519, Stand 08.10.2026",
+    "stand": "2026-10",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "pflege",
+   "kriterien": {
+    "anerkennung_spv": {
+     "wert": true,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Tarif PG, Feststellung",
+     "hinweis": "Einstufung der Pflegepflichtversicherung gilt"
+    },
+    "ambulant_gleich_stationaer": {
+     "wert": true,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Tarif PG, Höhe der Leistungen",
+     "hinweis": "ambulant bis zur Höhe stationär wählbar"
+    },
+    "leistung_pg1": {
+     "wert": true,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Tarif PG",
+     "hinweis": "Tarifeinheit PG1"
+    },
+    "einmalleistung": {
+     "wert": false,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Tarif PGU",
+     "hinweis": "nur Zusatzbaustein bei Unfall"
+    },
+    "leistung_ausland": {
+     "wert": true,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Tarif PG",
+     "hinweis": "weltweit, auch nach Wegzug"
+    },
+    "dynamik": {
+     "wert": true,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Tarif PG, Dynamik",
+     "hinweis": "alle 2 Jahre 5 % bis 70"
+    },
+    "nachversicherung": {
+     "wert": false,
+     "fundstelle": "AVB SDK Tarif PG 1.519",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "leistung_ohne_kostennachweis": {
+     "wert": true,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Tarif PG",
+     "pruefen": true,
+     "hinweis": "Pflegegeld nach Einstufung"
+    },
+    "leistung_pg2_prozent": {
+     "wert": 100,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Tarif PG",
+     "pruefen": true,
+     "hinweis": "je Pflegegrad frei wählbar (beste Staffel)"
+    },
+    "leistung_pg3_prozent": {
+     "wert": 100,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Tarif PG",
+     "pruefen": true,
+     "hinweis": "je Pflegegrad frei wählbar (beste Staffel)"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Teil II zu § 3",
+     "pruefen": true,
+     "hinweis": "Wartezeit entfällt"
+    },
+    "beitragsbefreiung_ab": {
+     "wert": 2,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Tarif PG",
+     "hinweis": "ab Pflegegrad 2"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "AVB SDK Tarif PG 1.519",
+     "hinweis": "keine Altersgrenze geregelt"
+    },
+    "krieg": {
+     "wert": false,
+     "fundstelle": "AVB SDK Tarif PG 1.519 § 5 a",
+     "hinweis": "Kriegsereignisse ausgeschlossen"
+    },
+    "sucht": {
+     "wert": true,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Teil II zu § 5 b",
+     "hinweis": "Leistung auch bei Sucht"
+    },
+    "vorsatz_nur": {
+     "wert": true,
+     "fundstelle": "AVB SDK Tarif PG 1.519 § 5 b"
+    },
+    "keine_ruhen_ausland": {
+     "wert": true,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Tarif PG"
+    },
+    "keine_pflichtbegutachtung": {
+     "wert": true,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Tarif PG, Feststellung",
+     "pruefen": true,
+     "hinweis": "eigene Untersuchung nur ohne gesetzliche Einstufung"
+    },
+    "beitragspause": {
+     "wert": false,
+     "fundstelle": "AVB SDK Tarif PG 1.519 § 8 Abs. 1",
+     "hinweis": "nur Ruhen bei Hilfebedürftigkeit"
+    },
+    "anwartschaft": {
+     "wert": true,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Tarif AWV"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "AVB SDK Tarif PG 1.519 Tarif PG",
+     "hinweis": "ab Leistungsbeginn der Pflegepflichtversicherung"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": false,
+     "hinweis": "Risikoprüfung"
+    },
+    "verzicht_kuendigung": {
+     "wert": true,
+     "fundstelle": "AVB SDK Tarif PG 1.519 § 14 Abs. 1"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Teil I–III in einem Werk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "arag-pflege-pin",
+   "gesellschaft": "arag-kranken",
+   "anbieter": "ARAG",
+   "produkt": "Pflegezusatz",
+   "tarif": "PIN",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.arag.de/assets/document/arag-bedingungen-pflegezusatz.pdf",
+    "dokument": "ARAG Krankenversicherung Pflegezusatz, Bedingungsheft Unisex Stand 1.2024 (27414 1.2025), Tarif PIN",
+    "stand": "2024-01",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "pflege",
+   "kriterien": {
+    "anerkennung_spv": {
+     "wert": true,
+     "fundstelle": "AVB ARAG Tarif PIN",
+     "hinweis": "Nachweis per Einstufungsbescheid"
+    },
+    "ambulant_gleich_stationaer": {
+     "wert": true,
+     "fundstelle": "AVB ARAG Tarif PIN",
+     "hinweis": "Leistung für jeden Tag der notwendigen Pflege"
+    },
+    "leistung_pg1": {
+     "wert": true,
+     "fundstelle": "AVB ARAG Tarif PIN",
+     "hinweis": "Stufe PIN1"
+    },
+    "einmalleistung": {
+     "wert": true,
+     "fundstelle": "AVB ARAG Tarif PIN Nr. 1c",
+     "pruefen": true,
+     "hinweis": "60-faches Tagegeld einmalig"
+    },
+    "leistung_ausland": {
+     "wert": true,
+     "fundstelle": "AVB ARAG Tarif PIN Nr. 2a",
+     "hinweis": "EU/EWR"
+    },
+    "dynamik": {
+     "wert": true,
+     "fundstelle": "AVB ARAG Tarif PIN Nr. 1b",
+     "hinweis": "alle 3 Jahre nach Verbraucherpreisindex"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "AVB ARAG Tarif PIN Nr. 1d"
+    },
+    "leistung_ohne_kostennachweis": {
+     "wert": true,
+     "fundstelle": "AVB ARAG Tarif PIN"
+    },
+    "leistung_pg2_prozent": {
+     "wert": 100,
+     "fundstelle": "AVB ARAG Tarif PIN",
+     "pruefen": true,
+     "hinweis": "Tagessatz je Stufe frei wählbar (beste Staffel)"
+    },
+    "leistung_pg3_prozent": {
+     "wert": 100,
+     "fundstelle": "AVB ARAG Tarif PIN",
+     "pruefen": true,
+     "hinweis": "Tagessatz je Stufe frei wählbar (beste Staffel)"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "AVB ARAG Tarif PIN TB § 3",
+     "hinweis": "Wartezeit entfällt"
+    },
+    "beitragsbefreiung_ab": {
+     "wert": 4,
+     "fundstelle": "AVB ARAG Tarif PIN Nr. 2b",
+     "hinweis": "ab Pflegegrad 4"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "AVB ARAG Tarif PIN",
+     "hinweis": "keine Altersgrenze geregelt"
+    },
+    "krieg": {
+     "wert": false,
+     "fundstelle": "AVB ARAG Tarif PIN § 5 Abs. 1 a",
+     "hinweis": "ausgeschlossen, außer bei Überraschung im Ausland"
+    },
+    "sucht": {
+     "wert": true,
+     "fundstelle": "AVB ARAG Tarif PIN TB § 5 Abs. 2",
+     "hinweis": "Ausschluss aufgehoben"
+    },
+    "vorsatz_nur": {
+     "wert": true,
+     "fundstelle": "AVB ARAG Tarif PIN TB § 5 Abs. 2",
+     "hinweis": "auch Vorsatzausschluss aufgehoben"
+    },
+    "keine_ruhen_ausland": {
+     "wert": true,
+     "fundstelle": "AVB ARAG Tarif PIN Nr. 2a",
+     "hinweis": "EU/EWR, außerhalb 3 Monate"
+    },
+    "keine_pflichtbegutachtung": {
+     "wert": false,
+     "fundstelle": "AVB ARAG Tarif PIN § 9 Abs. 4",
+     "hinweis": "Untersuchungspflicht durch Arzt des Versicherers"
+    },
+    "beitragspause": {
+     "wert": false,
+     "fundstelle": "AVB ARAG Tarif PIN",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "anwartschaft": {
+     "wert": false,
+     "fundstelle": "AVB ARAG Tarif PIN",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "AVB ARAG Tarif PIN Nr. 2d",
+     "hinweis": "Beginn mit den gesetzlichen Leistungen"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": false,
+     "hinweis": "Risikoprüfung"
+    },
+    "verzicht_kuendigung": {
+     "wert": true,
+     "fundstelle": "AVB ARAG Tarif PIN TB § 14"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Bedingungsheft"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wuerttembergische-pflege-pz",
+   "gesellschaft": "wurttembergische-kranken",
+   "anbieter": "Württembergische",
+   "produkt": "Pflegezusatzversicherung",
+   "tarif": "PZ Pflegemonatsgeld",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/krankenversicherung/40257_AVB-Pflegezusatzversicherung.pdf",
+    "dokument": "Württembergische Krankenversicherung AG, Pflegezusatzversicherung Formular 40257, Tarif PZ (Pflegemonatsgeld), Stand November 2023",
+    "stand": "2023-11",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "pflege",
+   "kriterien": {
+    "anerkennung_spv": {
+     "wert": true,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 § 6 (2)",
+     "hinweis": "Gutachten der Pflegepflichtversicherung maßgeblich"
+    },
+    "ambulant_gleich_stationaer": {
+     "wert": true,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 Tarif PZ",
+     "hinweis": "100 % ambulant und stationär"
+    },
+    "leistung_pg1": {
+     "wert": true,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 Tarif PZ"
+    },
+    "einmalleistung": {
+     "wert": false,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 Tarif PZEL",
+     "hinweis": "nur eigener Zusatztarif"
+    },
+    "leistung_ausland": {
+     "wert": true,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 zu § 1 (5)",
+     "hinweis": "weltweit"
+    },
+    "dynamik": {
+     "wert": true,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 Tarif PZ Ziff. 3.1",
+     "hinweis": "jährlich 4 % bis 70"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 Tarif PZ Ziff. 4.1",
+     "hinweis": "bis 25 % bei Ereignissen"
+    },
+    "leistung_ohne_kostennachweis": {
+     "wert": true,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 § 6 (2)"
+    },
+    "leistung_pg2_prozent": {
+     "wert": 100,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 Tarif PZ",
+     "hinweis": "gleicher Betrag in jedem Pflegegrad"
+    },
+    "leistung_pg3_prozent": {
+     "wert": 100,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 Tarif PZ",
+     "hinweis": "gleicher Betrag in jedem Pflegegrad"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 zu § 3",
+     "hinweis": "Wartezeiten entfallen"
+    },
+    "beitragsbefreiung_ab": {
+     "wert": 4,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 Tarif PZ Ziff. 2",
+     "hinweis": "ab Pflegegrad 4"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "AVB Württ. Tarif PZ 40257",
+     "hinweis": "keine Altersgrenze geregelt"
+    },
+    "krieg": {
+     "wert": false,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 zu § 5 (1) a",
+     "hinweis": "nur bei Überraschung im Ausland versichert"
+    },
+    "sucht": {
+     "wert": true,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 zu § 5 (1) b",
+     "hinweis": "Ausschluss entfällt"
+    },
+    "vorsatz_nur": {
+     "wert": true,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 zu § 5 (1) b",
+     "hinweis": "auch Vorsatzausschluss entfällt"
+    },
+    "keine_ruhen_ausland": {
+     "wert": true,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 zu § 5 (1) c",
+     "hinweis": "Auslandsruhen entfällt"
+    },
+    "keine_pflichtbegutachtung": {
+     "wert": false,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 § 9 (4), § 6 (2)",
+     "hinweis": "Untersuchung und Aktenprüfung möglich"
+    },
+    "beitragspause": {
+     "wert": true,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 zu § 13",
+     "hinweis": "Ruhen bei Arbeitslosigkeit bis 6 Monate"
+    },
+    "anwartschaft": {
+     "wert": true,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 zu § 13",
+     "hinweis": "bei längerem Auslandsaufenthalt"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 zu § 6 (1)",
+     "hinweis": "ab Beginn der Pflegebedürftigkeit"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": false,
+     "hinweis": "Risikoprüfung"
+    },
+    "verzicht_kuendigung": {
+     "wert": true,
+     "fundstelle": "AVB Württ. Tarif PZ 40257 § 14 (1)",
+     "pruefen": true,
+     "hinweis": "Verzicht bei Kalkulation nach Art der Lebensversicherung"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Übersichtsblatt, Infoblätter, AVB, Tarife und Besondere Bedingungen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Übersichtsblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
