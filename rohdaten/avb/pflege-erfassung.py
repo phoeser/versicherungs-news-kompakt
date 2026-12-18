@@ -177,12 +177,45 @@ def halp():
      transparenz_ein_werk=(False, None, "Tarif getrennt von MB/EPV und TB/EPV"),
      transparenz_uebersicht=(False, None, "keine Leistungstabelle"))
 
+VPVP_SRC = dict(url="https://vpv.de/content/produkte/dokumente/prospekte-und-bedingungen/volkspflege-bedingungen.pdf",
+                dokument="VPV VolksPflege (Risikoträger DFV Deutsche Familienversicherung AG), Bedingungen und Anhang Fassung 01.10.2019", stand="2019-10", abgerufen="2026-12-18")
+def vpvp(exkl):
+    P = "VB VPV VolksPflege 10/2019"
+    return basis(
+     anerkennung_spv=(True, P + " Nr. 2.2", "Anerkennung durch die Pflegekasse"),
+     ambulant_gleich_stationaer=(False, P + " Anhang", "stationär in allen Pflegegraden 100 %"),
+     leistung_pg1=(True, P + " Anhang", "rund 14 %"),
+     einmalleistung=((True, P + " Nr. 2.3, Anhang", "Unfall 40.000 €, je Pflegegradstufe 4.000 €") if exkl else (False, P + " Anhang", "nur Hospizpauschale 500 €")),
+     leistung_ausland=(True, P + " Nr. 13", "weltweit"),
+     dynamik=(True, P + " Nr. 2.6", "alle 3 Jahre 5 %"),
+     nachversicherung=(True, P + " Nr. 2.5", "einmalig bis 30 %"),
+     leistung_ohne_kostennachweis=(True, P + " Nr. 2.4", "Pflegemonatsgeld nach Einstufung?"),
+     leistung_pg2_prozent=(35, P + " Anhang", "ambulant 316 € von 901 € (Basis)"),
+     leistung_pg3_prozent=(60, P + " Anhang", "ambulant 545 € von 901 € (Basis)"),
+     wartezeit=(0, P + " Nr. 7", "keine"),
+     beitragsbefreiung_ab=(1, P + " Nr. 2.8", "ab Pflegegrad 1, auf Antrag"),
+     eintrittsalter=(999, P, "keine Höchstgrenze geregelt"),
+     krieg=(False, P + " Nr. 8", "Krieg ausgeschlossen, Ausnahme ohne Reisewarnung"),
+     sucht=(True, P + " Nr. 8", "kein Suchtausschluss"),
+     vorsatz_nur=(True, P + " Nr. 8", "nur Krieg und Vorvertraglichkeit ausgeschlossen"),
+     keine_ruhen_ausland=(True, P + " Nr. 13", None),
+     keine_pflichtbegutachtung=(True, P + " Nr. 2.2", "eigenes Gutachten nur ohne Feststellung der Pflegekasse"),
+     beitragspause=(False, P, NG),
+     anwartschaft=(False, P, NG),
+     rueckwirkend=(True, P + " Nr. 2.4", "ab Beginn der festgestellten Pflegebedürftigkeit"),
+     ohne_gesundheitsfragen=(False, None, "eine Gesundheitsfrage"),
+     verzicht_kuendigung=(True, P + " Nr. 12.1", None),
+     transparenz_ein_werk=(False, None, "Bedingungen, Anhang, Assistance-Beiblatt und Garantien getrennt"),
+     transparenz_uebersicht=(True, None, "Leistungstabelle im Anhang"))
+
 TARIFE = [
  T(id="sdk-pflege-pg", gesellschaft="suddeutsche-kranken", anbieter="SDK", produkt="Pflegeergänzung", tarif="PG", stufe="premium", quelle=SDKP_SRC, k=sdkp()),
  T(id="arag-pflege-pin", gesellschaft="arag-kranken", anbieter="ARAG", produkt="Pflegezusatz", tarif="PIN", stufe="komfort", quelle=ARAGP_SRC, k=aragp()),
  T(id="wuerttembergische-pflege-pz", gesellschaft="wurttembergische-kranken", anbieter="Württembergische", produkt="Pflegezusatzversicherung", tarif="PZ Pflegemonatsgeld", stufe="komfort", quelle=WUEP_SRC, k=wuep()),
  T(id="dfv-pflege-deutschlandpflege", gesellschaft="dfv-deutsche-familienversicherung", anbieter="DFV", produkt="DFV-DeutschlandPflege", tarif="Pflegemonatsgeld", stufe="komfort", quelle=DFVP_SRC, k=dfvp()),
  T(id="hallesche-pflege-olgaflex", gesellschaft="hallesche-kranken", anbieter="Hallesche", produkt="Pflegetagegeld", tarif="OLGAflex", stufe="premium", quelle=HALP_SRC, k=halp()),
+ T(id="vpv-pflege-basis", gesellschaft="dfv-deutsche-familienversicherung", anbieter="VPV", produkt="VolksPflege", tarif="Basis", stufe="basis", quelle=VPVP_SRC, k=vpvp(False)),
+ T(id="vpv-pflege-exklusiv", gesellschaft="dfv-deutsche-familienversicherung", anbieter="VPV", produkt="VolksPflege", tarif="Exklusiv", stufe="premium", quelle=VPVP_SRC, k=vpvp(True)),
 ]
 
 def wandle(k):
