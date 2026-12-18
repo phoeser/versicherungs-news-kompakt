@@ -10,7 +10,7 @@ const lies = p => JSON.parse(readFileSync(ROOT + p, 'utf8'));
 const schreib = (p, s) => { mkdirSync(ROOT + p.replace(/[^/]+$/, ''), { recursive: true }); writeFileSync(ROOT + p, s); };
 
 const GES = Object.fromEntries(lies('daten/gesellschaften.json').gesellschaften.map(g => [g.id, g]));
-const REIHE = ['phv', 'hausrat', 'wohngebaeude', 'unfall', 'rechtsschutz', 'tierhalter', 'kfz', 'sterbegeld', 'risikoleben', 'bu', 'zahn', 'stationaer', 'ambulant', 'kranken', 'reise', 'pflege', 'tierop']; // Anzeigereihenfolge
+const REIHE = ['phv', 'hausrat', 'wohngebaeude', 'unfall', 'rechtsschutz', 'tierhalter', 'kfz', 'sterbegeld', 'risikoleben', 'bu', 'zahn', 'stationaer', 'ambulant', 'kranken', 'reise', 'pflege', 'tierop', 'ktg']; // Anzeigereihenfolge
 const SPARTEN = readdirSync(ROOT + 'daten/avb').filter(f => /^kriterien-.+\.json$/.test(f)).map(f => f.slice(10, -5))
   .sort((a, b) => (REIHE.indexOf(a) + 1 || 99) - (REIHE.indexOf(b) + 1 || 99) || a.localeCompare(b));
 const ABDECKUNG_MIN = 0.9; // ab diesem Anteil erfasster Gewichte gibt es eine Klasse

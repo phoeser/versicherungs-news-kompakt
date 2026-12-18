@@ -1,0 +1,313 @@
+{
+ "id": "ktg",
+ "name": "Krankentagegeld",
+ "katalog_version": "2026-12-18 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die private Krankentagegeldversicherung (Einzelperson, Arbeitnehmer bzw. Selbstständige, Zusatz zur GKV oder Teil der PKV). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Tarif im Standard, ohne zubuchbare Bausteine. Bei wählbaren Karenzzeiten zählt die früheste.",
+  "Abweichungen von den Musterbedingungen MB/KT zugunsten des Kunden zählen nur, wenn sie in Tarif- oder Zusatzbedingungen stehen.",
+  "Eintrittsalter ist eine Annahmegrenze: es zählt, wenn bekannt, verhindert aber keine Klasse."
+ ],
+ "kriterien": [
+  {
+   "id": "psychische_erkrankungen",
+   "gruppe": "umfang",
+   "frage": "Volle Leistung auch bei psychischen Erkrankungen (ohne Sonderbegrenzung)",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "wiedereingliederung",
+   "gruppe": "umfang",
+   "frage": "Leistung während stufenweiser Wiedereingliederung (Teilarbeitsfähigkeit)",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "kur_reha",
+   "gruppe": "umfang",
+   "frage": "Leistung auch während Kur- und Rehabilitationsmaßnahmen",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "mutterschutz",
+   "gruppe": "umfang",
+   "frage": "Leistung in den Mutterschutzfristen bzw. bei Schwangerschaftskomplikationen",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "leistung_ausland",
+   "gruppe": "umfang",
+   "frage": "Leistung bei Arbeitsunfähigkeit im Ausland (mindestens EU/EWR, ohne Sonderzustimmung)",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "aufenthalt_frei",
+   "gruppe": "umfang",
+   "frage": "Leistung auch bei Aufenthalt außerhalb des Wohnorts ohne vorherige Zustimmung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "nachversicherung",
+   "gruppe": "umfang",
+   "frage": "Erhöhung des Tagegelds bei Einkommenssteigerung ohne erneute Gesundheitsprüfung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "sucht_entzug",
+   "gruppe": "umfang",
+   "frage": "Leistung bei Entziehungsmaßnahmen bzw. Suchterkrankung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "karenzzeit_min",
+   "gruppe": "summen",
+   "frage": "Frühester wählbarer Leistungsbeginn (Tag der Arbeitsunfähigkeit)",
+   "typ": "zahl",
+   "gewicht": 3,
+   "einheit": "Tag",
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 4,
+     "punkte": 100
+    },
+    {
+     "bis": 8,
+     "punkte": 80
+    },
+    {
+     "bis": 15,
+     "punkte": 60
+    },
+    {
+     "bis": 43,
+     "punkte": 40
+    },
+    {
+     "bis": 9999,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "wartezeit",
+   "gruppe": "summen",
+   "frage": "Allgemeine Wartezeit (Monate, 0 = keine)",
+   "typ": "zahl",
+   "gewicht": 3,
+   "einheit": "Monate",
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 3,
+     "punkte": 60
+    },
+    {
+     "bis": 99,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "leistungsdauer_unbegrenzt",
+   "gruppe": "summen",
+   "frage": "Leistung zeitlich unbegrenzt (keine Höchstdauer je Arbeitsunfähigkeit)",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "eintrittsalter",
+   "gruppe": "summen",
+   "frage": "Höchstes Eintrittsalter in Jahren (999 = ohne Grenze)",
+   "typ": "zahl",
+   "gewicht": 2,
+   "einheit": "Jahre",
+   "annahme": true,
+   "schwellen": [
+    {
+     "ab": 999,
+     "punkte": 100
+    },
+    {
+     "ab": 60,
+     "punkte": 80
+    },
+    {
+     "ab": 55,
+     "punkte": 60
+    },
+    {
+     "ab": 1,
+     "punkte": 30
+    }
+   ]
+  },
+  {
+   "id": "keine_herabsetzung",
+   "gruppe": "ausschluesse",
+   "frage": "Kein Recht des Versicherers, das Tagegeld bei sinkendem Einkommen herabzusetzen (Verzicht auf § 4 Abs. 4 MB/KT)",
+   "typ": "janein",
+   "gewicht": 5
+  },
+  {
+   "id": "bu_nachleistung",
+   "gruppe": "ausschluesse",
+   "frage": "Bei Berufsunfähigkeit Weiterzahlung über den Eintritt hinaus (Übergangsleistung)",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "berufswechsel_frei",
+   "gruppe": "ausschluesse",
+   "frage": "Berufswechsel ohne Anzeigepflicht bzw. ohne Folgen für Beitrag und Leistung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "keine_bu_vermutung_kurz",
+   "gruppe": "ausschluesse",
+   "frage": "Keine Vermutung der Berufsunfähigkeit schon nach kurzer Arbeitsunfähigkeit",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "kuendigungsverzicht",
+   "gruppe": "kunde",
+   "frage": "Versicherer verzichtet auf das ordentliche Kündigungsrecht",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "beitragsbefreiung",
+   "gruppe": "kunde",
+   "frage": "Beitragsfreiheit während des Leistungsbezugs",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "anwartschaft",
+   "gruppe": "kunde",
+   "frage": "Ruhen bzw. Anwartschaft möglich (z. B. Elternzeit, Arbeitslosigkeit)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "au_rueckwirkend",
+   "gruppe": "kunde",
+   "frage": "Leistung ab Beginn der AU auch bei verspätet eingereichter Bescheinigung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "rentenbeginn_flexibel",
+   "gruppe": "kunde",
+   "frage": "Leistung bis zum tatsächlichen Rentenbeginn bzw. ohne starres Endalter",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}
