@@ -225,9 +225,9 @@ const startSeite = (daten) => {
 <main class="wrap">
 <section class="vhero">
 <p class="meta crumbs"><a href="../">Start</a> › AVB-Check</p>
-<p class="kicker">Neue Rubrik · Beta</p>
+<p class="kicker">Deutschlands erste offene AVB-Datenbank · kostenlos</p>
 <h1>AVB-Check: Was steht wirklich in den Bedingungen?</h1>
-<p class="lead">Wir lesen die Allgemeinen Versicherungsbedingungen (AVB) der Tarife und bewerten sie nach festen Kriterien. Ergebnis ist der VNK-Bedingungsscore von 0 bis 100 mit einer Klasse. Jede Regelung steht mit Fundstelle und Link zum Originaldokument.</p>
+<p class="lead">Wir lesen die Allgemeinen Versicherungsbedingungen (AVB) der Tarife und bewerten sie nach festen Kriterien. Ergebnis ist der VNK-Bedingungsscore von 0 bis 100 mit einer Klasse. Jede Regelung steht mit Fundstelle und Link zum Originaldokument. Alles ist kostenlos und offen: als Website, per API und über unseren MCP-Server.</p>
 </section>
 <div class="vsp-grid">
 ${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Top 3: ${s.tarife.slice(0, 3).map(t => esc(`${t.anbieter} ${t.tarif} (${t.bewertung.score})`)).join(' · ')}</p></a>`).join('\n')}
