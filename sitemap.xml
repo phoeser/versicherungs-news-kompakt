@@ -16,6 +16,8 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/kfz/vergleich/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/kranken/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/kranken/vergleich/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/pflege/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/pflege/vergleich/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/phv/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/phv/vergleich/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/rechtsschutz/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
@@ -83,6 +85,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/arag-hausrat-komfort/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/arag-hausrat-premium/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/arag-kranken-medbest/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/arag-pflege-pin/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/arag-phv-basis/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/arag-phv-komfort/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/arag-phv-premium/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
@@ -360,6 +363,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/ruv-tierhalter-comfort/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/ruv-tierhalter-premium/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/sdk-kranken-gesundheitsfair/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/sdk-pflege-pg/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/sdk-reise-ar/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/sdk-zahn-zp1/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/sdk-zahn-zp5/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
@@ -488,6 +492,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-hausrat-premium/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-kfz-kompakt/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-kfz-premium/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-pflege-pz/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-phv-komfort/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-phv-kompakt/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-phv-premiumschutz/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>

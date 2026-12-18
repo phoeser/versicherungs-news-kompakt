@@ -1,0 +1,381 @@
+{
+ "id": "pflege",
+ "name": "Pflegezusatz (Pflegetagegeld)",
+ "katalog_version": "2026-12-18 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die private Pflegetagegeldversicherung (Zusatz zur gesetzlichen Pflegeversicherung, Einzelperson, ohne staatliche Förderung). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der ungeförderte Pflegetagegeldtarif im Standard, ohne zubuchbare Bausteine. Bei wählbaren Leistungsstaffeln zählt die beste Staffel.",
+  "Leistungshöhen in Prozent der Leistung in Pflegegrad 5 bei ambulanter Pflege.",
+  "Eintrittsalter ist eine Annahmegrenze: es zählt, wenn bekannt, verhindert aber keine Klasse."
+ ],
+ "kriterien": [
+  {
+   "id": "anerkennung_spv",
+   "gruppe": "umfang",
+   "frage": "Einstufung der gesetzlichen Pflegeversicherung wird ohne eigene Begutachtung anerkannt",
+   "typ": "janein",
+   "gewicht": 5
+  },
+  {
+   "id": "ambulant_gleich_stationaer",
+   "gruppe": "umfang",
+   "frage": "Ambulante Pflege wird in Pflegegrad 2 bis 5 genauso hoch geleistet wie stationäre",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "leistung_pg1",
+   "gruppe": "umfang",
+   "frage": "Leistung schon ab Pflegegrad 1",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "einmalleistung",
+   "gruppe": "umfang",
+   "frage": "Einmalzahlung bei erstmaliger Pflegebedürftigkeit oder Pflegegradwechsel im Standard",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "leistung_ausland",
+   "gruppe": "umfang",
+   "frage": "Leistung auch bei Pflege im EU-/EWR-Ausland",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "dynamik",
+   "gruppe": "umfang",
+   "frage": "Dynamische Erhöhung ohne Gesundheitsprüfung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "nachversicherung",
+   "gruppe": "umfang",
+   "frage": "Erhöhung bei Lebensereignissen ohne Gesundheitsprüfung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "leistung_ohne_kostennachweis",
+   "gruppe": "umfang",
+   "frage": "Tagegeld zur freien Verfügung, ohne Kostennachweis",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "leistung_pg2_prozent",
+   "gruppe": "summen",
+   "frage": "Leistung in Pflegegrad 2 bei ambulanter Pflege, in % der Leistung in Pflegegrad 5",
+   "typ": "zahl",
+   "gewicht": 5,
+   "einheit": "%",
+   "schwellen": [
+    {
+     "ab": 60,
+     "punkte": 100
+    },
+    {
+     "ab": 40,
+     "punkte": 80
+    },
+    {
+     "ab": 30,
+     "punkte": 60
+    },
+    {
+     "ab": 20,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "leistung_pg3_prozent",
+   "gruppe": "summen",
+   "frage": "Leistung in Pflegegrad 3 bei ambulanter Pflege, in % der Leistung in Pflegegrad 5",
+   "typ": "zahl",
+   "gewicht": 4,
+   "einheit": "%",
+   "schwellen": [
+    {
+     "ab": 80,
+     "punkte": 100
+    },
+    {
+     "ab": 60,
+     "punkte": 80
+    },
+    {
+     "ab": 50,
+     "punkte": 60
+    },
+    {
+     "ab": 30,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "wartezeit",
+   "gruppe": "summen",
+   "frage": "Wartezeit bis zur ersten Leistung (Monate, 0 = keine)",
+   "typ": "zahl",
+   "gewicht": 4,
+   "einheit": "Monate",
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 3,
+     "punkte": 80
+    },
+    {
+     "bis": 12,
+     "punkte": 50
+    },
+    {
+     "bis": 36,
+     "punkte": 20
+    },
+    {
+     "bis": 999,
+     "punkte": 0
+    }
+   ]
+  },
+  {
+   "id": "beitragsbefreiung_ab",
+   "gruppe": "summen",
+   "frage": "Beitragsbefreiung im Leistungsfall ab Pflegegrad (9 = keine)",
+   "typ": "zahl",
+   "gewicht": 4,
+   "einheit": "Pflegegrad",
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 1,
+     "punkte": 100
+    },
+    {
+     "bis": 2,
+     "punkte": 80
+    },
+    {
+     "bis": 3,
+     "punkte": 50
+    },
+    {
+     "bis": 5,
+     "punkte": 20
+    },
+    {
+     "bis": 9,
+     "punkte": 0
+    }
+   ]
+  },
+  {
+   "id": "eintrittsalter",
+   "gruppe": "summen",
+   "frage": "Höchstes Eintrittsalter (999 = ohne Grenze)",
+   "typ": "zahl",
+   "gewicht": 2,
+   "einheit": "Jahre",
+   "annahme": true,
+   "schwellen": [
+    {
+     "ab": 999,
+     "punkte": 100
+    },
+    {
+     "ab": 75,
+     "punkte": 80
+    },
+    {
+     "ab": 65,
+     "punkte": 50
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "krieg",
+   "gruppe": "ausschluesse",
+   "frage": "Kein Ausschluss für Kriegsereignisse",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "sucht",
+   "gruppe": "ausschluesse",
+   "frage": "Kein Ausschluss bei Sucht oder Entziehungsmaßnahmen",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "vorsatz_nur",
+   "gruppe": "ausschluesse",
+   "frage": "Ausgeschlossen ist nur vorsätzlich herbeigeführte Pflegebedürftigkeit",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "keine_ruhen_ausland",
+   "gruppe": "ausschluesse",
+   "frage": "Leistung ruht nicht bei Aufenthalt außerhalb Deutschlands (mindestens EU/EWR)",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "keine_pflichtbegutachtung",
+   "gruppe": "ausschluesse",
+   "frage": "Keine eigene Nachprüfung oder Untersuchungspflicht über die gesetzliche Einstufung hinaus",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "beitragspause",
+   "gruppe": "kunde",
+   "frage": "Beitragspause oder Stundung bei finanziellen Engpässen",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "anwartschaft",
+   "gruppe": "kunde",
+   "frage": "Anwartschaft oder Ruhen des Vertrags möglich",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "rueckwirkend",
+   "gruppe": "kunde",
+   "frage": "Leistung rückwirkend ab Beginn des Pflegegrads (nicht erst ab Meldung)",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "ohne_gesundheitsfragen",
+   "gruppe": "kunde",
+   "frage": "Abschluss ohne Gesundheitsfragen bzw. mit vereinfachter Prüfung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "verzicht_kuendigung",
+   "gruppe": "kunde",
+   "frage": "Versicherer verzichtet auf ordentliche Kündigung (Ausnahme vom § 206 VVG nicht nötig)",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}
