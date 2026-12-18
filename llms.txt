@@ -6,7 +6,7 @@ Stand: 2026-12-18. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 
 ## Nachrichten und Podcast
 - [Startseite mit aktuellen Meldungen](https://versicherungs-news-kompakt.de/): Briefing der Woche, Meldungen der letzten drei Wochen
-- [Nachrichtenarchiv](https://versicherungs-news-kompakt.de/meldungen/): alle 28 Meldungen, jede mit Link zur Originalquelle
+- [Nachrichtenarchiv](https://versicherungs-news-kompakt.de/meldungen/): alle 40 Meldungen, jede mit Link zur Originalquelle
 - [Alle Podcastfolgen](https://versicherungs-news-kompakt.de/folgen/): Shownotes und Transkripte
 - [Folge 3: Wochenrückblick KW 51](https://versicherungs-news-kompakt.de/folgen/3-wochenrueckblick-kw-51/) (2026-12-18): ruhiges Katastrophenjahr, Kampf ums Altersvorsorgedepot
 - [Folge 2: Ausblick 2027](https://versicherungs-news-kompakt.de/folgen/2-ausblick-2027/) (2026-12-14): was auf die Branche zukommt

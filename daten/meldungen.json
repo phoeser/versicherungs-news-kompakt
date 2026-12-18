@@ -13,6 +13,105 @@
  },
  "meldungen": [
   {
+   "datum": "2026-12-14",
+   "rubrik": "rueck",
+   "titel": "VIG tritt dem Verband ICMIF bei",
+   "text": "Die Vienna Insurance Group wird zum 1. Januar 2027 Mitglied des internationalen Verbands der Gegenseitigkeits- und Genossenschaftsversicherer, vertreten durch ihre Rückversicherungstochter VIG Re.",
+   "quelle": "Reinsurance News",
+   "url": "https://www.reinsurancene.ws/vig-becomes-member-of-icmif-represented-by-vig-re/"
+  },
+  {
+   "datum": "2026-12-15",
+   "rubrik": "bilanzen",
+   "titel": "Talanx ist jetzt eine SE",
+   "text": "Die Umwandlung in eine Europäische Aktiengesellschaft ist ins Handelsregister eingetragen. Sitz bleibt Hannover, für Kunden und Aktionäre ändert sich nichts.",
+   "quelle": "Reinsurance News",
+   "url": "https://www.reinsurancene.ws/talanx-completes-conversion-to-european-company-becoming-talanx-se/"
+  },
+  {
+   "datum": "2026-12-15",
+   "rubrik": "marketing",
+   "titel": "Kununu: Versicherer zahlen am besten",
+   "text": "Im Gehaltscheck 2027 liegt das Versicherungswesen mit durchschnittlich 65.215 Euro im Jahr auf Platz eins und verdrängt die Banken.",
+   "quelle": "Personalwirtschaft",
+   "url": "https://www.personalwirtschaft.de/news/verguetung/kununu-gehaltscheck-2027-so-viel-verdienen-beschaeftigte-nach-branchen-berufen-und-regionen-212682/"
+  },
+  {
+   "datum": "2026-12-15",
+   "rubrik": "regulatorik",
+   "titel": "Finanzkommission Gesundheit: PKV soll sich an GKV-Kosten beteiligen",
+   "text": "Der zweite Bericht enthält 76 Vorschläge, darunter eine Beteiligung der privaten Krankenversicherung an Verwaltungskosten der GKV. Einen Risikostrukturausgleich zwischen beiden Systemen lehnt die Kommission ab.",
+   "quelle": "Bundesgesundheitsministerium",
+   "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zweiter-bericht-finanzkommission-gesundheit"
+  },
+  {
+   "datum": "2026-12-16",
+   "rubrik": "makler",
+   "titel": "Jung, DMS & Cie. holt Nadine Jung in den Vorstand",
+   "text": "Die Hypoport-Managerin übernimmt ab 18. Januar den Vertrieb des Maklerpools von Marcus Rex, der zum Jahresende geht.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/koepfe-und-positionen/2026-12-16/jung-dms-cie-holt-hypoport-managerin-nadine-jung-in-den-vorstand/"
+  },
+  {
+   "datum": "2026-12-15",
+   "rubrik": "koepfe",
+   "titel": "Zurich: Thomas Saner wird Firmenkundenvorstand",
+   "text": "Saner übernimmt zum 1. Januar das Firmenkundengeschäft in Deutschland von Petra Riga-Müller, die im Konzern die globale Verantwortung für Kunden- und Vertriebsmanagement bekommt.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-15/zurich-befoerdert-thomas-saner/"
+  },
+  {
+   "datum": "2026-12-15",
+   "rubrik": "deals",
+   "titel": "Uniqa übernimmt Mehrheit an Hepiyi Sigorta",
+   "text": "Die Österreicher kaufen 75,66 Prozent am türkischen Versicherer mit mehr als drei Millionen Kunden für 734 Mio. Euro. Der Abschluss ist für das erste Halbjahr 2027 geplant.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-15/uniqa-uebernimmt-mehrheit-an-tuerkischem-versicherer-hepiyi-sigorta/"
+  },
+  {
+   "datum": "2026-12-15",
+   "rubrik": "koepfe",
+   "titel": "Itzehoer: Christoph Wappler folgt auf Uwe Ludka",
+   "text": "Der bisherige Finanzvorstand, seit Mai 2026 im Vorstand, übernimmt zum Jahreswechsel den Vorsitz. Seine Aufgabe: das verlustreiche Kfz-Geschäft zurück in die Gewinnzone führen.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/koepfe-und-positionen/2026-12-15/itzehoer-beruft-christoph-wappler-zum-ludka-nachfolger/",
+   "top": true
+  },
+  {
+   "datum": "2026-12-15",
+   "rubrik": "bilanzen",
+   "titel": "BarmeniaGothaer erwartet 2027 weniger Dynamik",
+   "text": "Kranken- und Schaden-Unfall-Beiträge legen 2026 deutlich zu, in Leben gehen sie um rund 2,3 Prozent zurück. Für 2027 rechnet der Vorstand mit nachlassender Grunddynamik. Ab 2027 führt Oliver Schoeller den Konzern allein.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-15/barmeniagothaer-ruestet-sich-fuer-zeiten-geringerer-dynamik/"
+  },
+  {
+   "datum": "2026-12-16",
+   "rubrik": "makler",
+   "titel": "BVK verklagt Scalable Capital wegen Depot-Werbung",
+   "text": "Der Vermittlerverband hält ein Rechenbeispiel zum Altersvorsorgedepot für irreführend: 150 Euro im Monat sollten bei 7,5 Prozent Nettorendite zu 5.105 Euro Monatsrente führen. Nach erfolgloser Abmahnung liegt die Klage nun beim Landgericht München.",
+   "quelle": "VersicherungsJournal",
+   "url": "https://versicherungsjournal.de/unternehmen-und-personen/bvk-reicht-klage-wegen-irrefuehrender-werbung-ein-157463"
+  },
+  {
+   "datum": "2026-12-15",
+   "rubrik": "tarife",
+   "titel": "Trade Republic bringt Rentenversicherung zum Altersvorsorgedepot",
+   "text": "Der Neobroker bietet ab Januar eine Rentenversicherung mit 80 Prozent Beitragsgarantie und optionaler lebenslanger Rente für 0,6 Prozent Kosten im Jahr an, nur in Kombination mit dem neuen Altersvorsorgedepot.",
+   "quelle": "Cash-Online",
+   "url": "https://www.cash-online.de/a/trade-republic-bietet-neue-rentenversicherung-mit-garantie-und-lebenslanger-rente-733490/",
+   "top": true
+  },
+  {
+   "datum": "2026-12-16",
+   "rubrik": "rueck",
+   "titel": "Swiss Re: Niedrigste Nat-Cat-Schäden seit sieben Jahren",
+   "text": "Das Swiss Re Institute schätzt die versicherten Naturkatastrophenschäden 2026 weltweit auf rund 90 Mrd. US-Dollar, nach 112 Mrd. im Vorjahr und unter dem Zehnjahresschnitt von 122 Mrd. Grund ist vor allem eine ruhige Hurrikansaison; schwere Gewitter kosteten mindestens 53 Mrd. Dollar. Nur weniger als die Hälfte der wirtschaftlichen Schäden von 224 Mrd. Dollar war versichert.",
+   "quelle": "Swiss Re (EQS-News)",
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/eqs-news-globale-versicherte-naturkatastrophenschaeden-liegen-2026-erstmals-seit-sieben-jahren/70677720",
+   "top": true
+  },
+  {
    "datum": "2026-12-10",
    "rubrik": "koepfe",
    "titel": "Allianz: Townsend geht, Tewes-Kampelmann wird Finanzvorstand",
