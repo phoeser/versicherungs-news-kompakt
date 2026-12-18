@@ -1,0 +1,54 @@
+# Versicherungs News Kompakt
+
+> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check, der die Versicherungsbedingungen von 475 Tarifen in 14 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
+
+Stand: 2026-12-18. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
+
+## Nachrichten und Podcast
+- [Startseite mit aktuellen Meldungen](https://versicherungs-news-kompakt.de/): Briefing der Woche, Meldungen der letzten drei Wochen
+- [Nachrichtenarchiv](https://versicherungs-news-kompakt.de/meldungen/): alle 28 Meldungen, jede mit Link zur Originalquelle
+- [Alle Podcastfolgen](https://versicherungs-news-kompakt.de/folgen/): Shownotes und Transkripte
+- [Folge 3: Wochenrückblick KW 51](https://versicherungs-news-kompakt.de/folgen/3-wochenrueckblick-kw-51/) (2026-12-18): ruhiges Katastrophenjahr, Kampf ums Altersvorsorgedepot
+- [Folge 2: Ausblick 2027](https://versicherungs-news-kompakt.de/folgen/2-ausblick-2027/) (2026-12-14): was auf die Branche zukommt
+- [Folge 1: Rückblick KW 50](https://versicherungs-news-kompakt.de/folgen/1-rueckblick-kw-50/) (2026-12-14): Allianz-Rochade, Munich Re und 155 Vorsorgeverträge
+- [Folge 0: Trailer](https://versicherungs-news-kompakt.de/folgen/0-trailer/) (2026-12-14): das ist Versicherungs News Kompakt
+- [Podcast auf Spotify](https://open.spotify.com/show/5Zc1sP2PSvbGFGGc9mT791)
+
+## AVB-Check (Versicherungsbedingungen im Vergleich)
+- [Übersicht und Methode](https://versicherungs-news-kompakt.de/avb/): VNK-Bedingungsscore, Gruppen Deckungsumfang 35 %, Summen und Grenzen 25 %, Ausschlüsse 15 %, Kundenfreundlichkeit 15 %, Transparenz 10 %; Klassen Top ab 90, Stark 80–89, Gut 65–79, Solide 50–64, Basis unter 50
+- [Privathaftpflicht](https://versicherungs-news-kompakt.de/avb/phv/): 92 Tarife, 39 Kriterien
+- [Hausrat](https://versicherungs-news-kompakt.de/avb/hausrat/): 70 Tarife, 34 Kriterien
+- [Wohngebäude](https://versicherungs-news-kompakt.de/avb/wohngebaeude/): 54 Tarife, 32 Kriterien
+- [Unfall](https://versicherungs-news-kompakt.de/avb/unfall/): 43 Tarife, 32 Kriterien
+- [Rechtsschutz](https://versicherungs-news-kompakt.de/avb/rechtsschutz/): 27 Tarife, 31 Kriterien
+- [Tierhalter-Haftpflicht](https://versicherungs-news-kompakt.de/avb/tierhalter/): 24 Tarife, 29 Kriterien
+- [Kfz](https://versicherungs-news-kompakt.de/avb/kfz/): 30 Tarife, 29 Kriterien
+- [Sterbegeld](https://versicherungs-news-kompakt.de/avb/sterbegeld/): 19 Tarife, 26 Kriterien
+- [Risikoleben](https://versicherungs-news-kompakt.de/avb/risikoleben/): 20 Tarife, 28 Kriterien
+- [Berufsunfähigkeit](https://versicherungs-news-kompakt.de/avb/bu/): 18 Tarife, 33 Kriterien
+- [Zahnzusatz](https://versicherungs-news-kompakt.de/avb/zahn/): 36 Tarife, 26 Kriterien
+- [Krankenhauszusatz](https://versicherungs-news-kompakt.de/avb/stationaer/): 13 Tarife, 27 Kriterien
+- [Ambulante Zusatzversicherung](https://versicherungs-news-kompakt.de/avb/ambulant/): 10 Tarife, 24 Kriterien
+- [Krankenvollversicherung](https://versicherungs-news-kompakt.de/avb/kranken/): 19 Tarife, 28 Kriterien
+- [Anbieter-Score](https://versicherungs-news-kompakt.de/avb/anbieter/): Versicherer nach der Stärke ihrer Bedingungen über alle Sparten
+- [AVB-Report](https://versicherungs-news-kompakt.de/avb/report/): monatlicher Marktbericht
+- [Offene AVB-Datenbank, API und Lizenz](https://versicherungs-news-kompakt.de/avb/datenbank/)
+
+## Versicherer-Datenbank
+- [Versicherungsgruppen](https://versicherungs-news-kompakt.de/versicherer/): 24 Konzernsteckbriefe mit Beiträgen, Wachstum, Kunden
+- [Alle Gesellschaften](https://versicherungs-news-kompakt.de/versicherer/gesellschaften/): 544 Einzelgesellschaften mit BaFin-Kennzahlen
+- [Spartenvergleiche](https://versicherungs-news-kompakt.de/versicherer/sparten/): Combined Ratio, Schaden- und Kostenquoten je Sparte
+- [Ranglisten](https://versicherungs-news-kompakt.de/versicherer/ranglisten/): 29 Ranglisten (Solvenz, Kosten, Beschwerden, Wachstum)
+- [Versicherer vergleichen](https://versicherungs-news-kompakt.de/versicherer/vergleich/)
+
+## Daten und Schnittstellen
+- [MCP-Server](https://mcp.versicherungs-news-kompakt.de/mcp): Streamable HTTP, Werkzeuge vnk_* (Versicherer, Kennzahlen, Ranglisten, AVB-Tarife, Vergleiche)
+- [AVB-Daten als JSON](https://versicherungs-news-kompakt.de/daten/avb.json): CC BY 4.0
+- [Gesellschaften als JSON](https://versicherungs-news-kompakt.de/daten/gesellschaften.json)
+- [Konzernsteckbriefe als JSON](https://versicherungs-news-kompakt.de/daten/versicherer.json)
+- [Meldungen als JSON](https://versicherungs-news-kompakt.de/daten/meldungen.json)
+- [Rohdaten und Downloads](https://versicherungs-news-kompakt.de/versicherer/daten/)
+
+## Optional
+- [Ausführliche Fassung mit Bestwerten je Sparte](https://versicherungs-news-kompakt.de/llms-full.txt)
+- [Impressum](https://versicherungs-news-kompakt.de/impressum/)

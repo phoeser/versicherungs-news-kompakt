@@ -2,6 +2,19 @@
 
 Website zum Podcast von Paul Höser: montags bis freitags die Nachrichten der Versicherungswirtschaft, jede Meldung mit Quelle.
 
+## Startseite, Nachrichten und Folgen
+
+- Meldungen stehen in `daten/meldungen.json` (je Meldung `datum` JJJJ-MM-TT, `rubrik`, `titel`, `text`, `quelle`, `url`, optional `top: true` fürs Briefing), Folgen in `daten/folgen.json` (Nummer, `slug`, Datum, Dauer, Texte, Audio, Spotify-Link, optional `skript` = Pfad zum Transkript in `daten/skripte/`).
+- `node tools/build-start.mjs` schreibt daraus `index.html`, das Archiv `meldungen/`, je Folge `folgen/<nr>-<slug>/` (mit Transkript) sowie `llms.txt` und `llms-full.txt`. Läuft auch automatisch am Ende von `build-versicherer.mjs`. **`index.html` nicht von Hand bearbeiten**, sonst ist die Änderung beim nächsten Lauf weg.
+- Alles steht als fertiges HTML in der Seite (kein Nachladen per JavaScript), damit Suchmaschinen und KI-Crawler jede Meldung lesen.
+
+## SEO und GEO (Auffindbarkeit in Suchmaschinen und KI-Assistenten)
+
+- Jede erzeugte Seite bekommt über `tools/seite.mjs` Canonical, `og:url`, Twitter-Karte, Vorschaubild `img/og.jpg` (1200×630) und eine BreadcrumbList; Startseite mit WebSite, Organization, PodcastSeries und FAQPage, Folgen als PodcastEpisode mit Transkript, Tarife als FinancialProduct mit Bewertung, Sparten mit FAQPage.
+- Tarifseiten beginnen mit einem „Kurz gesagt“-Satz (Score, Klasse, Rang, Stärken/Schwächen, Bedingungsstand), den KI-Assistenten wörtlich zitieren können.
+- `llms.txt` / `llms-full.txt` (llmstxt.org): Kurzinfo für KI-Assistenten mit Links, Bestwerten je Sparte und den neuesten Meldungen. `robots.txt` lässt Such- und KI-Crawler ausdrücklich zu.
+- Nach einem Merge neue Seiten melden: `node tools/indexnow.mjs` (Startseite, Archiv, Folgen) oder `node tools/indexnow.mjs alle`. Schlüsseldatei liegt im Hauptverzeichnis.
+
 ## Versicherer-Datenbank
 
 - `daten/versicherer.json` ist die einzige Datenquelle: ein Eintrag je Versicherungsgruppe mit Sitz, Rechtsform, Leitung, Sparten, Marken, Kennzahlen (Beträge in Mio. Euro, immer mit Jahr), Verlauf, Quellen und offenen Punkten. Die Datei ist unter https://versicherungs-news-kompakt.de/daten/versicherer.json abrufbar und kann später von einem MCP-Server gelesen werden.

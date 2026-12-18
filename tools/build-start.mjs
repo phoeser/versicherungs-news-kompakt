@@ -1,0 +1,248 @@
+// Baut die Startseite, das Nachrichtenarchiv, die Folgenseiten und die Kurzinfos für KI-Assistenten (llms.txt)
+// aus daten/meldungen.json und daten/folgen.json. Alles steht als fertiges HTML in der Seite,
+// damit Suchmaschinen und KI-Crawler (die oft kein JavaScript ausführen) jede Meldung lesen können.
+// Aufruf: node tools/build-start.mjs (läuft auch automatisch am Ende von build-versicherer.mjs)
+import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { esc, de, SITE, ICON, kopf, fuss } from './seite.mjs';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const lies = p => JSON.parse(readFileSync(join(root, p), 'utf8'));
+const schreib = (p, s) => { mkdirSync(dirname(join(root, p)), { recursive: true }); writeFileSync(join(root, p), s); };
+
+const { rubriken: C, meldungen } = lies('daten/meldungen.json');
+const { show, folgen } = lies('daten/folgen.json');
+const avb = existsSync(join(root, 'daten/avb.json')) ? lies('daten/avb.json') : null;
+const ges = existsSync(join(root, 'daten/gesellschaften.json')) ? lies('daten/gesellschaften.json') : null;
+const grp = existsSync(join(root, 'daten/versicherer.json')) ? lies('daten/versicherer.json') : null;
+const rl = existsSync(join(root, 'daten/ranglisten.json')) ? lies('daten/ranglisten.json') : null;
+
+const TAG = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
+const dt = iso => new Date(iso + 'T12:00:00Z');
+const kurzDatum = iso => { const d = dt(iso); return `${TAG[d.getUTCDay()]}, ${d.getUTCDate()}.${d.getUTCMonth() + 1}.`; };
+const langDatum = iso => dt(iso).toLocaleDateString('de-DE', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const vollDatum = iso => dt(iso).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const folgePfad = f => `folgen/${f.nr}-${f.slug}/`;
+const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
+
+const order = [...meldungen].sort((a, b) => b.datum.localeCompare(a.datum));
+const neueste = order[0]?.datum || new Date().toISOString().slice(0, 10);
+const eps = [...folgen].sort((a, b) => b.nr - a.nr);
+const stand = [neueste, eps[0]?.datum].filter(Boolean).sort().pop();
+// Startseite: Meldungen der letzten 21 Tage, der Rest im Archiv.
+const grenze = new Date(dt(neueste).getTime() - 20 * 864e5).toISOString().slice(0, 10);
+const aktuell = order.filter(n => n.datum >= grenze);
+const woche = new Date(dt(neueste).getTime() - 6 * 864e5).toISOString().slice(0, 10);
+let brief = order.filter(n => n.top && n.datum >= woche);
+if (!brief.length) brief = order.filter(n => n.top).slice(0, 6);
+
+const PUBLISHER = { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'Versicherungs News Kompakt', url: `${SITE}/`,
+  logo: { '@type': 'ImageObject', url: `${SITE}/img/cover.png`, width: 1400, height: 1400 },
+  founder: { '@type': 'Person', name: show.autor }, sameAs: [show.spotify, 'https://github.com/phoeser/versicherungs-news-kompakt'] };
+const SERIE = { '@type': 'PodcastSeries', '@id': `${SITE}/#podcast`, name: show.name, url: `${SITE}/`, inLanguage: 'de-DE',
+  description: 'Montags bis freitags die wichtigsten Nachrichten der Versicherungswirtschaft in acht bis zehn Minuten, gesprochen von Paul und Paula.',
+  author: { '@type': 'Person', name: show.autor }, publisher: { '@id': `${SITE}/#org` }, image: `${SITE}/img/cover.png`, sameAs: [show.spotify] };
+
+// ---------- Bausteine ----------
+const meldungHtml = (n, h = 'h3') => `<article id="m-${n.datum}-${slug(n.titel).slice(0, 40)}" data-c="${esc(n.rubrik)}"><p class="k"><b>${esc(C[n.rubrik])}</b><time datetime="${n.datum}">${esc(kurzDatum(n.datum))}</time></p><${h}>${esc(n.titel)}</${h}><p>${esc(n.text)}</p><a class="q" href="${esc(n.url)}" rel="noopener">Quelle: ${esc(n.quelle)} →</a></article>`;
+const briefHtml = n => `<div class="card"><p class="kicker">${esc(C[n.rubrik])}</p><h3><a href="${esc(n.url)}" rel="noopener">${esc(n.titel)}</a></h3><p>${esc(n.text)}</p><p class="s"><time datetime="${n.datum}">${esc(kurzDatum(n.datum))}</time> · Quelle: <a href="${esc(n.url)}" rel="noopener">${esc(n.quelle)}</a></p></div>`;
+const folgeKarte = (f, up) => `<article class="ep"><span class="tile"><span>FOLGE</span><b>${f.nr}</b></span><div><p class="meta"><time datetime="${f.datum}">${esc(langDatum(f.datum))}</time> · ${f.dauer_min} Min.</p><h3><a href="${up}${folgePfad(f)}">${esc(f.titel)}</a><small>${esc(f.untertitel)}</small></h3><p class="t">${esc(f.text)}</p><audio controls preload="none" src="${up}${esc(f.audio)}"></audio><p class="meta"><a href="${up}${folgePfad(f)}">Shownotes${f.skript ? ' und Transkript' : ''}</a> · <a href="${esc(f.spotify)}">Auf Spotify hören</a></p></div></article>`;
+function slug(s) { return s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+
+// Filter und Suche: arbeitet auf den fertigen Artikeln, blendet nur aus.
+const FILTER_JS = `<script>
+(()=>{const C=${JSON.stringify(C)};const f=document.getElementById('flt'),L=document.getElementById('list');if(!f||!L)return;
+const arts=[...L.querySelectorAll('article')],leer=document.createElement('p');leer.className='note';leer.textContent='Keine Meldung passt zu dieser Auswahl.';leer.hidden=true;L.appendChild(leer);
+let cat='',q='';f.insertAdjacentHTML('afterbegin',[['','Alle'],...Object.entries(C)].map(([k,v])=>'<button type="button" data-c="'+k+'" aria-pressed="'+(k==='')+'">'+v.replace(/&/g,'&amp;')+'</button>').join(''));
+function draw(){const t=q.toLowerCase();let n=0;for(const a of arts){const ok=(!cat||a.dataset.c===cat)&&(!t||a.textContent.toLowerCase().includes(t));a.hidden=!ok;if(ok)n++;}leer.hidden=n>0;}
+f.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;for(const x of f.querySelectorAll('button'))x.setAttribute('aria-pressed',x===b);draw()});
+document.getElementById('q').addEventListener('input',e=>{q=e.target.value;draw()});})();
+</script>`;
+const THEME_JS = `<script>function vnkTheme(){var r=document.documentElement,n=(r.getAttribute('data-theme')||'dark')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('vnk-theme',n)}catch(e){}}</script>`;
+
+// ---------- Häufige Fragen (sichtbar + FAQPage) ----------
+const k = avb?.kennzahlen;
+const FAQ = [
+  ['Was ist Versicherungs News Kompakt?', `Ein Nachrichtenportal und Podcast über die deutsche Versicherungswirtschaft von ${show.autor}. ${show.rhythmus} erscheint eine Folge mit Paul und Paula, dazu stehen hier alle Meldungen mit Link zur Originalquelle, eine Datenbank aller Versicherer in Deutschland und der AVB-Check.`],
+  ['Wann erscheint eine neue Folge?', `${show.rhythmus}. Freitags gibt es den Wochenrückblick mit der Zahl der Woche. Zu hören auf Spotify und direkt auf dieser Website.`],
+  ...(k ? [['Was ist der AVB-Check?', `Der AVB-Check vergleicht die Versicherungsbedingungen (AVB) von ${de(k.tarife, 0)} Tarifen aus ${k.sparten} Sparten und ${k.anbieter} Anbietern mit dem VNK-Bedingungsscore von 0 bis 100. Jede Regelung ist mit Fundstelle im Originaldokument belegt (${de(k.regelungen_mit_fundstelle, 0)} Fundstellen). Bewertet werden nur die Bedingungen, nicht Preis oder Service.`]] : []),
+  ...(ges ? [['Welche Daten enthält die Versicherer-Datenbank?', `Steckbriefe für ${ges.gesellschaften.length} Versicherungsunternehmen in Deutschland mit Kennzahlen aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik, Solvenzquoten aus den SFCR-Berichten, ${grp ? grp.versicherer.length + ' Konzernsteckbriefe' : 'Konzernsteckbriefe'}${rl ? ` und ${rl.ranglisten.length} Ranglisten` : ''}. Jede Zahl hat Quelle und Jahr.`]] : []),
+  ['Kann ich die Daten weiterverwenden?', `Ja. Alle Daten gibt es offen als JSON (zum Beispiel ${SITE}/daten/avb.json und ${SITE}/daten/gesellschaften.json) und über den MCP-Server ${SITE.replace('https://', 'https://mcp.')}/mcp für KI-Assistenten. Die AVB-Daten stehen unter ${avb?.lizenz?.name || 'CC BY 4.0'}, bitte mit Quellenangabe „Versicherungs News Kompakt“.`],
+];
+const faqHtml = `<section id="fragen"><div class="sec-head"><div><p class="kicker">Gut zu wissen</p><h2>Häufige Fragen</h2></div></div>
+<div class="faq">${FAQ.map(([q, a]) => `<details class="scard"><summary><b>${esc(q)}</b></summary><p>${esc(a)}</p></details>`).join('\n')}</div></section>`;
+const faqLd = { '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
+
+// ---------- Startseite ----------
+{
+  const titel = 'Versicherungs News Kompakt – Podcast und Nachrichten der Versicherungswelt';
+  const besch = 'Montags bis freitags die wichtigsten Nachrichten der Versicherungswirtschaft: Personalien, Bilanzen, Tarife, Kampagnen, Regulierung und Deals. Als Portal und als Podcast mit Paul und Paula, dazu Versicherer-Datenbank und AVB-Check.';
+  const graph = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: 'Versicherungs News Kompakt', inLanguage: 'de-DE', publisher: { '@id': `${SITE}/#org` }, description: besch },
+    PUBLISHER,
+    { ...SERIE, episode: eps.map(f => ({ '@type': 'PodcastEpisode', name: `Folge ${f.nr}: ${f.titel}`, url: `${SITE}/${folgePfad(f)}`, datePublished: f.datum })) },
+    { '@type': 'ItemList', name: 'Aktuelle Meldungen', itemListElement: aktuell.slice(0, 30).map((n, i) => ({ '@type': 'ListItem', position: i + 1, name: n.titel, url: n.url })) },
+    faqLd,
+  ] };
+  const html = `<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(titel)}</title><meta name="description" content="${esc(besch)}"><meta name="theme-color" content="#0c0a16"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Versicherungs News Kompakt"><meta property="og:locale" content="de_DE"><meta property="og:title" content="${esc(titel)}"><meta property="og:description" content="${esc(besch)}"><meta property="og:url" content="${SITE}/"><meta property="og:image" content="${SITE}/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Versicherungs News Kompakt">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(titel)}"><meta name="twitter:description" content="${esc(besch)}"><meta name="twitter:image" content="${SITE}/img/og.jpg">
+<link rel="canonical" href="${SITE}/"><link rel="alternate" type="text/plain" title="Kurzinfo für KI-Assistenten" href="${SITE}/llms.txt">
+${ld(graph)}
+<link rel="icon" href="${ICON}">
+<link rel="stylesheet" href="style.css"><style>.faq{display:grid;gap:10px}.faq details p{margin:10px 0 0}.faq summary{cursor:pointer}</style><script>try{var t=localStorage.getItem('vnk-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="./"><img src="${ICON}" alt=""><span>Versicherungs News <b>Kompakt</b></span></a>
+<nav class="links"><a href="./#meldungen">Nachrichten</a><a href="./#folgen">Folgen</a><a href="versicherer/">Versicherer</a><a href="avb/">AVB-Check</a><a href="./#weitere-podcasts" class=hide-s>Weitere Podcasts</a></nav>
+<button class="theme" onclick="vnkTheme()" aria-label="Hell/Dunkel umschalten" title="Hell/Dunkel"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button></div></header>
+<main class="wrap"><section class="hero"><div class="cover"><img src="img/cover.jpg" alt="Versicherungs News Kompakt – Podcast-Cover" width="300" height="300" fetchpriority="high"></div>
+<div class="txt"><p class="kicker">Podcast · Montag bis Freitag</p><h1>Die Versicherungswelt <span class="g">kompakt</span></h1>
+<p class="lead">Paul und Paula bringen montags bis freitags um 6:30 Uhr, was in der Versicherungsbranche passiert ist: Personalwechsel, Bilanzen, neue Tarife, Kampagnen und Regulierung. Jede Meldung mit Quelle, in acht bis zehn Minuten.</p>
+<div class="btns"><a class="btn primary" href="${esc(show.spotify)}">▶ Auf Spotify hören</a><a class="btn" href="#meldungen">Aktuelle Meldungen</a></div></div></section>
+<ul class="stats"><li><a href="#folgen"><b>${eps.length}</b><span>Folgen</span></a></li><li><a href="meldungen/"><b>${meldungen.length}</b><span>Meldungen mit Quelle</span></a></li><li><a href="versicherer/gesellschaften/"><b>${ges ? ges.gesellschaften.length : '–'}</b><span>Versicherer mit Kennzahlen</span></a></li><li><a href="avb/"><b>${k ? de(k.tarife, 0) : '–'}</b><span>Tarife im AVB-Check</span></a></li></ul>
+<p class="note">Neue Folge an jedem Werktag um 6:30 Uhr. Stand der Meldungen: ${esc(vollDatum(neueste))}. Jede Meldung mit Link zur Originalquelle.</p>
+<div class="sec-head"><div><p class="kicker">Das Briefing</p><h2>Diese Woche wichtig</h2></div></div>
+<div class="cards news" id="brief">${brief.map(briefHtml).join('')}</div>
+<div class="sec-head" id="meldungen"><div><p class="kicker">Nachrichten</p><h2>Aktuelle Meldungen</h2></div></div>
+<div class="flt" id="flt"><input id="q" type="search" placeholder="Meldungen durchsuchen" aria-label="Meldungen durchsuchen"></div>
+<div class="nl" id="list">${aktuell.map(n => meldungHtml(n)).join('\n')}</div>
+${order.length > aktuell.length ? `<p class="meta"><a href="meldungen/">Alle ${order.length} Meldungen im Archiv →</a></p>` : `<p class="meta"><a href="meldungen/">Zum Nachrichtenarchiv →</a></p>`}
+<div class="sec-head" id="folgen"><div><p class="kicker">Podcast</p><h2>Alle Folgen</h2></div></div>
+<div class="eps">${eps.map(f => folgeKarte(f, '')).join('')}</div>
+${faqHtml}
+<section id="weitere-podcasts"><div class="sec-head"><div><p class="kicker">Auch von Paul Höser</p><h2>Weitere Podcasts</h2></div></div>
+<div class="family">
+<div class="pill"><h3>KI News Kompakt</h3><p>Was in der KI-Welt wirklich passiert, montags bis freitags eingeordnet.</p><p style="margin-top:10px"><a href="https://open.spotify.com/show/2aoSg3uVbgoZe22oOwdLqp" rel="noopener">Spotify</a><a href="https://ki-news-kompakt.de" rel="noopener">Website</a></p></div>
+<div class="pill"><h3>Marketing Facts Kompakt</h3><p>Marketing-Weisheiten im Faktencheck, in rund zehn Minuten.</p><p style="margin-top:10px"><a href="https://open.spotify.com/show/033JO00A6BiFuyAd5QFUDY" rel="noopener">Spotify</a><a href="https://marketing-facts.de" rel="noopener">Website</a></p></div>
+<div class="pill"><h3>Biohacking Kompakt</h3><p>Longevity und Biohacking, evidenzbasiert in zehn Minuten.</p><p style="margin-top:10px"><a href="https://open.spotify.com/show/033JO82L47Sg4YSmPYas0z" rel="noopener">Spotify</a><a href="https://biohackingkompakt.de" rel="noopener">Website</a></p></div>
+</div></section></main>
+<footer><div class="wrap"><div class="cols">
+<div><a class="brand" href="./" style="margin-bottom:10px"><span>Versicherungs News <b>Kompakt</b></span></a><p style="margin:8px 0 0;max-width:38ch">Die Nachrichten der Versicherungswirtschaft, montags bis freitags als Podcast, dazu das Portal. Jede Meldung mit Quelle.</p></div>
+<div><h4>Entdecken</h4><ul><li><a href="meldungen/">Nachrichtenarchiv</a></li><li><a href="folgen/">Alle Folgen</a></li><li><a href="versicherer/">Versicherer-Datenbank</a></li><li><a href="avb/">AVB-Check</a></li><li><a href="avb/datenbank/">Offene Daten, API und MCP</a></li></ul></div>
+<div><h4>Rechtliches</h4><ul><li><a href="impressum/">Impressum</a></li><li><a href="datenschutz/">Datenschutz</a></li></ul></div>
+</div><div class="copy">© 2026 Paul Höser · Versicherungs News Kompakt</div></div></footer>
+${THEME_JS}
+${FILTER_JS}
+</body></html>
+`;
+  schreib('index.html', html);
+}
+
+// ---------- Nachrichtenarchiv ----------
+{
+  const tage = [...new Set(order.map(n => n.datum))];
+  const extra = `<link rel="canonical" href="${SITE}/meldungen/">\n${ld({ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Nachrichtenarchiv der Versicherungswirtschaft', url: `${SITE}/meldungen/`, inLanguage: 'de-DE', isPartOf: { '@id': `${SITE}/#website` }, dateModified: neueste,
+    mainEntity: { '@type': 'ItemList', numberOfItems: order.length, itemListElement: order.slice(0, 100).map((n, i) => ({ '@type': 'ListItem', position: i + 1, name: n.titel, url: n.url })) } })}\n`;
+  schreib('meldungen/index.html', kopf('Nachrichtenarchiv: alle Meldungen der Versicherungswirtschaft – Versicherungs News Kompakt',
+    `Alle ${order.length} Meldungen aus Versicherern, Vertrieb, Aufsicht und Rückversicherung, nach Tagen sortiert und durchsuchbar. Jede Meldung mit eigenem Text und Link zur Originalquelle.`, 1, extra, '') + `
+<main class="wrap">
+<section class="vhero"><p class="meta crumbs"><a href="../">Start</a> › Nachrichten</p><p class="kicker">Nachrichten</p><h1>Nachrichtenarchiv</h1>
+<p class="lead">Alle ${order.length} Meldungen seit dem Start, neueste zuerst. Stand: ${esc(vollDatum(neueste))}. Jede Meldung mit eigenem Text und Link zur Quelle; die Folgen dazu gibt es <a href="../folgen/">als Podcast</a>.</p></section>
+<div class="flt" id="flt"><input id="q" type="search" placeholder="Meldungen durchsuchen" aria-label="Meldungen durchsuchen"></div>
+<div class="nl" id="list">${tage.map(t => order.filter(n => n.datum === t).map(n => meldungHtml(n, 'h2')).join('\n')).join('\n')}</div>
+</main>
+${fuss(1)}${FILTER_JS}
+</body></html>
+`);
+}
+
+// ---------- Folgen ----------
+{
+  rmSync(join(root, 'folgen'), { recursive: true, force: true });
+  schreib('folgen/index.html', kopf(`Alle Folgen des Podcasts Versicherungs News Kompakt`, `Alle ${eps.length} Folgen von Versicherungs News Kompakt: ${show.rhythmus} die Nachrichten der Versicherungswirtschaft mit Paul und Paula, mit Shownotes und Transkript.`, 1,
+    `<link rel="canonical" href="${SITE}/folgen/">\n${ld({ '@context': 'https://schema.org', ...SERIE, episode: eps.map(f => ({ '@type': 'PodcastEpisode', name: `Folge ${f.nr}: ${f.titel}`, url: `${SITE}/${folgePfad(f)}`, datePublished: f.datum })) })}\n`, '') + `
+<main class="wrap">
+<section class="vhero"><p class="meta crumbs"><a href="../">Start</a> › Folgen</p><p class="kicker">Podcast</p><h1>Alle Folgen</h1>
+<p class="lead">${esc(show.rhythmus)}: die Nachrichten der Versicherungswirtschaft in acht bis zehn Minuten, gesprochen von Paul und Paula. Auch auf <a href="${esc(show.spotify)}">Spotify</a>.</p></section>
+<div class="eps">${eps.map(f => folgeKarte(f, '../')).join('')}</div>
+</main>
+${fuss(1)}</body></html>
+`);
+  for (const f of eps) {
+    const pfad = folgePfad(f), url = `${SITE}/${pfad}`;
+    const skript = f.skript && existsSync(join(root, f.skript)) ? readFileSync(join(root, f.skript), 'utf8').trim().split(/\n+/) : null;
+    const zeilen = skript ? skript.map(z => { const m = z.match(/^([A-ZÄÖÜ]+):\s*(.*)$/); return m ? `<p><b>${esc(m[1][0] + m[1].slice(1).toLowerCase())}:</b> ${esc(m[2])}</p>` : `<p>${esc(z)}</p>`; }).join('\n') : '';
+    const woche = order.filter(n => n.datum <= f.datum && n.datum > new Date(dt(f.datum).getTime() - 7 * 864e5).toISOString().slice(0, 10));
+    const name = `Folge ${f.nr}: ${f.titel}`;
+    const epLd = { '@context': 'https://schema.org', '@type': 'PodcastEpisode', '@id': url, url, name, episodeNumber: f.nr, datePublished: f.datum, description: f.text, inLanguage: 'de-DE',
+      timeRequired: `PT${f.dauer_min}M`, partOfSeries: { '@type': 'PodcastSeries', '@id': `${SITE}/#podcast`, name: show.name, url: `${SITE}/` },
+      associatedMedia: { '@type': 'MediaObject', contentUrl: `${SITE}/${f.audio}`, encodingFormat: 'audio/mpeg' }, sameAs: [f.spotify],
+      author: { '@type': 'Person', name: show.autor }, publisher: { '@type': 'Organization', name: 'Versicherungs News Kompakt', url: `${SITE}/` },
+      ...(skript ? { transcript: skript.join('\n').slice(0, 20000) } : {}) };
+    schreib(`${pfad}index.html`, kopf(`${name} (${f.untertitel}) – Versicherungs News Kompakt`, `${f.text}`.slice(0, 300), 2,
+      `<link rel="canonical" href="${url}">\n${ld(epLd)}\n`, '') + `
+<main class="wrap">
+<section class="vhero"><p class="meta crumbs"><a href="../../">Start</a> › <a href="../">Folgen</a> › Folge ${f.nr}</p>
+<p class="kicker">Podcast · <time datetime="${f.datum}">${esc(vollDatum(f.datum))}</time> · ${f.dauer_min} Min.</p><h1>${esc(name)}</h1>
+<p class="lead">${esc(f.text)}</p>
+<audio controls preload="none" src="../../${esc(f.audio)}" style="width:100%;margin:12px 0"></audio>
+<p class="meta"><a href="${esc(f.spotify)}">Auf Spotify hören</a> · gesprochen von Paul und Paula · ${esc(show.name)}</p></section>
+${woche.length ? `<h2>Meldungen zu dieser Folge</h2><div class="nl">${woche.map(n => meldungHtml(n, 'h3')).join('\n')}</div>` : ''}
+${zeilen ? `<h2 id="transkript">Transkript</h2><div class="scard transkript">${zeilen}</div>` : ''}
+</main>
+${fuss(2)}</body></html>
+`);
+  }
+}
+
+// ---------- llms.txt (Kurzinfo für KI-Assistenten, siehe llmstxt.org) ----------
+{
+  const sp = avb ? avb.sparten : [];
+  const besteje = s => [...s.tarife].filter(t => t.bewertung?.score != null && !t.bewertung.vorlaeufig).sort((a, b) => b.bewertung.score - a.bewertung.score).slice(0, 3);
+  const kurz = `# Versicherungs News Kompakt
+
+> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (${show.rhythmus}, Paul und Paula) von ${show.autor}. Dazu zwei offene Datenbanken: Kennzahlen aller ${ges ? ges.gesellschaften.length : 'rund 540'} Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check, der die Versicherungsbedingungen von ${k ? de(k.tarife, 0) : 'mehreren hundert'} Tarifen in ${k ? k.sparten : 14} Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
+
+Stand: ${stand}. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
+
+## Nachrichten und Podcast
+- [Startseite mit aktuellen Meldungen](${SITE}/): Briefing der Woche, Meldungen der letzten drei Wochen
+- [Nachrichtenarchiv](${SITE}/meldungen/): alle ${order.length} Meldungen, jede mit Link zur Originalquelle
+- [Alle Podcastfolgen](${SITE}/folgen/): Shownotes und Transkripte
+${eps.slice(0, 10).map(f => `- [Folge ${f.nr}: ${f.titel}](${SITE}/${folgePfad(f)}) (${f.datum}): ${f.untertitel}`).join('\n')}
+- [Podcast auf Spotify](${show.spotify})
+
+## AVB-Check (Versicherungsbedingungen im Vergleich)
+- [Übersicht und Methode](${SITE}/avb/): VNK-Bedingungsscore, Gruppen Deckungsumfang 35 %, Summen und Grenzen 25 %, Ausschlüsse 15 %, Kundenfreundlichkeit 15 %, Transparenz 10 %; Klassen Top ab 90, Stark 80–89, Gut 65–79, Solide 50–64, Basis unter 50
+${sp.map(s => `- [${s.name}](${SITE}/avb/${s.id}/): ${s.tarife.length} Tarife, ${s.kriterien.length} Kriterien`).join('\n')}
+- [Anbieter-Score](${SITE}/avb/anbieter/): Versicherer nach der Stärke ihrer Bedingungen über alle Sparten
+- [AVB-Report](${SITE}/avb/report/): monatlicher Marktbericht
+- [Offene AVB-Datenbank, API und Lizenz](${SITE}/avb/datenbank/)
+
+## Versicherer-Datenbank
+- [Versicherungsgruppen](${SITE}/versicherer/): ${grp ? grp.versicherer.length : ''} Konzernsteckbriefe mit Beiträgen, Wachstum, Kunden
+- [Alle Gesellschaften](${SITE}/versicherer/gesellschaften/): ${ges ? ges.gesellschaften.length : ''} Einzelgesellschaften mit BaFin-Kennzahlen
+- [Spartenvergleiche](${SITE}/versicherer/sparten/): Combined Ratio, Schaden- und Kostenquoten je Sparte
+- [Ranglisten](${SITE}/versicherer/ranglisten/): ${rl ? rl.ranglisten.length : ''} Ranglisten (Solvenz, Kosten, Beschwerden, Wachstum)
+- [Versicherer vergleichen](${SITE}/versicherer/vergleich/)
+
+## Daten und Schnittstellen
+- [MCP-Server](https://mcp.versicherungs-news-kompakt.de/mcp): Streamable HTTP, Werkzeuge vnk_* (Versicherer, Kennzahlen, Ranglisten, AVB-Tarife, Vergleiche)
+- [AVB-Daten als JSON](${SITE}/daten/avb.json): ${avb?.lizenz?.name || 'CC BY 4.0'}
+- [Gesellschaften als JSON](${SITE}/daten/gesellschaften.json)
+- [Konzernsteckbriefe als JSON](${SITE}/daten/versicherer.json)
+- [Meldungen als JSON](${SITE}/daten/meldungen.json)
+- [Rohdaten und Downloads](${SITE}/versicherer/daten/)
+
+## Optional
+- [Ausführliche Fassung mit Bestwerten je Sparte](${SITE}/llms-full.txt)
+- [Impressum](${SITE}/impressum/)
+`;
+  schreib('llms.txt', kurz);
+  const voll = kurz.replace('## Optional', `## Bestwerte im AVB-Check (Stand ${avb?.stand || ''})
+${avb?.hinweis || ''}
+${sp.map(s => { const b = besteje(s); return b.length ? `\n### ${s.name}\n${b.map((t, i) => `${i + 1}. ${t.anbieter} ${t.tarif}: ${t.bewertung.score} von 100${t.bewertung.klasse ? ` (Klasse ${t.bewertung.klasse})` : ''}, ${SITE}/avb/tarif/${t.id}/`).join('\n')}` : ''; }).join('\n')}
+
+## Häufige Fragen
+${FAQ.map(([q, a]) => `### ${q}\n${a}`).join('\n\n')}
+
+## Neueste Meldungen
+${order.slice(0, 40).map(n => `- ${n.datum} · ${C[n.rubrik]} · ${n.titel}: ${n.text} (Quelle: ${n.quelle}, ${n.url})`).join('\n')}
+
+## Optional`);
+  schreib('llms-full.txt', voll);
+}
+
+console.log(`Startseite: ${aktuell.length} von ${order.length} Meldungen, ${eps.length} Folgenseiten, Archiv, llms.txt geschrieben.`);

@@ -8,13 +8,42 @@ const datum = iso => /^\d{4}-\d{2}-\d{2}$/.test(iso) ? new Date(iso + 'T12:00:00
   : /^\d{4}-\d{2}$/.test(iso) ? new Date(iso + '-15T12:00:00Z').toLocaleDateString('de-DE', { month: 'long', year: 'numeric' }) : esc(iso);
 const SITE = 'https://versicherungs-news-kompakt.de';
 const ICON = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%230c0a16%22/%3E%3Cpath d=%22M8 9.5a2.5 2.5 0 0 1 2.5-2.5h11a2.5 2.5 0 0 1 2.5 2.5v9a2.5 2.5 0 0 1-2.5 2.5H15l-4.6 3.8V21a2.4 2.4 0 0 1-2.4-2.5z%22 fill=%22none%22 stroke=%22%238f6bff%22 stroke-width=%222.3%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M12 12.4h8M12 16.2h5%22 stroke=%22%23c38bff%22 stroke-width=%222.1%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2224.4%22 cy=%2224.2%22 r=%222.7%22 fill=%22%238f6bff%22 stroke=%22%230c0a16%22 stroke-width=%221.4%22/%3E%3C/svg%3E';
+// Lesbare Namen der Pfadabschnitte für die Brotkrumen (BreadcrumbList).
+const KRUMEN = { versicherer: 'Versicherer', avb: 'AVB-Check', gesellschaft: 'Gesellschaften', gesellschaften: 'Gesellschaften', sparten: 'Spartenvergleiche',
+  ranglisten: 'Ranglisten', tarif: 'Tarife', anbieter: 'Anbieter-Score', datenbank: 'AVB-Datenbank', report: 'AVB-Report', vergleich: 'Vergleich', daten: 'Rohdaten',
+  folgen: 'Podcastfolgen', meldungen: 'Nachrichten', phv: 'Privathaftpflicht', hausrat: 'Hausrat', wohngebaeude: 'Wohngebäude', unfall: 'Unfall', rechtsschutz: 'Rechtsschutz',
+  tierhalter: 'Hundehalter-Haftpflicht', kfz: 'Kfz', sterbegeld: 'Sterbegeld', risikoleben: 'Risikoleben', bu: 'Berufsunfähigkeit', zahn: 'Zahnzusatz',
+  stationaer: 'Krankenhauszusatz', ambulant: 'Ambulante Zusatzversicherung', kranken: 'Krankenvollversicherung' };
+const MARKE = ' – Versicherungs News Kompakt';
+// Kurzer Seitenname (ohne Markenzusatz) für Brotkrumen und Suchergebnisse.
+const kurzTitel = t => t.replace(/ – (AVB-Check|Rangliste|Versicherer-Datenbank)?( – )?Versicherungs News Kompakt$/, '').replace(/ – (AVB-Check|Rangliste)$/, '');
+// Suchmaschinen kürzen ab etwa 60 Zeichen: den Markenzusatz nur anhängen, wenn er noch passt.
+const suchTitel = t => t.length > 65 && t.endsWith(MARKE) ? t.slice(0, -MARKE.length) : t;
+const krumenLd = (url, titel) => {
+  const pfad = url.replace(SITE + '/', '').split('/').filter(Boolean);
+  if (!pfad.length) return '';
+  const items = [{ name: 'Start', item: SITE + '/' }];
+  pfad.forEach((teil, i) => {
+    const ziel = `${SITE}/${pfad.slice(0, i + 1).join('/')}/`;
+    const letzter = i === pfad.length - 1;
+    // Zwischenebenen wie /avb/tarif/ oder /versicherer/gesellschaft/ haben keine eigene Seite.
+    if (!letzter && ['tarif', 'gesellschaft'].includes(teil)) return;
+    items.push({ name: letzter ? kurzTitel(titel) : (KRUMEN[teil] || teil), item: ziel });
+  });
+  return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: items.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.name, item: x.item })) })}</script>\n`;
+};
 const kopf = (titel, beschreibung, tiefe, extra = '', aktiv = 'versicherer') => {
   const up = '../'.repeat(tiefe);
+  const url = (extra.match(/rel="canonical" href="([^"]+)"/) || [])[1];
+  const t = suchTitel(titel);
   return `<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(titel)}</title><meta name="description" content="${esc(beschreibung)}"><meta name="theme-color" content="#0c0a16">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Versicherungs News Kompakt"><meta property="og:title" content="${esc(titel)}"><meta property="og:description" content="${esc(beschreibung)}"><meta property="og:image" content="${SITE}/img/cover.png">
-<link rel="icon" href="${ICON}">
+<title>${esc(t)}</title><meta name="description" content="${esc(beschreibung)}"><meta name="theme-color" content="#0c0a16"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Versicherungs News Kompakt"><meta property="og:locale" content="de_DE"><meta property="og:title" content="${esc(t)}"><meta property="og:description" content="${esc(beschreibung)}">${url ? `<meta property="og:url" content="${esc(url)}">` : ''}<meta property="og:image" content="${SITE}/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Versicherungs News Kompakt">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(t)}"><meta name="twitter:description" content="${esc(beschreibung)}"><meta name="twitter:image" content="${SITE}/img/og.jpg">
+<link rel="alternate" type="text/plain" title="Kurzinfo für KI-Assistenten" href="${SITE}/llms.txt">
+${url ? krumenLd(url, titel) : ''}<link rel="icon" href="${ICON}">
 <link rel="stylesheet" href="${up}style.css"><link rel="stylesheet" href="${up}versicherer.css"><script>try{var t=localStorage.getItem('vnk-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 ${extra}</head><body>
 <header class="top"><div class="wrap"><a class="brand" href="${up}"><img src="${ICON}" alt=""><span>Versicherungs News <b>Kompakt</b></span></a>
