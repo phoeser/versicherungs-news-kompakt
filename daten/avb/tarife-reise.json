@@ -1,0 +1,895 @@
+{
+ "sparte": "reise",
+ "stand": "2026-12-18",
+ "tarife": [
+  {
+   "id": "adac-reise-basis",
+   "gesellschaft": "adac-versicherung",
+   "anbieter": "ADAC",
+   "produkt": "Auslandskrankenschutz",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.adac.de/-/media/pdf/versicherungen/aks/adac_auslandskrankenschutz-basis_informationsblatt_und_versicherungsdokumente_07_26.pdf",
+    "dokument": "ADAC Auslandskrankenschutz Basis, Informationsblatt und Versicherungsdokumente 07/26, Versicherungsbedingungen Stand 01.11.2025 (ADAC Versicherung AG)",
+    "stand": "2025-11",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 9.3.1",
+     "hinweis": "sinnvoll und vertretbar genügt"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil A Nr. 3.3.2, 3.3.3",
+     "hinweis": "bis zur Transportfähigkeit"
+    },
+    "usa_kanada": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil A Nr. 5",
+     "hinweis": "weltweit außer Deutschland und Wohnsitzland"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 4.1"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil A Nr. 1.2",
+     "hinweis": "Komplikationen und Frühgeburt bis 36. Woche"
+    },
+    "hilfsmittel": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 8",
+     "hinweis": "ohne Seh- und Hörhilfen"
+    },
+    "begleitperson": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 11",
+     "hinweis": "Krankenbesuch bis 1.000 € ab 2 Wochen Klinik"
+    },
+    "kinderbetreuung": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 12"
+    },
+    "such_rettung": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 10"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 15"
+    },
+    "reisedauer": {
+     "wert": 63,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil A Nr. 3.2",
+     "hinweis": "erste 63 Tage je Auslandsaufenthalt"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Besondere Informationen Nr. 2.10",
+     "hinweis": "keine"
+    },
+    "such_rettung_summe": {
+     "wert": 15000,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 10"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 10000,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 15",
+     "hinweis": "Überführung ohne Grenze, Bestattung vor Ort bis 10.000 €"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Besondere Informationen Nr. 3.1",
+     "hinweis": "keine Altersgrenze, Beitrag ab 66/76 höher"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 3 Nr. 3",
+     "hinweis": "ausgeschlossen nur, wenn die Behandlung bei Reiseantritt feststand; Mehrkosten bei Verschlechterung chronischer Leiden erstattet"
+    },
+    "psychisch": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 3 Nr. 6",
+     "hinweis": "nur Psychotherapie und Hypnose ausgeschlossen"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025",
+     "hinweis": "kein Pandemieausschluss"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 3 Nr. 4",
+     "hinweis": "ausgeschlossen nur vorhersehbarer Krieg (Reisewarnung)"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 3 Nr. 5",
+     "hinweis": "nur Berufssportler bei Wettkampf und Training ausgeschlossen"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 3.1.2, Teil A Nr. 16.1.3",
+     "hinweis": "Kostenübernahmeerklärung, Sicherheit kann verlangt werden"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": null,
+     "hinweis": "Antragsfragen nicht im Dokument"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 5 Nr. 2.1",
+     "hinweis": "ADAC tritt in Vorleistung"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 16.3",
+     "hinweis": "nur Dolmetscher bis 200 €"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": false,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 6 Nr. 2.2",
+     "hinweis": "Kündigung nach Leistungsfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Dokumentpaket mit Bedingungen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "keine Übersichtstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "adac-reise-exklusiv",
+   "gesellschaft": "adac-versicherung",
+   "anbieter": "ADAC",
+   "produkt": "Auslandskrankenschutz",
+   "tarif": "Exklusiv",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.adac.de/-/media/pdf/versicherungen/aks/adac_auslandskrankenschutz-exklusiv_informationsblatt_und_versicherungsdokumente_07_26.pdf",
+    "dokument": "ADAC Auslandskrankenschutz Exklusiv, Informationsblatt und Versicherungsdokumente 07/26, Versicherungsbedingungen Stand 01.11.2025 (ADAC Versicherung AG)",
+    "stand": "2025-11",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 9.3.1",
+     "hinweis": "sinnvoll und vertretbar genügt"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil A Nr. 3.3.2, 3.3.3",
+     "hinweis": "bis zur Transportfähigkeit"
+    },
+    "usa_kanada": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil A Nr. 5",
+     "hinweis": "weltweit außer Deutschland und Wohnsitzland"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 4.1"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil A Nr. 1.2",
+     "hinweis": "Komplikationen und Frühgeburt bis 36. Woche"
+    },
+    "hilfsmittel": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 8",
+     "hinweis": "ohne Seh- und Hörhilfen"
+    },
+    "begleitperson": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 11",
+     "hinweis": "Krankenbesuch bis 1.000 € ab 2 Wochen Klinik"
+    },
+    "kinderbetreuung": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 12",
+     "hinweis": "auch Rückholung von Hund oder Katze"
+    },
+    "such_rettung": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 10"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 15"
+    },
+    "reisedauer": {
+     "wert": 63,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil A Nr. 3.2",
+     "hinweis": "erste 63 Tage je Auslandsaufenthalt"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Besondere Informationen Nr. 2.10",
+     "hinweis": "keine"
+    },
+    "such_rettung_summe": {
+     "wert": 15000,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 10"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 10000,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 15",
+     "hinweis": "Überführung ohne Grenze, Bestattung vor Ort bis 10.000 €"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Besondere Informationen Nr. 3.1",
+     "hinweis": "keine Altersgrenze, Beitrag ab 66/76 höher"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 3 Nr. 3",
+     "hinweis": "ausgeschlossen nur, wenn die Behandlung bei Reiseantritt feststand; Mehrkosten bei Verschlechterung chronischer Leiden erstattet"
+    },
+    "psychisch": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 3 Nr. 6",
+     "hinweis": "nur Psychotherapie und Hypnose ausgeschlossen"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025",
+     "hinweis": "kein Pandemieausschluss"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 3 Nr. 4",
+     "hinweis": "ausgeschlossen nur vorhersehbarer Krieg (Reisewarnung)"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 3 Nr. 5",
+     "hinweis": "nur Berufssportler bei Wettkampf und Training ausgeschlossen"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 3.1.2, Teil A Nr. 16.1.3",
+     "hinweis": "Kostenübernahmeerklärung, Sicherheit kann verlangt werden"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": null,
+     "hinweis": "Antragsfragen nicht im Dokument"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 5 Nr. 2.1",
+     "hinweis": "ADAC tritt in Vorleistung"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 16.3",
+     "hinweis": "nur Dolmetscher bis 200 €"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": false,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 6 Nr. 2.2",
+     "hinweis": "Kündigung nach Leistungsfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Dokumentpaket mit Bedingungen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "pruefen": true,
+     "hinweis": "keine Übersichtstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "adac-reise-premium",
+   "gesellschaft": "adac-versicherung",
+   "anbieter": "ADAC",
+   "produkt": "Auslandskrankenschutz",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.adac.de/-/media/pdf/versicherungen/aks/adac_auslandskrankenschutz-premium_informationsblatt_und_versicherungsdokumente_07_26.pdf",
+    "dokument": "ADAC Auslandskrankenschutz Premium, Informationsblatt und Versicherungsdokumente 07/26, Versicherungsbedingungen Stand 01.11.2025 (ADAC Versicherung AG)",
+    "stand": "2025-11",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 9.3.1",
+     "hinweis": "sinnvoll und vertretbar genügt"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil A Nr. 3.3.2, 3.3.3",
+     "hinweis": "bis zur Transportfähigkeit"
+    },
+    "usa_kanada": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil A Nr. 5",
+     "hinweis": "weltweit außer Deutschland und Wohnsitzland"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 4.1"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil A Nr. 1.2",
+     "hinweis": "Komplikationen und Frühgeburt bis 36. Woche"
+    },
+    "hilfsmittel": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 8",
+     "hinweis": "ohne Seh- und Hörhilfen"
+    },
+    "begleitperson": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 11",
+     "hinweis": "Krankenbesuch bis 1.000 € ab 2 Wochen Klinik"
+    },
+    "kinderbetreuung": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 12"
+    },
+    "such_rettung": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 10"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 15"
+    },
+    "reisedauer": {
+     "wert": 63,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil A Nr. 3.2",
+     "hinweis": "erste 63 Tage je Auslandsaufenthalt"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Besondere Informationen Nr. 2.10",
+     "hinweis": "keine"
+    },
+    "such_rettung_summe": {
+     "wert": 15000,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 10"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 10000,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 15",
+     "hinweis": "Überführung ohne Grenze, Bestattung vor Ort bis 10.000 €"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Besondere Informationen Nr. 3.1",
+     "hinweis": "keine Altersgrenze, Beitrag ab 66/76 höher"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 3 Nr. 3",
+     "hinweis": "ausgeschlossen nur, wenn die Behandlung bei Reiseantritt feststand; Mehrkosten bei Verschlechterung chronischer Leiden erstattet"
+    },
+    "psychisch": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 3 Nr. 6",
+     "hinweis": "nur Psychotherapie und Hypnose ausgeschlossen"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025",
+     "hinweis": "kein Pandemieausschluss"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 3 Nr. 4",
+     "hinweis": "ausgeschlossen nur vorhersehbarer Krieg (Reisewarnung)"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 3 Nr. 5",
+     "hinweis": "nur Berufssportler bei Wettkampf und Training ausgeschlossen"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 3.1.2, Teil A Nr. 16.1.3",
+     "hinweis": "Kostenübernahmeerklärung, Sicherheit kann verlangt werden"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": null,
+     "hinweis": "Antragsfragen nicht im Dokument"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 5 Nr. 2.1",
+     "hinweis": "ADAC tritt in Vorleistung"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 2 Nr. 16.3",
+     "hinweis": "nur Dolmetscher bis 200 €"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": false,
+     "fundstelle": "AVB ADAC AKS 11.2025 Teil 6 Nr. 2.2",
+     "hinweis": "Kündigung nach Leistungsfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "Dokumentpaket mit Bedingungen; Premium: drei selbständige Verträge (Kranken, Patienten-Rechtsschutz, Unfall)"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "hinweis": "Leistungsübersicht mit Höchstbeträgen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "huk-reise-rvl20",
+   "gesellschaft": "huk-coburg-kranken",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Auslandsreise-Krankenversicherung",
+   "tarif": "RVL20 (ohne USA/Kanada)",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_auslandsreisekranken_365tage.pdf",
+    "dokument": "HUK-COBURG-Krankenversicherung Auslandsreise-Krankenversicherung 365 Tage, Tarife RVL20 (ohne USA/Kanada) und RVU20 (weltweit), APTBR20L Stand 06.2026",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.11",
+     "hinweis": "sinnvoll und vertretbar genügt"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 1.4",
+     "hinweis": "solange Rückreise medizinisch nicht möglich"
+    },
+    "usa_kanada": {
+     "wert": false,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 1.2",
+     "hinweis": "USA/Kanada ausgeschlossen (Tarif RVL20)"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.8"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.9",
+     "hinweis": "Komplikationen und Entbindung bis Ende der 36. Woche"
+    },
+    "hilfsmittel": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.6",
+     "hinweis": "einfache Ausführung, auch Miete; ohne Seh- und Hörhilfen"
+    },
+    "begleitperson": {
+     "wert": false,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.7",
+     "hinweis": "nur bei minderjährigen Versicherten"
+    },
+    "kinderbetreuung": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.14",
+     "hinweis": "bis 4 Wochen"
+    },
+    "such_rettung": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.12"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.13"
+    },
+    "reisedauer": {
+     "wert": 365,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 2.2",
+     "hinweis": "1 Jahr"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.17",
+     "hinweis": "keine"
+    },
+    "such_rettung_summe": {
+     "wert": 10000,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.12"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 999999999,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.13",
+     "hinweis": "ohne Höchstbetrag"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 6.1",
+     "hinweis": "keine Altersgrenze, Beitrag ab 60/70 höher"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 1.1, 4.1",
+     "hinweis": "ausgeschlossen nur, wenn die Behandlung bei Reiseantritt feststand"
+    },
+    "psychisch": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.3, 4.1",
+     "hinweis": "nur Psychotherapie ausgeschlossen, akute Betreuung versichert"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 4.1",
+     "hinweis": "kein Pandemieausschluss"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 4.1",
+     "hinweis": "ausgeschlossen nur vorhersehbarer Krieg (Reisewarnung vor Antritt)"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 4.1",
+     "hinweis": "keine Sportausschlüsse"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.16"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 1.5",
+     "pruefen": true,
+     "hinweis": "keine Gesundheitsfragen im Bedingungswerk"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 5.6",
+     "hinweis": "freie Wahl des Leistungsträgers"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "AVB RVL20/RVU20",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 8",
+     "hinweis": "kein Kündigungsrecht nach Leistungsfall geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Werk mit Kundeninformation und AVB"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "huk-reise-rvu20",
+   "gesellschaft": "huk-coburg-kranken",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Auslandsreise-Krankenversicherung",
+   "tarif": "RVU20 (weltweit)",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_auslandsreisekranken_365tage.pdf",
+    "dokument": "HUK-COBURG-Krankenversicherung Auslandsreise-Krankenversicherung 365 Tage, Tarife RVL20 (ohne USA/Kanada) und RVU20 (weltweit), APTBR20L Stand 06.2026",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.11",
+     "hinweis": "sinnvoll und vertretbar genügt"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 1.4",
+     "hinweis": "solange Rückreise medizinisch nicht möglich"
+    },
+    "usa_kanada": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 1.2"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.8"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.9",
+     "hinweis": "Komplikationen und Entbindung bis Ende der 36. Woche"
+    },
+    "hilfsmittel": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.6",
+     "hinweis": "einfache Ausführung, auch Miete; ohne Seh- und Hörhilfen"
+    },
+    "begleitperson": {
+     "wert": false,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.7",
+     "hinweis": "nur bei minderjährigen Versicherten"
+    },
+    "kinderbetreuung": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.14",
+     "hinweis": "bis 4 Wochen"
+    },
+    "such_rettung": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.12"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.13"
+    },
+    "reisedauer": {
+     "wert": 365,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 2.2",
+     "hinweis": "1 Jahr"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.17",
+     "hinweis": "keine"
+    },
+    "such_rettung_summe": {
+     "wert": 10000,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.12"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 999999999,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.13",
+     "hinweis": "ohne Höchstbetrag"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 6.1",
+     "hinweis": "keine Altersgrenze, Beitrag ab 60/70 höher"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 1.1, 4.1",
+     "hinweis": "ausgeschlossen nur, wenn die Behandlung bei Reiseantritt feststand"
+    },
+    "psychisch": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.3, 4.1",
+     "hinweis": "nur Psychotherapie ausgeschlossen, akute Betreuung versichert"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 4.1",
+     "hinweis": "kein Pandemieausschluss"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 4.1",
+     "hinweis": "ausgeschlossen nur vorhersehbarer Krieg (Reisewarnung vor Antritt)"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 4.1",
+     "hinweis": "keine Sportausschlüsse"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 3.16"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 1.5",
+     "pruefen": true,
+     "hinweis": "keine Gesundheitsfragen im Bedingungswerk"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 5.6",
+     "hinweis": "freie Wahl des Leistungsträgers"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "AVB RVL20/RVU20",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": true,
+     "fundstelle": "AVB RVL20/RVU20 Ziff. 8",
+     "hinweis": "kein Kündigungsrecht nach Leistungsfall geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Werk mit Kundeninformation und AVB"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wgv-reise",
+   "gesellschaft": "wurzburger-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Auslandsreise-Krankenversicherung Urlaubsreisen",
+   "tarif": "Urlaubsreisen bis 56 Tage",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/auslandskranken_urlaubsreisen.pdf",
+    "dokument": "WGV Auslandsreise-Krankenversicherung Urlaubsreisen, Risikoträger Würzburger Versicherungs-AG, AVB-AR 09/2022",
+    "stand": "2022-09",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "reise",
+   "kriterien": {
+    "ruecktransport_sinnvoll": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil B 2.7",
+     "hinweis": "sinnvoll und vertretbar genügt"
+    },
+    "verlaengerung_transportunfaehig": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil B 2.12"
+    },
+    "usa_kanada": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil A 1.3.1",
+     "hinweis": "weltweit"
+    },
+    "zahnersatz_reparatur": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil B 2.3"
+    },
+    "schwangerschaft": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil B 2.5, 2.6",
+     "hinweis": "auch Frühgeburt vor Ende der 36. Woche"
+    },
+    "hilfsmittel": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil B 2.4.3",
+     "hinweis": "Miete oder Kauf einfacher Hilfsmittel"
+    },
+    "begleitperson": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil B 2.2.5",
+     "hinweis": "Besuch einer nahestehenden Person ab 5 Tagen Klinikaufenthalt"
+    },
+    "kinderbetreuung": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil B 2.10"
+    },
+    "such_rettung": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil B 2.8",
+     "hinweis": "nur nach Unfall"
+    },
+    "ueberfuehrung_tod": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil B 2.9"
+    },
+    "reisedauer": {
+     "wert": 56,
+     "fundstelle": "AVB-AR 09/2022 Teil A 1.3.2",
+     "hinweis": "8 Wochen"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "AVB-AR 09/2022 Teil B 1.5",
+     "hinweis": "100 € nur, wenn vereinbart"
+    },
+    "such_rettung_summe": {
+     "wert": 5000,
+     "fundstelle": "AVB-AR 09/2022 Teil B 2.8"
+    },
+    "ueberfuehrung_summe": {
+     "wert": 999999999,
+     "fundstelle": "AVB-AR 09/2022 Teil B 2.9",
+     "hinweis": "ohne Höchstbetrag"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "AVB-AR 09/2022 Teil A 3.3.1",
+     "hinweis": "keine Altersgrenze geregelt"
+    },
+    "vorerkrankung_akut": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil B 3.2.2",
+     "hinweis": "ausgeschlossen nur, wenn die Behandlung bei Reiseantritt feststand"
+    },
+    "psychisch": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil B 3.2.8",
+     "hinweis": "nur Psychotherapie ausgeschlossen"
+    },
+    "pandemie": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022",
+     "hinweis": "kein Pandemieausschluss"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil B 3.2.3",
+     "hinweis": "ausgeschlossen nur vorhersehbarer Krieg"
+    },
+    "sport": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022",
+     "hinweis": "keine Sportausschlüsse"
+    },
+    "notruf_kostenuebernahme": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil B 2.2, 2.11.6"
+    },
+    "ohne_gesundheitsfragen": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022",
+     "pruefen": true,
+     "hinweis": "keine Gesundheitsfragen im Bedingungswerk"
+    },
+    "keine_gkv_vorleistung": {
+     "wert": true,
+     "fundstelle": "AVB-AR 09/2022 Teil A 5.1.3",
+     "hinweis": "Versicherer erstattet vorab"
+    },
+    "rechnungen_ohne_uebersetzung": {
+     "wert": false,
+     "fundstelle": "AVB-AR 09/2022 Teil B 4.3.1",
+     "hinweis": "Übersetzung kann verlangt werden"
+    },
+    "beitragsrueckgewaehr_ohne_einfluss": {
+     "wert": false,
+     "fundstelle": "AVB-AR 09/2022 Teil A 2.1.3",
+     "hinweis": "Kündigung nach Leistungsfall möglich"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "hinweis": "ein Werk Teil A–C"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
