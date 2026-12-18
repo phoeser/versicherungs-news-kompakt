@@ -801,6 +801,141 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "uelzener-hundeop-premium",
+   "gesellschaft": "uelzener-allgemeine-versicherung",
+   "anbieter": "Uelzener",
+   "produkt": "Hunde-OP-Versicherung",
+   "tarif": "PREMIUM",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.uelzener.de/formulare/download/a4ebc09b-2c29-4bd9-ac16-da6306a8c86d",
+    "dokument": "Uelzener Hunde-OP-Versicherung PREMIUM, Versicherungsbedingungen DOC-360_0625_V02_UA, gültig ab 29.03.2025",
+    "stand": "2025-03",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 2.2, 5.8",
+     "hinweis": "2 Untersuchungstage vor, 14 Tage nach der OP"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 5.1",
+     "hinweis": "Röntgen, MRT, CT, Ultraschall, Labor"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 5.8",
+     "hinweis": "Unterbringung und Verpflegung"
+    },
+    "physiotherapie": {
+     "wert": false,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 2.2, 3",
+     "hinweis": "nur mit Reha-Baustein"
+    },
+    "kastration_medizinisch": {
+     "wert": true,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 2.2",
+     "hinweis": "nach 6 Monaten Wartezeit"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 2.2",
+     "hinweis": "nur mit Zahnzusatz-Baustein"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 2.2",
+     "hinweis": "tierärztlicher Notdienst"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 4",
+     "hinweis": "bis 12 Monate, max. nach deutscher GOT"
+    },
+    "jahreshoechstleistung": {
+     "wert": 3000,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 1.2",
+     "hinweis": "3.000 € je Versicherungsjahr"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 2.1",
+     "pruefen": true,
+     "hinweis": "Leistung unabhängig vom GOT-Satz"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 1.3",
+     "hinweis": "150 € nur bei Abschluss ab 6 Jahren"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 1.5",
+     "hinweis": "30 Tage"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 1.1",
+     "pruefen": true,
+     "hinweis": "keine Höchstgrenze genannt"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 3",
+     "hinweis": "nur mit Sonder-OP-Baustein"
+    },
+    "keine_sonderwartezeit": {
+     "wert": false,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 1.5",
+     "hinweis": "1 Jahr für Sonder-OP und angeborene Fehlentwicklungen"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM Ziff. 5.9",
+     "hinweis": "keine Rasseliste"
+    },
+    "keine_altersminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdkoerper_unfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "freie_tierarztwahl": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "direktabrechnung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "lebenslang": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Uelzener AVB Hunde-OP PREMIUM",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

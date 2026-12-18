@@ -1,6 +1,6 @@
 # Versicherungs News Kompakt
 
-> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 507 Tarifen in 17 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
+> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 508 Tarifen in 17 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
 
 Stand: 2026-12-18. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
@@ -32,7 +32,7 @@ Stand: 2026-12-18. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 - [Krankenvollversicherung](https://versicherungs-news-kompakt.de/avb/kranken/): 19 Tarife, 28 Kriterien
 - [Auslandsreisekranken](https://versicherungs-news-kompakt.de/avb/reise/): 15 Tarife, 28 Kriterien
 - [Pflegezusatz (Pflegetagegeld)](https://versicherungs-news-kompakt.de/avb/pflege/): 9 Tarife, 26 Kriterien
-- [Hunde-OP-Versicherung](https://versicherungs-news-kompakt.de/avb/tierop/): 6 Tarife, 25 Kriterien
+- [Hunde-OP-Versicherung](https://versicherungs-news-kompakt.de/avb/tierop/): 7 Tarife, 25 Kriterien
 - [Anbieter-Score](https://versicherungs-news-kompakt.de/avb/anbieter/): Versicherer nach der Stärke ihrer Bedingungen über alle Sparten
 - [AVB-Report](https://versicherungs-news-kompakt.de/avb/report/): monatlicher Marktbericht
 - [Offene AVB-Datenbank, API und Lizenz](https://versicherungs-news-kompakt.de/avb/datenbank/)
