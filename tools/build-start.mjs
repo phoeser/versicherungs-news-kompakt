@@ -121,7 +121,7 @@ ${faqHtml}
 <footer><div class="wrap"><div class="cols">
 <div><a class="brand" href="./" style="margin-bottom:10px"><span>Versicherungs News <b>Kompakt</b></span></a><p style="margin:8px 0 0;max-width:38ch">Die Nachrichten der Versicherungswirtschaft, montags bis freitags als Podcast, dazu das Portal. Jede Meldung mit Quelle.</p></div>
 <div><h4>Entdecken</h4><ul><li><a href="meldungen/">Nachrichtenarchiv</a></li><li><a href="folgen/">Alle Folgen</a></li><li><a href="versicherer/">Versicherer-Datenbank</a></li><li><a href="avb/">AVB-Check</a></li><li><a href="avb/datenbank/">Offene Daten, API und MCP</a></li></ul></div>
-<div><h4>Rechtliches</h4><ul><li><a href="impressum/">Impressum</a></li><li><a href="datenschutz/">Datenschutz</a></li></ul></div>
+<div><h4>Rechtliches</h4><ul><li><a href="impressum/">Impressum</a></li><li><a href="datenschutz/">Datenschutz</a></li><li><a href="nutzungsbedingungen/">Nutzungsbedingungen</a></li></ul></div>
 </div><div class="copy">© 2026 Paul Höser · Versicherungs News Kompakt</div></div></footer>
 ${THEME_JS}
 ${FILTER_JS}

@@ -2,7 +2,7 @@
 // Liest die öffentliche Versicherer-Datenbank (daten/versicherer.json) und stellt sie
 // über MCP (Streamable HTTP, zustandslos, JSON-Antworten) unter /mcp bereit.
 
-const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.6.0' };
+const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.7.0' };
 const PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const SITE = 'https://versicherungs-news-kompakt.de';
 const CACHE_MS = 10 * 60 * 1000;
@@ -130,7 +130,7 @@ const TOOLS = [
     inputSchema: { type: 'object', properties: {} },
   },
 ];
-for (const t of TOOLS) t.annotations = { readOnlyHint: true, openWorldHint: false };
+for (const t of TOOLS) t.annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 
 // ---------- Einzelgesellschaften (daten/gesellschaften.json) ----------
 const JAHR = '2025', VORJAHR = '2024';
@@ -241,7 +241,7 @@ const TOOLS_G = [
     description: 'Definition jeder Kennzahl der Datenbank (z. B. Combined Ratio, Kostenquote, Stornoquote, Nettoverzinsung, Beschwerdequote), mit Quelle und Berechnung.',
     inputSchema: { type: 'object', properties: { kennzahl: { type: 'string', description: 'Optional: nur diese Kennzahl' } } } },
 ];
-for (const t of TOOLS_G) t.annotations = { readOnlyHint: true, openWorldHint: false };
+for (const t of TOOLS_G) t.annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 TOOLS.push(...TOOLS_G);
 
 // ---------- AVB-Check (Versicherungsbedingungen, VNK-Bedingungsscore) ----------
@@ -293,7 +293,7 @@ const TOOLS_A = [
       nur_gewertet: { type: 'boolean', default: true, description: 'Nur Anbieter in der Rangliste (mind. 2 Sparten mit Klasse)' },
       limit: { type: 'integer', minimum: 1, maximum: 200, default: 20 } } } },
 ];
-for (const t of TOOLS_A) t.annotations = { readOnlyHint: true, openWorldHint: false };
+for (const t of TOOLS_A) t.annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 TOOLS.push(...TOOLS_A);
 
 const avbSparte = (A, s) => { const q = norm(s || 'phv'); return A.sparten.find(x => x.id === q || norm(x.name) === q || norm(x.name).includes(q)); };
@@ -702,6 +702,12 @@ export default {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
     if (pathname === '/' && request.method === 'GET') {
       return json({ name: SERVER.title, beschreibung: 'Remote-MCP-Server der Versicherer-Datenbank (nur lesend).', mcp: new URL('/mcp', request.url).href, website: SITE });
+    }
+    // Domain-Nachweis für das OpenAI-Plugin-Verzeichnis (ChatGPT): Token als Klartext.
+    // Wert in Cloudflare unter Settings › Variables als OPENAI_APPS_CHALLENGE hinterlegen.
+    if (pathname === '/.well-known/openai-apps-challenge') {
+      const t = (env.OPENAI_APPS_CHALLENGE || '').trim();
+      return t ? new Response(t, { headers: { 'content-type': 'text/plain; charset=utf-8', ...CORS } }) : json({ error: 'Not found' }, 404);
     }
     if (pathname !== '/mcp') return json({ error: 'Not found' }, 404);
     if (request.method === 'GET' || request.method === 'DELETE') return new Response(null, { status: 405, headers: { allow: 'POST, OPTIONS', ...CORS } });
