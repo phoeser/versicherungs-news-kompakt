@@ -1,6 +1,6 @@
 # Versicherungs News Kompakt
 
-> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 501 Tarifen in 16 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
+> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 507 Tarifen in 17 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
 
 Stand: 2026-12-18. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
@@ -32,6 +32,7 @@ Stand: 2026-12-18. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 - [Krankenvollversicherung](https://versicherungs-news-kompakt.de/avb/kranken/): 19 Tarife, 28 Kriterien
 - [Auslandsreisekranken](https://versicherungs-news-kompakt.de/avb/reise/): 15 Tarife, 28 Kriterien
 - [Pflegezusatz (Pflegetagegeld)](https://versicherungs-news-kompakt.de/avb/pflege/): 9 Tarife, 26 Kriterien
+- [Hunde-OP-Versicherung](https://versicherungs-news-kompakt.de/avb/tierop/): 6 Tarife, 25 Kriterien
 - [Anbieter-Score](https://versicherungs-news-kompakt.de/avb/anbieter/): Versicherer nach der Stärke ihrer Bedingungen über alle Sparten
 - [AVB-Report](https://versicherungs-news-kompakt.de/avb/report/): monatlicher Marktbericht
 - [Offene AVB-Datenbank, API und Lizenz](https://versicherungs-news-kompakt.de/avb/datenbank/)
@@ -134,6 +135,7 @@ Der VNK-Bedingungsscore bewertet nur die Versicherungsbedingungen, nicht Preis, 
 2. SDK PG: 79 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/sdk-pflege-pg/
 3. Württembergische PZ Pflegemonatsgeld: 79 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-pflege-pz/
 
+
 ## Häufige Fragen
 ### Was ist Versicherungs News Kompakt?
 Ein Nachrichtenportal und Podcast über die deutsche Versicherungswirtschaft von Paul Höser. Montag bis Freitag um 6:30 Uhr erscheint eine Folge mit Paul und Paula, dazu stehen hier alle Meldungen mit Link zur Originalquelle, eine Datenbank aller Versicherer in Deutschland und der AVB-Check.
@@ -142,7 +144,7 @@ Ein Nachrichtenportal und Podcast über die deutsche Versicherungswirtschaft von
 Montag bis Freitag um 6:30 Uhr. Freitags gibt es den Wochenrückblick mit der Zahl der Woche. Zu hören auf Spotify und direkt auf dieser Website.
 
 ### Was ist der AVB-Check?
-Der AVB-Check vergleicht die Versicherungsbedingungen (AVB) von 501 Tarifen aus 16 Sparten und 61 Anbietern mit dem VNK-Bedingungsscore von 0 bis 100. Jede Regelung ist mit Fundstelle im Originaldokument belegt (12.578 Fundstellen). Bewertet werden nur die Bedingungen, nicht Preis oder Service. Nach unserer Recherche ist das die erste offene AVB-Datenbank Deutschlands: kostenlos, unter CC BY 4.0 und per API und MCP-Server abrufbar.
+Der AVB-Check vergleicht die Versicherungsbedingungen (AVB) von 507 Tarifen aus 17 Sparten und 62 Anbietern mit dem VNK-Bedingungsscore von 0 bis 100. Jede Regelung ist mit Fundstelle im Originaldokument belegt (12.680 Fundstellen). Bewertet werden nur die Bedingungen, nicht Preis oder Service. Nach unserer Recherche ist das die erste offene AVB-Datenbank Deutschlands: kostenlos, unter CC BY 4.0 und per API und MCP-Server abrufbar.
 
 ### Welche Daten enthält die Versicherer-Datenbank?
 Steckbriefe für 544 Versicherungsunternehmen in Deutschland mit Kennzahlen aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik, Solvenzquoten aus den SFCR-Berichten, 24 Konzernsteckbriefe und 29 Ranglisten. Jede Zahl hat Quelle und Jahr.

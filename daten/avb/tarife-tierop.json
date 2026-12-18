@@ -1,0 +1,806 @@
+{
+ "sparte": "tierop",
+ "stand": "2026-12-18",
+ "tarife": [
+  {
+   "id": "agila-hundeop-ops",
+   "gesellschaft": "agila-haustier-ag",
+   "anbieter": "AGILA",
+   "produkt": "Hunde-OP-Schutz",
+   "tarif": "OPS",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.agila.de/images/pdf/Vertragswerke/2026-07-15_DE_AGILA_Vertragswerk_barrierefrei.pdf",
+    "dokument": "AGILA Vertragswerk Deutschland (AHKV, Tarif OP-Schutz OPS 11/2025), Stand 15.07.2026",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "AGILA AHKV/OPS 11/2025 Tarif OPS",
+     "hinweis": "Nachbehandlung inkl. physikalischer Therapie"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "AGILA AHKV/OPS 11/2025 Tarif OPS",
+     "hinweis": "Diagnostik vor der OP"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "AGILA AHKV/OPS 11/2025 Tarif OPS",
+     "hinweis": "stationäre Unterbringung"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "AGILA AHKV/OPS 11/2025 Tarif OPS",
+     "hinweis": "physikalische Therapie in der Nachbehandlung"
+    },
+    "kastration_medizinisch": {
+     "wert": true,
+     "fundstelle": "AGILA AHKV/OPS 11/2025 Tarif OPS",
+     "hinweis": "medizinisch notwendige Kastration"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "AGILA AHKV/OPS 11/2025",
+     "hinweis": "nur als Zusatzbaustein"
+    },
+    "notdienst": {
+     "wert": false,
+     "fundstelle": "AGILA AHKV/OPS 11/2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "AGILA AHKV/OPS 11/2025 AHKV",
+     "hinweis": "vorübergehend bis 12 Monate"
+    },
+    "jahreshoechstleistung": {
+     "wert": 999999999,
+     "fundstelle": "AGILA AHKV/OPS 11/2025 Versicherungsschein",
+     "pruefen": true,
+     "hinweis": "unbegrenzt wählbar (beste Stufe)"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "AGILA AHKV/OPS 11/2025 Tarif OPS",
+     "hinweis": "bis 4-facher GOT-Satz"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "AGILA AHKV/OPS 11/2025 AHKV",
+     "hinweis": "1 Monat"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "AGILA AHKV/OPS 11/2025 AHKV",
+     "hinweis": "Aufnahme bis 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "AGILA AHKV/OPS 11/2025 AHKV",
+     "hinweis": "angeborene Krankheiten ausgeschlossen"
+    },
+    "keine_sonderwartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "AGILA AHKV/OPS 11/2025",
+     "hinweis": "keine Rasseliste"
+    },
+    "keine_altersminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdkoerper_unfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "AGILA AHKV/OPS 11/2025",
+     "hinweis": "freie Tierarzt- und Klinikwahl"
+    },
+    "direktabrechnung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "AGILA AHKV/OPS 11/2025 AHKV § 3 Abs. 4",
+     "hinweis": "Verzicht auf Kündigung nach Schadenfall"
+    },
+    "lebenslang": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "AGILA AHKV/OPS 11/2025",
+     "hinweis": "ein Vertragswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "dfv-hundeop",
+   "gesellschaft": "dfv-deutsche-familienversicherung",
+   "anbieter": "DFV",
+   "produkt": "DFV-TierkrankenSchutz OP",
+   "tarif": "OP-Schutz",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.deutsche-familienversicherung.de/fileadmin/media/pdf/produkte/tierkranken/versicherungsbedingungen.pdf",
+    "dokument": "DFV-TierkrankenSchutz, Versicherungsbedingungen (OP-Schutz), Stand 01.03.2025",
+    "stand": "2025-03",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025",
+     "hinweis": "10 Tage vor, 30 Tage nach der OP"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025",
+     "hinweis": "bildgebende Verfahren"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025",
+     "hinweis": "Unterbringung und Verpflegung"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025",
+     "hinweis": "Physiotherapie in der Nachbehandlung"
+    },
+    "kastration_medizinisch": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zahn_op": {
+     "wert": true,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025",
+     "hinweis": "Zahnextraktion"
+    },
+    "notdienst": {
+     "wert": false,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025",
+     "hinweis": "Europa unbegrenzt, sonst 12 Monate"
+    },
+    "jahreshoechstleistung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "got_satz": {
+     "wert": null,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025",
+     "hinweis": "bis zu den Höchstsätzen, Faktor nicht genannt"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025",
+     "hinweis": "1 Monat"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025",
+     "hinweis": "HD/ED ausgeschlossen"
+    },
+    "keine_sonderwartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_rasseausschluesse": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025",
+     "hinweis": "keine Leistungsminderung im Alter"
+    },
+    "fremdkoerper_unfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "freie_tierarztwahl": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "direktabrechnung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": false,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025 Ziff. 7.1",
+     "hinweis": "Kündigung nach Versicherungsfall möglich"
+    },
+    "lebenslang": {
+     "wert": false,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025",
+     "hinweis": "nicht lebenslang garantiert"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "DFV TierkrankenSchutz 03/2025",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-hundeop-basis",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Hunde-OP-Versicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2338Z0.pdf.open.pdf",
+    "dokument": "Allianz Tierkrankenversicherung Hund, Leistungsübersicht OP-Schutz Basis/Smart/Komfort/Premium, MMS--2338Z0 (00) PDF.1.26",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "bis 20 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Röntgen, MRT, CT"
+    },
+    "unterbringung_klinik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "physiotherapie": {
+     "wert": false,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "nicht versichert"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "nicht versichert"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "nicht versichert"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Notdienstgebühr versichert"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "12 Monate weltweit"
+    },
+    "jahreshoechstleistung": {
+     "wert": 2500,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "2- bis 4-fach, 4-fach im Notdienst"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "ohne SB wählbar"
+    },
+    "wartezeit": {
+     "wert": 90,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "3 Monate bei Krankheit, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "nicht versichert"
+    },
+    "keine_sonderwartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "alle Rassen versicherbar"
+    },
+    "keine_altersminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdkoerper_unfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "direktabrechnung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Kündigungsverzicht erst ab 4. Jahr, bis 20.000 €"
+    },
+    "lebenslang": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "lebenslanger Schutz"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Leistungsübersicht je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-hundeop-smart",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Hunde-OP-Versicherung",
+   "tarif": "Smart",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2338Z0.pdf.open.pdf",
+    "dokument": "Allianz Tierkrankenversicherung Hund, Leistungsübersicht OP-Schutz Basis/Smart/Komfort/Premium, MMS--2338Z0 (00) PDF.1.26",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "bis 20 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Röntgen, MRT, CT"
+    },
+    "unterbringung_klinik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt, innerhalb 60 Tagen nach OP"
+    },
+    "kastration_medizinisch": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "zahn_op": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Notdienstgebühr versichert"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "12 Monate weltweit"
+    },
+    "jahreshoechstleistung": {
+     "wert": 5000,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "2- bis 4-fach, 4-fach im Notdienst"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "ohne SB wählbar"
+    },
+    "wartezeit": {
+     "wert": 90,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "3 Monate bei Krankheit, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "HD/ED/Patellaluxation begrenzt je Diagnose"
+    },
+    "keine_sonderwartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "alle Rassen versicherbar"
+    },
+    "keine_altersminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdkoerper_unfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "direktabrechnung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Kündigungsverzicht erst ab 4. Jahr, bis 20.000 €"
+    },
+    "lebenslang": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "lebenslanger Schutz"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Leistungsübersicht je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-hundeop-komfort",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Hunde-OP-Versicherung",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2338Z0.pdf.open.pdf",
+    "dokument": "Allianz Tierkrankenversicherung Hund, Leistungsübersicht OP-Schutz Basis/Smart/Komfort/Premium, MMS--2338Z0 (00) PDF.1.26",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "bis 30 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Röntgen, MRT, CT"
+    },
+    "unterbringung_klinik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt, innerhalb 60 Tagen nach OP"
+    },
+    "kastration_medizinisch": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "zahn_op": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Notdienstgebühr versichert"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "12 Monate weltweit"
+    },
+    "jahreshoechstleistung": {
+     "wert": 10000,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "2- bis 4-fach, 4-fach im Notdienst"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "ohne SB wählbar"
+    },
+    "wartezeit": {
+     "wert": 90,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "3 Monate bei Krankheit, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "HD/ED/Patellaluxation begrenzt je Diagnose"
+    },
+    "keine_sonderwartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "alle Rassen versicherbar"
+    },
+    "keine_altersminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdkoerper_unfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "direktabrechnung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Kündigungsverzicht erst ab 4. Jahr, bis 20.000 €"
+    },
+    "lebenslang": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "lebenslanger Schutz"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Leistungsübersicht je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-hundeop-premium",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Hunde-OP-Versicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2338Z0.pdf.open.pdf",
+    "dokument": "Allianz Tierkrankenversicherung Hund, Leistungsübersicht OP-Schutz Basis/Smart/Komfort/Premium, MMS--2338Z0 (00) PDF.1.26",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-18"
+   },
+   "sparte": "tierop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "bis 30 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Röntgen, MRT, CT"
+    },
+    "unterbringung_klinik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt, innerhalb 60 Tagen nach OP"
+    },
+    "kastration_medizinisch": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "zahn_op": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Notdienstgebühr versichert"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "12 Monate weltweit"
+    },
+    "jahreshoechstleistung": {
+     "wert": 999999999,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "unbegrenzt"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "2- bis 4-fach, 4-fach im Notdienst"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "ohne SB wählbar"
+    },
+    "wartezeit": {
+     "wert": 90,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "3 Monate bei Krankheit, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "HD/ED/Patellaluxation begrenzt je Diagnose"
+    },
+    "keine_sonderwartezeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "alle Rassen versicherbar"
+    },
+    "keine_altersminderung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fremdkoerper_unfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "direktabrechnung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Kündigungsverzicht erst ab 4. Jahr, bis 20.000 €"
+    },
+    "lebenslang": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "lebenslanger Schutz"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Leistungsübersicht je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}

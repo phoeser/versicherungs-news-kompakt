@@ -1,0 +1,132 @@
+# Erfassung der Hunde-OP-Tarife für den AVB-Check.
+# Je Kriterium: (wert, fundstelle, hinweis) – wert None = offen. "?" am Ende = Zweitprüfung offen.
+# Beträge in €, Wartezeit in Tagen, unbegrenzt = 999999999, Eintrittsalter ohne Grenze = 999.
+# Zubuchbare Bausteine (gegen Mehrbeitrag) = False. Erzeugt daten/avb/tarife-tierop.json.
+import json, sys, os
+O = None
+U = 999999999
+def T(**k): return k
+NA = (O, None, "nicht angegeben")
+NG = "im Bedingungswerk nicht geregelt"
+
+def basis(**kw):
+    """Alle Kriterien offen, dann die angegebenen Werte setzen; Transparenz-Standard."""
+    kat = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "daten/avb/kriterien-tierop.json")))
+    k = {c["id"]: NA for c in kat["kriterien"]}
+    k["transparenz_ein_werk"] = (O, None, "AVB nicht gelesen")
+    k["transparenz_uebersicht"] = (O, None, "nicht geprüft")
+    k["transparenz_verstaendlich"] = ("mittel", None, None)
+    for i, v in kw.items():
+        if i not in k: sys.exit(f"unbekanntes Kriterium {i}")
+        k[i] = v
+    return k
+
+# ---- Tarife ----
+AGILA_SRC = dict(url="https://www.agila.de/images/pdf/Vertragswerke/2026-07-15_DE_AGILA_Vertragswerk_barrierefrei.pdf",
+                 dokument="AGILA Vertragswerk Deutschland (AHKV, Tarif OP-Schutz OPS 11/2025), Stand 15.07.2026", stand="2026-07", abgerufen="2026-12-18")
+def agila():
+    P = "AGILA AHKV/OPS 11/2025"
+    return basis(
+     vor_nachbehandlung=(True, P + " Tarif OPS", "Nachbehandlung inkl. physikalischer Therapie"),
+     diagnostik_bildgebung=(True, P + " Tarif OPS", "Diagnostik vor der OP"),
+     unterbringung_klinik=(True, P + " Tarif OPS", "stationäre Unterbringung"),
+     physiotherapie=(True, P + " Tarif OPS", "physikalische Therapie in der Nachbehandlung"),
+     kastration_medizinisch=(True, P + " Tarif OPS", "medizinisch notwendige Kastration"),
+     zahn_op=(False, P, "nur als Zusatzbaustein"),
+     notdienst=(False, P, NG),
+     ausland=(True, P + " AHKV", "vorübergehend bis 12 Monate"),
+     jahreshoechstleistung=(U, P + " Versicherungsschein", "unbegrenzt wählbar (beste Stufe)?"),
+     got_satz=(4, P + " Tarif OPS", "bis 4-facher GOT-Satz"),
+     wartezeit=(30, P + " AHKV", "1 Monat"),
+     eintrittsalter=(8, P + " AHKV", "Aufnahme bis 8 Jahre"),
+     erbkrankheiten=(False, P + " AHKV", "angeborene Krankheiten ausgeschlossen"),
+     keine_rasseausschluesse=(True, P, "keine Rasseliste"),
+     freie_tierarztwahl=(True, P, "freie Tierarzt- und Klinikwahl"),
+     kein_kuendigungsrecht_schaden=(True, P + " AHKV § 3 Abs. 4", "Verzicht auf Kündigung nach Schadenfall"),
+     transparenz_ein_werk=(True, P, "ein Vertragswerk"),
+    )
+
+DFVT_SRC = dict(url="https://www.deutsche-familienversicherung.de/fileadmin/media/pdf/produkte/tierkranken/versicherungsbedingungen.pdf",
+                dokument="DFV-TierkrankenSchutz, Versicherungsbedingungen (OP-Schutz), Stand 01.03.2025", stand="2025-03", abgerufen="2026-12-18")
+def dfvt():
+    P = "DFV TierkrankenSchutz 03/2025"
+    return basis(
+     vor_nachbehandlung=(True, P, "10 Tage vor, 30 Tage nach der OP"),
+     diagnostik_bildgebung=(True, P, "bildgebende Verfahren"),
+     unterbringung_klinik=(True, P, "Unterbringung und Verpflegung"),
+     physiotherapie=(True, P, "Physiotherapie in der Nachbehandlung"),
+     zahn_op=(True, P, "Zahnextraktion"),
+     notdienst=(False, P, NG),
+     ausland=(True, P, "Europa unbegrenzt, sonst 12 Monate"),
+     got_satz=(O, P, "bis zu den Höchstsätzen, Faktor nicht genannt"),
+     wartezeit=(30, P, "1 Monat"),
+     erbkrankheiten=(False, P, "HD/ED ausgeschlossen"),
+     keine_altersminderung=(True, P, "keine Leistungsminderung im Alter"),
+     kein_kuendigungsrecht_schaden=(False, P + " Ziff. 7.1", "Kündigung nach Versicherungsfall möglich"),
+     lebenslang=(False, P, "nicht lebenslang garantiert"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
+    )
+
+ALLT_SRC = dict(url="https://goa-cdeportale.allianz.de/MMS/--2/MMS--2338Z0.pdf.open.pdf",
+                dokument="Allianz Tierkrankenversicherung Hund, Leistungsübersicht OP-Schutz Basis/Smart/Komfort/Premium, MMS--2338Z0 (00) PDF.1.26", stand="2026-01", abgerufen="2026-12-18")
+ALLT_JHL = {"basis": 2500, "smart": 5000, "komfort": 10000, "premium": U}
+def allt(st):
+    P = "Allianz Leistungsübersicht MMS--2338Z0"
+    b = st == "basis"
+    return basis(
+     vor_nachbehandlung=(True, P, "bis 20 Tage" if st in ("basis", "smart") else "bis 30 Tage"),
+     diagnostik_bildgebung=(True, P, "Röntgen, MRT, CT"),
+     physiotherapie=(not b, P, "nicht versichert" if b else "begrenzt, innerhalb 60 Tagen nach OP"),
+     kastration_medizinisch=(not b, P, "nicht versichert" if b else "begrenzt"),
+     zahn_op=(not b, P, "nicht versichert" if b else "begrenzt"),
+     notdienst=(True, P, "Notdienstgebühr versichert"),
+     ausland=(True, P, "12 Monate weltweit"),
+     jahreshoechstleistung=(ALLT_JHL[st], P, "unbegrenzt" if st == "premium" else None),
+     got_satz=(4, P, "2- bis 4-fach, 4-fach im Notdienst?"),
+     selbstbeteiligung=(0, P, "ohne SB wählbar"),
+     wartezeit=(90, P, "3 Monate bei Krankheit, Unfall keine"),
+     erbkrankheiten=(not b, P, "nicht versichert" if b else "HD/ED/Patellaluxation begrenzt je Diagnose?"),
+     keine_rasseausschluesse=(True, P, "alle Rassen versicherbar"),
+     freie_tierarztwahl=(True, P, None),
+     direktabrechnung=(True, P, None),
+     kein_kuendigungsrecht_schaden=(True, P, "Kündigungsverzicht erst ab 4. Jahr, bis 20.000 €?"),
+     lebenslang=(True, P, "lebenslanger Schutz"),
+     transparenz_uebersicht=(True, P, "Leistungsübersicht je Tarif"),
+    )
+
+TARIFE = [
+ T(id="agila-hundeop-ops", gesellschaft="agila-haustier-ag", anbieter="AGILA", produkt="Hunde-OP-Schutz", tarif="OPS", stufe="komfort", quelle=AGILA_SRC, k=agila()),
+ T(id="dfv-hundeop", gesellschaft="dfv-deutsche-familienversicherung", anbieter="DFV", produkt="DFV-TierkrankenSchutz OP", tarif="OP-Schutz", stufe="komfort", quelle=DFVT_SRC, k=dfvt()),
+ T(id="allianz-hundeop-basis", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Hunde-OP-Versicherung", tarif="Basis", stufe="basis", quelle=ALLT_SRC, k=allt("basis")),
+ T(id="allianz-hundeop-smart", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Hunde-OP-Versicherung", tarif="Smart", stufe="komfort", quelle=ALLT_SRC, k=allt("smart")),
+ T(id="allianz-hundeop-komfort", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Hunde-OP-Versicherung", tarif="Komfort", stufe="komfort", quelle=ALLT_SRC, k=allt("komfort")),
+ T(id="allianz-hundeop-premium", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Hunde-OP-Versicherung", tarif="Premium", stufe="premium", quelle=ALLT_SRC, k=allt("premium")),
+]
+
+def wandle(k):
+    out = {}
+    for kid, (w, f, h) in k.items():
+        e = {}
+        if w == "entfaellt": e["entfaellt"] = True; w = None
+        e["wert"] = w
+        if f:
+            if f.endswith("?"): e["pruefen"] = True; f = f[:-1]
+            e["fundstelle"] = f
+        if h:
+            if h.endswith("?"): e["pruefen"] = True; h = h[:-1]
+            e["hinweis"] = h
+        out[kid] = e
+    return out
+
+root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+kat = json.load(open(os.path.join(root, "daten/avb/kriterien-tierop.json")))
+ids = {k["id"] for k in kat["kriterien"]}
+res = []
+for t in TARIFE:
+    miss = ids - set(t["k"]); extra = set(t["k"]) - ids
+    if miss or extra: sys.exit(f"{t['id']}: fehlt {miss} zuviel {extra}")
+    d = {k: v for k, v in t.items() if k != "k"}
+    d["sparte"] = "tierop"; d["kriterien"] = wandle(t["k"])
+    res.append(d)
+json.dump({"sparte": "tierop", "stand": "2026-12-18", "tarife": res}, open(os.path.join(root, "daten/avb/tarife-tierop.json"), "w"), ensure_ascii=False, indent=1)
+print(len(res), "Tarife")
