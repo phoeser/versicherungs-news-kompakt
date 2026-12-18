@@ -11,7 +11,7 @@
    "stufe": "basis",
    "quelle": {
     "url": "https://www.arcd.de/fileadmin/Dokumente/Versicherungen/Kfz-Versicherung/Tarifvergleich-Basis-Premium.pdf",
-    "dokument": "ARCD Kfz-Versicherung (Risikoträger SIGNAL IDUNA) Tarifvergleich Basis/Premium 4701412 Sep22",
+    "dokument": "ARCD Kfz-Versicherung (Risikoträger SIGNAL IDUNA) Tarifvergleich Basis/Premium 4701412 Sep22; AKB mit Kundeninformation Stand 01.01.2027 (huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_kfz.pdf)",
     "stand": "2022-10",
     "abgerufen": "2026-12-16"
    },
@@ -152,7 +152,7 @@
    "stufe": "premium",
    "quelle": {
     "url": "https://www.arcd.de/fileadmin/Dokumente/Versicherungen/Kfz-Versicherung/Tarifvergleich-Basis-Premium.pdf",
-    "dokument": "ARCD Kfz-Versicherung (Risikoträger SIGNAL IDUNA) Tarifvergleich Basis/Premium 4701412 Sep22",
+    "dokument": "ARCD Kfz-Versicherung (Risikoträger SIGNAL IDUNA) Tarifvergleich Basis/Premium 4701412 Sep22; AKB mit Kundeninformation Stand 01.01.2027 (huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_kfz.pdf)",
     "stand": "2022-10",
     "abgerufen": "2026-12-16"
    },
@@ -1617,8 +1617,8 @@
    "stufe": "komfort",
    "quelle": {
     "url": "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/kfz/huk-kfz-broschuere-ma1vpv-0825.pdf",
-    "dokument": "HUK-COBURG Autoversicherung Broschüre MA1VPV 08.25 (Classic, Kasko PLUS, Kasko SELECT)",
-    "stand": "2025-08",
+    "dokument": "HUK-COBURG Autoversicherung Broschüre MA1VPV 08.25 (Classic, Kasko PLUS, Kasko SELECT) und AKB mit Kundeninformation Stand 01.01.2027 (huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_kfz.pdf)",
+    "stand": "2027-01",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -1656,13 +1656,14 @@
      "hinweis": "Wallbox bis 5.000 €, Ladekabel Diebstahl"
     },
     "schluesselverlust": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.01.2027 A.2.5",
+     "hinweis": "Schlossaustausch nur nach Raub oder Einbruchdiebstahl der Schlüssel"
     },
     "gap": {
-     "wert": null,
-     "fundstelle": "Broschüre",
-     "hinweis": "Differenzkasko genannt, Zuordnung offen"
+     "wert": true,
+     "fundstelle": "AKB 01.01.2027 A.2.6",
+     "hinweis": "GAP-Deckung bei Leasing oder Finanzierung in der Vollkasko"
     },
     "mallorca": {
      "wert": true,
@@ -1697,13 +1698,14 @@
      "hinweis": "nur mit Kasko PLUS"
     },
     "marder": {
-     "wert": null,
-     "fundstelle": "Broschüre",
-     "hinweis": "Folgeschäden mitversichert, Summe nicht angegeben"
+     "wert": 999999999,
+     "fundstelle": "AKB 01.01.2027 A.2.2.5",
+     "hinweis": "Tierbiss inkl. Folgeschäden ohne Grenze; im Basis-Tarif ausgeschlossen"
     },
     "zubehoer": {
-     "wert": null,
-     "hinweis": "nur Sportgeräte bis 5.000 € angegeben"
+     "wert": 999999999,
+     "fundstelle": "AKB 01.01.2027 A.2.1.1/A.2.1.2",
+     "hinweis": "Fahrzeugteile und benanntes Zubehör ohne Wertgrenze"
     },
     "werkstattfrei": {
      "wert": true,
@@ -1711,16 +1713,20 @@
      "hinweis": "Werkstattbindung nur bei Kasko SELECT"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.01.2027 A.2.6",
+     "hinweis": "nur bei Beschädigung des Fahrzeugs oder Akkus"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.01.2027 A.2.9",
+     "pruefen": true,
+     "hinweis": "ausgeschlossen nur Rennen und Veranstaltungen mit Wettbewerbscharakter"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.01.2027 K",
+     "hinweis": "nur Beitragsnachberechnung, keine Leistungskürzung, keine Vertragsstrafe"
     },
     "rabattschutz": {
      "wert": false,
@@ -1733,20 +1739,23 @@
      "hinweis": "Baustein"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.01.2027",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.01.2027",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.01.2027 A.2.9",
+     "hinweis": "Kosten für Ersatzfahrzeug ausdrücklich nicht ersetzt"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "AKB mit Kasko PLUS Baustein (A.8) in einem Werk"
     },
     "transparenz_uebersicht": {
      "wert": false,
@@ -1766,8 +1775,8 @@
    "stufe": "premium",
    "quelle": {
     "url": "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/kfz/huk-kfz-broschuere-ma1vpv-0825.pdf",
-    "dokument": "HUK-COBURG Autoversicherung Broschüre MA1VPV 08.25 (Classic, Kasko PLUS, Kasko SELECT)",
-    "stand": "2025-08",
+    "dokument": "HUK-COBURG Autoversicherung Broschüre MA1VPV 08.25 (Classic, Kasko PLUS, Kasko SELECT) und AKB mit Kundeninformation Stand 01.01.2027 (huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_kfz.pdf)",
+    "stand": "2027-01",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -1805,13 +1814,14 @@
      "hinweis": "Wallbox bis 5.000 €, Ladekabel Diebstahl"
     },
     "schluesselverlust": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.01.2027 A.2.5",
+     "hinweis": "Schlossaustausch nur nach Raub oder Einbruchdiebstahl der Schlüssel"
     },
     "gap": {
-     "wert": null,
-     "fundstelle": "Broschüre",
-     "hinweis": "Differenzkasko genannt, Zuordnung offen"
+     "wert": true,
+     "fundstelle": "AKB 01.01.2027 A.2.6",
+     "hinweis": "GAP-Deckung bei Leasing oder Finanzierung in der Vollkasko"
     },
     "mallorca": {
      "wert": true,
@@ -1846,13 +1856,14 @@
      "fundstelle": "Broschüre"
     },
     "marder": {
-     "wert": null,
-     "fundstelle": "Broschüre",
-     "hinweis": "Folgeschäden mitversichert, Summe nicht angegeben"
+     "wert": 999999999,
+     "fundstelle": "AKB 01.01.2027 A.2.2.5",
+     "hinweis": "Tierbiss inkl. Folgeschäden ohne Grenze; im Basis-Tarif ausgeschlossen"
     },
     "zubehoer": {
-     "wert": null,
-     "hinweis": "nur Sportgeräte bis 5.000 € angegeben"
+     "wert": 999999999,
+     "fundstelle": "AKB 01.01.2027 A.2.1.1/A.2.1.2",
+     "hinweis": "Fahrzeugteile und benanntes Zubehör ohne Wertgrenze"
     },
     "werkstattfrei": {
      "wert": true,
@@ -1860,16 +1871,20 @@
      "hinweis": "Werkstattbindung nur bei Kasko SELECT"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.01.2027 A.2.6",
+     "hinweis": "nur bei Beschädigung des Fahrzeugs oder Akkus"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.01.2027 A.2.9",
+     "pruefen": true,
+     "hinweis": "ausgeschlossen nur Rennen und Veranstaltungen mit Wettbewerbscharakter"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB 01.01.2027 K",
+     "hinweis": "nur Beitragsnachberechnung, keine Leistungskürzung, keine Vertragsstrafe"
     },
     "rabattschutz": {
      "wert": false,
@@ -1882,20 +1897,23 @@
      "hinweis": "Baustein"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.01.2027",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.01.2027",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB 01.01.2027 A.2.9",
+     "hinweis": "Kosten für Ersatzfahrzeug ausdrücklich nicht ersetzt"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "AKB mit Kasko PLUS Baustein (A.8) in einem Werk"
     },
     "transparenz_uebersicht": {
      "wert": false,
@@ -2334,7 +2352,7 @@
    "stufe": "basis",
    "quelle": {
     "url": "https://www.cosmosdirekt.de/autoversicherung/",
-    "dokument": "CosmosDirekt Autoversicherung Basis/Comfort: Leistungstabelle auf cosmosdirekt.de",
+    "dokument": "CosmosDirekt Autoversicherung Basis/Comfort: Leistungstabelle auf cosmosdirekt.de; AKB VWK 844 (09.26, cosmosdirekt.de/resource/blob/753182/…/VWK_844_KFZ_Bedingungen_AKB_0926.pdf)",
     "stand": "2026",
     "abgerufen": "2026-12-16"
    },
@@ -2365,9 +2383,9 @@
      "hinweis": "Rundum-Schutz für den Antriebs-Akku"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "fundstelle": "Leistungstabelle",
-     "hinweis": "Zusatzleistungen für E-Autos, nicht einzeln aufgeführt"
+     "wert": true,
+     "fundstelle": "AKB VWK 844 (09.26) A.2.1.2",
+     "hinweis": "Ladekabel, fest installierte Ladestation/Wallbox und Induktionsladeplatte mitversichert"
     },
     "schluesselverlust": {
      "wert": true,
@@ -2383,8 +2401,9 @@
      "fundstelle": "Leistungstabelle"
     },
     "auslandsschadenschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB VWK 844 (09.26) A.6",
+     "hinweis": "Auslandsschadenschutz-Versicherung im Bedingungswerk, ohne Vereinbarungsvorbehalt"
     },
     "eigenschaden": {
      "wert": false,
@@ -2419,20 +2438,24 @@
      "hinweis": "Sonderausstattung bis Wiederbeschaffungswert"
     },
     "werkstattfrei": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB VWK 844 (09.26) A.2.7",
+     "hinweis": "Werkstattbindung nur wenn vereinbart (A.2.8)"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB VWK 844 (09.26) A.2.7.2",
+     "hinweis": "nur bei Beschädigung, innerhalb der Obergrenze"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB VWK 844 (09.26) A.2.9",
+     "hinweis": "ausgeschlossen nur Veranstaltungen, bei denen es auf Höchstgeschwindigkeit ankommt"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB VWK 844 (09.26) K.4.3/K.4.4",
+     "hinweis": "Beitragsnachberechnung, keine Leistungskürzung; Vertragsstrafe nur bei Vorsatz"
     },
     "rabattschutz": {
      "wert": false,
@@ -2445,20 +2468,23 @@
      "hinweis": "Baustein"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB VWK 844 (09.26) ",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB VWK 844 (09.26) ",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB VWK 844 (09.26) ",
+     "hinweis": "kein Mietwagen nach Kaskoschaden geregelt"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "AKB mit Basis- und Comfort-Schutz in einem Werk"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -2478,7 +2504,7 @@
    "stufe": "premium",
    "quelle": {
     "url": "https://www.cosmosdirekt.de/autoversicherung/",
-    "dokument": "CosmosDirekt Autoversicherung Basis/Comfort: Leistungstabelle auf cosmosdirekt.de",
+    "dokument": "CosmosDirekt Autoversicherung Basis/Comfort: Leistungstabelle auf cosmosdirekt.de; AKB VWK 844 (09.26, cosmosdirekt.de/resource/blob/753182/…/VWK_844_KFZ_Bedingungen_AKB_0926.pdf)",
     "stand": "2026",
     "abgerufen": "2026-12-16"
    },
@@ -2510,9 +2536,9 @@
      "hinweis": "Rundum-Schutz für den Antriebs-Akku"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "fundstelle": "Leistungstabelle",
-     "hinweis": "Zusatzleistungen für E-Autos, nicht einzeln aufgeführt"
+     "wert": true,
+     "fundstelle": "AKB VWK 844 (09.26) A.2.1.2",
+     "hinweis": "Ladekabel, fest installierte Ladestation/Wallbox und Induktionsladeplatte mitversichert"
     },
     "schluesselverlust": {
      "wert": true,
@@ -2528,8 +2554,9 @@
      "fundstelle": "Leistungstabelle"
     },
     "auslandsschadenschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB VWK 844 (09.26) A.6",
+     "hinweis": "Auslandsschadenschutz-Versicherung im Bedingungswerk, ohne Vereinbarungsvorbehalt"
     },
     "eigenschaden": {
      "wert": true,
@@ -2564,20 +2591,24 @@
      "hinweis": "Sonderausstattung bis Wiederbeschaffungswert"
     },
     "werkstattfrei": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB VWK 844 (09.26) A.2.7",
+     "hinweis": "Werkstattbindung nur wenn vereinbart (A.2.8)"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB VWK 844 (09.26) A.2.7.2",
+     "hinweis": "nur bei Beschädigung, innerhalb der Obergrenze"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB VWK 844 (09.26) A.2.9",
+     "hinweis": "ausgeschlossen nur Veranstaltungen, bei denen es auf Höchstgeschwindigkeit ankommt"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB VWK 844 (09.26) K.4.3/K.4.4",
+     "hinweis": "Beitragsnachberechnung, keine Leistungskürzung; Vertragsstrafe nur bei Vorsatz"
     },
     "rabattschutz": {
      "wert": false,
@@ -2590,20 +2621,23 @@
      "hinweis": "Baustein"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB VWK 844 (09.26) ",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB VWK 844 (09.26) ",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB VWK 844 (09.26) ",
+     "hinweis": "kein Mietwagen nach Kaskoschaden geregelt"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "AKB mit Basis- und Comfort-Schutz in einem Werk"
     },
     "transparenz_uebersicht": {
      "wert": true,

@@ -10,7 +10,7 @@ EF = ("entfaellt", None, None)
 U = 999999999
 
 ARCD_SRC = dict(url="https://www.arcd.de/fileadmin/Dokumente/Versicherungen/Kfz-Versicherung/Tarifvergleich-Basis-Premium.pdf",
-                dokument="ARCD Kfz-Versicherung (Risikoträger SIGNAL IDUNA) Tarifvergleich Basis/Premium 4701412 Sep22", stand="2022-10", abgerufen="2026-12-16")
+                dokument="ARCD Kfz-Versicherung (Risikoträger SIGNAL IDUNA) Tarifvergleich Basis/Premium 4701412 Sep22; AKB mit Kundeninformation Stand 01.01.2027 (huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_kfz.pdf)", stand="2022-10", abgerufen="2026-12-16")
 def arcd(p):
     L = lambda a, b: b if p else a
     return {
@@ -158,7 +158,7 @@ def adack(st):
     }
 
 HUKK_SRC = dict(url="https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/kfz/huk-kfz-broschuere-ma1vpv-0825.pdf",
-                dokument="HUK-COBURG Autoversicherung Broschüre MA1VPV 08.25 (Classic, Kasko PLUS, Kasko SELECT)", stand="2025-08", abgerufen="2026-12-16")
+                dokument="HUK-COBURG Autoversicherung Broschüre MA1VPV 08.25 (Classic, Kasko PLUS, Kasko SELECT) und AKB mit Kundeninformation Stand 01.01.2027 (huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_kfz.pdf)", stand="2027-01", abgerufen="2026-12-16")
 def hukk(p):
     L = lambda a, b: b if p else a
     return {
@@ -168,8 +168,8 @@ def hukk(p):
      "kurzschluss_folge": (True, "Broschüre", None),
      "akku_allgefahren": (True, "Broschüre", "Vollkasko bis 20.000 €, ohne Altersabzug"),
      "ladekabel_wallbox": (True, "Broschüre", "Wallbox bis 5.000 €, Ladekabel Diebstahl"),
-     "schluesselverlust": (O, None, "nicht angegeben"),
-     "gap": (O, "Broschüre", "Differenzkasko genannt, Zuordnung offen"),
+     "schluesselverlust": (False, "AKB 01.01.2027 A.2.5", "Schlossaustausch nur nach Raub oder Einbruchdiebstahl der Schlüssel"),
+     "gap": (True, "AKB 01.01.2027 A.2.6", "GAP-Deckung bei Leasing oder Finanzierung in der Vollkasko"),
      "mallorca": (True, "Broschüre", None),
      "auslandsschadenschutz": (False, "Broschüre", "Baustein"),
      "eigenschaden": (p, "Broschüre", L(None, "Kasko PLUS bis 100.000 €/Jahr")),
@@ -177,18 +177,18 @@ def hukk(p):
      "deckungssumme": (100, "Broschüre", "Personenschäden max. 15 Mio. €"),
      "neuwert": (L(24, 36), "Broschüre", None),
      "kaufpreis": (L(0, 36), "Broschüre", L("nur mit Kasko PLUS", None)),
-     "marder": (O, "Broschüre", "Folgeschäden mitversichert, Summe nicht angegeben"),
-     "zubehoer": (O, None, "nur Sportgeräte bis 5.000 € angegeben"),
+     "marder": (U, "AKB 01.01.2027 A.2.2.5", "Tierbiss inkl. Folgeschäden ohne Grenze; im Basis-Tarif ausgeschlossen"),
+     "zubehoer": (U, "AKB 01.01.2027 A.2.1.1/A.2.1.2", "Fahrzeugteile und benanntes Zubehör ohne Wertgrenze"),
      "werkstattfrei": (True, "Broschüre", "Werkstattbindung nur bei Kasko SELECT"),
-     "abschlepp_verzicht": (O, None, "nicht angegeben"),
-     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
-     "fremdfahrer": (O, None, "nicht angegeben"),
+     "abschlepp_verzicht": (False, "AKB 01.01.2027 A.2.6", "nur bei Beschädigung des Fahrzeugs oder Akkus"),
+     "fahrsicherheitstraining": (True, "AKB 01.01.2027 A.2.9", "ausgeschlossen nur Rennen und Veranstaltungen mit Wettbewerbscharakter?"),
+     "fremdfahrer": (True, "AKB 01.01.2027 K", "nur Beitragsnachberechnung, keine Leistungskürzung, keine Vertragsstrafe"),
      "rabattschutz": (False, "Broschüre", "Baustein ab SF 4"),
      "schutzbrief": (False, "Broschüre", "Baustein"),
-     "innovationsklausel": (O, None, "nicht angegeben"),
-     "besserstellung": (O, None, "nicht angegeben"),
-     "ersatzfahrzeug": (O, None, "nicht angegeben"),
-     "transparenz_ein_werk": (O, None, "AKB nicht gelesen"),
+     "innovationsklausel": (False, "AKB 01.01.2027", NG),
+     "besserstellung": (False, "AKB 01.01.2027", NG),
+     "ersatzfahrzeug": (False, "AKB 01.01.2027 A.2.9", "Kosten für Ersatzfahrzeug ausdrücklich nicht ersetzt"),
+     "transparenz_ein_werk": (True, None, "AKB mit Kasko PLUS Baustein (A.8) in einem Werk"),
      "transparenz_uebersicht": (False, None, "keine Tarifmatrix"),
      "transparenz_verstaendlich": ("mittel", None, None),
     }
@@ -231,7 +231,7 @@ def hmk(st):
     }
 
 COS_SRC = dict(url="https://www.cosmosdirekt.de/autoversicherung/",
-               dokument="CosmosDirekt Autoversicherung Basis/Comfort: Leistungstabelle auf cosmosdirekt.de", stand="2026", abgerufen="2026-12-16")
+               dokument="CosmosDirekt Autoversicherung Basis/Comfort: Leistungstabelle auf cosmosdirekt.de; AKB VWK 844 (09.26, cosmosdirekt.de/resource/blob/753182/…/VWK_844_KFZ_Bedingungen_AKB_0926.pdf)", stand="2026", abgerufen="2026-12-16")
 def cos(c):
     L = lambda a, b: b if c else a
     return {
@@ -240,11 +240,11 @@ def cos(c):
      "elementar_erweitert": (c, "Leistungstabelle", L(None, "Dachlawinen, Erdbeben, Vulkanausbruch")),
      "kurzschluss_folge": (True, "Leistungstabelle", "Kabelschäden inkl. Folgeschäden"),
      "akku_allgefahren": (True, "Leistungstabelle", "Rundum-Schutz für den Antriebs-Akku"),
-     "ladekabel_wallbox": (O, "Leistungstabelle", "Zusatzleistungen für E-Autos, nicht einzeln aufgeführt"),
+     "ladekabel_wallbox": (True, "AKB VWK 844 (09.26) A.2.1.2", "Ladekabel, fest installierte Ladestation/Wallbox und Induktionsladeplatte mitversichert"),
      "schluesselverlust": (True, "Leistungstabelle", "Entwendung der Fahrzeugschlüssel"),
      "gap": (c, "Leistungstabelle", None),
      "mallorca": (True, "Leistungstabelle", None),
-     "auslandsschadenschutz": (O, None, "nicht angegeben"),
+     "auslandsschadenschutz": (True, "AKB VWK 844 (09.26) A.6", "Auslandsschadenschutz-Versicherung im Bedingungswerk, ohne Vereinbarungsvorbehalt"),
      "eigenschaden": (c, "Leistungstabelle", None),
      "fahrerschutz": (False, "Leistungstabelle", "Baustein"),
      "deckungssumme": (100, "Leistungstabelle", "Personenschäden max. 15 Mio. €"),
@@ -252,16 +252,16 @@ def cos(c):
      "kaufpreis": (L(12, 24), "Leistungstabelle", None),
      "marder": (L(5000, U), "Leistungstabelle", L("Folgeschäden bis 5.000 €", "Folgeschäden unbegrenzt")),
      "zubehoer": (U, "Leistungstabelle", "Sonderausstattung bis Wiederbeschaffungswert"),
-     "werkstattfrei": (O, None, "nicht angegeben"),
-     "abschlepp_verzicht": (O, None, "nicht angegeben"),
-     "fahrsicherheitstraining": (O, None, "nicht angegeben"),
-     "fremdfahrer": (O, None, "nicht angegeben"),
+     "werkstattfrei": (True, "AKB VWK 844 (09.26) A.2.7", "Werkstattbindung nur wenn vereinbart (A.2.8)"),
+     "abschlepp_verzicht": (False, "AKB VWK 844 (09.26) A.2.7.2", "nur bei Beschädigung, innerhalb der Obergrenze"),
+     "fahrsicherheitstraining": (True, "AKB VWK 844 (09.26) A.2.9", "ausgeschlossen nur Veranstaltungen, bei denen es auf Höchstgeschwindigkeit ankommt"),
+     "fremdfahrer": (True, "AKB VWK 844 (09.26) K.4.3/K.4.4", "Beitragsnachberechnung, keine Leistungskürzung; Vertragsstrafe nur bei Vorsatz"),
      "rabattschutz": (False, "Leistungstabelle", "Baustein"),
      "schutzbrief": (False, "Leistungstabelle", "Baustein"),
-     "innovationsklausel": (O, None, "nicht angegeben"),
-     "besserstellung": (O, None, "nicht angegeben"),
-     "ersatzfahrzeug": (O, None, "nicht angegeben"),
-     "transparenz_ein_werk": (O, None, "AKB nicht gelesen"),
+     "innovationsklausel": (False, "AKB VWK 844 (09.26) ", NG),
+     "besserstellung": (False, "AKB VWK 844 (09.26) ", NG),
+     "ersatzfahrzeug": (False, "AKB VWK 844 (09.26) ", "kein Mietwagen nach Kaskoschaden geregelt"),
+     "transparenz_ein_werk": (True, None, "AKB mit Basis- und Comfort-Schutz in einem Werk"),
      "transparenz_uebersicht": (True, None, "Leistungstabelle auf cosmosdirekt.de"),
      "transparenz_verstaendlich": ("mittel", None, None),
     }
