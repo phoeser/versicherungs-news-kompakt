@@ -2005,8 +2005,8 @@
    "stufe": "basis",
    "quelle": {
     "url": "https://www.hansemerkur.de/kfz-versicherung",
-    "dokument": "HanseMerkur Kfz-Versicherung Drive Smart/Easy/Best: Leistungstabelle auf hansemerkur.de",
-    "stand": "2026",
+    "dokument": "HanseMerkur Kfz-Versicherung Drive Smart/Easy/Best: Leistungstabelle auf hansemerkur.de und Kundeninformation Drive Pkw August 2026 je Tarif (AK 010/011/012, hansemerkur.de/resource/blob/35658…/ak-010-kundeninformation-drive-smart-data.pdf)",
+    "stand": "2026-08",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -2021,9 +2021,9 @@
      "hinweis": "Tiere aller Art"
     },
     "elementar_erweitert": {
-     "wert": null,
-     "pruefen": true,
-     "hinweis": "nur Sturm, Hagel, Blitz, Überschwemmung genannt"
+     "wert": true,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 2",
+     "hinweis": "Lawinen, Erdbeben, Erdsenkung, Erdrutsch, Vulkanausbruch"
     },
     "kurzschluss_folge": {
      "wert": true,
@@ -2052,8 +2052,9 @@
      "fundstelle": "Leistungstabelle"
     },
     "auslandsschadenschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "Ausland-Schadenschutz als Baustein, nur wenn vereinbart"
     },
     "eigenschaden": {
      "wert": true,
@@ -2061,8 +2062,9 @@
      "hinweis": "bis 50.000 €"
     },
     "fahrerschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "Fahrerschutz als Baustein, nur wenn vereinbart"
     },
     "deckungssumme": {
      "wert": 100,
@@ -2086,44 +2088,53 @@
      "fundstelle": "Leistungstabelle"
     },
     "werkstattfrei": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "Werkstattbindung bei Kasko verpflichtend"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "nur bei Beschädigung des Fahrzeugs"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "Fahrsicherheitstrainings ausdrücklich versichert, Rennstrecken sonst ausgeschlossen"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Kundeninformation Drive 08.2026 Beitragsmerkmale (8)/(9)",
+     "hinweis": "Beitragsnachberechnung; Vertragsstrafe nur bei Vorsatz"
     },
     "rabattschutz": {
-     "wert": null,
-     "hinweis": "nur Schadenrückkauf bis 1.500 €"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "Rabattschutz als Baustein, nur wenn vereinbart"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "Schutzbrief als Baustein, nur wenn vereinbart"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "Mietfahrzeugkosten nicht ersetzt; nur Überführung/Zulassung"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "je Tarif eine vollständige Kundeninformation"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -2143,8 +2154,8 @@
    "stufe": "komfort",
    "quelle": {
     "url": "https://www.hansemerkur.de/kfz-versicherung",
-    "dokument": "HanseMerkur Kfz-Versicherung Drive Smart/Easy/Best: Leistungstabelle auf hansemerkur.de",
-    "stand": "2026",
+    "dokument": "HanseMerkur Kfz-Versicherung Drive Smart/Easy/Best: Leistungstabelle auf hansemerkur.de und Kundeninformation Drive Pkw August 2026 je Tarif (AK 010/011/012, hansemerkur.de/resource/blob/35658…/ak-010-kundeninformation-drive-smart-data.pdf)",
+    "stand": "2026-08",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -2159,9 +2170,9 @@
      "hinweis": "Tiere aller Art"
     },
     "elementar_erweitert": {
-     "wert": null,
-     "pruefen": true,
-     "hinweis": "nur Sturm, Hagel, Blitz, Überschwemmung genannt"
+     "wert": true,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 2",
+     "hinweis": "Lawinen, Erdbeben, Erdsenkung, Erdrutsch, Vulkanausbruch"
     },
     "kurzschluss_folge": {
      "wert": true,
@@ -2192,8 +2203,9 @@
      "fundstelle": "Leistungstabelle"
     },
     "auslandsschadenschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "Ausland-Schadenschutz als Baustein, nur wenn vereinbart"
     },
     "eigenschaden": {
      "wert": true,
@@ -2201,8 +2213,9 @@
      "hinweis": "bis 100.000 €"
     },
     "fahrerschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "Fahrerschutz als Baustein, nur wenn vereinbart"
     },
     "deckungssumme": {
      "wert": 100,
@@ -2227,44 +2240,53 @@
      "hinweis": "bis Neuwert"
     },
     "werkstattfrei": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "freie Werkstattwahl, Werkstattbonus wählbar"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "nur bei Beschädigung des Fahrzeugs"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "Fahrsicherheitstrainings ausdrücklich versichert, Rennstrecken sonst ausgeschlossen"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Kundeninformation Drive 08.2026 Beitragsmerkmale (8)/(9)",
+     "hinweis": "Beitragsnachberechnung; Vertragsstrafe nur bei Vorsatz"
     },
     "rabattschutz": {
-     "wert": null,
-     "hinweis": "nur Schadenrückkauf bis 1.500 €"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "Rabattschutz als Baustein, nur wenn vereinbart"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "Schutzbrief als Baustein, nur wenn vereinbart"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "Mietfahrzeugkosten nicht ersetzt; nur Überführung/Zulassung"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "je Tarif eine vollständige Kundeninformation"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -2284,8 +2306,8 @@
    "stufe": "premium",
    "quelle": {
     "url": "https://www.hansemerkur.de/kfz-versicherung",
-    "dokument": "HanseMerkur Kfz-Versicherung Drive Smart/Easy/Best: Leistungstabelle auf hansemerkur.de",
-    "stand": "2026",
+    "dokument": "HanseMerkur Kfz-Versicherung Drive Smart/Easy/Best: Leistungstabelle auf hansemerkur.de und Kundeninformation Drive Pkw August 2026 je Tarif (AK 010/011/012, hansemerkur.de/resource/blob/35658…/ak-010-kundeninformation-drive-smart-data.pdf)",
+    "stand": "2026-08",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -2300,9 +2322,9 @@
      "hinweis": "Tiere aller Art"
     },
     "elementar_erweitert": {
-     "wert": null,
-     "pruefen": true,
-     "hinweis": "nur Sturm, Hagel, Blitz, Überschwemmung genannt"
+     "wert": true,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 2",
+     "hinweis": "Lawinen, Erdbeben, Erdsenkung, Erdrutsch, Vulkanausbruch"
     },
     "kurzschluss_folge": {
      "wert": true,
@@ -2332,8 +2354,9 @@
      "fundstelle": "Leistungstabelle"
     },
     "auslandsschadenschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "Ausland-Schadenschutz als Baustein, nur wenn vereinbart"
     },
     "eigenschaden": {
      "wert": true,
@@ -2341,8 +2364,9 @@
      "hinweis": "bis 100.000 €"
     },
     "fahrerschutz": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "Fahrerschutz als Baustein, nur wenn vereinbart"
     },
     "deckungssumme": {
      "wert": 100,
@@ -2367,44 +2391,53 @@
      "hinweis": "bis Neuwert"
     },
     "werkstattfrei": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "freie Werkstattwahl, Werkstattbonus wählbar"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "nur bei Beschädigung des Fahrzeugs"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "Fahrsicherheitstrainings ausdrücklich versichert, Rennstrecken sonst ausgeschlossen"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Kundeninformation Drive 08.2026 Beitragsmerkmale (8)/(9)",
+     "hinweis": "Beitragsnachberechnung; Vertragsstrafe nur bei Vorsatz"
     },
     "rabattschutz": {
-     "wert": null,
-     "hinweis": "nur Schadenrückkauf bis 1.500 €"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "Rabattschutz als Baustein, nur wenn vereinbart"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026 § 1",
+     "hinweis": "Schutzbrief als Baustein, nur wenn vereinbart"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Kundeninformation Drive 08.2026",
+     "hinweis": "Mietfahrzeugkosten nicht ersetzt; nur Überführung/Zulassung"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "je Tarif eine vollständige Kundeninformation"
     },
     "transparenz_uebersicht": {
      "wert": true,
