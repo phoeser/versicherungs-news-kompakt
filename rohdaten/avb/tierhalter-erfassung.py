@@ -441,7 +441,45 @@ def azt(st):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+ARS_SRC = dict(url="https://www.adam-riese.de/downloads/AVB_HHV_Besser.pdf",
+               dokument="Adam Riese AVB HHV 2025 (Stand 01.10.2025, Version 2.0), Tarife Besser und Riesig (AVB_HHV_Riesig.pdf)", stand="2025-10", abgerufen="2026-12-18")
+def ars(r):
+    L = lambda a, b: b if r else a
+    return {
+     "mietsach_immobilie": (True, "A1-6.3.1", "Wohnräume, Ferienunterkünfte, Hotels"),
+     "mietsach_beweglich": (True, "A1-6.3.3", L("bis 200.000 €", "bis zur Versicherungssumme")),
+     "fremdhueter": (True, "A1-2.1", "nicht gewerbsmäßige Hüter; Schäden am Hüter nicht geregelt"),
+     "welpen": (True, "A1-6.10", L("bis 12 Monate", "bis 18 Monate")),
+     "deckschaden_ungewollt": (True, "A1-6.8", None),
+     "deckschaden_gewollt": (True, "A1-6.8", None),
+     "flurschaden": (True, "A1-6.1", None),
+     "leinenzwang": (True, "A1-6.12", "auch ohne Leine und Maulkorb"),
+     "hundesport": (True, "A1-6.7", "Veranstaltungen, Hundeschule, Rennen"),
+     "forderungsausfall": (True, "A3", L("bis 500.000 €, ohne Mindestschaden", "bis 1 Mio. €, ohne Mindestschaden")),
+     "allmaehlichkeit": (True, "A1-6.16" if not r else "AVB HHV 2025", None if not r else "wie Tarif Besser?"),
+     "gefaelligkeit": (False, None, NG),
+     "tierarzt_fremd": (False, None, "nur eigener Hund nach Biss: " + L("bis 1.500 €", "bis 10.000 €")),
+     "deckungssumme": (O, None, "Versicherungssumme laut Versicherungsschein"),
+     "mietsach_summe": (U, "A1-6.3.1", "keine eigene Grenze, bis zur Versicherungssumme"),
+     "ausland": (L(60, 999), "A1-6.5", L("EU/EFTA unbegrenzt, weltweit 5 Jahre", "weltweit unbegrenzt")),
+     "selbstbeteiligung": (0, "A1-5.4", "nur wenn besonders vereinbart"),
+     "listenhunde": (False, None, NG),
+     "vorsatz_dritter": (O, None, None),
+     "haftung_angehoerige": (False, "A1-7.3, 7.4", "Ansprüche Angehöriger im Haushalt ausgeschlossen"),
+     "nutztier": (True, "A1-6.9", "Therapie-, Assistenz-, Rettungs- und Suchhunde im Ehrenamt"),
+     "innovationsklausel": (True, L("A1-6.18", "A1-6.23"), None),
+     "besserstellung": (True, L("A1-6.17, 6.19", "A1-6.20–6.22"), L("Arbeitskreis Beratungsprozesse, Abweichung von GDV nur zum Vorteil", "Best-Leistungs- und Besitzstandsgarantie")),
+     "kuendigungsverzicht": (True, "C-2.2.1", "Kündigungsrecht nach Schadenfall nur für den Kunden"),
+     "vorsorge": (True, "A1-9", None),
+     "mehrere_hunde": (False, "B-4", "Anzahl Hunde nur Tarifmerkmal, kein Rabatt geregelt"),
+     "transparenz_ein_werk": (True, None, "ein Bedingungswerk AVB HHV 2025"),
+     "transparenz_uebersicht": (False, None, "keine Summentabelle"),
+     "transparenz_verstaendlich": ("gut", None, "Du-Ansprache, klare Gliederung"),
+    }
+
 TARIFE = [
+ T(id="adam-riese-tierhalter-besser", gesellschaft="wurttembergische-versicherung", anbieter="Adam Riese", produkt="Hundehalterhaftpflicht", tarif="Besser", stufe="komfort", quelle=ARS_SRC, k=ars(False)),
+ T(id="adam-riese-tierhalter-riesig", gesellschaft="wurttembergische-versicherung", anbieter="Adam Riese", produkt="Hundehalterhaftpflicht", tarif="Riesig", stufe="premium", quelle=dict(ARS_SRC, url="https://www.adam-riese.de/downloads/AVB_HHV_Riesig.pdf"), k=ars(True)),
  T(id="alte-leipziger-tierhalter-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al(False)),
  T(id="alte-leipziger-tierhalter-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Hundehalterhaftpflicht", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al(True)),
  T(id="hansemerkur-tierhalter-komfort", gesellschaft="hansemerkur-allgemeine", anbieter="HanseMerkur", produkt="Hundehalter-Haftpflicht", tarif="Komfort", stufe="komfort", quelle=HM_SRC, k=hm(False)),
