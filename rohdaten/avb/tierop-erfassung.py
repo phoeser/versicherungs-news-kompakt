@@ -94,6 +94,30 @@ def allt(st):
      transparenz_uebersicht=(True, P, "Leistungsübersicht je Tarif"),
     )
 
+UELT_SRC = dict(url="https://www.uelzener.de/formulare/download/a4ebc09b-2c29-4bd9-ac16-da6306a8c86d",
+                dokument="Uelzener Hunde-OP-Versicherung PREMIUM, Versicherungsbedingungen DOC-360_0625_V02_UA, gültig ab 29.03.2025", stand="2025-03", abgerufen="2026-12-18")
+def uelt():
+    P = "Uelzener AVB Hunde-OP PREMIUM"
+    return basis(
+     vor_nachbehandlung=(True, P + " Ziff. 2.2, 5.8", "2 Untersuchungstage vor, 14 Tage nach der OP"),
+     diagnostik_bildgebung=(True, P + " Ziff. 5.1", "Röntgen, MRT, CT, Ultraschall, Labor"),
+     unterbringung_klinik=(True, P + " Ziff. 5.8", "Unterbringung und Verpflegung"),
+     physiotherapie=(False, P + " Ziff. 2.2, 3", "nur mit Reha-Baustein"),
+     kastration_medizinisch=(True, P + " Ziff. 2.2", "nach 6 Monaten Wartezeit"),
+     zahn_op=(False, P + " Ziff. 2.2", "nur mit Zahnzusatz-Baustein"),
+     notdienst=(True, P + " Ziff. 2.2", "tierärztlicher Notdienst"),
+     ausland=(True, P + " Ziff. 4", "bis 12 Monate, max. nach deutscher GOT"),
+     jahreshoechstleistung=(3000, P + " Ziff. 1.2", "3.000 € je Versicherungsjahr"),
+     got_satz=(4, P + " Ziff. 2.1", "Leistung unabhängig vom GOT-Satz?"),
+     selbstbeteiligung=(0, P + " Ziff. 1.3", "150 € nur bei Abschluss ab 6 Jahren"),
+     wartezeit=(30, P + " Ziff. 1.5", "30 Tage"),
+     eintrittsalter=(999, P + " Ziff. 1.1", "keine Höchstgrenze genannt?"),
+     erbkrankheiten=(False, P + " Ziff. 3", "nur mit Sonder-OP-Baustein"),
+     keine_sonderwartezeit=(False, P + " Ziff. 1.5", "1 Jahr für Sonder-OP und angeborene Fehlentwicklungen"),
+     keine_rasseausschluesse=(True, P + " Ziff. 5.9", "keine Rasseliste"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
+    )
+
 TARIFE = [
  T(id="agila-hundeop-ops", gesellschaft="agila-haustier-ag", anbieter="AGILA", produkt="Hunde-OP-Schutz", tarif="OPS", stufe="komfort", quelle=AGILA_SRC, k=agila()),
  T(id="dfv-hundeop", gesellschaft="dfv-deutsche-familienversicherung", anbieter="DFV", produkt="DFV-TierkrankenSchutz OP", tarif="OP-Schutz", stufe="komfort", quelle=DFVT_SRC, k=dfvt()),
@@ -101,6 +125,7 @@ TARIFE = [
  T(id="allianz-hundeop-smart", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Hunde-OP-Versicherung", tarif="Smart", stufe="komfort", quelle=ALLT_SRC, k=allt("smart")),
  T(id="allianz-hundeop-komfort", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Hunde-OP-Versicherung", tarif="Komfort", stufe="komfort", quelle=ALLT_SRC, k=allt("komfort")),
  T(id="allianz-hundeop-premium", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Hunde-OP-Versicherung", tarif="Premium", stufe="premium", quelle=ALLT_SRC, k=allt("premium")),
+ T(id="uelzener-hundeop-premium", gesellschaft="uelzener-allgemeine-versicherung", anbieter="Uelzener", produkt="Hunde-OP-Versicherung", tarif="PREMIUM", stufe="komfort", quelle=UELT_SRC, k=uelt()),
 ]
 
 def wandle(k):
