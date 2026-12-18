@@ -1171,8 +1171,8 @@
    "stufe": "basis",
    "quelle": {
     "url": "https://www.adac.de/produkte/versicherungen/autoversicherung/tarife-und-leistungen/",
-    "dokument": "ADAC Autoversicherung Basis/Komfort/Premium: Leistungstabellen auf adac.de",
-    "stand": "2026",
+    "dokument": "ADAC Autoversicherung Basis/Komfort/Premium: Leistungstabellen auf adac.de und Versicherungsbedingungen AAV--0001/06 09.2026 je Tarif (adac.de/-/media/pdf/versicherungen/autoversicherung/adac-autoversicherungproduktmodell<tarif>.pdf)",
+    "stand": "2026-09",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -1204,8 +1204,9 @@
      "hinweis": "Elektro-Hybrid-Leistungen"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "hinweis": "nicht einzeln angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.1.1 (1) e",
+     "hinweis": "Ladekabel und mobile Ladestation mitversichert, fest installierte Wallbox nicht genannt"
     },
     "schluesselverlust": {
      "wert": true,
@@ -1250,13 +1251,14 @@
      "fundstelle": "Leistungstabelle"
     },
     "marder": {
-     "wert": null,
-     "fundstelle": "Leistungstabelle",
-     "hinweis": "Tierbiss zzgl. Folgeschäden, Summe nicht angegeben"
+     "wert": 999999999,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.2.5",
+     "hinweis": "Tierbiss inkl. Folgeschäden ohne Summengrenze"
     },
     "zubehoer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 20000,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.1.1 (2)",
+     "hinweis": "Tuning/Sonderlackierung bis 20.000 € Gesamtneuwert ohne Zuschlag"
     },
     "werkstattfrei": {
      "wert": true,
@@ -1264,16 +1266,19 @@
      "hinweis": "Werkstattbonus optional"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.6.3",
+     "hinweis": "nur bei Beschädigung oder Totalschaden"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.2",
+     "hinweis": "Fahrsicherheitstrainings nach DVR-Richtlinien versichert"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) B.8/C.13.3",
+     "hinweis": "Beitragsnachberechnung; Vertragsstrafe nur bei Vorsatz"
     },
     "rabattschutz": {
      "wert": false,
@@ -1281,24 +1286,28 @@
      "hinweis": "nicht buchbar"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026)",
+     "hinweis": "kein Schutzbrief im Bedingungswerk; ADAC-Mitgliedschaft separat"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) C.3",
+     "hinweis": "Update-Garantie: Verbesserungen neuer Bedingungen gelten im Schadenfall automatisch"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026)",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.6.1 (4)",
+     "hinweis": "nur Zulassungs-/Verwaltungskosten bis 200 €, kein Mietwagen"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "je Tarif ein vollständiges Bedingungswerk"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -1319,8 +1328,8 @@
    "stufe": "komfort",
    "quelle": {
     "url": "https://www.adac.de/produkte/versicherungen/autoversicherung/tarife-und-leistungen/",
-    "dokument": "ADAC Autoversicherung Basis/Komfort/Premium: Leistungstabellen auf adac.de",
-    "stand": "2026",
+    "dokument": "ADAC Autoversicherung Basis/Komfort/Premium: Leistungstabellen auf adac.de und Versicherungsbedingungen AAV--0001/06 09.2026 je Tarif (adac.de/-/media/pdf/versicherungen/autoversicherung/adac-autoversicherungproduktmodell<tarif>.pdf)",
+    "stand": "2026-09",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -1352,8 +1361,9 @@
      "hinweis": "Elektro-Hybrid-Leistungen"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "hinweis": "nicht einzeln angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.1.1 (1) e",
+     "hinweis": "Ladekabel und mobile Ladestation mitversichert, fest installierte Wallbox nicht genannt"
     },
     "schluesselverlust": {
      "wert": true,
@@ -1399,13 +1409,14 @@
      "fundstelle": "Leistungstabelle"
     },
     "marder": {
-     "wert": null,
-     "fundstelle": "Leistungstabelle",
-     "hinweis": "Tierbiss zzgl. Folgeschäden, Summe nicht angegeben"
+     "wert": 999999999,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.2.5",
+     "hinweis": "Tierbiss inkl. Folgeschäden ohne Summengrenze"
     },
     "zubehoer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 20000,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.1.1 (2)",
+     "hinweis": "Tuning/Sonderlackierung bis 20.000 € Gesamtneuwert ohne Zuschlag"
     },
     "werkstattfrei": {
      "wert": true,
@@ -1413,16 +1424,19 @@
      "hinweis": "Werkstattbonus optional"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.6.3",
+     "hinweis": "nur bei Beschädigung oder Totalschaden"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.2",
+     "hinweis": "Fahrsicherheitstrainings nach DVR-Richtlinien versichert"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) B.8/C.13.3",
+     "hinweis": "Beitragsnachberechnung; Vertragsstrafe nur bei Vorsatz"
     },
     "rabattschutz": {
      "wert": false,
@@ -1430,24 +1444,28 @@
      "hinweis": "Baustein"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026)",
+     "hinweis": "kein Schutzbrief im Bedingungswerk; ADAC-Mitgliedschaft separat"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) C.3",
+     "hinweis": "Update-Garantie: Verbesserungen neuer Bedingungen gelten im Schadenfall automatisch"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026)",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.6.1 (4)",
+     "hinweis": "nur Zulassungs-/Verwaltungskosten bis 200 €, kein Mietwagen"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "je Tarif ein vollständiges Bedingungswerk"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -1468,8 +1486,8 @@
    "stufe": "premium",
    "quelle": {
     "url": "https://www.adac.de/produkte/versicherungen/autoversicherung/tarife-und-leistungen/",
-    "dokument": "ADAC Autoversicherung Basis/Komfort/Premium: Leistungstabellen auf adac.de",
-    "stand": "2026",
+    "dokument": "ADAC Autoversicherung Basis/Komfort/Premium: Leistungstabellen auf adac.de und Versicherungsbedingungen AAV--0001/06 09.2026 je Tarif (adac.de/-/media/pdf/versicherungen/autoversicherung/adac-autoversicherungproduktmodell<tarif>.pdf)",
+    "stand": "2026-09",
     "abgerufen": "2026-12-16"
    },
    "sparte": "kfz",
@@ -1501,8 +1519,9 @@
      "hinweis": "Elektro-Hybrid-Leistungen"
     },
     "ladekabel_wallbox": {
-     "wert": null,
-     "hinweis": "nicht einzeln angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.1.1 (1) e",
+     "hinweis": "Ladekabel und mobile Ladestation mitversichert, fest installierte Wallbox nicht genannt"
     },
     "schluesselverlust": {
      "wert": true,
@@ -1548,13 +1567,14 @@
      "fundstelle": "Leistungstabelle"
     },
     "marder": {
-     "wert": null,
-     "fundstelle": "Leistungstabelle",
-     "hinweis": "Tierbiss zzgl. Folgeschäden, Summe nicht angegeben"
+     "wert": 999999999,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.2.5",
+     "hinweis": "Tierbiss inkl. Folgeschäden ohne Summengrenze"
     },
     "zubehoer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 20000,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.1.1 (2)",
+     "hinweis": "Tuning/Sonderlackierung bis 20.000 € Gesamtneuwert ohne Zuschlag"
     },
     "werkstattfrei": {
      "wert": true,
@@ -1562,16 +1582,19 @@
      "hinweis": "Werkstattbonus optional"
     },
     "abschlepp_verzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.6.3",
+     "hinweis": "nur bei Beschädigung oder Totalschaden"
     },
     "fahrsicherheitstraining": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.2",
+     "hinweis": "Fahrsicherheitstrainings nach DVR-Richtlinien versichert"
     },
     "fremdfahrer": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) B.8/C.13.3",
+     "hinweis": "Beitragsnachberechnung; Vertragsstrafe nur bei Vorsatz"
     },
     "rabattschutz": {
      "wert": false,
@@ -1579,24 +1602,28 @@
      "hinweis": "Baustein"
     },
     "schutzbrief": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026)",
+     "hinweis": "kein Schutzbrief im Bedingungswerk; ADAC-Mitgliedschaft separat"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) C.3",
+     "hinweis": "Update-Garantie: Verbesserungen neuer Bedingungen gelten im Schadenfall automatisch"
     },
     "besserstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026)",
+     "hinweis": "in den AKB nicht geregelt"
     },
     "ersatzfahrzeug": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "AKB AAV--0001/06 (09.2026) A.2.1.6.1 (4)",
+     "hinweis": "nur Zulassungs-/Verwaltungskosten bis 200 €, kein Mietwagen"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AKB nicht gelesen"
+     "wert": true,
+     "hinweis": "je Tarif ein vollständiges Bedingungswerk"
     },
     "transparenz_uebersicht": {
      "wert": true,
