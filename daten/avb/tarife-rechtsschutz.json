@@ -1376,8 +1376,9 @@
      "hinweis": "unbegrenzt in Europa"
     },
     "strafkaution": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": 300000,
+     "fundstelle": "Teil C 4.1 (13) b",
+     "hinweis": "zinsloses Darlehen"
     },
     "ausland_summe": {
      "wert": 300000,
@@ -1403,8 +1404,9 @@
      "hinweis": "ausgeschlossen"
     },
     "vorvertraglich": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": true,
+     "fundstelle": "Teil C Nr. 3 (8)",
+     "hinweis": "Schutz für Fälle aus der Vorvertragszeit bei lückenlosem Wechsel"
     },
     "kostenminderung": {
      "wert": null,
@@ -1421,12 +1423,13 @@
      "hinweis": "telefonische oder Online-Erstberatung"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": true,
+     "fundstelle": "Teil C 4.2"
     },
     "wartezeit_verzicht": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": true,
+     "fundstelle": "Teil C Nr. 3 (1)",
+     "hinweis": "Wartezeit entfällt bei lückenlosem Wechsel"
     },
     "stichentscheid": {
      "wert": null,
@@ -1535,8 +1538,9 @@
      "hinweis": "unbegrenzt in Europa"
     },
     "strafkaution": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": 300000,
+     "fundstelle": "Teil C 4.1 (13) b",
+     "hinweis": "zinsloses Darlehen"
     },
     "ausland_summe": {
      "wert": 300000,
@@ -1562,8 +1566,9 @@
      "hinweis": "bis 10.000 € je Fall"
     },
     "vorvertraglich": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": true,
+     "fundstelle": "Teil C Nr. 3 (8)",
+     "hinweis": "Schutz für Fälle aus der Vorvertragszeit bei lückenlosem Wechsel"
     },
     "kostenminderung": {
      "wert": null,
@@ -1580,12 +1585,13 @@
      "hinweis": "telefonische oder Online-Erstberatung"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": true,
+     "fundstelle": "Teil C 4.2"
     },
     "wartezeit_verzicht": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": true,
+     "fundstelle": "Teil C Nr. 3 (1)",
+     "hinweis": "Wartezeit entfällt bei lückenlosem Wechsel"
     },
     "stichentscheid": {
      "wert": null,
