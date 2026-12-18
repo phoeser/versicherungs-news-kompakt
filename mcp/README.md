@@ -44,3 +44,9 @@ Der Worker `versicherungs-news-kompakt-mcp` läuft seit 13.12.2026 im Cloudflare
 - Prüfen: `https://mcp.versicherungs-news-kompakt.de/` zeigt die Server-Info, Endpunkt ist `/mcp`.
 
 Neue Daten brauchen keinen neuen Deploy: Der Worker liest die JSON-Dateien von der Website.
+
+## ChatGPT-App (OpenAI-Plugin-Verzeichnis)
+
+- Alle Werkzeuge tragen `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, `openWorldHint: false` (Pflicht für die Prüfung durch OpenAI).
+- Domain-Nachweis: Den Token aus dem OpenAI-Portal im Cloudflare-Dashboard unter Worker › Settings › Variables and Secrets als Text-Variable `OPENAI_APPS_CHALLENGE` speichern. Der Worker liefert ihn dann als Klartext unter `https://mcp.versicherungs-news-kompakt.de/.well-known/openai-apps-challenge`.
+- Paket und Einreichungstexte liegen im Plugin-Repo unter `chatgpt/`.

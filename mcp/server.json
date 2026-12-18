@@ -5,6 +5,6 @@
   "description": "German insurers database: BaFin figures, combined ratios, solvency, rankings, trends.",
   "websiteUrl": "https://versicherungs-news-kompakt.de/versicherer/daten/",
   "repository": { "url": "https://github.com/phoeser/versicherungs-news-kompakt", "source": "github", "subfolder": "mcp" },
-  "version": "2.3.0",
+  "version": "2.7.0",
   "remotes": [ { "type": "streamable-http", "url": "https://mcp.versicherungs-news-kompakt.de/mcp" } ]
 }
