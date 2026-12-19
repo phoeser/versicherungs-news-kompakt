@@ -176,3 +176,39 @@ details.vtop{background:var(--card);border:1px solid var(--line);border-radius:1
 details.vtop summary{cursor:pointer;padding:4px 0;font-size:17px}
 details.vtop[open] summary{margin-bottom:8px}
 details.vtop .vtab-wrap{border:0;border-radius:0;background:none}
+/* Vertriebshilfen (avb/berater/): Gesprächshilfen und Kunden-Check, druckfertig */
+.bt-aktion{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
+.bt-block{margin:28px 0}
+.bt-fragen{padding-left:22px}.bt-frage{margin:0 0 16px}.bt-frage p{margin:2px 0}
+.bt-krit{margin:6px 0 0;padding-left:18px;font-size:14px}
+.bt-mind{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:1px 7px;border-radius:999px;border:1px solid var(--teal);color:var(--ink)}
+.bt-liste{padding-left:18px}.bt-liste li{margin:6px 0}
+.bt-zwei{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.bt-top{padding-left:22px}.bt-top li{margin:6px 0}
+.bt-felder{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.bt-felder label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mute)}
+.bt-felder select,.bt-felder input{font:inherit;font-size:15px;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.bt-karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:14px 0}
+.bt-karte h3{margin:2px 0}.bt-karte p{margin:4px 0}.bt-score{font-size:30px}
+.bt-warn{color:#e5484d}
+.bt-kopf{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:14px}
+.bt-blatt{margin-top:20px}
+@media(max-width:720px){.bt-zwei{grid-template-columns:1fr}}
+@media print{
+  @page{size:A4;margin:14mm 12mm}
+  :root,:root[data-theme]{color-scheme:light;--bg:#fff;--bg2:#fff;--card:#fff;--card2:#f3f3f6;--ink:#111;--mute:#555;--line:#ccc}
+  html,body{background:#fff!important;color:#111;font-size:9.5pt}
+  main.bt{padding:0!important;max-width:none}
+  header.top,footer,.bt-aktion,.bt-nodruck,.crumbs,.theme,noscript{display:none!important}
+  .bt .vhero{padding:0!important;margin:0 0 6px;background:none!important;min-height:0}.bt .vhero::before,.bt .vhero::after{display:none}.bt h1{font-size:18pt;margin:2px 0}.bt h2{font-size:12.5pt;margin:10px 0 4px}.bt h3{font-size:11pt;margin:10px 0 4px}.bt .lead{font-size:9.5pt;margin:2px 0}.bt .meta{font-size:8.5pt}
+  .bt-block{margin:8px 0}.bt-fragen{columns:2;column-gap:18px}.bt-frage{margin:0 0 6px}.bt-krit{font-size:8.5pt;margin:2px 0 0}.bt-liste li,.bt-top li{margin:2px 0}
+  .bt .scard{box-shadow:none;border:1px solid #ccc;background:#fff}
+  .bt-karte,.bt-vgl tr,.bt-frage,.bt-tab tr{break-inside:avoid}
+  .bt h2,.bt h3{break-after:avoid}
+  .bt a{color:#111;text-decoration:none}
+  .bt .vtab-wrap{overflow:visible}.bt .vtab{font-size:9.5pt}.bt .vtab th,.bt .vtab td{padding:5px 7px}
+  .bt-vgl td{min-width:0}
+  .bt-pflicht{font-size:8.5pt}
+  .avb-vgl td.p-hi{background:#dff3ef!important}.avb-vgl td.p-mid{background:#fbf1cf!important}.avb-vgl td.p-lo{background:#fadcdc!important}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}

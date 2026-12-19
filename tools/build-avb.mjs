@@ -233,6 +233,7 @@ const startSeite = (daten) => {
 ${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Top 3: ${s.tarife.slice(0, 3).map(t => esc(`${t.anbieter} ${t.tarif} (${t.bewertung.score})`)).join(' · ')}</p></a>`).join('\n')}
 <a class="scard" href="anbieter/"><h2>Anbieter-Score</h2><p>Welcher Versicherer hat über alle Sparten die stärksten Bedingungen?</p><p class="meta">Platz 1: ${esc(daten.anbieter?.[0] ? `${daten.anbieter[0].name} (${daten.anbieter[0].score})` : '–')}</p></a>
 <a class="scard" href="report/"><h2>AVB-Report</h2><p>Sieger je Sparte, auffällige Klauseln, Basis gegen Premium und die stärksten Anbieter, monatlich aktualisiert.</p></a>
+<a class="scard" href="berater/"><h2>Vertriebshilfen</h2><p>Für Beraterinnen und Berater: Gesprächshilfe je Sparte und Kunden-Check (Bestand gegen Angebot), druckfertig als PDF.</p></a>
 <a class="scard" href="datenbank/"><h2>Offene Datenbank</h2><p>Alle Daten frei als JSON-Schnittstelle und über den MCP-Server für KI-Assistenten, Lizenz CC BY 4.0.</p><p class="meta">${de(daten.kennzahlen.tarife)} Tarife · ${de(daten.kennzahlen.erfasste_regelungen)} Regelungen</p></a>
 <div class="scard"><h2>Als Nächstes</h2><p>Neu: Kranken-Sparten (Zahnzusatz, Krankenhaus, ambulant, Vollversicherung). Als Nächstes weitere Tarife in allen Kranken-Sparten.</p></div>
 </div>
@@ -561,3 +562,4 @@ schreib('avb/index.html', startSeite(daten));
 console.log('Anbieter-Score:', daten.anbieter.filter(a => a.gewertet).map(a => `${a.rang}. ${a.name} ${a.score}/${a.klasse} (${a.sparten_gewertet})`).join(', '));
 schreib('avb/avb.js', readFileSync(ROOT + 'tools/avb-client.js', 'utf8'));
 schreib('daten/avb.json', JSON.stringify(daten));
+await import('./build-berater.mjs'); // Vertriebshilfen für Berater aus daten/avb.json
