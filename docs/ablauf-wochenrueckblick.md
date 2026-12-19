@@ -8,7 +8,8 @@ Seit 18.12.2026 (Wunsch Paul) erscheint wieder **an jedem Werktag um 6:30 Uhr** 
 |---|---|---|
 | Sonntag bis Donnerstag 15:30 | Meldungen seit der letzten Folge sammeln und prüfen, Skript, Shownotes und LinkedIn-Entwurf für den nächsten Morgen schreiben (donnerstags mit Zahl der Woche) | Claude (geplante Aufgabe) |
 | direkt danach | Vertonen, MP3 ins Repo, bei Spotify für den nächsten Tag 6:30 einplanen, Folge und Meldungen auf der Website eintragen | Claude, danach kurze Meldung an Paul |
-| Montag bis Freitag 6:30 | Folge geht live; LinkedIn-Post veröffentlicht Paul selbst (oder gibt ihn ausdrücklich frei) | Spotify / Paul |
+| nach dem Einplanen | LinkedIn-Entwurf (inkl. Link zur Folge) per Make-Szenario 10375442 „VNK – LinkedIn-Entwurf in den Redaktionsplan“ in Pauls Redaktionsplan legen: inputs `datum` (JJJJ-MM-TT), `uhrzeit` "07:00", `titel`, `text`, optional `bild_url`, `notiz`. Status „Entwurf“, es wird nichts automatisch gepostet. | Claude |
+| Montag bis Freitag 6:30 | Folge geht live; LinkedIn: Paul setzt den Entwurf im Redaktionsplan auf „Freigegeben“, dann postet sein Autopost-Szenario (7/13/19 Uhr) | Spotify / Paul |
 
 Paul meldet sich, wenn etwas nicht passt; Korrekturen dann sofort (Audio tauschen, Meldung ändern).
 
