@@ -232,6 +232,7 @@ const startSeite = (daten) => {
 <div class="vsp-grid">
 ${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Top 3: ${s.tarife.slice(0, 3).map(t => esc(`${t.anbieter} ${t.tarif} (${t.bewertung.score})`)).join(' · ')}</p></a>`).join('\n')}
 <a class="scard" href="anbieter/"><h2>Anbieter-Score</h2><p>Welcher Versicherer hat über alle Sparten die stärksten Bedingungen?</p><p class="meta">Platz 1: ${esc(daten.anbieter?.[0] ? `${daten.anbieter[0].name} (${daten.anbieter[0].score})` : '–')}</p></a>
+<a class="scard" href="../reports/"><h2>Whitepaper zum Download</h2><p>Je Sparte der Bedingungsvergleich als PDF: Rangliste, Marktstandard je Kriterium und Checkliste für die Beratung.</p></a>
 <a class="scard" href="report/"><h2>AVB-Report</h2><p>Sieger je Sparte, auffällige Klauseln, Basis gegen Premium und die stärksten Anbieter, monatlich aktualisiert.</p></a>
 <a class="scard" href="berater/"><h2>Vertriebshilfen</h2><p>Für Beraterinnen und Berater: Gesprächshilfe je Sparte und Kunden-Check (Bestand gegen Angebot), druckfertig als PDF.</p></a>
 <a class="scard" href="datenbank/"><h2>Offene Datenbank</h2><p>Alle Daten frei als JSON-Schnittstelle und über den MCP-Server für KI-Assistenten, Lizenz CC BY 4.0.</p><p class="meta">${de(daten.kennzahlen.tarife)} Tarife · ${de(daten.kennzahlen.erfasste_regelungen)} Regelungen</p></a>
@@ -376,7 +377,7 @@ ${daten.sparten.map(s => `<tr><th scope="row"><a href="../${s.id}/">${esc(s.name
 </tbody></table></div>
 <p>Jeder Tarifeintrag enthält für jedes Kriterium die Regelung, die Punkte, die Fundstelle in den Bedingungen (Paragraf oder Ziffer), den Bedingungsstand und den Link zum Originaldokument des Versicherers. ${n(k.regelungen_mit_fundstelle)} der ${n(k.erfasste_regelungen)} erfassten Regelungen haben eine wörtliche Fundstelle, der Rest einen Hinweis, woher der Wert stammt. Wir bewerten nur aktuelle Tarife im Neugeschäft. Preise, Service und Finanzstärke zählen nicht in den Score.</p>
 
-<p class="meta">Zusammenfassung mit auffälligen Klauseln: <a href="../report/">AVB-Report</a>.</p>
+<p class="meta">Zusammenfassung mit auffälligen Klauseln: <a href="../report/">AVB-Report</a>. Als PDF: <a href="../../reports/">Whitepaper zum Download</a>.</p>
 <h2 id="top20">Ranglisten: Top 20 je Sparte</h2>
 <p>Die besten Tarife jeder Sparte nach VNK-Bedingungsscore. Zuerst stehen Tarife mit Klasse; vorläufig bewertete Tarife (unter 90 % der Kriterien erfasst) folgen danach und sind markiert. Die vollständige Liste mit Filtern steht jeweils auf der Seite der Sparte.</p>
 ${daten.sparten.map((s, i) => `<details class="vtop"${i === 0 ? ' open' : ''} id="top-${s.id}"><summary><b>${esc(s.name)}</b> <span class="meta">Top ${Math.min(TOP_N, s.tarife.length)} von ${s.tarife.length}</span></summary>

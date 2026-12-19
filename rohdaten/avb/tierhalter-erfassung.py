@@ -525,11 +525,17 @@ root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 kat = json.load(open(os.path.join(root, "daten/avb/kriterien-tierhalter.json")))
 ids = {k["id"] for k in kat["kriterien"]}
 res = []
+ZAHL_TH = {"deckungssumme", "mietsach_summe", "ausland", "selbstbeteiligung"}
 for t in TARIFE:
     miss = ids - set(t["k"]); extra = set(t["k"]) - ids
     if miss or extra: sys.exit(f"{t['id']}: fehlt {miss} zuviel {extra}")
     if t["k"]["vorsatz_dritter"][0] is None:  # Haftpflicht: nur Vorsatz ist ausgeschlossen (§ 103 VVG, AHB Ziff. 7.1)
         t["k"]["vorsatz_dritter"] = (True, "§ 103 VVG, AHB Ziff. 7.1", "nur Vorsatz ausgeschlossen, grobe Fahrlässigkeit gedeckt")
+    for kid, (w, f, h) in list(t["k"].items()):  # Katalogregel: nicht geregelt = nicht versichert
+        if w is not None or kid in ZAHL_TH: continue
+        if kid == "transparenz_ein_werk": t["k"][kid] = (False, None, "Leistungen auf mehrere Dokumente verteilt")
+        elif kid == "transparenz_uebersicht": t["k"][kid] = (False, None, "keine tabellarische Übersicht in der Quelle")
+        else: t["k"][kid] = (False, None, "in der Quelle nicht genannt")
     d = {k: v for k, v in t.items() if k != "k"}
     d["sparte"] = "tierhalter"; d["kriterien"] = wandle(t["k"])
     res.append(d)

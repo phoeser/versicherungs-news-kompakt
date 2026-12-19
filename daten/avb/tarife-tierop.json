@@ -88,8 +88,9 @@
      "hinweis": "angeborene Krankheiten ausgeschlossen"
     },
     "keine_sonderwartezeit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "keine_rasseausschluesse": {
      "wert": true,
@@ -97,12 +98,13 @@
      "hinweis": "keine Rasseliste"
     },
     "keine_altersminderung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "fremdkoerper_unfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "freie_tierarztwahl": {
      "wert": true,
@@ -110,8 +112,8 @@
      "hinweis": "freie Tierarzt- und Klinikwahl"
     },
     "direktabrechnung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "kein_kuendigungsrecht_schaden": {
      "wert": true,
@@ -119,8 +121,8 @@
      "hinweis": "Verzicht auf Kündigung nach Schadenfall"
     },
     "lebenslang": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "transparenz_ein_werk": {
      "wert": true,
@@ -128,8 +130,8 @@
      "hinweis": "ein Vertragswerk"
     },
     "transparenz_uebersicht": {
-     "wert": null,
-     "hinweis": "nicht geprüft"
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht in der Quelle"
     },
     "transparenz_verstaendlich": {
      "wert": "mittel"
@@ -172,8 +174,8 @@
      "hinweis": "Physiotherapie in der Nachbehandlung"
     },
     "kastration_medizinisch": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "zahn_op": {
      "wert": true,
@@ -220,12 +222,14 @@
      "hinweis": "HD/ED ausgeschlossen"
     },
     "keine_sonderwartezeit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "keine_rasseausschluesse": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "keine_altersminderung": {
      "wert": true,
@@ -233,16 +237,16 @@
      "hinweis": "keine Leistungsminderung im Alter"
     },
     "fremdkoerper_unfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "freie_tierarztwahl": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "direktabrechnung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "kein_kuendigungsrecht_schaden": {
      "wert": false,
@@ -260,8 +264,8 @@
      "hinweis": "ein Bedingungswerk"
     },
     "transparenz_uebersicht": {
-     "wert": null,
-     "hinweis": "nicht geprüft"
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht in der Quelle"
     },
     "transparenz_verstaendlich": {
      "wert": "mittel"
@@ -294,8 +298,8 @@
      "hinweis": "Röntgen, MRT, CT"
     },
     "unterbringung_klinik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "physiotherapie": {
      "wert": false,
@@ -352,8 +356,9 @@
      "hinweis": "nicht versichert"
     },
     "keine_sonderwartezeit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "keine_rasseausschluesse": {
      "wert": true,
@@ -361,12 +366,13 @@
      "hinweis": "alle Rassen versicherbar"
     },
     "keine_altersminderung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "fremdkoerper_unfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "freie_tierarztwahl": {
      "wert": true,
@@ -388,8 +394,8 @@
      "hinweis": "lebenslanger Schutz"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -427,8 +433,8 @@
      "hinweis": "Röntgen, MRT, CT"
     },
     "unterbringung_klinik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "physiotherapie": {
      "wert": true,
@@ -486,8 +492,9 @@
      "hinweis": "HD/ED/Patellaluxation begrenzt je Diagnose"
     },
     "keine_sonderwartezeit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "keine_rasseausschluesse": {
      "wert": true,
@@ -495,12 +502,13 @@
      "hinweis": "alle Rassen versicherbar"
     },
     "keine_altersminderung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "fremdkoerper_unfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "freie_tierarztwahl": {
      "wert": true,
@@ -522,8 +530,8 @@
      "hinweis": "lebenslanger Schutz"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -561,8 +569,8 @@
      "hinweis": "Röntgen, MRT, CT"
     },
     "unterbringung_klinik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "physiotherapie": {
      "wert": true,
@@ -620,8 +628,9 @@
      "hinweis": "HD/ED/Patellaluxation begrenzt je Diagnose"
     },
     "keine_sonderwartezeit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "keine_rasseausschluesse": {
      "wert": true,
@@ -629,12 +638,13 @@
      "hinweis": "alle Rassen versicherbar"
     },
     "keine_altersminderung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "fremdkoerper_unfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "freie_tierarztwahl": {
      "wert": true,
@@ -656,8 +666,8 @@
      "hinweis": "lebenslanger Schutz"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -695,8 +705,8 @@
      "hinweis": "Röntgen, MRT, CT"
     },
     "unterbringung_klinik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "physiotherapie": {
      "wert": true,
@@ -755,8 +765,9 @@
      "hinweis": "HD/ED/Patellaluxation begrenzt je Diagnose"
     },
     "keine_sonderwartezeit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "keine_rasseausschluesse": {
      "wert": true,
@@ -764,12 +775,13 @@
      "hinweis": "alle Rassen versicherbar"
     },
     "keine_altersminderung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "fremdkoerper_unfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "freie_tierarztwahl": {
      "wert": true,
@@ -791,8 +803,8 @@
      "hinweis": "lebenslanger Schutz"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -902,28 +914,29 @@
      "hinweis": "keine Rasseliste"
     },
     "keine_altersminderung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "fremdkoerper_unfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "freie_tierarztwahl": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "direktabrechnung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "kein_kuendigungsrecht_schaden": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "lebenslang": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "transparenz_ein_werk": {
      "wert": true,
@@ -931,8 +944,8 @@
      "hinweis": "ein Bedingungswerk"
     },
     "transparenz_uebersicht": {
-     "wert": null,
-     "hinweis": "nicht geprüft"
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht in der Quelle"
     },
     "transparenz_verstaendlich": {
      "wert": "mittel"
@@ -960,8 +973,8 @@
      "hinweis": "14 Tage"
     },
     "diagnostik_bildgebung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "unterbringung_klinik": {
      "wert": true,
@@ -985,8 +998,8 @@
      "hinweis": "Zahnextraktion und Wurzelbehandlung"
     },
     "notdienst": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "ausland": {
      "wert": true,
@@ -1025,8 +1038,9 @@
      "hinweis": "angeborene Fehlentwicklungen nicht versichert"
     },
     "keine_sonderwartezeit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "keine_rasseausschluesse": {
      "wert": true,
@@ -1039,8 +1053,8 @@
      "hinweis": "Erstattung ab Eintrittsalter 6 nur 75 %, ab 8 nur 60 %"
     },
     "fremdkoerper_unfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "freie_tierarztwahl": {
      "wert": true,
@@ -1057,12 +1071,12 @@
      "hinweis": "Kündigung nach Versicherungsfall für beide Seiten"
     },
     "lebenslang": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -1095,8 +1109,8 @@
      "hinweis": "1 Monat"
     },
     "diagnostik_bildgebung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "unterbringung_klinik": {
      "wert": true,
@@ -1120,8 +1134,8 @@
      "hinweis": "Zahnextraktion und Wurzelbehandlung"
     },
     "notdienst": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "ausland": {
      "wert": true,
@@ -1160,8 +1174,9 @@
      "hinweis": "angeborene Fehlentwicklungen nicht versichert"
     },
     "keine_sonderwartezeit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "keine_rasseausschluesse": {
      "wert": true,
@@ -1174,8 +1189,8 @@
      "hinweis": "Erstattung ab Eintrittsalter 6 nur 75 %, ab 8 nur 60 %"
     },
     "fremdkoerper_unfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "freie_tierarztwahl": {
      "wert": true,
@@ -1192,12 +1207,12 @@
      "hinweis": "Kündigung nach Versicherungsfall für beide Seiten"
     },
     "lebenslang": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -1230,8 +1245,8 @@
      "hinweis": "1 Monat"
     },
     "diagnostik_bildgebung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "unterbringung_klinik": {
      "wert": true,
@@ -1255,8 +1270,8 @@
      "hinweis": "Zahnextraktion und Wurzelbehandlung"
     },
     "notdienst": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "ausland": {
      "wert": true,
@@ -1310,8 +1325,8 @@
      "hinweis": "Erstattung ab Eintrittsalter 6 nur 75 %, ab 8 nur 60 %"
     },
     "fremdkoerper_unfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "freie_tierarztwahl": {
      "wert": true,
@@ -1328,12 +1343,12 @@
      "hinweis": "Kündigung nach Versicherungsfall für beide Seiten"
     },
     "lebenslang": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -1381,8 +1396,8 @@
      "hinweis": "Physio/Osteopathie 15 Tage"
     },
     "kastration_medizinisch": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "zahn_op": {
      "wert": false,
@@ -1390,13 +1405,12 @@
      "hinweis": "nicht versichert"
     },
     "notdienst": {
-     "wert": null,
-     "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP",
-     "hinweis": "nicht genannt"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "ausland": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "jahreshoechstleistung": {
      "wert": 2500,
@@ -1422,12 +1436,13 @@
      "hinweis": "Höchstalter 8 Jahre"
     },
     "erbkrankheiten": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "keine_sonderwartezeit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "keine_rasseausschluesse": {
      "wert": true,
@@ -1435,20 +1450,21 @@
      "hinweis": "alle Rassen versicherbar"
     },
     "keine_altersminderung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "fremdkoerper_unfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "freie_tierarztwahl": {
      "wert": true,
      "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP"
     },
     "direktabrechnung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "kein_kuendigungsrecht_schaden": {
      "wert": true,
@@ -1456,12 +1472,12 @@
      "hinweis": "Kündigungsschutz im Schadenfall ab Beginn"
     },
     "lebenslang": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -1509,8 +1525,8 @@
      "hinweis": "Physio/Osteopathie 30 Tage"
     },
     "kastration_medizinisch": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "zahn_op": {
      "wert": false,
@@ -1523,8 +1539,8 @@
      "hinweis": "Notdienstgebühren inkl."
     },
     "ausland": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "jahreshoechstleistung": {
      "wert": 5000,
@@ -1566,20 +1582,21 @@
      "hinweis": "alle Rassen versicherbar"
     },
     "keine_altersminderung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "fremdkoerper_unfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "freie_tierarztwahl": {
      "wert": true,
      "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP"
     },
     "direktabrechnung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "kein_kuendigungsrecht_schaden": {
      "wert": true,
@@ -1587,12 +1604,12 @@
      "hinweis": "Kündigungsschutz im Schadenfall ab Beginn"
     },
     "lebenslang": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -1640,8 +1657,8 @@
      "hinweis": "Physio/Osteopathie 60 Tage"
     },
     "kastration_medizinisch": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "zahn_op": {
      "wert": false,
@@ -1654,8 +1671,8 @@
      "hinweis": "Notdienstgebühren inkl."
     },
     "ausland": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "jahreshoechstleistung": {
      "wert": 999999999,
@@ -1696,20 +1713,21 @@
      "hinweis": "alle Rassen versicherbar"
     },
     "keine_altersminderung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
     },
     "fremdkoerper_unfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "freie_tierarztwahl": {
      "wert": true,
      "fundstelle": "HanseMerkur Tarifvergleich Hunde-OP"
     },
     "direktabrechnung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "kein_kuendigungsrecht_schaden": {
      "wert": true,
@@ -1717,12 +1735,12 @@
      "hinweis": "Kündigungsschutz im Schadenfall ab Beginn"
     },
     "lebenslang": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
     },
     "transparenz_uebersicht": {
      "wert": true,

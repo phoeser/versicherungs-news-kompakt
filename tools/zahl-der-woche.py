@@ -156,6 +156,46 @@ def storno_leben():
         link=f"{SITE}/versicherer/sparten/leben/", quelle=quelle_st(), hinweis="Marktwert BaFin-Statistik, alle Lebensversicherer.")
 
 
+RL = {l["slug"]: l for l in json.load(open(os.path.join(ROOT, "daten/ranglisten.json"), encoding="utf-8"))["ranglisten"]}
+
+
+def rangliste(slug, ende=False, kurz=None):
+    """Platz 1 (oder letzter Platz) einer Rangliste aus daten/ranglisten.json als Zahl der Woche."""
+    def f():
+        l = RL.get(slug)
+        if not l or len(l["rangliste"]) < 10:
+            return None
+        e = l["rangliste"][-1] if ende else l["rangliste"][0]
+        n = len(l["rangliste"]); w = e["wert"]; bez = l["bezeichnung"]; thema = kurz or l["thema"]
+        if "wachstum" in slug:
+            bez = "Beitragswachstum"
+        art_ein, art_die = ("ein", "das") if "wachstum" in slug else ("eine", "die")
+        beschw = slug.startswith("beschwerden-")
+        if beschw:
+            zahl = de(w, 2); einheit = f"{de(w, 2)} Beschwerden je 100.000 Verträge"
+            sprech = f"{de(w, 2)} Beschwerden je 100.000 Verträge"
+            q = Q.get("bs2025", {}); quelle = {"titel": q.get("titel", "BaFin-Beschwerdestatistik 2025"), "url": q.get("url", ""), "jahr": l["jahr"]}
+        else:
+            zahl = (f"+{de(w)} %" if w > 0 else f"{de(w)} %") if "wachstum" in slug else f"{de(w, 0 if 'solvenz' in slug else 1)} %"
+            einheit = f"{art_ein} {bez} von {zahl}"; sprech = f"{bez} von {zahl.replace('%', 'Prozent').lstrip('+')}"
+            quelle = quelle_st()
+        gut = not ende  # Platz 1 ist immer der beste Wert
+        platz = "Platz eins" if not ende else "den letzten Platz"
+        titel = f"{thema}: {e['name']} " + ("vorn" if not ende else "am Ende") + f" bei {bez}"
+        markt = l.get("markt")
+        mtext = f" Der Marktwert liegt bei {de(markt, 2 if beschw else 1)}{'' if beschw else ' Prozent'}." if markt is not None else ""
+        vj = e.get("vorjahr")
+        vtext = f" Im Vorjahr waren es {de(vj, 2 if beschw else 1)}{'' if beschw else ' Prozent'}." if vj is not None and not beschw and "wachstum" not in slug else ""
+        extra = f" ({de(e['beschwerden'], 0)} {'Beschwerde' if e['beschwerden'] == 1 else 'Beschwerden'} bei {de(e['bestand'] / 1e6, 1)} Mio. Verträgen)" if beschw and e.get("bestand") else ""
+        return dict(
+            zahl=zahl, titel=titel,
+            text=f"{e['name']} kommt {l['jahr']} auf {einheit}{extra} und belegt damit {platz} unter {n} Gesellschaften in unserer Rangliste „{l['titel']}“.{vtext}{mtext} Auswahl: {l['auswahl']}.",
+            podcast=[("Paul", f"Zahl der Woche: {zahl.replace('%', 'Prozent')}. " + (f"So wenige Beschwerden je 100.000 Verträge hatte {e['name']} {l['jahr']}." if beschw else f"Das ist {art_die} {bez} von {e['name']} im Jahr {l['jahr']}.")),
+                     ("Paula", f"Damit belegt {e['name']} {platz} unter {n} Gesellschaften in dieser Rangliste." + (f" Der Markt liegt bei {de(markt, 2 if beschw else 1)}{'' if beschw else ' Prozent'}." if markt is not None else "") + ("" if gut else " Ein Wert, den man im Blick behalten sollte."))],
+            link=l["seite"], quelle=quelle, hinweis=l["erlaeuterung"])
+    return f
+
+
 THEMEN = {
     "cr-kfz-haftpflicht-beste": cr_sparte("kfz_haftpflicht", "Kfz-Haftpflicht", True),
     "wachstum-schaden-unfall": wachstum_su(),
@@ -167,6 +207,19 @@ THEMEN = {
     "solvenz-niedrigste": solvenz(False),
     "storno-leben": storno_leben(),
     "cr-hausrat-beste": cr_sparte("hausrat", "Hausrat", True),
+    # aus den Ranglisten (daten/ranglisten.json)
+    "rl-leben-nettoverzinsung": rangliste("leben-nettoverzinsung", kurz="Lebensversicherer"),
+    "rl-beschwerden-kfz": rangliste("beschwerden-kfz", kurz="Kfz"),
+    "rl-kranken-abschlusskosten": rangliste("kranken-abschlusskostenquote", kurz="Private Krankenversicherer"),
+    "rl-unfall-cr": rangliste("unfall-combined-ratio", kurz="Unfallversicherung"),
+    "rl-leben-storno": rangliste("leben-stornoquote", kurz="Lebensversicherer"),
+    "rl-kranken-nettoverzinsung": rangliste("kranken-nettoverzinsung", kurz="Private Krankenversicherer"),
+    "rl-rechtsschutz-cr": rangliste("rechtsschutz-combined-ratio", kurz="Rechtsschutz"),
+    "rl-leben-abschlusskosten": rangliste("leben-abschlusskostenquote", kurz="Lebensversicherer"),
+    "rl-beschwerden-kranken": rangliste("beschwerden-kranken", kurz="Private Krankenversicherer"),
+    "rl-haftpflicht-cr": rangliste("haftpflicht-combined-ratio", kurz="Allgemeine Haftpflicht"),
+    "rl-kranken-wachstum": rangliste("kranken-wachstum", kurz="Private Krankenversicherer"),
+    "rl-beschwerden-rechtsschutz": rangliste("beschwerden-rechtsschutz", kurz="Rechtsschutz"),
 }
 
 

@@ -38,3 +38,9 @@ Website zum Podcast von Paul Höser: montags bis freitags die Nachrichten der Ve
 - Keine AVB-Volltexte im Repo oder auf der Seite, nur Auswertung, Fundstelle und Link zum Original.
 - Vertriebshilfen für Berater: `daten/avb/berater.json` (Bedarfsfragen je Sparte, verweisen auf Kriterien-IDs) → `node tools/build-berater.mjs` (läuft am Ende von `build-avb.mjs`) → `avb/berater/` (Gesprächshilfe je Sparte, druckfertig) und `avb/berater/check/` (Kunden-Check Bestand gegen Angebot, Code `tools/berater-client.js`). Druckansicht in `versicherer.css` (`@media print`).
 - MCP-Werkzeuge: `vnk_avb_sparten`, `vnk_avb_kriterien`, `vnk_avb_tarif`, `vnk_avb_suche`, `vnk_avb_vergleich`, `vnk_avb_rangliste`
+
+## Whitepaper zum Download (reports/)
+
+- `node tools/build-whitepaper.mjs` erzeugt je Sparte mit mindestens 10 bewerteten Tarifen ein druckfertiges PDF (A4) „<Sparte> 2027 im Bedingungsvergleich“ plus Webseite `reports/<sparte>-2027/` und die Übersicht `reports/`. Nur einzelne Sparten: `node tools/build-whitepaper.mjs phv kfz`.
+- Inhalt automatisch aus `daten/avb.json`: Kernaussagen, Methode, Marktzahlen mit Grafiken, Rangliste, trennende Kriterien, alle Kriterien mit Marktanteil, Beratungs-Checkliste, Quellen.
+- Das PDF rendert Chromium über Playwright (lokal). Reihenfolge: `build-avb.mjs` → `build-whitepaper.mjs` → `build-versicherer.mjs` (Sitemap).
