@@ -1,6 +1,6 @@
 # Wochenbericht (jeden Montag)
 
-Seit 19.12.2026 (Wunsch Paul): jeden Montag ein kurzer Bericht über die Vorwoche (Mo–So) mit Zugriffen, Hörerzahlen und dem Stand der LinkedIn-Posts. Erstellt von einer geplanten Aufgabe, Ergebnis als Nachricht an Paul im Projekt plus Zeile im Archiv `daten/wochenbericht.json`.
+Seit 19.12.2026 (Wunsch Paul): jeden Montag ein kurzer Bericht über die Vorwoche (Mo–So) mit Zugriffen, Hörerzahlen und dem Stand der LinkedIn-Posts. Erstellt von einer geplanten Aufgabe, Ergebnis als Nachricht an Paul im Projekt plus Zeile im Archiv `/mnt/project-files/wochenbericht/wochenbericht.json` (Projektordner, nicht im öffentlichen Repo).
 
 ## Quellen
 
@@ -39,4 +39,4 @@ Bereiche zusammenfassen: Startseite `/`, Folgen `/folgen/…`, Meldungen `/meldu
 4. Offene Datenbank: MCP-Aufrufe gesamt, Top-Werkzeuge, Programme (ChatGPT, Claude …).
 5. Veröffentlicht: Folgen, Meldungen, LinkedIn-Posts (freigegeben/veröffentlicht/noch Entwurf).
 
-Regeln: nur gemessene Zahlen, nichts schätzen; fehlt eine Quelle (z. B. Chrome nicht verbunden), das offen sagen. Die erste Woche hat noch keinen Vergleichswert. Jede Woche eine Zeile in `daten/wochenbericht.json` anhängen (KW, Zeitraum, Kennzahlen), damit Vergleiche möglich sind.
+Regeln: nur gemessene Zahlen, nichts schätzen; fehlt eine Quelle (z. B. Chrome nicht verbunden), das offen sagen. Die erste Woche hat noch keinen Vergleichswert. Jede Woche eine Zeile in `/mnt/project-files/wochenbericht/wochenbericht.json` anhängen (nicht ins Repo, das ist öffentlich) (KW, Zeitraum, Kennzahlen), damit Vergleiche möglich sind.
