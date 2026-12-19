@@ -61,6 +61,7 @@
 <div><h4>Rechtliches</h4><ul><li><a href="../../../impressum/">Impressum</a></li><li><a href="../../../datenschutz/">Datenschutz</a></li><li><a href="../../../nutzungsbedingungen/">Nutzungsbedingungen</a></li></ul></div>
 </div><div class="copy">© 2026 Paul Höser · Versicherungs News Kompakt</div></div></footer>
 <script>function vnkTheme(){var r=document.documentElement,n=(r.getAttribute('data-theme')||'dark')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('vnk-theme',n)}catch(e){}}</script>
+<script>(function(){try{if(location.hostname!=='versicherungs-news-kompakt.de'||navigator.doNotTrack==='1'||/bot|crawl|spider|preview/i.test(navigator.userAgent))return;var u='https://mcp.versicherungs-news-kompakt.de/z',d=JSON.stringify({p:location.pathname,r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:'POST',body:d,keepalive:true})}catch(e){}})()</script>
 <script>
 const rows=[...document.querySelectorAll('#tb tr')];let key='verd_bbe',dir=-1;const idx=k=>[...document.querySelectorAll('#vt thead button')].findIndex(b=>b.dataset.s===k);
 function run(){const i=idx(key);rows.sort((a,b)=>{const x=a.children[i+1].dataset.v,y=b.children[i+1].dataset.v;if(x===''&&y==='')return 0;if(x==='')return 1;if(y==='')return -1;return (x-y)*dir;}).forEach(r=>document.getElementById('tb').appendChild(r));

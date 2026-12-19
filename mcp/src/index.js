@@ -2,7 +2,7 @@
 // Liest die öffentliche Versicherer-Datenbank (daten/versicherer.json) und stellt sie
 // über MCP (Streamable HTTP, zustandslos, JSON-Antworten) unter /mcp bereit.
 
-const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.7.0' };
+const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.7.1' };
 const PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const SITE = 'https://versicherungs-news-kompakt.de';
 const CACHE_MS = 10 * 60 * 1000;
@@ -652,17 +652,48 @@ async function callTool(name, args, env) {
   }
 }
 
+
+// ---------- Zählung (ohne Cookies, ohne IP, nur Tagessummen) ----------
+// D1-Datenbank als Binding STATS (Cloudflare › Worker › Bindings). Fehlt sie, wird nichts gezählt.
+let tabelleDa = false;
+const SAUBER = (t, n = 120) => String(t || '').replace(/[^\w\-./äöüÄÖÜß:@ ]/g, '').slice(0, n);
+function zaehle(env, ctx, art, schluessel) {
+  if (!env.STATS || !schluessel) return;
+  const tag = new Date().toISOString().slice(0, 10);
+  const job = (async () => {
+    if (!tabelleDa) {
+      await env.STATS.prepare('CREATE TABLE IF NOT EXISTS zaehler (tag TEXT NOT NULL, art TEXT NOT NULL, schluessel TEXT NOT NULL, anzahl INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (tag, art, schluessel))').run();
+      tabelleDa = true;
+    }
+    await env.STATS.prepare('INSERT INTO zaehler (tag, art, schluessel, anzahl) VALUES (?1, ?2, ?3, 1) ON CONFLICT (tag, art, schluessel) DO UPDATE SET anzahl = anzahl + 1').bind(tag, art, schluessel).run();
+  })().catch(() => {});
+  if (ctx?.waitUntil) ctx.waitUntil(job);
+}
+
+// Seitenaufruf von der Website: {p: Pfad, r: Referrer}. Gespeichert werden nur Pfad und die Domain der verweisenden Seite.
+async function seitenaufruf(request, env, ctx) {
+  let d = {};
+  try { d = JSON.parse(await request.text()); } catch {}
+  const pfad = SAUBER(String(d.p || '').split(/[?#]/)[0], 160);
+  if (!pfad.startsWith('/')) return;
+  zaehle(env, ctx, 'seite', pfad);
+  let quelle = '';
+  try { quelle = new URL(d.r).hostname.replace(/^www\./, ''); } catch {}
+  if (quelle && !quelle.endsWith('versicherungs-news-kompakt.de')) zaehle(env, ctx, 'quelle', SAUBER(quelle, 80));
+}
+
 // ---------- JSON-RPC / MCP ----------
 const ok = (id, result) => ({ jsonrpc: '2.0', id, result });
 const err = (id, code, message) => ({ jsonrpc: '2.0', id, error: { code, message } });
 
-async function handle(msg, env) {
+async function handle(msg, env, ctx) {
   if (!msg || msg.jsonrpc !== '2.0' || typeof msg.method !== 'string') return err(msg?.id ?? null, -32600, 'Invalid Request');
   const { id, method, params = {} } = msg;
   const isNotification = id === undefined;
   try {
     switch (method) {
       case 'initialize': {
+        zaehle(env, ctx, 'mcp_client', SAUBER(params.clientInfo?.name || 'unbekannt', 60));
         const v = PROTOCOLS.includes(params.protocolVersion) ? params.protocolVersion : PROTOCOLS[0];
         return ok(id, { protocolVersion: v, capabilities: { tools: { listChanged: false } }, serverInfo: SERVER, instructions: INSTRUCTIONS });
       }
@@ -670,6 +701,7 @@ async function handle(msg, env) {
       case 'tools/list': return ok(id, { tools: TOOLS });
       case 'tools/call': {
         if (!TOOLS.some(t => t.name === params.name)) return err(id, -32602, `Unbekanntes Werkzeug: ${params.name}`);
+        zaehle(env, ctx, 'mcp_tool', params.name);
         try {
           const data = await callTool(params.name, params.arguments || {}, env);
           return ok(id, { content: [{ type: 'text', text: JSON.stringify(data, null, 2) }], structuredContent: data, isError: Boolean(data.fehler) });
@@ -697,7 +729,7 @@ const CORS = {
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', ...CORS } });
 
 export default {
-  async fetch(request, env = {}) {
+  async fetch(request, env = {}, ctx) {
     const { pathname } = new URL(request.url);
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
     if (pathname === '/' && request.method === 'GET') {
@@ -709,16 +741,20 @@ export default {
       const t = (env.OPENAI_APPS_CHALLENGE || '').trim();
       return t ? new Response(t, { headers: { 'content-type': 'text/plain; charset=utf-8', ...CORS } }) : json({ error: 'Not found' }, 404);
     }
+    if (pathname === '/z' && request.method === 'POST') {
+      await seitenaufruf(request, env, ctx);
+      return new Response(null, { status: 204, headers: CORS });
+    }
     if (pathname !== '/mcp') return json({ error: 'Not found' }, 404);
     if (request.method === 'GET' || request.method === 'DELETE') return new Response(null, { status: 405, headers: { allow: 'POST, OPTIONS', ...CORS } });
     if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
     let body;
     try { body = await request.json(); } catch { return json(err(null, -32700, 'Parse error'), 400); }
     if (Array.isArray(body)) {
-      const out = (await Promise.all(body.map(m => handle(m, env)))).filter(Boolean);
+      const out = (await Promise.all(body.map(m => handle(m, env, ctx)))).filter(Boolean);
       return out.length ? json(out) : new Response(null, { status: 202, headers: CORS });
     }
-    const res = await handle(body, env);
+    const res = await handle(body, env, ctx);
     return res ? json(res) : new Response(null, { status: 202, headers: CORS });
   },
 };

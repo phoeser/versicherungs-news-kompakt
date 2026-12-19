@@ -50,3 +50,12 @@ Neue Daten brauchen keinen neuen Deploy: Der Worker liest die JSON-Dateien von d
 - Alle Werkzeuge tragen `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, `openWorldHint: false` (Pflicht für die Prüfung durch OpenAI).
 - Domain-Nachweis: Den Token aus dem OpenAI-Portal im Cloudflare-Dashboard unter Worker › Settings › Variables and Secrets als Text-Variable `OPENAI_APPS_CHALLENGE` speichern. Der Worker liefert ihn dann als Klartext unter `https://mcp.versicherungs-news-kompakt.de/.well-known/openai-apps-challenge`.
 - Paket und Einreichungstexte liegen im Plugin-Repo unter `chatgpt/`.
+
+## Zählung (seit 2.7.1, für den Wochenbericht)
+
+- Ohne Cookies und ohne IP: Der Worker zählt nur Tagessummen in der D1-Datenbank `vnk-statistik` (Binding-Name `STATS`, Tabelle `zaehler`: `tag`, `art`, `schluessel`, `anzahl`). Fehlt das Binding, läuft alles wie vorher, nur ohne Zählung.
+- `art = seite`: Seitenaufrufe je Pfad. Die Website schickt sie per `navigator.sendBeacon` an `POST /z` (Skript in `tools/seite.mjs`, steht in jeder Seite; nicht bei „Do Not Track“, Bots oder fremden Hosts).
+- `art = quelle`: verweisende Domain (nur fremde Domains, z. B. `google.com`, `chatgpt.com`, `linkedin.com`).
+- `art = mcp_tool`: Werkzeugaufrufe je Werkzeug; `art = mcp_client`: Verbindungen je Programm (`clientInfo.name` aus `initialize`).
+- Einrichtung (einmalig): Cloudflare › Storage & Databases › D1 › Create `vnk-statistik`; Worker › Settings › Bindings › Add › D1 database, Variable `STATS`. Die Tabelle legt der Worker selbst an.
+- Abfragen: siehe `docs/wochenbericht.md`.
