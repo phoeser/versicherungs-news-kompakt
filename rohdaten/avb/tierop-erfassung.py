@@ -205,6 +205,20 @@ def wandle(k):
         out[kid] = e
     return out
 
+# Ungeregelte Ja/Nein-Kriterien: nach Katalogregel "nicht eindeutig geregelt = nicht versichert".
+# Negativ formulierte Kriterien (keine_...) sind ohne Regelung erfüllt, mit Zweitprüfung.
+POSITIV_OHNE_REGEL = {"keine_sonderwartezeit", "keine_altersminderung", "keine_rasseausschluesse"}
+ZAHL = {"jahreshoechstleistung", "got_satz", "selbstbeteiligung", "wartezeit", "eintrittsalter"}
+def fuelle(k):
+    for kid, (w, f, h) in list(k.items()):
+        if w is not None or kid in ZAHL or kid == "transparenz_ein_werk": continue
+        if kid in POSITIV_OHNE_REGEL: k[kid] = (True, None, "keine Einschränkung in der Quelle genannt?")
+        elif kid == "transparenz_uebersicht": k[kid] = (False, None, "keine tabellarische Übersicht in der Quelle")
+        else: k[kid] = (False, None, "in der Quelle nicht geregelt")
+    if k["transparenz_ein_werk"][0] is None: k["transparenz_ein_werk"] = (False, None, "Leistungen auf mehrere Dokumente verteilt")
+    return k
+for t in TARIFE: fuelle(t["k"])
+
 root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 kat = json.load(open(os.path.join(root, "daten/avb/kriterien-tierop.json")))
 ids = {k["id"] for k in kat["kriterien"]}
