@@ -40,6 +40,10 @@ def mbkt(P, **kw):
      anwartschaft=(True, P + " § 15 Abs. 2", "Anwartschaft bzw. Ruhen möglich"),
      au_rueckwirkend=(False, P + " § 9 Abs. 1", "Kürzung bei verspäteter Anzeige möglich"),
      rentenbeginn_flexibel=(True, P + " § 15 Abs. 1 c", "Ende mit Bezug der Altersrente"),
+     leistungsdauer_unbegrenzt=(True, P + " § 1 Abs. 1", "für die Dauer der Arbeitsunfähigkeit, keine Höchstdauer?"),
+     nachversicherung=(False, P, NG),
+     beitragsbefreiung=(False, P, NG),
+     transparenz_uebersicht=(False, P, "keine tabellarische Übersicht"),
     )
     d.update(kw)
     return basis(**d)
@@ -52,6 +56,8 @@ def hukk():
      wiedereingliederung=(True, P + " § 4 Abs. 2.2", "Hamburger Modell, Arbeitnehmer bis 182 Tage"),
      kur_reha=(False, P + " § 5 Abs. 1 g", "Kur und Reha ausgeschlossen"),
      nachversicherung=(True, P + " § 4 Abs. 5.1", "bis 10 % je Jahr ohne Risikoprüfung"),
+     karenzzeit_min=(8, "huk.de Produktseite Krankentagegeld", "KT1 ab Tag 8 (Selbstständige), KT6 ab Tag 43"),
+     leistungsdauer_unbegrenzt=(True, "huk.de Produktseite Krankentagegeld", "ohne zeitliche Begrenzung"),
      bu_nachleistung=(True, P + " § 15 Abs. 1 b", "bis 3 Monate"),
      kuendigungsverzicht=(True, P + " § 14 Abs. 1.2", "Verzicht bei angerechneter Vorversicherung?"),
      beitragsbefreiung=(False, P, "keine Beitragsbefreiung während der AU"),
@@ -81,6 +87,7 @@ def bark():
     return mbkt(P,
      kur_reha=(False, P + " § 5 Abs. 1 g", "Kur und Reha ausgeschlossen"),
      kuendigungsverzicht=(True, P + " § 14 Abs. 1.1", "Verzicht für Wechsler aus GKV mit Vorversicherung?"),
+     nachversicherung=NA,
      transparenz_ein_werk=(False, P, "Besondere Tarifbedingungen separat"),
     )
 

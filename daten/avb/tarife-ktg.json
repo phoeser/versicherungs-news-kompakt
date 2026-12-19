@@ -50,8 +50,9 @@
      "hinweis": "außerhalb des gewöhnlichen Aufenthalts nur stationär"
     },
     "nachversicherung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "sucht_entzug": {
      "wert": false,
@@ -69,8 +70,10 @@
      "hinweis": "3 Monate, Unfall keine"
     },
     "leistungsdauer_unbegrenzt": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37 § 1 Abs. 1",
+     "pruefen": true,
+     "hinweis": "für die Dauer der Arbeitsunfähigkeit, keine Höchstdauer"
     },
     "eintrittsalter": {
      "wert": null,
@@ -102,8 +105,9 @@
      "hinweis": "Verzicht nur mit Krankheitskosten-Vollversicherung bei der ARAG"
     },
     "beitragsbefreiung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "anwartschaft": {
      "wert": true,
@@ -126,8 +130,9 @@
      "hinweis": "Sammelwerk aller Zusatztarife"
     },
     "transparenz_uebersicht": {
-     "wert": null,
-     "hinweis": "nicht geprüft"
+     "wert": false,
+     "fundstelle": "ARAG A842 TB/KT 2013 Tarif 37",
+     "hinweis": "keine tabellarische Übersicht"
     },
     "transparenz_verstaendlich": {
      "wert": "mittel"
@@ -200,8 +205,10 @@
      "hinweis": "3 Monate, Unfall keine"
     },
     "leistungsdauer_unbegrenzt": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hallesche AVB PM 25u § 1 Abs. 1",
+     "pruefen": true,
+     "hinweis": "für die Dauer der Arbeitsunfähigkeit, keine Höchstdauer"
     },
     "eintrittsalter": {
      "wert": null,
@@ -233,8 +240,9 @@
      "hinweis": "Verzicht auf ordentliches Kündigungsrecht"
     },
     "beitragsbefreiung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Hallesche AVB PM 25u",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "anwartschaft": {
      "wert": true,
@@ -257,8 +265,9 @@
      "hinweis": "Tarifteil III separat"
     },
     "transparenz_uebersicht": {
-     "wert": null,
-     "hinweis": "nicht geprüft"
+     "wert": false,
+     "fundstelle": "Hallesche AVB PM 25u",
+     "hinweis": "keine tabellarische Übersicht"
     },
     "transparenz_verstaendlich": {
      "wert": "mittel"
@@ -368,8 +377,9 @@
      "hinweis": "Verzicht nur mit Vollversicherung"
     },
     "beitragsbefreiung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "uniVersa uni-KT KVB-086",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "anwartschaft": {
      "wert": true,
@@ -392,8 +402,9 @@
      "hinweis": "ein Bedingungswerk"
     },
     "transparenz_uebersicht": {
-     "wert": null,
-     "hinweis": "nicht geprüft"
+     "wert": false,
+     "fundstelle": "uniVersa uni-KT KVB-086",
+     "hinweis": "keine tabellarische Übersicht"
     },
     "transparenz_verstaendlich": {
      "wert": "mittel"
@@ -456,8 +467,9 @@
      "hinweis": "Entziehungsmaßnahmen ausgeschlossen"
     },
     "karenzzeit_min": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 8,
+     "fundstelle": "huk.de Produktseite Krankentagegeld",
+     "hinweis": "KT1 ab Tag 8 (Selbstständige), KT6 ab Tag 43"
     },
     "wartezeit": {
      "wert": 3,
@@ -465,8 +477,9 @@
      "hinweis": "3 Monate, Unfall keine"
     },
     "leistungsdauer_unbegrenzt": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "huk.de Produktseite Krankentagegeld",
+     "hinweis": "ohne zeitliche Begrenzung"
     },
     "eintrittsalter": {
      "wert": null,
@@ -524,8 +537,9 @@
      "hinweis": "ein Bedingungswerk"
     },
     "transparenz_uebersicht": {
-     "wert": null,
-     "hinweis": "nicht geprüft"
+     "wert": false,
+     "fundstelle": "HUK AVB Krankentagegeld 06.2024",
+     "hinweis": "keine tabellarische Übersicht"
     },
     "transparenz_verstaendlich": {
      "wert": "mittel"
@@ -634,8 +648,9 @@
      "hinweis": "Verzicht nur bei Krankheitskosten-Vollversicherung bei der SDK"
     },
     "beitragsbefreiung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "SDK AVB TA 1.513",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "anwartschaft": {
      "wert": true,
@@ -658,8 +673,9 @@
      "hinweis": "ein Bedingungswerk"
     },
     "transparenz_uebersicht": {
-     "wert": null,
-     "hinweis": "nicht geprüft"
+     "wert": false,
+     "fundstelle": "SDK AVB TA 1.513",
+     "hinweis": "keine tabellarische Übersicht"
     },
     "transparenz_verstaendlich": {
      "wert": "mittel"
@@ -729,8 +745,10 @@
      "hinweis": "3 Monate, Unfall keine"
     },
     "leistungsdauer_unbegrenzt": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Barmenia AVB K 3868 § 1 Abs. 1",
+     "pruefen": true,
+     "hinweis": "für die Dauer der Arbeitsunfähigkeit, keine Höchstdauer"
     },
     "eintrittsalter": {
      "wert": null,
@@ -763,8 +781,9 @@
      "hinweis": "Verzicht für Wechsler aus GKV mit Vorversicherung"
     },
     "beitragsbefreiung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Barmenia AVB K 3868",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "anwartschaft": {
      "wert": true,
@@ -787,8 +806,9 @@
      "hinweis": "Besondere Tarifbedingungen separat"
     },
     "transparenz_uebersicht": {
-     "wert": null,
-     "hinweis": "nicht geprüft"
+     "wert": false,
+     "fundstelle": "Barmenia AVB K 3868",
+     "hinweis": "keine tabellarische Übersicht"
     },
     "transparenz_verstaendlich": {
      "wert": "mittel"
