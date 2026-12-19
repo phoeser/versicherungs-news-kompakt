@@ -342,7 +342,8 @@ const p=new URLSearchParams(location.search);if(p.get('art'))$('t').value=p.get(
 };
 const liste = () => {
   const n = db.gesellschaften.length;
-  const anzahl = Object.entries(T).map(([t, l]) => `${M.anzahl[t][J]} ${l}`).join(', ');
+  const S = gesellschaftenStatistik();
+  const anzahl = Object.entries(T).map(([t, l]) => `${S.z(t)} ${l}`).join(', ');
   const L = gesellschaftenListe('../', '');
   return kopf(`Alle ${n} Versicherungsunternehmen in Deutschland – Versicherungs News Kompakt`, `Alle ${n} Versicherer, Pensionskassen und Pensionsfonds unter Aufsicht in Deutschland mit Beiträgen ${J}, Kennzahlen und Beschwerden.`, 2,
     `<link rel="canonical" href="${SITE}/versicherer/gesellschaften/">\n`) + `
@@ -352,7 +353,7 @@ const liste = () => {
 <p class="kicker">Gesellschaften · Stand ${stand}</p>
 <h1>Alle <span class="g">${n} Versicherungsunternehmen</span> in Deutschland</h1>
 <p class="lead">Jede Gesellschaft der BaFin-Erstversicherungsstatistik, dazu die dort geführten öffentlichen Versicherer unter Landesaufsicht. Für jede gibt es eine eigene Seite mit Beiträgen, Kosten- und Schadenquoten, Sparten und Beschwerden.</p>
-<p class="meta vsrc">Geschäftstätig Ende ${J}: ${esc(anzahl)}. Quelle: <a href="${esc(Q.st2025.url)}">${esc(Q.st2025.titel)}</a></p>
+<p class="meta vsrc">Geschäftstätig unter BaFin-Aufsicht Ende ${J}: ${S.aktivBund} Versicherer, davon ${esc(anzahl)}. Dazu kommen ${S.land} Unternehmen unter Landesaufsicht und ${S.inaktiv}, die kein Neugeschäft mehr zeichnen. Quelle: <a href="${esc(Q.st2025.url)}">${esc(Q.st2025.titel)}</a></p>
 </section>
 ${L.html}
 </main>
@@ -513,6 +514,6 @@ export const gruppenSumme = id => {
 export const gesellschaftenStatistik = () => {
   const aktivBund = db.gesellschaften.filter(g => g.geschaeftstaetig && g.aufsicht.startsWith('Bund'));
   const z = t => aktivBund.filter(g => g.typ === t).length;
-  return { gesamt: db.gesellschaften.length, aktivBund: aktivBund.length, z, land: db.gesellschaften.filter(g => g.aufsicht.startsWith('Land')).length,
+  return { gesamt: db.gesellschaften.length, aktivBund: aktivBund.length, z, quelle: Q.st2025, land: db.gesellschaften.filter(g => g.aufsicht.startsWith('Land')).length,
     inaktiv: db.gesellschaften.filter(g => !g.geschaeftstaetig).length, rueck: db.gesellschaften.filter(g => g.typ === 'rueck').length, sterbe: db.gesellschaften.filter(g => g.typ === 'sterbekasse').length };
 };
