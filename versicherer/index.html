@@ -26,18 +26,22 @@ i.addEventListener('focus',lade);i.addEventListener('input',async()=>{await lade
 l.innerHTML=r.length?r.map(x=>'<li><a href="../'+x.u+'">'+x.n.replace(/[<&]/g,c=>c==='<'?'&lt;':'&amp;')+' <small>'+x.k+'</small></a></li>').join(''):'<li class="vmute">Nichts gefunden</li>';l.hidden=false;});
 i.addEventListener('keydown',e=>{if(e.key==='Enter'){const a=l.querySelector('a');if(a)location.href=a.href;}});})();</script>
 <ul class="stats">
-<li><a class="vkachel" href="gesellschaften/?aktiv=1"><b>469</b><span>Unternehmen unter BaFin-Aufsicht</span><small>Liste: 518 geschäftstätig ›</small></a></li>
-<li><a class="vkachel" href="gesellschaften/?art=schaden_unfall&amp;aktiv=1"><b>193</b><span>Schaden- und Unfallversicherer</span><small>Liste: 193 ›</small></a></li>
-<li><a class="vkachel" href="gesellschaften/?art=leben&amp;aktiv=1"><b>77</b><span>Lebensversicherer</span><small>Liste: 77 ›</small></a></li>
-<li><a class="vkachel" href="gesellschaften/?art=kranken&amp;aktiv=1"><b>43</b><span>private Krankenversicherer</span><small>Liste: 42 ›</small></a></li>
+<li><a class="vkachel vk-gesamt" href="gesellschaften/?aktiv=1"><b>518</b><span>Versicherer, geschäftstätig unter BaFin-Aufsicht</span><small>alle in der Liste ›</small></a></li>
+<li><a class="vkachel" href="gesellschaften/?art=schaden_unfall&amp;aktiv=1"><b>193</b><span>Schaden- und Unfallversicherer</span><small>Liste ›</small></a></li>
+<li><a class="vkachel" href="gesellschaften/?art=leben&amp;aktiv=1"><b>77</b><span>Lebensversicherer</span><small>Liste ›</small></a></li>
+<li><a class="vkachel" href="gesellschaften/?art=kranken&amp;aktiv=1"><b>42</b><span>private Krankenversicherer</span><small>Liste ›</small></a></li>
+<li><a class="vkachel" href="gesellschaften/?art=pensionskasse&amp;aktiv=1"><b>118</b><span>Pensionskassen</span><small>Liste ›</small></a></li>
+<li><a class="vkachel" href="gesellschaften/?art=pensionsfonds&amp;aktiv=1"><b>34</b><span>Pensionsfonds</span><small>Liste ›</small></a></li>
+<li><a class="vkachel" href="gesellschaften/?art=rueck&amp;aktiv=1"><b>28</b><span>Rückversicherer</span><small>Liste ›</small></a></li>
+<li><a class="vkachel" href="gesellschaften/?art=sterbekasse&amp;aktiv=1"><b>26</b><span>Sterbekassen</span><small>Liste ›</small></a></li>
 </ul>
-<p class="meta vsrc">Dazu <a href="gesellschaften/?art=pensionskasse&amp;aktiv=1">122 Pensionskassen</a> und <a href="gesellschaften/?art=pensionsfonds&amp;aktiv=1">34 Pensionsfonds</a>, Stand 2025. Quelle: <a href="https://www.cash-online.de/a/bafin-jahresstatistik-erstversicherer-2025-markt-waechst-deutlich-731926/">Cash.: BaFin-Jahresstatistik Erstversicherer 2025 (Zahlen aus dem BaFin-Jahresbericht 2025)</a></p>
-<details class="meta vsrc"><summary>Warum die Liste andere Zahlen zeigt</summary>
-<p>Die Kästen zeigen die Zahlen aus dem BaFin-Jahresbericht (469 = 193 + 77 + 43 + 122 + 34). Unsere Liste enthält 544 Gesellschaften aus der BaFin-Erstversicherungsstatistik, weil sie mehr umfasst: 30 Rückversicherer, 26 Sterbekassen, 6 Unternehmen unter Landesaufsicht und 20 Gesellschaften, die kein Neugeschäft mehr zeichnen oder im Berichtsjahr aufgegangen sind. Ein Klick auf einen Kasten filtert die Liste auf geschäftstätige Unternehmen unter Bundesaufsicht. Kleine Abweichungen (zum Beispiel 42 statt 43 Krankenversicherer) entstehen, weil die Statistik einen anderen Stichtag hat als der Jahresbericht.</p></details>
+<p class="meta vsrc">193 + 77 + 42 + 118 + 34 + 28 + 26 = 518. Gezählt sind alle Gesellschaften der BaFin-Erstversicherungsstatistik 2025, die unter Bundesaufsicht stehen und noch Geschäft zeichnen. Quelle: <a href="https://www.bafin.de/DE/die-bafin/publikationen-daten/statistiken/erstversicherung/erstversicherung_node.html">BaFin: Statistik der BaFin – Erstversicherungsunternehmen 2025 (Tabellenteil)</a></p>
+<details class="meta vsrc"><summary>Warum andere Quellen andere Zahlen nennen</summary>
+<p>Der BaFin-Jahresbericht nennt 469 beaufsichtigte Unternehmen (<a href="https://www.cash-online.de/a/bafin-jahresstatistik-erstversicherer-2025-markt-waechst-deutlich-731926/">Cash.: BaFin-Jahresstatistik Erstversicherer 2025 (Zahlen aus dem BaFin-Jahresbericht 2025)</a>), weil er nur Schaden- und Unfall-, Lebens- und Krankenversicherer, Pensionskassen und Pensionsfonds zählt, ohne Rückversicherer und Sterbekassen, und einen anderen Stichtag hat. Insgesamt enthält unsere Datenbank 544 Gesellschaften: Zu den 518 oben kommen 6 Unternehmen unter Landesaufsicht und 20 Gesellschaften, die kein Neugeschäft mehr zeichnen oder im Berichtsjahr aufgegangen sind.</p></details>
 </section>
 
 <div class="vsp-grid vstart">
-<a class="card vsp" href="gesellschaften/"><p class="kicker">Neu</p><h3>Alle 544 Gesellschaften</h3><p class="meta">Jede Versicherungsgesellschaft mit eigener Seite: Beiträge, Kosten- und Schadenquoten, Sparten, Beschwerden.</p></a>
+<a class="card vsp" href="gesellschaften/"><p class="kicker">Neu</p><h3>Alle Gesellschaften</h3><p class="meta">Jede Versicherungsgesellschaft mit eigener Seite, auch solche unter Landesaufsicht oder in Abwicklung: Beiträge, Kosten- und Schadenquoten, Sparten, Beschwerden.</p></a>
 <a class="card vsp" href="ranglisten/"><p class="kicker">Neu</p><h3>Ranglisten</h3><p class="meta">Combined Ratio je Sparte, Solvenzquoten, Kosten, Wachstum und Beschwerden: wer vorne liegt und wer hinten.</p></a>
 <a class="card vsp" href="vergleich/"><p class="kicker">Neu</p><h3>Zwei Versicherer vergleichen</h3><p class="meta">Zwei Gesellschaften nebeneinander: Beiträge, Wachstum, Combined Ratio je Sparte, Kosten, Solvenzquote, Beschwerden.</p></a>
 <a class="card vsp" href="sparten/"><p class="kicker">Neu</p><h3>Spartenvergleiche</h3><p class="meta">Kfz, Haftpflicht, Wohngebäude, Hausrat, Rechtsschutz, Leben, Kranken: alle Anbieter mit denselben Kennzahlen.</p></a>
