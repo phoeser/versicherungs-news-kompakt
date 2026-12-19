@@ -214,7 +214,7 @@ await import('./build-start.mjs');
   };
   lauf(out, 'versicherer/');
   if (existsSync(join(root, 'avb'))) lauf(join(root, 'avb'), 'avb/'); // vorher: node tools/build-avb.mjs
-  for (const d of ['meldungen', 'folgen']) if (existsSync(join(root, d))) lauf(join(root, d), `${d}/`); // aus build-start.mjs
+  for (const d of ['meldungen', 'folgen', 'reports']) if (existsSync(join(root, d))) lauf(join(root, d), `${d}/`); // aus build-start.mjs
   const basis = ['', 'impressum/', 'datenschutz/'];
   // lastmod je Bereich aus dem Datenstand der jeweiligen Quelle
   const lies = p => { try { return JSON.parse(readFileSync(join(root, p), 'utf8')); } catch { return null; } };
@@ -222,7 +222,7 @@ await import('./build-start.mjs');
   const meld = (lies('daten/meldungen.json')?.meldungen || []).map(m => m.datum).sort().pop();
   const folgenD = Object.fromEntries((lies('daten/folgen.json')?.folgen || []).map(f => [`folgen/${f.nr}-${f.slug}/`, f.datum]));
   const neu = [meld, ...Object.values(folgenD)].filter(Boolean).sort().pop();
-  const lastmod = u => folgenD[u] || (u === '' || u === 'meldungen/' || u === 'folgen/' ? neu : u.startsWith('avb/') ? avbStand : /gesellschaft|sparten|ranglisten/.test(u) ? gesStand : u.startsWith('versicherer/') ? db.stand : '2026-12-13') || db.stand;
+  const lastmod = u => folgenD[u] || (u === '' || u === 'meldungen/' || u === 'folgen/' ? neu : u.startsWith('avb/') || u.startsWith('reports/') ? avbStand : /gesellschaft|sparten|ranglisten/.test(u) ? gesStand : u.startsWith('versicherer/') ? db.stand : '2026-12-13') || db.stand;
   const prio = u => u === '' ? '1.0' : u === 'versicherer/' || u === 'avb/' || u === 'meldungen/' ? '0.9' : /ranglisten|sparten|^avb\/([a-z]+\/)?$|^folgen\//.test(u) ? '0.8' : '0.6';
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...basis, ...urls.sort()].map(u => `<url><loc>${SITE}/${u}</loc><lastmod>${lastmod(u)}</lastmod><priority>${prio(u)}</priority></url>`).join('\n')}\n</urlset>\n`;
   writeFileSync(join(root, 'sitemap.xml'), xml);
