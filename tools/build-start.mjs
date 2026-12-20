@@ -30,8 +30,11 @@ const order = [...meldungen].sort((a, b) => b.datum.localeCompare(a.datum));
 const neueste = order[0]?.datum || new Date().toISOString().slice(0, 10);
 const eps = [...folgen].sort((a, b) => b.nr - a.nr);
 const stand = [neueste, eps[0]?.datum].filter(Boolean).sort().pop();
-// Startseite: Meldungen der letzten 21 Tage, der Rest im Archiv.
-const grenze = new Date(dt(neueste).getTime() - 20 * 864e5).toISOString().slice(0, 10);
+// Startseite: nur Meldungen der letzten 14 Tage (ab Bau-Datum), der Rest steht im Archiv.
+// Zusätzlich blendet FILTER_JS im Browser alles aus, was beim Besuch älter als 14 Tage ist.
+const TAGE = 14;
+const heute = new Date().toISOString().slice(0, 10);
+const grenze = new Date(dt(heute).getTime() - (TAGE - 1) * 864e5).toISOString().slice(0, 10);
 const aktuell = order.filter(n => n.datum >= grenze);
 const woche = new Date(dt(neueste).getTime() - 6 * 864e5).toISOString().slice(0, 10);
 let brief = order.filter(n => n.top && n.datum >= woche);
@@ -53,6 +56,7 @@ function slug(s) { return s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'o
 // Filter und Suche: arbeitet auf den fertigen Artikeln, blendet nur aus.
 const FILTER_JS = `<script>
 (()=>{const C=${JSON.stringify(C)};const f=document.getElementById('flt'),L=document.getElementById('list');if(!f||!L)return;
+if(L.dataset.tage){const g=new Date(Date.now()-(+L.dataset.tage-1)*864e5).toISOString().slice(0,10);for(const a of L.querySelectorAll('article')){const t=a.querySelector('time');if(t&&t.getAttribute('datetime')<g)a.remove();}}
 const arts=[...L.querySelectorAll('article')],leer=document.createElement('p');leer.className='note';leer.textContent='Keine Meldung passt zu dieser Auswahl.';leer.hidden=true;L.appendChild(leer);
 let cat='',q='';f.insertAdjacentHTML('afterbegin',[['','Alle'],...Object.entries(C)].map(([k,v])=>'<button type="button" data-c="'+k+'" aria-pressed="'+(k==='')+'">'+v.replace(/&/g,'&amp;')+'</button>').join(''));
 function draw(){const t=q.toLowerCase();let n=0;for(const a of arts){const ok=(!cat||a.dataset.c===cat)&&(!t||a.textContent.toLowerCase().includes(t));a.hidden=!ok;if(ok)n++;}leer.hidden=n>0;}
@@ -108,7 +112,7 @@ ${k ? `<a class="claim" href="avb/datenbank/"><span class="claim-k">Neu · koste
 <div class="cards news" id="brief">${brief.map(briefHtml).join('')}</div>
 <div class="sec-head" id="meldungen"><div><p class="kicker">Nachrichten</p><h2>Aktuelle Meldungen</h2></div></div>
 <div class="flt" id="flt"><input id="q" type="search" placeholder="Meldungen durchsuchen" aria-label="Meldungen durchsuchen"></div>
-<div class="nl" id="list">${aktuell.map(n => meldungHtml(n)).join('\n')}</div>
+<div class="nl" id="list" data-tage="${TAGE}">${aktuell.map(n => meldungHtml(n)).join('\n')}</div>
 ${order.length > aktuell.length ? `<p class="meta"><a href="meldungen/">Alle ${order.length} Meldungen im Archiv →</a></p>` : `<p class="meta"><a href="meldungen/">Zum Nachrichtenarchiv →</a></p>`}
 <div class="sec-head" id="folgen"><div><p class="kicker">Podcast</p><h2>Alle Folgen</h2></div></div>
 <div class="eps">${eps.map(f => folgeKarte(f, '')).join('')}</div>
@@ -199,7 +203,7 @@ ${fuss(2)}</body></html>
 Stand: ${stand}. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
 ## Nachrichten und Podcast
-- [Startseite mit aktuellen Meldungen](${SITE}/): Briefing der Woche, Meldungen der letzten drei Wochen
+- [Startseite mit aktuellen Meldungen](${SITE}/): Briefing der Woche, Meldungen der letzten 14 Tage
 - [Nachrichtenarchiv](${SITE}/meldungen/): alle ${order.length} Meldungen, jede mit Link zur Originalquelle
 - [Alle Podcastfolgen](${SITE}/folgen/): Shownotes und Transkripte
 ${eps.slice(0, 10).map(f => `- [Folge ${f.nr}: ${f.titel}](${SITE}/${folgePfad(f)}) (${f.datum}): ${f.untertitel}`).join('\n')}

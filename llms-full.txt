@@ -5,7 +5,7 @@
 Stand: 2026-12-21. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
 ## Nachrichten und Podcast
-- [Startseite mit aktuellen Meldungen](https://versicherungs-news-kompakt.de/): Briefing der Woche, Meldungen der letzten drei Wochen
+- [Startseite mit aktuellen Meldungen](https://versicherungs-news-kompakt.de/): Briefing der Woche, Meldungen der letzten 14 Tage
 - [Nachrichtenarchiv](https://versicherungs-news-kompakt.de/meldungen/): alle 52 Meldungen, jede mit Link zur Originalquelle
 - [Alle Podcastfolgen](https://versicherungs-news-kompakt.de/folgen/): Shownotes und Transkripte
 - [Folge 4: Wochenstart 21. Dezember](https://versicherungs-news-kompakt.de/folgen/4-wochenstart-21-dezember/) (2026-12-21): gemeinsamer Lebensversicherer, Personalien, erster Cat Bond der Deutschen Rück
