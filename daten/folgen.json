@@ -2,14 +2,70 @@
  "show": {
   "name": "Versicherungs News Kompakt",
   "spotify": "https://open.spotify.com/show/5Zc1sP2PSvbGFGGc9mT791",
-  "sprecher": ["Paul", "Paula"],
+  "sprecher": [
+   "Paul",
+   "Paula"
+  ],
   "autor": "Paul Höser",
   "rhythmus": "Montag bis Freitag um 6:30 Uhr"
  },
  "folgen": [
-  {"nr": 3, "slug": "wochenrueckblick-kw-51", "datum": "2026-12-18", "dauer_min": 13, "titel": "Wochenrückblick KW 51", "untertitel": "ruhiges Katastrophenjahr, Kampf ums Altersvorsorgedepot", "text": "Swiss Re meldet die niedrigsten versicherten Naturkatastrophenschäden seit sieben Jahren, Trade Republic, Deka und Scalable ringen ums Altersvorsorgedepot, BarmeniaGothaer erwartet weniger Dynamik und die Itzehoer bekommt einen neuen Chef. Zahl der Woche: ADAC Autoversicherung mit plus 27,3 Prozent.", "audio": "audio/folge-03-rueckblick-kw51.mp3", "spotify": "https://open.spotify.com/episode/0rRlb4K6wDZetRBL6cEnon", "skript": "daten/skripte/folge-03.txt"},
-  {"nr": 2, "slug": "ausblick-2027", "datum": "2026-12-14", "dauer_min": 6, "titel": "Ausblick 2027", "untertitel": "was auf die Branche zukommt", "text": "BaFin-Schwerpunkte von Governance bis Cyber, steigende Kfz-Beiträge bei einer erwarteten Schaden-Kosten-Quote von 99 Prozent und die Eckpunkte für eine Elementarversicherung als Standard.", "audio": "audio/folge-02-ausblick-2027.mp3", "spotify": "https://open.spotify.com/episode/4r0GQyJLrAme0Bi1ezXmUX"},
-  {"nr": 1, "slug": "rueckblick-kw-50", "datum": "2026-12-14", "dauer_min": 5, "titel": "Rückblick KW 50", "untertitel": "Allianz-Rochade, Munich Re und 155 Vorsorgeverträge", "text": "Allianz-Re-Chef Holger Tewes-Kampelmann wird Finanzvorstand der Allianz, die Munich Re plant nach einem Rekordjahr vorsichtiger, und zur neuen privaten Altersvorsorge sind 155 Verträge zertifiziert.", "audio": "audio/folge-01-rueckblick-kw50.mp3", "spotify": "https://open.spotify.com/episode/2ZOi7agK1MiopPpvMOaeFP"},
-  {"nr": 0, "slug": "trailer", "datum": "2026-12-14", "dauer_min": 1, "titel": "Trailer", "untertitel": "das ist Versicherungs News Kompakt", "text": "Paul und Paula stellen den Podcast vor: montags bis freitags um 6:30 Uhr die Nachrichten der Versicherungswelt in acht bis zehn Minuten.", "audio": "audio/folge-00-trailer.mp3", "spotify": "https://open.spotify.com/episode/6tW8XBQbltmf275EYgTKr5"}
+  {
+   "nr": 4,
+   "slug": "wochenstart-21-dezember",
+   "datum": "2026-12-21",
+   "dauer_min": 9,
+   "titel": "Wochenstart 21. Dezember",
+   "untertitel": "gemeinsamer Lebensversicherer, Personalien, erster Cat Bond der Deutschen Rück",
+   "text": "Provinzial und Versicherungskammer Bayern gründen einen gemeinsamen Lebensversicherer, dazu Personalien von Andreas Eurich bis BCA, der erste Cat Bond der Deutschen Rück und 7,6 Millionen Euro Schaden durch Veruntreuung.",
+   "audio": "audio/folge-04-wochenstart-21-dezember.mp3",
+   "spotify": "https://open.spotify.com/show/5Zc1sP2PSvbGFGGc9mT791",
+   "skript": "daten/skripte/folge-04.txt"
+  },
+  {
+   "nr": 3,
+   "slug": "wochenrueckblick-kw-51",
+   "datum": "2026-12-18",
+   "dauer_min": 13,
+   "titel": "Wochenrückblick KW 51",
+   "untertitel": "ruhiges Katastrophenjahr, Kampf ums Altersvorsorgedepot",
+   "text": "Swiss Re meldet die niedrigsten versicherten Naturkatastrophenschäden seit sieben Jahren, Trade Republic, Deka und Scalable ringen ums Altersvorsorgedepot, BarmeniaGothaer erwartet weniger Dynamik und die Itzehoer bekommt einen neuen Chef. Zahl der Woche: ADAC Autoversicherung mit plus 27,3 Prozent.",
+   "audio": "audio/folge-03-rueckblick-kw51.mp3",
+   "spotify": "https://open.spotify.com/episode/0rRlb4K6wDZetRBL6cEnon",
+   "skript": "daten/skripte/folge-03.txt"
+  },
+  {
+   "nr": 2,
+   "slug": "ausblick-2027",
+   "datum": "2026-12-14",
+   "dauer_min": 6,
+   "titel": "Ausblick 2027",
+   "untertitel": "was auf die Branche zukommt",
+   "text": "BaFin-Schwerpunkte von Governance bis Cyber, steigende Kfz-Beiträge bei einer erwarteten Schaden-Kosten-Quote von 99 Prozent und die Eckpunkte für eine Elementarversicherung als Standard.",
+   "audio": "audio/folge-02-ausblick-2027.mp3",
+   "spotify": "https://open.spotify.com/episode/4r0GQyJLrAme0Bi1ezXmUX"
+  },
+  {
+   "nr": 1,
+   "slug": "rueckblick-kw-50",
+   "datum": "2026-12-14",
+   "dauer_min": 5,
+   "titel": "Rückblick KW 50",
+   "untertitel": "Allianz-Rochade, Munich Re und 155 Vorsorgeverträge",
+   "text": "Allianz-Re-Chef Holger Tewes-Kampelmann wird Finanzvorstand der Allianz, die Munich Re plant nach einem Rekordjahr vorsichtiger, und zur neuen privaten Altersvorsorge sind 155 Verträge zertifiziert.",
+   "audio": "audio/folge-01-rueckblick-kw50.mp3",
+   "spotify": "https://open.spotify.com/episode/2ZOi7agK1MiopPpvMOaeFP"
+  },
+  {
+   "nr": 0,
+   "slug": "trailer",
+   "datum": "2026-12-14",
+   "dauer_min": 1,
+   "titel": "Trailer",
+   "untertitel": "das ist Versicherungs News Kompakt",
+   "text": "Paul und Paula stellen den Podcast vor: montags bis freitags um 6:30 Uhr die Nachrichten der Versicherungswelt in acht bis zehn Minuten.",
+   "audio": "audio/folge-00-trailer.mp3",
+   "spotify": "https://open.spotify.com/episode/6tW8XBQbltmf275EYgTKr5"
+  }
  ]
 }
