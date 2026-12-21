@@ -11,6 +11,18 @@
  },
  "folgen": [
   {
+   "nr": 5,
+   "slug": "produkte-tarife-22-dezember",
+   "datum": "2026-12-22",
+   "dauer_min": 9,
+   "titel": "Produkte & Tarife 22. Dezember",
+   "untertitel": "Endspurt beim Altersvorsorgedepot, Kranken-Werte 2027, Progressive kauft Fetch",
+   "text": "Zehn Tage vor dem Start des Altersvorsorgedepots: Kosten und Lockangebote von ING bis Union Investment, die neuen Werte für Kranken- und Pflegeversicherte 2027 und der 1,2-Milliarden-Dollar-Kauf des Tierversicherers Fetch durch Progressive.",
+   "audio": "audio/folge-05-produkte-tarife-22-dezember.mp3",
+   "spotify": "https://open.spotify.com/show/5Zc1sP2PSvbGFGGc9mT791",
+   "skript": "daten/skripte/folge-05.txt"
+  },
+  {
    "nr": 4,
    "slug": "wochenstart-21-dezember",
    "datum": "2026-12-21",

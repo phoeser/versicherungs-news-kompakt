@@ -2,12 +2,13 @@
 
 > Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 520 Tarifen in 18 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
 
-Stand: 2026-12-21. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
+Stand: 2026-12-22. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
 ## Nachrichten und Podcast
 - [Startseite mit aktuellen Meldungen](https://versicherungs-news-kompakt.de/): Briefing der Woche, Meldungen der letzten 14 Tage
-- [Nachrichtenarchiv](https://versicherungs-news-kompakt.de/meldungen/): alle 52 Meldungen, jede mit Link zur Originalquelle
+- [Nachrichtenarchiv](https://versicherungs-news-kompakt.de/meldungen/): alle 63 Meldungen, jede mit Link zur Originalquelle
 - [Alle Podcastfolgen](https://versicherungs-news-kompakt.de/folgen/): Shownotes und Transkripte
+- [Folge 5: Produkte & Tarife 22. Dezember](https://versicherungs-news-kompakt.de/folgen/5-produkte-tarife-22-dezember/) (2026-12-22): Endspurt beim Altersvorsorgedepot, Kranken-Werte 2027, Progressive kauft Fetch
 - [Folge 4: Wochenstart 21. Dezember](https://versicherungs-news-kompakt.de/folgen/4-wochenstart-21-dezember/) (2026-12-21): gemeinsamer Lebensversicherer, Personalien, erster Cat Bond der Deutschen Rück
 - [Folge 3: Wochenrückblick KW 51](https://versicherungs-news-kompakt.de/folgen/3-wochenrueckblick-kw-51/) (2026-12-18): ruhiges Katastrophenjahr, Kampf ums Altersvorsorgedepot
 - [Folge 2: Ausblick 2027](https://versicherungs-news-kompakt.de/folgen/2-ausblick-2027/) (2026-12-14): was auf die Branche zukommt
