@@ -11,144 +11,150 @@
    "stufe": "komfort",
    "quelle": {
     "url": "https://www.swisslife.de/content/dam/de/documents/5a/18324.pdf",
-    "dokument": "Swiss Life Lebensversicherung SE, Allgemeine Bedingungen selbstständige Grundfähigkeitsversicherung (Vitalschutz Flex) AVB_BC_GFV_2025_01",
-    "stand": "2025-01",
+    "dokument": "Swiss Life Lebensversicherung SE, Allgemeine Bedingungen Vitalschutz Flex AVB_BC_GFV_2027_01, Stand 01.2027",
+    "stand": "2027-01",
     "abgerufen": "2026-12-22"
    },
    "sparte": "gf",
    "kriterien": {
     "anzahl_faehigkeiten": {
      "wert": 24,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3"
     },
     "sehen": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "hoeren": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "sprechen": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "haende": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "arme": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "gehen": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "treppen": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "knien_buecken": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "sitzen": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "autofahren": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3",
      "hinweis": "Fahrerlaubnisverlust Klasse A/B/T/L"
     },
     "geistig": {
      "wert": false,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4",
      "hinweis": "nur als Option"
     },
     "pflege": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "psyche": {
      "wert": false,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.5.2",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.5.2",
      "hinweis": "nur als Option"
     },
     "prognose_monate": {
      "wert": 6,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10"
     },
     "rueckwirkend": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 11.1"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 11.1"
     },
     "arbeitsunfaehigkeit": {
      "wert": false,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.5.1",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.5.1",
      "hinweis": "nur als Option"
     },
     "nachversicherung": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Abschnitt 30",
-     "pruefen": true,
-     "hinweis": "Inhalt nicht gelesen"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Kapitel I",
+     "hinweis": "ereignisabhängig"
     },
     "leistungsdynamik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01",
+     "hinweis": "nur wenn vereinbart"
     },
     "endalter": {
      "wert": null,
      "hinweis": "nicht angegeben"
     },
     "krieg_passiv": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01",
+     "hinweis": "Ausland, nicht aktiv beteiligt"
     },
     "abc_terror": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01",
+     "hinweis": "Treuhänder"
     },
     "verzicht_19_4": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 15.2.4",
+     "hinweis": "rückwirkende Vertragsanpassung"
     },
     "keine_gefahrerhoehung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01",
+     "pruefen": true,
+     "hinweis": "keine Anzeigepflicht geregelt"
     },
     "ruecktritt_frist": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 5,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 15.2"
     },
     "stundung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 9.4",
+     "hinweis": "nur allgemeine Stundung bei Zahlungsschwierigkeiten"
     },
     "weltweit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01"
     },
     "umtausch_bu": {
      "wert": false,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.5.4",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.5.4",
      "hinweis": "BU-Wechsel nur als Option"
     },
     "keine_arztanordnung": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.2",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.2",
      "hinweis": "keine Operation"
     },
     "transparenz_ein_werk": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01",
      "hinweis": "ein Bedingungswerk"
     },
     "transparenz_uebersicht": {
      "wert": false,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01",
      "hinweis": "keine tabellarische Übersicht"
     },
     "transparenz_verstaendlich": {
@@ -165,143 +171,149 @@
    "stufe": "premium",
    "quelle": {
     "url": "https://www.swisslife.de/content/dam/de/documents/5a/18324.pdf",
-    "dokument": "Swiss Life Lebensversicherung SE, Allgemeine Bedingungen selbstständige Grundfähigkeitsversicherung (Vitalschutz Flex) AVB_BC_GFV_2025_01",
-    "stand": "2025-01",
+    "dokument": "Swiss Life Lebensversicherung SE, Allgemeine Bedingungen Vitalschutz Flex AVB_BC_GFV_2027_01, Stand 01.2027",
+    "stand": "2027-01",
     "abgerufen": "2026-12-22"
    },
    "sparte": "gf",
    "kriterien": {
     "anzahl_faehigkeiten": {
      "wert": 35,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.4"
     },
     "sehen": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "hoeren": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "sprechen": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "haende": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "arme": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "gehen": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "treppen": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "knien_buecken": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "sitzen": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "autofahren": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3",
      "hinweis": "Fahrerlaubnisverlust Klasse A/B/T/L"
     },
     "geistig": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "pflege": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.3/10.4"
     },
     "psyche": {
      "wert": false,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.5.2",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.5.2",
      "hinweis": "nur als Option"
     },
     "prognose_monate": {
      "wert": 6,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10"
     },
     "rueckwirkend": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 11.1"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 11.1"
     },
     "arbeitsunfaehigkeit": {
      "wert": false,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.5.1",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.5.1",
      "hinweis": "nur als Option"
     },
     "nachversicherung": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Abschnitt 30",
-     "pruefen": true,
-     "hinweis": "Inhalt nicht gelesen"
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Kapitel I",
+     "hinweis": "ereignisabhängig"
     },
     "leistungsdynamik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01",
+     "hinweis": "nur wenn vereinbart"
     },
     "endalter": {
      "wert": null,
      "hinweis": "nicht angegeben"
     },
     "krieg_passiv": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01",
+     "hinweis": "Ausland, nicht aktiv beteiligt"
     },
     "abc_terror": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01",
+     "hinweis": "Treuhänder"
     },
     "verzicht_19_4": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 15.2.4",
+     "hinweis": "rückwirkende Vertragsanpassung"
     },
     "keine_gefahrerhoehung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01",
+     "pruefen": true,
+     "hinweis": "keine Anzeigepflicht geregelt"
     },
     "ruecktritt_frist": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 5,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 15.2"
     },
     "stundung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 9.4",
+     "hinweis": "nur allgemeine Stundung bei Zahlungsschwierigkeiten"
     },
     "weltweit": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01"
     },
     "umtausch_bu": {
      "wert": false,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.5.4",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.5.4",
      "hinweis": "BU-Wechsel nur als Option"
     },
     "keine_arztanordnung": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.2",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01 Ziff. 10.2",
      "hinweis": "keine Operation"
     },
     "transparenz_ein_werk": {
      "wert": true,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01",
      "hinweis": "ein Bedingungswerk"
     },
     "transparenz_uebersicht": {
      "wert": false,
-     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01",
+     "fundstelle": "Swiss Life AVB_BC_GFV_2027_01",
      "hinweis": "keine tabellarische Übersicht"
     },
     "transparenz_verstaendlich": {
@@ -719,8 +731,7 @@
     "nachversicherung": {
      "wert": true,
      "fundstelle": "die Bayerische 26L06 § 26",
-     "pruefen": true,
-     "hinweis": "Inhalt nicht gelesen"
+     "hinweis": "ereignisabhängig"
     },
     "leistungsdynamik": {
      "wert": false,
@@ -741,8 +752,9 @@
      "hinweis": "Treuhänder"
     },
     "verzicht_19_4": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "die Bayerische 26L06 § 8",
+     "hinweis": "Vertragsanpassung bleibt"
     },
     "keine_gefahrerhoehung": {
      "wert": true,
@@ -764,8 +776,7 @@
     "umtausch_bu": {
      "wert": true,
      "fundstelle": "die Bayerische 26L06 § 29",
-     "pruefen": true,
-     "hinweis": "Inhalt nicht gelesen"
+     "hinweis": "Wechseloption ohne Gesundheitsprüfung"
     },
     "keine_arztanordnung": {
      "wert": true,
@@ -878,8 +889,7 @@
     "nachversicherung": {
      "wert": true,
      "fundstelle": "NÜRNBERGER GN331010 § 15",
-     "pruefen": true,
-     "hinweis": "Inhalt nicht gelesen"
+     "hinweis": "auch ohne Anlass in den ersten 5 Jahren"
     },
     "leistungsdynamik": {
      "wert": false,
@@ -901,16 +911,19 @@
      "hinweis": "Treuhänder"
     },
     "verzicht_19_4": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "NÜRNBERGER GN331010 § 6 Abs. 11",
+     "hinweis": "nur bei schuldloser Verletzung"
     },
     "keine_gefahrerhoehung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010",
+     "pruefen": true,
+     "hinweis": "keine Anzeigepflicht geregelt"
     },
     "ruecktritt_frist": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 5,
+     "fundstelle": "NÜRNBERGER GN331010 § 6 Abs. 16"
     },
     "stundung": {
      "wert": true,
@@ -921,13 +934,13 @@
      "fundstelle": "NÜRNBERGER GN331010 § 1 Abs. 22"
     },
     "umtausch_bu": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "NÜRNBERGER GN331010",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "keine_arztanordnung": {
      "wert": true,
      "fundstelle": "NÜRNBERGER GN331010 § 2",
-     "pruefen": true,
      "hinweis": "keine Operation"
     },
     "transparenz_ein_werk": {
@@ -1038,13 +1051,12 @@
     },
     "nachversicherung": {
      "wert": true,
-     "fundstelle": "BarmeniaGothaer 216821 § 19",
-     "pruefen": true,
-     "hinweis": "Inhalt nicht gelesen"
+     "fundstelle": "BarmeniaGothaer 216821 § 19"
     },
     "leistungsdynamik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821 § 18",
+     "hinweis": "nur Dynamik bzw. Gewinnrente"
     },
     "endalter": {
      "wert": null,
@@ -1060,12 +1072,15 @@
      "hinweis": "Treuhänder"
     },
     "verzicht_19_4": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821 § 7 IV",
+     "hinweis": "Vertragsanpassung bei Fahrlässigkeit"
     },
     "keine_gefahrerhoehung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821",
+     "pruefen": true,
+     "hinweis": "keine Anzeigepflicht geregelt"
     },
     "ruecktritt_frist": {
      "wert": 5,
@@ -1083,8 +1098,7 @@
     "umtausch_bu": {
      "wert": true,
      "fundstelle": "BarmeniaGothaer 216821 § 22",
-     "pruefen": true,
-     "hinweis": "Inhalt nicht gelesen"
+     "hinweis": "zu bestimmten Anlässen ohne Risikoprüfung"
     },
     "keine_arztanordnung": {
      "wert": true,
@@ -1195,13 +1209,12 @@
     },
     "nachversicherung": {
      "wert": true,
-     "fundstelle": "BarmeniaGothaer 216821 § 19",
-     "pruefen": true,
-     "hinweis": "Inhalt nicht gelesen"
+     "fundstelle": "BarmeniaGothaer 216821 § 19"
     },
     "leistungsdynamik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821 § 18",
+     "hinweis": "nur Dynamik bzw. Gewinnrente"
     },
     "endalter": {
      "wert": null,
@@ -1217,12 +1230,15 @@
      "hinweis": "Treuhänder"
     },
     "verzicht_19_4": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821 § 7 IV",
+     "hinweis": "Vertragsanpassung bei Fahrlässigkeit"
     },
     "keine_gefahrerhoehung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821",
+     "pruefen": true,
+     "hinweis": "keine Anzeigepflicht geregelt"
     },
     "ruecktritt_frist": {
      "wert": 5,
@@ -1240,8 +1256,7 @@
     "umtausch_bu": {
      "wert": true,
      "fundstelle": "BarmeniaGothaer 216821 § 22",
-     "pruefen": true,
-     "hinweis": "Inhalt nicht gelesen"
+     "hinweis": "zu bestimmten Anlässen ohne Risikoprüfung"
     },
     "keine_arztanordnung": {
      "wert": true,
@@ -1351,13 +1366,12 @@
     },
     "nachversicherung": {
      "wert": true,
-     "fundstelle": "BarmeniaGothaer 216821 § 19",
-     "pruefen": true,
-     "hinweis": "Inhalt nicht gelesen"
+     "fundstelle": "BarmeniaGothaer 216821 § 19"
     },
     "leistungsdynamik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821 § 18",
+     "hinweis": "nur Dynamik bzw. Gewinnrente"
     },
     "endalter": {
      "wert": null,
@@ -1373,12 +1387,15 @@
      "hinweis": "Treuhänder"
     },
     "verzicht_19_4": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821 § 7 IV",
+     "hinweis": "Vertragsanpassung bei Fahrlässigkeit"
     },
     "keine_gefahrerhoehung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821",
+     "pruefen": true,
+     "hinweis": "keine Anzeigepflicht geregelt"
     },
     "ruecktritt_frist": {
      "wert": 5,
@@ -1396,8 +1413,7 @@
     "umtausch_bu": {
      "wert": true,
      "fundstelle": "BarmeniaGothaer 216821 § 22",
-     "pruefen": true,
-     "hinweis": "Inhalt nicht gelesen"
+     "hinweis": "zu bestimmten Anlässen ohne Risikoprüfung"
     },
     "keine_arztanordnung": {
      "wert": true,
@@ -1533,8 +1549,9 @@
      "hinweis": "nur bei schuldloser Verletzung"
     },
     "keine_gefahrerhoehung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 17",
+     "hinweis": "Verschlechterungen müssen nicht angezeigt werden"
     },
     "ruecktritt_frist": {
      "wert": 5,
@@ -1544,7 +1561,7 @@
      "wert": true,
      "fundstelle": "Hannoversche GF24 § 31",
      "pruefen": true,
-     "hinweis": "Inhalt nicht gelesen"
+     "hinweis": "allgemeine zinslose Stundung"
     },
     "weltweit": {
      "wert": true,
@@ -1557,8 +1574,9 @@
      "hinweis": "nur wenn im Versicherungsschein vermerkt"
     },
     "keine_arztanordnung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 23",
+     "hinweis": "keine Operationen"
     },
     "transparenz_ein_werk": {
      "wert": true,
@@ -1689,8 +1707,9 @@
      "hinweis": "nur bei schuldloser Verletzung"
     },
     "keine_gefahrerhoehung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 17",
+     "hinweis": "Verschlechterungen müssen nicht angezeigt werden"
     },
     "ruecktritt_frist": {
      "wert": 5,
@@ -1700,7 +1719,7 @@
      "wert": true,
      "fundstelle": "Hannoversche GF24 § 31",
      "pruefen": true,
-     "hinweis": "Inhalt nicht gelesen"
+     "hinweis": "allgemeine zinslose Stundung"
     },
     "weltweit": {
      "wert": true,
@@ -1713,8 +1732,9 @@
      "hinweis": "nur wenn im Versicherungsschein vermerkt"
     },
     "keine_arztanordnung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 23",
+     "hinweis": "keine Operationen"
     },
     "transparenz_ein_werk": {
      "wert": true,
