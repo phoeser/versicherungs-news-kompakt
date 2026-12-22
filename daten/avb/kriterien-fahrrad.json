@@ -1,0 +1,350 @@
+{
+ "id": "fahrrad",
+ "name": "E-Bike- und Fahrradversicherung",
+ "katalog_version": "2026-12-22 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die Fahrrad- und E-Bike-Versicherung (Kaskoschutz für Diebstahl und Schäden, Einzelrad, Privatkunde). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Tarif im Standard, ohne zubuchbare Bausteine. Bei wählbaren Selbstbeteiligungen zählt die niedrigste.",
+  "Aufnahmealter des Rades ist eine Annahmegrenze: es zählt, wenn bekannt, verhindert aber keine Klasse."
+ ],
+ "kriterien": [
+  {
+   "id": "diebstahl",
+   "gruppe": "umfang",
+   "frage": "Diebstahl des ganzen Rades und von fest verbundenen Teilen (Teilediebstahl) versichert",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "keine_nachtzeitklausel",
+   "gruppe": "umfang",
+   "frage": "Diebstahl rund um die Uhr ohne Nachtzeitklausel versichert",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "unfall_sturz",
+   "gruppe": "umfang",
+   "frage": "Unfall- und Sturzschäden am Rad versichert",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "vandalismus",
+   "gruppe": "umfang",
+   "frage": "Vandalismus bzw. mut- oder böswillige Beschädigung durch Dritte",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "bedienungsfehler",
+   "gruppe": "umfang",
+   "frage": "Bedienungsfehler, Ungeschicklichkeit und Fall- oder Umkippschäden",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "elektronik_akku",
+   "gruppe": "umfang",
+   "frage": "Elektronik- und Akkuschäden (z. B. Kurzschluss, Überspannung, Feuchtigkeit)",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "verschleiss",
+   "gruppe": "umfang",
+   "frage": "Verschleißschäden bzw. Verschleißreparaturen mitversichert (nach Mindestlaufzeit)",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "zubehoer",
+   "gruppe": "umfang",
+   "frage": "Fest verbautes Zubehör (z. B. Gepäckträger, Licht, Display) mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "schutzbrief",
+   "gruppe": "umfang",
+   "frage": "Pannen- oder Schutzbriefleistungen (Abschleppen, Weiterfahrt)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "weltweit",
+   "gruppe": "umfang",
+   "frage": "Versicherungsschutz weltweit bzw. auf Reisen ohne zeitliche Begrenzung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "neuwert_jahre",
+   "gruppe": "summen",
+   "frage": "Neuwertentschädigung bei Diebstahl oder Totalschaden für Räder bis zu diesem Alter (Jahre, 999 = unbegrenzt)",
+   "typ": "zahl",
+   "gewicht": 5,
+   "einheit": "Jahre",
+   "schwellen": [
+    {
+     "ab": 5,
+     "punkte": 100
+    },
+    {
+     "ab": 3,
+     "punkte": 80
+    },
+    {
+     "ab": 2,
+     "punkte": 60
+    },
+    {
+     "ab": 1,
+     "punkte": 40
+    },
+    {
+     "ab": 0,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "selbstbeteiligung",
+   "gruppe": "summen",
+   "frage": "Selbstbeteiligung je Schaden im Standard (€, 0 = keine bzw. ohne SB wählbar)",
+   "typ": "zahl",
+   "gewicht": 3,
+   "einheit": "€",
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 50,
+     "punkte": 80
+    },
+    {
+     "bis": 100,
+     "punkte": 60
+    },
+    {
+     "bis": 150,
+     "punkte": 40
+    },
+    {
+     "bis": 999999,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "aufnahme_alter",
+   "gruppe": "summen",
+   "frage": "Höchstes Alter des Rades bei Vertragsabschluss (Monate, 999 = ohne Grenze)",
+   "typ": "zahl",
+   "gewicht": 2,
+   "einheit": "Monate",
+   "annahme": true,
+   "schwellen": [
+    {
+     "ab": 999,
+     "punkte": 100
+    },
+    {
+     "ab": 36,
+     "punkte": 80
+    },
+    {
+     "ab": 12,
+     "punkte": 60
+    },
+    {
+     "ab": 6,
+     "punkte": 40
+    },
+    {
+     "ab": 0,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "wartezeit",
+   "gruppe": "summen",
+   "frage": "Wartezeit für Diebstahl bzw. Verschleiß (Tage, 0 = keine)",
+   "typ": "zahl",
+   "gewicht": 2,
+   "einheit": "Tage",
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 30,
+     "punkte": 70
+    },
+    {
+     "bis": 180,
+     "punkte": 40
+    },
+    {
+     "bis": 9999,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "keine_schlossauflage",
+   "gruppe": "ausschluesse",
+   "frage": "Keine Mindestanforderung an Preis oder Klasse des Schlosses",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "grobe_fahrlaessigkeit",
+   "gruppe": "ausschluesse",
+   "frage": "Verzicht auf Leistungskürzung bei grober Fahrlässigkeit",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "keine_entschaedigungsabzuege",
+   "gruppe": "ausschluesse",
+   "frage": "Keine pauschalen Abzüge (z. B. Altersabzug) bei Reparatur oder Teileersatz",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "rennen_training",
+   "gruppe": "ausschluesse",
+   "frage": "Schäden bei Training oder Teilnahme an Radveranstaltungen nicht vollständig ausgeschlossen",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "kuendigungsverzicht",
+   "gruppe": "kunde",
+   "frage": "Versicherer verzichtet auf Kündigung nach einem Schadenfall",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "freie_werkstatt",
+   "gruppe": "kunde",
+   "frage": "Reparatur in einer Werkstatt nach Wahl des Kunden",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "monatlich_kuendbar",
+   "gruppe": "kunde",
+   "frage": "Vertrag monatlich bzw. kurzfristig kündbar",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "ersatzrad",
+   "gruppe": "kunde",
+   "frage": "Ersatz- oder Mietrad bzw. Kostenübernahme während der Reparatur",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}
