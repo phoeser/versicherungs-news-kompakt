@@ -625,9 +625,17 @@ root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 kat = json.load(open(os.path.join(root, "daten/avb/kriterien-rechtsschutz.json")))
 ids = {k["id"] for k in kat["kriterien"]}
 res = []
+ZAHL_RS = {"deckungssumme", "strafkaution", "ausland_summe", "selbstbeteiligung", "wartezeit"}
+REGEL_VOLL = {"advocard-rechtsschutz-360-privat", "wgv-rechtsschutz-basis", "lvm-rechtsschutz-klassik", "zurich-rechtsschutz-basis", "zurich-rechtsschutz-top"}
 for t in TARIFE:
     miss = ids - set(t["k"]); extra = set(t["k"]) - ids
     if miss or extra: sys.exit(f"{t['id']}: fehlt {miss} zuviel {extra}")
+    if t["id"] in REGEL_VOLL:  # Bedingungswerk vollständig gelesen: Katalogregel "nicht geregelt = nicht versichert"
+        for kid, (w, f, h) in list(t["k"].items()):
+            if w is not None or kid in ZAHL_RS: continue
+            if kid == "transparenz_ein_werk": t["k"][kid] = (False, None, "Leistungen auf mehrere Dokumente verteilt")
+            elif kid == "transparenz_uebersicht": t["k"][kid] = (False, None, "keine tabellarische Übersicht")
+            else: t["k"][kid] = (False, None, NG)
     d = {k: v for k, v in t.items() if k != "k"}
     d["sparte"] = "rechtsschutz"; d["kriterien"] = wandle(t["k"])
     res.append(d)

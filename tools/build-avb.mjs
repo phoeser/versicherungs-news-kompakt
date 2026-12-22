@@ -11,7 +11,7 @@ const lies = p => JSON.parse(readFileSync(ROOT + p, 'utf8'));
 const schreib = (p, s) => { mkdirSync(ROOT + p.replace(/[^/]+$/, ''), { recursive: true }); writeFileSync(ROOT + p, s); };
 
 const GES = Object.fromEntries(lies('daten/gesellschaften.json').gesellschaften.map(g => [g.id, g]));
-const REIHE = ['phv', 'hausrat', 'wohngebaeude', 'unfall', 'rechtsschutz', 'tierhalter', 'kfz', 'sterbegeld', 'risikoleben', 'bu', 'zahn', 'stationaer', 'ambulant', 'kranken', 'reise', 'pflege', 'tierop', 'ktg']; // Anzeigereihenfolge
+const REIHE = ['phv', 'hausrat', 'wohngebaeude', 'unfall', 'rechtsschutz', 'tierhalter', 'kfz', 'sterbegeld', 'risikoleben', 'bu', 'zahn', 'stationaer', 'ambulant', 'kranken', 'reise', 'pflege', 'tierop', 'ktg', 'fahrrad']; // Anzeigereihenfolge
 const SPARTEN = readdirSync(ROOT + 'daten/avb').filter(f => /^kriterien-.+\.json$/.test(f)).map(f => f.slice(10, -5))
   .sort((a, b) => (REIHE.indexOf(a) + 1 || 99) - (REIHE.indexOf(b) + 1 || 99) || a.localeCompare(b));
 const ABDECKUNG_MIN = 0.9; // ab diesem Anteil erfasster Gewichte gibt es eine Klasse
@@ -341,7 +341,7 @@ function kennzahlen(daten) {
   return {
     tarife: T.length,
     tarife_mit_klasse: T.filter(t => !t.bewertung.vorlaeufig).length,
-    gesellschaften: new Set(T.map(t => t.gesellschaft)).size,
+    gesellschaften: new Set(T.map(t => t.gesellschaft).filter(Boolean)).size,
     anbieter: daten.anbieter.length,
     sparten: daten.sparten.length,
     kriterien: daten.sparten.reduce((p, s) => p + s.kriterien.length, 0),
@@ -552,7 +552,7 @@ for (const sp of SPARTEN) {
       if (!ids.has(id)) throw new Error(`${t.id}: unbekanntes Kriterium ${id}`);
       if (e.wert != null && !e.entfaellt && !e.fundstelle && !e.hinweis && kat.kriterien.find(k => k.id === id).gruppe !== 'transparenz') throw new Error(`${t.id}/${id}: Wert ohne Fundstelle oder Hinweis`);
     }
-    if (!GES[t.gesellschaft]) throw new Error(`${t.id}: Gesellschaft ${t.gesellschaft} unbekannt`);
+    if (t.gesellschaft !== null && !GES[t.gesellschaft]) throw new Error(`${t.id}: Gesellschaft ${t.gesellschaft} unbekannt`);
     return { ...t, bewertung: bewerte(kat, t) };
   }).sort((a, b) => (a.bewertung.vorlaeufig - b.bewertung.vorlaeufig) || (b.bewertung.score ?? -1) - (a.bewertung.score ?? -1)); // Tarife mit Klasse zuerst, vorläufige danach
   tarife.forEach((t, i) => { t.rang = i + 1; t.rang_von = tarife.length; t.seite = `${SITE}/avb/tarif/${t.id}/`; });

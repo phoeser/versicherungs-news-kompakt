@@ -1,0 +1,421 @@
+{
+ "sparte": "fahrrad",
+ "stand": "2026-12-18",
+ "tarife": [
+  {
+   "id": "helden-fahrrad-ebike",
+   "gesellschaft": null,
+   "anbieter": "helden.de",
+   "produkt": "E-Bike- & Fahrradschutz",
+   "tarif": "V5.1",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://helden.de/dokumente/E-Bike_&_Fahrradschutz_V2/Bedingungswerk_E-Bike-_&_Fahrradschutz_helden_de_V5.1.pdf",
+    "dokument": "helden.de E-Bike- & Fahrradschutz, Versicherungsbedingungen V5.1, Stand 20.08.2025",
+    "stand": "2025-08",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "fahrrad",
+   "kriterien": {
+    "diebstahl": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1 A6-1",
+     "hinweis": "inkl. Teilediebstahl, Einbruch, Raub"
+    },
+    "keine_nachtzeitklausel": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1 A1-2",
+     "hinweis": "24-Stunden-Schutz"
+    },
+    "unfall_sturz": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1 A6-2.1/2.2",
+     "hinweis": "Sturz auch ohne äußere Einwirkung"
+    },
+    "vandalismus": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1 A6-2.3"
+    },
+    "bedienungsfehler": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1 A6-2.6"
+    },
+    "elektronik_akku": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1 A6-2.7/2.8",
+     "hinweis": "Feuchtigkeit, Kurzschluss, Überspannung; Akku bei SoH unter 50 %"
+    },
+    "verschleiss": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1 A6-3",
+     "hinweis": "nach 3 Monaten Wartezeit, Räder bis 5 Jahre"
+    },
+    "zubehoer": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1 A1-3",
+     "hinweis": "bis 1.000 € je Schadenfall"
+    },
+    "schutzbrief": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1 Teil B",
+     "hinweis": "Pannenhilfe, Abschleppen, Bergung (Europa)"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1 A3",
+     "hinweis": "weltweit ohne Zeitbegrenzung"
+    },
+    "neuwert_jahre": {
+     "wert": 3,
+     "fundstelle": "helden.de Bedingungen V5.1 A5-2",
+     "hinweis": "Neuwert bis 36 Monate, danach Altersabzug"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "helden.de Bedingungen V5.1",
+     "pruefen": true,
+     "hinweis": "keine Selbstbeteiligung genannt"
+    },
+    "aufnahme_alter": {
+     "wert": 999,
+     "fundstelle": "helden.de Bedingungen V5.1",
+     "pruefen": true,
+     "hinweis": "keine allgemeine Altersgrenze; Verschleiß nur für Räder bis 12 Monate"
+    },
+    "wartezeit": {
+     "wert": 90,
+     "fundstelle": "helden.de Bedingungen V5.1 A6-3.1",
+     "hinweis": "3 Monate für Verschleiß, Diebstahl ohne Wartezeit"
+    },
+    "keine_schlossauflage": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1 A4-2",
+     "hinweis": "Schloss nötig, kein Mindestpreis"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1 A9",
+     "hinweis": "Verzicht auf Einwand grober Fahrlässigkeit"
+    },
+    "keine_entschaedigungsabzuege": {
+     "wert": false,
+     "fundstelle": "helden.de Bedingungen V5.1 A5-3",
+     "hinweis": "Altersabzug auch bei Teileersatz"
+    },
+    "rennen_training": {
+     "wert": false,
+     "fundstelle": "helden.de Bedingungen V5.1 A6-4",
+     "hinweis": "Rennen und Training ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "helden.de Bedingungen V5.1 C2-3.1",
+     "hinweis": "Kündigung nach Schaden möglich"
+    },
+    "freie_werkstatt": {
+     "wert": false,
+     "fundstelle": "helden.de Bedingungen V5.1",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "monatlich_kuendbar": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1 C2-1.2.1",
+     "hinweis": "jederzeit in Textform kündbar"
+    },
+    "ersatzrad": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1 A6-6, B4-6",
+     "hinweis": "Mietrad bis 7 Tage"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "helden.de Bedingungen V5.1",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "tchibo-fahrrad-komfort",
+   "gesellschaft": "bd24-ag",
+   "anbieter": "Tchibo (BD24)",
+   "produkt": "E-Bike-Versicherung",
+   "tarif": "Classic Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.tchibo.de/newmedia/document/949f714976db9513/e-bike-versicherung-classic-komfort-rundum.pdf",
+    "dokument": "Tchibo E-Bike-Versicherung Classic Komfort/Rundum, Bedingungen VB-TCHIBO-EBIKE-CLAK/CLAR (BD 1621/1620), Risikoträger BD24 Berlin Direkt Versicherung AG",
+    "stand": "2026",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "fahrrad",
+   "kriterien": {
+    "diebstahl": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B I § 1",
+     "hinweis": "auch aus Kfz/Fahrradträger"
+    },
+    "keine_nachtzeitklausel": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen",
+     "hinweis": "keine Nachtzeitklausel"
+    },
+    "unfall_sturz": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B II § 1"
+    },
+    "vandalismus": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B II § 1 a"
+    },
+    "bedienungsfehler": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B II § 3 Nr. 4",
+     "pruefen": true,
+     "hinweis": "einmal je Komponente"
+    },
+    "elektronik_akku": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B II § 1 i",
+     "hinweis": "Akku bei 50 % Kapazitätsverlust"
+    },
+    "verschleiss": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B II § 1 j",
+     "hinweis": "nach 6 Monaten Wartezeit"
+    },
+    "zubehoer": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B I § 3 Nr. 4",
+     "hinweis": "max. 300 € je Sache, 1.000 € je Fall"
+    },
+    "schutzbrief": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen",
+     "hinweis": "nicht enthalten"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen § 7",
+     "hinweis": "weltweit"
+    },
+    "neuwert_jahre": {
+     "wert": 0,
+     "fundstelle": "Tchibo E-Bike Bedingungen B I § 4",
+     "hinweis": "kein Neuwert: 75 % des Kaufpreises im 1. Jahr, fallend bis 35 %"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Tchibo E-Bike Bedingungen",
+     "hinweis": "keine"
+    },
+    "aufnahme_alter": {
+     "wert": 42,
+     "fundstelle": "Tchibo E-Bike Bedingungen § 3",
+     "hinweis": "Kauf höchstens 42 Monate zurück"
+    },
+    "wartezeit": {
+     "wert": 180,
+     "fundstelle": "Tchibo E-Bike Bedingungen B II § 6",
+     "hinweis": "6 Monate für Verschleiß"
+    },
+    "keine_schlossauflage": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen B I § 5",
+     "hinweis": "Schloss mind. 29 € bzw. 49 € oder zertifiziert"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen B I § 5 Nr. 3",
+     "hinweis": "Kürzung nach Schwere des Verschuldens"
+    },
+    "keine_entschaedigungsabzuege": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen B I § 4",
+     "hinweis": "Entschädigung in Prozent des Kaufpreises nach Alter"
+    },
+    "rennen_training": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen § 9",
+     "hinweis": "Rennen ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_werkstatt": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen B II § 2",
+     "hinweis": "nur Fahrradfachwerkstatt"
+    },
+    "monatlich_kuendbar": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen § 5",
+     "hinweis": "Jahresvertrag"
+    },
+    "ersatzrad": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen",
+     "hinweis": "nicht enthalten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "tchibo-fahrrad-rundum",
+   "gesellschaft": "bd24-ag",
+   "anbieter": "Tchibo (BD24)",
+   "produkt": "E-Bike-Versicherung",
+   "tarif": "Classic Rundum",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.tchibo.de/newmedia/document/949f714976db9513/e-bike-versicherung-classic-komfort-rundum.pdf",
+    "dokument": "Tchibo E-Bike-Versicherung Classic Komfort/Rundum, Bedingungen VB-TCHIBO-EBIKE-CLAK/CLAR (BD 1621/1620), Risikoträger BD24 Berlin Direkt Versicherung AG",
+    "stand": "2026",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "fahrrad",
+   "kriterien": {
+    "diebstahl": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B I § 1",
+     "hinweis": "auch aus Kfz/Fahrradträger"
+    },
+    "keine_nachtzeitklausel": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen",
+     "hinweis": "keine Nachtzeitklausel"
+    },
+    "unfall_sturz": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B II § 1"
+    },
+    "vandalismus": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B II § 1 a"
+    },
+    "bedienungsfehler": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B II § 3 Nr. 4",
+     "pruefen": true,
+     "hinweis": "einmal je Komponente"
+    },
+    "elektronik_akku": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B II § 1 i",
+     "hinweis": "Akku bei 50 % Kapazitätsverlust"
+    },
+    "verschleiss": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B II § 1 j",
+     "hinweis": "nach 6 Monaten Wartezeit"
+    },
+    "zubehoer": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B I § 3 Nr. 4",
+     "hinweis": "max. 300 € je Sache, 1.000 € je Fall"
+    },
+    "schutzbrief": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B III",
+     "hinweis": "Pannenhilfe ab 10 km vom Wohnort"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen § 7",
+     "hinweis": "weltweit"
+    },
+    "neuwert_jahre": {
+     "wert": 0,
+     "fundstelle": "Tchibo E-Bike Bedingungen B I § 4",
+     "hinweis": "kein Neuwert: 75 % des Kaufpreises im 1. Jahr, fallend bis 35 %"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Tchibo E-Bike Bedingungen",
+     "hinweis": "keine"
+    },
+    "aufnahme_alter": {
+     "wert": 42,
+     "fundstelle": "Tchibo E-Bike Bedingungen § 3",
+     "hinweis": "Kauf höchstens 42 Monate zurück"
+    },
+    "wartezeit": {
+     "wert": 180,
+     "fundstelle": "Tchibo E-Bike Bedingungen B II § 6",
+     "hinweis": "6 Monate für Verschleiß"
+    },
+    "keine_schlossauflage": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen B I § 5",
+     "hinweis": "Schloss mind. 29 € bzw. 49 € oder zertifiziert"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen B I § 5 Nr. 3",
+     "hinweis": "Kürzung nach Schwere des Verschuldens"
+    },
+    "keine_entschaedigungsabzuege": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen B I § 4",
+     "hinweis": "Entschädigung in Prozent des Kaufpreises nach Alter"
+    },
+    "rennen_training": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen § 9",
+     "hinweis": "Rennen ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_werkstatt": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen B II § 2",
+     "hinweis": "nur Fahrradfachwerkstatt"
+    },
+    "monatlich_kuendbar": {
+     "wert": false,
+     "fundstelle": "Tchibo E-Bike Bedingungen § 5",
+     "hinweis": "Jahresvertrag"
+    },
+    "ersatzrad": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen B III § 3",
+     "hinweis": "50 €/Tag, max. 7 Tage"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Tchibo E-Bike Bedingungen",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}

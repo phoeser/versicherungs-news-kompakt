@@ -193,10 +193,16 @@ def background(clip, folge):
     d.text((310, 214), "KOMPAKT", font=font("InterDisplay-Black", 64), fill=ACC2)
     d.text((310, 296), f"Folge {folge['nr']} · {folge['titel']}", font=font("Inter-Medium", 30), fill=MUTE)
     # Hook
-    fh = font("InterDisplay-ExtraBold", 74)
+    size = 74
+    while True:
+        fh = font("InterDisplay-ExtraBold", size)
+        hook_lines = wrap(d, clip["hook"], fh, W - 180)
+        if len(hook_lines) <= 3 or size <= 50:
+            break
+        size -= 6
     y = 440
-    for ln in wrap(d, clip["hook"], fh, W - 180)[:4]:
-        d.text((90, y), ln, font=fh, fill=INK); y += 88
+    for ln in hook_lines[:4]:
+        d.text((90, y), ln, font=fh, fill=INK); y += int(size * 1.19)
     if clip.get("unterzeile"):
         d.text((90, y + 14), clip["unterzeile"], font=font("Inter-SemiBold", 36), fill=ACC2)
     # Fußzeile (oberhalb der App-Bedienelemente)

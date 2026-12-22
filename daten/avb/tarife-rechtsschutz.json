@@ -1725,8 +1725,8 @@
      "hinweis": "nach drei Jahren ununterbrochener Versicherung"
     },
     "kostenminderung": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "scheidung": {
      "wert": false,
@@ -1739,8 +1739,8 @@
      "hinweis": "ohne Selbstbeteiligung"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "wartezeit_verzicht": {
      "wert": true,
@@ -1757,8 +1757,8 @@
      "fundstelle": "Leistungsübersicht"
     },
     "kuendigungsverzicht": {
-     "wert": null,
-     "hinweis": "nicht gelesen"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "transparenz_ein_werk": {
      "wert": true,
@@ -2504,12 +2504,12 @@
      "hinweis": "telefonisch und online"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht gefunden"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "wartezeit_verzicht": {
-     "wert": null,
-     "hinweis": "nicht gefunden"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "stichentscheid": {
      "wert": true,
@@ -2947,20 +2947,20 @@
      "hinweis": "nicht angegeben"
     },
     "baurisiko": {
-     "wert": null,
-     "hinweis": "nicht genannt"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "kapitalanlage": {
      "wert": false,
      "fundstelle": "Deckungskonzept"
     },
     "vorvertraglich": {
-     "wert": null,
-     "hinweis": "nicht genannt"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "kostenminderung": {
-     "wert": null,
-     "hinweis": "nicht genannt"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "scheidung": {
      "wert": false,
@@ -2978,24 +2978,24 @@
      "hinweis": "Innovationsversprechen"
     },
     "wartezeit_verzicht": {
-     "wert": null,
-     "hinweis": "nur bei Neuwagen genannt"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "stichentscheid": {
-     "wert": null,
-     "hinweis": "nicht genannt"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "sb_rueckstufung": {
      "wert": false,
      "fundstelle": "Deckungskonzept"
     },
     "kuendigungsverzicht": {
-     "wert": null,
-     "hinweis": "nicht genannt"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -3103,8 +3103,8 @@
      "hinweis": "nicht angegeben"
     },
     "baurisiko": {
-     "wert": null,
-     "hinweis": "nicht genannt"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "kapitalanlage": {
      "wert": true,
@@ -3112,12 +3112,12 @@
      "hinweis": "bis 20.000 €"
     },
     "vorvertraglich": {
-     "wert": null,
-     "hinweis": "nicht genannt"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "kostenminderung": {
-     "wert": null,
-     "hinweis": "nicht genannt"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "scheidung": {
      "wert": false,
@@ -3135,12 +3135,12 @@
      "hinweis": "Innovationsversprechen"
     },
     "wartezeit_verzicht": {
-     "wert": null,
-     "hinweis": "nur bei Neuwagen genannt"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "stichentscheid": {
-     "wert": null,
-     "hinweis": "nicht genannt"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "sb_rueckstufung": {
      "wert": true,
@@ -3148,12 +3148,12 @@
      "hinweis": "SB-Verzicht nach Mediation; SB 0 € mit vermitteltem Anwalt"
     },
     "kuendigungsverzicht": {
-     "wert": null,
-     "hinweis": "nicht genannt"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -3976,14 +3976,12 @@
      "hinweis": "Rat/Auskunft 330 €"
     },
     "internet": {
-     "wert": null,
-     "fundstelle": "Broschüre",
-     "hinweis": "nicht genannt"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "urheberrecht": {
-     "wert": null,
-     "fundstelle": "Broschüre",
-     "hinweis": "nicht genannt"
+     "wert": false,
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "mediation": {
      "wert": true,
