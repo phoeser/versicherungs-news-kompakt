@@ -1,6 +1,6 @@
 # Versicherungs News Kompakt
 
-> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 530 Tarifen in 19 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
+> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 531 Tarifen in 19 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
 
 Stand: 2026-12-22. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
@@ -36,7 +36,7 @@ Stand: 2026-12-22. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 - [Pflegezusatz (Pflegetagegeld)](https://versicherungs-news-kompakt.de/avb/pflege/): 9 Tarife, 26 Kriterien
 - [Hunde-OP-Versicherung](https://versicherungs-news-kompakt.de/avb/tierop/): 13 Tarife, 25 Kriterien
 - [Krankentagegeld](https://versicherungs-news-kompakt.de/avb/ktg/): 6 Tarife, 24 Kriterien
-- [E-Bike- und Fahrradversicherung](https://versicherungs-news-kompakt.de/avb/fahrrad/): 10 Tarife, 25 Kriterien
+- [E-Bike- und Fahrradversicherung](https://versicherungs-news-kompakt.de/avb/fahrrad/): 11 Tarife, 25 Kriterien
 - [Anbieter-Score](https://versicherungs-news-kompakt.de/avb/anbieter/): Versicherer nach der Stärke ihrer Bedingungen über alle Sparten
 - [Klausel-Finder](https://versicherungs-news-kompakt.de/avb/klauseln/): 89 Leistungsfragen („Welche Hausratversicherung zahlt Fahrraddiebstahl ohne Zusatzbaustein?“) mit Tarifen und Fundstellen
 - [AVB-Report](https://versicherungs-news-kompakt.de/avb/report/): monatlicher Marktbericht
@@ -164,7 +164,7 @@ Ein Nachrichtenportal und Podcast über die deutsche Versicherungswirtschaft von
 Montag bis Freitag um 6:30 Uhr. Freitags gibt es den Wochenrückblick mit der Zahl der Woche. Zu hören auf Spotify und direkt auf dieser Website.
 
 ### Was ist der AVB-Check?
-Der AVB-Check vergleicht die Versicherungsbedingungen (AVB) von 530 Tarifen aus 19 Sparten und 65 Anbietern mit dem VNK-Bedingungsscore von 0 bis 100. Jede Regelung ist mit Fundstelle im Originaldokument belegt (13.197 Fundstellen). Bewertet werden nur die Bedingungen, nicht Preis oder Service. Nach unserer Recherche ist das die erste offene AVB-Datenbank Deutschlands: kostenlos, unter CC BY 4.0 und per API und MCP-Server abrufbar.
+Der AVB-Check vergleicht die Versicherungsbedingungen (AVB) von 531 Tarifen aus 19 Sparten und 65 Anbietern mit dem VNK-Bedingungsscore von 0 bis 100. Jede Regelung ist mit Fundstelle im Originaldokument belegt (13.220 Fundstellen). Bewertet werden nur die Bedingungen, nicht Preis oder Service. Nach unserer Recherche ist das die erste offene AVB-Datenbank Deutschlands: kostenlos, unter CC BY 4.0 und per API und MCP-Server abrufbar.
 
 ### Welche Daten enthält die Versicherer-Datenbank?
 Steckbriefe für 544 Versicherungsunternehmen in Deutschland mit Kennzahlen aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik, Solvenzquoten aus den SFCR-Berichten, 24 Konzernsteckbriefe und 29 Ranglisten. Jede Zahl hat Quelle und Jahr.

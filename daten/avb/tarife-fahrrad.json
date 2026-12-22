@@ -3,6 +3,143 @@
  "stand": "2026-12-18",
  "tarife": [
   {
+   "id": "adac-fahrrad-einzel",
+   "gesellschaft": "adac-versicherung",
+   "anbieter": "ADAC",
+   "produkt": "Fahrrad-Versicherung",
+   "tarif": "Einzel (Diebstahl- und Reparaturschutz)",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.adac.de/-/media/pdf/versicherungen/fvr/informationsblatt-und-vertragsdokumente_adac_fahrrad-versicherung_11_26.pdf",
+    "dokument": "ADAC Fahrrad-Versicherung, Informationsblatt und Vertragsdokumente (Bedingungen Formular 04_22)",
+    "stand": "2022-04",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "fahrrad",
+   "kriterien": {
+    "diebstahl": {
+     "wert": true,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil B 1, Teil A 1.2",
+     "hinweis": "inkl. Teilediebstahl"
+    },
+    "keine_nachtzeitklausel": {
+     "wert": true,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB",
+     "hinweis": "keine Nachtzeitklausel"
+    },
+    "unfall_sturz": {
+     "wert": true,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil C 1",
+     "hinweis": "Reparaturschutz"
+    },
+    "vandalismus": {
+     "wert": true,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil C 1"
+    },
+    "bedienungsfehler": {
+     "wert": true,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil C 1"
+    },
+    "elektronik_akku": {
+     "wert": true,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil C 1",
+     "hinweis": "Akku unter 50 %"
+    },
+    "verschleiss": {
+     "wert": true,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil C 2.1",
+     "hinweis": "bis Radalter 3 Jahre"
+    },
+    "zubehoer": {
+     "wert": true,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil A 1.2.2",
+     "hinweis": "300 € je Teil, 1.000 € je Fall"
+    },
+    "schutzbrief": {
+     "wert": false,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil A 3"
+    },
+    "neuwert_jahre": {
+     "wert": 999,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil B 2.1",
+     "hinweis": "Neuwert ohne Abzug"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB",
+     "hinweis": "keine genannt"
+    },
+    "aufnahme_alter": {
+     "wert": 36,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil A 1.1.3",
+     "hinweis": "höchstens 3 Jahre ab Neukauf"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil C 2.1",
+     "hinweis": "nur Verschleiß 4 Monate"
+    },
+    "keine_schlossauflage": {
+     "wert": false,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil E 1.1",
+     "hinweis": "Schloss mindestens 49 €"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil D 2, E 3",
+     "hinweis": "Kürzung bei grober Fahrlässigkeit"
+    },
+    "keine_entschaedigungsabzuege": {
+     "wert": true,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil B 2",
+     "pruefen": true,
+     "hinweis": "Neuwert; Wertminderung nicht ersetzt"
+    },
+    "rennen_training": {
+     "wert": false,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil D 1",
+     "hinweis": "Rennen ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil H 2.2.1",
+     "hinweis": "Kündigung nach Schaden möglich"
+    },
+    "freie_werkstatt": {
+     "wert": false,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "monatlich_kuendbar": {
+     "wert": false,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB Teil H 2.1",
+     "hinweis": "Jahresvertrag"
+    },
+    "ersatzrad": {
+     "wert": false,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "ADAC Fahrrad-Versicherung AVB",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "wertgarantie-komplettschutz-bike",
    "gesellschaft": "wertgarantie-se",
    "anbieter": "WERTGARANTIE",
