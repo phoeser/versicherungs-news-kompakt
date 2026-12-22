@@ -3,6 +3,290 @@
  "stand": "2026-12-18",
  "tarife": [
   {
+   "id": "huk-fahrrad-schutz",
+   "gesellschaft": "huk-coburg-allgemeine-versicherung",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Fahrradschutz",
+   "tarif": "Diebstahl- und Reparatur-Schutz",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_fahrradschutz.pdf",
+    "dokument": "HUK-COBURG Fahrradschutz (Diebstahl- und Reparatur-Schutz mit Schutzbrief), Allgemeine Versicherungsbedingungen",
+    "stand": "2026",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "fahrrad",
+   "kriterien": {
+    "diebstahl": {
+     "wert": true,
+     "fundstelle": "HUK AVB Fahrradschutz A.3.1, A.1.1.2",
+     "hinweis": "fest verbundene Teile mitversichert"
+    },
+    "keine_nachtzeitklausel": {
+     "wert": true,
+     "fundstelle": "huk.de Produktseite",
+     "hinweis": "ohne Nachtzeitklausel"
+    },
+    "unfall_sturz": {
+     "wert": true,
+     "fundstelle": "HUK AVB Fahrradschutz A.3.2.1 a/b",
+     "hinweis": "Sturz auch ohne äußere Einwirkung"
+    },
+    "vandalismus": {
+     "wert": true,
+     "fundstelle": "HUK AVB Fahrradschutz A.3.2.1 c"
+    },
+    "bedienungsfehler": {
+     "wert": true,
+     "fundstelle": "HUK AVB Fahrradschutz A.3.2.1 j"
+    },
+    "elektronik_akku": {
+     "wert": true,
+     "fundstelle": "HUK AVB Fahrradschutz A.3.2.1 l/m",
+     "hinweis": "Kurzschluss, Induktion, Überspannung, Feuchtigkeit"
+    },
+    "verschleiss": {
+     "wert": false,
+     "fundstelle": "HUK AVB Fahrradschutz A.3.2.2",
+     "hinweis": "nur als Baustein gegen Mehrbeitrag"
+    },
+    "zubehoer": {
+     "wert": true,
+     "fundstelle": "HUK AVB Fahrradschutz A.1.1.3",
+     "hinweis": "Gepäck/Helm bis 1.000 €"
+    },
+    "schutzbrief": {
+     "wert": true,
+     "fundstelle": "HUK AVB Fahrradschutz A.3.3",
+     "hinweis": "inklusive, ab 5 km vom Wohnort"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "HUK AVB Fahrradschutz A.2",
+     "hinweis": "Diebstahl und Reparatur weltweit"
+    },
+    "neuwert_jahre": {
+     "wert": 999,
+     "fundstelle": "HUK AVB Fahrradschutz A.6.1.1",
+     "pruefen": true,
+     "hinweis": "Wiederbeschaffungspreis neu, keine Altersstaffel"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "HUK AVB Fahrradschutz",
+     "pruefen": true,
+     "hinweis": "keine Selbstbeteiligung genannt"
+    },
+    "aufnahme_alter": {
+     "wert": 999,
+     "fundstelle": "HUK AVB Fahrradschutz",
+     "pruefen": true,
+     "hinweis": "keine Altersgrenze genannt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "HUK AVB Fahrradschutz",
+     "hinweis": "keine Wartezeit, nur Verschleiß-Baustein 3 Monate"
+    },
+    "keine_schlossauflage": {
+     "wert": true,
+     "fundstelle": "HUK AVB Fahrradschutz D.1.1",
+     "hinweis": "verkehrsübliches Schloss, kein Mindestpreis"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "HUK AVB Fahrradschutz A.4.1",
+     "hinweis": "Verzicht, außer Alkohol/Drogen"
+    },
+    "keine_entschaedigungsabzuege": {
+     "wert": true,
+     "fundstelle": "HUK AVB Fahrradschutz A.6.1",
+     "hinweis": "keine Altersabzüge, Unterversicherungsverzicht"
+    },
+    "rennen_training": {
+     "wert": true,
+     "fundstelle": "HUK AVB Fahrradschutz A.4.4 k",
+     "pruefen": true,
+     "hinweis": "nur auf abgesperrten Strecken ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "HUK AVB Fahrradschutz B.6",
+     "hinweis": "Kündigung nach Schaden möglich"
+    },
+    "freie_werkstatt": {
+     "wert": false,
+     "fundstelle": "HUK AVB Fahrradschutz",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "monatlich_kuendbar": {
+     "wert": false,
+     "fundstelle": "HUK AVB Fahrradschutz B.2",
+     "hinweis": "Jahresvertrag"
+    },
+    "ersatzrad": {
+     "wert": true,
+     "fundstelle": "HUK AVB Fahrradschutz A.3.3.6 g",
+     "hinweis": "bis 50 €/Tag, 7 Tage"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "HUK AVB Fahrradschutz",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ergo-fahrrad-ebike",
+   "gesellschaft": "ergo-versicherung",
+   "anbieter": "ERGO",
+   "produkt": "E-Bike Versicherung",
+   "tarif": "KT2021EB",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://elke-pekrul.ergo.de/content/dam/ergo/pdf/sach/bedingungen-e-bike-versicherung.pdf.coredownload.pdf",
+    "dokument": "ERGO E-Bike Versicherung, Bedingungen KT2021EB, Stand 01.11.2023",
+    "stand": "2023-11",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "fahrrad",
+   "kriterien": {
+    "diebstahl": {
+     "wert": true,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 2.1",
+     "pruefen": true,
+     "hinweis": "Teilediebstahl nicht ausdrücklich genannt"
+    },
+    "keine_nachtzeitklausel": {
+     "wert": true,
+     "fundstelle": "ERGO Bedingungen KT2021EB",
+     "hinweis": "keine Nachtzeitklausel"
+    },
+    "unfall_sturz": {
+     "wert": true,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 2.1",
+     "hinweis": "unvorhergesehene Beschädigung"
+    },
+    "vandalismus": {
+     "wert": true,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 2.1",
+     "pruefen": true,
+     "hinweis": "als unvorhergesehene Beschädigung"
+    },
+    "bedienungsfehler": {
+     "wert": true,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 2.1",
+     "pruefen": true,
+     "hinweis": "als unvorhergesehene Beschädigung"
+    },
+    "elektronik_akku": {
+     "wert": true,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 2.2/2.3",
+     "hinweis": "Akku unter 50 % in 3 Jahren"
+    },
+    "verschleiss": {
+     "wert": false,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 3.3",
+     "hinweis": "Verschleiß ausgeschlossen"
+    },
+    "zubehoer": {
+     "wert": true,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 1, 4.1",
+     "hinweis": "wenn im Kaufpreis enthalten"
+    },
+    "schutzbrief": {
+     "wert": true,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 2.5",
+     "hinweis": "Mobilitätsschutz bis 500 € je Fall"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 1"
+    },
+    "neuwert_jahre": {
+     "wert": 999,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 4.1",
+     "pruefen": true,
+     "hinweis": "Kaufpreis ohne Altersabzug"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "ERGO Bedingungen KT2021EB",
+     "hinweis": "keine"
+    },
+    "aufnahme_alter": {
+     "wert": 999,
+     "fundstelle": "ERGO Bedingungen KT2021EB",
+     "pruefen": true,
+     "hinweis": "keine Altersgrenze genannt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "ERGO Bedingungen KT2021EB",
+     "hinweis": "keine Wartezeit"
+    },
+    "keine_schlossauflage": {
+     "wert": true,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 2.1",
+     "hinweis": "Schloss nötig, kein Mindestpreis"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 10.2",
+     "hinweis": "Kürzung bei grober Fahrlässigkeit"
+    },
+    "keine_entschaedigungsabzuege": {
+     "wert": true,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 4.1",
+     "hinweis": "Reparaturkosten plus Wertminderung"
+    },
+    "rennen_training": {
+     "wert": false,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 3.9",
+     "hinweis": "Rennen ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 12.2",
+     "hinweis": "Kündigung nach Schaden möglich"
+    },
+    "freie_werkstatt": {
+     "wert": false,
+     "fundstelle": "ERGO Bedingungen KT2021EB",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "monatlich_kuendbar": {
+     "wert": false,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 12.1",
+     "hinweis": "Jahresvertrag"
+    },
+    "ersatzrad": {
+     "wert": true,
+     "fundstelle": "ERGO Bedingungen KT2021EB Ziff. 2.5.6",
+     "hinweis": "Mietrad bis 7 Tage"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "ERGO Bedingungen KT2021EB",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "helden-fahrrad-ebike",
    "gesellschaft": null,
    "anbieter": "helden.de",

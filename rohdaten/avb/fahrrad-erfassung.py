@@ -84,7 +84,69 @@ def tch(st):
      transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
     )
 
+HUKF_SRC = dict(url="https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_fahrradschutz.pdf",
+                dokument="HUK-COBURG Fahrradschutz (Diebstahl- und Reparatur-Schutz mit Schutzbrief), Allgemeine Versicherungsbedingungen", stand="2026", abgerufen="2026-12-22")
+def hukf():
+    P = "HUK AVB Fahrradschutz"
+    return basis(
+     diebstahl=(True, P + " A.3.1, A.1.1.2", "fest verbundene Teile mitversichert"),
+     keine_nachtzeitklausel=(True, "huk.de Produktseite", "ohne Nachtzeitklausel"),
+     unfall_sturz=(True, P + " A.3.2.1 a/b", "Sturz auch ohne äußere Einwirkung"),
+     vandalismus=(True, P + " A.3.2.1 c", None),
+     bedienungsfehler=(True, P + " A.3.2.1 j", None),
+     elektronik_akku=(True, P + " A.3.2.1 l/m", "Kurzschluss, Induktion, Überspannung, Feuchtigkeit"),
+     verschleiss=(False, P + " A.3.2.2", "nur als Baustein gegen Mehrbeitrag"),
+     zubehoer=(True, P + " A.1.1.3", "Gepäck/Helm bis 1.000 €"),
+     schutzbrief=(True, P + " A.3.3", "inklusive, ab 5 km vom Wohnort"),
+     weltweit=(True, P + " A.2", "Diebstahl und Reparatur weltweit"),
+     neuwert_jahre=(999, P + " A.6.1.1", "Wiederbeschaffungspreis neu, keine Altersstaffel?"),
+     selbstbeteiligung=(0, P, "keine Selbstbeteiligung genannt?"),
+     aufnahme_alter=(999, P, "keine Altersgrenze genannt?"),
+     wartezeit=(0, P, "keine Wartezeit, nur Verschleiß-Baustein 3 Monate"),
+     keine_schlossauflage=(True, P + " D.1.1", "verkehrsübliches Schloss, kein Mindestpreis"),
+     grobe_fahrlaessigkeit=(True, P + " A.4.1", "Verzicht, außer Alkohol/Drogen"),
+     keine_entschaedigungsabzuege=(True, P + " A.6.1", "keine Altersabzüge, Unterversicherungsverzicht"),
+     rennen_training=(True, P + " A.4.4 k", "nur auf abgesperrten Strecken ausgeschlossen?"),
+     kuendigungsverzicht=(False, P + " B.6", "Kündigung nach Schaden möglich"),
+     freie_werkstatt=(False, P, NG),
+     monatlich_kuendbar=(False, P + " B.2", "Jahresvertrag"),
+     ersatzrad=(True, P + " A.3.3.6 g", "bis 50 €/Tag, 7 Tage"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
+    )
+
+ERGOF_SRC = dict(url="https://elke-pekrul.ergo.de/content/dam/ergo/pdf/sach/bedingungen-e-bike-versicherung.pdf.coredownload.pdf",
+                 dokument="ERGO E-Bike Versicherung, Bedingungen KT2021EB, Stand 01.11.2023", stand="2023-11", abgerufen="2026-12-22")
+def ergof():
+    P = "ERGO Bedingungen KT2021EB"
+    return basis(
+     diebstahl=(True, P + " Ziff. 2.1", "Teilediebstahl nicht ausdrücklich genannt?"),
+     keine_nachtzeitklausel=(True, P, "keine Nachtzeitklausel"),
+     unfall_sturz=(True, P + " Ziff. 2.1", "unvorhergesehene Beschädigung"),
+     vandalismus=(True, P + " Ziff. 2.1", "als unvorhergesehene Beschädigung?"),
+     bedienungsfehler=(True, P + " Ziff. 2.1", "als unvorhergesehene Beschädigung?"),
+     elektronik_akku=(True, P + " Ziff. 2.2/2.3", "Akku unter 50 % in 3 Jahren"),
+     verschleiss=(False, P + " Ziff. 3.3", "Verschleiß ausgeschlossen"),
+     zubehoer=(True, P + " Ziff. 1, 4.1", "wenn im Kaufpreis enthalten"),
+     schutzbrief=(True, P + " Ziff. 2.5", "Mobilitätsschutz bis 500 € je Fall"),
+     weltweit=(True, P + " Ziff. 1", None),
+     neuwert_jahre=(999, P + " Ziff. 4.1", "Kaufpreis ohne Altersabzug?"),
+     selbstbeteiligung=(0, P, "keine"),
+     aufnahme_alter=(999, P, "keine Altersgrenze genannt?"),
+     wartezeit=(0, P, "keine Wartezeit"),
+     keine_schlossauflage=(True, P + " Ziff. 2.1", "Schloss nötig, kein Mindestpreis"),
+     grobe_fahrlaessigkeit=(False, P + " Ziff. 10.2", "Kürzung bei grober Fahrlässigkeit"),
+     keine_entschaedigungsabzuege=(True, P + " Ziff. 4.1", "Reparaturkosten plus Wertminderung"),
+     rennen_training=(False, P + " Ziff. 3.9", "Rennen ausgeschlossen"),
+     kuendigungsverzicht=(False, P + " Ziff. 12.2", "Kündigung nach Schaden möglich"),
+     freie_werkstatt=(False, P, NG),
+     monatlich_kuendbar=(False, P + " Ziff. 12.1", "Jahresvertrag"),
+     ersatzrad=(True, P + " Ziff. 2.5.6", "Mietrad bis 7 Tage"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
+    )
+
 TARIFE = [
+ T(id="huk-fahrrad-schutz", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Fahrradschutz", tarif="Diebstahl- und Reparatur-Schutz", stufe="komfort", quelle=HUKF_SRC, k=hukf()),
+ T(id="ergo-fahrrad-ebike", gesellschaft="ergo-versicherung", anbieter="ERGO", produkt="E-Bike Versicherung", tarif="KT2021EB", stufe="komfort", quelle=ERGOF_SRC, k=ergof()),
  T(id="helden-fahrrad-ebike", gesellschaft=None, anbieter="helden.de", produkt="E-Bike- & Fahrradschutz", tarif="V5.1", stufe="premium", quelle=HELD_SRC, k=held()),
  T(id="tchibo-fahrrad-komfort", gesellschaft="bd24-ag", anbieter="Tchibo (BD24)", produkt="E-Bike-Versicherung", tarif="Classic Komfort", stufe="komfort", quelle=TCH_SRC, k=tch("komfort")),
  T(id="tchibo-fahrrad-rundum", gesellschaft="bd24-ag", anbieter="Tchibo (BD24)", produkt="E-Bike-Versicherung", tarif="Classic Rundum", stufe="premium", quelle=TCH_SRC, k=tch("rundum")),
