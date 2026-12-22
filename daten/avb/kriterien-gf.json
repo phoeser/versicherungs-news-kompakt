@@ -1,0 +1,383 @@
+{
+ "id": "gf",
+ "name": "Grundfähigkeitsversicherung",
+ "katalog_version": "2026-12-22 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die selbstständige Grundfähigkeitsversicherung (Privatkunde, Grundtarif ohne Optionen). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Versicherte Fähigkeiten",
+   "anteil": 40,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Leistungsauslöser und Leistung",
+   "anteil": 20,
+   "kurz": "Leistung"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Anzeigepflicht",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Grundtarif bzw. das jeweilige Fähigkeitenpaket, ohne zubuchbare Optionen (Psyche, Arbeitsunfähigkeit, Mobilität usw.).",
+  "Das Leistungsendalter ist eine Annahmegrenze: es zählt, wenn bekannt, verhindert aber keine Klasse."
+ ],
+ "kriterien": [
+  {
+   "id": "anzahl_faehigkeiten",
+   "gruppe": "umfang",
+   "frage": "Anzahl der im Grundtarif versicherten Grundfähigkeiten (ohne zubuchbare Optionen)",
+   "typ": "zahl",
+   "gewicht": 5,
+   "einheit": "Fähigkeiten",
+   "schwellen": [
+    {
+     "ab": 20,
+     "punkte": 100
+    },
+    {
+     "ab": 16,
+     "punkte": 85
+    },
+    {
+     "ab": 12,
+     "punkte": 65
+    },
+    {
+     "ab": 8,
+     "punkte": 40
+    },
+    {
+     "ab": 0,
+     "punkte": 15
+    }
+   ]
+  },
+  {
+   "id": "sehen",
+   "gruppe": "umfang",
+   "frage": "Verlust der Sehfähigkeit versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "hoeren",
+   "gruppe": "umfang",
+   "frage": "Verlust des Hörvermögens versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "sprechen",
+   "gruppe": "umfang",
+   "frage": "Verlust der Sprechfähigkeit versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "haende",
+   "gruppe": "umfang",
+   "frage": "Gebrauch einer Hand bzw. Greifen und Halten versichert",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "arme",
+   "gruppe": "umfang",
+   "frage": "Gebrauch eines Arms versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "gehen",
+   "gruppe": "umfang",
+   "frage": "Gehen (feste Strecke ohne Pause) versichert",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "treppen",
+   "gruppe": "umfang",
+   "frage": "Treppensteigen versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "knien_buecken",
+   "gruppe": "umfang",
+   "frage": "Knien bzw. Bücken versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "sitzen",
+   "gruppe": "umfang",
+   "frage": "Sitzen versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "autofahren",
+   "gruppe": "umfang",
+   "frage": "Autofahren im Grundtarif versichert",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "geistig",
+   "gruppe": "umfang",
+   "frage": "Geistige Leistungsfähigkeit (Intellekt, Orientierung, Betreuung) im Grundtarif versichert",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "pflege",
+   "gruppe": "umfang",
+   "frage": "Pflegebedürftigkeit bzw. Demenz im Grundtarif als Leistungsauslöser",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "psyche",
+   "gruppe": "umfang",
+   "frage": "Psychische Erkrankung im Grundtarif als Leistungsauslöser",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "prognose_monate",
+   "gruppe": "summen",
+   "frage": "Prognose- bzw. Dauerzeitraum für den Verlust einer Fähigkeit (Monate)",
+   "typ": "zahl",
+   "gewicht": 5,
+   "einheit": "Monate",
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 6,
+     "punkte": 100
+    },
+    {
+     "bis": 12,
+     "punkte": 50
+    },
+    {
+     "bis": 9999,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "rueckwirkend",
+   "gruppe": "summen",
+   "frage": "Rückwirkende Leistung ab Eintritt des Verlusts",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "arbeitsunfaehigkeit",
+   "gruppe": "summen",
+   "frage": "Leistung bei längerer Arbeitsunfähigkeit im Grundtarif",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "nachversicherung",
+   "gruppe": "summen",
+   "frage": "Nachversicherungsgarantie ohne neue Gesundheitsprüfung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "leistungsdynamik",
+   "gruppe": "summen",
+   "frage": "Garantierte Rentensteigerung im Leistungsfall ohne Zusatzvereinbarung",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "endalter",
+   "gruppe": "summen",
+   "frage": "Höchstes Leistungsendalter (Jahre)",
+   "typ": "zahl",
+   "gewicht": 2,
+   "einheit": "Jahre",
+   "annahme": true,
+   "schwellen": [
+    {
+     "ab": 67,
+     "punkte": 100
+    },
+    {
+     "ab": 65,
+     "punkte": 80
+    },
+    {
+     "ab": 60,
+     "punkte": 50
+    },
+    {
+     "ab": 0,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "krieg_passiv",
+   "gruppe": "ausschluesse",
+   "frage": "Leistung bei passiver Kriegsbeteiligung im Ausland",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "abc_terror",
+   "gruppe": "ausschluesse",
+   "frage": "ABC-Ausschluss nur bei Großschadenereignis mit Treuhänderprüfung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "verzicht_19_4",
+   "gruppe": "ausschluesse",
+   "frage": "Verzicht auf Vertragsanpassung nach § 19 Abs. 4 VVG auch bei fahrlässiger Anzeigepflichtverletzung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "keine_gefahrerhoehung",
+   "gruppe": "ausschluesse",
+   "frage": "Keine Anzeigepflicht bei späterer Änderung von Beruf, Hobbys oder Rauchverhalten",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "ruecktritt_frist",
+   "gruppe": "ausschluesse",
+   "frage": "Frist für Rücktritt wegen fahrlässiger Anzeigepflichtverletzung (Jahre)",
+   "typ": "zahl",
+   "gewicht": 2,
+   "einheit": "Jahre",
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 3,
+     "punkte": 100
+    },
+    {
+     "bis": 5,
+     "punkte": 70
+    },
+    {
+     "bis": 99,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "stundung",
+   "gruppe": "kunde",
+   "frage": "Zinslose Beitragsstundung während der Leistungsprüfung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "weltweit",
+   "gruppe": "kunde",
+   "frage": "Versicherungsschutz weltweit",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "umtausch_bu",
+   "gruppe": "kunde",
+   "frage": "Wechselrecht in eine Berufsunfähigkeitsversicherung ohne neue Gesundheitsprüfung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "keine_arztanordnung",
+   "gruppe": "kunde",
+   "frage": "Keine Pflicht zu Operationen oder belastenden ärztlichen Anordnungen",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Grundfähigkeiten und Schwellenwerte",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}
