@@ -3,6 +3,551 @@
  "stand": "2026-12-18",
  "tarife": [
   {
+   "id": "barmenia-fahrrad-smart",
+   "gesellschaft": "barmenia-allgemeine-versicherung",
+   "anbieter": "Barmenia",
+   "produkt": "Fahrrad/E-Bike",
+   "tarif": "Smart",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://barmenia-direkt.de/wp-content/uploads/2023/05/A-3805-03_AVB-Fahrrad-E-Bike_Smart_2023-04.pdf",
+    "dokument": "Barmenia AVB Fahrrad/E-Bike Smart A 3805 03, Stand 01.04.2023",
+    "stand": "2023-04",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "fahrrad",
+   "kriterien": {
+    "diebstahl": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03 A-4.1, A-4.3",
+     "hinweis": "inkl. fest verbundener Teile und Akku"
+    },
+    "keine_nachtzeitklausel": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03",
+     "hinweis": "keine Nachtzeitklausel"
+    },
+    "unfall_sturz": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03 A-5.1 a/b",
+     "hinweis": "auch Sturz ohne Fremdeinwirkung"
+    },
+    "vandalismus": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03 A-5.1 d"
+    },
+    "bedienungsfehler": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03 A-5.1 j"
+    },
+    "elektronik_akku": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03 A-5.1 l-n",
+     "hinweis": "Akku unter 65 % (J. 1-3) bzw. 50 % (J. 4-5)"
+    },
+    "verschleiss": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03 A-5.1 o",
+     "hinweis": "bis Radalter 5 Jahre"
+    },
+    "zubehoer": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03 A-5.5",
+     "hinweis": "300 € je Teil, 1.000 € je Fall"
+    },
+    "schutzbrief": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03 A-6",
+     "hinweis": "Europa"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03 A-3",
+     "hinweis": "Diebstahl und Kasko weltweit"
+    },
+    "neuwert_jahre": {
+     "wert": 999,
+     "fundstelle": "Barmenia AVB A 3805 03 A-8.1",
+     "pruefen": true,
+     "hinweis": "Neuwert ohne Altersabzug"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Barmenia AVB A 3805 03",
+     "hinweis": "keine genannt"
+    },
+    "aufnahme_alter": {
+     "wert": 999,
+     "fundstelle": "Barmenia AVB A 3805 03",
+     "pruefen": true,
+     "hinweis": "keine Grenze genannt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "Barmenia AVB A 3805 03 A-5.6",
+     "hinweis": "nur Verschleiß 6 Monate"
+    },
+    "keine_schlossauflage": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03 A-4.1.2",
+     "hinweis": "Fahrradschloss, kein Mindestpreis"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03 A-10.1 b",
+     "hinweis": "Verzicht bei grob fahrlässiger Herbeiführung"
+    },
+    "keine_entschaedigungsabzuege": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03 A-8"
+    },
+    "rennen_training": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB A 3805 03 A-5.3 c",
+     "hinweis": "Rennen ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB A 3805 03 B-6.2.4",
+     "hinweis": "Kündigung nach Schaden möglich"
+    },
+    "freie_werkstatt": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB A 3805 03",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "monatlich_kuendbar": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03 B-6.2.3",
+     "hinweis": "nach 1. Verlängerung täglich kündbar"
+    },
+    "ersatzrad": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03 A-6.3.6",
+     "hinweis": "7 Tage à 50 €"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB A 3805 03",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "adam-riese-ebike-besser",
+   "gesellschaft": "wurttembergische-versicherung",
+   "anbieter": "Adam Riese",
+   "produkt": "E-Bike-Versicherung",
+   "tarif": "Besser",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.adam-riese.de/downloads/AVB_EBIKE_Besser.pdf",
+    "dokument": "Adam Riese AVB E-Bike Besser, Version 1.2, Stand 01.11.2025",
+    "stand": "2025-11",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "fahrrad",
+   "kriterien": {
+    "diebstahl": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 5, A 9.2",
+     "hinweis": "inkl. Teile"
+    },
+    "keine_nachtzeitklausel": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser",
+     "hinweis": "keine Nachtzeitklausel"
+    },
+    "unfall_sturz": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 6.2",
+     "hinweis": "auch Sturz ohne Fremdeinwirkung"
+    },
+    "vandalismus": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 6.11"
+    },
+    "bedienungsfehler": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 6.6"
+    },
+    "elektronik_akku": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 6.8/6.9/6.12",
+     "hinweis": "Kurzschluss, Überspannung"
+    },
+    "verschleiss": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 6.3",
+     "hinweis": "bis Radalter 5 Jahre"
+    },
+    "zubehoer": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 1.2.5",
+     "hinweis": "bis 1.000 € je Fall"
+    },
+    "schutzbrief": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 7",
+     "hinweis": "Europa"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 3"
+    },
+    "neuwert_jahre": {
+     "wert": 999,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 9.2",
+     "pruefen": true,
+     "hinweis": "Neuwert ohne Altersabzug"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Adam Riese AVB E-Bike Besser",
+     "hinweis": "keine genannt"
+    },
+    "aufnahme_alter": {
+     "wert": 999,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 5.8",
+     "pruefen": true,
+     "hinweis": "Altersklassen nur für Beitrag"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 6.3.1",
+     "hinweis": "nur Verschleiß 3 Monate"
+    },
+    "keine_schlossauflage": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 8.1.1",
+     "hinweis": "verkehrsübliches Schloss"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 8.3",
+     "hinweis": "Kürzung bei grober Fahrlässigkeit"
+    },
+    "keine_entschaedigungsabzuege": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 9"
+    },
+    "rennen_training": {
+     "wert": false,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 1.3",
+     "hinweis": "Rennen ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Adam Riese AVB E-Bike Besser B 2.2.1",
+     "hinweis": "Kündigung nach Schaden möglich"
+    },
+    "freie_werkstatt": {
+     "wert": false,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 9.3.2",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "monatlich_kuendbar": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser B 2.1.2.1",
+     "hinweis": "jederzeit kündbar"
+    },
+    "ersatzrad": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser A 7.5.6",
+     "hinweis": "14 Tage à 50 €"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Adam Riese AVB E-Bike Besser",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wgv-fahrrad-basis",
+   "gesellschaft": "wgv-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Fahrradversicherung",
+   "tarif": "BASIS",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/fahrrad.pdf",
+    "dokument": "WGV Vertragsunterlagen Fahrradversicherung (AVB Fahrrad)",
+    "stand": "2026",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "fahrrad",
+   "kriterien": {
+    "diebstahl": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.1",
+     "hinweis": "inkl. Teilediebstahl"
+    },
+    "keine_nachtzeitklausel": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad",
+     "hinweis": "keine Nachtzeitklausel"
+    },
+    "unfall_sturz": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.2"
+    },
+    "vandalismus": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.2"
+    },
+    "bedienungsfehler": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.2"
+    },
+    "elektronik_akku": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.2, A.2.3",
+     "hinweis": "Akku unter 50 %"
+    },
+    "verschleiss": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.3",
+     "hinweis": "bis Radalter 3 Jahre"
+    },
+    "zubehoer": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.1.2",
+     "hinweis": "300 € je Teil, 1.000 € je Fall"
+    },
+    "schutzbrief": {
+     "wert": false,
+     "fundstelle": "WGV AVB Fahrrad A.2.4.2",
+     "hinweis": "nur OPTIMAL"
+    },
+    "weltweit": {
+     "wert": false,
+     "fundstelle": "WGV AVB Fahrrad A.2.5",
+     "hinweis": "nur vorübergehend bis 12 Monate"
+    },
+    "neuwert_jahre": {
+     "wert": 4,
+     "fundstelle": "WGV AVB Fahrrad A.4.1",
+     "hinweis": "100 % bis 4 Jahre, dann 75/50 %"
+    },
+    "selbstbeteiligung": {
+     "wert": 50,
+     "fundstelle": "WGV AVB Fahrrad A.5.5"
+    },
+    "aufnahme_alter": {
+     "wert": 999,
+     "fundstelle": "WGV AVB Fahrrad",
+     "pruefen": true,
+     "hinweis": "keine Grenze genannt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "WGV AVB Fahrrad A.2.3.2",
+     "hinweis": "nur Verschleiß 4 Monate"
+    },
+    "keine_schlossauflage": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.7.1.1",
+     "hinweis": "verkehrsübliches Schloss"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "WGV AVB Fahrrad B.3.3.3.1",
+     "hinweis": "Kürzung"
+    },
+    "keine_entschaedigungsabzuege": {
+     "wert": false,
+     "fundstelle": "WGV AVB Fahrrad A.4.1.2",
+     "hinweis": "Altersstaffel"
+    },
+    "rennen_training": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.6",
+     "hinweis": "Rennen und Training mitversichert"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "WGV AVB Fahrrad B.2.2",
+     "hinweis": "Kündigung nach Schaden möglich"
+    },
+    "freie_werkstatt": {
+     "wert": false,
+     "fundstelle": "WGV AVB Fahrrad",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "monatlich_kuendbar": {
+     "wert": false,
+     "fundstelle": "WGV AVB Fahrrad B.2.1",
+     "hinweis": "Jahresvertrag"
+    },
+    "ersatzrad": {
+     "wert": false,
+     "fundstelle": "WGV AVB Fahrrad A.2.4.2.5.2",
+     "hinweis": "nur OPTIMAL, 7 Tage"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wgv-fahrrad-optimal",
+   "gesellschaft": "wgv-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Fahrradversicherung",
+   "tarif": "OPTIMAL",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/fahrrad.pdf",
+    "dokument": "WGV Vertragsunterlagen Fahrradversicherung (AVB Fahrrad)",
+    "stand": "2026",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "fahrrad",
+   "kriterien": {
+    "diebstahl": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.1",
+     "hinweis": "inkl. Teilediebstahl"
+    },
+    "keine_nachtzeitklausel": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad",
+     "hinweis": "keine Nachtzeitklausel"
+    },
+    "unfall_sturz": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.2"
+    },
+    "vandalismus": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.2"
+    },
+    "bedienungsfehler": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.2"
+    },
+    "elektronik_akku": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.2, A.2.3",
+     "hinweis": "Akku unter 50 %"
+    },
+    "verschleiss": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.3",
+     "hinweis": "bis Radalter 3 Jahre"
+    },
+    "zubehoer": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.1.2",
+     "hinweis": "Neuwert"
+    },
+    "schutzbrief": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.4.2",
+     "hinweis": "nur OPTIMAL"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.5",
+     "hinweis": "OPTIMAL ohne Zeitgrenze"
+    },
+    "neuwert_jahre": {
+     "wert": 999,
+     "fundstelle": "WGV AVB Fahrrad A.4.1"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "WGV AVB Fahrrad A.5.5"
+    },
+    "aufnahme_alter": {
+     "wert": 999,
+     "fundstelle": "WGV AVB Fahrrad",
+     "pruefen": true,
+     "hinweis": "keine Grenze genannt"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "WGV AVB Fahrrad A.2.3.2",
+     "hinweis": "nur Verschleiß 4 Monate"
+    },
+    "keine_schlossauflage": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.7.1.1",
+     "hinweis": "verkehrsübliches Schloss"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad B.3.3.3.1",
+     "hinweis": "OPTIMAL: keine Kürzung bei Obliegenheiten vor dem Schaden"
+    },
+    "keine_entschaedigungsabzuege": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.4.1.2"
+    },
+    "rennen_training": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.6",
+     "hinweis": "Rennen und Training mitversichert"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "WGV AVB Fahrrad B.2.2",
+     "hinweis": "Kündigung nach Schaden möglich"
+    },
+    "freie_werkstatt": {
+     "wert": false,
+     "fundstelle": "WGV AVB Fahrrad",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "monatlich_kuendbar": {
+     "wert": false,
+     "fundstelle": "WGV AVB Fahrrad B.2.1",
+     "hinweis": "Jahresvertrag"
+    },
+    "ersatzrad": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad A.2.4.2.5.2",
+     "hinweis": "nur OPTIMAL, 7 Tage"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "WGV AVB Fahrrad",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "huk-fahrrad-schutz",
    "gesellschaft": "huk-coburg-allgemeine-versicherung",
    "anbieter": "HUK-COBURG",

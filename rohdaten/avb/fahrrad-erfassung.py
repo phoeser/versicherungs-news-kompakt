@@ -144,7 +144,102 @@ def ergof():
      transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
     )
 
+BARF_SRC = dict(url="https://barmenia-direkt.de/wp-content/uploads/2023/05/A-3805-03_AVB-Fahrrad-E-Bike_Smart_2023-04.pdf",
+                dokument="Barmenia AVB Fahrrad/E-Bike Smart A 3805 03, Stand 01.04.2023", stand="2023-04", abgerufen="2026-12-22")
+def barf():
+    P = "Barmenia AVB A 3805 03"
+    return basis(
+     diebstahl=(True, P + " A-4.1, A-4.3", "inkl. fest verbundener Teile und Akku"),
+     keine_nachtzeitklausel=(True, P, "keine Nachtzeitklausel"),
+     unfall_sturz=(True, P + " A-5.1 a/b", "auch Sturz ohne Fremdeinwirkung"),
+     vandalismus=(True, P + " A-5.1 d", None),
+     bedienungsfehler=(True, P + " A-5.1 j", None),
+     elektronik_akku=(True, P + " A-5.1 l-n", "Akku unter 65 % (J. 1-3) bzw. 50 % (J. 4-5)"),
+     verschleiss=(True, P + " A-5.1 o", "bis Radalter 5 Jahre"),
+     zubehoer=(True, P + " A-5.5", "300 € je Teil, 1.000 € je Fall"),
+     schutzbrief=(True, P + " A-6", "Europa"),
+     weltweit=(True, P + " A-3", "Diebstahl und Kasko weltweit"),
+     neuwert_jahre=(999, P + " A-8.1", "Neuwert ohne Altersabzug?"),
+     selbstbeteiligung=(0, P, "keine genannt"),
+     aufnahme_alter=(999, P, "keine Grenze genannt?"),
+     wartezeit=(0, P + " A-5.6", "nur Verschleiß 6 Monate"),
+     keine_schlossauflage=(True, P + " A-4.1.2", "Fahrradschloss, kein Mindestpreis"),
+     grobe_fahrlaessigkeit=(True, P + " A-10.1 b", "Verzicht bei grob fahrlässiger Herbeiführung"),
+     keine_entschaedigungsabzuege=(True, P + " A-8", None),
+     rennen_training=(False, P + " A-5.3 c", "Rennen ausgeschlossen"),
+     kuendigungsverzicht=(False, P + " B-6.2.4", "Kündigung nach Schaden möglich"),
+     freie_werkstatt=(False, P, NG),
+     monatlich_kuendbar=(True, P + " B-6.2.3", "nach 1. Verlängerung täglich kündbar"),
+     ersatzrad=(True, P + " A-6.3.6", "7 Tage à 50 €"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
+    )
+
+ARF_SRC = dict(url="https://www.adam-riese.de/downloads/AVB_EBIKE_Besser.pdf",
+               dokument="Adam Riese AVB E-Bike Besser, Version 1.2, Stand 01.11.2025", stand="2025-11", abgerufen="2026-12-22")
+def arf():
+    P = "Adam Riese AVB E-Bike Besser"
+    return basis(
+     diebstahl=(True, P + " A 5, A 9.2", "inkl. Teile"),
+     keine_nachtzeitklausel=(True, P, "keine Nachtzeitklausel"),
+     unfall_sturz=(True, P + " A 6.2", "auch Sturz ohne Fremdeinwirkung"),
+     vandalismus=(True, P + " A 6.11", None),
+     bedienungsfehler=(True, P + " A 6.6", None),
+     elektronik_akku=(True, P + " A 6.8/6.9/6.12", "Kurzschluss, Überspannung"),
+     verschleiss=(True, P + " A 6.3", "bis Radalter 5 Jahre"),
+     zubehoer=(True, P + " A 1.2.5", "bis 1.000 € je Fall"),
+     schutzbrief=(True, P + " A 7", "Europa"),
+     weltweit=(True, P + " A 3", None),
+     neuwert_jahre=(999, P + " A 9.2", "Neuwert ohne Altersabzug?"),
+     selbstbeteiligung=(0, P, "keine genannt"),
+     aufnahme_alter=(999, P + " A 5.8", "Altersklassen nur für Beitrag?"),
+     wartezeit=(0, P + " A 6.3.1", "nur Verschleiß 3 Monate"),
+     keine_schlossauflage=(True, P + " A 8.1.1", "verkehrsübliches Schloss"),
+     grobe_fahrlaessigkeit=(False, P + " A 8.3", "Kürzung bei grober Fahrlässigkeit"),
+     keine_entschaedigungsabzuege=(True, P + " A 9", None),
+     rennen_training=(False, P + " A 1.3", "Rennen ausgeschlossen"),
+     kuendigungsverzicht=(False, P + " B 2.2.1", "Kündigung nach Schaden möglich"),
+     freie_werkstatt=(False, P + " A 9.3.2", NG),
+     monatlich_kuendbar=(True, P + " B 2.1.2.1", "jederzeit kündbar"),
+     ersatzrad=(True, P + " A 7.5.6", "14 Tage à 50 €"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
+    )
+
+WGVF_SRC = dict(url="https://www.wgv.de/docs/vertragsunterlagen/fahrrad.pdf",
+                dokument="WGV Vertragsunterlagen Fahrradversicherung (AVB Fahrrad)", stand="2026", abgerufen="2026-12-22")
+def wgvf(st):
+    P = "WGV AVB Fahrrad"
+    opt = st == "optimal"
+    return basis(
+     diebstahl=(True, P + " A.2.1", "inkl. Teilediebstahl"),
+     keine_nachtzeitklausel=(True, P, "keine Nachtzeitklausel"),
+     unfall_sturz=(True, P + " A.2.2", None),
+     vandalismus=(True, P + " A.2.2", None),
+     bedienungsfehler=(True, P + " A.2.2", None),
+     elektronik_akku=(True, P + " A.2.2, A.2.3", "Akku unter 50 %"),
+     verschleiss=(True, P + " A.2.3", "bis Radalter 3 Jahre"),
+     zubehoer=(True, P + " A.1.2", "Neuwert" if opt else "300 € je Teil, 1.000 € je Fall"),
+     schutzbrief=(opt, P + " A.2.4.2", "nur OPTIMAL"),
+     weltweit=(opt, P + " A.2.5", "OPTIMAL ohne Zeitgrenze" if opt else "nur vorübergehend bis 12 Monate"),
+     neuwert_jahre=(999 if opt else 4, P + " A.4.1", None if opt else "100 % bis 4 Jahre, dann 75/50 %"),
+     selbstbeteiligung=(0 if opt else 50, P + " A.5.5", None),
+     aufnahme_alter=(999, P, "keine Grenze genannt?"),
+     wartezeit=(0, P + " A.2.3.2", "nur Verschleiß 4 Monate"),
+     keine_schlossauflage=(True, P + " A.7.1.1", "verkehrsübliches Schloss"),
+     grobe_fahrlaessigkeit=(opt, P + " B.3.3.3.1", "OPTIMAL: keine Kürzung bei Obliegenheiten vor dem Schaden" if opt else "Kürzung"),
+     keine_entschaedigungsabzuege=(opt, P + " A.4.1.2", None if opt else "Altersstaffel"),
+     rennen_training=(True, P + " A.2.6", "Rennen und Training mitversichert"),
+     kuendigungsverzicht=(False, P + " B.2.2", "Kündigung nach Schaden möglich"),
+     freie_werkstatt=(False, P, NG),
+     monatlich_kuendbar=(False, P + " B.2.1", "Jahresvertrag"),
+     ersatzrad=(opt, P + " A.2.4.2.5.2", "nur OPTIMAL, 7 Tage"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
+    )
+
 TARIFE = [
+ T(id="barmenia-fahrrad-smart", gesellschaft="barmenia-allgemeine-versicherung", anbieter="Barmenia", produkt="Fahrrad/E-Bike", tarif="Smart", stufe="komfort", quelle=BARF_SRC, k=barf()),
+ T(id="adam-riese-ebike-besser", gesellschaft="wurttembergische-versicherung", anbieter="Adam Riese", produkt="E-Bike-Versicherung", tarif="Besser", stufe="komfort", quelle=ARF_SRC, k=arf()),
+ T(id="wgv-fahrrad-basis", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Fahrradversicherung", tarif="BASIS", stufe="basis", quelle=WGVF_SRC, k=wgvf("basis")),
+ T(id="wgv-fahrrad-optimal", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Fahrradversicherung", tarif="OPTIMAL", stufe="premium", quelle=WGVF_SRC, k=wgvf("optimal")),
  T(id="huk-fahrrad-schutz", gesellschaft="huk-coburg-allgemeine-versicherung", anbieter="HUK-COBURG", produkt="Fahrradschutz", tarif="Diebstahl- und Reparatur-Schutz", stufe="komfort", quelle=HUKF_SRC, k=hukf()),
  T(id="ergo-fahrrad-ebike", gesellschaft="ergo-versicherung", anbieter="ERGO", produkt="E-Bike Versicherung", tarif="KT2021EB", stufe="komfort", quelle=ERGOF_SRC, k=ergof()),
  T(id="helden-fahrrad-ebike", gesellschaft=None, anbieter="helden.de", produkt="E-Bike- & Fahrradschutz", tarif="V5.1", stufe="premium", quelle=HELD_SRC, k=held()),
