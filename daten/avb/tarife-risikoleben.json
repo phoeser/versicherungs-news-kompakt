@@ -35,8 +35,9 @@
      "fundstelle": "Tarifvergleich"
     },
     "umtausch": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung (LA 803 A 04.26)",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "sofortschutz": {
      "wert": true,
@@ -48,12 +49,14 @@
      "fundstelle": "Tarifvergleich"
     },
     "summe_fallend_waehlbar": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 1 Abs. 1, § 14",
+     "hinweis": "Verträge mit fallender Summe"
     },
     "verbundene_leben": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 3 Abs. 2c",
+     "hinweis": "nur Partner-Rabatt, keine verbundenen Leben"
     },
     "hoechstsumme": {
      "wert": 8000000,
@@ -83,20 +86,24 @@
      "hinweis": "Schutz ab dem 4. Versicherungsjahr"
     },
     "krieg_passiv": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 2 Abs. 6",
+     "hinweis": "im Ausland ohne aktive Beteiligung versichert"
     },
     "terror": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 2 Abs. 7–8",
+     "hinweis": "ABC nur bei Massenvernichtung, Terror nur bei eigener Beteiligung ausgeschlossen"
     },
     "ruecktritt_frist": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 5,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 17 Abs. 7c",
+     "hinweis": "5 Jahre, bei Vorsatz 10"
     },
     "keine_gefahrerhoehung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 18",
+     "hinweis": "Rauchbeginn: Beitragserhöhung oder Summenkürzung"
     },
     "beitragsstundung": {
      "wert": true,
@@ -104,28 +111,34 @@
      "hinweis": "zinslos bis 12 Monate, anlassbezogen"
     },
     "verzicht_163": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 8",
+     "hinweis": "Beitragsanpassung nach § 163 VVG möglich"
     },
     "raucher_umstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 18 Abs. 8",
+     "hinweis": "nach 12 Monaten Nichtrauchen, einmal"
     },
     "auszahlung_schnell": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 12",
+     "pruefen": true,
+     "hinweis": "10 % Vorschuss (max. 10.000 €) gegen Sterbeurkunde"
     },
     "beitragsdynamik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung",
+     "hinweis": "keine Dynamik"
     },
     "kinder_option": {
      "wert": false,
      "fundstelle": "Tarifvergleich"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung",
+     "hinweis": "Allgemeine (LA 803 A) und Besondere Bedingungen (LA 804 A) getrennt"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -171,8 +184,9 @@
      "hinweis": "bis 15 Jahre, Endalter max. 75"
     },
     "umtausch": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung (LA 803 A 04.26)",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "sofortschutz": {
      "wert": true,
@@ -184,12 +198,14 @@
      "fundstelle": "Tarifvergleich"
     },
     "summe_fallend_waehlbar": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 1 Abs. 1, § 14",
+     "hinweis": "Verträge mit fallender Summe"
     },
     "verbundene_leben": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 3 Abs. 2c",
+     "hinweis": "nur Partner-Rabatt, keine verbundenen Leben"
     },
     "hoechstsumme": {
      "wert": 8000000,
@@ -221,20 +237,24 @@
      "hinweis": "Schutz ab dem 4. Versicherungsjahr"
     },
     "krieg_passiv": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 2 Abs. 6",
+     "hinweis": "im Ausland ohne aktive Beteiligung versichert"
     },
     "terror": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 2 Abs. 7–8",
+     "hinweis": "ABC nur bei Massenvernichtung, Terror nur bei eigener Beteiligung ausgeschlossen"
     },
     "ruecktritt_frist": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 5,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 17 Abs. 7c",
+     "hinweis": "5 Jahre, bei Vorsatz 10"
     },
     "keine_gefahrerhoehung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 18",
+     "hinweis": "Rauchbeginn: Beitragserhöhung oder Summenkürzung"
     },
     "beitragsstundung": {
      "wert": true,
@@ -242,20 +262,25 @@
      "hinweis": "zinslos bis 12 Monate, anlassbezogen"
     },
     "verzicht_163": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 8",
+     "hinweis": "Beitragsanpassung nach § 163 VVG möglich"
     },
     "raucher_umstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 18 Abs. 8",
+     "hinweis": "nach 12 Monaten Nichtrauchen, einmal"
     },
     "auszahlung_schnell": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 12",
+     "pruefen": true,
+     "hinweis": "10 % Vorschuss (max. 10.000 €) gegen Sterbeurkunde"
     },
     "beitragsdynamik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung",
+     "hinweis": "keine Dynamik"
     },
     "kinder_option": {
      "wert": true,
@@ -263,8 +288,9 @@
      "hinweis": "Kinder-Bonus +20 %, max. 50.000 €"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung",
+     "hinweis": "Allgemeine (LA 803 A) und Besondere Bedingungen (LA 804 A) getrennt"
     },
     "transparenz_uebersicht": {
      "wert": true,
@@ -311,8 +337,9 @@
      "hinweis": "bis 15 Jahre, Endalter max. 75"
     },
     "umtausch": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung (LA 803 A 04.26)",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "sofortschutz": {
      "wert": true,
@@ -324,12 +351,14 @@
      "fundstelle": "Tarifvergleich"
     },
     "summe_fallend_waehlbar": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 1 Abs. 1, § 14",
+     "hinweis": "Verträge mit fallender Summe"
     },
     "verbundene_leben": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 3 Abs. 2c",
+     "hinweis": "nur Partner-Rabatt, keine verbundenen Leben"
     },
     "hoechstsumme": {
      "wert": 8000000,
@@ -361,20 +390,24 @@
      "hinweis": "Schutz ab dem 4. Versicherungsjahr"
     },
     "krieg_passiv": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 2 Abs. 6",
+     "hinweis": "im Ausland ohne aktive Beteiligung versichert"
     },
     "terror": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 2 Abs. 7–8",
+     "hinweis": "ABC nur bei Massenvernichtung, Terror nur bei eigener Beteiligung ausgeschlossen"
     },
     "ruecktritt_frist": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 5,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 17 Abs. 7c",
+     "hinweis": "5 Jahre, bei Vorsatz 10"
     },
     "keine_gefahrerhoehung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 18",
+     "hinweis": "Rauchbeginn: Beitragserhöhung oder Summenkürzung"
     },
     "beitragsstundung": {
      "wert": true,
@@ -382,20 +415,25 @@
      "hinweis": "zinslos bis 12 Monate, anlassbezogen"
     },
     "verzicht_163": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 8",
+     "hinweis": "Beitragsanpassung nach § 163 VVG möglich"
     },
     "raucher_umstellung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 18 Abs. 8",
+     "hinweis": "nach 12 Monaten Nichtrauchen, einmal"
     },
     "auszahlung_schnell": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Cosmos AVB Risikoversicherung § 12",
+     "pruefen": true,
+     "hinweis": "10 % Vorschuss (max. 10.000 €) gegen Sterbeurkunde"
     },
     "beitragsdynamik": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung",
+     "hinweis": "keine Dynamik"
     },
     "kinder_option": {
      "wert": true,
@@ -403,8 +441,9 @@
      "hinweis": "Kinder-Bonus +20 %, max. 50.000 €"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "fundstelle": "Cosmos AVB Risikoversicherung",
+     "hinweis": "Allgemeine (LA 803 A) und Besondere Bedingungen (LA 804 A) getrennt"
     },
     "transparenz_uebersicht": {
      "wert": true,

@@ -23,7 +23,7 @@ def basis(**kw):
 COS_SRC = dict(url="https://www.cosmosdirekt.de/risikolebensversicherung/risikolebensversicherung-vergleich/",
                dokument="CosmosDirekt Risikolebensversicherung Basis/Comfort/Premium: Tarifvergleich cosmosdirekt.de (Bedingungen LA 804 A 04.26)", stand="2026-11", abgerufen="2026-12-16")
 def cos(st):
-    b = st == "basis"; pr = st == "premium"; P = "Tarifvergleich"
+    b = st == "basis"; pr = st == "premium"; P = "Tarifvergleich"; A = "Cosmos AVB Risikoversicherung"
     return basis(
      vorgezogene_leistung=(True, P, "Premium +10 % der Summe" if pr else None),
      nachversicherung_ereignis=(True, P, "max. 20 % je Ereignis (5.000–50.000 €)" if b else "bis 100 %, gesamt max. 500.000 €"),
@@ -37,7 +37,19 @@ def cos(st):
      suizid_karenz=(36, P, "Schutz ab dem 4. Versicherungsjahr"),
      beitragsstundung=(True, P, "zinslos bis 12 Monate, anlassbezogen"),
      kinder_option=(not b, P, None if b else "Kinder-Bonus +20 %, max. 50.000 €"),
-     transparenz_uebersicht=(True, None, "Tarifvergleich Basis/Comfort/Premium"))
+     transparenz_uebersicht=(True, None, "Tarifvergleich Basis/Comfort/Premium"),
+     umtausch=(False, A + " (LA 803 A 04.26)", NG),
+     summe_fallend_waehlbar=(True, A + " § 1 Abs. 1, § 14", "Verträge mit fallender Summe"),
+     verbundene_leben=(False, A + " § 3 Abs. 2c", "nur Partner-Rabatt, keine verbundenen Leben"),
+     krieg_passiv=(True, A + " § 2 Abs. 6", "im Ausland ohne aktive Beteiligung versichert"),
+     terror=(True, A + " § 2 Abs. 7–8", "ABC nur bei Massenvernichtung, Terror nur bei eigener Beteiligung ausgeschlossen"),
+     ruecktritt_frist=(5, A + " § 17 Abs. 7c", "5 Jahre, bei Vorsatz 10"),
+     keine_gefahrerhoehung=(False, A + " § 18", "Rauchbeginn: Beitragserhöhung oder Summenkürzung"),
+     verzicht_163=(False, A + " § 8", "Beitragsanpassung nach § 163 VVG möglich"),
+     raucher_umstellung=(True, A + " § 18 Abs. 8", "nach 12 Monaten Nichtrauchen, einmal"),
+     auszahlung_schnell=(True, A + " § 12", "10 % Vorschuss (max. 10.000 €) gegen Sterbeurkunde?"),
+     beitragsdynamik=(False, A, "keine Dynamik"),
+     transparenz_ein_werk=(False, A, "Allgemeine (LA 803 A) und Besondere Bedingungen (LA 804 A) getrennt"))
 
 AZ_SRC = dict(url="https://www.allianz.de/vorsorge/risikolebensversicherung/vergleich/",
               dokument="Allianz RisikoLebensversicherung Basis (L0) / Plus (LC0): Tarifvergleich allianz.de", stand="2026-07", abgerufen="2026-12-16")
