@@ -13,6 +13,119 @@
  },
  "meldungen": [
   {
+   "datum": "2026-12-21",
+   "rubrik": "regulatorik",
+   "titel": "BaFin: XBRL-Meldungen für kleine Versicherer",
+   "text": "Kleine Versicherer und Pensionskassen sollen ihre Kapitalanlageberichte ab 2027 im Format XBRL einreichen. Die BaFin hat dazu eine Allgemeinverfügung zur Anhörung gestellt.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/politik-und-regulierung/2026-12-21/kapitalanlageberichtspflichten-bafin-plant-umstellung-fuer-kleine-versicherer-und-pensionskassen/"
+  },
+  {
+   "datum": "2026-12-22",
+   "rubrik": "regulatorik",
+   "titel": "BdV und ZEV legen Konzept für Elementar-Rückversicherung vor",
+   "text": "Die Verbraucherschützer drängen auf die im Koalitionsvertrag zugesagte staatliche Rückversicherung. Ein Entwurf von Zielke Research Consult skizziert ein Modell ohne milliardenschweres Eigenkapital.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-22/elementarschaeden-verbraucherschuetzer-legen-eigenes-rueckversicherungs-konzept-vor/"
+  },
+  {
+   "datum": "2026-12-21",
+   "rubrik": "makler",
+   "titel": "BVK: Altersvorsorge kein reiner Kostenwettbewerb",
+   "text": "BVK-Präsident Michael Heinz sieht Fortschritte beim Verbraucherschutz in der geplanten Verordnung, fordert aber Rechtssicherheit bei der Vergütung und weniger Bürokratie.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/koepfe-und-positionen/2026-12-21/bvk-praesident-heinz-altersvorsorge-darf-nicht-auf-einen-reinen-kostenwettbewerb-reduziert-werden/"
+  },
+  {
+   "datum": "2026-12-21",
+   "rubrik": "makler",
+   "titel": "Streit um Bestandsprovisionen bleibt offen",
+   "text": "AfW und BVK kritisieren, dass die Verordnung zur Altersvorsorgereform keine Rechtssicherheit bei der Vergütung übertragener Riester-Guthaben bringt.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/21/altersvorsorgereform-streit-um-bestandsprovisionen-bleibt-ungeloest/"
+  },
+  {
+   "datum": "2026-12-21",
+   "rubrik": "koepfe",
+   "titel": "Max Weinhold wechselt zu Allcura",
+   "text": "Der frühere Mitarbeiter der GGW-Tochter Leading Brokers United geht zum 1. Januar zu dem auf Vermögensschaden- und Berufshaftpflicht spezialisierten Versicherer.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-21/frueherer-ggw-mann-max-weinhold-geht-zu-allcura/"
+  },
+  {
+   "datum": "2026-12-21",
+   "rubrik": "rueck",
+   "titel": "Axa und Oaktree starten Syndikat bei Lloyd's",
+   "text": "Axa baut mit Oaktree Capital ein Rückversicherungssyndikat mit alternativer Kapitalstruktur auf, das zum Jahreswechsel starten soll.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-21/axa-gruendet-rueckversicherungssyndikat-bei-lloyds/"
+  },
+  {
+   "datum": "2026-12-21",
+   "rubrik": "rueck",
+   "titel": "Allianz gründet drittes Syndikat bei Lloyd's",
+   "text": "Das Rückversicherungssyndikat „Syndicate 1891“ startet am 1. Januar 2027 und wird von Polo verwaltet.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-21/allianz-baut-praesenz-bei-lloyds-aus/"
+  },
+  {
+   "datum": "2026-12-21",
+   "rubrik": "rueck",
+   "titel": "Hannover Rück und Talanx wechseln zu KPMG",
+   "text": "Ab 2027 prüft KPMG die Abschlüsse von Hannover Rück und Talanx. PwC verliert das Mandat.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/21/hannover-rueck-hat-einen-neuen-wirtschaftspruefer/"
+  },
+  {
+   "datum": "2026-12-22",
+   "rubrik": "insurtech",
+   "titel": "Versicherung gegen Fehler von KI-Einkaufsassistenten",
+   "text": "Ein österreichisches Unternehmen bietet eine Police für Pannen an, die KI-Assistenten beim Online-Einkauf verursachen. Bisher lässt nur ein kleiner Teil der Menschen Einkäufe von KI erledigen.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/22/versichert-gegen-die-shopping-patzer-der-ki/"
+  },
+  {
+   "datum": "2026-12-22",
+   "rubrik": "marketing",
+   "titel": "Social Media als Vertriebskanal: vom Like zum Vertrag",
+   "text": "In einem Gastbeitrag beschreibt Patrick Dahmen (Valytics), dass Kosten, Regulatorik und fehlende Datenintegration den Abschluss über soziale Netzwerke bremsen. Er rät zu einer Zielgruppen- statt einer Plattformstrategie.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/22/von-interaktion-zu-impact-social-media-als-vertriebskanal-fuer-versicherer/"
+  },
+  {
+   "datum": "2026-12-22",
+   "rubrik": "insurtech",
+   "titel": "Trade Republic baut eigenen Versicherer auf",
+   "text": "Mitgründer Christian Hecker sagt im Handelsblatt-Interview, Trade Republic sei längst kein Neobroker und keine Neobank mehr. Deshalb beginne man nun mit dem Aufbau eines eigenen Versicherers.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/koepfe-und-positionen/2026-12-22/trade-republic-mitgruender-hecker-deshalb-haben-wir-reagiert-und-mit-dem-aufbau-eines-versicherers-begonnen/"
+  },
+  {
+   "datum": "2026-12-16",
+   "rubrik": "marketing",
+   "titel": "Agila startet Markenkampagne „Wissen, was zählt“",
+   "text": "Der Tierversicherer aus Hannover hat sein Erscheinungsbild überarbeitet und wirbt bis Ende Januar auf Plakaten, bei Amazon Prime und im linearen TV. Die Kampagne entstand im eigenen Kreativteam, Agenturen arbeiten nur punktuell zu.",
+   "quelle": "Meedia",
+   "url": "https://meedia.de/news/beitrag/25671-relaunchkampagne-von-agila-haustierversicherung-laeuft-in-ctv-und-linearem-tv.html"
+  },
+  {
+   "datum": "2026-12-21",
+   "rubrik": "marketing",
+   "titel": "Barmer: „Alle Jahre weirder“ für die Generation Z",
+   "text": "Die Barmer greift auf TikTok und Instagram den Familienstress vor Weihnachten auf, Content Creator spielen die Familienrollen. Umgesetzt hat die Kampagne die Stuttgarter Agentur Stan, verlinkt ist ein Online-Kurs zur mentalen ersten Hilfe.",
+   "quelle": "Healthcare Marketing",
+   "url": "https://www.healthcaremarketing.eu/_rubric/detail.php?rubric=Kommunikation&nr=122944"
+  },
+  {
+   "datum": "2026-12-22",
+   "rubrik": "marketing",
+   "titel": "Altersvorsorgedepot: Versicherer antworten Interessenten selten",
+   "text": "Fralytics hat 40 Anbieter verdeckt per E-Mail angefragt. Von 18 Versicherern antworteten nur sechs inhaltlich, bei Banken, Brokern und Fondshäusern 18 von 22. Spitze ist die ING mit 88 Punkten, unter den besten neun sind mit DEVK (87) und WWK (86) nur zwei Versicherer.",
+   "quelle": "Fralytics",
+   "url": "https://fralytics.de/studien/altersvorsorgedepot-test-anbieter/",
+   "top": true
+  },
+  {
    "datum": "2026-12-14",
    "rubrik": "rueck",
    "titel": "VIG tritt dem Verband ICMIF bei",

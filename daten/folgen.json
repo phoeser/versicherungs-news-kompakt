@@ -11,6 +11,18 @@
  },
  "folgen": [
   {
+   "nr": 6,
+   "slug": "marketing-marke-23-dezember",
+   "datum": "2026-12-23",
+   "dauer_min": 8,
+   "titel": "Marketing & Marke 23. Dezember",
+   "untertitel": "Versicherer im Mystery-Shopping, Barmer und Agila werben, Trade Republic wird Versicherer",
+   "text": "Ein Test zum Altersvorsorgedepot zeigt: Nur ein Drittel der angefragten Versicherer antwortet Interessenten inhaltlich. Dazu die Weihnachtskampagne der Barmer, die neue Agila-Marke und Trade Republics Plan für einen eigenen Versicherer.",
+   "audio": "audio/folge-06-marketing-marke-23-dezember.mp3",
+   "spotify": "https://open.spotify.com/show/5Zc1sP2PSvbGFGGc9mT791",
+   "skript": "daten/skripte/folge-06.txt"
+  },
+  {
    "nr": 5,
    "slug": "produkte-tarife-22-dezember",
    "datum": "2026-12-22",
