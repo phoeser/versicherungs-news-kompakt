@@ -265,7 +265,38 @@ def wgf():
      transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
     )
 
+ADACF_SRC = dict(url="https://www.adac.de/-/media/pdf/versicherungen/fvr/informationsblatt-und-vertragsdokumente_adac_fahrrad-versicherung_11_26.pdf",
+                 dokument="ADAC Fahrrad-Versicherung, Informationsblatt und Vertragsdokumente (Bedingungen Formular 04_22)", stand="2022-04", abgerufen="2026-12-22")
+def adacf():
+    P = "ADAC Fahrrad-Versicherung AVB"
+    return basis(
+     diebstahl=(True, P + " Teil B 1, Teil A 1.2", "inkl. Teilediebstahl"),
+     keine_nachtzeitklausel=(True, P, "keine Nachtzeitklausel"),
+     unfall_sturz=(True, P + " Teil C 1", "Reparaturschutz"),
+     vandalismus=(True, P + " Teil C 1", None),
+     bedienungsfehler=(True, P + " Teil C 1", None),
+     elektronik_akku=(True, P + " Teil C 1", "Akku unter 50 %"),
+     verschleiss=(True, P + " Teil C 2.1", "bis Radalter 3 Jahre"),
+     zubehoer=(True, P + " Teil A 1.2.2", "300 € je Teil, 1.000 € je Fall"),
+     schutzbrief=(False, P, NG),
+     weltweit=(True, P + " Teil A 3", None),
+     neuwert_jahre=(999, P + " Teil B 2.1", "Neuwert ohne Abzug"),
+     selbstbeteiligung=(0, P, "keine genannt"),
+     aufnahme_alter=(36, P + " Teil A 1.1.3", "höchstens 3 Jahre ab Neukauf"),
+     wartezeit=(0, P + " Teil C 2.1", "nur Verschleiß 4 Monate"),
+     keine_schlossauflage=(False, P + " Teil E 1.1", "Schloss mindestens 49 €"),
+     grobe_fahrlaessigkeit=(False, P + " Teil D 2, E 3", "Kürzung bei grober Fahrlässigkeit"),
+     keine_entschaedigungsabzuege=(True, P + " Teil B 2", "Neuwert; Wertminderung nicht ersetzt?"),
+     rennen_training=(False, P + " Teil D 1", "Rennen ausgeschlossen"),
+     kuendigungsverzicht=(False, P + " Teil H 2.2.1", "Kündigung nach Schaden möglich"),
+     freie_werkstatt=(False, P, NG),
+     monatlich_kuendbar=(False, P + " Teil H 2.1", "Jahresvertrag"),
+     ersatzrad=(False, P, NG),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
+    )
+
 TARIFE = [
+ T(id="adac-fahrrad-einzel", gesellschaft="adac-versicherung", anbieter="ADAC", produkt="Fahrrad-Versicherung", tarif="Einzel (Diebstahl- und Reparaturschutz)", stufe="komfort", quelle=ADACF_SRC, k=adacf()),
  T(id="wertgarantie-komplettschutz-bike", gesellschaft="wertgarantie-se", anbieter="WERTGARANTIE", produkt="Komplettschutz Bike", tarif="Komplettschutz", stufe="komfort", quelle=WGF_SRC, k=wgf()),
  T(id="barmenia-fahrrad-smart", gesellschaft="barmenia-allgemeine-versicherung", anbieter="Barmenia", produkt="Fahrrad/E-Bike", tarif="Smart", stufe="komfort", quelle=BARF_SRC, k=barf()),
  T(id="adam-riese-ebike-besser", gesellschaft="wurttembergische-versicherung", anbieter="Adam Riese", produkt="E-Bike-Versicherung", tarif="Besser", stufe="komfort", quelle=ARF_SRC, k=arf()),
