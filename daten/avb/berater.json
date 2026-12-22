@@ -118,6 +118,13 @@
    { "frage": "Was passiert, wenn Ihr Einkommen einmal sinkt?", "warum": "Das Herabsetzungsrecht des Versicherers ist die größte Falle im Krankentagegeld.", "kriterien": ["keine_herabsetzung", "nachversicherung"] },
    { "frage": "Was soll bei psychischen Erkrankungen und langer Krankheit gelten?", "warum": "Psychische Erkrankungen, Wiedereingliederung und BU-Übergang sind oft eingeschränkt.", "kriterien": ["psychische_erkrankungen", "wiedereingliederung", "bu_nachleistung"] },
    { "frage": "Wie wichtig ist Ihnen, dass der Versicherer nicht kündigen kann?", "warum": "Ein Kündigungsverzicht des Versicherers sichert den Schutz dauerhaft.", "kriterien": ["kuendigungsverzicht", "beitragsbefreiung"] }
+  ],
+  "fahrrad": [
+   { "frage": "Wo steht das Rad nachts und unterwegs, und mit welchem Schloss wird es gesichert?", "warum": "Nachtzeitklauseln und Schlossvorgaben sind die häufigsten Gründe für Ablehnungen bei Diebstahl.", "kriterien": ["diebstahl", "keine_nachtzeitklausel", "keine_schlossauflage", "grobe_fahrlaessigkeit"]},
+   { "frage": "Wie alt ist das Rad, und was hat es mit Akku gekostet?", "warum": "Neuwertentschädigung und Aufnahmealter entscheiden, ob nach einem Diebstahl ein neues Rad bezahlt wird.", "kriterien": ["neuwert_jahre", "aufnahme_alter", "keine_entschaedigungsabzuege"]},
+   { "frage": "Wie oft fahren Sie, und sollen auch Verschleißteile wie Kette, Bremsen und Akku übernommen werden?", "warum": "Verschleiß und Akkuschäden sind bei E-Bikes die teuersten laufenden Kosten.", "kriterien": ["verschleiss", "elektronik_akku", "wartezeit"]},
+   { "frage": "Fahren Sie auch im Ausland, auf Touren oder bei Veranstaltungen?", "warum": "Weltweiter Schutz, Schutzbrief und Rennausschlüsse unterscheiden die Tarife stark.", "kriterien": ["weltweit", "schutzbrief", "rennen_training", "ersatzrad"]},
+   { "frage": "Wie viel Selbstbeteiligung würden Sie im Schadenfall tragen?", "warum": "Die Selbstbeteiligung senkt den Beitrag, mindert aber jede Erstattung.", "kriterien": ["selbstbeteiligung", "freie_werkstatt"]}
   ]
  }
 }
