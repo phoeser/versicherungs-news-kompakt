@@ -64,6 +64,22 @@
    "bis": 17,
    "hook": "PKV-Wechsel erst ab 84.150 Euro",
    "unterzeile": "Krankenversicherung: die Werte für 2027"
+  },
+  {
+   "id": "f06-versicherer-antworten",
+   "folge": 6,
+   "von": 6,
+   "bis": 8,
+   "hook": "Nur 6 von 18 Versicherern antworten inhaltlich",
+   "unterzeile": "Fralytics-Test zum Altersvorsorgedepot"
+  },
+  {
+   "id": "f06-trade-republic",
+   "folge": 6,
+   "von": 21,
+   "bis": 23,
+   "hook": "Trade Republic baut einen eigenen Versicherer auf",
+   "unterzeile": "„Schon lange kein Neobroker mehr“"
   }
  ]
 }
