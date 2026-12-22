@@ -3,6 +3,469 @@
  "stand": "2026-12-18",
  "tarife": [
   {
+   "id": "swisslife-gf-komfort",
+   "gesellschaft": "swiss-life-se",
+   "anbieter": "Swiss Life",
+   "produkt": "Vitalschutz Flex",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.swisslife.de/content/dam/de/documents/5a/18324.pdf",
+    "dokument": "Swiss Life Lebensversicherung SE, Allgemeine Bedingungen selbstständige Grundfähigkeitsversicherung (Vitalschutz Flex) AVB_BC_GFV_2025_01",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "gf",
+   "kriterien": {
+    "anzahl_faehigkeiten": {
+     "wert": 24,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3"
+    },
+    "sehen": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "hoeren": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "sprechen": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "haende": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "arme": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "gehen": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "treppen": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "knien_buecken": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "sitzen": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "autofahren": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3",
+     "hinweis": "Fahrerlaubnisverlust Klasse A/B/T/L"
+    },
+    "geistig": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4",
+     "hinweis": "nur als Option"
+    },
+    "pflege": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.5.2",
+     "hinweis": "nur als Option"
+    },
+    "prognose_monate": {
+     "wert": 6,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 11.1"
+    },
+    "arbeitsunfaehigkeit": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.5.1",
+     "hinweis": "nur als Option"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Abschnitt 30",
+     "pruefen": true,
+     "hinweis": "Inhalt nicht gelesen"
+    },
+    "leistungsdynamik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abc_terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "verzicht_19_4": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ruecktritt_frist": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "stundung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "umtausch_bu": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.5.4",
+     "hinweis": "BU-Wechsel nur als Option"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.2",
+     "hinweis": "keine Operation"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01",
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "swisslife-gf-premium",
+   "gesellschaft": "swiss-life-se",
+   "anbieter": "Swiss Life",
+   "produkt": "Vitalschutz Flex",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.swisslife.de/content/dam/de/documents/5a/18324.pdf",
+    "dokument": "Swiss Life Lebensversicherung SE, Allgemeine Bedingungen selbstständige Grundfähigkeitsversicherung (Vitalschutz Flex) AVB_BC_GFV_2025_01",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "gf",
+   "kriterien": {
+    "anzahl_faehigkeiten": {
+     "wert": 35,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.4"
+    },
+    "sehen": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "hoeren": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "sprechen": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "haende": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "arme": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "gehen": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "treppen": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "knien_buecken": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "sitzen": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "autofahren": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3",
+     "hinweis": "Fahrerlaubnisverlust Klasse A/B/T/L"
+    },
+    "geistig": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "pflege": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.3/10.4"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.5.2",
+     "hinweis": "nur als Option"
+    },
+    "prognose_monate": {
+     "wert": 6,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 11.1"
+    },
+    "arbeitsunfaehigkeit": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.5.1",
+     "hinweis": "nur als Option"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Abschnitt 30",
+     "pruefen": true,
+     "hinweis": "Inhalt nicht gelesen"
+    },
+    "leistungsdynamik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abc_terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "verzicht_19_4": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ruecktritt_frist": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "stundung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "umtausch_bu": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.5.4",
+     "hinweis": "BU-Wechsel nur als Option"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01 Ziff. 10.2",
+     "hinweis": "keine Operation"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_BC_GFV_2025_01",
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "signal-gf-worklife-komfort",
+   "gesellschaft": "signal-iduna-lebensversicherung-a-g",
+   "anbieter": "SIGNAL IDUNA",
+   "produkt": "SI WorkLife",
+   "tarif": "KOMFORT",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://signal-iduna.de/content/dam/si-documents/2/23/23197xx.pdf.coredownload.inline.pdf",
+    "dokument": "SIGNAL IDUNA Lebensversicherung AG, Allgemeine Bedingungen SI WorkLife KOMFORT (Grundfähigkeitsversicherung), Fassung 01.2025 (2319704)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "gf",
+   "kriterien": {
+    "anzahl_faehigkeiten": {
+     "wert": 16,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 4"
+    },
+    "sehen": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 4"
+    },
+    "hoeren": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 4"
+    },
+    "sprechen": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 4"
+    },
+    "haende": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 4"
+    },
+    "arme": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 4"
+    },
+    "gehen": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 4"
+    },
+    "treppen": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 4"
+    },
+    "knien_buecken": {
+     "wert": false,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 4",
+     "hinweis": "nicht versichert"
+    },
+    "sitzen": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 4"
+    },
+    "autofahren": {
+     "wert": false,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 4",
+     "hinweis": "nicht versichert"
+    },
+    "geistig": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 4"
+    },
+    "pflege": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 5–8",
+     "hinweis": "eigener Leistungsauslöser"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 7 Abs. 2",
+     "hinweis": "psychische Ursachen ausgeschlossen"
+    },
+    "prognose_monate": {
+     "wert": 6,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 2 Abs. 1"
+    },
+    "arbeitsunfaehigkeit": {
+     "wert": false,
+     "fundstelle": "SIGNAL IDUNA 2319704",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "nachversicherung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "leistungsdynamik": {
+     "wert": false,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 1 Abs. 2",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 7 Abs. 3 a"
+    },
+    "abc_terror": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 7 Abs. 3 f",
+     "hinweis": "Treuhänder"
+    },
+    "verzicht_19_4": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 8 Abs. 16"
+    },
+    "stundung": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 1 Abs. 9",
+     "hinweis": "Rückzahlung bis 48 Raten"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 1 Abs. 10"
+    },
+    "umtausch_bu": {
+     "wert": false,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 18 Abs. 10",
+     "hinweis": "nur mit EXKLUSIV-Option"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA 2319704 § 9 Abs. 4",
+     "hinweis": "keine Operation"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "SIGNAL IDUNA 2319704",
+     "hinweis": "Dynamik und Zusatzbausteine in Besonderen Bedingungen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "SIGNAL IDUNA 2319704",
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "wuerttembergische-gf",
    "gesellschaft": "wurttembergische-leben",
    "anbieter": "Württembergische",

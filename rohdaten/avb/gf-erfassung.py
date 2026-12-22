@@ -162,7 +162,55 @@ def han(st):
      transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
     )
 
+SL_SRC = dict(url="https://www.swisslife.de/content/dam/de/documents/5a/18324.pdf",
+              dokument="Swiss Life Lebensversicherung SE, Allgemeine Bedingungen selbstständige Grundfähigkeitsversicherung (Vitalschutz Flex) AVB_BC_GFV_2025_01", stand="2025-01", abgerufen="2026-12-22")
+def sl(st):
+    P = "Swiss Life AVB_BC_GFV_2025_01"
+    d = {"sehen", "hoeren", "sprechen", "haende", "arme", "gehen", "treppen", "knien_buecken", "sitzen", "autofahren", "pflege"}
+    if st == "premium": d |= {"geistig"}
+    return gfk(P, "Ziff. 10.3/10.4", d, opt={"psyche"} | (set() if st == "premium" else {"geistig"}),
+     anzahl_faehigkeiten=(24 if st == "komfort" else 35, P + (" Ziff. 10.3" if st == "komfort" else " Ziff. 10.4"), None),
+     autofahren=(True, P + " Ziff. 10.3", "Fahrerlaubnisverlust Klasse A/B/T/L"),
+     psyche=(False, P + " Ziff. 10.5.2", "nur als Option"),
+     prognose_monate=(6, P + " Ziff. 10", None),
+     rueckwirkend=(True, P + " Ziff. 11.1", None),
+     arbeitsunfaehigkeit=(False, P + " Ziff. 10.5.1", "nur als Option"),
+     nachversicherung=(True, P + " Abschnitt 30", "Inhalt nicht gelesen?"),
+     leistungsdynamik=NA,
+     krieg_passiv=NA, abc_terror=NA, verzicht_19_4=NA, keine_gefahrerhoehung=NA, ruecktritt_frist=NA, stundung=NA, weltweit=NA,
+     umtausch_bu=(False, P + " Ziff. 10.5.4", "BU-Wechsel nur als Option"),
+     keine_arztanordnung=(True, P + " Ziff. 10.2", "keine Operation"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
+    )
+
+SI_SRC = dict(url="https://signal-iduna.de/content/dam/si-documents/2/23/23197xx.pdf.coredownload.inline.pdf",
+              dokument="SIGNAL IDUNA Lebensversicherung AG, Allgemeine Bedingungen SI WorkLife KOMFORT (Grundfähigkeitsversicherung), Fassung 01.2025 (2319704)", stand="2025-01", abgerufen="2026-12-22")
+def si():
+    P = "SIGNAL IDUNA 2319704"
+    return gfk(P, "§ 2 Abs. 4", {"sehen", "hoeren", "sprechen", "haende", "arme", "gehen", "treppen", "sitzen", "geistig", "pflege"},
+     anzahl_faehigkeiten=(16, P + " § 2 Abs. 4", None),
+     pflege=(True, P + " § 2 Abs. 5–8", "eigener Leistungsauslöser"),
+     psyche=(False, P + " § 7 Abs. 2", "psychische Ursachen ausgeschlossen"),
+     prognose_monate=(6, P + " § 2 Abs. 1", None),
+     rueckwirkend=(True, P + " § 2 Abs. 1", None),
+     arbeitsunfaehigkeit=(False, P, NG),
+     nachversicherung=NA,
+     leistungsdynamik=(False, P + " § 1 Abs. 2", "nur wenn vereinbart"),
+     krieg_passiv=(True, P + " § 7 Abs. 3 a", None),
+     abc_terror=(True, P + " § 7 Abs. 3 f", "Treuhänder"),
+     verzicht_19_4=NA, keine_gefahrerhoehung=NA,
+     ruecktritt_frist=(5, P + " § 8 Abs. 16", None),
+     stundung=(True, P + " § 1 Abs. 9", "Rückzahlung bis 48 Raten"),
+     weltweit=(True, P + " § 1 Abs. 10", None),
+     umtausch_bu=(False, P + " § 18 Abs. 10", "nur mit EXKLUSIV-Option"),
+     keine_arztanordnung=(True, P + " § 9 Abs. 4", "keine Operation"),
+     transparenz_ein_werk=(False, P, "Dynamik und Zusatzbausteine in Besonderen Bedingungen"),
+    )
+
 TARIFE = [
+ T(id="swisslife-gf-komfort", gesellschaft="swiss-life-se", anbieter="Swiss Life", produkt="Vitalschutz Flex", tarif="Komfort", stufe="komfort", quelle=SL_SRC, k=sl("komfort")),
+ T(id="swisslife-gf-premium", gesellschaft="swiss-life-se", anbieter="Swiss Life", produkt="Vitalschutz Flex", tarif="Premium", stufe="premium", quelle=SL_SRC, k=sl("premium")),
+ T(id="signal-gf-worklife-komfort", gesellschaft="signal-iduna-lebensversicherung-a-g", anbieter="SIGNAL IDUNA", produkt="SI WorkLife", tarif="KOMFORT", stufe="komfort", quelle=SI_SRC, k=si()),
  T(id="wuerttembergische-gf", gesellschaft="wurttembergische-leben", anbieter="Württembergische", produkt="Grundfähigkeitsversicherung", tarif="FL190", stufe="basis", quelle=WUE_SRC, k=wue()),
  T(id="bayerische-gf-body", gesellschaft="die-bayerische-lebensversicherung-ag", anbieter="die Bayerische", produkt="Grundfähigkeiten-Versicherung", tarif="Body (26L06)", stufe="komfort", quelle=BAY_SRC, k=bay()),
  T(id="nuernberger-gf-kompakt", gesellschaft="nurnberger-leben", anbieter="Nürnberger", produkt="Grundfähigkeitsversicherung", tarif="Kompakt-Schutz", stufe="komfort", quelle=NUE_SRC, k=nue()),
