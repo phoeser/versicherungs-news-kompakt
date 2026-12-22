@@ -159,9 +159,9 @@ Der VNK-Bedingungsscore bewertet nur die Versicherungsbedingungen, nicht Preis, 
 3. HUK-COBURG Diebstahl- und Reparatur-Schutz: 82 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/huk-fahrrad-schutz/
 
 ### Grundfähigkeitsversicherung
-1. BarmeniaGothaer Premium: 88 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/barmenia-gf-premium/
-2. BarmeniaGothaer Plus: 83 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/barmenia-gf-plus/
-3. Hannoversche Premium: 82 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/hannoversche-gf-premium/
+1. BarmeniaGothaer Premium: 83 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/barmenia-gf-premium/
+2. Hannoversche Premium: 83 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/hannoversche-gf-premium/
+3. Hannoversche Basis: 81 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/hannoversche-gf-basis/
 
 ## Häufige Fragen
 ### Was ist Versicherungs News Kompakt?
@@ -171,7 +171,7 @@ Ein Nachrichtenportal und Podcast über die deutsche Versicherungswirtschaft von
 Montag bis Freitag um 6:30 Uhr. Freitags gibt es den Wochenrückblick mit der Zahl der Woche. Zu hören auf Spotify und direkt auf dieser Website.
 
 ### Was ist der AVB-Check?
-Der AVB-Check vergleicht die Versicherungsbedingungen (AVB) von 542 Tarifen aus 20 Sparten und 65 Anbietern mit dem VNK-Bedingungsscore von 0 bis 100. Jede Regelung ist mit Fundstelle im Originaldokument belegt (13.513 Fundstellen). Bewertet werden nur die Bedingungen, nicht Preis oder Service. Nach unserer Recherche ist das die erste offene AVB-Datenbank Deutschlands: kostenlos, unter CC BY 4.0 und per API und MCP-Server abrufbar.
+Der AVB-Check vergleicht die Versicherungsbedingungen (AVB) von 542 Tarifen aus 20 Sparten und 65 Anbietern mit dem VNK-Bedingungsscore von 0 bis 100. Jede Regelung ist mit Fundstelle im Originaldokument belegt (13.547 Fundstellen). Bewertet werden nur die Bedingungen, nicht Preis oder Service. Nach unserer Recherche ist das die erste offene AVB-Datenbank Deutschlands: kostenlos, unter CC BY 4.0 und per API und MCP-Server abrufbar.
 
 ### Welche Daten enthält die Versicherer-Datenbank?
 Steckbriefe für 544 Versicherungsunternehmen in Deutschland mit Kennzahlen aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik, Solvenzquoten aus den SFCR-Berichten, 24 Konzernsteckbriefe und 29 Ranglisten. Jede Zahl hat Quelle und Jahr.
