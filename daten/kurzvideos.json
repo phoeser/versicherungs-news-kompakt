@@ -1,9 +1,69 @@
 {
  "hinweis": "Ausschnitte für Kurzvideos. von/bis = Zeilennummern im Skript daten/skripte/folge-NN.txt. Bauen: python3 tools/kurzvideo.py daten/kurzvideos.json",
  "clips": [
-  {"id": "f03-versicherungsluecke", "folge": 3, "von": 7, "bis": 8, "hook": "Weniger als die Hälfte der Schäden war versichert", "unterzeile": "Naturkatastrophen 2026 laut Swiss Re"},
-  {"id": "f03-neobroker", "folge": 3, "von": 15, "bis": 17, "hook": "Trade Republic verkauft jetzt Rentenversicherung", "unterzeile": "Kampfansage an die Lebensversicherer"},
-  {"id": "f03-bvk-klage", "folge": 3, "von": 18, "bis": 20, "hook": "150 € im Monat, 5.105 € Rente?", "unterzeile": "BVK verklagt Scalable Capital"},
-  {"id": "f03-zahl-der-woche", "folge": 3, "von": 32, "bis": 35, "hook": "Zahl der Woche: plus 27,3 Prozent", "unterzeile": "ADAC Autoversicherung wächst am stärksten"}
+  {
+   "id": "f03-versicherungsluecke",
+   "folge": 3,
+   "von": 7,
+   "bis": 8,
+   "hook": "Weniger als die Hälfte der Schäden war versichert",
+   "unterzeile": "Naturkatastrophen 2026 laut Swiss Re"
+  },
+  {
+   "id": "f03-neobroker",
+   "folge": 3,
+   "von": 15,
+   "bis": 17,
+   "hook": "Trade Republic verkauft jetzt Rentenversicherung",
+   "unterzeile": "Kampfansage an die Lebensversicherer"
+  },
+  {
+   "id": "f03-bvk-klage",
+   "folge": 3,
+   "von": 18,
+   "bis": 20,
+   "hook": "150 € im Monat, 5.105 € Rente?",
+   "unterzeile": "BVK verklagt Scalable Capital"
+  },
+  {
+   "id": "f03-zahl-der-woche",
+   "folge": 3,
+   "von": 32,
+   "bis": 35,
+   "hook": "Zahl der Woche: plus 27,3 Prozent",
+   "unterzeile": "ADAC Autoversicherung wächst am stärksten"
+  },
+  {
+   "id": "f04-gemeinsamer-lebensversicherer",
+   "folge": 4,
+   "von": 4,
+   "bis": 6,
+   "hook": "Provinzial und Versicherungskammer gründen einen Lebensversicherer",
+   "unterzeile": "Je 50 Prozent, Sitz Berlin, Start 2028"
+  },
+  {
+   "id": "f04-alarmsignal",
+   "folge": 4,
+   "von": 13,
+   "bis": 14,
+   "hook": "Mehr Beitrag, weniger Verträge: ein Alarmsignal?",
+   "unterzeile": "Bilanzrating Lebensversicherer 2025"
+  },
+  {
+   "id": "f05-kosten-depot",
+   "folge": 5,
+   "von": 9,
+   "bis": 9,
+   "hook": "14.000 Euro Unterschied durch die Kosten",
+   "unterzeile": "Altersvorsorgedepot: 0,03 vs. 0,80 Prozent"
+  },
+  {
+   "id": "f05-pkv-grenze",
+   "folge": 5,
+   "von": 16,
+   "bis": 17,
+   "hook": "PKV-Wechsel erst ab 84.150 Euro",
+   "unterzeile": "Krankenversicherung: die Werte für 2027"
+  }
  ]
 }
