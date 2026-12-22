@@ -213,3 +213,7 @@ details.vtop .vtab-wrap{border:0;border-radius:0;background:none}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 .stats li:has(.vk-gesamt){border-color:var(--lime)}
+
+/* Score-Siegel */
+#sg select{font:inherit;font-size:16px;max-width:100%;padding:8px 10px;margin-top:6px;border:1px solid var(--line);border-radius:10px;background:var(--card2);color:var(--ink)}
+#sg img{max-width:100%;height:auto}

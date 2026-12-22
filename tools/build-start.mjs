@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { esc, de, SITE, ICON, kopf, fuss } from './seite.mjs';
+import { ladeKlauseln } from './klauseln.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const lies = p => JSON.parse(readFileSync(join(root, p), 'utf8'));
@@ -65,6 +66,15 @@ document.getElementById('q').addEventListener('input',e=>{q=e.target.value;draw(
 </script>`;
 const THEME_JS = `<script>function vnkTheme(){var r=document.documentElement,n=(r.getAttribute('data-theme')||'dark')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('vnk-theme',n)}catch(e){}}</script>`;
 
+// ---------- Klausel der Woche: wechselt jeden Montag, Reihenfolge fest und quer durch die Sparten ----------
+const klauseln = avb ? ladeKlauseln(avb) : [];
+const wocheNr = Math.floor((dt(heute).getTime() / 864e5 + 3) / 7); // Wochen seit Montag, 29.12.1969
+const teilbar = (a, b) => b ? teilbar(b, a % b) : a;
+let schritt = 37; while (klauseln.length && teilbar(schritt, klauseln.length) > 1) schritt++;
+const kw = klauseln[(wocheNr * schritt) % (klauseln.length || 1)];
+const klauselHtml = kw ? `<div class="sec-head" id="klausel"><div><p class="kicker">Klausel der Woche · ${esc(kw.sp.name)}</p><h2>${esc(kw.frage)}</h2></div></div>
+<div class="scard"><p><b>${esc(kw.zahl)}.</b> ${esc(kw.erklaerung)}</p><p><a href="${kw.pfad}">Alle Tarife mit Fundstelle ansehen →</a></p><p class="meta"><a href="avb/klauseln/">Alle ${klauseln.length} Fragen im Klausel-Finder</a></p></div>` : '';
+
 // ---------- Häufige Fragen (sichtbar + FAQPage) ----------
 const k = avb?.kennzahlen;
 const FAQ = [
@@ -94,7 +104,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 
 <title>${esc(titel)}</title><meta name="description" content="${esc(besch)}"><meta name="theme-color" content="#0c0a16"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Versicherungs News Kompakt"><meta property="og:locale" content="de_DE"><meta property="og:title" content="${esc(titel)}"><meta property="og:description" content="${esc(besch)}"><meta property="og:url" content="${SITE}/"><meta property="og:image" content="${SITE}/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Versicherungs News Kompakt">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(titel)}"><meta name="twitter:description" content="${esc(besch)}"><meta name="twitter:image" content="${SITE}/img/og.jpg">
-<link rel="canonical" href="${SITE}/"><link rel="alternate" type="text/plain" title="Kurzinfo für KI-Assistenten" href="${SITE}/llms.txt">
+<link rel="canonical" href="${SITE}/"><link rel="alternate" type="application/rss+xml" title="Versicherungs News Kompakt: Nachrichten" href="${SITE}/feed.xml"><link rel="alternate" type="text/plain" title="Kurzinfo für KI-Assistenten" href="${SITE}/llms.txt">
 ${ld(graph)}
 <link rel="icon" href="${ICON}">
 <link rel="stylesheet" href="style.css"><style>.faq{display:grid;gap:10px}.faq details p{margin:10px 0 0}.faq summary{cursor:pointer}</style><script>try{var t=localStorage.getItem('vnk-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script></head><body>
@@ -114,6 +124,7 @@ ${k ? `<a class="claim" href="avb/datenbank/"><span class="claim-k">Neu · koste
 <div class="flt" id="flt"><input id="q" type="search" placeholder="Meldungen durchsuchen" aria-label="Meldungen durchsuchen"></div>
 <div class="nl" id="list" data-tage="${TAGE}">${aktuell.map(n => meldungHtml(n)).join('\n')}</div>
 ${order.length > aktuell.length ? `<p class="meta"><a href="meldungen/">Alle ${order.length} Meldungen im Archiv →</a></p>` : `<p class="meta"><a href="meldungen/">Zum Nachrichtenarchiv →</a></p>`}
+${klauselHtml}
 <div class="sec-head" id="folgen"><div><p class="kicker">Podcast</p><h2>Alle Folgen</h2></div></div>
 <div class="eps">${eps.map(f => folgeKarte(f, '')).join('')}</div>
 ${faqHtml}
@@ -125,7 +136,7 @@ ${faqHtml}
 </div></section></main>
 <footer><div class="wrap"><div class="cols">
 <div><a class="brand" href="./" style="margin-bottom:10px"><span>Versicherungs News <b>Kompakt</b></span></a><p style="margin:8px 0 0;max-width:38ch">Die Nachrichten der Versicherungswirtschaft, montags bis freitags als Podcast, dazu das Portal. Jede Meldung mit Quelle.</p></div>
-<div><h4>Entdecken</h4><ul><li><a href="meldungen/">Nachrichtenarchiv</a></li><li><a href="folgen/">Alle Folgen</a></li><li><a href="versicherer/">Versicherer-Datenbank</a></li><li><a href="avb/">AVB-Check</a></li><li><a href="avb/datenbank/">Offene Daten, API und MCP</a></li></ul></div>
+<div><h4>Entdecken</h4><ul><li><a href="meldungen/">Nachrichtenarchiv</a></li><li><a href="folgen/">Alle Folgen</a></li><li><a href="versicherer/">Versicherer-Datenbank</a></li><li><a href="avb/">AVB-Check</a></li><li><a href="avb/klauseln/">Klausel-Finder</a></li><li><a href="avb/datenbank/">Offene Daten, API und MCP</a></li><li><a href="feed.xml">RSS-Feed</a></li><li><a href="presse/">Presse</a></li></ul></div>
 <div><h4>Rechtliches</h4><ul><li><a href="impressum/">Impressum</a></li><li><a href="datenschutz/">Datenschutz</a></li><li><a href="nutzungsbedingungen/">Nutzungsbedingungen</a></li></ul></div>
 </div><div class="copy">© 2026 Paul Höser · Versicherungs News Kompakt</div></div></footer>
 ${THEME_JS}
@@ -192,6 +203,56 @@ ${fuss(2)}</body></html>
   }
 }
 
+// ---------- RSS-Feed (Meldungen und neue Folgen, kein Audio: der Podcast-Feed kommt von Spotify) ----------
+{
+  const zeit = iso => new Date(`${iso}T05:30:00Z`).toUTCString();
+  const items = [
+    ...order.slice(0, 60).map(n => ({ datum: n.datum, titel: n.titel, url: `${SITE}/meldungen/#m-${n.datum}-${slug(n.titel).slice(0, 40)}`, text: `${n.text} (Quelle: ${n.quelle}, ${n.url})`, kat: C[n.rubrik] })),
+    ...eps.slice(0, 20).map(f => ({ datum: f.datum, titel: `Podcast Folge ${f.nr}: ${f.titel}`, url: `${SITE}/${folgePfad(f)}`, text: f.text, kat: 'Podcast' })),
+  ].sort((a, b) => b.datum.localeCompare(a.datum));
+  schreib('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Versicherungs News Kompakt</title><link>${SITE}/</link><description>Nachrichten der Versicherungswirtschaft, montags bis freitags, jede Meldung mit Quelle.</description><language>de-DE</language><lastBuildDate>${zeit(stand)}</lastBuildDate><atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/>
+${items.map(i => `<item><title>${esc(i.titel)}</title><link>${esc(i.url)}</link><guid isPermaLink="true">${esc(i.url)}</guid><pubDate>${zeit(i.datum)}</pubDate><category>${esc(i.kat)}</category><description>${esc(i.text)}</description></item>`).join('\n')}
+</channel></rss>
+`);
+}
+
+// ---------- Presseseite ----------
+if (k && ges) {
+  // Zahlen für Redaktionen: Leistungen, die nur wenige Tarife eindeutig regeln (automatisch aus dem Klausel-Finder).
+  const selten = klauseln.filter(x => x.k.typ === 'janein' && x.mit.length >= 20 && x.ja.length && x.ja.length / x.mit.length <= 0.35)
+    .sort((a, b) => a.ja.length / a.mit.length - b.ja.length / b.mit.length).slice(0, 8);
+  schreib('presse/index.html', kopf('Presse: Zahlen, Daten und Material – Versicherungs News Kompakt', 'Für Redaktionen: Zahlen zu Versicherungsbedingungen und Versicherern, Whitepaper, Bildmaterial und Regeln für die Quellenangabe.', 1, `<link rel="canonical" href="${SITE}/presse/">\n`, '') + `
+<main class="wrap">
+<section class="vhero"><p class="meta crumbs"><a href="../">Start</a> › Presse</p><p class="kicker">Für Redaktionen</p><h1>Presse</h1>
+<p class="lead">Zahlen, Ranglisten und Hintergründe zu Versicherern und Versicherungsbedingungen. Frei verwendbar mit Quellenangabe, jede Zahl mit nachprüfbarer Fundstelle.</p>
+<ul class="stats vstats"><li><b>${de(k.tarife, 0)}</b><span>Tarife im AVB-Check</span></li><li><b>${k.sparten}</b><span>Sparten</span></li><li><b>${de(k.erfasste_regelungen, 0)}</b><span>erfasste Regelungen</span></li><li><b>${ges.gesellschaften.length}</b><span>Versicherer mit Kennzahlen</span></li></ul></section>
+<h2>Zahlen für Ihre Geschichte</h2>
+<p>Leistungen, die nur wenige der von uns erfassten Tarife eindeutig in den Bedingungen haben. Datenstand ${esc(vollDatum(k.stand))}; die Datenbank enthält nicht alle Tarife am Markt.</p>
+<div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Frage</th><th scope="col">Sparte</th><th scope="col">Enthalten in</th></tr></thead><tbody>
+${selten.map(x => `<tr><th scope="row"><a href="../${x.pfad}">${esc(x.frage)}</a></th><td data-l="Sparte">${esc(x.sp.name)}</td><td data-l="Enthalten in"><b>${esc(x.zahl)}</b></td></tr>`).join('\n')}
+</tbody></table></div>
+<h2>Material</h2>
+<ul>
+<li><a href="../reports/">Whitepaper je Sparte als PDF</a> mit Rangliste, Marktzahlen und Methode</li>
+<li><a href="../avb/report/">AVB-Report</a>: Sieger je Sparte, auffällige Klauseln, Basis gegen Premium</li>
+<li><a href="../avb/klauseln/">Klausel-Finder</a>: ${klauseln.length} Leistungsfragen mit Tarifen und Fundstellen</li>
+${rl ? `<li><a href="../versicherer/ranglisten/">${rl.ranglisten.length} Ranglisten der Versicherer</a> aus BaFin-Statistik, Beschwerden und Solvenzberichten</li>` : ''}
+<li><a href="../avb/datenbank/">Offene Daten</a> als JSON und über den MCP-Server</li>
+<li><a href="../img/cover.png">Logo und Podcast-Cover (PNG)</a> · <a href="../img/og.jpg">Querformat (JPG)</a></li>
+</ul>
+<h2>Kurzprofil</h2>
+<p>Versicherungs News Kompakt ist ein Nachrichtenportal mit Podcast zur deutschen Versicherungswirtschaft. ${esc(show.rhythmus)} erscheint eine Folge mit Paul und Paula, dazu alle Meldungen mit Link zur Originalquelle. Der AVB-Check bewertet Versicherungsbedingungen nach einem offenen Kriterienkatalog und ist nach unserer Recherche die erste offene AVB-Datenbank Deutschlands. Betreiber ist ${esc(show.autor)}. Texte und Stimmen entstehen mit Unterstützung durch KI, die Verantwortung liegt beim Betreiber.</p>
+<h2>Zitieren</h2>
+<p>Die Auswertungen des AVB-Checks stehen unter <a href="${esc(avb.lizenz.url)}">${esc(avb.lizenz.name)}</a>. Bitte so angeben: „${esc(avb.lizenz.namensnennung)}“, dazu den Datenstand. Der Score bewertet nur die Bedingungen, nicht Preis, Service oder Finanzstärke.</p>
+<h2>Kontakt</h2>
+<p>${esc(show.autor)}, Kontaktdaten im <a href="../impressum/">Impressum</a>. Fehler in einer Bewertung? Bitte melden, Korrekturen erscheinen mit Datum.</p>
+</main>
+${fuss(1)}</body></html>
+`);
+}
+
 // ---------- llms.txt (Kurzinfo für KI-Assistenten, siehe llmstxt.org) ----------
 {
   const sp = avb ? avb.sparten : [];
@@ -213,6 +274,7 @@ ${eps.slice(0, 10).map(f => `- [Folge ${f.nr}: ${f.titel}](${SITE}/${folgePfad(f
 - [Übersicht und Methode](${SITE}/avb/): VNK-Bedingungsscore, Gruppen Deckungsumfang 35 %, Summen und Grenzen 25 %, Ausschlüsse 15 %, Kundenfreundlichkeit 15 %, Transparenz 10 %; Klassen Top ab 90, Stark 80–89, Gut 65–79, Solide 50–64, Basis unter 50
 ${sp.map(s => `- [${s.name}](${SITE}/avb/${s.id}/): ${s.tarife.length} Tarife, ${s.kriterien.length} Kriterien`).join('\n')}
 - [Anbieter-Score](${SITE}/avb/anbieter/): Versicherer nach der Stärke ihrer Bedingungen über alle Sparten
+- [Klausel-Finder](${SITE}/avb/klauseln/): ${klauseln.length} Leistungsfragen („Welche Hausratversicherung zahlt Fahrraddiebstahl ohne Zusatzbaustein?“) mit Tarifen und Fundstellen
 - [AVB-Report](${SITE}/avb/report/): monatlicher Marktbericht
 - [Offene AVB-Datenbank, API und Lizenz](${SITE}/avb/datenbank/)
 
@@ -229,6 +291,7 @@ ${sp.map(s => `- [${s.name}](${SITE}/avb/${s.id}/): ${s.tarife.length} Tarife, $
 - [Gesellschaften als JSON](${SITE}/daten/gesellschaften.json)
 - [Konzernsteckbriefe als JSON](${SITE}/daten/versicherer.json)
 - [Meldungen als JSON](${SITE}/daten/meldungen.json)
+- [Meldungen als RSS](${SITE}/feed.xml)
 - [Rohdaten und Downloads](${SITE}/versicherer/daten/)
 
 ## Optional
@@ -242,6 +305,9 @@ ${sp.map(s => { const b = besteje(s); return b.length ? `\n### ${s.name}\n${b.ma
 
 ## Häufige Fragen
 ${FAQ.map(([q, a]) => `### ${q}\n${a}`).join('\n\n')}
+
+## Antworten aus dem Klausel-Finder
+${klauseln.map(x => `- ${x.frage} ${x.antwort} ${SITE}/${x.pfad}`).join('\n')}
 
 ## Neueste Meldungen
 ${order.slice(0, 40).map(n => `- ${n.datum} · ${C[n.rubrik]} · ${n.titel}: ${n.text} (Quelle: ${n.quelle}, ${n.url})`).join('\n')}

@@ -198,3 +198,5 @@ details.belege .bl{display:block;margin-top:3px}details.belege .an{display:block
 .claim span{color:var(--mute)}
 .claim i{font-style:normal;font-weight:700;color:var(--lime)}
 .claim:hover{box-shadow:var(--shadow)}
+/* Handy: Menü passt in eine Zeile, der Hell/Dunkel-Knopf ragt nicht mehr aus dem Bild */
+@media (max-width:420px){nav.links{min-width:0;overflow-x:auto;scrollbar-width:none}nav.links a{padding:6px 5px;white-space:nowrap;font-size:13px}header.top .wrap{gap:4px;padding-left:12px;padding-right:12px}header.top .theme{flex:none}}
