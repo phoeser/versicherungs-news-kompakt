@@ -235,7 +235,38 @@ def wgvf(st):
      transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
     )
 
+WGF_SRC = dict(url="https://insurance.wertgarantie.com/downloads/5d2f9717-d793-44d1-b127-4f0c3e17c602",
+               dokument="WERTGARANTIE Komplettschutz Bike, Bedingungen GU WG LX DE KS BIKE 0724", stand="2024-07", abgerufen="2026-12-22")
+def wgf():
+    P = "WERTGARANTIE Komplettschutz Bike"
+    return basis(
+     diebstahl=(True, P + " § 2 (2)", "nur mit zugelassenem Schloss an festem Gegenstand"),
+     keine_nachtzeitklausel=(True, P, "keine Nachtzeitklausel"),
+     unfall_sturz=(True, P + " § 2 (1) d/e", None),
+     vandalismus=(True, P + " § 2 (1) f", None),
+     bedienungsfehler=(True, P + " § 2 (1) c", "unsachgemäße Handhabung"),
+     elektronik_akku=(True, P + " § 2 (1) h, (5)", "Akku bei höchstens 60 % Kapazität"),
+     verschleiss=(True, P + " § 2 (1) a", None),
+     zubehoer=(False, P + " § 1 (2)", "nur wenn besonders vereinbart"),
+     schutzbrief=(True, P + " § 2 (3)", "nur Pick-up-Service in Europa?"),
+     weltweit=(True, P + " § 5", "vorübergehend weltweit"),
+     neuwert_jahre=(0, P + " § 3 (3)/(4)", "Totalschaden zum Zeitwert; Neurad-Diebstahl gleichartiger Ersatz?"),
+     selbstbeteiligung=(O, P + " § 3 (9)", "Höhe nicht angegeben"),
+     aufnahme_alter=(999, P + " § 1 (3)", "Gebrauchtrad mit Händlerwert?"),
+     wartezeit=(0, P + " § 2 (1) a", "nur Verschleiß Gebrauchtrad ab 7. Monat"),
+     keine_schlossauflage=(False, P + " § 2 (2)", "vom Versicherer zugelassenes Schloss"),
+     grobe_fahrlaessigkeit=(False, P + " § 4", "Kürzung bei grober Fahrlässigkeit"),
+     keine_entschaedigungsabzuege=(False, P + " § 3 (3)", "Zeitwert"),
+     rennen_training=(False, P + " § 2 (6)", "Rennen und Training ausgeschlossen"),
+     kuendigungsverzicht=(False, P, NG),
+     freie_werkstatt=(False, P + " § 2 (6)", "nur autorisierte Werkstätten"),
+     monatlich_kuendbar=(False, P + " § 8 (3)", "Jahresvertrag"),
+     ersatzrad=(False, P, NG),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"),
+    )
+
 TARIFE = [
+ T(id="wertgarantie-komplettschutz-bike", gesellschaft="wertgarantie-se", anbieter="WERTGARANTIE", produkt="Komplettschutz Bike", tarif="Komplettschutz", stufe="komfort", quelle=WGF_SRC, k=wgf()),
  T(id="barmenia-fahrrad-smart", gesellschaft="barmenia-allgemeine-versicherung", anbieter="Barmenia", produkt="Fahrrad/E-Bike", tarif="Smart", stufe="komfort", quelle=BARF_SRC, k=barf()),
  T(id="adam-riese-ebike-besser", gesellschaft="wurttembergische-versicherung", anbieter="Adam Riese", produkt="E-Bike-Versicherung", tarif="Besser", stufe="komfort", quelle=ARF_SRC, k=arf()),
  T(id="wgv-fahrrad-basis", gesellschaft="wgv-versicherung", anbieter="WGV", produkt="Fahrradversicherung", tarif="BASIS", stufe="basis", quelle=WGVF_SRC, k=wgvf("basis")),

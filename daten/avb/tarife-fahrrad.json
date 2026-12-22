@@ -3,6 +3,145 @@
  "stand": "2026-12-18",
  "tarife": [
   {
+   "id": "wertgarantie-komplettschutz-bike",
+   "gesellschaft": "wertgarantie-se",
+   "anbieter": "WERTGARANTIE",
+   "produkt": "Komplettschutz Bike",
+   "tarif": "Komplettschutz",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://insurance.wertgarantie.com/downloads/5d2f9717-d793-44d1-b127-4f0c3e17c602",
+    "dokument": "WERTGARANTIE Komplettschutz Bike, Bedingungen GU WG LX DE KS BIKE 0724",
+    "stand": "2024-07",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "fahrrad",
+   "kriterien": {
+    "diebstahl": {
+     "wert": true,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 2 (2)",
+     "hinweis": "nur mit zugelassenem Schloss an festem Gegenstand"
+    },
+    "keine_nachtzeitklausel": {
+     "wert": true,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike",
+     "hinweis": "keine Nachtzeitklausel"
+    },
+    "unfall_sturz": {
+     "wert": true,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 2 (1) d/e"
+    },
+    "vandalismus": {
+     "wert": true,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 2 (1) f"
+    },
+    "bedienungsfehler": {
+     "wert": true,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 2 (1) c",
+     "hinweis": "unsachgemäße Handhabung"
+    },
+    "elektronik_akku": {
+     "wert": true,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 2 (1) h, (5)",
+     "hinweis": "Akku bei höchstens 60 % Kapazität"
+    },
+    "verschleiss": {
+     "wert": true,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 2 (1) a"
+    },
+    "zubehoer": {
+     "wert": false,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 1 (2)",
+     "hinweis": "nur wenn besonders vereinbart"
+    },
+    "schutzbrief": {
+     "wert": true,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 2 (3)",
+     "pruefen": true,
+     "hinweis": "nur Pick-up-Service in Europa"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 5",
+     "hinweis": "vorübergehend weltweit"
+    },
+    "neuwert_jahre": {
+     "wert": 0,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 3 (3)/(4)",
+     "pruefen": true,
+     "hinweis": "Totalschaden zum Zeitwert; Neurad-Diebstahl gleichartiger Ersatz"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 3 (9)",
+     "hinweis": "Höhe nicht angegeben"
+    },
+    "aufnahme_alter": {
+     "wert": 999,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 1 (3)",
+     "pruefen": true,
+     "hinweis": "Gebrauchtrad mit Händlerwert"
+    },
+    "wartezeit": {
+     "wert": 0,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 2 (1) a",
+     "hinweis": "nur Verschleiß Gebrauchtrad ab 7. Monat"
+    },
+    "keine_schlossauflage": {
+     "wert": false,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 2 (2)",
+     "hinweis": "vom Versicherer zugelassenes Schloss"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 4",
+     "hinweis": "Kürzung bei grober Fahrlässigkeit"
+    },
+    "keine_entschaedigungsabzuege": {
+     "wert": false,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 3 (3)",
+     "hinweis": "Zeitwert"
+    },
+    "rennen_training": {
+     "wert": false,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 2 (6)",
+     "hinweis": "Rennen und Training ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_werkstatt": {
+     "wert": false,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 2 (6)",
+     "hinweis": "nur autorisierte Werkstätten"
+    },
+    "monatlich_kuendbar": {
+     "wert": false,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike § 8 (3)",
+     "hinweis": "Jahresvertrag"
+    },
+    "ersatzrad": {
+     "wert": false,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "WERTGARANTIE Komplettschutz Bike",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": null,
+     "hinweis": "nicht geprüft"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
    "id": "barmenia-fahrrad-smart",
    "gesellschaft": "barmenia-allgemeine-versicherung",
    "anbieter": "Barmenia",
