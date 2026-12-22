@@ -1,0 +1,1272 @@
+{
+ "sparte": "gf",
+ "stand": "2026-12-18",
+ "tarife": [
+  {
+   "id": "wuerttembergische-gf",
+   "gesellschaft": "wurttembergische-leben",
+   "anbieter": "Württembergische",
+   "produkt": "Grundfähigkeitsversicherung",
+   "tarif": "FL190",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/altersvorsorge_und_bu/Grundfaehigkeitsversicherung.pdf",
+    "dokument": "Württembergische Lebensversicherung AG, Versicherungsbedingungen Grundfähigkeitsversicherung FL190 – 21965, gültig ab 01.01.2025",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "gf",
+   "kriterien": {
+    "anzahl_faehigkeiten": {
+     "wert": 7,
+     "fundstelle": "Württembergische FL190 § 2 Abs. 3",
+     "hinweis": "Sehen, Hören, Sprechen, Hände, Stehen, Gehen, Treppensteigen"
+    },
+    "sehen": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 2 Abs. 3"
+    },
+    "hoeren": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 2 Abs. 3"
+    },
+    "sprechen": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 2 Abs. 3"
+    },
+    "haende": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 2 Abs. 3"
+    },
+    "arme": {
+     "wert": false,
+     "fundstelle": "Württembergische FL190 § 2 Abs. 3",
+     "hinweis": "nicht versichert"
+    },
+    "gehen": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 2 Abs. 3"
+    },
+    "treppen": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 2 Abs. 3"
+    },
+    "knien_buecken": {
+     "wert": false,
+     "fundstelle": "Württembergische FL190 § 2 Abs. 3",
+     "hinweis": "nicht versichert"
+    },
+    "sitzen": {
+     "wert": false,
+     "fundstelle": "Württembergische FL190 § 2 Abs. 3",
+     "hinweis": "nicht versichert"
+    },
+    "autofahren": {
+     "wert": false,
+     "fundstelle": "Württembergische FL190 § 2 Abs. 3",
+     "hinweis": "nicht versichert"
+    },
+    "geistig": {
+     "wert": false,
+     "fundstelle": "Württembergische FL190 § 2 Abs. 3",
+     "hinweis": "nicht versichert"
+    },
+    "pflege": {
+     "wert": false,
+     "fundstelle": "Württembergische FL190 § 2 Abs. 3",
+     "hinweis": "nicht versichert"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "Württembergische FL190 § 27 Abs. 2 a",
+     "hinweis": "psychische Ursachen ausgeschlossen"
+    },
+    "prognose_monate": {
+     "wert": 6,
+     "fundstelle": "Württembergische FL190 § 2 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 4 Abs. 1"
+    },
+    "arbeitsunfaehigkeit": {
+     "wert": false,
+     "fundstelle": "Württembergische FL190",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 19",
+     "hinweis": "mit und ohne Anlass"
+    },
+    "leistungsdynamik": {
+     "wert": false,
+     "fundstelle": "Württembergische FL190 § 5 Abs. 5",
+     "hinweis": "nur Überschussrente"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 27 Abs. 2 b"
+    },
+    "abc_terror": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 27 Abs. 2 f",
+     "hinweis": "über 1.000 Betroffene, Gutachter"
+    },
+    "verzicht_19_4": {
+     "wert": false,
+     "fundstelle": "Württembergische FL190 § 25 Abs. 8",
+     "hinweis": "nur bei unverschuldeter Verletzung"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 1 Abs. 2"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "Württembergische FL190 § 25 Abs. 10"
+    },
+    "stundung": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 4 Abs. 2"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 1 Abs. 2"
+    },
+    "umtausch_bu": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 21",
+     "pruefen": true,
+     "hinweis": "nur bei Abschluss als Schüler, bis 30"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190 § 6 Abs. 4",
+     "hinweis": "keine Operation, nur zumutbare Maßnahmen"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Württembergische FL190",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Württembergische FL190",
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "bayerische-gf-body",
+   "gesellschaft": "die-bayerische-lebensversicherung-ag",
+   "anbieter": "die Bayerische",
+   "produkt": "Grundfähigkeiten-Versicherung",
+   "tarif": "Body (26L06)",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:6dafe8d5-2833-4df2-81c6-5d903767371e/B%20660702_AVB-GF_07-2026.pdf",
+    "dokument": "die Bayerische, Allgemeine Bedingungen für die Grundfähigkeiten-Versicherung 26L06 (B 660702), Stand 07/2026",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "gf",
+   "kriterien": {
+    "anzahl_faehigkeiten": {
+     "wert": 15,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 2",
+     "hinweis": "Paket Body"
+    },
+    "sehen": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 2"
+    },
+    "hoeren": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 2"
+    },
+    "sprechen": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 2"
+    },
+    "haende": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 2"
+    },
+    "arme": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 2"
+    },
+    "gehen": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 2"
+    },
+    "treppen": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 2"
+    },
+    "knien_buecken": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 2"
+    },
+    "sitzen": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 2"
+    },
+    "autofahren": {
+     "wert": false,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 2",
+     "hinweis": "nur als Option"
+    },
+    "geistig": {
+     "wert": false,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 2",
+     "hinweis": "nur als Option"
+    },
+    "pflege": {
+     "wert": false,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 2",
+     "hinweis": "nur als Option"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 2",
+     "hinweis": "nur als Option"
+    },
+    "prognose_monate": {
+     "wert": 6,
+     "fundstelle": "die Bayerische 26L06 § 2 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 1 Abs. 1 b"
+    },
+    "arbeitsunfaehigkeit": {
+     "wert": false,
+     "fundstelle": "die Bayerische 26L06 § 3",
+     "hinweis": "nur als Option"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 26",
+     "pruefen": true,
+     "hinweis": "Inhalt nicht gelesen"
+    },
+    "leistungsdynamik": {
+     "wert": false,
+     "fundstelle": "die Bayerische 26L06 § 1 Abs. 5",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 7 Abs. 1 a"
+    },
+    "abc_terror": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 7 Abs. 1 f",
+     "hinweis": "Treuhänder"
+    },
+    "verzicht_19_4": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 9",
+     "hinweis": "Verzicht auf §§ 23–26 VVG"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "die Bayerische 26L06 § 8 Abs. 16"
+    },
+    "stundung": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 1 Abs. 7"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 1 Abs. 8"
+    },
+    "umtausch_bu": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 29",
+     "pruefen": true,
+     "hinweis": "Inhalt nicht gelesen"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "die Bayerische 26L06 § 10 Abs. 4",
+     "hinweis": "keine operativen Maßnahmen"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "die Bayerische 26L06",
+     "hinweis": "Grundtarif und Optionen in einem Werk, viele Optionen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "die Bayerische 26L06",
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "nuernberger-gf-kompakt",
+   "gesellschaft": "nurnberger-leben",
+   "anbieter": "Nürnberger",
+   "produkt": "Grundfähigkeitsversicherung",
+   "tarif": "Kompakt-Schutz",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.nuernberger.de/medien/4allportal/gn331010_p.pdf",
+    "dokument": "NÜRNBERGER Lebensversicherung AG, Allgemeine Bedingungen Grundfähigkeitsversicherung GN331010_202612",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "gf",
+   "kriterien": {
+    "anzahl_faehigkeiten": {
+     "wert": 18,
+     "fundstelle": "NÜRNBERGER GN331010 § 1",
+     "hinweis": "Kompakt-Schutz inkl. Tätigkeitsverbot IfSG"
+    },
+    "sehen": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 1"
+    },
+    "hoeren": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 1"
+    },
+    "sprechen": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 1"
+    },
+    "haende": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 1"
+    },
+    "arme": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 1"
+    },
+    "gehen": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 1"
+    },
+    "treppen": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 1"
+    },
+    "knien_buecken": {
+     "wert": false,
+     "fundstelle": "NÜRNBERGER GN331010 § 1",
+     "hinweis": "nur als Option"
+    },
+    "sitzen": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 1"
+    },
+    "autofahren": {
+     "wert": false,
+     "fundstelle": "NÜRNBERGER GN331010 § 1",
+     "hinweis": "nur als Option"
+    },
+    "geistig": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 1"
+    },
+    "pflege": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 1"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "NÜRNBERGER GN331010 § 1",
+     "hinweis": "nur als Option"
+    },
+    "prognose_monate": {
+     "wert": 6,
+     "fundstelle": "NÜRNBERGER GN331010 § 2"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 2"
+    },
+    "arbeitsunfaehigkeit": {
+     "wert": false,
+     "fundstelle": "NÜRNBERGER GN331010",
+     "hinweis": "nur als Option"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 15",
+     "pruefen": true,
+     "hinweis": "Inhalt nicht gelesen"
+    },
+    "leistungsdynamik": {
+     "wert": false,
+     "fundstelle": "NÜRNBERGER GN331010 § 1",
+     "pruefen": true,
+     "hinweis": "Satz aus den Vertragsdaten"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 5 f"
+    },
+    "abc_terror": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 5 g",
+     "hinweis": "Treuhänder"
+    },
+    "verzicht_19_4": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ruecktritt_frist": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "stundung": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 1 Abs. 27"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 1 Abs. 22"
+    },
+    "umtausch_bu": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010 § 2",
+     "pruefen": true,
+     "hinweis": "keine Operation"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "NÜRNBERGER GN331010",
+     "hinweis": "ein Bedingungswerk mit Begriffsbestimmungen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "NÜRNBERGER GN331010",
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "barmenia-gf-basis",
+   "gesellschaft": "barmenia-versicherung",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Fähigkeitenschutz",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bl/bedingungen_3/216821.pdf",
+    "dokument": "BarmeniaGothaer Lebensversicherung AG, AVB Fähigkeitenschutz 216821 - 10.26",
+    "stand": "2026-10",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "gf",
+   "kriterien": {
+    "anzahl_faehigkeiten": {
+     "wert": 11,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8"
+    },
+    "sehen": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "hoeren": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "sprechen": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "haende": {
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2",
+     "hinweis": "nicht versichert"
+    },
+    "arme": {
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2",
+     "hinweis": "nicht versichert"
+    },
+    "gehen": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "treppen": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "knien_buecken": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "sitzen": {
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2",
+     "hinweis": "nicht versichert"
+    },
+    "autofahren": {
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2",
+     "hinweis": "nur als Option"
+    },
+    "geistig": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "pflege": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 2 III Abs. 1",
+     "pruefen": true,
+     "hinweis": "unabhängig vom Paket mitversichert"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2",
+     "hinweis": "nur als Option"
+    },
+    "prognose_monate": {
+     "wert": 12,
+     "fundstelle": "BarmeniaGothaer 216821 § 2 I Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 10"
+    },
+    "arbeitsunfaehigkeit": {
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 19",
+     "pruefen": true,
+     "hinweis": "Inhalt nicht gelesen"
+    },
+    "leistungsdynamik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 5 Abs. 2"
+    },
+    "abc_terror": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 5 Abs. 2",
+     "hinweis": "Treuhänder"
+    },
+    "verzicht_19_4": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "BarmeniaGothaer 216821 § 7 V Abs. 1"
+    },
+    "stundung": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 9",
+     "hinweis": "Raten bis 24 Monate"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 13"
+    },
+    "umtausch_bu": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 22",
+     "pruefen": true,
+     "hinweis": "Inhalt nicht gelesen"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 8 IV Abs. 4"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821",
+     "hinweis": "ein Bedingungswerk mit Glossar"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821",
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "barmenia-gf-plus",
+   "gesellschaft": "barmenia-versicherung",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Fähigkeitenschutz",
+   "tarif": "Plus",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bl/bedingungen_3/216821.pdf",
+    "dokument": "BarmeniaGothaer Lebensversicherung AG, AVB Fähigkeitenschutz 216821 - 10.26",
+    "stand": "2026-10",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "gf",
+   "kriterien": {
+    "anzahl_faehigkeiten": {
+     "wert": 15,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8"
+    },
+    "sehen": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "hoeren": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "sprechen": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "haende": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "arme": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "gehen": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "treppen": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "knien_buecken": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "sitzen": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "autofahren": {
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2",
+     "hinweis": "nur als Option"
+    },
+    "geistig": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "pflege": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 2 III Abs. 1",
+     "pruefen": true,
+     "hinweis": "unabhängig vom Paket mitversichert"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2",
+     "hinweis": "nur als Option"
+    },
+    "prognose_monate": {
+     "wert": 6,
+     "fundstelle": "BarmeniaGothaer 216821 § 2 I Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 10"
+    },
+    "arbeitsunfaehigkeit": {
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 19",
+     "pruefen": true,
+     "hinweis": "Inhalt nicht gelesen"
+    },
+    "leistungsdynamik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 5 Abs. 2"
+    },
+    "abc_terror": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 5 Abs. 2",
+     "hinweis": "Treuhänder"
+    },
+    "verzicht_19_4": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "BarmeniaGothaer 216821 § 7 V Abs. 1"
+    },
+    "stundung": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 9",
+     "hinweis": "Raten bis 24 Monate"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 13"
+    },
+    "umtausch_bu": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 22",
+     "pruefen": true,
+     "hinweis": "Inhalt nicht gelesen"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 8 IV Abs. 4"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821",
+     "hinweis": "ein Bedingungswerk mit Glossar"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821",
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "barmenia-gf-premium",
+   "gesellschaft": "barmenia-versicherung",
+   "anbieter": "BarmeniaGothaer",
+   "produkt": "Fähigkeitenschutz",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bl/bedingungen_3/216821.pdf",
+    "dokument": "BarmeniaGothaer Lebensversicherung AG, AVB Fähigkeitenschutz 216821 - 10.26",
+    "stand": "2026-10",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "gf",
+   "kriterien": {
+    "anzahl_faehigkeiten": {
+     "wert": 22,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8"
+    },
+    "sehen": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "hoeren": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "sprechen": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "haende": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "arme": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "gehen": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "treppen": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "knien_buecken": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "sitzen": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "autofahren": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "geistig": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2"
+    },
+    "pflege": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 2 III Abs. 1",
+     "pruefen": true,
+     "hinweis": "unabhängig vom Paket mitversichert"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 6–8, § 2",
+     "hinweis": "nur als Option"
+    },
+    "prognose_monate": {
+     "wert": 6,
+     "fundstelle": "BarmeniaGothaer 216821 § 2 I Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 10"
+    },
+    "arbeitsunfaehigkeit": {
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 19",
+     "pruefen": true,
+     "hinweis": "Inhalt nicht gelesen"
+    },
+    "leistungsdynamik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 5 Abs. 2"
+    },
+    "abc_terror": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 5 Abs. 2",
+     "hinweis": "Treuhänder"
+    },
+    "verzicht_19_4": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "BarmeniaGothaer 216821 § 7 V Abs. 1"
+    },
+    "stundung": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 9",
+     "hinweis": "Raten bis 24 Monate"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 1 Abs. 13"
+    },
+    "umtausch_bu": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 22",
+     "pruefen": true,
+     "hinweis": "Inhalt nicht gelesen"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821 § 8 IV Abs. 4"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "BarmeniaGothaer 216821",
+     "hinweis": "ein Bedingungswerk mit Glossar"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "BarmeniaGothaer 216821",
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hannoversche-gf-basis",
+   "gesellschaft": "hannoversche-lv-ag",
+   "anbieter": "Hannoversche",
+   "produkt": "Grundfähigkeitsversicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://partner.hannoversche.de/dam/gfv/bedingungen/bedingungen-grundfaehigkeitsversicherung-aktuell.pdf",
+    "dokument": "Hannoversche, Bedingungen und Informationen Grundfähigkeitsversicherung BEDGF24 (GF24), Stand 09.2024",
+    "stand": "2024-09",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "gf",
+   "kriterien": {
+    "anzahl_faehigkeiten": {
+     "wert": 18,
+     "fundstelle": "Hannoversche GF24 § 2"
+    },
+    "sehen": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "hoeren": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "sprechen": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "haende": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "arme": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "gehen": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "treppen": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "knien_buecken": {
+     "wert": false,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3",
+     "hinweis": "nur als Option"
+    },
+    "sitzen": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "autofahren": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "geistig": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "pflege": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "Hannoversche GF24 § 10",
+     "hinweis": "nur als Baustein"
+    },
+    "prognose_monate": {
+     "wert": 6,
+     "fundstelle": "Hannoversche GF24 § 5 Abs. 2"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 5 Abs. 3"
+    },
+    "arbeitsunfaehigkeit": {
+     "wert": false,
+     "fundstelle": "Hannoversche GF24 § 8",
+     "hinweis": "nur als Baustein"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 13",
+     "hinweis": "mit Anlass und alle 5 Jahre ohne Anlass"
+    },
+    "leistungsdynamik": {
+     "wert": false,
+     "fundstelle": "Hannoversche GF24 § 12 Abs. 12",
+     "hinweis": "nur Tarif-Option L"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 16 b"
+    },
+    "abc_terror": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 16 g",
+     "hinweis": "über 1.000 Personen, Treuhänder"
+    },
+    "verzicht_19_4": {
+     "wert": false,
+     "fundstelle": "Hannoversche GF24 § 18 Abs. 8",
+     "hinweis": "nur bei schuldloser Verletzung"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "Hannoversche GF24 § 18 Abs. 13"
+    },
+    "stundung": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 31",
+     "pruefen": true,
+     "hinweis": "Inhalt nicht gelesen"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 1 Abs. 1"
+    },
+    "umtausch_bu": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 14",
+     "pruefen": true,
+     "hinweis": "nur wenn im Versicherungsschein vermerkt"
+    },
+    "keine_arztanordnung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Hannoversche GF24",
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hannoversche-gf-premium",
+   "gesellschaft": "hannoversche-lv-ag",
+   "anbieter": "Hannoversche",
+   "produkt": "Grundfähigkeitsversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://partner.hannoversche.de/dam/gfv/bedingungen/bedingungen-grundfaehigkeitsversicherung-aktuell.pdf",
+    "dokument": "Hannoversche, Bedingungen und Informationen Grundfähigkeitsversicherung BEDGF24 (GF24), Stand 09.2024",
+    "stand": "2024-09",
+    "abgerufen": "2026-12-22"
+   },
+   "sparte": "gf",
+   "kriterien": {
+    "anzahl_faehigkeiten": {
+     "wert": 24,
+     "fundstelle": "Hannoversche GF24 § 3"
+    },
+    "sehen": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "hoeren": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "sprechen": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "haende": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "arme": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "gehen": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "treppen": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "knien_buecken": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "sitzen": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "autofahren": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "geistig": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "pflege": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 2/§ 3"
+    },
+    "psyche": {
+     "wert": false,
+     "fundstelle": "Hannoversche GF24 § 10",
+     "hinweis": "nur als Baustein"
+    },
+    "prognose_monate": {
+     "wert": 6,
+     "fundstelle": "Hannoversche GF24 § 5 Abs. 2"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 5 Abs. 3"
+    },
+    "arbeitsunfaehigkeit": {
+     "wert": false,
+     "fundstelle": "Hannoversche GF24 § 8",
+     "hinweis": "nur als Baustein"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 13",
+     "hinweis": "mit Anlass und alle 5 Jahre ohne Anlass"
+    },
+    "leistungsdynamik": {
+     "wert": false,
+     "fundstelle": "Hannoversche GF24 § 12 Abs. 12",
+     "hinweis": "nur Tarif-Option L"
+    },
+    "endalter": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 16 b"
+    },
+    "abc_terror": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 16 g",
+     "hinweis": "über 1.000 Personen, Treuhänder"
+    },
+    "verzicht_19_4": {
+     "wert": false,
+     "fundstelle": "Hannoversche GF24 § 18 Abs. 8",
+     "hinweis": "nur bei schuldloser Verletzung"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "Hannoversche GF24 § 18 Abs. 13"
+    },
+    "stundung": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 31",
+     "pruefen": true,
+     "hinweis": "Inhalt nicht gelesen"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 1 Abs. 1"
+    },
+    "umtausch_bu": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24 § 14",
+     "pruefen": true,
+     "hinweis": "nur wenn im Versicherungsschein vermerkt"
+    },
+    "keine_arztanordnung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Hannoversche GF24",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Hannoversche GF24",
+     "hinweis": "keine tabellarische Übersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}

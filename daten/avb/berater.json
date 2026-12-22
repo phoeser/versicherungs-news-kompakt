@@ -125,6 +125,12 @@
    { "frage": "Wie oft fahren Sie, und sollen auch Verschleißteile wie Kette, Bremsen und Akku übernommen werden?", "warum": "Verschleiß und Akkuschäden sind bei E-Bikes die teuersten laufenden Kosten.", "kriterien": ["verschleiss", "elektronik_akku", "wartezeit"]},
    { "frage": "Fahren Sie auch im Ausland, auf Touren oder bei Veranstaltungen?", "warum": "Weltweiter Schutz, Schutzbrief und Rennausschlüsse unterscheiden die Tarife stark.", "kriterien": ["weltweit", "schutzbrief", "rennen_training", "ersatzrad"]},
    { "frage": "Wie viel Selbstbeteiligung würden Sie im Schadenfall tragen?", "warum": "Die Selbstbeteiligung senkt den Beitrag, mindert aber jede Erstattung.", "kriterien": ["selbstbeteiligung", "freie_werkstatt"]}
+  ],
+  "gf": [
+   {"frage": "Welche Tätigkeiten im Alltag und Beruf wären für Sie am schlimmsten zu verlieren: Hände, Gehen, Sehen oder Autofahren?", "warum": "Die Tarife unterscheiden sich vor allem darin, welche Fähigkeiten im Grundtarif enthalten sind.", "kriterien": ["anzahl_faehigkeiten", "haende", "arme", "gehen", "autofahren"]},
+   {"frage": "Soll auch ein Verlust der geistigen Leistungsfähigkeit oder Pflegebedürftigkeit abgesichert sein?", "warum": "Geistige Fähigkeiten und Pflege fehlen in manchen Grundtarifen oder kosten extra.", "kriterien": ["geistig", "pflege", "psyche"]},
+   {"frage": "Wie lange könnten Sie finanziell überbrücken, bis die Rente fließt?", "warum": "Prognosezeitraum, rückwirkende Leistung und Stundung entscheiden, wann Geld kommt.", "kriterien": ["prognose_monate", "rueckwirkend", "stundung", "arbeitsunfaehigkeit"]},
+   {"frage": "Möchten Sie später in eine Berufsunfähigkeitsversicherung wechseln oder die Rente erhöhen?", "warum": "Wechselrecht und Nachversicherung sichern den Schutz bei steigendem Bedarf.", "kriterien": ["umtausch_bu", "nachversicherung", "leistungsdynamik"]}
   ]
  }
 }
