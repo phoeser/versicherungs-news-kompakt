@@ -214,7 +214,7 @@ await import('./build-start.mjs');
   };
   lauf(out, 'versicherer/');
   if (existsSync(join(root, 'avb'))) lauf(join(root, 'avb'), 'avb/'); // vorher: node tools/build-avb.mjs
-  for (const d of ['meldungen', 'folgen', 'reports']) if (existsSync(join(root, d))) lauf(join(root, d), `${d}/`); // aus build-start.mjs
+  for (const d of ['meldungen', 'folgen', 'reports', 'presse']) if (existsSync(join(root, d))) lauf(join(root, d), `${d}/`); // aus build-start.mjs
   const basis = ['', 'impressum/', 'datenschutz/'];
   // lastmod je Bereich aus dem Datenstand der jeweiligen Quelle
   const lies = p => { try { return JSON.parse(readFileSync(join(root, p), 'utf8')); } catch { return null; } };

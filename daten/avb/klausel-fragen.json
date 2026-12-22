@@ -1,0 +1,717 @@
+{
+ "hinweis": "Fragen für den Klausel-Finder (tools/build-klauseln.mjs). Je Eintrag eine Seite avb/klauseln/<sparte>/<slug>/. Kriterium muss im Katalog der Sparte stehen.",
+ "fragen": [
+  {
+   "sparte": "phv",
+   "kriterium": "mietsachen_beweglich",
+   "slug": "geliehene-sachen",
+   "frage": "Welche Privathaftpflicht zahlt bei geliehenen und gemieteten Sachen?",
+   "kurz": "Geliehene Sachen",
+   "erklaerung": "Wer eine geliehene Kamera oder ein gemietetes Werkzeug beschädigt, haftet dafür. In einfachen Tarifen sind Schäden an geliehenen, gemieteten oder geleasten beweglichen Sachen ausgeschlossen, in anderen mit einem eigenen Höchstbetrag versichert."
+  },
+  {
+   "sparte": "phv",
+   "kriterium": "gefaelligkeit",
+   "slug": "gefaelligkeitsschaeden",
+   "frage": "Welche Privathaftpflicht zahlt bei Gefälligkeitsschäden, etwa beim Umzug helfen?",
+   "kurz": "Gefälligkeitsschäden",
+   "erklaerung": "Wer Freunden unentgeltlich hilft und dabei etwas beschädigt, haftet bei leichter Fahrlässigkeit oft gar nicht. Ohne eine Klausel zu Gefälligkeiten kann der Versicherer die Zahlung deshalb ablehnen und der Freund bleibt auf dem Schaden sitzen."
+  },
+  {
+   "sparte": "phv",
+   "kriterium": "deliktunfaehige_kinder",
+   "slug": "deliktunfaehige-kinder",
+   "frage": "Welche Privathaftpflicht zahlt Schäden durch Kinder unter sieben Jahren?",
+   "kurz": "Kinder unter 7",
+   "erklaerung": "Kinder unter sieben Jahren haften nach § 828 BGB nicht selbst, im Straßenverkehr gilt das bis zehn. Haben die Eltern ihre Aufsichtspflicht erfüllt, geht der Geschädigte leer aus, wenn der Tarif deliktunfähige Kinder nicht ausdrücklich einschließt."
+  },
+  {
+   "sparte": "phv",
+   "kriterium": "deliktunfaehige_erwachsene",
+   "slug": "demenz-deliktunfaehige-erwachsene",
+   "frage": "Welche Privathaftpflicht zahlt bei Demenz (deliktunfähige Erwachsene)?",
+   "kurz": "Demenz",
+   "erklaerung": "Wer wegen einer Demenz nicht mehr deliktfähig ist, haftet in der Regel nicht für Schäden. Tarife mit dieser Klausel zahlen trotzdem, was gerade im Umgang mit Nachbarn und Pflegenden wichtig sein kann."
+  },
+  {
+   "sparte": "phv",
+   "kriterium": "schluessel_privat",
+   "slug": "schluesselverlust-privat",
+   "frage": "Welche Privathaftpflicht zahlt beim Verlust fremder Schlüssel?",
+   "kurz": "Schlüsselverlust privat",
+   "erklaerung": "Geht der Schlüssel einer Mietwohnung mit Schließanlage verloren, muss im ungünstigen Fall die ganze Anlage ersetzt werden. Entscheidend ist neben dem Einschluss auch der Höchstbetrag."
+  },
+  {
+   "sparte": "phv",
+   "kriterium": "schluessel_beruflich",
+   "slug": "schluesselverlust-beruflich",
+   "frage": "Welche Privathaftpflicht zahlt beim Verlust beruflicher Schlüssel?",
+   "kurz": "Schlüsselverlust beruflich",
+   "erklaerung": "Schlüssel und Codekarten des Arbeitgebers zählen nicht zum privaten Risiko und müssen deshalb eigens eingeschlossen sein."
+  },
+  {
+   "sparte": "phv",
+   "kriterium": "forderungsausfall",
+   "slug": "forderungsausfall",
+   "frage": "Welche Privathaftpflicht hat eine Forderungsausfalldeckung?",
+   "kurz": "Forderungsausfall",
+   "erklaerung": "Die Forderungsausfalldeckung hilft, wenn Sie selbst geschädigt werden und der Verursacher weder versichert ist noch zahlen kann. Dann springt die eigene Privathaftpflicht ein, meist erst nach einem vollstreckbaren Titel."
+  },
+  {
+   "sparte": "phv",
+   "kriterium": "forderungsausfall_vorsatz",
+   "slug": "forderungsausfall-vorsatz",
+   "frage": "Welche Privathaftpflicht zahlt, wenn der zahlungsunfähige Schädiger vorsätzlich gehandelt hat?",
+   "kurz": "Forderungsausfall bei Vorsatz",
+   "erklaerung": "Vorsätzliche Taten sind in der Haftpflicht ausgeschlossen. Einige Tarife machen bei der Forderungsausfalldeckung eine Ausnahme, zum Beispiel für Opfer einer Körperverletzung."
+  },
+  {
+   "sparte": "phv",
+   "kriterium": "drohnen",
+   "slug": "drohnen",
+   "frage": "Welche Privathaftpflicht versichert Drohnen?",
+   "kurz": "Drohnen",
+   "erklaerung": "Für Drohnen ist in Deutschland eine Haftpflichtversicherung vorgeschrieben. Manche Privathaftpflicht-Tarife schließen sie ein, oft mit Gewichtsgrenze und nur für private Flüge."
+  },
+  {
+   "sparte": "phv",
+   "kriterium": "fremde_kfz",
+   "slug": "fremde-kfz",
+   "frage": "Welche Privathaftpflicht zahlt beim gelegentlichen Fahren fremder Autos?",
+   "kurz": "Fremde Kfz",
+   "erklaerung": "Schäden durch den Gebrauch eines Autos sind in der Privathaftpflicht grundsätzlich ausgeschlossen (Benzinklausel). Einige Tarife helfen trotzdem, etwa bei Mietwagen im Ausland oder bei der Rückstufung des Verleihers. Was genau versichert ist, unterscheidet sich stark."
+  },
+  {
+   "sparte": "phv",
+   "kriterium": "photovoltaik",
+   "slug": "photovoltaik",
+   "frage": "Welche Privathaftpflicht schließt die eigene Photovoltaikanlage ein?",
+   "kurz": "Photovoltaik",
+   "erklaerung": "Wer Strom vom eigenen Dach einspeist, haftet für Schäden durch die Anlage. Viele Tarife decken das mit ab. Schäden an der Anlage selbst sind dagegen Sache der Wohngebäude- oder Photovoltaikversicherung."
+  },
+  {
+   "sparte": "phv",
+   "kriterium": "deckungssumme",
+   "slug": "deckungssumme",
+   "frage": "Wie hoch sind die Deckungssummen in der Privathaftpflicht?",
+   "kurz": "Deckungssumme",
+   "erklaerung": "Die Deckungssumme ist der Höchstbetrag, den der Versicherer je Schadenfall zahlt. Bei schweren Personenschäden können Millionenbeträge zusammenkommen, für alles darüber haftet man mit dem eigenen Vermögen."
+  },
+  {
+   "sparte": "phv",
+   "kriterium": "schluessel_summe",
+   "slug": "schluesselverlust-hoechstbetrag",
+   "frage": "Bis zu welcher Summe zahlt die Privathaftpflicht bei Schlüsselverlust?",
+   "kurz": "Höchstbetrag Schlüsselverlust",
+   "erklaerung": "Der Austausch einer Schließanlage in einem großen Haus kann teuer werden. Der Höchstbetrag für Schlüsselverlust liegt je nach Tarif weit unter der allgemeinen Deckungssumme."
+  },
+  {
+   "sparte": "hausrat",
+   "kriterium": "fahrrad",
+   "slug": "fahrraddiebstahl",
+   "frage": "Welche Hausratversicherung zahlt Fahrraddiebstahl ohne Zusatzbaustein?",
+   "kurz": "Fahrraddiebstahl",
+   "erklaerung": "Aus dem verschlossenen Keller gestohlene Räder sind als Einbruchdiebstahl meist versichert. Wird das Rad draußen vom Schloss geschnitten, zahlt die Hausratversicherung nur mit Fahrradklausel, und die kostet in den meisten Tarifen extra."
+  },
+  {
+   "sparte": "hausrat",
+   "kriterium": "grobe_fahrlaessigkeit",
+   "slug": "grobe-fahrlaessigkeit",
+   "frage": "Welche Hausratversicherung zahlt auch bei grober Fahrlässigkeit voll?",
+   "kurz": "Grobe Fahrlässigkeit",
+   "erklaerung": "Eine brennende Kerze unbeaufsichtigt, das Fenster beim Weggehen gekippt: Bei grober Fahrlässigkeit darf der Versicherer kürzen. Gute Tarife verzichten darauf, manche nur bis zu einem Teil der Versicherungssumme. 100 % bedeutet voller Verzicht."
+  },
+  {
+   "sparte": "hausrat",
+   "kriterium": "phishing",
+   "slug": "phishing-online-banking",
+   "frage": "Welche Hausratversicherung zahlt bei Phishing und Online-Banking-Betrug?",
+   "kurz": "Phishing",
+   "erklaerung": "Einige Hausrattarife ersetzen Schäden, wenn Betrüger über gefälschte Seiten an Zugangsdaten kommen und das Konto belasten. Die Höchstbeträge sind meist niedrig und es gelten Sorgfaltspflichten."
+  },
+  {
+   "sparte": "hausrat",
+   "kriterium": "diebstahl_kfz",
+   "slug": "diebstahl-aus-dem-auto",
+   "frage": "Welche Hausratversicherung zahlt bei Diebstahl aus dem Auto?",
+   "kurz": "Diebstahl aus dem Auto",
+   "erklaerung": "Die Kaskoversicherung ersetzt fest verbaute Teile, nicht die Tasche auf dem Rücksitz. Manche Hausrattarife zahlen beim Aufbruch des verschlossenen Autos, oft mit Höchstbetrag und ohne Wertsachen und Elektronik."
+  },
+  {
+   "sparte": "hausrat",
+   "kriterium": "trickdiebstahl",
+   "slug": "trickdiebstahl",
+   "frage": "Welche Hausratversicherung zahlt bei Trickdiebstahl in der Wohnung?",
+   "kurz": "Trickdiebstahl",
+   "erklaerung": "Falsche Handwerker oder der vermeintliche Zetteltrick: Weil niemand einbricht, greift der normale Einbruchschutz nicht. Es braucht eine eigene Klausel."
+  },
+  {
+   "sparte": "hausrat",
+   "kriterium": "einfacher_diebstahl",
+   "slug": "gartenmoebel-kinderwagen",
+   "frage": "Welche Hausratversicherung zahlt bei Diebstahl von Gartenmöbeln und Kinderwagen?",
+   "kurz": "Gartenmöbel und Kinderwagen",
+   "erklaerung": "Was offen auf dem Grundstück oder im Hausflur steht, wird ohne Einbruch gestohlen. Dieser einfache Diebstahl ist nur mit ausdrücklichem Einschluss versichert."
+  },
+  {
+   "sparte": "hausrat",
+   "kriterium": "elementar",
+   "slug": "elementarschaeden",
+   "frage": "Welche Hausratversicherung enthält Elementarschäden ohne Zusatzbaustein?",
+   "kurz": "Elementarschäden",
+   "erklaerung": "Überschwemmung, Starkregen und Rückstau gehören nicht zur Grunddeckung aus Feuer, Leitungswasser, Sturm und Einbruch. Fast immer muss der Elementarbaustein gewählt werden."
+  },
+  {
+   "sparte": "hausrat",
+   "kriterium": "gefriergut",
+   "slug": "gefriergut",
+   "frage": "Welche Hausratversicherung ersetzt Gefriergut nach einem Stromausfall?",
+   "kurz": "Gefriergut",
+   "erklaerung": "Fällt der Strom länger aus, verdirbt der Inhalt der Tiefkühltruhe. Viele Tarife ersetzen das bis zu einem Höchstbetrag."
+  },
+  {
+   "sparte": "hausrat",
+   "kriterium": "wertsachen",
+   "slug": "wertsachen",
+   "frage": "Bis zu welcher Grenze sind Wertsachen in der Hausratversicherung versichert?",
+   "kurz": "Wertsachen",
+   "erklaerung": "Schmuck, Bargeld, Kunst und Gold sind nur bis zu einer Grenze versichert, meist angegeben in Prozent der Versicherungssumme. Außerhalb eines Tresors gelten oft noch niedrigere Beträge."
+  },
+  {
+   "sparte": "hausrat",
+   "kriterium": "bargeld",
+   "slug": "bargeld",
+   "frage": "Wie viel Bargeld ist zu Hause in der Hausratversicherung versichert?",
+   "kurz": "Bargeld",
+   "erklaerung": "Für Bargeld außerhalb eines Tresors gilt eine eigene Entschädigungsgrenze, unabhängig davon, wie hoch die Versicherungssumme ist."
+  },
+  {
+   "sparte": "wohngebaeude",
+   "kriterium": "grobe_fahrlaessigkeit",
+   "slug": "grobe-fahrlaessigkeit",
+   "frage": "Welche Wohngebäudeversicherung zahlt auch bei grober Fahrlässigkeit voll?",
+   "kurz": "Grobe Fahrlässigkeit",
+   "erklaerung": "Der vergessene Topf auf dem Herd kann das ganze Haus kosten. Verzichtet der Versicherer nicht auf die Kürzung, kann er bei grober Fahrlässigkeit einen Teil abziehen. 100 % bedeutet voller Verzicht."
+  },
+  {
+   "sparte": "wohngebaeude",
+   "kriterium": "elementar",
+   "slug": "elementarschaeden",
+   "frage": "Welche Wohngebäudeversicherung enthält Elementarschäden ohne Zusatzbaustein?",
+   "kurz": "Elementarschäden",
+   "erklaerung": "Starkregen, Überschwemmung, Rückstau und Erdrutsch sind keine Leistung der üblichen Grunddeckung. Wer keinen Elementarbaustein hat, bekommt bei Hochwasser kein Geld vom Gebäudeversicherer."
+  },
+  {
+   "sparte": "wohngebaeude",
+   "kriterium": "photovoltaik",
+   "slug": "photovoltaik",
+   "frage": "Welche Wohngebäudeversicherung schließt die Photovoltaikanlage ein?",
+   "kurz": "Photovoltaik",
+   "erklaerung": "Die Anlage auf dem Dach ist nicht automatisch in jeder Wohngebäudeversicherung enthalten. Oft gelten nur die versicherten Gefahren des Gebäudes; Bedienfehler und Ertragsausfall brauchen meist eine eigene Deckung."
+  },
+  {
+   "sparte": "wohngebaeude",
+   "kriterium": "waermepumpe",
+   "slug": "waermepumpe-wallbox",
+   "frage": "Welche Wohngebäudeversicherung schließt Wärmepumpe und Wallbox ein?",
+   "kurz": "Wärmepumpe und Wallbox",
+   "erklaerung": "Außen aufgestellte Wärmepumpen und Ladestationen stehen nicht im Gebäude. Ob sie trotzdem mitversichert sind, regeln die Bedingungen, Diebstahl ist oft ein eigener Punkt."
+  },
+  {
+   "sparte": "wohngebaeude",
+   "kriterium": "ableitungsrohre",
+   "slug": "ableitungsrohre",
+   "frage": "Welche Wohngebäudeversicherung zahlt bei gebrochenen Abwasserrohren auf dem Grundstück?",
+   "kurz": "Ableitungsrohre",
+   "erklaerung": "Rohre außerhalb des Hauses sind in der Grunddeckung häufig nur für die Zuleitung versichert. Bei Abwasserrohren unter dem Garten kann die Reparatur fünfstellig werden."
+  },
+  {
+   "sparte": "wohngebaeude",
+   "kriterium": "graffiti",
+   "slug": "graffiti",
+   "frage": "Welche Wohngebäudeversicherung zahlt Graffiti an der Fassade?",
+   "kurz": "Graffiti",
+   "erklaerung": "Beschmierte Fassaden sind kein Feuer-, Wasser- oder Sturmschaden. Die Entfernung ist nur versichert, wenn der Tarif sie ausdrücklich nennt, häufig mit Höchstbetrag."
+  },
+  {
+   "sparte": "wohngebaeude",
+   "kriterium": "tierbiss",
+   "slug": "marder-tierbiss",
+   "frage": "Welche Wohngebäudeversicherung zahlt bei Marderschäden?",
+   "kurz": "Marder und Tierbiss",
+   "erklaerung": "Marder zerstören Dämmung und Kabel. Versichert ist das nur mit einer Klausel zu Tierbissschäden, Folgeschäden sind gesondert geregelt."
+  },
+  {
+   "sparte": "wohngebaeude",
+   "kriterium": "baeume",
+   "slug": "umgestuerzte-baeume",
+   "frage": "Welche Wohngebäudeversicherung zahlt das Entfernen umgestürzter Bäume?",
+   "kurz": "Umgestürzte Bäume",
+   "erklaerung": "Fällt ein Baum im Sturm um, ohne das Haus zu treffen, liegt kein Gebäudeschaden vor. Ohne eigene Klausel zahlt man Fällen und Abtransport selbst."
+  },
+  {
+   "sparte": "unfall",
+   "kriterium": "zecken",
+   "slug": "zeckenbiss",
+   "frage": "Welche Unfallversicherung zahlt nach einem Zeckenbiss?",
+   "kurz": "Zeckenbiss",
+   "erklaerung": "Eine Infektion ist nach der klassischen Definition kein Unfall. Viele Tarife schließen Borreliose und FSME nach Zeckenbiss ausdrücklich ein."
+  },
+  {
+   "sparte": "unfall",
+   "kriterium": "herzinfarkt",
+   "slug": "herzinfarkt-schlaganfall",
+   "frage": "Welche Unfallversicherung zahlt bei Unfällen durch Herzinfarkt oder Schlaganfall?",
+   "kurz": "Herzinfarkt und Schlaganfall",
+   "erklaerung": "Versichert ist nicht der Infarkt selbst, sondern der Unfall, den er auslöst, zum Beispiel ein Treppensturz. Ohne Einschluss lehnt der Versicherer solche Fälle ab."
+  },
+  {
+   "sparte": "unfall",
+   "kriterium": "psyche",
+   "slug": "psychische-folgen",
+   "frage": "Welche Unfallversicherung hilft bei psychischen Folgen eines Unfalls?",
+   "kurz": "Psychische Folgen",
+   "erklaerung": "Krankhafte Störungen infolge psychischer Reaktionen sind in fast allen Bedingungen ausgeschlossen, auch wenn ein Unfall sie ausgelöst hat. Die Ausnahmen zahlen meist nur einige Beratungsstunden oder eine kleine Pauschale."
+  },
+  {
+   "sparte": "unfall",
+   "kriterium": "mitwirkung",
+   "slug": "mitwirkung-vorerkrankung",
+   "frage": "Ab wann kürzt die Unfallversicherung wegen Vorerkrankungen?",
+   "kurz": "Mitwirkungsanteil",
+   "erklaerung": "Haben Krankheiten oder Gebrechen an den Unfallfolgen mitgewirkt, darf der Versicherer kürzen, sobald der Anteil eine Grenze erreicht. Je höher die Grenze, desto besser; bei 100 % wird nicht gekürzt."
+  },
+  {
+   "sparte": "unfall",
+   "kriterium": "bergungskosten",
+   "slug": "bergungskosten",
+   "frage": "Bis zu welcher Höhe zahlt die Unfallversicherung Bergungskosten?",
+   "kurz": "Bergungskosten",
+   "erklaerung": "Such- und Rettungseinsätze, etwa in den Bergen, zahlt die Krankenkasse nur in medizinisch notwendigen Fällen. Die Unfallversicherung übernimmt sie bis zum vereinbarten Höchstbetrag."
+  },
+  {
+   "sparte": "unfall",
+   "kriterium": "alkohol",
+   "slug": "alkohol",
+   "frage": "Bis zu welcher Promillegrenze zahlt die Unfallversicherung?",
+   "kurz": "Alkohol",
+   "erklaerung": "Unfälle infolge von Trunkenheit sind grundsätzlich ausgeschlossen. Viele Tarife lockern das. Für das Steuern von Kraftfahrzeugen gelten meist eigene, strengere Grenzen."
+  },
+  {
+   "sparte": "rechtsschutz",
+   "kriterium": "sozialrecht_widerspruch",
+   "slug": "sozialrecht-widerspruch",
+   "frage": "Welche Rechtsschutzversicherung zahlt schon beim Widerspruch im Sozialrecht?",
+   "kurz": "Sozialrecht ab Widerspruch",
+   "erklaerung": "Bei Streit um Rente, Pflegegrad oder Krankengeld beginnt alles mit einem Widerspruch. Manche Tarife zahlen den Anwalt erst, wenn der Fall vor Gericht ist."
+  },
+  {
+   "sparte": "rechtsschutz",
+   "kriterium": "aufhebungsvertrag",
+   "slug": "aufhebungsvertrag",
+   "frage": "Welche Rechtsschutzversicherung zahlt bei einem Aufhebungsvertrag?",
+   "kurz": "Aufhebungsvertrag",
+   "erklaerung": "Bietet der Arbeitgeber einen Aufhebungsvertrag an, liegt noch kein Rechtsverstoß vor. Ohne eigene Regelung gibt es dann keinen Versicherungsfall und keine Kostenübernahme."
+  },
+  {
+   "sparte": "rechtsschutz",
+   "kriterium": "urheberrecht",
+   "slug": "abmahnung-filesharing",
+   "frage": "Welche Rechtsschutzversicherung hilft bei Abmahnungen wegen Urheberrecht?",
+   "kurz": "Abmahnung Urheberrecht",
+   "erklaerung": "Urheberrecht ist in den Musterbedingungen ausgeschlossen. Einige Tarife zahlen zumindest eine Beratung nach einer Abmahnung, oft bis zu einem Höchstbetrag."
+  },
+  {
+   "sparte": "rechtsschutz",
+   "kriterium": "internet",
+   "slug": "cybermobbing",
+   "frage": "Welche Rechtsschutzversicherung hilft bei Cybermobbing und Identitätsmissbrauch?",
+   "kurz": "Cybermobbing",
+   "erklaerung": "Es geht um Löschung, Unterlassung und Strafanzeige bei Verletzungen des Persönlichkeitsrechts im Netz. Der Umfang reicht von der Beratung bis zur gerichtlichen Vertretung."
+  },
+  {
+   "sparte": "rechtsschutz",
+   "kriterium": "scheidung",
+   "slug": "scheidung-unterhalt",
+   "frage": "Welche Rechtsschutzversicherung hilft bei Scheidung und Unterhalt?",
+   "kurz": "Scheidung",
+   "erklaerung": "Familienrecht ist meist nur als Beratung versichert. Das Scheidungsverfahren selbst übernehmen wenige Tarife, oft mit langer Wartezeit und Höchstbetrag. Gezählt wird auch eine Teilleistung wie eine bezahlte Mediation, der Umfang steht jeweils dabei."
+  },
+  {
+   "sparte": "rechtsschutz",
+   "kriterium": "baurisiko",
+   "slug": "bau-hauskauf",
+   "frage": "Welche Rechtsschutzversicherung hilft bei Streit um Bau oder Hauskauf?",
+   "kurz": "Bau und Hauskauf",
+   "erklaerung": "Der Ausschluss für Baustreitigkeiten steht in fast jedem Rechtsschutzvertrag. Wenige Tarife zahlen zumindest einen begrenzten Betrag."
+  },
+  {
+   "sparte": "rechtsschutz",
+   "kriterium": "kapitalanlage",
+   "slug": "kapitalanlage",
+   "frage": "Welche Rechtsschutzversicherung hilft bei Streit um Kapitalanlagen?",
+   "kurz": "Kapitalanlagen",
+   "erklaerung": "Seit den Klagewellen um geschlossene Fonds schließen viele Versicherer Kapitalanlagen ganz oder teilweise aus. Ausnahmen gelten oft nur bis zu einer Anlagesumme."
+  },
+  {
+   "sparte": "rechtsschutz",
+   "kriterium": "wartezeit",
+   "slug": "wartezeit",
+   "frage": "Wie lang ist die Wartezeit in der Rechtsschutzversicherung?",
+   "kurz": "Wartezeit",
+   "erklaerung": "In der Wartezeit nach Vertragsbeginn eingetretene Streitfälle sind nicht versichert. Für Verkehrs- und Strafsachen gilt sie meist nicht."
+  },
+  {
+   "sparte": "tierhalter",
+   "kriterium": "leinenzwang",
+   "slug": "leinenzwang",
+   "frage": "Welche Hundehaftpflicht zahlt auch bei Verstoß gegen die Leinenpflicht?",
+   "kurz": "Leinenpflicht",
+   "erklaerung": "Läuft der Hund trotz Leinenpflicht frei und verursacht einen Unfall, kann die Leistung in einigen Tarifen eingeschränkt sein."
+  },
+  {
+   "sparte": "tierhalter",
+   "kriterium": "mietsach_beweglich",
+   "slug": "geliehene-sachen",
+   "frage": "Welche Hundehaftpflicht zahlt Schäden an geliehenen und gemieteten Sachen?",
+   "kurz": "Geliehene Sachen",
+   "erklaerung": "Zerkaut der Hund das Sofa der Ferienwohnung oder den Sitz des Mietwagens, geht es um bewegliche Mietsachen. Sie sind getrennt von Schäden an Wohnräumen geregelt."
+  },
+  {
+   "sparte": "tierhalter",
+   "kriterium": "fremdhueter",
+   "slug": "hundesitter",
+   "frage": "Welche Hundehaftpflicht schützt auch private Hundesitter?",
+   "kurz": "Hundesitter",
+   "erklaerung": "Passt eine Freundin auf den Hund auf, kann sie selbst haften. Gute Tarife schließen private Hüter mit ein."
+  },
+  {
+   "sparte": "tierhalter",
+   "kriterium": "forderungsausfall",
+   "slug": "forderungsausfall",
+   "frage": "Welche Hundehaftpflicht hat eine Forderungsausfalldeckung?",
+   "kurz": "Forderungsausfall",
+   "erklaerung": "Wird man selbst oder der eigene Hund von einem fremden, nicht versicherten Hund verletzt und kann der Halter nicht zahlen, springt die eigene Versicherung ein."
+  },
+  {
+   "sparte": "kfz",
+   "kriterium": "tierkollision",
+   "slug": "wildunfall-alle-tiere",
+   "frage": "Welche Kfz-Versicherung zahlt beim Zusammenstoß mit Tieren aller Art?",
+   "kurz": "Tiere aller Art",
+   "erklaerung": "Die Mindestdeckung der Teilkasko nennt nur Haarwild wie Reh oder Wildschwein. Bei Hund, Kuh oder Vogel kommt es auf die erweiterte Klausel an."
+  },
+  {
+   "sparte": "kfz",
+   "kriterium": "gap",
+   "slug": "gap-deckung",
+   "frage": "Welche Kfz-Versicherung enthält eine GAP-Deckung?",
+   "kurz": "GAP-Deckung",
+   "erklaerung": "Nach einem Totalschaden zahlt die Kasko den Wiederbeschaffungswert. Der Leasinggeber kann mehr verlangen. Die GAP-Deckung schließt diese Lücke."
+  },
+  {
+   "sparte": "kfz",
+   "kriterium": "akku_allgefahren",
+   "slug": "e-auto-akku",
+   "frage": "Welche Kfz-Versicherung schützt den Akku von E-Autos umfassend?",
+   "kurz": "E-Auto-Akku",
+   "erklaerung": "Der Akku ist das teuerste Teil eines E-Autos. Die Allgefahrendeckung zahlt auch bei Ursachen, die sonst nicht versichert sind, etwa Bedienfehlern."
+  },
+  {
+   "sparte": "kfz",
+   "kriterium": "neuwert",
+   "slug": "neupreisentschaedigung",
+   "frage": "Wie lange zahlt die Kfz-Versicherung den Neupreis?",
+   "kurz": "Neupreisentschädigung",
+   "erklaerung": "Ein Neuwagen verliert schon im ersten Jahr stark an Wert. Innerhalb der Frist ersetzt der Versicherer bei Totalschaden oder Diebstahl den Neupreis statt des aktuellen Werts."
+  },
+  {
+   "sparte": "kfz",
+   "kriterium": "marder",
+   "slug": "marderschaeden",
+   "frage": "Bis zu welcher Höhe zahlt die Kfz-Versicherung Marderschäden?",
+   "kurz": "Marderschäden",
+   "erklaerung": "Das durchgebissene Kabel ist billig, der Folgeschaden am Motor teuer. Entscheidend ist deshalb die Grenze für Folgeschäden."
+  },
+  {
+   "sparte": "kfz",
+   "kriterium": "ladekabel_wallbox",
+   "slug": "ladekabel-wallbox",
+   "frage": "Welche Kfz-Versicherung versichert Ladekabel und Wallbox mit?",
+   "kurz": "Ladekabel und Wallbox",
+   "erklaerung": "Ladekabel werden gestohlen, Wallboxen beschädigt. Ob die Teilkasko zahlt, hängt vom Tarif ab."
+  },
+  {
+   "sparte": "risikoleben",
+   "kriterium": "vorgezogene_leistung",
+   "slug": "vorgezogene-leistung",
+   "frage": "Welche Risikolebensversicherung zahlt bei schwerer Krankheit vorzeitig?",
+   "kurz": "Vorgezogene Leistung",
+   "erklaerung": "Bei einer Krankheit mit sehr begrenzter Lebenserwartung zahlen manche Tarife die Summe schon zu Lebzeiten aus."
+  },
+  {
+   "sparte": "risikoleben",
+   "kriterium": "nachversicherung_ereignis",
+   "slug": "nachversicherung",
+   "frage": "Welche Risikolebensversicherung lässt sich ohne neue Gesundheitsprüfung erhöhen?",
+   "kurz": "Nachversicherung",
+   "erklaerung": "Nach Heirat, Geburt oder Hauskauf steigt der Bedarf. Mit Nachversicherungsgarantie lässt sich die Summe ohne neue Gesundheitsfragen anpassen."
+  },
+  {
+   "sparte": "risikoleben",
+   "kriterium": "verlaengerung_ohne_gp",
+   "slug": "verlaengerung",
+   "frage": "Welche Risikolebensversicherung lässt sich ohne Gesundheitsprüfung verlängern?",
+   "kurz": "Verlängerung",
+   "erklaerung": "Läuft der Kredit länger als geplant, hilft eine Verlängerungsoption. Sonst braucht es einen neuen Vertrag mit neuen Gesundheitsfragen."
+  },
+  {
+   "sparte": "risikoleben",
+   "kriterium": "kinder_option",
+   "slug": "kinder",
+   "frage": "Welche Risikolebensversicherung schließt Kinder mit ein?",
+   "kurz": "Kinder",
+   "erklaerung": "Einige Tarife schützen Kinder beitragsfrei mit einer kleinen Summe oder geben ihnen ein eigenes Nachversicherungsrecht."
+  },
+  {
+   "sparte": "bu",
+   "kriterium": "au_klausel",
+   "slug": "au-klausel",
+   "frage": "Welche Berufsunfähigkeitsversicherung zahlt schon bei längerer Krankschreibung?",
+   "kurz": "AU-Klausel",
+   "erklaerung": "Mit einer AU-Klausel gibt es Geld, wenn man mehrere Monate krankgeschrieben ist, ohne dass die Berufsunfähigkeit schon nachgewiesen ist. Die Leistung ist zeitlich begrenzt."
+  },
+  {
+   "sparte": "bu",
+   "kriterium": "umorganisation_ma",
+   "slug": "umorganisation-selbststaendige",
+   "frage": "Wann verzichtet die Berufsunfähigkeitsversicherung bei Selbstständigen auf Umorganisation?",
+   "kurz": "Umorganisation",
+   "erklaerung": "Selbstständige müssen im Leistungsfall oft prüfen lassen, ob sie ihren Betrieb umorganisieren könnten. Viele Versicherer verzichten bei kleinen Betrieben darauf. Je höher die Mitarbeiterzahl, desto besser."
+  },
+  {
+   "sparte": "bu",
+   "kriterium": "leistungsdynamik",
+   "slug": "leistungsdynamik",
+   "frage": "Bei welcher Berufsunfähigkeitsversicherung steigt die Rente im Leistungsfall garantiert?",
+   "kurz": "Leistungsdynamik",
+   "erklaerung": "Wer mit 35 berufsunfähig wird, bezieht die Rente womöglich über 30 Jahre. Ohne garantierte Steigerung verliert sie durch Inflation an Kaufkraft."
+  },
+  {
+   "sparte": "bu",
+   "kriterium": "befristung_anerkenntnis",
+   "slug": "befristetes-anerkenntnis",
+   "frage": "Welche Berufsunfähigkeitsversicherung verzichtet auf befristete Anerkenntnisse?",
+   "kurz": "Befristetes Anerkenntnis",
+   "erklaerung": "Ein befristetes Anerkenntnis endet automatisch, danach muss die Berufsunfähigkeit neu nachgewiesen werden. 0 Monate bedeutet: Der Versicherer verzichtet darauf."
+  },
+  {
+   "sparte": "bu",
+   "kriterium": "entscheidung_frist",
+   "slug": "entscheidungsfrist",
+   "frage": "Welche Berufsunfähigkeitsversicherung sagt eine Entscheidungsfrist zu?",
+   "kurz": "Entscheidungsfrist",
+   "erklaerung": "Zwischen Antrag und Rente können Monate liegen. Einige Bedingungen sagen zu, innerhalb einer festen Frist nach Eingang der Unterlagen zu entscheiden."
+  },
+  {
+   "sparte": "zahn",
+   "kriterium": "ersatz_quote",
+   "slug": "zahnersatz-erstattung",
+   "frage": "Wie viel zahlt die Zahnzusatzversicherung bei Zahnersatz?",
+   "kurz": "Zahnersatz",
+   "erklaerung": "Die Krankenkasse zahlt nur einen Festzuschuss zur Regelversorgung. Die Quote nennt den Anteil der Rechnung, den Kasse und Zusatzversicherung zusammen erstatten."
+  },
+  {
+   "sparte": "zahn",
+   "kriterium": "anfangsbegrenzung",
+   "slug": "anfangsbegrenzung",
+   "frage": "Wie viel zahlt die Zahnzusatzversicherung in den ersten vier Jahren?",
+   "kurz": "Zahnstaffel",
+   "erklaerung": "Fast alle Tarife begrenzen die Leistung in den ersten Jahren (Zahnstaffel). Verglichen wird die Summe, die bis Ende des vierten Versicherungsjahres höchstens gezahlt wird."
+  },
+  {
+   "sparte": "zahn",
+   "kriterium": "prophylaxe_betrag",
+   "slug": "zahnreinigung",
+   "frage": "Wie viel zahlt die Zahnzusatzversicherung für Zahnreinigung?",
+   "kurz": "Zahnreinigung",
+   "erklaerung": "Die professionelle Zahnreinigung zahlen gesetzliche Kassen höchstens als Bonus. Zusatztarife erstatten sie bis zu einem Betrag pro Jahr."
+  },
+  {
+   "sparte": "zahn",
+   "kriterium": "fehlende_zaehne",
+   "slug": "fehlende-zaehne",
+   "frage": "Welche Zahnzusatzversicherung versichert fehlende Zähne mit?",
+   "kurz": "Fehlende Zähne",
+   "erklaerung": "Zähne, die bei Abschluss schon fehlen und nicht ersetzt sind, schließen viele Tarife aus oder begrenzen die Zahl."
+  },
+  {
+   "sparte": "zahn",
+   "kriterium": "goz_hoechstsatz",
+   "slug": "goz-hoechstsatz",
+   "frage": "Welche Zahnzusatzversicherung zahlt über den Höchstsatz der GOZ hinaus?",
+   "kurz": "Über GOZ-Höchstsatz",
+   "erklaerung": "Zahnärzte dürfen mit Honorarvereinbarung mehr als den 3,5-fachen Satz der Gebührenordnung (GOZ) verlangen. Die meisten Zusatztarife zahlen nur bis zum Höchstsatz."
+  },
+  {
+   "sparte": "zahn",
+   "kriterium": "kfo_erwachsene",
+   "slug": "kieferorthopaedie-erwachsene",
+   "frage": "Welche Zahnzusatzversicherung zahlt Kieferorthopädie für Erwachsene?",
+   "kurz": "Kieferorthopädie Erwachsene",
+   "erklaerung": "Die gesetzliche Krankenkasse zahlt Zahnspangen für Erwachsene nur in schweren Ausnahmefällen. Zusatztarife leisten oft nur nach Unfall oder bestimmten Erkrankungen."
+  },
+  {
+   "sparte": "stationaer",
+   "kriterium": "privatklinik",
+   "slug": "privatklinik",
+   "frage": "Welche Krankenhauszusatzversicherung zahlt auch in Privatkliniken?",
+   "kurz": "Privatkliniken",
+   "erklaerung": "Reine Privatkliniken haben keinen Vertrag mit den gesetzlichen Kassen und rechnen frei ab. Viele Zusatztarife zahlen dort nicht oder nur eingeschränkt."
+  },
+  {
+   "sparte": "stationaer",
+   "kriterium": "ueber_hoechstsatz",
+   "slug": "goae-hoechstsatz",
+   "frage": "Welche Krankenhauszusatzversicherung zahlt über den GOÄ-Höchstsatz hinaus?",
+   "kurz": "Über GOÄ-Höchstsatz",
+   "erklaerung": "Spezialisten vereinbaren manchmal Honorare über dem 3,5-fachen Satz der Gebührenordnung (GOÄ). Dann entscheidet der Tarif, ob eine Lücke bleibt."
+  },
+  {
+   "sparte": "stationaer",
+   "kriterium": "rooming_in",
+   "slug": "rooming-in",
+   "frage": "Welche Krankenhauszusatzversicherung zahlt eine Begleitperson (Rooming-in)?",
+   "kurz": "Rooming-in",
+   "erklaerung": "Eltern möchten bei ihrem Kind im Krankenhaus bleiben. Die Kasse zahlt das nur, wenn es medizinisch notwendig ist, Zusatztarife haben eigene Altersgrenzen."
+  },
+  {
+   "sparte": "ambulant",
+   "kriterium": "heilpraktiker_betrag",
+   "slug": "heilpraktiker",
+   "frage": "Wie viel zahlt die ambulante Zusatzversicherung für Heilpraktiker?",
+   "kurz": "Heilpraktiker",
+   "erklaerung": "Gesetzliche Kassen zahlen Heilpraktiker nicht. Zusatztarife erstatten einen Prozentsatz bis zu einem Höchstbetrag pro Jahr."
+  },
+  {
+   "sparte": "ambulant",
+   "kriterium": "sehhilfe_betrag",
+   "slug": "brille",
+   "frage": "Wie viel zahlt die ambulante Zusatzversicherung für eine Brille?",
+   "kurz": "Brille",
+   "erklaerung": "Erwachsene bekommen Brillen von der gesetzlichen Kasse nur bei starker Sehschwäche. Verglichen wird der Höchstbetrag innerhalb von zwei Jahren."
+  },
+  {
+   "sparte": "ambulant",
+   "kriterium": "lasik_betrag",
+   "slug": "lasik",
+   "frage": "Wie viel zahlt die ambulante Zusatzversicherung für Augenlaser (LASIK)?",
+   "kurz": "Augenlaser (LASIK)",
+   "erklaerung": "Das Augenlasern bezahlt man als gesetzlich Versicherter in der Regel selbst. Zusatztarife geben einen Zuschuss, oft erst nach einigen Jahren in voller Höhe."
+  },
+  {
+   "sparte": "kranken",
+   "kriterium": "ueber_hoechstsatz",
+   "slug": "goae-hoechstsatz",
+   "frage": "Welche private Krankenversicherung zahlt über den GOÄ-Höchstsatz hinaus?",
+   "kurz": "Über GOÄ-Höchstsatz",
+   "erklaerung": "Rechnet ein Arzt nach Honorarvereinbarung mehr als den Höchstsatz ab, bleibt der Rest beim Patienten, wenn der Tarif dort endet."
+  },
+  {
+   "sparte": "kranken",
+   "kriterium": "psychotherapie_unbegrenzt",
+   "slug": "psychotherapie",
+   "frage": "Welche private Krankenversicherung zahlt Psychotherapie ohne Sitzungsgrenze?",
+   "kurz": "Psychotherapie",
+   "erklaerung": "Eine Langzeittherapie kann deutlich mehr Sitzungen brauchen, als manche Tarife im Jahr erstatten."
+  },
+  {
+   "sparte": "kranken",
+   "kriterium": "hilfsmittel_offen",
+   "slug": "offener-hilfsmittelkatalog",
+   "frage": "Welche private Krankenversicherung hat einen offenen Hilfsmittelkatalog?",
+   "kurz": "Hilfsmittelkatalog",
+   "erklaerung": "Bei einer geschlossenen Liste zahlt der Versicherer nur die genannten Hilfsmittel. Neue Technik fehlt darin möglicherweise. Ein offener Katalog ist flexibler."
+  },
+  {
+   "sparte": "reise",
+   "kriterium": "ruecktransport_sinnvoll",
+   "slug": "ruecktransport",
+   "frage": "Welche Auslandskrankenversicherung zahlt den Rücktransport schon, wenn er medizinisch sinnvoll ist?",
+   "kurz": "Rücktransport",
+   "erklaerung": "Ein Wort macht den Unterschied: „Medizinisch notwendig“ ist ein Rücktransport nur, wenn vor Ort nicht ausreichend behandelt werden kann. „Medizinisch sinnvoll“ ist die deutlich bessere Regelung."
+  },
+  {
+   "sparte": "reise",
+   "kriterium": "reisedauer",
+   "slug": "reisedauer",
+   "frage": "Wie lange gilt die Auslandskrankenversicherung je Reise?",
+   "kurz": "Reisedauer",
+   "erklaerung": "Jahresverträge gelten für beliebig viele Reisen, aber jede einzelne nur bis zu einer Höchstdauer. Wer länger bleibt, braucht einen eigenen Langzeittarif."
+  },
+  {
+   "sparte": "reise",
+   "kriterium": "such_rettung_summe",
+   "slug": "bergungskosten",
+   "frage": "Wie viel zahlt die Auslandskrankenversicherung für Suche und Bergung?",
+   "kurz": "Suche und Bergung",
+   "erklaerung": "Nach Unfällen in den Bergen oder auf dem Wasser können Rettungseinsätze im Ausland dem Verunglückten berechnet werden."
+  },
+  {
+   "sparte": "pflege",
+   "kriterium": "einmalleistung",
+   "slug": "einmalzahlung",
+   "frage": "Welche Pflegezusatzversicherung zahlt bei Pflegebedürftigkeit einen Einmalbetrag?",
+   "kurz": "Einmalzahlung",
+   "erklaerung": "Am Anfang der Pflege stehen oft Umbauten und Anschaffungen. Einige Tarife zahlen dafür zusätzlich zum Tagegeld einen einmaligen Betrag."
+  },
+  {
+   "sparte": "pflege",
+   "kriterium": "ambulant_gleich_stationaer",
+   "slug": "pflege-zu-hause",
+   "frage": "Welche Pflegezusatzversicherung zahlt zu Hause genauso viel wie im Heim?",
+   "kurz": "Pflege zu Hause",
+   "erklaerung": "Viele Menschen werden zu Hause gepflegt. Manche Tarife zahlen dort in den mittleren Pflegegraden weniger als im Heim."
+  },
+  {
+   "sparte": "tierop",
+   "kriterium": "zahn_op",
+   "slug": "zahn-op",
+   "frage": "Welche Hunde-OP-Versicherung zahlt Zahnoperationen?",
+   "kurz": "Zahn-OP",
+   "erklaerung": "Zahnbehandlungen unter Narkose sind beim Hund häufig und teuer. Viele Tarife schließen sie aus oder begrenzen sie."
+  },
+  {
+   "sparte": "tierop",
+   "kriterium": "erbkrankheiten",
+   "slug": "erbkrankheiten-hd-ed",
+   "frage": "Welche Hunde-OP-Versicherung zahlt bei angeborenen Erkrankungen wie HD und ED?",
+   "kurz": "HD, ED und Erbkrankheiten",
+   "erklaerung": "Hüft- und Ellbogendysplasie treffen vor allem größere Rassen. Ob die OP versichert ist, steht in den Ausschlüssen."
+  },
+  {
+   "sparte": "tierop",
+   "kriterium": "jahreshoechstleistung",
+   "slug": "jahreshoechstleistung",
+   "frage": "Wie viel zahlt die Hunde-OP-Versicherung im Jahr höchstens?",
+   "kurz": "Höchstleistung",
+   "erklaerung": "Eine aufwendige Operation mit Nachsorge kann mehrere tausend Euro kosten. Tarife mit Jahresgrenze zahlen nur bis zu diesem Betrag."
+  },
+  {
+   "sparte": "tierop",
+   "kriterium": "wartezeit",
+   "slug": "wartezeit",
+   "frage": "Wie lang ist die Wartezeit in der Hunde-OP-Versicherung?",
+   "kurz": "Wartezeit",
+   "erklaerung": "Operationen in der Wartezeit sind nicht versichert. Für Unfälle gilt sie oft nicht, für bestimmte Eingriffe kann sie länger sein."
+  },
+  {
+   "sparte": "tierop",
+   "kriterium": "kastration_medizinisch",
+   "slug": "kastration",
+   "frage": "Welche Hunde-OP-Versicherung zahlt eine medizinisch notwendige Kastration?",
+   "kurz": "Kastration",
+   "erklaerung": "Eine Kastration auf Wunsch zahlt die OP-Versicherung üblicherweise nicht. Bei medizinischer Notwendigkeit, etwa einer Gebärmutterentzündung, unterscheiden sich die Tarife."
+  }
+ ]
+}

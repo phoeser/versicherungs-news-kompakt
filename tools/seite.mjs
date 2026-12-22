@@ -13,7 +13,7 @@ const KRUMEN = { versicherer: 'Versicherer', avb: 'AVB-Check', gesellschaft: 'Ge
   ranglisten: 'Ranglisten', tarif: 'Tarife', anbieter: 'Anbieter-Score', datenbank: 'AVB-Datenbank', report: 'AVB-Report', reports: 'Reports', berater: 'Vertriebshilfen', check: 'Kunden-Check', vergleich: 'Vergleich', daten: 'Rohdaten',
   folgen: 'Podcastfolgen', meldungen: 'Nachrichten', phv: 'Privathaftpflicht', hausrat: 'Hausrat', wohngebaeude: 'Wohngebäude', unfall: 'Unfall', rechtsschutz: 'Rechtsschutz',
   tierhalter: 'Hundehalter-Haftpflicht', kfz: 'Kfz', sterbegeld: 'Sterbegeld', risikoleben: 'Risikoleben', bu: 'Berufsunfähigkeit', zahn: 'Zahnzusatz',
-  stationaer: 'Krankenhauszusatz', ambulant: 'Ambulante Zusatzversicherung', kranken: 'Krankenvollversicherung', reise: 'Auslandsreisekranken', pflege: 'Pflegezusatz', tierop: 'Hunde-OP', ktg: 'Krankentagegeld' };
+  stationaer: 'Krankenhauszusatz', ambulant: 'Ambulante Zusatzversicherung', kranken: 'Krankenvollversicherung', reise: 'Auslandsreisekranken', pflege: 'Pflegezusatz', tierop: 'Hunde-OP', ktg: 'Krankentagegeld', klauseln: 'Klausel-Finder', siegel: 'Score-Siegel', presse: 'Presse' };
 const MARKE = ' – Versicherungs News Kompakt';
 // Kurzer Seitenname (ohne Markenzusatz) für Brotkrumen und Suchergebnisse.
 const kurzTitel = t => t.replace(/ – (AVB-Check|Rangliste|Versicherer-Datenbank)?( – )?Versicherungs News Kompakt$/, '').replace(/ – (AVB-Check|Rangliste)$/, '');
@@ -27,7 +27,7 @@ const krumenLd = (url, titel) => {
     const ziel = `${SITE}/${pfad.slice(0, i + 1).join('/')}/`;
     const letzter = i === pfad.length - 1;
     // Zwischenebenen wie /avb/tarif/ oder /versicherer/gesellschaft/ haben keine eigene Seite.
-    if (!letzter && ['tarif', 'gesellschaft'].includes(teil)) return;
+    if (!letzter && (['tarif', 'gesellschaft'].includes(teil) || pfad[i - 1] === 'klauseln')) return;
     items.push({ name: letzter ? kurzTitel(titel) : (KRUMEN[teil] || teil), item: ziel });
   });
   return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -42,7 +42,7 @@ const kopf = (titel, beschreibung, tiefe, extra = '', aktiv = 'versicherer') => 
 <title>${esc(t)}</title><meta name="description" content="${esc(beschreibung)}"><meta name="theme-color" content="#0c0a16"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Versicherungs News Kompakt"><meta property="og:locale" content="de_DE"><meta property="og:title" content="${esc(t)}"><meta property="og:description" content="${esc(beschreibung)}">${url ? `<meta property="og:url" content="${esc(url)}">` : ''}<meta property="og:image" content="${SITE}/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Versicherungs News Kompakt">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(t)}"><meta name="twitter:description" content="${esc(beschreibung)}"><meta name="twitter:image" content="${SITE}/img/og.jpg">
-<link rel="alternate" type="text/plain" title="Kurzinfo für KI-Assistenten" href="${SITE}/llms.txt">
+<link rel="alternate" type="application/rss+xml" title="Versicherungs News Kompakt: Nachrichten" href="${SITE}/feed.xml"><link rel="alternate" type="text/plain" title="Kurzinfo für KI-Assistenten" href="${SITE}/llms.txt">
 ${url ? krumenLd(url, titel) : ''}<link rel="icon" href="${ICON}">
 <link rel="stylesheet" href="${up}style.css"><link rel="stylesheet" href="${up}versicherer.css"><script>try{var t=localStorage.getItem('vnk-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 ${extra}</head><body>
@@ -55,7 +55,7 @@ const fuss = tiefe => {
   const up = '../'.repeat(tiefe);
   return `<footer><div class="wrap"><div class="cols">
 <div><a class="brand" href="${up}" style="margin-bottom:10px"><span>Versicherungs News <b>Kompakt</b></span></a><p style="margin:8px 0 0;max-width:38ch">Die Nachrichten der Versicherungswirtschaft, montags bis freitags als Podcast, dazu das Portal. Jede Meldung mit Quelle.</p></div>
-<div><h4>Entdecken</h4><ul><li><a href="${up}#meldungen">Nachrichten</a></li><li><a href="${up}#folgen">Folgen</a></li><li><a href="${up}versicherer/">Versicherer-Datenbank</a></li><li><a href="${up}avb/">AVB-Check</a></li><li><a href="${up}daten/versicherer.json">Rohdaten als JSON</a></li></ul></div>
+<div><h4>Entdecken</h4><ul><li><a href="${up}#meldungen">Nachrichten</a></li><li><a href="${up}#folgen">Folgen</a></li><li><a href="${up}versicherer/">Versicherer-Datenbank</a></li><li><a href="${up}avb/">AVB-Check</a></li><li><a href="${up}avb/klauseln/">Klausel-Finder</a></li><li><a href="${up}daten/versicherer.json">Rohdaten als JSON</a></li><li><a href="${up}feed.xml">RSS-Feed</a></li><li><a href="${up}presse/">Presse</a></li></ul></div>
 <div><h4>Rechtliches</h4><ul><li><a href="${up}impressum/">Impressum</a></li><li><a href="${up}datenschutz/">Datenschutz</a></li><li><a href="${up}nutzungsbedingungen/">Nutzungsbedingungen</a></li></ul></div>
 </div><div class="copy">© 2026 Paul Höser · Versicherungs News Kompakt</div></div></footer>
 <script>function vnkTheme(){var r=document.documentElement,n=(r.getAttribute('data-theme')||'dark')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('vnk-theme',n)}catch(e){}}</script>

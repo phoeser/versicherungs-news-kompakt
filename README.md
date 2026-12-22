@@ -2,10 +2,13 @@
 
 Website zum Podcast von Paul Höser: montags bis freitags die Nachrichten der Versicherungswirtschaft, jede Meldung mit Quelle.
 
+**Offene Daten:** [AVB-Datenbank](https://versicherungs-news-kompakt.de/avb/datenbank/) (Versicherungsbedingungen mit Score, JSON, CC BY 4.0) · [Versicherer-Kennzahlen](https://versicherungs-news-kompakt.de/versicherer/daten/) (JSON, CSV) · [Klausel-Finder](https://versicherungs-news-kompakt.de/avb/klauseln/) · MCP-Server `https://mcp.versicherungs-news-kompakt.de/mcp`
+
 ## Startseite, Nachrichten und Folgen
 
 - Meldungen stehen in `daten/meldungen.json` (je Meldung `datum` JJJJ-MM-TT, `rubrik`, `titel`, `text`, `quelle`, `url`, optional `top: true` fürs Briefing), Folgen in `daten/folgen.json` (Nummer, `slug`, Datum, Dauer, Texte, Audio, Spotify-Link, optional `skript` = Pfad zum Transkript in `daten/skripte/`).
 - `node tools/build-start.mjs` schreibt daraus `index.html`, das Archiv `meldungen/`, je Folge `folgen/<nr>-<slug>/` (mit Transkript) sowie `llms.txt` und `llms-full.txt`. Läuft auch automatisch am Ende von `build-versicherer.mjs`. **`index.html` nicht von Hand bearbeiten**, sonst ist die Änderung beim nächsten Lauf weg.
+- Derselbe Lauf schreibt `feed.xml` (RSS mit Meldungen und Folgen), `presse/` und die „Klausel der Woche“ auf der Startseite (wechselt montags von selbst).
 - Alles steht als fertiges HTML in der Seite (kein Nachladen per JavaScript), damit Suchmaschinen und KI-Crawler jede Meldung lesen.
 
 ## SEO und GEO (Auffindbarkeit in Suchmaschinen und KI-Assistenten)
@@ -37,6 +40,8 @@ Website zum Podcast von Paul Höser: montags bis freitags die Nachrichten der Ve
 - Score und Seiten: `node tools/build-avb.mjs` → `daten/avb.json` und `avb/` (danach `node tools/build-versicherer.mjs` für Navigation und Sitemap)
 - Keine AVB-Volltexte im Repo oder auf der Seite, nur Auswertung, Fundstelle und Link zum Original.
 - Vertriebshilfen für Berater: `daten/avb/berater.json` (Bedarfsfragen je Sparte, verweisen auf Kriterien-IDs) → `node tools/build-berater.mjs` (läuft am Ende von `build-avb.mjs`) → `avb/berater/` (Gesprächshilfe je Sparte, druckfertig) und `avb/berater/check/` (Kunden-Check Bestand gegen Angebot, Code `tools/berater-client.js`). Druckansicht in `versicherer.css` (`@media print`).
+- Klausel-Finder: `daten/avb/klausel-fragen.json` (Fragen von Hand, Verweis auf Sparte + Kriterium) → `node tools/build-klauseln.mjs` (läuft am Ende von `build-avb.mjs`) → `avb/klauseln/` (eine Seite je Frage). Auswertung und Antwortsätze in `tools/klauseln.mjs`. Neue Frage = neuer Eintrag in der JSON-Datei.
+- Score-Siegel: derselbe Lauf schreibt `avb/siegel/<tarif>.svg` für jeden Tarif mit Klasse und die Einbett-Seite `avb/siegel/`.
 - MCP-Werkzeuge: `vnk_avb_sparten`, `vnk_avb_kriterien`, `vnk_avb_tarif`, `vnk_avb_suche`, `vnk_avb_vergleich`, `vnk_avb_rangliste`
 
 ## Whitepaper zum Download (reports/)

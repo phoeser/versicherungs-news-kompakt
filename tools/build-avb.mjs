@@ -4,6 +4,7 @@
 // Aufruf:   node tools/build-avb.mjs
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, existsSync } from 'node:fs';
 import { kopf, fuss, esc, de, SITE, SORT_JS } from './seite.mjs';
+import { klauselFragen } from './klauseln.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const lies = p => JSON.parse(readFileSync(ROOT + p, 'utf8'));
@@ -138,11 +139,14 @@ ${t.hinweis ? `<p class="meta">${esc(t.hinweis)}</p>` : ''}
 <h2>Alle Kriterien</h2>
 <p class="meta">${esc(BETA)}</p>
 ${gruppenHtml}
-<p class="meta vfoot">Quelle: <a href="${esc(t.quelle.url)}" rel="nofollow">${esc(t.quelle.dokument)}</a>, Bedingungsstand ${esc(t.quelle.stand)}, abgerufen ${esc(t.quelle.abgerufen)}. Fundstellen beziehen sich auf dieses Dokument. ${esc(HINWEIS)} <a href="../../#methode">Methode</a></p>
+<p class="meta vfoot">Quelle: <a href="${esc(t.quelle.url)}" rel="nofollow">${esc(t.quelle.dokument)}</a>, Bedingungsstand ${esc(t.quelle.stand)}, abgerufen ${esc(t.quelle.abgerufen)}. Fundstellen beziehen sich auf dieses Dokument. ${esc(HINWEIS)} <a href="../../#methode">Methode</a>${b.klasse ? ` · <a href="../../siegel/?t=${t.id}">Score-Siegel für die eigene Website</a>` : ''}</p>
 </main>
 ${fuss(3)}</body></html>
 `;
 };
+
+// Links in den Klausel-Finder (build-klauseln.mjs), z. B. „Welche Hausratversicherung zahlt bei Phishing?“
+const klauselLinks = sp => { const L = klauselFragen().filter(f => f.sparte === sp); return L.length ? `<h2 id="klauseln">Welcher Tarif zahlt was?</h2>\n<ul>${L.map(f => `<li><a href="../klauseln/${sp}/${f.slug}/">${esc(f.frage)}</a></li>`).join('\n')}</ul>\n` : ''; };
 
 const spartenSeite = (sp, kat, tarife) => {
   const zeilen = tarife.map(t => {
@@ -180,7 +184,7 @@ ${zeilen}
 </tbody></table></div>
 <div class="avb-korb" id="avb-korb" hidden><span><b>0</b> von 4 Tarifen im Vergleich</span><a class="btn" href="vergleich/">Jetzt vergleichen</a><button type="button" class="btn-ghost">Leeren</button></div>
 </div>
-${faqHtml}<h2 id="kriterien">Die ${kat.kriterien.length} Kriterien</h2>
+${klauselLinks(sp)}${faqHtml}<h2 id="kriterien">Die ${kat.kriterien.length} Kriterien</h2>
 <p class="meta">Katalog ${esc(kat.version)}. ${kat.regeln.map(esc).join(' ')}</p>
 <div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Kriterium</th><th scope="col">Gruppe</th><th scope="col" class="num">Gewicht</th><th scope="col">Mindeststandard</th></tr></thead><tbody>
 ${krit}
@@ -231,10 +235,12 @@ const startSeite = (daten) => {
 </section>
 <div class="vsp-grid">
 ${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Top 3: ${s.tarife.slice(0, 3).map(t => esc(`${t.anbieter} ${t.tarif} (${t.bewertung.score})`)).join(' · ')}</p></a>`).join('\n')}
+<a class="scard" href="klauseln/"><h2>Klausel-Finder</h2><p>Wer zahlt Fahrraddiebstahl, Marderschäden oder Schäden bei Demenz? ${klauselFragen().length} konkrete Fragen, beantwortet aus den Bedingungen.</p></a>
 <a class="scard" href="anbieter/"><h2>Anbieter-Score</h2><p>Welcher Versicherer hat über alle Sparten die stärksten Bedingungen?</p><p class="meta">Platz 1: ${esc(daten.anbieter?.[0] ? `${daten.anbieter[0].name} (${daten.anbieter[0].score})` : '–')}</p></a>
 <a class="scard" href="../reports/"><h2>Whitepaper zum Download</h2><p>Je Sparte der Bedingungsvergleich als PDF: Rangliste, Marktstandard je Kriterium und Checkliste für die Beratung.</p></a>
 <a class="scard" href="report/"><h2>AVB-Report</h2><p>Sieger je Sparte, auffällige Klauseln, Basis gegen Premium und die stärksten Anbieter, monatlich aktualisiert.</p></a>
 <a class="scard" href="berater/"><h2>Vertriebshilfen</h2><p>Für Beraterinnen und Berater: Gesprächshilfe je Sparte und Kunden-Check (Bestand gegen Angebot), druckfertig als PDF.</p></a>
+<a class="scard" href="siegel/"><h2>Score-Siegel</h2><p>Den Bedingungsscore eines Tarifs auf der eigenen Website zeigen: Tarif wählen, Code kopieren, fertig.</p></a>
 <a class="scard" href="datenbank/"><h2>Offene Datenbank</h2><p>Alle Daten frei als JSON-Schnittstelle und über den MCP-Server für KI-Assistenten, Lizenz CC BY 4.0.</p><p class="meta">${de(daten.kennzahlen.tarife)} Tarife · ${de(daten.kennzahlen.erfasste_regelungen)} Regelungen</p></a>
 <div class="scard"><h2>Als Nächstes</h2><p>Neu: Kranken-Sparten (Zahnzusatz, Krankenhaus, ambulant, Vollversicherung). Als Nächstes weitere Tarife in allen Kranken-Sparten.</p></div>
 </div>
@@ -345,6 +351,12 @@ function kennzahlen(daten) {
   };
 }
 const LIZENZ = { name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/deed.de', namensnennung: 'Quelle: AVB-Check von Versicherungs News Kompakt (versicherungs-news-kompakt.de/avb/)' };
+const datensatz = (daten) => { const k = daten.kennzahlen; return { '@context': 'https://schema.org', '@type': 'Dataset', name: 'Offene AVB-Datenbank: Versicherungsbedingungen mit VNK-Bedingungsscore', alternateName: 'AVB-Check',
+  description: `Auswertung der Versicherungsbedingungen (AVB) von ${k.tarife} Tarifen aus ${k.sparten} Sparten in Deutschland: ${k.erfasste_regelungen} erfasste Regelungen nach ${k.kriterien} Kriterien, mit Fundstelle, Bedingungsstand, Punkten und Bedingungsscore von 0 bis 100.`,
+  url: `${SITE}/avb/datenbank/`, inLanguage: 'de', isAccessibleForFree: true, license: LIZENZ.url, dateModified: k.stand, spatialCoverage: 'Deutschland',
+  keywords: ['Versicherungsbedingungen', 'AVB', 'Versicherungsvergleich', ...daten.sparten.map(s => s.name)],
+  creator: { '@type': 'Organization', name: 'Versicherungs News Kompakt', url: `${SITE}/` },
+  distribution: [{ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITE}/daten/avb.json` }] }; };
 const datenbankSeite = (daten) => {
   const k = daten.kennzahlen, n = x => de(x);
   const t0 = daten.sparten[0].tarife[0];
@@ -353,7 +365,7 @@ const datenbankSeite = (daten) => {
 const db = await r.json();
 const phv = db.sparten.find(s => s.id === 'phv');
 console.log(phv.tarife.slice(0, 5).map(t => \`\${t.rang}. \${t.anbieter} \${t.tarif}: \${t.bewertung.score}\`));`;
-  return kopf('Die offene AVB-Datenbank: Versicherungsbedingungen mit Score, frei per API und MCP – AVB-Check', `Erste offene Datenbank für Versicherungsbedingungen in Deutschland mit Bedingungsscore: ${n(k.tarife)} Tarife, ${k.sparten} Sparten, jede Regelung mit Fundstelle. Frei abrufbar als JSON und über einen MCP-Server.`, 2, `<link rel="canonical" href="${SITE}/avb/datenbank/">\n`, 'avb') + `
+  return kopf('Die offene AVB-Datenbank: Versicherungsbedingungen mit Score, frei per API und MCP – AVB-Check', `Erste offene Datenbank für Versicherungsbedingungen in Deutschland mit Bedingungsscore: ${n(k.tarife)} Tarife, ${k.sparten} Sparten, jede Regelung mit Fundstelle. Frei abrufbar als JSON und über einen MCP-Server.`, 2, `<link rel="canonical" href="${SITE}/avb/datenbank/">\n<script type="application/ld+json">${JSON.stringify(datensatz(daten))}</script>\n`, 'avb') + `
 <main class="wrap">
 <section class="vhero">
 <p class="meta crumbs"><a href="../../">Start</a> › <a href="../">AVB-Check</a> › Offene Datenbank</p>
@@ -564,3 +576,4 @@ console.log('Anbieter-Score:', daten.anbieter.filter(a => a.gewertet).map(a => `
 schreib('avb/avb.js', readFileSync(ROOT + 'tools/avb-client.js', 'utf8'));
 schreib('daten/avb.json', JSON.stringify(daten));
 await import('./build-berater.mjs'); // Vertriebshilfen für Berater aus daten/avb.json
+await import('./build-klauseln.mjs'); // Klausel-Finder und Score-Siegel aus daten/avb.json
