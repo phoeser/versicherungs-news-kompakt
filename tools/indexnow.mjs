@@ -19,8 +19,17 @@ if (arg[0] === '--geaendert') {
   if (!geaendert.length) { console.log('Keine geänderten Seiten.'); process.exit(0); }
 }
 const urls = geaendert ? geaendert : arg[0] === 'alle' ? alle : arg.length ? arg.map(p => SITE + p) : alle.filter(u => /\/(meldungen|folgen)\//.test(u) || u === SITE + '/').concat(SITE + '/llms.txt');
+// Erst der gemeinsame Endpunkt, bei Ablehnung direkt Bing. Antworttext ausgeben, damit Fehler im Action-Log stehen.
+let fehler = 0;
 for (let i = 0; i < urls.length; i += 10000) {
-  const r = await fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' },
-    body: JSON.stringify({ host: HOST, key: KEY, keyLocation: SITE + '/' + KEY + '.txt', urlList: urls.slice(i, i + 10000) }) });
-  console.log('IndexNow', r.status, urls.slice(i, i + 10000).length, 'Adressen');
+  const teil = urls.slice(i, i + 10000);
+  for (const ziel of ['https://api.indexnow.org/indexnow', 'https://www.bing.com/indexnow']) {
+    const r = await fetch(ziel, { method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      body: JSON.stringify({ host: HOST, key: KEY, keyLocation: SITE + '/' + KEY + '.txt', urlList: teil }) });
+    const text = (await r.text()).slice(0, 300);
+    console.log(ziel, r.status, teil.length, 'Adressen', text);
+    if (r.ok) break;
+    if (ziel.includes('bing')) fehler++;
+  }
 }
+if (fehler) process.exit(1);
