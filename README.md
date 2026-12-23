@@ -49,3 +49,7 @@ Website zum Podcast von Paul Höser: montags bis freitags die Nachrichten der Ve
 - `node tools/build-whitepaper.mjs` erzeugt je Sparte mit mindestens 10 bewerteten Tarifen ein druckfertiges PDF (A4) „<Sparte> 2027 im Bedingungsvergleich“ plus Webseite `reports/<sparte>-2027/` und die Übersicht `reports/`. Nur einzelne Sparten: `node tools/build-whitepaper.mjs phv kfz`.
 - Inhalt automatisch aus `daten/avb.json`: Kernaussagen, Methode, Marktzahlen mit Grafiken, Rangliste, trennende Kriterien, alle Kriterien mit Marktanteil, Beratungs-Checkliste, Quellen.
 - Das PDF rendert Chromium über Playwright (lokal). Reihenfolge: `build-avb.mjs` → `build-whitepaper.mjs` → `build-versicherer.mjs` (Sitemap).
+
+### Automatische Meldung an Suchmaschinen
+
+`.github/workflows/indexnow.yml` meldet nach jedem Push auf main die geänderten Seiten per IndexNow (wartet vier Minuten auf GitHub Pages). Von Hand: `node tools/indexnow.mjs --geaendert <alter-commit> <neuer-commit>`.

@@ -174,7 +174,7 @@ const spartenSeite = (sp, kat, tarife) => {
   ].filter(Boolean);
   const faqLd = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })}</script>\n`;
   const faqHtml = `<h2 id="fragen">Häufige Fragen</h2>\n${faq.map(([q, a]) => `<details class="scard"><summary><b>${esc(q)}</b></summary><p>${esc(a)}</p></details>`).join('\n')}\n`;
-  const anb = new Set(tarife.map(t => t.anbieter)).size, jahr = new Date().getFullYear();
+  const anb = new Set(tarife.map(t => t.anbieter)).size, heute = new Date(), jahr = heute.getFullYear() + (heute.getMonth() >= 10 ? 1 : 0); // ab November gilt das Folgejahr (wie die Whitepaper)
   const spBesch = `Welche ${kat.name} hat die besten Bedingungen? ${tarife.length} Tarife von ${anb} Anbietern im Vergleich nach ${kat.kriterien.length} Kriterien${besten[0] ? `, vorn: ${besten[0].anbieter} ${besten[0].tarif} (${besten[0].bewertung.score}/100)` : ''}. Jede Regelung mit Fundstelle in den AVB.`;
   return kopf(`${kat.name} Vergleich ${jahr}: ${tarife.length} Tarife nach Bedingungen bewertet – Versicherungs News Kompakt`, spBesch, 2, `<link rel="canonical" href="${SITE}/avb/${sp}/">\n${faqLd}`, 'avb') + `
 <main class="wrap">
