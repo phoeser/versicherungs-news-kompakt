@@ -3,6 +3,342 @@
  "stand": "2026-12-16",
  "tarife": [
   {
+   "id": "ergo-rechtsschutz-smart",
+   "gesellschaft": "ergo-versicherung",
+   "anbieter": "ERGO",
+   "produkt": "Rechtsschutz für Privatkunden",
+   "tarif": "Smart",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.hvs-online.de/inc/products/downloads/1751613751-download.pdf",
+    "dokument": "ERGO Rechtsschutz für Privatkunden, Versicherungsbedingungen Smart/Best (Stand 10.2022) + Leistungsübersicht Familien/Paare/Singles (bbbank.de, 10.2021)",
+    "stand": "2022-10",
+    "abgerufen": "2026-12-23"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.2",
+     "hinweis": "Lebensbereich Beruf"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.14",
+     "pruefen": true,
+     "hinweis": "über erweiterte Telefonberatung"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": false,
+     "fundstelle": "ERGO RS-Bedingungen A.2.6",
+     "hinweis": "nur vor Gericht"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": false,
+     "fundstelle": "ERGO RS-Bedingungen A.2.5",
+     "hinweis": "nur vor Gericht"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.7"
+    },
+    "vorsatz_straf": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.9.2",
+     "hinweis": "Rückzahlung bei Verurteilung"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.12"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.11",
+     "hinweis": "erstes Beratungsgespräch"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.1",
+     "hinweis": "Online-Reputation, Identitätsmissbrauch"
+    },
+    "urheberrecht": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.15",
+     "hinweis": "Beratung einmal je Jahr"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.16",
+     "hinweis": "bis 2.000 € je Verfahren"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.6.2",
+     "hinweis": "bis 1 Jahr Aufenthalt"
+    },
+    "deckungssumme": {
+     "wert": 2000000,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "strafkaution": {
+     "wert": 200000,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Darlehen"
+    },
+    "ausland_summe": {
+     "wert": 100000,
+     "fundstelle": "ERGO RS-Bedingungen A.6.2"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "fundstelle": "ERGO RS-Bedingungen A.5.3.3",
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "ERGO RS-Bedingungen A.4.2"
+    },
+    "baurisiko": {
+     "wert": false,
+     "fundstelle": "ERGO RS-Bedingungen A.3.2",
+     "hinweis": "ausgeschlossen"
+    },
+    "kapitalanlage": {
+     "wert": false,
+     "fundstelle": "ERGO RS-Bedingungen A.3.3.6",
+     "hinweis": "ausgeschlossen"
+    },
+    "vorvertraglich": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.4.5",
+     "pruefen": true,
+     "hinweis": "ein Jahr Rückwirkung bleibt unberücksichtigt"
+    },
+    "kostenminderung": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen C.1.1.1.4",
+     "hinweis": "nur gesetzliche Schadenminderung"
+    },
+    "scheidung": {
+     "wert": false,
+     "fundstelle": "ERGO RS-Bedingungen A.3.3.7",
+     "hinweis": "nur Beratung"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.1, A.2.14",
+     "hinweis": "auch erweiterte Telefonberatung"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "ERGO RS-Bedingungen",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "wartezeit_verzicht": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.4.7",
+     "hinweis": "bei nahtloser Vorversicherung"
+    },
+    "stichentscheid": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen C.2.4"
+    },
+    "sb_rueckstufung": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.5.3.3",
+     "hinweis": "halbiert nach 3, entfällt nach 5 schadenfreien Jahren"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "ERGO RS-Bedingungen B.7.2",
+     "hinweis": "Kündigung nach 2 Fällen in 12 Monaten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen",
+     "hinweis": "Smart und Best in einem Werk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "ERGO RS-Bedingungen",
+     "hinweis": "Summen im Versicherungsschein"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "fundstelle": "ERGO RS-Bedingungen",
+     "hinweis": "Beispiele zu den Leistungsarten"
+    }
+   }
+  },
+  {
+   "id": "ergo-rechtsschutz-best",
+   "gesellschaft": "ergo-versicherung",
+   "anbieter": "ERGO",
+   "produkt": "Rechtsschutz für Privatkunden",
+   "tarif": "Best",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.hvs-online.de/inc/products/downloads/1751613751-download.pdf",
+    "dokument": "ERGO Rechtsschutz für Privatkunden, Versicherungsbedingungen Smart/Best (Stand 10.2022) + Leistungsübersicht Familien/Paare/Singles (bbbank.de, 10.2021)",
+    "stand": "2022-10",
+    "abgerufen": "2026-12-23"
+   },
+   "sparte": "rechtsschutz",
+   "kriterien": {
+    "arbeitsrecht": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.2",
+     "hinweis": "Lebensbereich Beruf"
+    },
+    "aufhebungsvertrag": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.14",
+     "pruefen": true,
+     "hinweis": "über erweiterte Telefonberatung"
+    },
+    "sozialrecht_widerspruch": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen E.1 1.3.3"
+    },
+    "steuerrecht_vorgericht": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen E.1 1.3.2",
+     "hinweis": "auch Einspruchsverfahren"
+    },
+    "verwaltungsrecht": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.7",
+     "hinweis": "auch außergerichtlich"
+    },
+    "vorsatz_straf": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.9.2",
+     "hinweis": "Rückzahlung bei Verurteilung"
+    },
+    "opferschutz": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.12"
+    },
+    "familie_erbe": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.11",
+     "hinweis": "erstes Beratungsgespräch"
+    },
+    "internet": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.1",
+     "hinweis": "Online-Reputation, Identitätsmissbrauch"
+    },
+    "urheberrecht": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.15",
+     "hinweis": "Beratung einmal je Jahr"
+    },
+    "mediation": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.2.16",
+     "hinweis": "bis 2.000 € je Verfahren"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen E.1 1.3.1",
+     "hinweis": "bis 2 Jahre Aufenthalt"
+    },
+    "deckungssumme": {
+     "wert": 999999999,
+     "fundstelle": "Leistungsübersicht"
+    },
+    "strafkaution": {
+     "wert": 999999999,
+     "fundstelle": "Leistungsübersicht",
+     "hinweis": "Darlehen"
+    },
+    "ausland_summe": {
+     "wert": 300000,
+     "fundstelle": "ERGO RS-Bedingungen E.1 1.3.1"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "fundstelle": "ERGO RS-Bedingungen A.5.3.3",
+     "hinweis": "Höhe laut Versicherungsschein"
+    },
+    "wartezeit": {
+     "wert": 3,
+     "fundstelle": "ERGO RS-Bedingungen A.4.2"
+    },
+    "baurisiko": {
+     "wert": false,
+     "fundstelle": "ERGO RS-Bedingungen A.3.2",
+     "hinweis": "ausgeschlossen"
+    },
+    "kapitalanlage": {
+     "wert": false,
+     "fundstelle": "ERGO RS-Bedingungen A.3.3.6",
+     "hinweis": "ausgeschlossen"
+    },
+    "vorvertraglich": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.4.5",
+     "pruefen": true,
+     "hinweis": "ein Jahr Rückwirkung bleibt unberücksichtigt"
+    },
+    "kostenminderung": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen C.1.1.1.4",
+     "hinweis": "nur gesetzliche Schadenminderung"
+    },
+    "scheidung": {
+     "wert": false,
+     "fundstelle": "ERGO RS-Bedingungen A.3.3.7",
+     "hinweis": "nur Beratung"
+    },
+    "telefonberatung": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.1, A.2.14",
+     "hinweis": "auch erweiterte Telefonberatung"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "ERGO RS-Bedingungen",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "wartezeit_verzicht": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.4.7",
+     "hinweis": "bei nahtloser Vorversicherung"
+    },
+    "stichentscheid": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen C.2.4"
+    },
+    "sb_rueckstufung": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen A.5.3.3",
+     "hinweis": "halbiert nach 3, entfällt nach 5 schadenfreien Jahren"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "ERGO RS-Bedingungen B.7.2",
+     "hinweis": "Kündigung nach 2 Fällen in 12 Monaten"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "ERGO RS-Bedingungen",
+     "hinweis": "Smart und Best in einem Werk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "ERGO RS-Bedingungen",
+     "hinweis": "Summen im Versicherungsschein"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "gut",
+     "fundstelle": "ERGO RS-Bedingungen",
+     "hinweis": "Beispiele zu den Leistungsarten"
+    }
+   }
+  },
+  {
    "id": "huk-rechtsschutz-basis",
    "gesellschaft": "huk-coburg-rechtsschutzversicherung",
    "anbieter": "HUK-COBURG",

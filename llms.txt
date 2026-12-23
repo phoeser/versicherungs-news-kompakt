@@ -1,6 +1,6 @@
 # Versicherungs News Kompakt
 
-> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 542 Tarifen in 20 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
+> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 544 Tarifen in 20 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
 
 Stand: 2026-12-24. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
@@ -26,7 +26,7 @@ Stand: 2026-12-24. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 - [Hausrat](https://versicherungs-news-kompakt.de/avb/hausrat/): 70 Tarife, 34 Kriterien
 - [Wohngebäude](https://versicherungs-news-kompakt.de/avb/wohngebaeude/): 54 Tarife, 32 Kriterien
 - [Unfall](https://versicherungs-news-kompakt.de/avb/unfall/): 43 Tarife, 32 Kriterien
-- [Rechtsschutz](https://versicherungs-news-kompakt.de/avb/rechtsschutz/): 27 Tarife, 31 Kriterien
+- [Rechtsschutz](https://versicherungs-news-kompakt.de/avb/rechtsschutz/): 29 Tarife, 31 Kriterien
 - [Tierhalter-Haftpflicht](https://versicherungs-news-kompakt.de/avb/tierhalter/): 26 Tarife, 29 Kriterien
 - [Kfz](https://versicherungs-news-kompakt.de/avb/kfz/): 30 Tarife, 29 Kriterien
 - [Sterbegeld](https://versicherungs-news-kompakt.de/avb/sterbegeld/): 19 Tarife, 26 Kriterien
