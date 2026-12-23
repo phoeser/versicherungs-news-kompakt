@@ -46,7 +46,7 @@ function leer(){F.hidden=true;S.textContent='';const d=el('div','sbsp');d.append
 function zeig(){if(fehler){S.textContent='Die Suche konnte nicht geladen werden. Bitte die Seite neu laden.';return}if(!M){S.textContent=q.value.trim()?'Suche wird geladen …':'';return}
 const wort=q.value.trim();if(wort.length<2){leer();return}
 let e=M.suche(wort),hinweis='';if(!laedt&&(!e.treffer.length||!e.alle)){const k=M.korrektur(wort);if(k){const e2=M.suche(k);if(e2.treffer.length&&(e2.alle||!e.treffer.length)){e=e2;hinweis='Nichts zu „'+wort+'“ gefunden. Gezeigt wird „'+k+'“. '}}}
-if(e.treffer.length&&!e.alle)hinweis+='Kein Eintrag enthält alle Wörter, hier die besten Teiltreffer. ';
+if(!laedt&&e.treffer.length&&!e.alle)hinweis+='Kein Eintrag enthält alle Wörter, hier die besten Teiltreffer. ';
 const g={};for(const x of e.treffer)(g[x.d.a]??=[]).push(x);if(art&&!g[art]&&!laedt)art='';
 S.textContent=e.treffer.length?hinweis+nf(art&&g[art]?g[art].length:e.treffer.length)+' Treffer'+(art&&g[art]?' in „'+M.arten[art]+'“':'')+(laedt?', Volltext wird noch geladen …':''):laedt?'Volltext wird geladen …':'Nichts gefunden zu „'+wort+'“. Versuchen Sie ein kürzeres oder anderes Wort.';
 F.hidden=!e.treffer.length;const ord=Object.keys(g).sort((a,b)=>g[b][0].p-g[a][0].p);
