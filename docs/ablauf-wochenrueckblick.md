@@ -36,7 +36,7 @@ Schreibt `daten/zahl-der-woche.json` (Archiv). Jeder Eintrag hat Zahl, Überschr
 - Aufbau: Begrüßung mit Datum und drei Themen; Thema 1 bis 3 der Woche (je ca. 2 Min.); Zahl der Woche (ca. 1 Min.); Kurzmeldungen inkl. Deals & Bestände und Insurtech (immer mit einer Personalie); Ausblick auf die nächste Woche; fester Abspann zum AVB-Check und KI-Hinweis (siehe unten); Abschied mit Hinweis auf die Webseite.
 - Fester Abspann vor der Verabschiedung (seit 21.12.2026, Wunsch Paul; nie „größte“ sagen, das ist nicht belegt):
   - PAULA: Übrigens: Auf versicherungs-news-kompakt.de findet ihr den AVB-Check, nach unserer Recherche die erste offene AVB-Datenbank Deutschlands.
-  - PAUL: Über 500 Tarife aus 18 Sparten, jede Regelung mit Fundstelle. Kostenlos, und euer KI-Assistent kann sie direkt abfragen.
+  - PAUL: Über 500 Tarife aus 20 Sparten, jede Regelung mit Fundstelle. Kostenlos, und euer KI-Assistent kann sie direkt abfragen.
 - KI-Hinweis, gesprochen in jeder neuen Folge direkt vor der Verabschiedung (seit 22.12.2026, Apple-Podcasts-Regel 1.11, von Paul bestätigt):
   - PAULA: Unsere Stimmen sind mit KI erzeugt, die Quellen zu allen Meldungen findet ihr in den Shownotes.
 - KI-Hinweis in jede Folgenbeschreibung (Spotify, HTML-Modus, als letzter Absatz; Beschreibung max. 4.000 Zeichen):
