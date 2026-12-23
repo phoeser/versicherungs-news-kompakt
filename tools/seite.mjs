@@ -48,6 +48,7 @@ ${url ? krumenLd(url, titel) : ''}<link rel="icon" href="${ICON}">
 ${extra}</head><body>
 <header class="top"><div class="wrap"><a class="brand" href="${up}"><img src="${ICON}" alt=""><span>Versicherungs News <b>Kompakt</b></span></a>
 <nav class="links"><a href="${up}#meldungen">Nachrichten</a><a href="${up}#folgen">Folgen</a><a href="${up}versicherer/"${aktiv === 'versicherer' ? ' aria-current="page"' : ''}>Versicherer</a><a href="${up}avb/"${aktiv === 'avb' ? ' aria-current="page"' : ''}>AVB-Check</a><a href="${up}#weitere-podcasts" class=hide-s>Weitere Podcasts</a></nav>
+<a class="theme such" href="${up}suche/" aria-label="Suche" title="Suche"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.8 10.8 14.5 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
 <button class="theme" onclick="vnkTheme()" aria-label="Hell/Dunkel umschalten" title="Hell/Dunkel"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button></div></header>
 `;
 };

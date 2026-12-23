@@ -1,0 +1,50 @@
+name: Suchindex neu bauen
+
+# Baut nach jedem Push auf main den Index der Volltextsuche (daten/suche/) aus den
+# fertigen Seiten neu und veröffentlicht ihn. So findet die Suche neue Meldungen,
+# Folgen und Tarife von selbst, und Pull Requests müssen den Index nicht mitbringen.
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Startseite täglich neu bauen"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: suchindex
+  cancel-in-progress: false
+
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Index bauen und committen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for versuch in 1 2 3; do
+            node tools/build-suche.mjs
+            git add daten/suche suche
+            if git diff --cached --quiet; then echo "Index ist aktuell."; exit 0; fi
+            git commit -qm "Suchindex: automatisch aktualisiert"
+            if git push; then
+              # Pushes mit dem Workflow-Token stoßen GitHub Pages nicht an, deshalb hier von Hand.
+              gh api -X POST "repos/${{ github.repository }}/pages/builds"
+              exit 0
+            fi
+            git fetch -q origin main && git reset -q --hard origin/main
+          done
+          exit 1
