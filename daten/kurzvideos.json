@@ -80,6 +80,22 @@
    "bis": 23,
    "hook": "Trade Republic baut einen eigenen Versicherer auf",
    "unterzeile": "„Schon lange kein Neobroker mehr“"
+  },
+  {
+   "id": "f07-online-dienste",
+   "folge": 7,
+   "von": 4,
+   "bis": 5,
+   "hook": "Signal Iduna und Axa nehmen Online-Dienste vom Netz",
+   "unterzeile": "Vorsorge gegen Cyberangriffe über die Feiertage"
+  },
+  {
+   "id": "f07-pflege-2027",
+   "folge": 7,
+   "von": 21,
+   "bis": 22,
+   "hook": "Pflegegrad 1: Entlastungsbetrag fällt für Neue weg",
+   "unterzeile": "Was sich 2027 in der Pflege ändert"
   }
  ]
 }
