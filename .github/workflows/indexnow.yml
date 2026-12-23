@@ -1,0 +1,29 @@
+name: Neue Seiten an Suchmaschinen melden (IndexNow)
+
+# Meldet nach jedem Push auf main die geänderten Seiten per IndexNow an Bing,
+# Yandex, Seznam und Naver. Bing speist die Websuche von ChatGPT, Copilot und
+# DuckDuckGo. Wartet vorher, bis GitHub Pages die neue Fassung ausgeliefert hat.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  melden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Warten auf GitHub Pages
+        run: sleep 240
+      - name: IndexNow
+        run: |
+          if [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]; then
+            node tools/indexnow.mjs --geaendert ${{ github.event.before }} ${{ github.sha }}
+          else
+            node tools/indexnow.mjs
+          fi

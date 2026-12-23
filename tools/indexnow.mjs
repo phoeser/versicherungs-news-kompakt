@@ -9,7 +9,16 @@ const HOST = 'versicherungs-news-kompakt.de', SITE = 'https://' + HOST;
 const arg = process.argv.slice(2);
 const sitemap = readFileSync(new URL('../sitemap.xml', import.meta.url), 'utf8');
 const alle = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
-const urls = arg[0] === 'alle' ? alle : arg.length ? arg.map(p => SITE + p) : alle.filter(u => /\/(meldungen|folgen)\//.test(u) || u === SITE + '/').concat(SITE + '/llms.txt');
+// --geaendert <von> <bis>: nur Seiten, die sich zwischen zwei Commits geändert haben (für die GitHub-Action)
+let geaendert = null;
+if (arg[0] === '--geaendert') {
+  const { execSync } = await import('node:child_process');
+  const dateien = execSync(`git diff --name-only ${arg[1]} ${arg[2]}`, { encoding: 'utf8' }).split('\n').filter(Boolean);
+  geaendert = [...new Set(dateien.filter(f => /(^|\/)index\.html$/.test(f) && !/^(tools|rohdaten|mcp|demo)\//.test(f)).map(f => SITE + '/' + f.replace(/index\.html$/, ''))
+    .concat(dateien.filter(f => ['llms.txt', 'llms-full.txt', 'feed.xml'].includes(f)).map(f => SITE + '/' + f)))];
+  if (!geaendert.length) { console.log('Keine geänderten Seiten.'); process.exit(0); }
+}
+const urls = geaendert ? geaendert : arg[0] === 'alle' ? alle : arg.length ? arg.map(p => SITE + p) : alle.filter(u => /\/(meldungen|folgen)\//.test(u) || u === SITE + '/').concat(SITE + '/llms.txt');
 for (let i = 0; i < urls.length; i += 10000) {
   const r = await fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' },
     body: JSON.stringify({ host: HOST, key: KEY, keyLocation: SITE + '/' + KEY + '.txt', urlList: urls.slice(i, i + 10000) }) });
