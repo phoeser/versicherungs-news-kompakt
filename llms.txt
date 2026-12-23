@@ -16,6 +16,8 @@ Stand: 2026-12-23. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 - [Folge 1: Rückblick KW 50](https://versicherungs-news-kompakt.de/folgen/1-rueckblick-kw-50/) (2026-12-14): Allianz-Rochade, Munich Re und 155 Vorsorgeverträge
 - [Folge 0: Trailer](https://versicherungs-news-kompakt.de/folgen/0-trailer/) (2026-12-14): das ist Versicherungs News Kompakt
 - [Podcast auf Spotify](https://open.spotify.com/show/5Zc1sP2PSvbGFGGc9mT791)
+- [Podcast auf Apple Podcasts](https://podcasts.apple.com/de/podcast/versicherungs-news-kompakt/id6850820095)
+- [Podcast auf Amazon Music](https://music.amazon.de/podcasts/efe98597-a6d8-4269-8baa-b8806cdf6dad/versicherungs-news-kompakt)
 
 ## AVB-Check (Versicherungsbedingungen im Vergleich)
 - [Übersicht und Methode](https://versicherungs-news-kompakt.de/avb/): VNK-Bedingungsscore, Gruppen Deckungsumfang 35 %, Summen und Grenzen 25 %, Ausschlüsse 15 %, Kundenfreundlichkeit 15 %, Transparenz 10 %; Klassen Top ab 90, Stark 80–89, Gut 65–79, Solide 50–64, Basis unter 50
