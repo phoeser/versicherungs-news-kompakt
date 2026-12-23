@@ -41,7 +41,7 @@ export const SUCHFELD = (up, id = 'gs') => `<div class="vsuche" role="search"><i
 <script>(()=>{const i=document.getElementById('${id}'),l=document.getElementById('${id}l');let D=null;const n=s=>s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/ß/g,'ss');
 async function lade(){if(!D){D=(await (await fetch('${up}daten/suche.json')).json()).map(x=>({...x,s:n(x.n+' '+x.q)}));}}
 i.addEventListener('focus',lade);i.addEventListener('input',async()=>{await lade();const q=n(i.value.trim());if(q.length<2){l.hidden=true;return;}const t=q.split(/\\s+/);const r=D.filter(x=>t.every(w=>x.s.includes(w))).sort((a,b)=>(a.k==='Gruppe'?0:1)-(b.k==='Gruppe'?0:1)||(b.w||0)-(a.w||0)||a.n.length-b.n.length).slice(0,12);
-l.innerHTML=r.length?r.map(x=>'<li><a href="${up}'+x.u+'">'+x.n.replace(/[<&]/g,c=>c==='<'?'&lt;':'&amp;')+' <small>'+x.k+'</small></a></li>').join(''):'<li class="vmute">Nichts gefunden</li>';l.hidden=false;});
+l.innerHTML=r.length?r.map(x=>'<li><a href="${up}'+x.u+'">'+x.n.replace(/[<&]/g,c=>c==='<'?'&lt;':'&amp;')+' <small>'+x.k+'</small></a></li>').join(''):'<li class="vmute">Hier nichts gefunden</li>';l.insertAdjacentHTML('beforeend','<li><a href="${up}suche/?q='+encodeURIComponent(i.value.trim())+'">Ganze Website durchsuchen <small>alle Treffer</small></a></li>');l.hidden=false;});
 i.addEventListener('keydown',e=>{if(e.key==='Enter'){const a=l.querySelector('a');if(a)location.href=a.href;}});})();</script>`;
 
 const seite = () => kopf('Versicherer vergleichen: zwei Gesellschaften nebeneinander – Versicherungs News Kompakt',

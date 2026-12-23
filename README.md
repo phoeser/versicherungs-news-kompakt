@@ -11,6 +11,12 @@ Website zum Podcast von Paul Höser: montags bis freitags die Nachrichten der Ve
 - Derselbe Lauf schreibt `feed.xml` (RSS mit Meldungen und Folgen), `presse/` und die „Klausel der Woche“ auf der Startseite (wechselt montags von selbst).
 - Alles steht als fertiges HTML in der Seite (kein Nachladen per JavaScript), damit Suchmaschinen und KI-Crawler jede Meldung lesen.
 
+## Volltextsuche (/suche/)
+
+- `node tools/build-suche.mjs` liest alle fertigen HTML-Seiten und schreibt `suche/` sowie den Index `daten/suche/` (Titel in `kern.json`, Volltexte in `text-*.json`). Die Suchlogik steht in `tools/suche-client.js` und läuft komplett im Browser.
+- **Der Index wird nach jedem Push auf main automatisch neu gebaut** (`.github/workflows/suchindex.yml`). `daten/suche/` und `suche/` deshalb nicht in Pull Requests mitgeben, außer an der Suche selbst wird gearbeitet. Neue Bereiche der Website in `BEREICHE` ergänzen.
+- Gleichbedeutende Wörter (Auto = Kfz, BU = Berufsunfähigkeit) stehen in `SYN` in `tools/suche-client.js`. Prüfen: `node tools/test-suche.mjs` oder mit eigenen Anfragen `node tools/test-suche.mjs "HUK Drohnen"`.
+
 ## SEO und GEO (Auffindbarkeit in Suchmaschinen und KI-Assistenten)
 
 - Jede erzeugte Seite bekommt über `tools/seite.mjs` Canonical, `og:url`, Twitter-Karte, Vorschaubild `img/og.jpg` (1200×630) und eine BreadcrumbList; Startseite mit WebSite, Organization, PodcastSeries und FAQPage, Folgen als PodcastEpisode mit Transkript, Tarife als FinancialProduct mit Bewertung, Sparten mit FAQPage.

@@ -200,3 +200,16 @@ details.belege .bl{display:block;margin-top:3px}details.belege .an{display:block
 .claim:hover{box-shadow:var(--shadow)}
 /* Handy: Menü passt in eine Zeile, der Hell/Dunkel-Knopf ragt nicht mehr aus dem Bild */
 @media (max-width:420px){nav.links{min-width:0;overflow-x:auto;scrollbar-width:none}nav.links a{padding:6px 5px;white-space:nowrap;font-size:13px}header.top .wrap{gap:4px;padding-left:12px;padding-right:12px}header.top .theme{flex:none}}
+
+/* Suche: Lupe in der Kopfzeile, Suchfeld, Trefferliste */
+.such{text-decoration:none}nav.links+.such{margin-right:-8px}
+.sbox{display:flex;gap:10px;margin:26px 0 0}
+.sbox input{flex:1;min-width:0;font:inherit;font-size:17px;min-height:50px;padding:10px 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.sbox .btn{flex:none}
+.suche h1{margin:34px 0 0}.suche .sbox{margin:18px 0 16px}.suche .flt{margin-bottom:12px}.suche .flt small{color:var(--mute);margin-left:3px}
+.suche #sr{min-height:50vh}.suche h2{font-size:22px;margin:30px 0 12px}.suche .nl+.btn{margin-top:12px}
+.suche .nl h3 a{color:var(--ink);text-decoration:none}.suche .nl h3 a:hover{color:var(--teal);text-decoration:underline}
+.suche .nl article{overflow-wrap:anywhere}.sbsp{padding-top:8px}.sbsp .meta{margin-bottom:12px}
+mark{background:color-mix(in srgb,var(--lime) 28%,transparent);color:inherit;border-radius:3px;padding:0 1px}
+.nl article:target{border-color:var(--lime);box-shadow:0 0 0 1px var(--lime)}.nl article{scroll-margin-top:84px}
+@media (max-width:420px){header.top .wrap{gap:2px;padding-left:10px;padding-right:8px}nav.links a{padding:6px 3px;font-size:12.5px}header.top .theme{width:28px;border-color:transparent}nav.links+.such{margin-right:0}}
