@@ -576,7 +576,48 @@ def lvmr(p):
      "transparenz_verstaendlich": ("mittel", None, None),
     }
 
+ERGOR_SRC = dict(url="https://www.hvs-online.de/inc/products/downloads/1751613751-download.pdf",
+                 dokument="ERGO Rechtsschutz für Privatkunden, Versicherungsbedingungen Smart/Best (Stand 10.2022) + Leistungsübersicht Familien/Paare/Singles (bbbank.de, 10.2021)", stand="2022-10", abgerufen="2026-12-23")
+def ergor(best):
+    L = lambda a, b: b if best else a
+    P = "ERGO RS-Bedingungen"
+    return {
+     "arbeitsrecht": (True, P + " A.2.2", "Lebensbereich Beruf"),
+     "aufhebungsvertrag": (True, P + " A.2.14", "über erweiterte Telefonberatung?"),
+     "sozialrecht_widerspruch": (L(False, True), P + L(" A.2.6", " E.1 1.3.3"), L("nur vor Gericht", None)),
+     "steuerrecht_vorgericht": (L(False, True), P + L(" A.2.5", " E.1 1.3.2"), L("nur vor Gericht", "auch Einspruchsverfahren")),
+     "verwaltungsrecht": (True, P + " A.2.7", L(None, "auch außergerichtlich")),
+     "vorsatz_straf": (True, P + " A.2.9.2", "Rückzahlung bei Verurteilung"),
+     "opferschutz": (True, P + " A.2.12", None),
+     "familie_erbe": (True, P + " A.2.11", "erstes Beratungsgespräch"),
+     "internet": (True, P + " A.2.1", "Online-Reputation, Identitätsmissbrauch"),
+     "urheberrecht": (True, P + " A.2.15", "Beratung einmal je Jahr"),
+     "mediation": (True, P + " A.2.16", "bis 2.000 € je Verfahren"),
+     "weltweit": (True, P + L(" A.6.2", " E.1 1.3.1"), L("bis 1 Jahr Aufenthalt", "bis 2 Jahre Aufenthalt")),
+     "deckungssumme": (L(2000000, 999999999), "Leistungsübersicht", None),
+     "strafkaution": (L(200000, 999999999), "Leistungsübersicht", "Darlehen"),
+     "ausland_summe": (L(100000, 300000), P + L(" A.6.2", " E.1 1.3.1"), None),
+     "selbstbeteiligung": (O, P + " A.5.3.3", "Höhe laut Versicherungsschein"),
+     "wartezeit": (3, P + " A.4.2", None),
+     "baurisiko": (False, P + " A.3.2", "ausgeschlossen"),
+     "kapitalanlage": (False, P + " A.3.3.6", "ausgeschlossen"),
+     "vorvertraglich": (True, P + " A.4.5", "ein Jahr Rückwirkung bleibt unberücksichtigt?"),
+     "kostenminderung": (True, P + " C.1.1.1.4", "nur gesetzliche Schadenminderung"),
+     "scheidung": (False, P + " A.3.3.7", "nur Beratung"),
+     "telefonberatung": (True, P + " A.1, A.2.14", "auch erweiterte Telefonberatung"),
+     "innovationsklausel": (False, P, NG),
+     "wartezeit_verzicht": (True, P + " A.4.7", "bei nahtloser Vorversicherung"),
+     "stichentscheid": (True, P + " C.2.4", None),
+     "sb_rueckstufung": (True, P + " A.5.3.3", "halbiert nach 3, entfällt nach 5 schadenfreien Jahren"),
+     "kuendigungsverzicht": (False, P + " B.7.2", "Kündigung nach 2 Fällen in 12 Monaten"),
+     "transparenz_ein_werk": (True, P, "Smart und Best in einem Werk"),
+     "transparenz_uebersicht": (False, P, "Summen im Versicherungsschein"),
+     "transparenz_verstaendlich": ("gut", P, "Beispiele zu den Leistungsarten"),
+    }
+
 TARIFE = [
+ T(id="ergo-rechtsschutz-smart", gesellschaft="ergo-versicherung", anbieter="ERGO", produkt="Rechtsschutz für Privatkunden", tarif="Smart", stufe="komfort", quelle=ERGOR_SRC, k=ergor(False)),
+ T(id="ergo-rechtsschutz-best", gesellschaft="ergo-versicherung", anbieter="ERGO", produkt="Rechtsschutz für Privatkunden", tarif="Best", stufe="premium", quelle=ERGOR_SRC, k=ergor(True)),
  T(id="huk-rechtsschutz-basis", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Grundschutz", stufe="komfort", quelle=HUK_SRC, k=huk(False)),
  T(id="huk-rechtsschutz-plus", gesellschaft="huk-coburg-rechtsschutzversicherung", anbieter="HUK-COBURG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="mit Rechtsschutz PLUS", stufe="premium", quelle=HUK_SRC, k=huk(True)),
  T(id="arag-rechtsschutz-kompakt", gesellschaft="arag-se", anbieter="ARAG", produkt="Privat-, Berufs- und Verkehrs-Rechtsschutz", tarif="Kompakt", stufe="basis", quelle=ARAG_SRC, k=arag("kompakt")),
