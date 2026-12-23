@@ -13,6 +13,18 @@
  },
  "folgen": [
   {
+   "nr": 7,
+   "slug": "aufsicht-regeln-24-dezember",
+   "datum": "2026-12-24",
+   "dauer_min": 9,
+   "titel": "Aufsicht & Regeln 24. Dezember",
+   "untertitel": "Versicherer schalten Online-Dienste ab, BaFin-Fristen für Quantenschutz, was ab 1. Januar gilt",
+   "text": "Signal Iduna und Axa nehmen über die Feiertage Online-Dienste vom Netz, bei Vaudoise griffen Kriminelle mit KI-Agenten Kundendaten ab. Dazu die BaFin-Fristen für Post-Quanten-Kryptografie, die Prüfpläne der Aufsicht für 2027 und was ab 1. Januar gilt: Altersvorsorgedepot, Pflege, Kinderkrankengeld.",
+   "audio": "audio/folge-07-aufsicht-regeln-24-dezember.mp3",
+   "spotify": "https://open.spotify.com/show/5Zc1sP2PSvbGFGGc9mT791",
+   "skript": "daten/skripte/folge-07.txt"
+  },
+  {
    "nr": 6,
    "slug": "marketing-marke-23-dezember",
    "datum": "2026-12-23",

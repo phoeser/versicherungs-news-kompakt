@@ -13,6 +13,87 @@
  },
  "meldungen": [
   {
+   "datum": "2026-12-23",
+   "rubrik": "cyber",
+   "titel": "Signal Iduna und Axa schalten Online-Dienste über die Feiertage ab",
+   "text": "Bei der Signal Iduna sind Kunden-App, Kundenportal und weitere Online-Dienste vom 22. Dezember bis einschließlich 4. Januar nicht erreichbar, aus Sorge vor Cyberangriffen. Betroffen war der Versicherer nach eigenen Angaben bisher nicht. Auch die Axa nimmt Portale und Apps vom Netz, Ergo und DKV sind wieder online.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-23/ergo-wieder-online-signal-iduna-schaltet-ab-vaudoise-gehackt/",
+   "top": true
+  },
+  {
+   "datum": "2026-12-23",
+   "rubrik": "cyber",
+   "titel": "Vaudoise: Datendiebstahl mithilfe von KI-Agenten",
+   "text": "Beim Schweizer Versicherer Vaudoise haben Kriminelle über eine angebundene Anwendung und mithilfe von KI-Agenten Kundendaten abgegriffen, entdeckt am 10. Dezember. Passwörter sind laut Vaudoise nicht betroffen.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-23/ergo-wieder-online-signal-iduna-schaltet-ab-vaudoise-gehackt/"
+  },
+  {
+   "datum": "2026-12-07",
+   "rubrik": "regulatorik",
+   "titel": "BaFin setzt Fristen für Post-Quanten-Kryptografie",
+   "text": "Finanzunternehmen unter DORA, darunter Versicherer, brauchen bis 30. Juni 2027 einen von der Geschäftsleitung genehmigten Fahrplan für den Umstieg auf quantensichere Verschlüsselung. Kritische Systeme sollen bis Ende 2030 umgestellt sein, alle übrigen bis Ende 2035.",
+   "quelle": "Cash",
+   "url": "https://www.cash-online.de/a/bafin-setzt-finanzbranche-fristen-fuer-post-quanten-kryptografie-732734/"
+  },
+  {
+   "datum": "2026-12-01",
+   "rubrik": "regulatorik",
+   "titel": "BaFin prüft 2027 die Governance ausgewählter Versicherer",
+   "text": "Auf der Jahreskonferenz der Versicherungsaufsicht kündigte Julia Wiens Prüfungen der Unternehmensführung bei ausgewählten Versicherern an. Die Berichtsverordnung BerVersV und die Pensionsfonds-Aufsichtsverordnung sollen schlanker werden.",
+   "quelle": "BaFin",
+   "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Pressemitteilung/2026/pm_2026_12_01_jahreskonferenz_der_versicherungsaufsicht.html"
+  },
+  {
+   "datum": "2026-12-22",
+   "rubrik": "regulatorik",
+   "titel": "Ab 1. Januar: Pflegereform, Kinderkrankengeld, Teilrente",
+   "text": "Wer 2027 neu in Pflegegrad 1 kommt, erhält keinen Entlastungsbetrag mehr. Verhinderungs- und Kurzzeitpflege werden zu einem Überbrückungsbudget von 3.539 Euro. Kinderkrankengeld gibt es nur noch für 10 statt 15 Arbeitstage je Kind und Elternteil.",
+   "quelle": "Cash",
+   "url": "https://www.cash-online.de/a/mindestlohn-pflege-steuerbescheid-was-sich-2027-fuer-verbraucher-aendert-734011/"
+  },
+  {
+   "datum": "2026-12-22",
+   "rubrik": "tarife",
+   "titel": "Altersvorsorgedepot: Versicherer unterbieten die Kostengrenze",
+   "text": "Vor dem Start am 1. Januar zeichnet sich ein Kostenwettbewerb ab. Franke und Bornberg sieht in einer Vorabauswertung deutliche Preisspannen und rät, Kosten nicht isoliert zu betrachten.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/politik-und-regulierung/2026-12-22/altersvorsorgedepot-versicherer-unterbieten-die-kostengrenze/"
+  },
+  {
+   "datum": "2026-12-23",
+   "rubrik": "regulatorik",
+   "titel": "Eiopa und Private Equity: wenig Echo in Deutschland",
+   "text": "Die EU-Aufsicht Eiopa will Finanzinvestoren bei Versicherern strenger beaufsichtigen. In Deutschland sehen Aufsicht, Verbände und Verbraucherschützer wenig akuten Handlungsbedarf.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/23/eiopa-und-die-kritik-an-private-equity-viel-wind-um-nichts/"
+  },
+  {
+   "datum": "2026-12-22",
+   "rubrik": "koepfe",
+   "titel": "Frankfurter Leben: CFO Neumann geht, Wrede übernimmt interimistisch",
+   "text": "Finanzvorstand Bernd Neumann verlässt den Run-off-Spezialisten zum Jahresende. Aufsichtsratschef Christian Wrede wird übergangsweise CEO. Bettina Hoch von Athora soll CFO werden, nach Abschluss des Inhaberkontrollverfahrens voraussichtlich im zweiten Quartal 2027.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/koepfe-und-positionen/2026-12-22/frankfurter-leben-cfo-neumann-geht-wrede-uebernimmt-interimistisch/"
+  },
+  {
+   "datum": "2026-12-22",
+   "rubrik": "makler",
+   "titel": "Attikon: Reinartz wird Vize-Chef, Nilsson kommt als CFO",
+   "text": "Beim Maklerkonsolidierer Attikon wird Mitgründer Dominik Reinartz zum 1. Januar 2027 stellvertretender Vorstandschef. Neuer Finanzvorstand wird Jens Nilsson, zuletzt Group CFO bei d&b audiotechnik.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/koepfe-und-positionen/2026-12-22/attikon-baut-vorstand-um-reinartz-wird-vize-chef-nilsson-kommt-als-cfo/"
+  },
+  {
+   "datum": "2026-12-23",
+   "rubrik": "insurtech",
+   "titel": "Horgby: KI-Agenten brauchen Kontrolle durch das Management",
+   "text": "Je autonomer KI-Agenten in Versicherern arbeiten, desto wichtiger wird ihre Kontrolle, schreibt Per-Johan Horgby in einem Gastbeitrag. Das sei vor allem eine Managementaufgabe.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-23/per-johan-horgby-je-autonomer-agentensysteme-agieren-desto-wichtiger-wird-ihre-kontrolle/"
+  },
+  {
    "datum": "2026-12-21",
    "rubrik": "regulatorik",
    "titel": "BaFin: XBRL-Meldungen für kleine Versicherer",
