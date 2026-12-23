@@ -30,7 +30,7 @@
 <script>function vnkTheme(){var r=document.documentElement,n=(r.getAttribute('data-theme')||'dark')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('vnk-theme',n)}catch(e){}}</script>
 <script>(function(){try{if(location.hostname!=='versicherungs-news-kompakt.de'||navigator.doNotTrack==='1'||/bot|crawl|spider|preview/i.test(navigator.userAgent))return;var u='https://mcp.versicherungs-news-kompakt.de/z',d=JSON.stringify({p:location.pathname,r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:'POST',body:d,keepalive:true})}catch(e){}})()</script>
 <script type="module">
-import { Suche, stellen } from './suche.js?v=c4d84c24';
+import { Suche, stellen } from './suche.js?v=8f333da2';
 const $=i=>document.getElementById(i),q=$('sq'),R=$('sr'),F=$('sf'),S=$('ss'),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const BSP=['HUK-COBURG','Fahrraddiebstahl','grobe Fahrlässigkeit','Altersvorsorgedepot','Combined Ratio','Berufsunfähigkeit'];
 let M=null,art='',mehr=30,laedt=true,fehler=false;const p=new URLSearchParams(location.search);q.value=q.value||p.get('q')||'';art=p.get('art')||'';

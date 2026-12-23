@@ -14,7 +14,7 @@ const SYN = Object.fromEntries(Object.entries({
   haus: ['wohngebäude'], gebäudeversicherung: ['wohngebäude'], krankenhaus: ['stationär'], heilpraktiker: ['naturheil'], reisekranken: ['auslandsreise'], auslandskrankenversicherung: ['auslandsreise'],
   hochwasser: ['überschwemmung', 'elementar'], elementarschaden: ['elementar'], anwalt: ['rechtsschutz'], beerdigung: ['sterbegeld', 'bestattung'], todesfall: ['risikoleben', 'sterbegeld'],
   schadenkostenquote: ['combined ratio'], beschwerdequote: ['beschwerde'], solvenz: ['solvenzquote', 'sfcr'], chef: ['vorstand', 'ceo'], vorstandschef: ['ceo', 'vorstandsvorsitz'], ceo: ['vorstandschef', 'vorstandsvorsitz'],
-  ki: ['künstliche intelligenz'], generationenberatung: ['pflege', 'sterbegeld'],
+  ki: ['künstliche intelligenz'], maklerin: ['makler'], vermittler: ['makler', 'vertreter'], hacker: ['cyber'], hackerangriff: ['cyber'], glasbruch: ['glas'], generationenberatung: ['pflege', 'sterbegeld'],
 }).map(([k, v]) => [norm(k), v.map(norm)]));
 
 // Zerlegt die Eingabe in Begriffe; je Begriff mehrere erlaubte Formen mit Gewicht.
