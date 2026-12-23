@@ -43,10 +43,10 @@ if (!brief.length) brief = order.filter(n => n.top).slice(0, 6);
 
 const PUBLISHER = { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'Versicherungs News Kompakt', url: `${SITE}/`,
   logo: { '@type': 'ImageObject', url: `${SITE}/img/cover.png`, width: 1400, height: 1400 },
-  founder: { '@type': 'Person', name: show.autor }, sameAs: [show.spotify, 'https://github.com/phoeser/versicherungs-news-kompakt'] };
+  founder: { '@type': 'Person', name: show.autor }, sameAs: [show.spotify, show.apple, show.amazon, 'https://github.com/phoeser/versicherungs-news-kompakt'] };
 const SERIE = { '@type': 'PodcastSeries', '@id': `${SITE}/#podcast`, name: show.name, url: `${SITE}/`, inLanguage: 'de-DE',
   description: 'Montags bis freitags die wichtigsten Nachrichten der Versicherungswirtschaft in acht bis zehn Minuten, gesprochen von Paul und Paula.',
-  author: { '@type': 'Person', name: show.autor }, publisher: { '@id': `${SITE}/#org` }, image: `${SITE}/img/cover.png`, sameAs: [show.spotify] };
+  author: { '@type': 'Person', name: show.autor }, publisher: { '@id': `${SITE}/#org` }, image: `${SITE}/img/cover.png`, sameAs: [show.spotify, show.apple, show.amazon] };
 
 // ---------- Bausteine ----------
 const meldungHtml = (n, h = 'h3') => `<article id="m-${n.datum}-${slug(n.titel).slice(0, 40)}" data-c="${esc(n.rubrik)}"><p class="k"><b>${esc(C[n.rubrik])}</b><time datetime="${n.datum}">${esc(kurzDatum(n.datum))}</time></p><${h}>${esc(n.titel)}</${h}><p>${esc(n.text)}</p><a class="q" href="${esc(n.url)}" rel="noopener">Quelle: ${esc(n.quelle)} →</a></article>`;
@@ -79,7 +79,7 @@ const klauselHtml = kw ? `<div class="sec-head" id="klausel"><div><p class="kick
 const k = avb?.kennzahlen;
 const FAQ = [
   ['Was ist Versicherungs News Kompakt?', `Ein Nachrichtenportal und Podcast über die deutsche Versicherungswirtschaft von ${show.autor}. ${show.rhythmus} erscheint eine Folge mit Paul und Paula, dazu stehen hier alle Meldungen mit Link zur Originalquelle, eine Datenbank aller Versicherer in Deutschland und der AVB-Check.`],
-  ['Wann erscheint eine neue Folge?', `${show.rhythmus}. Freitags gibt es den Wochenrückblick mit der Zahl der Woche. Zu hören auf Spotify und direkt auf dieser Website.`],
+  ['Wann erscheint eine neue Folge?', `${show.rhythmus}. Freitags gibt es den Wochenrückblick mit der Zahl der Woche. Zu hören auf Spotify, Apple Podcasts, Amazon Music und direkt auf dieser Website.`],
   ...(k ? [['Was ist der AVB-Check?', `Der AVB-Check vergleicht die Versicherungsbedingungen (AVB) von ${de(k.tarife, 0)} Tarifen aus ${k.sparten} Sparten und ${k.anbieter} Anbietern mit dem VNK-Bedingungsscore von 0 bis 100. Jede Regelung ist mit Fundstelle im Originaldokument belegt (${de(k.regelungen_mit_fundstelle, 0)} Fundstellen). Bewertet werden nur die Bedingungen, nicht Preis oder Service. Nach unserer Recherche ist das die erste offene AVB-Datenbank Deutschlands: kostenlos, unter CC BY 4.0 und per API und MCP-Server abrufbar.`]] : []),
   ...(ges ? [['Welche Daten enthält die Versicherer-Datenbank?', `Steckbriefe für ${ges.gesellschaften.length} Versicherungsunternehmen in Deutschland mit Kennzahlen aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik, Solvenzquoten aus den SFCR-Berichten, ${grp ? grp.versicherer.length + ' Konzernsteckbriefe' : 'Konzernsteckbriefe'}${rl ? ` und ${rl.ranglisten.length} Ranglisten` : ''}. Jede Zahl hat Quelle und Jahr.`]] : []),
   ['Kann ich die Daten weiterverwenden?', `Ja. Alle Daten gibt es offen als JSON (zum Beispiel ${SITE}/daten/avb.json und ${SITE}/daten/gesellschaften.json) und über den MCP-Server ${SITE.replace('https://', 'https://mcp.')}/mcp für KI-Assistenten. Die AVB-Daten stehen unter ${avb?.lizenz?.name || 'CC BY 4.0'}, bitte mit Quellenangabe „Versicherungs News Kompakt“.`],
@@ -114,7 +114,7 @@ ${ld(graph)}
 <main class="wrap"><section class="hero"><div class="cover"><img src="img/cover.jpg" alt="Versicherungs News Kompakt – Podcast-Cover" width="300" height="300" fetchpriority="high"></div>
 <div class="txt"><p class="kicker">Podcast · Montag bis Freitag</p><h1>Die Versicherungswelt <span class="g">kompakt</span></h1>
 <p class="lead">Paul und Paula bringen montags bis freitags um 6:30 Uhr, was in der Versicherungsbranche passiert ist: Personalwechsel, Bilanzen, neue Tarife, Kampagnen und Regulierung. Jede Meldung mit Quelle, in acht bis zehn Minuten.</p>
-<div class="btns"><a class="btn primary" href="${esc(show.spotify)}">▶ Auf Spotify hören</a><a class="btn" href="#meldungen">Aktuelle Meldungen</a></div></div></section>
+<div class="btns"><a class="btn primary" href="${esc(show.spotify)}">▶ Auf Spotify hören</a><a class="btn" href="${esc(show.apple)}" rel="noopener">Apple Podcasts</a><a class="btn" href="${esc(show.amazon)}" rel="noopener">Amazon Music</a><a class="btn" href="#meldungen">Aktuelle Meldungen</a></div></div></section>
 <ul class="stats"><li><a href="#folgen"><b>${eps.length}</b><span>Folgen</span></a></li><li><a href="meldungen/"><b>${meldungen.length}</b><span>Meldungen mit Quelle</span></a></li><li><a href="versicherer/gesellschaften/"><b>${ges ? ges.gesellschaften.length : '–'}</b><span>Versicherer mit Kennzahlen</span></a></li><li><a href="avb/"><b>${k ? de(k.tarife, 0) : '–'}</b><span>Tarife im AVB-Check</span></a></li></ul>
 ${k ? `<a class="claim" href="avb/datenbank/"><span class="claim-k">Neu · kostenlos</span><b>Deutschlands erste offene AVB-Datenbank</b><span>${de(k.tarife, 0)} Tarife aus ${k.sparten} Sparten, ${de(k.erfasste_regelungen, 0)} bewertete Regelungen, jede mit Fundstelle. Frei nutzbar als Website, per API und über den MCP-Server für KI-Assistenten.</span><i>Zur Datenbank →</i></a>` : ''}
 <p class="note">Neue Folge an jedem Werktag um 6:30 Uhr. Stand der Meldungen: ${esc(vollDatum(neueste))}. Jede Meldung mit Link zur Originalquelle.</p>
@@ -171,7 +171,7 @@ ${fuss(1)}${FILTER_JS}
     `<link rel="canonical" href="${SITE}/folgen/">\n${ld({ '@context': 'https://schema.org', ...SERIE, episode: eps.map(f => ({ '@type': 'PodcastEpisode', name: `Folge ${f.nr}: ${f.titel}`, url: `${SITE}/${folgePfad(f)}`, datePublished: f.datum })) })}\n`, '') + `
 <main class="wrap">
 <section class="vhero"><p class="meta crumbs"><a href="../">Start</a> › Folgen</p><p class="kicker">Podcast</p><h1>Alle Folgen</h1>
-<p class="lead">${esc(show.rhythmus)}: die Nachrichten der Versicherungswirtschaft in acht bis zehn Minuten, gesprochen von Paul und Paula. Auch auf <a href="${esc(show.spotify)}">Spotify</a>.</p></section>
+<p class="lead">${esc(show.rhythmus)}: die Nachrichten der Versicherungswirtschaft in acht bis zehn Minuten, gesprochen von Paul und Paula. Auch auf <a href="${esc(show.spotify)}">Spotify</a>, <a href="${esc(show.apple)}">Apple Podcasts</a> und <a href="${esc(show.amazon)}">Amazon Music</a>.</p></section>
 <div class="eps">${eps.map(f => folgeKarte(f, '../')).join('')}</div>
 </main>
 ${fuss(1)}</body></html>
@@ -194,7 +194,7 @@ ${fuss(1)}</body></html>
 <p class="kicker">Podcast · <time datetime="${f.datum}">${esc(vollDatum(f.datum))}</time> · ${f.dauer_min} Min.</p><h1>${esc(name)}</h1>
 <p class="lead">${esc(f.text)}</p>
 <audio controls preload="none" src="../../${esc(f.audio)}" style="width:100%;margin:12px 0"></audio>
-<p class="meta"><a href="${esc(f.spotify)}">Auf Spotify hören</a> · gesprochen von Paul und Paula · ${esc(show.name)}</p></section>
+<p class="meta"><a href="${esc(f.spotify)}">Auf Spotify hören</a> · <a href="${esc(show.apple)}">Apple Podcasts</a> · <a href="${esc(show.amazon)}">Amazon Music</a> · gesprochen von Paul und Paula · ${esc(show.name)}</p></section>
 ${woche.length ? `<h2>Meldungen zu dieser Folge</h2><div class="nl">${woche.map(n => meldungHtml(n, 'h3')).join('\n')}</div>` : ''}
 ${zeilen ? `<h2 id="transkript">Transkript</h2><div class="scard transkript">${zeilen}</div>` : ''}
 </main>
@@ -269,6 +269,8 @@ Stand: ${stand}. Alle Daten frei als JSON und über einen MCP-Server. Bitte ziti
 - [Alle Podcastfolgen](${SITE}/folgen/): Shownotes und Transkripte
 ${eps.slice(0, 10).map(f => `- [Folge ${f.nr}: ${f.titel}](${SITE}/${folgePfad(f)}) (${f.datum}): ${f.untertitel}`).join('\n')}
 - [Podcast auf Spotify](${show.spotify})
+- [Podcast auf Apple Podcasts](${show.apple})
+- [Podcast auf Amazon Music](${show.amazon})
 
 ## AVB-Check (Versicherungsbedingungen im Vergleich)
 - [Übersicht und Methode](${SITE}/avb/): VNK-Bedingungsscore, Gruppen Deckungsumfang 35 %, Summen und Grenzen 25 %, Ausschlüsse 15 %, Kundenfreundlichkeit 15 %, Transparenz 10 %; Klassen Top ab 90, Stark 80–89, Gut 65–79, Solide 50–64, Basis unter 50
