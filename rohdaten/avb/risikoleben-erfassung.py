@@ -332,7 +332,28 @@ def ver():
      kinder_option=(True, P + " § 5", "5.000 € bei Tod eines mitversicherten Kindes"),
      transparenz_ein_werk=(True, None, "ein Bedingungswerk"), transparenz_uebersicht=(False, None, "keine Übersicht"))
 
+ERGOL_SRC = dict(url="https://jahangir-sanaie.ergo.de/content/dam/ergo/pdf/leben/rlv_highlightblatt_premium.pdf.coredownload.pdf",
+                 dokument="ERGO Vorsorge Lebensversicherung AG, Risikolebensversicherung Highlightblätter Grundschutz/Komfort/Premium (9.2025)", stand="2025-09", abgerufen="2026-12-23")
+def ergol(st):
+    P = "ERGO Highlightblatt " + st
+    g, pr = st == "Grundschutz", st == "Premium"
+    return basis(
+     vorgezogene_leistung=(True, P, "Lebenserwartung max. 12 Monate"),
+     nachversicherung_ereignis=(True, P, "Heirat, Geburt, Immobilie u. a."),
+     nachversicherung_ohne_anlass=(True, P, "einmalig"),
+     verlaengerung_ohne_gp=(True, P, "einmalig bis 15 Jahre") if pr else (False, P, "nicht genannt?"),
+     sofortschutz=(True, P, "Unfall zwischen Antrag und Beginn, max. 200.000 €"),
+     nachversicherung_summe=(300000, P, "bei Praxis-/Kanzleigründung?") if pr else NA,
+     raucher_umstellung=(True, P, "Beitragsüberprüfung nach Rauchstopp"),
+     auszahlung_schnell=(False, P, "nicht genannt?") if g else (True, P, "10 % bis 10.000 € gegen Sterbeurkunde, nicht in den ersten 3 Jahren"),
+     beitragsdynamik=(False, P, "Dynamik nur für Leistungen?"),
+     kinder_option=(True, P, "Kinderschutz Plus (Waisenrente)") if pr else (False, P, "nur Nachversicherungsanlass"),
+    )
+
 TARIFE = [
+ T(id="ergo-risikoleben-grundschutz", gesellschaft="ergo-vorsorge-leben", anbieter="ERGO", produkt="Risikolebensversicherung", tarif="Grundschutz", stufe="basis", quelle=ERGOL_SRC, k=ergol("Grundschutz")),
+ T(id="ergo-risikoleben-komfort", gesellschaft="ergo-vorsorge-leben", anbieter="ERGO", produkt="Risikolebensversicherung", tarif="Komfort", stufe="komfort", quelle=ERGOL_SRC, k=ergol("Komfort")),
+ T(id="ergo-risikoleben-premium", gesellschaft="ergo-vorsorge-leben", anbieter="ERGO", produkt="Risikolebensversicherung", tarif="Premium", stufe="premium", quelle=ERGOL_SRC, k=ergol("Premium")),
  T(id="cosmosdirekt-risikoleben-basis", gesellschaft="cosmos-leben", anbieter="CosmosDirekt", produkt="Risikolebensversicherung", tarif="Basis", stufe="basis", quelle=COS_SRC, k=cos("basis")),
  T(id="cosmosdirekt-risikoleben-comfort", gesellschaft="cosmos-leben", anbieter="CosmosDirekt", produkt="Risikolebensversicherung", tarif="Comfort", stufe="komfort", quelle=COS_SRC, k=cos("comfort")),
  T(id="cosmosdirekt-risikoleben-premium", gesellschaft="cosmos-leben", anbieter="CosmosDirekt", produkt="Risikolebensversicherung", tarif="Premium", stufe="premium", quelle=COS_SRC, k=cos("premium")),
