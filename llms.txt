@@ -1,6 +1,6 @@
 # Versicherungs News Kompakt
 
-> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 544 Tarifen in 20 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
+> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 547 Tarifen in 20 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
 
 Stand: 2026-12-24. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
@@ -30,7 +30,7 @@ Stand: 2026-12-24. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 - [Tierhalter-Haftpflicht](https://versicherungs-news-kompakt.de/avb/tierhalter/): 26 Tarife, 29 Kriterien
 - [Kfz](https://versicherungs-news-kompakt.de/avb/kfz/): 30 Tarife, 29 Kriterien
 - [Sterbegeld](https://versicherungs-news-kompakt.de/avb/sterbegeld/): 19 Tarife, 26 Kriterien
-- [Risikoleben](https://versicherungs-news-kompakt.de/avb/risikoleben/): 20 Tarife, 28 Kriterien
+- [Risikoleben](https://versicherungs-news-kompakt.de/avb/risikoleben/): 23 Tarife, 28 Kriterien
 - [Berufsunfähigkeit](https://versicherungs-news-kompakt.de/avb/bu/): 18 Tarife, 33 Kriterien
 - [Zahnzusatz](https://versicherungs-news-kompakt.de/avb/zahn/): 36 Tarife, 26 Kriterien
 - [Krankenhauszusatz](https://versicherungs-news-kompakt.de/avb/stationaer/): 13 Tarife, 27 Kriterien
