@@ -217,3 +217,8 @@ details.vtop .vtab-wrap{border:0;border-radius:0;background:none}
 /* Score-Siegel */
 #sg select{font:inherit;font-size:16px;max-width:100%;padding:8px 10px;margin-top:6px;border:1px solid var(--line);border-radius:10px;background:var(--card2);color:var(--ink)}
 #sg img{max-width:100%;height:auto}
+/* Verwandte Tarife am Ende der Tarifseite */
+.avb-weiter{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:8px 0 6px}
+.avb-weiter h3{font-size:1rem;margin:0 0 8px}
+.avb-weiter ul{margin:0;padding-left:18px}
+.avb-weiter li{margin:4px 0}

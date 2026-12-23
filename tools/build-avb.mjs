@@ -89,7 +89,7 @@ const bar = (p, label) => `<span class="avb-bar" role="img" aria-label="${esc(la
 const HINWEIS = 'Der VNK-Bedingungsscore bewertet nur die Versicherungsbedingungen, nicht Preis, Service oder Finanzstärke. Er ersetzt keine individuelle Beratung. Maßgeblich sind allein die Originalbedingungen des Versicherers.';
 const BETA = 'Beta: Die Rubrik startet mit den ersten Tarifen. Tarife mit Klasse stehen vor den vorläufig bewerteten; deren Score zählt nur die schon erfassten Kriterien und kann sich noch ändern. Werte mit dem Zeichen ⚑ warten noch auf die Zweitprüfung, „noch offen“ heißt: im Bedingungswerk noch nicht gefunden.';
 
-const tarifSeite = (sp, kat, t) => {
+const tarifSeite = (sp, kat, t, tarife = [], alle = []) => {
   const b = t.bewertung, g = GES[t.gesellschaft];
   const titel = `${t.anbieter} ${t.produkt} ${t.tarif}`;
   const besch = `${titel}: VNK-Bedingungsscore ${b.score ?? 'offen'}${b.klasse ? ` (${b.klasse})` : ' (vorläufig)'}. Alle ${kat.kriterien.length} Kriterien mit Fundstelle in den AVB.`;
@@ -116,7 +116,16 @@ ${zeilen}
     ...(b.score != null ? { review: { '@type': 'Review', name: `AVB-Check ${titel}`, reviewBody: kurz, datePublished: t.quelle.abgerufen,
       author: { '@type': 'Organization', name: 'Versicherungs News Kompakt', url: `${SITE}/` },
       reviewRating: { '@type': 'Rating', ratingValue: b.score, bestRating: 100, worstRating: 0, ...(b.klasse ? { ratingExplanation: `Klasse ${b.klasse}` } : {}) } } } : {}) };
-  return kopf(`${titel} – AVB-Check – Versicherungs News Kompakt`, besch, 3, `<link rel="canonical" href="${SITE}/avb/tarif/${t.id}/">\n<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`, 'avb') + `
+  // Verwandte Seiten: Nachbarn in der Rangliste, weitere Tarife des Anbieters (alle Sparten), Fragen aus dem Klausel-Finder.
+  const nachbarn = tarife.filter(x => x.id !== t.id && Math.abs(x.rang - t.rang) <= 3);
+  const gleicherAnbieter = alle.filter(x => x.id !== t.id && x.anbieter === t.anbieter).slice(0, 12);
+  const fragen = klauselFragen().filter(f => f.sparte === sp).slice(0, 6);
+  const tl = x => `<li><a href="../${x.id}/">${esc(x.anbieter)} ${esc(x.tarif)}</a> <span class="vmute">· ${x.sparteName && x.sparte !== sp ? esc(x.sparteName) + ' · ' : ''}${x.bewertung.score ?? '–'}${x.bewertung.klasse ? ' · ' + esc(x.bewertung.klasse) : ''}</span></li>`;
+  const verwandt = (nachbarn.length || gleicherAnbieter.length || fragen.length) ? `<h2 id="weiter">Weiter vergleichen</h2>
+<div class="avb-weiter">${nachbarn.length ? `<div><h3>Ähnlich platziert (${esc(kat.name)})</h3><ul>${nachbarn.map(tl).join('')}</ul></div>` : ''}${gleicherAnbieter.length ? `<div><h3>Weitere Tarife von ${esc(t.anbieter)}</h3><ul>${gleicherAnbieter.map(tl).join('')}</ul></div>` : ''}${fragen.length ? `<div><h3>Häufige Fragen: ${esc(kat.name)}</h3><ul>${fragen.map(f => `<li><a href="../../klauseln/${sp}/${f.slug}/">${esc(f.frage)}</a></li>`).join('')}</ul></div>` : ''}</div>
+<p class="meta"><a href="../../${sp}/">Alle ${t.rang_von} ${esc(kat.name)}-Tarife in der Rangliste →</a></p>` : '';
+  const sTitel = `${titel}: Bedingungen im Check${b.score != null ? ` (${b.score}/100${b.klasse ? ', ' + b.klasse : ''})` : ''}`;
+  return kopf(`${sTitel} – Versicherungs News Kompakt`, b.score == null ? besch : `${titel}: ${b.score} von 100 Punkten im VNK-Bedingungsscore${b.klasse ? ` (${b.klasse})` : ' (vorläufig)'}, Rang ${t.rang} von ${t.rang_von} ${kat.name}-Tarifen. Stärken, Schwächen und alle ${kat.kriterien.length} Kriterien mit Fundstelle in den AVB.`, 3, `<link rel="canonical" href="${SITE}/avb/tarif/${t.id}/">\n<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`, 'avb') + `
 <main class="wrap">
 <section class="vhero">
 <p class="meta crumbs"><a href="../../../">Start</a> › <a href="../../">AVB-Check</a> › <a href="../../${sp}/">${esc(kat.name)}</a> › ${esc(t.tarif)}</p>
@@ -139,6 +148,7 @@ ${t.hinweis ? `<p class="meta">${esc(t.hinweis)}</p>` : ''}
 <h2>Alle Kriterien</h2>
 <p class="meta">${esc(BETA)}</p>
 ${gruppenHtml}
+${verwandt}
 <p class="meta vfoot">Quelle: <a href="${esc(t.quelle.url)}" rel="nofollow">${esc(t.quelle.dokument)}</a>, Bedingungsstand ${esc(t.quelle.stand)}, abgerufen ${esc(t.quelle.abgerufen)}. Fundstellen beziehen sich auf dieses Dokument. ${esc(HINWEIS)} <a href="../../#methode">Methode</a>${b.klasse ? ` · <a href="../../siegel/?t=${t.id}">Score-Siegel für die eigene Website</a>` : ''}</p>
 </main>
 ${fuss(3)}</body></html>
@@ -164,7 +174,9 @@ const spartenSeite = (sp, kat, tarife) => {
   ].filter(Boolean);
   const faqLd = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })}</script>\n`;
   const faqHtml = `<h2 id="fragen">Häufige Fragen</h2>\n${faq.map(([q, a]) => `<details class="scard"><summary><b>${esc(q)}</b></summary><p>${esc(a)}</p></details>`).join('\n')}\n`;
-  return kopf(`${kat.name}: Bedingungen im Vergleich – AVB-Check – Versicherungs News Kompakt`, `${kat.name}-Tarife nach ihren Versicherungsbedingungen bewertet: ${tarife.length} Tarife, ${kat.kriterien.length} Kriterien, jede Regelung mit Fundstelle.`, 2, `<link rel="canonical" href="${SITE}/avb/${sp}/">\n${faqLd}`, 'avb') + `
+  const anb = new Set(tarife.map(t => t.anbieter)).size, jahr = new Date().getFullYear();
+  const spBesch = `Welche ${kat.name} hat die besten Bedingungen? ${tarife.length} Tarife von ${anb} Anbietern im Vergleich nach ${kat.kriterien.length} Kriterien${besten[0] ? `, vorn: ${besten[0].anbieter} ${besten[0].tarif} (${besten[0].bewertung.score}/100)` : ''}. Jede Regelung mit Fundstelle in den AVB.`;
+  return kopf(`${kat.name} Vergleich ${jahr}: ${tarife.length} Tarife nach Bedingungen bewertet – Versicherungs News Kompakt`, spBesch, 2, `<link rel="canonical" href="${SITE}/avb/${sp}/">\n${faqLd}`, 'avb') + `
 <main class="wrap">
 <section class="vhero">
 <p class="meta crumbs"><a href="../../">Start</a> › <a href="../">AVB-Check</a> › ${esc(kat.name)}</p>
@@ -542,6 +554,7 @@ ${fuss(2)}</body></html>
 // ---------- Lauf ----------
 const daten = { titel: 'AVB-Check – VNK-Bedingungsscore', stand: null, hinweis: HINWEIS, methode: `${SITE}/avb/#methode`, sparten: [] };
 if (existsSync(ROOT + 'avb')) rmSync(ROOT + 'avb', { recursive: true });
+const TARIFSEITEN = [];
 for (const sp of SPARTEN) {
   const kat = lies(`daten/avb/kriterien-${sp}.json`);
   const T = lies(`daten/avb/tarife-${sp}.json`);
@@ -560,9 +573,11 @@ for (const sp of SPARTEN) {
   daten.sparten.push({ id: sp, name: kat.name, katalog_version: kat.version, beschreibung: kat.beschreibung, gruppen: kat.gruppen, klassen: kat.klassen, regeln: kat.regeln, kriterien: kat.kriterien, seite: `${SITE}/avb/${sp}/`, tarife });
   schreib(`avb/${sp}/index.html`, spartenSeite(sp, kat, tarife));
   schreib(`avb/${sp}/vergleich/index.html`, vergleichSeite(sp, kat));
-  for (const t of tarife) schreib(`avb/tarif/${t.id}/index.html`, tarifSeite(sp, kat, t));
+  for (const t of tarife) TARIFSEITEN.push([sp, kat, t, tarife]); // geschrieben nach der Schleife, damit Querverweise über alle Sparten gehen
   console.log(`${kat.name}: ${tarife.length} Tarife`, tarife.map(t => `${t.id}=${t.bewertung.score}${t.bewertung.klasse ? '/' + t.bewertung.klasse : ''} (${t.bewertung.abdeckung}%)`).join(', '));
 }
+{ const alle = TARIFSEITEN.map(x => ({ ...x[2], sparteName: x[1].name }));
+  for (const [sp, kat, t, tarife] of TARIFSEITEN) schreib(`avb/tarif/${t.id}/index.html`, tarifSeite(sp, kat, t, tarife, alle)); }
 daten.anbieter = anbieterScores(daten);
 daten.anbieter_methode = ANB_METHODE;
 daten.kennzahlen = kennzahlen(daten);
