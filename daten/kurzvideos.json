@@ -96,6 +96,22 @@
    "bis": 22,
    "hook": "Pflegegrad 1: Entlastungsbetrag fällt für Neue weg",
    "unterzeile": "Was sich 2027 in der Pflege ändert"
+  },
+  {
+   "id": "f08-altersvorsorgedepot-start",
+   "folge": 8,
+   "von": 11,
+   "bis": 12,
+   "hook": "Altersvorsorgedepot: bis zu 540 Euro Förderung",
+   "unterzeile": "Start am 1. Januar, Kostendeckel bei 1 Prozent"
+  },
+  {
+   "id": "f08-zahl-der-woche",
+   "folge": 8,
+   "von": 21,
+   "bis": 23,
+   "hook": "Zahl der Woche: 79,7 Prozent Combined Ratio",
+   "unterzeile": "Bestwert der Top 20 in der Kfz-Haftpflicht 2025"
   }
  ]
 }
