@@ -13,6 +13,31 @@
  },
  "meldungen": [
   {
+   "datum": "2026-12-24",
+   "rubrik": "cyber",
+   "titel": "Auch R+V und Zurich schränken digitale Dienste ein",
+   "text": "Nach der Signal Iduna kündigen auch R+V und Zurich Deutschland Einschränkungen bei digitalen Diensten über die Feiertage an. Laut einer Umfrage des Magazins bleibt der Großteil der Versicherer aber regulär online.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-24/auch-rv-und-zurich-schraenken-digitale-dienste-ein-doch-der-grossteil-der-branche-bleibt-online/",
+   "top": true
+  },
+  {
+   "datum": "2026-12-23",
+   "rubrik": "cyber",
+   "titel": "Zurich: Kundenportal und digitale Schadenmeldung zeitweise offline",
+   "text": "Zurich Deutschland nimmt Kundenportal und digitale Schadenmeldung an Weihnachten und zum Jahreswechsel jeweils mehrere Tage vom Netz. Ein Sprecher spricht von einer Vorsichtsmaßnahme.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/23/wegen-cybergefahr-schraenkt-auch-zurich-online-services-ein/"
+  },
+  {
+   "datum": "2026-12-23",
+   "rubrik": "koepfe",
+   "titel": "DFV-Gründer Stefan Knoll verlässt den Vorstand",
+   "text": "Knoll scheidet zum 31. Dezember aus dem Vorstand der Deutschen Familienversicherung aus, ein Nachfolger steht noch nicht fest. Mit 19,57 Prozent der Aktien will er wesentlicher Aktionär bleiben.",
+   "quelle": "Börsen-Zeitung",
+   "url": "https://www.boersen-zeitung.de/personen/knoll-geht-die-nachfolge-bleibt-offen"
+  },
+  {
    "datum": "2026-12-23",
    "rubrik": "cyber",
    "titel": "Signal Iduna und Axa schalten Online-Dienste über die Feiertage ab",

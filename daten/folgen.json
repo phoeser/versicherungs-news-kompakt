@@ -13,6 +13,18 @@
  },
  "folgen": [
   {
+   "nr": 8,
+   "slug": "wochenrueckblick-kw-52",
+   "datum": "2026-12-25",
+   "dauer_min": 9,
+   "titel": "Wochenrückblick KW 52",
+   "untertitel": "Versicherer gehen offline, Endspurt beim Altersvorsorgedepot, Provinzial und VKB bündeln Leben",
+   "text": "Nach Signal Iduna und Axa schränken auch Zurich und R+V über die Feiertage Online-Dienste ein. Dazu der Wettbewerb um das Altersvorsorgedepot, der gemeinsame Lebensversicherer von Provinzial und Versicherungskammer Bayern und die Zahl der Woche: 79,7 Prozent Combined Ratio in der Kfz-Haftpflicht.",
+   "audio": "audio/folge-08-wochenrueckblick-kw-52.mp3",
+   "spotify": "https://open.spotify.com/show/5Zc1sP2PSvbGFGGc9mT791",
+   "skript": "daten/skripte/folge-08.txt"
+  },
+  {
    "nr": 7,
    "slug": "aufsicht-regeln-24-dezember",
    "datum": "2026-12-24",

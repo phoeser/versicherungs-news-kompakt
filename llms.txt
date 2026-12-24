@@ -2,12 +2,13 @@
 
 > Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 547 Tarifen in 20 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
 
-Stand: 2026-12-24. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
+Stand: 2026-12-25. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
 ## Nachrichten und Podcast
 - [Startseite mit aktuellen Meldungen](https://versicherungs-news-kompakt.de/): Briefing der Woche, Meldungen der letzten 14 Tage
-- [Nachrichtenarchiv](https://versicherungs-news-kompakt.de/meldungen/): alle 87 Meldungen, jede mit Link zur Originalquelle
+- [Nachrichtenarchiv](https://versicherungs-news-kompakt.de/meldungen/): alle 90 Meldungen, jede mit Link zur Originalquelle
 - [Alle Podcastfolgen](https://versicherungs-news-kompakt.de/folgen/): Shownotes und Transkripte
+- [Folge 8: Wochenrückblick KW 52](https://versicherungs-news-kompakt.de/folgen/8-wochenrueckblick-kw-52/) (2026-12-25): Versicherer gehen offline, Endspurt beim Altersvorsorgedepot, Provinzial und VKB bündeln Leben
 - [Folge 7: Aufsicht & Regeln 24. Dezember](https://versicherungs-news-kompakt.de/folgen/7-aufsicht-regeln-24-dezember/) (2026-12-24): Versicherer schalten Online-Dienste ab, BaFin-Fristen für Quantenschutz, was ab 1. Januar gilt
 - [Folge 6: Marketing & Marke 23. Dezember](https://versicherungs-news-kompakt.de/folgen/6-marketing-marke-23-dezember/) (2026-12-23): Versicherer im Mystery-Shopping, Barmer und Agila werben, Trade Republic wird Versicherer
 - [Folge 5: Produkte & Tarife 22. Dezember](https://versicherungs-news-kompakt.de/folgen/5-produkte-tarife-22-dezember/) (2026-12-22): Endspurt beim Altersvorsorgedepot, Kranken-Werte 2027, Progressive kauft Fetch
