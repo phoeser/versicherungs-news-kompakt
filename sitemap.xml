@@ -16,6 +16,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/bu/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/check/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/cyber/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/berater/dd/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/fahrrad/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/gf/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/hausrat/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -45,6 +46,8 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/cyber/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/cyber/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/datenbank/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/dd/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/dd/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/fahrrad/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/fahrrad/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/gf/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
@@ -541,6 +544,8 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/neodigital-phv-neo-l/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/neodigital-phv-neo-m/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/neodigital-phv-neo-s/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/nuernberger-dread-disease-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/nuernberger-dread-disease-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/nuernberger-gf-kompakt/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/nuernberger-phv-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/nuernberger-phv-kompakt/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -603,6 +608,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/sv-unfall-basis/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/sv-unfall-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/sv-unfall-top/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/swiss-life-schwere-krankheiten-option/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/swisslife-bu/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/swisslife-gf-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/swisslife-gf-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
