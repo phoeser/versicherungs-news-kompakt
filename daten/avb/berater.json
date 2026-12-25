@@ -155,6 +155,12 @@
    {"frage": "Wie hoch sind die Tierarztkosten, die Sie im Jahr höchstens selbst tragen könnten?", "warum": "Jahreshöchstleistung und GOT-Satz entscheiden, wie viel einer teuren Behandlung erstattet wird.", "kriterien": ["jahreshoechstleistung", "got_satz", "selbstbeteiligung"]},
    {"frage": "Hat Ihr Tier eine Rasse mit bekannten Erbkrankheiten oder eine chronische Erkrankung?", "warum": "Angeborene und chronische Erkrankungen sind häufig ausgeschlossen oder begrenzt.", "kriterien": ["erbkrankheiten", "chronisch", "keine_sonderwartezeit"]},
    {"frage": "Soll der Schutz bis ins hohe Alter laufen, ohne Kündigung nach Schäden?", "warum": "Kündigungsverzicht und lebenslanger Schutz sichern ältere Tiere ab.", "kriterien": ["kein_kuendigungsrecht_schaden", "lebenslang", "keine_altersminderung"]}
+  ],
+  "hug": [
+   {"frage": "Hat das Haus einen Heizöltank oder eine Photovoltaikanlage auf dem Dach?", "warum": "Gewässerschaden-Anlagenrisiko und PV-Einspeisung sind oft nur bis zu bestimmten Litern bzw. kWp mitversichert.", "kriterien": ["gewaesserschaden", "tank_liter", "photovoltaik", "pv_kwp"]},
+   {"frage": "Sind Umbauten, Sanierungen oder ein Anbau geplant?", "warum": "Bauarbeiten sind nur bis zu einer Bausumme mitversichert, darüber braucht es eine eigene Bauherren-Haftpflicht.", "kriterien": ["bauherren", "bausumme"]},
+   {"frage": "Wer kümmert sich um Winterdienst und Hausmeisterarbeiten, und ist das Objekt Teil einer Eigentümergemeinschaft?", "warum": "Beauftragte Personen, Streupflicht und WEG-Konstellationen sind nicht in jedem Tarif eingeschlossen.", "kriterien": ["personal", "winterdienst", "weg"]},
+   {"frage": "Wie hoch soll die Deckungssumme sein, und sind Ihnen Garantien gegenüber dem Markt wichtig?", "warum": "Deckungssumme, Innovations- und Besserstellungsgarantie unterscheiden die Tarife stark.", "kriterien": ["deckungssumme", "innovationsklausel", "besserstellung", "leistungsgarantie_gdv"]}
   ]
  }
 }

@@ -1,0 +1,386 @@
+{
+ "id": "hug",
+ "name": "Haus- und Grundbesitzer-Haftpflicht",
+ "katalog_version": "2026-12-25 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die private Haus- und Grundbesitzer-Haftpflichtversicherung (vermietetes oder nicht selbst bewohntes Wohngebäude bzw. unbebautes Grundstück). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Tarif im Standard. Bei wählbarer Deckungssumme zählt die höchste, bei wählbarer Selbstbeteiligung die niedrigste.",
+  "Bauherren-Haftpflicht für größere Neubauten ist eine eigene Sparte im AVB-Check."
+ ],
+ "kriterien": [
+  {
+   "id": "bauherren",
+   "gruppe": "umfang",
+   "frage": "Bauarbeiten am Objekt (Bauherrenrisiko) bis zu einer Bausumme mitversichert",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "gewaesserschaden",
+   "gruppe": "umfang",
+   "frage": "Gewässerschaden-Anlagenrisiko (z. B. Heizöltank) ohne separaten Vertrag mitversichert",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "allmaehlichkeit",
+   "gruppe": "umfang",
+   "frage": "Allmählichkeitsschäden (z. B. durch Feuchtigkeit, Gase, Niederschläge) versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "mietsach",
+   "gruppe": "umfang",
+   "frage": "Schäden an gemieteten, geliehenen oder geleasten fremden Sachen versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "photovoltaik",
+   "gruppe": "umfang",
+   "frage": "Photovoltaik- und Solaranlagen einschließlich Einspeisung ins Netz mitversichert",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "personal",
+   "gruppe": "umfang",
+   "frage": "Mit Verwaltung, Reinigung und Pflege beauftragte Personen (Hausmeister, Verwalter) mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "winterdienst",
+   "gruppe": "umfang",
+   "frage": "Streu- und Räumpflicht (Winterdienst) auf Gehwegen mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "vermoegensschaeden",
+   "gruppe": "umfang",
+   "frage": "Reine Vermögensschäden mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "forderungsausfall",
+   "gruppe": "umfang",
+   "frage": "Forderungsausfalldeckung, wenn ein Schädiger nicht zahlen kann",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "weg",
+   "gruppe": "umfang",
+   "frage": "Wohnungseigentümergemeinschaft und Ansprüche der Eigentümer untereinander mitversichert",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "deckungssumme",
+   "gruppe": "summen",
+   "frage": "Pauschale Deckungssumme für Personen- und Sachschäden (Mio. €)",
+   "typ": "zahl",
+   "einheit": "Mio. €",
+   "gewicht": 6,
+   "schwellen": [
+    {
+     "ab": 50,
+     "punkte": 100
+    },
+    {
+     "ab": 20,
+     "punkte": 80
+    },
+    {
+     "ab": 15,
+     "punkte": 70
+    },
+    {
+     "ab": 10,
+     "punkte": 60
+    },
+    {
+     "ab": 5,
+     "punkte": 30
+    },
+    {
+     "ab": 1,
+     "punkte": 10
+    }
+   ],
+   "mindest": {
+    "ab": 10,
+    "text": "mindestens 10 Mio. € pauschal"
+   }
+  },
+  {
+   "id": "bausumme",
+   "gruppe": "summen",
+   "frage": "Höchste mitversicherte Bausumme je Bauvorhaben",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 500000,
+     "punkte": 100
+    },
+    {
+     "ab": 250000,
+     "punkte": 80
+    },
+    {
+     "ab": 200000,
+     "punkte": 70
+    },
+    {
+     "ab": 100000,
+     "punkte": 50
+    },
+    {
+     "ab": 50000,
+     "punkte": 30
+    },
+    {
+     "ab": 1,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "tank_liter",
+   "gruppe": "summen",
+   "frage": "Mitversichertes Fassungsvermögen für Heizöl- und Kleinbehälter (Liter gesamt)",
+   "typ": "zahl",
+   "einheit": "Liter",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 10000,
+     "punkte": 100
+    },
+    {
+     "ab": 5000,
+     "punkte": 70
+    },
+    {
+     "ab": 1000,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "pv_kwp",
+   "gruppe": "summen",
+   "frage": "Höchstleistung mitversicherter Photovoltaikanlagen (kWp, 999 = ohne Grenze)",
+   "typ": "zahl",
+   "einheit": "kWp",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 999,
+     "punkte": 100
+    },
+    {
+     "ab": 30,
+     "punkte": 80
+    },
+    {
+     "ab": 20,
+     "punkte": 60
+    },
+    {
+     "ab": 10,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "selbstbeteiligung",
+   "gruppe": "summen",
+   "frage": "Selbstbeteiligung je Schaden in der Standardvariante",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 150,
+     "punkte": 70
+    },
+    {
+     "bis": 250,
+     "punkte": 40
+    },
+    {
+     "bis": 500,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "ausland",
+   "gruppe": "ausschluesse",
+   "frage": "Versicherungsschutz für Schäden im Ausland bzw. für Objekte im EU-Ausland",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "umwelt",
+   "gruppe": "ausschluesse",
+   "frage": "Umweltschäden nach dem Umweltschadensgesetz (USchadG) mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "baeume",
+   "gruppe": "ausschluesse",
+   "frage": "Schäden durch umstürzende Bäume oder herabfallende Äste ausdrücklich ohne Einschränkung versichert",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "innovationsklausel",
+   "gruppe": "kunde",
+   "frage": "Künftige beitragsfreie Leistungsverbesserungen gelten automatisch (Innovationsklausel)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "besserstellung",
+   "gruppe": "kunde",
+   "frage": "Best-Leistungs- bzw. Besserstellungsgarantie gegenüber anderen Anbietern oder dem Vorversicherer",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "leistungsgarantie_gdv",
+   "gruppe": "kunde",
+   "frage": "Garantie, nicht schlechter zu stehen als nach den GDV-Musterbedingungen",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "kuendigungsverzicht",
+   "gruppe": "kunde",
+   "frage": "Verzicht auf Kündigung durch den Versicherer nach einem Schaden",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "vorsorge",
+   "gruppe": "kunde",
+   "frage": "Vorsorgeversicherung für neu hinzukommende Risiken (z. B. weiteres Objekt)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}

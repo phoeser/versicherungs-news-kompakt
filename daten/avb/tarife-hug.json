@@ -1,0 +1,549 @@
+{
+ "sparte": "hug",
+ "stand": "2026-12-25",
+ "tarife": [
+  {
+   "id": "bayerische-hug",
+   "gesellschaft": "die-bayerische-allgemeine-versicherung",
+   "anbieter": "die Bayerische",
+   "produkt": "Haus- und Grundbesitzerhaftpflicht",
+   "tarif": "BBR HuG 2025",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:62fde983-865f-4732-abb3-df62daa41b0e/299304_avb_bbr_haus-und-grundbesitzerhaftpflicht_2025_bf.pdf",
+    "dokument": "die Bayerische AVB BBR Haus- und Grundbesitzerhaftpflicht 2025 (299304, Stand 06/2025)",
+    "stand": "2025-06",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "hug",
+   "kriterien": {
+    "bauherren": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 A 6.3",
+     "hinweis": "Bausumme bis 200.000 €, Eigenleistung bis 100.000 €"
+    },
+    "gewaesserschaden": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 B 1.1",
+     "hinweis": "Tanks bis 10.000 l/kg"
+    },
+    "allmaehlichkeit": {
+     "wert": false,
+     "fundstelle": "Bayerische AVB BBR HuG 2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mietsach": {
+     "wert": false,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 A 8.5",
+     "hinweis": "gemietete, geleaste, geliehene Sachen ausgeschlossen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 A 6.2",
+     "hinweis": "PV, Solar, Wind inkl. Einspeisung"
+    },
+    "personal": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 A 2.1"
+    },
+    "winterdienst": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 A 6.1",
+     "hinweis": "Streuen und Schneeräumen"
+    },
+    "vermoegensschaeden": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 A 7",
+     "hinweis": "bis 25 Mio. €"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 A 6.10",
+     "pruefen": true,
+     "hinweis": "nur bei bestehender Gebäudeversicherung Feuer/Leitungswasser"
+    },
+    "weg": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 A 2.2",
+     "hinweis": "WEG-Verwalter und Wohnungseigentümer"
+    },
+    "deckungssumme": {
+     "wert": 25,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 A 5.1",
+     "hinweis": "max. 15 Mio. € je Person"
+    },
+    "bausumme": {
+     "wert": 200000,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 A 6.3"
+    },
+    "tank_liter": {
+     "wert": 10000,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 B 1.1"
+    },
+    "pv_kwp": {
+     "wert": 999,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 A 6.2",
+     "hinweis": "keine kWp-Grenze genannt"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 A 5.3",
+     "hinweis": "nur falls vereinbart"
+    },
+    "ausland": {
+     "wert": false,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 A 6.8",
+     "hinweis": "nur Schäden, die vom Grundstück im Inland ausgehen"
+    },
+    "umwelt": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 B 2.2",
+     "pruefen": true,
+     "hinweis": "EU-Umwelthaftung"
+    },
+    "baeume": {
+     "wert": false,
+     "fundstelle": "Bayerische AVB BBR HuG 2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 D 2",
+     "hinweis": "Innovationsgarantie"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 D 3",
+     "hinweis": "Best-Leistungs-Garantie"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 D 1"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Bayerische AVB BBR HuG 2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB BBR HuG 2025 A 9"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB BBR HuG 2025",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Bayerische AVB BBR HuG 2025",
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vpv-hug",
+   "gesellschaft": "vpv-allgemeine-versicherung",
+   "anbieter": "VPV",
+   "produkt": "Haus- und Grundbesitzerhaftpflicht",
+   "tarif": "Standard",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.vpv.de/media/content/produkte/dokumente/recht-und-haftpflicht/haus-und-grundbesitzerhaftpflicht/haus-und-grund-bauherren-photovoltaik-gewaesserschadenhaftpflicht-bedingungen-7447-1024.pdf",
+    "dokument": "VPV Bedingungen Haus- und Grund-, Bauherren-, Photovoltaik- und Gewässerschadenhaftpflicht (7447, Stand 06.2026)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "hug",
+   "kriterien": {
+    "bauherren": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.2",
+     "hinweis": "bis 100.000 €"
+    },
+    "gewaesserschaden": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A3 Ziff. 1.1",
+     "hinweis": "Kleingebinde 50 l, gesamt 500 l"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.5.2"
+    },
+    "mietsach": {
+     "wert": false,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 7.5",
+     "hinweis": "gemietete Sachen ausgeschlossen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.9",
+     "hinweis": "bis 20 kWp bzw. 150 m²"
+    },
+    "personal": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 2.1.1"
+    },
+    "winterdienst": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.1"
+    },
+    "vermoegensschaeden": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.8",
+     "hinweis": "inkl. Datenschutzverstöße"
+    },
+    "forderungsausfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weg": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "bausumme": {
+     "wert": 100000,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.2"
+    },
+    "tank_liter": {
+     "wert": 500,
+     "fundstelle": "VPV Bedingungen HuG 7447 A3 Ziff. 1.1"
+    },
+    "pv_kwp": {
+     "wert": 20,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.9"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 5.4",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "ausland": {
+     "wert": false,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.7",
+     "hinweis": "nur vom Inland ausgehende Schäden"
+    },
+    "umwelt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "baeume": {
+     "wert": false,
+     "fundstelle": "VPV Bedingungen HuG 7447",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 11",
+     "hinweis": "nur Exklusiv"
+    },
+    "besserstellung": {
+     "wert": false,
+     "fundstelle": "VPV Bedingungen HuG 7447",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 10"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VPV Bedingungen HuG 7447",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 9.1"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447",
+     "hinweis": "HuG, Bauherren, PV und Gewässer in einem Werk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "VPV Bedingungen HuG 7447",
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vpv-hug-exklusiv",
+   "gesellschaft": "vpv-allgemeine-versicherung",
+   "anbieter": "VPV",
+   "produkt": "Haus- und Grundbesitzerhaftpflicht",
+   "tarif": "Exklusiv",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.vpv.de/media/content/produkte/dokumente/recht-und-haftpflicht/haus-und-grundbesitzerhaftpflicht/haus-und-grund-bauherren-photovoltaik-gewaesserschadenhaftpflicht-bedingungen-7447-1024.pdf",
+    "dokument": "VPV Bedingungen Haus- und Grund-, Bauherren-, Photovoltaik- und Gewässerschadenhaftpflicht (7447, Stand 06.2026)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "hug",
+   "kriterien": {
+    "bauherren": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.2",
+     "hinweis": "bis 250.000 €"
+    },
+    "gewaesserschaden": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A3 Ziff. 1.1",
+     "hinweis": "Kleingebinde 100 l, gesamt 1.000 l"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.5.2"
+    },
+    "mietsach": {
+     "wert": false,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 7.5",
+     "hinweis": "gemietete Sachen ausgeschlossen"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.9",
+     "hinweis": "bis 20 kWp bzw. 150 m²"
+    },
+    "personal": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 2.1.1"
+    },
+    "winterdienst": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.1"
+    },
+    "vermoegensschaeden": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.8",
+     "hinweis": "inkl. Datenschutzverstöße"
+    },
+    "forderungsausfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weg": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "bausumme": {
+     "wert": 250000,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.2"
+    },
+    "tank_liter": {
+     "wert": 1000,
+     "fundstelle": "VPV Bedingungen HuG 7447 A3 Ziff. 1.1"
+    },
+    "pv_kwp": {
+     "wert": 20,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.9"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 5.4",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "ausland": {
+     "wert": false,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 6.7",
+     "hinweis": "nur vom Inland ausgehende Schäden"
+    },
+    "umwelt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "baeume": {
+     "wert": false,
+     "fundstelle": "VPV Bedingungen HuG 7447",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 11"
+    },
+    "besserstellung": {
+     "wert": false,
+     "fundstelle": "VPV Bedingungen HuG 7447",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 10"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VPV Bedingungen HuG 7447",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447 A1 Ziff. 9.1"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "VPV Bedingungen HuG 7447",
+     "hinweis": "HuG, Bauherren, PV und Gewässer in einem Werk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "VPV Bedingungen HuG 7447",
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vhv-hug-klassik-garant",
+   "gesellschaft": "vhv-allgemeine-versicherung",
+   "anbieter": "VHV",
+   "produkt": "Haus- und Grundbesitzer-Haftpflicht",
+   "tarif": "KLASSIK-GARANT",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vhv.de/ds/102.0005.73.pdf",
+    "dokument": "VHV Verbraucherinformation Haus- und Grundbesitzer-Haftpflicht KLASSIK-GARANT (AVB HuG KLASSIK-GARANT 2024, HVG 0924 PC, Stand 06/2026)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "hug",
+   "kriterien": {
+    "bauherren": {
+     "wert": true,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A1-6.2",
+     "hinweis": "Bausumme bis 100.000 €"
+    },
+    "gewaesserschaden": {
+     "wert": true,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A1-6.1 f, A2-2",
+     "hinweis": "Heizöltanks bis 10.000 l"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A1-6.5 c"
+    },
+    "mietsach": {
+     "wert": true,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A1-6.9",
+     "hinweis": "bis zur Versicherungssumme ohne SB"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A1-6.1 d",
+     "hinweis": "inkl. Balkonkraftwerke"
+    },
+    "personal": {
+     "wert": true,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A1-2.1.1.1"
+    },
+    "winterdienst": {
+     "wert": true,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A1-6.1 a"
+    },
+    "vermoegensschaeden": {
+     "wert": true,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A1-6.8"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A3",
+     "hinweis": "auch bei Vorsatz des Schädigers"
+    },
+    "weg": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 50,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A1-5.1",
+     "hinweis": "30 oder 50 Mio. €, max. 15 Mio. € je Person"
+    },
+    "bausumme": {
+     "wert": 100000,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A1-6.2"
+    },
+    "tank_liter": {
+     "wert": 10000,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A2-2"
+    },
+    "pv_kwp": {
+     "wert": 999,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A1-6.1 d",
+     "hinweis": "keine kWp-Grenze genannt"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A1-5.4",
+     "hinweis": "nur falls vereinbart"
+    },
+    "ausland": {
+     "wert": false,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A1-6.7",
+     "hinweis": "nur vom Inland ausgehende Schäden"
+    },
+    "umwelt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "baeume": {
+     "wert": false,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 Präambel",
+     "hinweis": "Leistungs-Update-Garantie"
+    },
+    "besserstellung": {
+     "wert": false,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": true,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 Präambel",
+     "hinweis": "GDV-Musterbedingungen 2020"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 B2-2",
+     "hinweis": "Kündigung nach Schaden möglich"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024 A1-9"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024",
+     "hinweis": "Verbraucherinformation mit AVB"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "VHV AVB HuG KLASSIK-GARANT 2024",
+     "hinweis": "Produktübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
