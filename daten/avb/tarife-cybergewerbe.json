@@ -468,6 +468,234 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "vhv-cyberprotect",
+   "gesellschaft": "vhv-allgemeine-versicherung",
+   "anbieter": "VHV",
+   "produkt": "CYBERPROTECT",
+   "tarif": "01/2026",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vhv.de/ds/400.0031.74.pdf",
+    "dokument": "VHV CYBERPROTECT, Produktinformation 400.0031.74 (01.2026)",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "cybergewerbe",
+   "kriterien": {
+    "betriebsunterbrechung": {
+     "wert": true,
+     "fundstelle": "VHV 400.0031.74"
+    },
+    "datenwiederherstellung": {
+     "wert": true,
+     "fundstelle": "VHV 400.0031.74"
+    },
+    "forensik": {
+     "wert": true,
+     "fundstelle": "VHV 400.0031.74"
+    },
+    "krisenhotline": {
+     "wert": true,
+     "fundstelle": "VHV 400.0031.74",
+     "hinweis": "365 Tage, rund um die Uhr"
+    },
+    "erpressung": {
+     "wert": true,
+     "fundstelle": "VHV 400.0031.74",
+     "hinweis": "inkl. Ransomware"
+    },
+    "haftpflicht": {
+     "wert": true,
+     "fundstelle": "VHV 400.0031.74"
+    },
+    "vertrauensschaden": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zahlungsbetrug": {
+     "wert": false,
+     "fundstelle": "VHV 400.0031.74",
+     "hinweis": "Baustein Cyberbetrug"
+    },
+    "benachrichtigung_pr": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "bussgelder": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "hardware": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "bedienfehler": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "cloudausfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zeitlicher_selbstbehalt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_it_mindeststandards": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "praevention": {
+     "wert": true,
+     "fundstelle": "VHV 400.0031.74",
+     "hinweis": "Cyber-Fuchs-Schulung"
+    },
+    "rueckwaerts": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachmeldefrist": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "VHV 400.0031.74",
+     "hinweis": "Produktinformation"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wuerttembergische-cyber-unternehmen",
+   "gesellschaft": "wurttembergische-versicherung",
+   "anbieter": "Württembergische",
+   "produkt": "Cyber-Versicherung für Unternehmen",
+   "tarif": "Standard",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/geschaeftskunden/cyber-versicherung",
+    "dokument": "Württembergische Cyber-Versicherung für Unternehmen, Produktseite",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "cybergewerbe",
+   "kriterien": {
+    "betriebsunterbrechung": {
+     "wert": true,
+     "fundstelle": "Württembergische Produktseite Cyber",
+     "hinweis": "Baustein Eigenschaden"
+    },
+    "datenwiederherstellung": {
+     "wert": true,
+     "fundstelle": "Württembergische Produktseite Cyber"
+    },
+    "forensik": {
+     "wert": true,
+     "fundstelle": "Württembergische Produktseite Cyber",
+     "hinweis": "ohne Selbstbehalt"
+    },
+    "krisenhotline": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "erpressung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftpflicht": {
+     "wert": true,
+     "fundstelle": "Württembergische Produktseite Cyber",
+     "hinweis": "inkl. PCI-Vertragsstrafen"
+    },
+    "vertrauensschaden": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zahlungsbetrug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "benachrichtigung_pr": {
+     "wert": true,
+     "fundstelle": "Württembergische Produktseite Cyber"
+    },
+    "bussgelder": {
+     "wert": false,
+     "fundstelle": "Württembergische Produktseite Cyber",
+     "hinweis": "ausgeschlossen"
+    },
+    "hardware": {
+     "wert": true,
+     "fundstelle": "Württembergische Produktseite Cyber",
+     "hinweis": "Austausch von IT-Hardware"
+    },
+    "bedienfehler": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "cloudausfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zeitlicher_selbstbehalt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_it_mindeststandards": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "praevention": {
+     "wert": true,
+     "fundstelle": "Württembergische Produktseite Cyber",
+     "hinweis": "Cyber Portal"
+    },
+    "rueckwaerts": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachmeldefrist": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Württembergische Produktseite Cyber",
+     "hinweis": "nur Produktseite"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

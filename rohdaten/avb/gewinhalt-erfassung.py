@@ -57,6 +57,31 @@ TARIFE = [
  T(id="bayerische-bayprotect-inhalt-plus", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="BayProtect Inhalt Plus", tarif="B 220267", stufe="premium", quelle=BY_SRC, k=by(True)),
 ]
 
+
+AZI_SRC = dict(url="https://goa-cdeportale.allianz.de/MMS/--4/MMS--4104Z0.pdf.open.pdf", dokument="Allianz Inhaltsversicherung für Betriebe, Produktinformation MMS--4104Z0 (Druck 7.22)", stand="2022-07", abgerufen="2026-12-25")
+def azi():
+    P = "Allianz MMS--4104Z0"
+    return basis(
+     allgefahren=(False, P, "Baustein, nur kombinierbar"), elementar=(False, P, "Baustein"), betriebsunterbrechung=(False, P, "Baustein E, bis 12 Monate"),
+     glasbruch=(False, P, "Baustein"), ueberspannung=(True, P, "bei Blitz"), aussenversicherung=(True, P, "europaweit"), diebstahl_kfz=(False, P, "Kfz ausgenommen"),
+     elektronik=(False, P, "Baustein Betriebstechnik"), mehrkosten=(True, P, "Preissteigerung bis 750.000 €"), neuwert=(True, P, None),
+     transparenz_uebersicht=(False, P, "Broschüre"),
+    )
+NBG_SRC = dict(url="https://www.nuernberger.de/pdf/F094_pf.pdf", dokument="NÜRNBERGER Geschäftsinhaltsversicherung Business Line, Produktblatt F094 (202612)", stand="2026-12", abgerufen="2026-12-25")
+def nbg():
+    P = "Nürnberger F094"
+    return basis(
+     allgefahren=(False, P, "nicht genannt"), elementar=(True, P, "wählbar?"), betriebsunterbrechung=(True, P, "Ertragsausfall wählbar?"),
+     glasbruch=(True, P, "inkl. Werbeanlagen"), ueberspannung=(True, P, "nach Blitz inklusive"), datenrettung=(True, P, "Reproduktion von Unterlagen"),
+     grobe_fahrlaessigkeit=(100000, P, "voll bis 100.000 €, darüber max. 20 % Kürzung"), unterversicherungsverzicht=(500000, P, None),
+     besserstellung=(True, P, "5 Jahre"), innovationsklausel=(True, P, "Innovationsgarantie"), neuwert=(True, P, "Goldene Regel"),
+     transparenz_uebersicht=(True, P, "Produktblatt"),
+    )
+TARIFE += [
+ T(id="allianz-inhaltsversicherung-betriebe", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="Inhaltsversicherung für Betriebe", tarif="MMS--4104Z0", stufe="komfort", quelle=AZI_SRC, k=azi()),
+ T(id="nuernberger-business-line-inhalt", gesellschaft="nurnberger-allgemeine", anbieter="NÜRNBERGER", produkt="Geschäftsinhaltsversicherung Business Line", tarif="F094", stufe="komfort", quelle=NBG_SRC, k=nbg()),
+]
+
 def wandle(k):
     out = {}
     for kid, (w, f, h) in k.items():
