@@ -8,8 +8,11 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/ambulant/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/ambulant/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/anbieter/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/bauherren/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/bauherren/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/ambulant/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/berater/bauherren/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/bu/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/check/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/fahrrad/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -374,6 +377,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/ergo-zahn-ds100-dvb-dve/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/ergo-zahn-ds75-dvb/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/ergo-zahn-ds90-dvb/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/gev-bauherren/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/gev-hausrat-max/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/gev-hausrat-smart/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/gev-hausrat-top/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -445,6 +449,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-tierhalter-premium-plus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/helden-fahrrad-ebike/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/huk-ambulant-azplus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/huk-bauherren/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/huk-bu-classic/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/huk-bu-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/huk-bu-premiumplus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -682,6 +687,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/vrk-zahn-start/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wertgarantie-komplettschutz-bike/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-ambulant/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-bauherren/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-bu/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-fahrrad-basis/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-fahrrad-optimal/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -704,6 +710,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-wohngebaeude-basis/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-wohngebaeude-optimal/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wgv-wohngebaeude-plus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-bauherren/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-gf/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-hausrat-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-hausrat-kompakt/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>

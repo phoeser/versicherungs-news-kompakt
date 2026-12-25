@@ -1,0 +1,535 @@
+{
+ "sparte": "bauherren",
+ "stand": "2026-12-25",
+ "tarife": [
+  {
+   "id": "gev-bauherren",
+   "gesellschaft": "grundeigentumer-versicherung",
+   "anbieter": "GEV",
+   "produkt": "Bauherrenhaftpflicht",
+   "tarif": "AVB BH 2026",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.gev-versicherung.de/downloads/pdf/AB-BH-AVB-2026.pdf",
+    "dokument": "GEV Grundeigentümer-Versicherung AVB Bauherrenhaftpflicht 2026 (AVB-BH2026-0326) und Broschüre MA-BH-BL-Direkt-2026",
+    "stand": "2026-03",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "bauherren",
+   "kriterien": {
+    "eigenleistung": {
+     "wert": true,
+     "fundstelle": "GEV AVB BH 2026 A1-2",
+     "hinweis": "bis 50 % der Bausumme, max. 200.000 €, mit fachlicher Kontrolle"
+    },
+    "eigene_planung": {
+     "wert": false,
+     "fundstelle": "GEV AVB BH 2026 A1-1",
+     "hinweis": "Planung und Bauleitung an Dritte vergeben"
+    },
+    "gewaesserschaden": {
+     "wert": true,
+     "fundstelle": "GEV AVB BH 2026 A2-1",
+     "hinweis": "bis 150 l je Anlage, gesamt 5.000 l"
+    },
+    "allmaehlichkeit": {
+     "wert": false,
+     "fundstelle": "GEV AVB BH 2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "nachbar_senkung": {
+     "wert": true,
+     "fundstelle": "GEV AVB BH 2026 A1-7.1",
+     "hinweis": "Senkungen, Erdrutsche, Unterfangungen"
+    },
+    "abbruch_grabe": {
+     "wert": false,
+     "fundstelle": "GEV AVB BH 2026",
+     "hinweis": "nicht gesondert geregelt"
+    },
+    "leitungsschaeden": {
+     "wert": true,
+     "fundstelle": "GEV AVB BH 2026 A1-7.1",
+     "hinweis": "Erdleitungen eingeschlossen"
+    },
+    "mietsach": {
+     "wert": false,
+     "fundstelle": "GEV AVB BH 2026 A1-8.5",
+     "hinweis": "gemietete Sachen ausgeschlossen"
+    },
+    "vermoegensschaeden": {
+     "wert": true,
+     "fundstelle": "GEV AVB BH 2026 A1-7.8"
+    },
+    "umwelt": {
+     "wert": true,
+     "fundstelle": "GEV AVB BH 2026 A2-2",
+     "hinweis": "nur plötzlich und unfallartig"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "GEV AVB BH 2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "deckungssumme": {
+     "wert": 15,
+     "fundstelle": "Broschüre MA-BH-BL-Direkt-2026",
+     "hinweis": "wählbar 5, 10 oder 15 Mio. €"
+    },
+    "bauzeit_monate": {
+     "wert": 24,
+     "fundstelle": "GEV AVB BH 2026 A1-1",
+     "hinweis": "spätestens 2 Jahre nach Beginn"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "GEV AVB BH 2026 A1-6",
+     "hinweis": "nur falls vereinbart"
+    },
+    "tank_liter": {
+     "wert": 5000,
+     "fundstelle": "GEV AVB BH 2026 A2-1"
+    },
+    "verlaengerung": {
+     "wert": false,
+     "fundstelle": "GEV AVB BH 2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "sprengung": {
+     "wert": false,
+     "fundstelle": "GEV AVB BH 2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mithelfende": {
+     "wert": false,
+     "fundstelle": "GEV AVB BH 2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": true,
+     "fundstelle": "GEV AVB BH 2026 A1-11",
+     "hinweis": "Abweichung vom GDV-Muster nur zum Vorteil"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "GEV AVB BH 2026 A1-11"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "GEV AVB BH 2026 A1-10"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "GEV AVB BH 2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "GEV AVB BH 2026",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "GEV AVB BH 2026",
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "huk-bauherren",
+   "gesellschaft": "huk-coburg-allgemeine-versicherung",
+   "anbieter": "HUK-COBURG",
+   "produkt": "Bauherrenhaftpflicht",
+   "tarif": "Standard",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_bauherrenhaftpflicht.pdf",
+    "dokument": "HUK-COBURG Allgemeine Versicherungsbedingungen Bauherrenhaftpflicht (Stand 01.09.2020, Kundeninformation HS21120B Stand 06.2026)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "bauherren",
+   "kriterien": {
+    "eigenleistung": {
+     "wert": false,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 2.1.2",
+     "hinweis": "nur wenn gesondert vereinbart"
+    },
+    "eigene_planung": {
+     "wert": false,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 2.1.1",
+     "hinweis": "Planung und Bauleitung an Dritte vergeben"
+    },
+    "gewaesserschaden": {
+     "wert": true,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 2.2.6",
+     "hinweis": "Öltank, Erdwärme, Kleingebinde bis 100 l, gesamt 1.000 l"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 2.2.3"
+    },
+    "nachbar_senkung": {
+     "wert": true,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 2.2.12"
+    },
+    "abbruch_grabe": {
+     "wert": true,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 2.2.1, 2.2.15",
+     "hinweis": "inkl. Unterfangung"
+    },
+    "leitungsschaeden": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mietsach": {
+     "wert": false,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 2.3.8",
+     "hinweis": "gemietete Sachen ausgeschlossen"
+    },
+    "vermoegensschaeden": {
+     "wert": true,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 1.1.2"
+    },
+    "umwelt": {
+     "wert": true,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 2.2.14",
+     "hinweis": "nur plötzliche Betriebsstörung"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "deckungssumme": {
+     "wert": 15,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 1.2",
+     "hinweis": "Jahreshöchstleistung das Doppelte"
+    },
+    "bauzeit_monate": {
+     "wert": 36,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht C 1.2",
+     "hinweis": "spätestens 3 Jahre nach Beginn"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht",
+     "pruefen": true,
+     "hinweis": "keine Selbstbeteiligung genannt"
+    },
+    "tank_liter": {
+     "wert": 1000,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 2.2.6"
+    },
+    "verlaengerung": {
+     "wert": false,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht C 1.2",
+     "hinweis": "Vertrag verlängert sich nicht"
+    },
+    "sprengung": {
+     "wert": true,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 2.2.5",
+     "pruefen": true,
+     "hinweis": "Erschütterungen versichert"
+    },
+    "mithelfende": {
+     "wert": false,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 2.1.2",
+     "hinweis": "keine Deckung für Arbeitsunfälle"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": true,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 2.2.18"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht A 2.2.17",
+     "hinweis": "Innovationsgarantie"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "HUK AVB Bauherrenhaftpflicht",
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wuerttembergische-bauherren",
+   "gesellschaft": "wurttembergische-versicherung",
+   "anbieter": "Württembergische",
+   "produkt": "Bauherren-Haftpflicht",
+   "tarif": "AVB 2026",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/haftpflicht/bauherren_haftpflichtversicherung/3033_AVB_Bauherren-HV_privat.pdf",
+    "dokument": "Württembergische AVB Bauherren-HV privat (Formular 3033, Stand 01.06.2026)",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "bauherren",
+   "kriterien": {
+    "eigenleistung": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A1-1.2.1",
+     "hinweis": "nur bei besonderer Vereinbarung"
+    },
+    "eigene_planung": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A1-1.2.2",
+     "hinweis": "nur bei besonderer Vereinbarung"
+    },
+    "gewaesserschaden": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A2-1",
+     "hinweis": "100 l je Anlage, gesamt 1.000 l"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A1-6.9"
+    },
+    "nachbar_senkung": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A1-6.1"
+    },
+    "abbruch_grabe": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A1-6.2",
+     "hinweis": "Abbruch- und Einreißarbeiten"
+    },
+    "leitungsschaeden": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A1-6.10"
+    },
+    "mietsach": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A1-7.5",
+     "hinweis": "gemietete Sachen ausgeschlossen"
+    },
+    "vermoegensschaeden": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A1-6.8"
+    },
+    "umwelt": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A2-2"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "bauzeit_monate": {
+     "wert": 24,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A1-1.1",
+     "hinweis": "spätestens 2 Jahre nach Beginn"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A1-5.4",
+     "hinweis": "nur bei besonderer Vereinbarung"
+    },
+    "tank_liter": {
+     "wert": 1000,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A2-1"
+    },
+    "verlaengerung": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A1-1.1",
+     "hinweis": "Verlängerungsklausel gilt nicht"
+    },
+    "sprengung": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033 A1-6.2",
+     "hinweis": "Sprengschäden unter 150 m ausgeschlossen"
+    },
+    "mithelfende": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Bauherren-HV 3033",
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wgv-bauherren",
+   "gesellschaft": "wgv-versicherung",
+   "anbieter": "WGV",
+   "produkt": "Bauherrenhaftpflicht",
+   "tarif": "AVB Bau 2024",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.wgv.de/docs/vertragsunterlagen/bauleistung_bauherren.pdf",
+    "dokument": "WGV AVB Bauleistung und Bauherrenhaftpflicht (AVB Bau 2024, Teil A 1) und Produktseite",
+    "stand": "2024",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "bauherren",
+   "kriterien": {
+    "eigenleistung": {
+     "wert": false,
+     "fundstelle": "WGV AVB Bau 2024 A.1.1.1.2",
+     "hinweis": "nur wenn eingeschlossen"
+    },
+    "eigene_planung": {
+     "wert": false,
+     "fundstelle": "WGV AVB Bau 2024 A.1.1.1.1",
+     "hinweis": "Planung an Dritte vergeben"
+    },
+    "gewaesserschaden": {
+     "wert": true,
+     "fundstelle": "WGV AVB Bau 2024 A.1.2.1",
+     "hinweis": "100 l je Behälter, gesamt 1.000 l"
+    },
+    "allmaehlichkeit": {
+     "wert": true,
+     "fundstelle": "WGV AVB Bau 2024 A.1.1.6.3"
+    },
+    "nachbar_senkung": {
+     "wert": true,
+     "fundstelle": "WGV AVB Bau 2024 A.1.1.6.1"
+    },
+    "abbruch_grabe": {
+     "wert": true,
+     "fundstelle": "WGV AVB Bau 2024 A.1.1.6.5"
+    },
+    "leitungsschaeden": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mietsach": {
+     "wert": false,
+     "fundstelle": "WGV AVB Bau 2024 A.1.1.7.5",
+     "hinweis": "gemietete Sachen ausgeschlossen"
+    },
+    "vermoegensschaeden": {
+     "wert": true,
+     "fundstelle": "WGV AVB Bau 2024 A.1.1.6.14"
+    },
+    "umwelt": {
+     "wert": true,
+     "fundstelle": "WGV AVB Bau 2024 A.1.2.2",
+     "hinweis": "bis 5 Mio. €"
+    },
+    "forderungsausfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 15,
+     "fundstelle": "Produktseite wgv.de"
+    },
+    "bauzeit_monate": {
+     "wert": 36,
+     "fundstelle": "WGV AVB Bau 2024 A.1.1.1.1",
+     "hinweis": "spätestens 3 Jahre, Verlängerung auf Antrag"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "WGV AVB Bau 2024 A.1.1.5.4",
+     "hinweis": "nur falls vereinbart"
+    },
+    "tank_liter": {
+     "wert": 1000,
+     "fundstelle": "WGV AVB Bau 2024 A.1.2.1"
+    },
+    "verlaengerung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "sprengung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mithelfende": {
+     "wert": false,
+     "fundstelle": "Produktseite wgv.de",
+     "hinweis": "Ansprüche mithelfender Personen nicht versichert"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "WGV AVB Bau 2024",
+     "hinweis": "gemeinsames Werk mit Bauleistung"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "WGV AVB Bau 2024",
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}

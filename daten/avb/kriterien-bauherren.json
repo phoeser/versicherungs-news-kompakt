@@ -1,0 +1,344 @@
+{
+ "id": "bauherren",
+ "name": "Bauherren-Haftpflicht",
+ "katalog_version": "2026-12-25 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die private Bauherren-Haftpflichtversicherung (Neubau oder Umbau eines selbst genutzten Wohngebäudes, Planung und Ausführung durch Fachleute). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Tarif im Standard. Bei wählbarer Deckungssumme zählt die höchste, bei wählbarer Selbstbeteiligung die niedrigste.",
+  "Kleinere Bauvorhaben am vermieteten Objekt deckt oft schon die Haus- und Grundbesitzer-Haftpflicht mit."
+ ],
+ "kriterien": [
+  {
+   "id": "eigenleistung",
+   "gruppe": "umfang",
+   "frage": "Eigenleistungen und Nachbarschaftshilfe ohne gesonderte Vereinbarung mitversichert",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "eigene_planung",
+   "gruppe": "umfang",
+   "frage": "Planung oder Bauleitung durch den Bauherrn selbst mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "gewaesserschaden",
+   "gruppe": "umfang",
+   "frage": "Gewässerschäden durch Baustellentanks und Kleingebinde mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "allmaehlichkeit",
+   "gruppe": "umfang",
+   "frage": "Allmählichkeitsschäden (z. B. Feuchtigkeit, Staub, Erschütterung über längere Zeit)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "nachbar_senkung",
+   "gruppe": "umfang",
+   "frage": "Senkungen und Erdrutsche an Nachbargrundstücken mitversichert",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "abbruch_grabe",
+   "gruppe": "umfang",
+   "frage": "Abbruch-, Grabe- und Unterfangungsarbeiten mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "leitungsschaeden",
+   "gruppe": "umfang",
+   "frage": "Schäden an Erdleitungen (Strom, Gas, Wasser) mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "mietsach",
+   "gruppe": "umfang",
+   "frage": "Schäden an gemieteten oder geliehenen Baugeräten und Gerüsten mitversichert",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "vermoegensschaeden",
+   "gruppe": "umfang",
+   "frage": "Reine Vermögensschäden mitversichert",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "umwelt",
+   "gruppe": "umfang",
+   "frage": "Umweltschäden nach dem Umweltschadensgesetz mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "forderungsausfall",
+   "gruppe": "umfang",
+   "frage": "Forderungsausfalldeckung, wenn ein Schädiger nicht zahlen kann",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "deckungssumme",
+   "gruppe": "summen",
+   "frage": "Pauschale Deckungssumme für Personen- und Sachschäden (Mio. €)",
+   "typ": "zahl",
+   "einheit": "Mio. €",
+   "gewicht": 6,
+   "schwellen": [
+    {
+     "ab": 20,
+     "punkte": 100
+    },
+    {
+     "ab": 15,
+     "punkte": 85
+    },
+    {
+     "ab": 10,
+     "punkte": 65
+    },
+    {
+     "ab": 5,
+     "punkte": 35
+    },
+    {
+     "ab": 1,
+     "punkte": 10
+    }
+   ],
+   "mindest": {
+    "ab": 5,
+    "text": "mindestens 5 Mio. € pauschal"
+   }
+  },
+  {
+   "id": "bauzeit_monate",
+   "gruppe": "summen",
+   "frage": "Maximale Vertragsdauer bzw. Bauzeit ohne Verlängerungsantrag (Monate)",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 36,
+     "punkte": 100
+    },
+    {
+     "ab": 24,
+     "punkte": 70
+    },
+    {
+     "ab": 12,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "selbstbeteiligung",
+   "gruppe": "summen",
+   "frage": "Selbstbeteiligung je Schaden in der Standardvariante",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 150,
+     "punkte": 70
+    },
+    {
+     "bis": 250,
+     "punkte": 40
+    },
+    {
+     "bis": 500,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "tank_liter",
+   "gruppe": "summen",
+   "frage": "Mitversichertes Gesamtfassungsvermögen gewässerschädlicher Stoffe (Liter)",
+   "typ": "zahl",
+   "einheit": "Liter",
+   "gewicht": 1,
+   "schwellen": [
+    {
+     "ab": 5000,
+     "punkte": 100
+    },
+    {
+     "ab": 1000,
+     "punkte": 60
+    },
+    {
+     "ab": 500,
+     "punkte": 30
+    },
+    {
+     "ab": 1,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "verlaengerung",
+   "gruppe": "ausschluesse",
+   "frage": "Verlängerung bei längerer Bauzeit ohne Mehrbeitrag möglich",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "sprengung",
+   "gruppe": "ausschluesse",
+   "frage": "Sprengungen bzw. Erschütterungen nicht ausgeschlossen",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "mithelfende",
+   "gruppe": "ausschluesse",
+   "frage": "Personenschäden mithelfender Personen (Nachbarschaftshilfe) gegen den Bauherrn mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "leistungsgarantie_gdv",
+   "gruppe": "kunde",
+   "frage": "Garantie, nicht schlechter zu stehen als nach den GDV-Musterbedingungen",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "innovationsklausel",
+   "gruppe": "kunde",
+   "frage": "Künftige beitragsfreie Leistungsverbesserungen gelten automatisch (Innovationsklausel)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "vorsorge",
+   "gruppe": "kunde",
+   "frage": "Vorsorgeversicherung für neu hinzukommende Risiken",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "kuendigungsverzicht",
+   "gruppe": "kunde",
+   "frage": "Verzicht auf Kündigung durch den Versicherer nach einem Schaden",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}

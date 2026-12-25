@@ -161,6 +161,12 @@
    {"frage": "Sind Umbauten, Sanierungen oder ein Anbau geplant?", "warum": "Bauarbeiten sind nur bis zu einer Bausumme mitversichert, darüber braucht es eine eigene Bauherren-Haftpflicht.", "kriterien": ["bauherren", "bausumme"]},
    {"frage": "Wer kümmert sich um Winterdienst und Hausmeisterarbeiten, und ist das Objekt Teil einer Eigentümergemeinschaft?", "warum": "Beauftragte Personen, Streupflicht und WEG-Konstellationen sind nicht in jedem Tarif eingeschlossen.", "kriterien": ["personal", "winterdienst", "weg"]},
    {"frage": "Wie hoch soll die Deckungssumme sein, und sind Ihnen Garantien gegenüber dem Markt wichtig?", "warum": "Deckungssumme, Innovations- und Besserstellungsgarantie unterscheiden die Tarife stark.", "kriterien": ["deckungssumme", "innovationsklausel", "besserstellung", "leistungsgarantie_gdv"]}
+  ],
+  "bauherren": [
+   {"frage": "Wollen Sie selbst mit anpacken oder Freunde helfen lassen?", "warum": "Eigenleistung und Nachbarschaftshilfe sind oft nur nach besonderer Vereinbarung versichert, Ansprüche der Helfer meist gar nicht.", "kriterien": ["eigenleistung", "mithelfende"]},
+   {"frage": "Wie lange wird der Bau voraussichtlich dauern?", "warum": "Viele Verträge enden nach zwei oder drei Jahren und verlängern sich nicht von selbst.", "kriterien": ["bauzeit_monate", "verlaengerung"]},
+   {"frage": "Grenzt die Baustelle direkt an Nachbarhäuser oder liegen Leitungen im Boden?", "warum": "Senkungen, Unterfangungen und beschädigte Erdleitungen sind typische teure Bauherrenschäden.", "kriterien": ["nachbar_senkung", "abbruch_grabe", "leitungsschaeden"]},
+   {"frage": "Übernehmen Sie Planung oder Bauleitung selbst?", "warum": "Die meisten Bedingungen setzen voraus, dass Planung und Bauleitung an Fachleute vergeben sind.", "kriterien": ["eigene_planung"]}
   ]
  }
 }
