@@ -1,0 +1,473 @@
+{
+ "sparte": "cybergewerbe",
+ "stand": "2026-12-25",
+ "tarife": [
+  {
+   "id": "hiscox-cyberclear",
+   "gesellschaft": null,
+   "anbieter": "Hiscox",
+   "produkt": "CyberClear",
+   "tarif": "Kleinunternehmen",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://brochureware.hiscox.de/system/files/documents/2026/highlights-cyberclear-kleinunternehmen.pdf",
+    "dokument": "Hiscox CyberClear für Kleinunternehmen, Highlights (02/2026)",
+    "stand": "2026-02",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "cybergewerbe",
+   "kriterien": {
+    "betriebsunterbrechung": {
+     "wert": false,
+     "fundstelle": "Hiscox CyberClear Highlights",
+     "hinweis": "optional (Tagespauschale)"
+    },
+    "datenwiederherstellung": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights",
+     "hinweis": "inkl. Hardware"
+    },
+    "forensik": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights"
+    },
+    "krisenhotline": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights",
+     "hinweis": "Krisenmanagement"
+    },
+    "erpressung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftpflicht": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights"
+    },
+    "vertrauensschaden": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zahlungsbetrug": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights",
+     "hinweis": "Forderungsausfall bei manipulierten Zahlungsdaten"
+    },
+    "benachrichtigung_pr": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights"
+    },
+    "bussgelder": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "hardware": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights"
+    },
+    "bedienfehler": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "cloudausfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zeitlicher_selbstbehalt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_it_mindeststandards": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "praevention": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights",
+     "hinweis": "Schulung, Phishing-Test, Scan"
+    },
+    "rueckwaerts": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachmeldefrist": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights",
+     "hinweis": "Highlightblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hiscox-cyberclear-plus",
+   "gesellschaft": null,
+   "anbieter": "Hiscox",
+   "produkt": "CyberClear Plus",
+   "tarif": "Kleinunternehmen",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://brochureware.hiscox.de/system/files/documents/2026/highlights-cyberclear-kleinunternehmen.pdf",
+    "dokument": "Hiscox CyberClear für Kleinunternehmen, Highlights (02/2026)",
+    "stand": "2026-02",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "cybergewerbe",
+   "kriterien": {
+    "betriebsunterbrechung": {
+     "wert": false,
+     "fundstelle": "Hiscox CyberClear Highlights",
+     "hinweis": "optional (Tagespauschale)"
+    },
+    "datenwiederherstellung": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights",
+     "hinweis": "inkl. Hardware"
+    },
+    "forensik": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights"
+    },
+    "krisenhotline": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights",
+     "hinweis": "Krisenmanagement"
+    },
+    "erpressung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "haftpflicht": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights"
+    },
+    "vertrauensschaden": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zahlungsbetrug": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights",
+     "hinweis": "Forderungsausfall bei manipulierten Zahlungsdaten"
+    },
+    "benachrichtigung_pr": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights"
+    },
+    "bussgelder": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "hardware": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights"
+    },
+    "bedienfehler": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "cloudausfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zeitlicher_selbstbehalt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Hiscox CyberClear Highlights",
+     "hinweis": "Plus: 0 €"
+    },
+    "keine_it_mindeststandards": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "praevention": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights",
+     "hinweis": "Schulung, Phishing-Test, Scan"
+    },
+    "rueckwaerts": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachmeldefrist": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Highlights",
+     "hinweis": "Highlightblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-cyberschutz",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "CyberSchutz",
+   "tarif": "MMS--7200Z0",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--7/MMS--7200Z0.pdf.open.pdf",
+    "dokument": "Allianz CyberSchutz, Produktinformation MMS--7200Z0 (05V, Druck 5.24)",
+    "stand": "2024-05",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "cybergewerbe",
+   "kriterien": {
+    "betriebsunterbrechung": {
+     "wert": true,
+     "fundstelle": "Allianz MMS--7200Z0",
+     "hinweis": "nach Wartefrist"
+    },
+    "datenwiederherstellung": {
+     "wert": true,
+     "fundstelle": "Allianz MMS--7200Z0"
+    },
+    "forensik": {
+     "wert": true,
+     "fundstelle": "Allianz MMS--7200Z0",
+     "hinweis": "bei begründetem Verdacht"
+    },
+    "krisenhotline": {
+     "wert": true,
+     "fundstelle": "Allianz MMS--7200Z0",
+     "hinweis": "24/7"
+    },
+    "erpressung": {
+     "wert": true,
+     "fundstelle": "Allianz MMS--7200Z0"
+    },
+    "haftpflicht": {
+     "wert": true,
+     "fundstelle": "Allianz MMS--7200Z0",
+     "hinweis": "auch ohne Cyberangriff"
+    },
+    "vertrauensschaden": {
+     "wert": false,
+     "fundstelle": "Allianz MMS--7200Z0",
+     "hinweis": "nur sofern vereinbart"
+    },
+    "zahlungsbetrug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "benachrichtigung_pr": {
+     "wert": true,
+     "fundstelle": "Allianz MMS--7200Z0"
+    },
+    "bussgelder": {
+     "wert": true,
+     "fundstelle": "Allianz MMS--7200Z0",
+     "hinweis": "soweit rechtlich zulässig"
+    },
+    "hardware": {
+     "wert": true,
+     "fundstelle": "Allianz MMS--7200Z0"
+    },
+    "bedienfehler": {
+     "wert": false,
+     "fundstelle": "Allianz MMS--7200Z0",
+     "hinweis": "individuelle Erweiterung"
+    },
+    "cloudausfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "versicherungssumme": {
+     "wert": 500000,
+     "fundstelle": "Allianz MMS--7200Z0",
+     "hinweis": "online bis 500.000 €"
+    },
+    "zeitlicher_selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "Allianz MMS--7200Z0",
+     "pruefen": true,
+     "hinweis": "kein zeitlicher Selbstbehalt, Wartefrist offen"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_it_mindeststandards": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "praevention": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rueckwaerts": {
+     "wert": true,
+     "fundstelle": "Allianz MMS--7200Z0",
+     "hinweis": "beitragsfrei"
+    },
+    "nachmeldefrist": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Allianz MMS--7200Z0",
+     "hinweis": "Broschüre"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "markel-pro-cyber",
+   "gesellschaft": "markel-insurance",
+   "anbieter": "Markel",
+   "produkt": "Pro Cyber",
+   "tarif": "Grunddeckung",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://content.markel.com/api/public/content/MARKEL-Cyber-Sektorbroschure-GER",
+    "dokument": "Markel Pro Cyber, Sektorbroschüre",
+    "stand": "2025",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "cybergewerbe",
+   "kriterien": {
+    "betriebsunterbrechung": {
+     "wert": false,
+     "fundstelle": "Markel Pro Cyber Broschüre",
+     "hinweis": "optionales Modul"
+    },
+    "datenwiederherstellung": {
+     "wert": true,
+     "fundstelle": "Markel Pro Cyber Broschüre",
+     "hinweis": "A.1.2.2"
+    },
+    "forensik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "krisenhotline": {
+     "wert": true,
+     "fundstelle": "Markel Pro Cyber Broschüre",
+     "hinweis": "24 Stunden"
+    },
+    "erpressung": {
+     "wert": false,
+     "fundstelle": "Markel Pro Cyber Broschüre",
+     "hinweis": "optionales Modul"
+    },
+    "haftpflicht": {
+     "wert": false,
+     "fundstelle": "Markel Pro Cyber Broschüre",
+     "hinweis": "optionales Modul"
+    },
+    "vertrauensschaden": {
+     "wert": false,
+     "fundstelle": "Markel Pro Cyber Broschüre",
+     "hinweis": "optionales Modul"
+    },
+    "zahlungsbetrug": {
+     "wert": false,
+     "fundstelle": "Markel Pro Cyber Broschüre",
+     "hinweis": "optionales Modul"
+    },
+    "benachrichtigung_pr": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "bussgelder": {
+     "wert": true,
+     "fundstelle": "Markel Pro Cyber Broschüre",
+     "hinweis": "Vertragsstrafen Datenschutz ohne Sublimit"
+    },
+    "hardware": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "bedienfehler": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "cloudausfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zeitlicher_selbstbehalt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_it_mindeststandards": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "praevention": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "rueckwaerts": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachmeldefrist": {
+     "wert": true,
+     "fundstelle": "Markel Pro Cyber Broschüre",
+     "hinweis": "10 Jahre"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Markel Pro Cyber Broschüre",
+     "hinweis": "Broschüre"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}

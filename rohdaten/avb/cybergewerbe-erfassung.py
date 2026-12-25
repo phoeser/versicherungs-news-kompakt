@@ -1,0 +1,94 @@
+# Erfassung der Cyber-Tarife für Unternehmen für den AVB-Check.
+# Je Kriterium: (wert, fundstelle, hinweis) – wert None = offen. "?" am Ende = Zweitprüfung offen.
+# Summen und SB in €.
+# Zubuchbare Bausteine (gegen Mehrbeitrag) = False. Erzeugt daten/avb/tarife-cybergewerbe.json.
+import json, sys, os
+O = None
+U = 999999999
+def T(**k): return k
+NA = (O, None, "nicht angegeben")
+NG = "im Bedingungswerk nicht geregelt"
+
+def basis(**kw):
+    """Alle Kriterien offen, dann die angegebenen Werte setzen; Transparenz-Standard."""
+    kat = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "daten/avb/kriterien-cybergewerbe.json")))
+    k = {c["id"]: NA for c in kat["kriterien"]}
+    k["transparenz_ein_werk"] = (O, None, "AVB nicht gelesen")
+    k["transparenz_uebersicht"] = (O, None, "nicht geprüft")
+    k["transparenz_verstaendlich"] = ("mittel", None, None)
+    for i, v in kw.items():
+        if i not in k: sys.exit(f"unbekanntes Kriterium {i}")
+        k[i] = v
+    return k
+
+
+# ---- Tarife ----
+
+HX_SRC = dict(url="https://brochureware.hiscox.de/system/files/documents/2026/highlights-cyberclear-kleinunternehmen.pdf",
+              dokument="Hiscox CyberClear für Kleinunternehmen, Highlights (02/2026)", stand="2026-02", abgerufen="2026-12-25")
+def hx(plus):
+    P = "Hiscox CyberClear Highlights"
+    return basis(
+     betriebsunterbrechung=(False, P, "optional (Tagespauschale)"), datenwiederherstellung=(True, P, "inkl. Hardware"),
+     forensik=(True, P, None), krisenhotline=(True, P, "Krisenmanagement"), haftpflicht=(True, P, None),
+     zahlungsbetrug=(True, P, "Forderungsausfall bei manipulierten Zahlungsdaten"), benachrichtigung_pr=(True, P, None),
+     hardware=(True, P, None), selbstbeteiligung=(0, P, "Plus: 0 €") if plus else NA, praevention=(True, P, "Schulung, Phishing-Test, Scan"),
+     transparenz_uebersicht=(True, P, "Highlightblatt"),
+    )
+AZ_SRC = dict(url="https://goa-cdeportale.allianz.de/MMS/--7/MMS--7200Z0.pdf.open.pdf",
+              dokument="Allianz CyberSchutz, Produktinformation MMS--7200Z0 (05V, Druck 5.24)", stand="2024-05", abgerufen="2026-12-25")
+def az():
+    P = "Allianz MMS--7200Z0"
+    return basis(
+     betriebsunterbrechung=(True, P, "nach Wartefrist"), zeitlicher_selbstbehalt=(0, P, "kein zeitlicher Selbstbehalt, Wartefrist offen?"),
+     datenwiederherstellung=(True, P, None), forensik=(True, P, "bei begründetem Verdacht"), krisenhotline=(True, P, "24/7"),
+     erpressung=(True, P, None), haftpflicht=(True, P, "auch ohne Cyberangriff"), vertrauensschaden=(False, P, "nur sofern vereinbart"),
+     benachrichtigung_pr=(True, P, None), bussgelder=(True, P, "soweit rechtlich zulässig"), hardware=(True, P, None),
+     bedienfehler=(False, P, "individuelle Erweiterung"), versicherungssumme=(500000, P, "online bis 500.000 €"),
+     rueckwaerts=(True, P, "beitragsfrei"), transparenz_uebersicht=(False, P, "Broschüre"),
+    )
+MK_SRC = dict(url="https://content.markel.com/api/public/content/MARKEL-Cyber-Sektorbroschure-GER",
+              dokument="Markel Pro Cyber, Sektorbroschüre", stand="2025", abgerufen="2026-12-25")
+def mk():
+    P = "Markel Pro Cyber Broschüre"
+    return basis(
+     betriebsunterbrechung=(False, P, "optionales Modul"), datenwiederherstellung=(True, P, "A.1.2.2"),
+     krisenhotline=(True, P, "24 Stunden"), erpressung=(False, P, "optionales Modul"), haftpflicht=(False, P, "optionales Modul"),
+     vertrauensschaden=(False, P, "optionales Modul"), zahlungsbetrug=(False, P, "optionales Modul"),
+     bussgelder=(True, P, "Vertragsstrafen Datenschutz ohne Sublimit"), nachmeldefrist=(True, P, "10 Jahre"),
+     transparenz_uebersicht=(False, P, "Broschüre"),
+    )
+TARIFE = [
+ T(id="hiscox-cyberclear", gesellschaft=None, anbieter="Hiscox", produkt="CyberClear", tarif="Kleinunternehmen", stufe="komfort", quelle=HX_SRC, k=hx(False)),
+ T(id="hiscox-cyberclear-plus", gesellschaft=None, anbieter="Hiscox", produkt="CyberClear Plus", tarif="Kleinunternehmen", stufe="premium", quelle=HX_SRC, k=hx(True)),
+ T(id="allianz-cyberschutz", gesellschaft="allianz-versicherung", anbieter="Allianz", produkt="CyberSchutz", tarif="MMS--7200Z0", stufe="komfort", quelle=AZ_SRC, k=az()),
+ T(id="markel-pro-cyber", gesellschaft="markel-insurance", anbieter="Markel", produkt="Pro Cyber", tarif="Grunddeckung", stufe="basis", quelle=MK_SRC, k=mk()),
+]
+
+def wandle(k):
+    out = {}
+    for kid, (w, f, h) in k.items():
+        e = {}
+        if w == "entfaellt": e["entfaellt"] = True; w = None
+        e["wert"] = w
+        if f:
+            if f.endswith("?"): e["pruefen"] = True; f = f[:-1]
+            e["fundstelle"] = f
+        if h:
+            if h.endswith("?"): e["pruefen"] = True; h = h[:-1]
+            e["hinweis"] = h
+        out[kid] = e
+    return out
+
+root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+kat = json.load(open(os.path.join(root, "daten/avb/kriterien-cybergewerbe.json")))
+ids = {k["id"] for k in kat["kriterien"]}
+res = []
+for t in TARIFE:
+    miss = ids - set(t["k"]); extra = set(t["k"]) - ids
+    if miss or extra: sys.exit(f"{t['id']}: fehlt {miss} zuviel {extra}")
+    d = {k: v for k, v in t.items() if k != "k"}
+    d["sparte"] = "cybergewerbe"; d["kriterien"] = wandle(t["k"])
+    res.append(d)
+json.dump({"sparte": "cybergewerbe", "stand": "2026-12-25", "tarife": res}, open(os.path.join(root, "daten/avb/tarife-cybergewerbe.json"), "w"), ensure_ascii=False, indent=1)
+print(len(res), "Tarife")

@@ -1,0 +1,303 @@
+{
+ "id": "bhv",
+ "name": "Betriebshaftpflicht",
+ "katalog_version": "2026-12-25 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die Betriebshaftpflicht kleiner Betriebe (Handel, Handwerk, Dienstleistung, Büro). Branchenspezifische Deckungen (z. B. Bau, Heilwesen) sind nicht Teil des Scores. Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird die höchste Tarifstufe ohne zubuchbare Bausteine; Bausteine gegen Mehrbeitrag zählen als nicht enthalten.",
+  "Höchste wählbare Summe, niedrigste wählbare Selbstbeteiligung."
+ ],
+ "kriterien": [
+  {
+   "id": "mietsach_gebaeude",
+   "gruppe": "umfang",
+   "frage": "Mietsachschäden an gemieteten Räumen und Gebäuden",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "mietsach_beweglich",
+   "gruppe": "umfang",
+   "frage": "Mietsachschäden an gemieteten beweglichen Sachen",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "taetigkeitsschaeden",
+   "gruppe": "umfang",
+   "frage": "Tätigkeits- und Bearbeitungsschäden an fremden Sachen",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "schluesselverlust",
+   "gruppe": "umfang",
+   "frage": "Verlust fremder Schlüssel und Codekarten",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "allmaehlichkeit",
+   "gruppe": "umfang",
+   "frage": "Allmählichkeitsschäden (Temperatur, Gase, Feuchtigkeit)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "abwasser",
+   "gruppe": "umfang",
+   "frage": "Abwasserschäden",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "umweltschaden",
+   "gruppe": "umfang",
+   "frage": "Umweltschadens- bzw. Umweltrisikoversicherung (USV/Baustein 1)",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "nachbesserung",
+   "gruppe": "umfang",
+   "frage": "Nachbesserungsbegleitschäden und Mangelbeseitigungsnebenkosten",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "produkt_erweitert",
+   "gruppe": "umfang",
+   "frage": "Erweiterte Produkthaftpflicht (Verbindung, Vermischung, Weiterverarbeitung)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "datenhaftpflicht",
+   "gruppe": "umfang",
+   "frage": "Datenhaftpflicht (Löschung, Veränderung, Internetnutzung)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "be_entladen",
+   "gruppe": "umfang",
+   "frage": "Be- und Entladeschäden",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "forderungsausfall",
+   "gruppe": "umfang",
+   "frage": "Forderungsausfalldeckung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "deckungssumme",
+   "gruppe": "summen",
+   "frage": "Pauschale Deckungssumme Personen-, Sach- und Vermögensschäden (Mio. €)",
+   "typ": "zahl",
+   "einheit": "Mio. €",
+   "gewicht": 4,
+   "schwellen": [
+    {
+     "ab": 10,
+     "punkte": 100
+    },
+    {
+     "ab": 5,
+     "punkte": 80
+    },
+    {
+     "ab": 3,
+     "punkte": 60
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "taetigkeit_summe",
+   "gruppe": "summen",
+   "frage": "Summe für Tätigkeitsschäden (€)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 1000000,
+     "punkte": 100
+    },
+    {
+     "ab": 500000,
+     "punkte": 80
+    },
+    {
+     "ab": 150000,
+     "punkte": 50
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "selbstbeteiligung",
+   "gruppe": "summen",
+   "frage": "Niedrigste Selbstbeteiligung je Schaden (€)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 1,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 250,
+     "punkte": 70
+    },
+    {
+     "bis": 500,
+     "punkte": 40
+    },
+    {
+     "bis": 1000,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "ausland_usa",
+   "gruppe": "ausschluesse",
+   "frage": "Auslandsschäden einschließlich Export in USA und Kanada",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "subunternehmer",
+   "gruppe": "ausschluesse",
+   "frage": "Haftung aus Beauftragung von Subunternehmern ohne Zusatzbeitrag",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "besserstellung",
+   "gruppe": "kunde",
+   "frage": "Besserstellung gegenüber Vorversicherer oder GDV-Musterbedingungen",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "innovationsklausel",
+   "gruppe": "kunde",
+   "frage": "Innovations- bzw. Update-Klausel",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "vorsorge",
+   "gruppe": "kunde",
+   "frage": "Vorsorgeversicherung für neue Risiken",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,708 @@
+{
+ "sparte": "bhv",
+ "stand": "2026-12-25",
+ "tarife": [
+  {
+   "id": "allianz-unternehmensschutz-haftpflicht-basis",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Unternehmensschutz Haftpflicht",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/FH-/--0/FH---0102Z0.pdf.open.pdf",
+    "dokument": "Allianz Unternehmensschutz Haftpflicht, Leistungsübersicht FH---0102Z0 (07V, Druck 5.22)",
+    "stand": "2022-05",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "bhv",
+   "kriterien": {
+    "mietsach_gebaeude": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mietsach_beweglich": {
+     "wert": false,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "nicht in dieser Stufe"
+    },
+    "taetigkeitsschaeden": {
+     "wert": false,
+     "fundstelle": "Allianz FH---0102Z0"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "im Umfang genannt"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abwasser": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "umweltschaden": {
+     "wert": false,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "Baustein I bzw. I+II, 1 Mio. €"
+    },
+    "nachbesserung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "produkt_erweitert": {
+     "wert": false,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "150.000 €"
+    },
+    "datenhaftpflicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "be_entladen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "nicht in dieser Stufe"
+    },
+    "deckungssumme": {
+     "wert": 3,
+     "fundstelle": "Allianz FH---0102Z0"
+    },
+    "taetigkeit_summe": {
+     "wert": 0,
+     "fundstelle": "Allianz FH---0102Z0"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ausland_usa": {
+     "wert": false,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "direkter Export ohne USA"
+    },
+    "subunternehmer": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "Beauftragung mitversichert"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "Leistungsübersicht je Stufe"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-unternehmensschutz-haftpflicht-smart",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Unternehmensschutz Haftpflicht",
+   "tarif": "Smart",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/FH-/--0/FH---0102Z0.pdf.open.pdf",
+    "dokument": "Allianz Unternehmensschutz Haftpflicht, Leistungsübersicht FH---0102Z0 (07V, Druck 5.22)",
+    "stand": "2022-05",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "bhv",
+   "kriterien": {
+    "mietsach_gebaeude": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mietsach_beweglich": {
+     "wert": false,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "nicht in dieser Stufe"
+    },
+    "taetigkeitsschaeden": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "im Umfang genannt"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abwasser": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "umweltschaden": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "Baustein I bzw. I+II, 1 Mio. €"
+    },
+    "nachbesserung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "produkt_erweitert": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "150.000 €"
+    },
+    "datenhaftpflicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "be_entladen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "nicht in dieser Stufe"
+    },
+    "deckungssumme": {
+     "wert": 3,
+     "fundstelle": "Allianz FH---0102Z0"
+    },
+    "taetigkeit_summe": {
+     "wert": 150000,
+     "fundstelle": "Allianz FH---0102Z0"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ausland_usa": {
+     "wert": false,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "direkter Export ohne USA"
+    },
+    "subunternehmer": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "Beauftragung mitversichert"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "Leistungsübersicht je Stufe"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-unternehmensschutz-haftpflicht-komfort",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Unternehmensschutz Haftpflicht",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/FH-/--0/FH---0102Z0.pdf.open.pdf",
+    "dokument": "Allianz Unternehmensschutz Haftpflicht, Leistungsübersicht FH---0102Z0 (07V, Druck 5.22)",
+    "stand": "2022-05",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "bhv",
+   "kriterien": {
+    "mietsach_gebaeude": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "300.000 € bzw. 600.000 €"
+    },
+    "taetigkeitsschaeden": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "im Umfang genannt"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abwasser": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "umweltschaden": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "Baustein I bzw. I+II, 1 Mio. €"
+    },
+    "nachbesserung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "produkt_erweitert": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "150.000 €"
+    },
+    "datenhaftpflicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "be_entladen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "nicht in dieser Stufe"
+    },
+    "deckungssumme": {
+     "wert": 5,
+     "fundstelle": "Allianz FH---0102Z0"
+    },
+    "taetigkeit_summe": {
+     "wert": 300000,
+     "fundstelle": "Allianz FH---0102Z0"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ausland_usa": {
+     "wert": false,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "direkter Export ohne USA"
+    },
+    "subunternehmer": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "Beauftragung mitversichert"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "Leistungsübersicht je Stufe"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-unternehmensschutz-haftpflicht-premium",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Unternehmensschutz Haftpflicht",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/FH-/--0/FH---0102Z0.pdf.open.pdf",
+    "dokument": "Allianz Unternehmensschutz Haftpflicht, Leistungsübersicht FH---0102Z0 (07V, Druck 5.22)",
+    "stand": "2022-05",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "bhv",
+   "kriterien": {
+    "mietsach_gebaeude": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "300.000 € bzw. 600.000 €"
+    },
+    "taetigkeitsschaeden": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "im Umfang genannt"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abwasser": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "umweltschaden": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "Baustein I bzw. I+II, 1 Mio. €"
+    },
+    "nachbesserung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "produkt_erweitert": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "150.000 €"
+    },
+    "datenhaftpflicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "be_entladen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "150.000 €"
+    },
+    "deckungssumme": {
+     "wert": 10,
+     "fundstelle": "Allianz FH---0102Z0"
+    },
+    "taetigkeit_summe": {
+     "wert": 600000,
+     "fundstelle": "Allianz FH---0102Z0"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ausland_usa": {
+     "wert": false,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "direkter Export ohne USA"
+    },
+    "subunternehmer": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "Beauftragung mitversichert"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz FH---0102Z0",
+     "hinweis": "Leistungsübersicht je Stufe"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "mannheimer-betriebshaftpflicht",
+   "gesellschaft": "mannheimer-versicherung",
+   "anbieter": "Mannheimer",
+   "produkt": "Betriebshaftpflicht",
+   "tarif": "HF_022",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://makler.mannheimer.de/cms-media/g/makler_portal/betriebs_und_berufshaftpflicht/angebot_und_beratung/hf_022_0725.pdf",
+    "dokument": "Mannheimer Betriebshaftpflicht, Leistungsübersicht HF_022 (07/2025)",
+    "stand": "2025-07",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "bhv",
+   "kriterien": {
+    "mietsach_gebaeude": {
+     "wert": true,
+     "fundstelle": "Mannheimer HF_022",
+     "hinweis": "bis zur Sachschadensumme"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Mannheimer HF_022",
+     "hinweis": "500.000 €"
+    },
+    "taetigkeitsschaeden": {
+     "wert": true,
+     "fundstelle": "Mannheimer HF_022"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Mannheimer HF_022",
+     "hinweis": "bis 6 Mio. €"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abwasser": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "umweltschaden": {
+     "wert": true,
+     "fundstelle": "Mannheimer HF_022",
+     "hinweis": "Umweltrisiko 3 Mio. €"
+    },
+    "nachbesserung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "produkt_erweitert": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "datenhaftpflicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "be_entladen": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "forderungsausfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 3,
+     "fundstelle": "Mannheimer HF_022",
+     "hinweis": "auf Wunsch höher"
+    },
+    "taetigkeit_summe": {
+     "wert": 1000000,
+     "fundstelle": "Mannheimer HF_022"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ausland_usa": {
+     "wert": false,
+     "fundstelle": "Mannheimer HF_022",
+     "hinweis": "Export ohne USA/Kanada"
+    },
+    "subunternehmer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Mannheimer HF_022",
+     "hinweis": "Markt und Vorversicherung je 1 Mio. €"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Mannheimer HF_022",
+     "hinweis": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "bayerische-betriebshaftpflicht",
+   "gesellschaft": "die-bayerische-allgemeine-versicherung",
+   "anbieter": "die Bayerische",
+   "produkt": "Betriebs- und Berufshaftpflicht",
+   "tarif": "B 220124",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.dieBayerische.de/dam/jcr:dce2639f-bb53-4f88-a4e7-4221f0449331/220101_leistungsuebersicht_gewerbe.pdf",
+    "dokument": "die Bayerische Betriebs- und Berufshaftpflicht, Leistungsübersicht B 220124 (06.22)",
+    "stand": "2022-06",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "bhv",
+   "kriterien": {
+    "mietsach_gebaeude": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220124",
+     "hinweis": "Feuer, Wasser, Abwasser voll; sonst 100.000 €"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220124",
+     "hinweis": "100.000 €"
+    },
+    "taetigkeitsschaeden": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220124",
+     "hinweis": "Tätigkeits- und Obhutsschäden"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220124",
+     "hinweis": "Folgeschäden 25.000 €"
+    },
+    "allmaehlichkeit": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220124",
+     "hinweis": "nur optional"
+    },
+    "abwasser": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220124"
+    },
+    "umweltschaden": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220124",
+     "hinweis": "Grunddeckung 500.000 €"
+    },
+    "nachbesserung": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220124",
+     "hinweis": "100.000 €, SB 500 €"
+    },
+    "produkt_erweitert": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220124",
+     "hinweis": "nur für bestimmte Branchen"
+    },
+    "datenhaftpflicht": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220124",
+     "hinweis": "100.000 €"
+    },
+    "be_entladen": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220124"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220124",
+     "hinweis": "50.000 €"
+    },
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "taetigkeit_summe": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ausland_usa": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220124",
+     "hinweis": "ohne USA/Kanada"
+    },
+    "subunternehmer": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220124",
+     "hinweis": "nur optional"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220124",
+     "hinweis": "bis 500.000 €"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220124"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220124",
+     "hinweis": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}

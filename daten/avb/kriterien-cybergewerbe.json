@@ -1,0 +1,304 @@
+{
+ "id": "cybergewerbe",
+ "name": "Cyber Gewerbe",
+ "katalog_version": "2026-12-25 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die Cyberversicherung kleiner und mittlerer Unternehmen (Eigenschäden, Haftpflicht, Krisenhilfe). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird die höchste Tarifstufe ohne zubuchbare Bausteine; Bausteine gegen Mehrbeitrag zählen als nicht enthalten.",
+  "Höchste wählbare Summe, niedrigste wählbare Selbstbeteiligung."
+ ],
+ "kriterien": [
+  {
+   "id": "betriebsunterbrechung",
+   "gruppe": "umfang",
+   "frage": "Cyber-Betriebsunterbrechung eingeschlossen",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "datenwiederherstellung",
+   "gruppe": "umfang",
+   "frage": "Wiederherstellung von Daten und Systemen",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "forensik",
+   "gruppe": "umfang",
+   "frage": "IT-Forensik schon bei begründetem Verdacht",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "krisenhotline",
+   "gruppe": "umfang",
+   "frage": "Krisenhotline bzw. Notfalldienst rund um die Uhr",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "erpressung",
+   "gruppe": "umfang",
+   "frage": "Cyber-Erpressung (Ransomware) eingeschlossen",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "haftpflicht",
+   "gruppe": "umfang",
+   "frage": "Cyber- und Datenschutz-Haftpflicht",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "vertrauensschaden",
+   "gruppe": "umfang",
+   "frage": "Social Engineering, Fake President, Vertrauensschaden",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "zahlungsbetrug",
+   "gruppe": "umfang",
+   "frage": "Zahlungsbetrug, manipulierte Rechnungen bzw. Forderungsausfall",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "benachrichtigung_pr",
+   "gruppe": "umfang",
+   "frage": "Benachrichtigungskosten und Krisenkommunikation",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "bussgelder",
+   "gruppe": "umfang",
+   "frage": "Bußgelder und Vertragsstrafen (soweit zulässig)",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "hardware",
+   "gruppe": "umfang",
+   "frage": "Ersatz beschädigter IT-Hardware",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "bedienfehler",
+   "gruppe": "umfang",
+   "frage": "Bedienfehler mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "cloudausfall",
+   "gruppe": "umfang",
+   "frage": "Ausfall externer Dienstleister bzw. Cloud",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "versicherungssumme",
+   "gruppe": "summen",
+   "frage": "Höchste Versicherungssumme (€)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 1000000,
+     "punkte": 100
+    },
+    {
+     "ab": 500000,
+     "punkte": 70
+    },
+    {
+     "ab": 250000,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "zeitlicher_selbstbehalt",
+   "gruppe": "summen",
+   "frage": "Zeitlicher Selbstbehalt bei Betriebsunterbrechung (Stunden)",
+   "typ": "zahl",
+   "einheit": "Std.",
+   "gewicht": 2,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 12,
+     "punkte": 70
+    },
+    {
+     "bis": 24,
+     "punkte": 40
+    },
+    {
+     "bis": 48,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "selbstbeteiligung",
+   "gruppe": "summen",
+   "frage": "Niedrigste Selbstbeteiligung je Schaden (€)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 1,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 500,
+     "punkte": 70
+    },
+    {
+     "bis": 1000,
+     "punkte": 40
+    },
+    {
+     "bis": 2500,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "keine_it_mindeststandards",
+   "gruppe": "ausschluesse",
+   "frage": "Keine harten IT-Mindeststandards als Leistungsvoraussetzung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "praevention",
+   "gruppe": "kunde",
+   "frage": "Präventionsleistungen (Schulung, Phishing-Test, Scan)",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "rueckwaerts",
+   "gruppe": "kunde",
+   "frage": "Rückwärtsdeckung für unbekannte Vorschäden",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "nachmeldefrist",
+   "gruppe": "kunde",
+   "frage": "Nachmeldefrist nach Vertragsende",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}
