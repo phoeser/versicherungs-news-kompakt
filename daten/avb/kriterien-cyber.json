@@ -1,0 +1,333 @@
+{
+ "id": "cyber",
+ "name": "Cyberversicherung privat",
+ "katalog_version": "2026-12-25 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die private Cyberversicherung bzw. den Internet-Schutzbrief (Eigenschäden aus Online-Kauf, Banking, Identitätsmissbrauch, Cybermobbing und Datenverlust). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Tarif im Standard, ohne zubuchbare Bausteine (z. B. separater Cyber-Rechtsschutz).",
+  "Reine Service- oder Beratungsleistungen zählen nur, wenn sie ausdrücklich zugesagt sind."
+ ],
+ "kriterien": [
+  {
+   "id": "online_shopping",
+   "gruppe": "umfang",
+   "frage": "Schäden beim Online-Kauf oder -Verkauf (Nichtlieferung, Betrug) erstattet",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "online_banking",
+   "gruppe": "umfang",
+   "frage": "Vermögensschäden durch Phishing, Pharming, Skimming oder Kartenmissbrauch erstattet",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "identitaet",
+   "gruppe": "umfang",
+   "frage": "Identitätsmissbrauch: Vermögensschäden und Kosten (z. B. Ausweis- und Kartenersatz) erstattet",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "cybermobbing",
+   "gruppe": "umfang",
+   "frage": "Cybermobbing: psychologische Hilfe und Löschung rufschädigender Inhalte",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "datenrettung",
+   "gruppe": "umfang",
+   "frage": "Datenrettung und Wiederherstellung nach Schadsoftware",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "erpressung",
+   "gruppe": "umfang",
+   "frage": "Cyber-Erpressung bzw. Ransomware ausdrücklich versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "rechtsberatung",
+   "gruppe": "umfang",
+   "frage": "Anwaltliche Beratung bzw. Anwaltskosten bei Internetdelikten",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "internet_haftpflicht",
+   "gruppe": "umfang",
+   "frage": "Internet-Haftpflicht (z. B. Weitergabe von Schadsoftware, Datenschutz- oder Urheberrechtsverstoß)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "smarthome",
+   "gruppe": "umfang",
+   "frage": "Smart-Home-Geräte und Telefonanlagen mitversichert",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "assistance",
+   "gruppe": "umfang",
+   "frage": "Telefonische Soforthilfe rund um die Uhr (IT- bzw. Rechtshilfe)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "versicherungssumme",
+   "gruppe": "summen",
+   "frage": "Höchstentschädigung je Versicherungsfall für Eigenschäden (€)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 4,
+   "schwellen": [
+    {
+     "ab": 50000,
+     "punkte": 100
+    },
+    {
+     "ab": 25000,
+     "punkte": 80
+    },
+    {
+     "ab": 15000,
+     "punkte": 60
+    },
+    {
+     "ab": 10000,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "shopping_summe",
+   "gruppe": "summen",
+   "frage": "Höchstentschädigung für Online-Shopping-Schäden je Fall (€)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 5000,
+     "punkte": 100
+    },
+    {
+     "ab": 3000,
+     "punkte": 70
+    },
+    {
+     "ab": 1000,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "banking_summe",
+   "gruppe": "summen",
+   "frage": "Höchstentschädigung für Online-Banking- und Kartenschäden je Fall (€)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 15000,
+     "punkte": 100
+    },
+    {
+     "ab": 5000,
+     "punkte": 70
+    },
+    {
+     "ab": 2500,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "selbstbeteiligung",
+   "gruppe": "summen",
+   "frage": "Selbstbeteiligung je Schaden in der Standardvariante",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 150,
+     "punkte": 70
+    },
+    {
+     "bis": 250,
+     "punkte": 40
+    },
+    {
+     "bis": 500,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "grobe_fahrlaessigkeit",
+   "gruppe": "ausschluesse",
+   "frage": "Kein Leistungsabzug bei grober Fahrlässigkeit (z. B. auf Phishing-Mail hereingefallen)",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "keine_virenschutzpflicht",
+   "gruppe": "ausschluesse",
+   "frage": "Keine Pflicht zu aktuellem Virenschutz bzw. Updates als Leistungsvoraussetzung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "weltweit",
+   "gruppe": "ausschluesse",
+   "frage": "Versicherungsschutz weltweit bzw. mindestens EU-weit",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "familie",
+   "gruppe": "kunde",
+   "frage": "Familie bzw. Haushaltsangehörige mitversichert",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "kuendigungsverzicht",
+   "gruppe": "kunde",
+   "frage": "Verzicht auf Kündigung durch den Versicherer nach einem Schaden",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "innovationsklausel",
+   "gruppe": "kunde",
+   "frage": "Künftige beitragsfreie Leistungsverbesserungen gelten automatisch (Innovationsklausel)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "praevention",
+   "gruppe": "kunde",
+   "frage": "Präventionsleistungen (z. B. Datenleck-Überwachung, Identitätsschutz-Monitoring)",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,527 @@
+{
+ "sparte": "cyber",
+ "stand": "2026-12-25",
+ "tarife": [
+  {
+   "id": "inter-cyberguard",
+   "gesellschaft": "inter-allgemeine-versicherung",
+   "anbieter": "INTER",
+   "produkt": "CyberGuard",
+   "tarif": "Standard",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://makler.inter.de/fileadmin/user_upload/komposit/privat/cyber/INTER_Cyber_Leistung.pdf",
+    "dokument": "INTER CyberGuard, Leistungsübersicht (cyberguard 2407)",
+    "stand": "2024-07",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "cyber",
+   "kriterien": {
+    "online_shopping": {
+     "wert": true,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "Kauf und Verkauf, ab 50 € Warenwert, 2 Fälle/Jahr"
+    },
+    "online_banking": {
+     "wert": true,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "Phishing, Pharming, Skimming"
+    },
+    "identitaet": {
+     "wert": true,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "inkl. Ersatz von Karten und Ausweisen"
+    },
+    "cybermobbing": {
+     "wert": true,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "psychologische Beratung 500 €, Löschung"
+    },
+    "datenrettung": {
+     "wert": true,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "bis 2.000 €"
+    },
+    "erpressung": {
+     "wert": false,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "nicht genannt"
+    },
+    "rechtsberatung": {
+     "wert": true,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "anwaltliche Erstberatung nach RVG"
+    },
+    "internet_haftpflicht": {
+     "wert": true,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "Weitergabe von Schadsoftware bis 2.500 €"
+    },
+    "smarthome": {
+     "wert": true,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "Reparatur bis 15.000 €"
+    },
+    "assistance": {
+     "wert": false,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "Hotline, nicht ausdrücklich 24 Std."
+    },
+    "versicherungssumme": {
+     "wert": 15000,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "insgesamt je Fall 15.000 €"
+    },
+    "shopping_summe": {
+     "wert": 15000,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht"
+    },
+    "banking_summe": {
+     "wert": 15000,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "keine SB genannt"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_virenschutzpflicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "EU-weit"
+    },
+    "familie": {
+     "wert": true,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "Familie im Haushalt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "Leistungs-Upgrade"
+    },
+    "praevention": {
+     "wert": false,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "nicht genannt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht",
+     "hinweis": "Leistungsübersicht, AVB separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "INTER CyberGuard Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vgh-cyberschutz-privat",
+   "gesellschaft": "vgh-landschaftliche-brandkasse-hannover",
+   "anbieter": "VGH",
+   "produkt": "CyberSchutz Privatkunden",
+   "tarif": "Standard",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/CyberSchutz_Prospekt_Privatkunden.pdf",
+    "dokument": "VGH CyberSchutz Privatkunden, Prospekt",
+    "stand": "2026",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "cyber",
+   "kriterien": {
+    "online_shopping": {
+     "wert": true,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "nicht oder falsch gelieferte Ware"
+    },
+    "online_banking": {
+     "wert": true,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "Phishing, Beispiel 2.500 €"
+    },
+    "identitaet": {
+     "wert": true,
+     "fundstelle": "VGH CyberSchutz Prospekt"
+    },
+    "cybermobbing": {
+     "wert": true,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "psychologische Beratung, Löschung"
+    },
+    "datenrettung": {
+     "wert": true,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "bis 3.000 €"
+    },
+    "erpressung": {
+     "wert": false,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "nicht genannt"
+    },
+    "rechtsberatung": {
+     "wert": false,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "nur mit optionalem Cyber-Rechtsschutz"
+    },
+    "internet_haftpflicht": {
+     "wert": true,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "Schadprogramme, Datenschutz, Urheberrecht, Mobbing durch Kinder"
+    },
+    "smarthome": {
+     "wert": true,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "Mehrkosten bei Smarthome-Geräten"
+    },
+    "assistance": {
+     "wert": true,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "24/7 telefonischer Notdienst"
+    },
+    "versicherungssumme": {
+     "wert": 20000,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "je 20.000 € für Eigen- und Drittschäden"
+    },
+    "shopping_summe": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "banking_summe": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": 150,
+     "fundstelle": "VGH CyberSchutz Prospekt"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_virenschutzpflicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "familie": {
+     "wert": false,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "pruefen": true,
+     "hinweis": "nur Haftpflicht für minderjährige Kinder genannt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "praevention": {
+     "wert": true,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "Cyber-Fuchs Privat: Scans und Datenpannen-Prüfung"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "Prospekt, AVB separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "VGH CyberSchutz Prospekt",
+     "hinweis": "keine Tabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "sv-internetschutz",
+   "gesellschaft": "sv-sparkassenversicherung-gebaudeversicherung",
+   "anbieter": "SV SparkassenVersicherung",
+   "produkt": "InternetSchutz",
+   "tarif": "Standard",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.sparkassenversicherung.de/export/sites/svag/_resources/download_galerien/internetschutz/leistungsuebersicht-internetschutz.pdf",
+    "dokument": "SV SparkassenVersicherung InternetSchutz, Leistungsübersicht (3453-04001/0921, Stand 09/2021)",
+    "stand": "2021-09",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "cyber",
+   "kriterien": {
+    "online_shopping": {
+     "wert": true,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht",
+     "hinweis": "Kauf und Verkauf je bis 3.000 €"
+    },
+    "online_banking": {
+     "wert": true,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht",
+     "hinweis": "bis 15.000 €"
+    },
+    "identitaet": {
+     "wert": true,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht",
+     "hinweis": "bis 15.000 €, Ausweisersatz bis 250 €"
+    },
+    "cybermobbing": {
+     "wert": true,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht",
+     "hinweis": "psychologische Erstberatung, Löschung"
+    },
+    "datenrettung": {
+     "wert": true,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht",
+     "hinweis": "bis 2.000 €"
+    },
+    "erpressung": {
+     "wert": false,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht",
+     "hinweis": "nicht genannt"
+    },
+    "rechtsberatung": {
+     "wert": true,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht",
+     "hinweis": "rechtliche Erstberatung nach Datenmissbrauch"
+    },
+    "internet_haftpflicht": {
+     "wert": false,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht",
+     "hinweis": "nicht genannt"
+    },
+    "smarthome": {
+     "wert": false,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht",
+     "hinweis": "nicht genannt"
+    },
+    "assistance": {
+     "wert": false,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht",
+     "hinweis": "nicht genannt"
+    },
+    "versicherungssumme": {
+     "wert": 15000,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht",
+     "hinweis": "Online-Banking und Identität"
+    },
+    "shopping_summe": {
+     "wert": 3000,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht"
+    },
+    "banking_summe": {
+     "wert": 15000,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht"
+    },
+    "selbstbeteiligung": {
+     "wert": 150,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht",
+     "hinweis": "150 € bei Zahlungsinstituten"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_virenschutzpflicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "familie": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "praevention": {
+     "wert": true,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht",
+     "hinweis": "Identitätsschutz Owl"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht",
+     "hinweis": "Leistungsübersicht, AVB separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "SV InternetSchutz Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "barmenia-internet-schutzbrief",
+   "gesellschaft": "barmenia-allgemeine-versicherung",
+   "anbieter": "Barmenia",
+   "produkt": "Internet-Schutzbrief",
+   "tarif": "A 3430",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/ba/bedingungen/A3430.pdf",
+    "dokument": "Barmenia-Internet-Schutzbrief, Bedingungen A 3430-04 (Stand 01.01.2023)",
+    "stand": "2023-01",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "cyber",
+   "kriterien": {
+    "online_shopping": {
+     "wert": false,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 3.1.2",
+     "hinweis": "nur telefonische Rechtsberatung"
+    },
+    "online_banking": {
+     "wert": false,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "identitaet": {
+     "wert": true,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 3.1.1",
+     "pruefen": true,
+     "hinweis": "Online-Schutz-Radar als Service, keine Erstattung"
+    },
+    "cybermobbing": {
+     "wert": true,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 3.2.1",
+     "hinweis": "Löschung bis 5.000 € je Jahr, psychologische Akuthilfe"
+    },
+    "datenrettung": {
+     "wert": true,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 3.2.2",
+     "hinweis": "bis 500 €, 3 Monate Wartezeit"
+    },
+    "erpressung": {
+     "wert": false,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "rechtsberatung": {
+     "wert": true,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 3.1.2",
+     "hinweis": "telefonische Erstberatung"
+    },
+    "internet_haftpflicht": {
+     "wert": false,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "smarthome": {
+     "wert": false,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 2.3",
+     "hinweis": "nur PC, Laptop, Tablet, Smartphone"
+    },
+    "assistance": {
+     "wert": false,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 1.1",
+     "hinweis": "nur Schadenmeldung rund um die Uhr"
+    },
+    "versicherungssumme": {
+     "wert": 5000,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 3.2.1",
+     "hinweis": "höchste genannte Einzelsumme"
+    },
+    "shopping_summe": {
+     "wert": 0,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430",
+     "hinweis": "keine Erstattung"
+    },
+    "banking_summe": {
+     "wert": 0,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430",
+     "hinweis": "keine Erstattung"
+    },
+    "selbstbeteiligung": {
+     "wert": 50,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430",
+     "hinweis": "50 € bei Löschung und Datenrettung"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 5.2, 6.3",
+     "hinweis": "Kürzung nach Schwere des Verschuldens"
+    },
+    "keine_virenschutzpflicht": {
+     "wert": false,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 6.1",
+     "hinweis": "Virenscanner bzw. Firewall nach Stand der Technik"
+    },
+    "weltweit": {
+     "wert": false,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 4",
+     "hinweis": "nur Deutschland"
+    },
+    "familie": {
+     "wert": true,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 2.2",
+     "hinweis": "Personen in häuslicher Gemeinschaft"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 7.2",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 14"
+    },
+    "praevention": {
+     "wert": true,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430 Ziff. 3.1.1",
+     "hinweis": "Online-Schutz-Radar"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Barmenia Internet-Schutzbrief A 3430",
+     "hinweis": "keine Tabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
