@@ -1,0 +1,657 @@
+{
+ "hinweis": "Fragen des Alttarif-Checks (/alttarif-check/). k = Kriterium im Katalog der Sparte, opt = [Text, Wert] vom schwächsten zum stärksten; ohne opt gilt Nein/Ja. Zahlen sind Untergrenzen der Stufe (bei „weniger ist besser“ Obergrenzen).",
+ "sparten": {
+  "phv": {
+   "slug": "privathaftpflicht",
+   "name": "Privathaftpflicht",
+   "fragen": [
+    {
+     "k": "deckungssumme",
+     "frage": "Wie hoch ist die Versicherungssumme?",
+     "wo": "Steht im Versicherungsschein als „Versicherungssumme“ oder „Deckungssumme“.",
+     "opt": [
+      [
+       "unter 5 Mio. €",
+       0
+      ],
+      [
+       "5 bis unter 10 Mio. €",
+       5
+      ],
+      [
+       "10 bis unter 20 Mio. €",
+       10
+      ],
+      [
+       "20 bis unter 50 Mio. €",
+       20
+      ],
+      [
+       "50 Mio. € oder mehr",
+       50
+      ]
+     ]
+    },
+    {
+     "k": "forderungsausfall",
+     "frage": "Zahlt der Vertrag, wenn jemand Sie schädigt und selbst nicht zahlen kann?",
+     "wo": "Suchen Sie nach „Forderungsausfall“ oder „Ausfalldeckung“."
+    },
+    {
+     "k": "mietsachen_beweglich",
+     "frage": "Sind geliehene oder gemietete Sachen versichert, etwa Werkzeug oder eine Kamera?",
+     "wo": "Suchen Sie nach „bewegliche Sachen“, „geliehen“ oder „gemietet“."
+    },
+    {
+     "k": "gefaelligkeit",
+     "frage": "Zahlt der Vertrag bei Gefälligkeiten, etwa beim Umzug von Freunden?",
+     "wo": "Suchen Sie nach „Gefälligkeit“."
+    },
+    {
+     "k": "deliktunfaehige_kinder",
+     "frage": "Sind Schäden durch kleine Kinder unter 7 Jahren versichert?",
+     "wo": "Suchen Sie nach „deliktunfähig“ oder „nicht deliktsfähig“."
+    },
+    {
+     "k": "schluessel_beruflich",
+     "frage": "Ist der Verlust von Schlüsseln des Arbeitgebers versichert?",
+     "wo": "Suchen Sie nach „Schlüssel“ und „beruflich“ oder „Dienstschlüssel“."
+    },
+    {
+     "k": "kinder_ausbildung",
+     "frage": "Bis wann sind volljährige Kinder mitversichert?",
+     "wo": "Suchen Sie nach „mitversicherte Personen“ oder „Ausbildung“.",
+     "opt": [
+      [
+       "gar nicht",
+       "nein"
+      ],
+      [
+       "nur während der Ausbildung",
+       "erstausbildung"
+      ],
+      [
+       "auch in Wartezeiten und im Freiwilligendienst",
+       "inkl-wartezeit-und-dienst"
+      ]
+     ]
+    },
+    {
+     "k": "ausland",
+     "frage": "Wie lange gilt der Schutz weltweit im Ausland?",
+     "wo": "Suchen Sie nach „Auslandsaufenthalt“.",
+     "opt": [
+      [
+       "unter 1 Jahr",
+       0
+      ],
+      [
+       "1 Jahr",
+       1
+      ],
+      [
+       "2 Jahre",
+       2
+      ],
+      [
+       "3 bis 4 Jahre",
+       3
+      ],
+      [
+       "5 Jahre oder länger",
+       5
+      ]
+     ]
+    },
+    {
+     "k": "deliktunfaehige_erwachsene",
+     "frage": "Sind Schäden durch demenzkranke Angehörige versichert?",
+     "wo": "Suchen Sie nach „deliktunfähig“ und „Erwachsene“."
+    },
+    {
+     "k": "innovationsklausel",
+     "frage": "Gelten spätere Verbesserungen von selbst für Ihren Vertrag?",
+     "wo": "Suchen Sie nach „Leistungsverbesserung“, „Innovation“ oder „Update“."
+    }
+   ]
+  },
+  "hausrat": {
+   "slug": "hausrat",
+   "name": "Hausrat",
+   "fragen": [
+    {
+     "k": "grobe_fahrlaessigkeit",
+     "frage": "Zahlt der Vertrag auch bei grober Fahrlässigkeit voll, etwa bei einer vergessenen Kerze?",
+     "wo": "Suchen Sie nach „grob fahrlässig“ oder „grobe Fahrlässigkeit“.",
+     "opt": [
+      [
+       "nein, der Versicherer darf kürzen",
+       0
+      ],
+      [
+       "nur bis zu einer Grenze",
+       1
+      ],
+      [
+       "ja, ohne Kürzung",
+       100
+      ]
+     ]
+    },
+    {
+     "k": "fahrrad",
+     "frage": "Ist Fahrraddiebstahl auch draußen versichert, ohne Zusatzbaustein?",
+     "wo": "Suchen Sie nach „Fahrrad“. Ein bezahlter Zusatz zählt hier als Nein."
+    },
+    {
+     "k": "wertsachen",
+     "frage": "Bis zu welchem Anteil der Versicherungssumme sind Wertsachen versichert?",
+     "wo": "Suchen Sie nach „Wertsachen“ und „Entschädigungsgrenze“.",
+     "opt": [
+      [
+       "unter 20 %",
+       0
+      ],
+      [
+       "20 bis unter 25 %",
+       20
+      ],
+      [
+       "25 bis unter 30 %",
+       25
+      ],
+      [
+       "30 bis unter 40 %",
+       30
+      ],
+      [
+       "40 % oder mehr",
+       40
+      ]
+     ]
+    },
+    {
+     "k": "unterversicherungsverzicht",
+     "frage": "Verzichtet der Versicherer auf den Einwand der Unterversicherung?",
+     "wo": "Suchen Sie nach „Unterversicherungsverzicht“. Oft hängt er an der richtigen Wohnfläche."
+    },
+    {
+     "k": "ueberspannung",
+     "frage": "Sind Überspannungsschäden durch Blitz versichert?",
+     "wo": "Suchen Sie nach „Überspannung“."
+    },
+    {
+     "k": "einfacher_diebstahl",
+     "frage": "Ist einfacher Diebstahl versichert, etwa von Gartenmöbeln oder Wäsche?",
+     "wo": "Suchen Sie nach „einfacher Diebstahl“ oder „Gartenmöbel“."
+    },
+    {
+     "k": "diebstahl_kfz",
+     "frage": "Ist Diebstahl aus dem verschlossenen Auto versichert?",
+     "wo": "Suchen Sie nach „Kraftfahrzeug“ und „Diebstahl“."
+    },
+    {
+     "k": "phishing",
+     "frage": "Sind Schäden durch Phishing beim Online-Banking versichert?",
+     "wo": "Suchen Sie nach „Phishing“ oder „Online-Banking“."
+    },
+    {
+     "k": "aussenversicherung",
+     "frage": "Bis zu welchem Anteil der Summe sind Ihre Sachen auf Reisen versichert?",
+     "wo": "Suchen Sie nach „Außenversicherung“.",
+     "opt": [
+      [
+       "unter 10 %",
+       0
+      ],
+      [
+       "10 bis unter 20 %",
+       10
+      ],
+      [
+       "20 bis unter 30 %",
+       20
+      ],
+      [
+       "30 bis unter 100 %",
+       30
+      ],
+      [
+       "100 %",
+       100
+      ]
+     ]
+    },
+    {
+     "k": "innovationsklausel",
+     "frage": "Gelten spätere Verbesserungen von selbst für Ihren Vertrag?",
+     "wo": "Suchen Sie nach „Leistungsverbesserung“, „Innovation“ oder „Update“."
+    }
+   ]
+  },
+  "wohngebaeude": {
+   "slug": "wohngebaeude",
+   "name": "Wohngebäude",
+   "extra": "Elementarschäden wie Starkregen, Überschwemmung und Rückstau sind auch heute fast immer ein eigener Zusatzbaustein. Prüfen Sie bei einem alten Vertrag, ob Sie ihn haben. Er ist einer der wichtigsten Punkte beim Haus.",
+   "fragen": [
+    {
+     "k": "grobe_fahrlaessigkeit",
+     "frage": "Zahlt der Vertrag auch bei grober Fahrlässigkeit voll?",
+     "wo": "Suchen Sie nach „grob fahrlässig“ oder „grobe Fahrlässigkeit“.",
+     "opt": [
+      [
+       "nein, der Versicherer darf kürzen",
+       0
+      ],
+      [
+       "nur bis zu einer Grenze",
+       1
+      ],
+      [
+       "ja, ohne Kürzung",
+       100
+      ]
+     ]
+    },
+    {
+     "k": "unterversicherungsverzicht",
+     "frage": "Verzichtet der Versicherer auf den Einwand der Unterversicherung?",
+     "wo": "Suchen Sie nach „Unterversicherungsverzicht“, „Wert 1914“ oder „Wohnflächenmodell“."
+    },
+    {
+     "k": "ableitungsrohre",
+     "frage": "Sind Abwasserrohre auf dem Grundstück versichert, auch außerhalb des Hauses?",
+     "wo": "Suchen Sie nach „Ableitungsrohre“."
+    },
+    {
+     "k": "ueberspannung",
+     "frage": "Sind Überspannungsschäden durch Blitz versichert?",
+     "wo": "Suchen Sie nach „Überspannung“."
+    },
+    {
+     "k": "aufraeumkosten",
+     "frage": "Bis zu welcher Höhe sind Aufräum- und Abbruchkosten versichert?",
+     "wo": "Suchen Sie nach „Aufräumungskosten“ oder „Abbruchkosten“.",
+     "opt": [
+      [
+       "unter 10 % der Summe",
+       0
+      ],
+      [
+       "10 bis unter 25 %",
+       10
+      ],
+      [
+       "25 bis unter 100 %",
+       25
+      ],
+      [
+       "100 % der Summe oder mehr",
+       100
+      ]
+     ]
+    },
+    {
+     "k": "mehrkosten_behoerde",
+     "frage": "Bis zu welcher Höhe sind Mehrkosten durch neue Bauvorschriften versichert?",
+     "wo": "Suchen Sie nach „behördliche Wiederherstellungsbeschränkungen“ oder „Mehrkosten“.",
+     "opt": [
+      [
+       "unter 10 % der Summe oder gar nicht",
+       0
+      ],
+      [
+       "10 bis unter 25 %",
+       10
+      ],
+      [
+       "25 bis unter 100 %",
+       25
+      ],
+      [
+       "100 % der Summe",
+       100
+      ]
+     ]
+    },
+    {
+     "k": "photovoltaik",
+     "frage": "Ist eine Solaranlage auf dem Dach ohne Zusatzbaustein versichert?",
+     "wo": "Suchen Sie nach „Photovoltaik“ oder „Solar“."
+    },
+    {
+     "k": "mietausfall",
+     "frage": "Wie lange zahlt der Vertrag Mietausfall, wenn das Haus unbewohnbar ist?",
+     "wo": "Suchen Sie nach „Mietausfall“ oder „Mietwert“.",
+     "opt": [
+      [
+       "gar nicht",
+       0
+      ],
+      [
+       "bis 12 Monate",
+       1
+      ],
+      [
+       "13 bis 24 Monate",
+       13
+      ],
+      [
+       "länger als 24 Monate",
+       25
+      ]
+     ]
+    },
+    {
+     "k": "waermepumpe",
+     "frage": "Sind Wärmepumpe und Ladestation versichert?",
+     "wo": "Suchen Sie nach „Wärmepumpe“ oder „Wallbox“."
+    }
+   ]
+  },
+  "unfall": {
+   "slug": "unfall",
+   "name": "Unfall",
+   "fragen": [
+    {
+     "k": "mitwirkung",
+     "frage": "Ab welchem Anteil kürzt der Versicherer wegen Vorerkrankungen?",
+     "wo": "Suchen Sie nach „Mitwirkung“ oder „Mitwirkungsanteil“.",
+     "opt": [
+      [
+       "schon unter 40 %",
+       0
+      ],
+      [
+       "ab 40 %",
+       40
+      ],
+      [
+       "ab 50 %",
+       50
+      ],
+      [
+       "ab 75 %",
+       75
+      ],
+      [
+       "gar nicht",
+       100
+      ]
+     ]
+    },
+    {
+     "k": "gliedertaxe_hand",
+     "frage": "Wie viel Prozent gelten beim Verlust einer Hand?",
+     "wo": "Suchen Sie nach „Gliedertaxe“.",
+     "opt": [
+      [
+       "55 % oder weniger",
+       0
+      ],
+      [
+       "56 bis 64 %",
+       56
+      ],
+      [
+       "65 bis 69 %",
+       65
+      ],
+      [
+       "70 % oder mehr",
+       70
+      ]
+     ]
+    },
+    {
+     "k": "invaliditaet_eintritt",
+     "frage": "In welcher Zeit nach dem Unfall muss die Invalidität eingetreten sein?",
+     "wo": "Suchen Sie nach „Invalidität“ und „innerhalb von … Monaten“.",
+     "opt": [
+      [
+       "12 Monate",
+       0
+      ],
+      [
+       "13 bis 15 Monate",
+       13
+      ],
+      [
+       "16 bis 23 Monate",
+       16
+      ],
+      [
+       "24 Monate oder länger",
+       24
+      ]
+     ]
+    },
+    {
+     "k": "zecken",
+     "frage": "Sind Infektionen durch Zeckenbisse versichert?",
+     "wo": "Suchen Sie nach „Zecke“, „Borreliose“ oder „FSME“."
+    },
+    {
+     "k": "bewusstsein",
+     "frage": "Sind Unfälle durch Schwindel oder Ohnmacht versichert?",
+     "wo": "Suchen Sie nach „Bewusstseinsstörung“."
+    },
+    {
+     "k": "kraftanstrengung",
+     "frage": "Sind Zerrungen und Risse durch eigene Bewegung versichert?",
+     "wo": "Suchen Sie nach „erhöhte Kraftanstrengung“ oder „Eigenbewegung“."
+    },
+    {
+     "k": "herzinfarkt",
+     "frage": "Sind Unfälle durch Herzinfarkt oder Schlaganfall versichert?",
+     "wo": "Suchen Sie nach „Herzinfarkt“."
+    },
+    {
+     "k": "bergungskosten",
+     "frage": "Bis zu welchem Betrag sind Such- und Bergungskosten versichert?",
+     "wo": "Suchen Sie nach „Bergungskosten“.",
+     "opt": [
+      [
+       "unter 10.000 €",
+       0
+      ],
+      [
+       "10.000 bis unter 25.000 €",
+       10000
+      ],
+      [
+       "25.000 bis unter 50.000 €",
+       25000
+      ],
+      [
+       "50.000 bis unter 100.000 €",
+       50000
+      ],
+      [
+       "100.000 € oder mehr",
+       100000
+      ]
+     ]
+    },
+    {
+     "k": "innovationsklausel",
+     "frage": "Gelten spätere Verbesserungen von selbst für Ihren Vertrag?",
+     "wo": "Suchen Sie nach „Leistungsverbesserung“ oder „Innovation“."
+    }
+   ]
+  },
+  "rechtsschutz": {
+   "slug": "rechtsschutz",
+   "name": "Rechtsschutz",
+   "fragen": [
+    {
+     "k": "deckungssumme",
+     "frage": "Wie hoch ist die Versicherungssumme je Fall?",
+     "wo": "Steht im Versicherungsschein.",
+     "opt": [
+      [
+       "unter 500.000 €",
+       0
+      ],
+      [
+       "500.000 bis unter 1 Mio. €",
+       500000
+      ],
+      [
+       "1 bis unter 2 Mio. €",
+       1000000
+      ],
+      [
+       "2 Mio. € oder mehr",
+       2000000
+      ],
+      [
+       "unbegrenzt",
+       999999999
+      ]
+     ]
+    },
+    {
+     "k": "sozialrecht_widerspruch",
+     "frage": "Hilft der Vertrag schon beim Widerspruch gegen einen Bescheid der Sozialbehörde?",
+     "wo": "Suchen Sie nach „Sozial-Rechtsschutz“ und „Widerspruch“."
+    },
+    {
+     "k": "steuerrecht_vorgericht",
+     "frage": "Hilft der Vertrag schon beim Einspruch gegen den Steuerbescheid?",
+     "wo": "Suchen Sie nach „Steuer-Rechtsschutz“ und „Einspruch“."
+    },
+    {
+     "k": "aufhebungsvertrag",
+     "frage": "Ist die Beratung zu einem Aufhebungsvertrag versichert?",
+     "wo": "Suchen Sie nach „Aufhebungsvertrag“."
+    },
+    {
+     "k": "verwaltungsrecht",
+     "frage": "Ist Streit mit Behörden versichert, etwa um einen Schulplatz?",
+     "wo": "Suchen Sie nach „Verwaltungs-Rechtsschutz“."
+    },
+    {
+     "k": "internet",
+     "frage": "Ist Hilfe bei Cybermobbing und Identitätsmissbrauch versichert?",
+     "wo": "Suchen Sie nach „Internet“ oder „Persönlichkeitsrecht“."
+    },
+    {
+     "k": "kapitalanlage",
+     "frage": "Ist Streit um Geldanlagen zumindest teilweise versichert?",
+     "wo": "Suchen Sie nach „Kapitalanlage“ in den Ausschlüssen."
+    },
+    {
+     "k": "wartezeit",
+     "frage": "Wie lang ist die allgemeine Wartezeit?",
+     "wo": "Suchen Sie nach „Wartezeit“. Bei alten Verträgen ist sie meist längst vorbei.",
+     "opt": [
+      [
+       "länger als 3 Monate",
+       99
+      ],
+      [
+       "1 bis 3 Monate",
+       3
+      ],
+      [
+       "keine",
+       0
+      ]
+     ]
+    },
+    {
+     "k": "innovationsklausel",
+     "frage": "Gelten spätere Verbesserungen von selbst für Ihren Vertrag?",
+     "wo": "Suchen Sie nach „Leistungsverbesserung“ oder „Innovation“."
+    }
+   ]
+  },
+  "tierhalter": {
+   "slug": "hundehaftpflicht",
+   "name": "Hundehaftpflicht",
+   "fragen": [
+    {
+     "k": "deckungssumme",
+     "frage": "Wie hoch ist die Versicherungssumme?",
+     "wo": "Steht im Versicherungsschein.",
+     "opt": [
+      [
+       "unter 5 Mio. €",
+       0
+      ],
+      [
+       "5 bis unter 10 Mio. €",
+       5
+      ],
+      [
+       "10 bis unter 20 Mio. €",
+       10
+      ],
+      [
+       "20 bis unter 50 Mio. €",
+       20
+      ],
+      [
+       "50 Mio. € oder mehr",
+       50
+      ]
+     ]
+    },
+    {
+     "k": "mietsach_immobilie",
+     "frage": "Sind Schäden des Hundes in der Mietwohnung versichert?",
+     "wo": "Suchen Sie nach „Mietsachschäden“."
+    },
+    {
+     "k": "leinenzwang",
+     "frage": "Zahlt der Vertrag auch, wenn der Hund trotz Leinenpflicht frei lief?",
+     "wo": "Suchen Sie nach „Leine“ oder „Maulkorb“."
+    },
+    {
+     "k": "fremdhueter",
+     "frage": "Sind auch Personen versichert, die Ihren Hund ausführen?",
+     "wo": "Suchen Sie nach „Hüter“ oder „Fremdhüter“."
+    },
+    {
+     "k": "forderungsausfall",
+     "frage": "Zahlt der Vertrag, wenn ein fremder Hundehalter nicht zahlen kann?",
+     "wo": "Suchen Sie nach „Forderungsausfall“."
+    },
+    {
+     "k": "mietsach_beweglich",
+     "frage": "Sind geliehene Sachen versichert, etwa der Innenraum eines Mietwagens?",
+     "wo": "Suchen Sie nach „bewegliche Sachen“."
+    },
+    {
+     "k": "ausland",
+     "frage": "Wie lange gilt der Schutz im Ausland?",
+     "wo": "Suchen Sie nach „Auslandsaufenthalt“.",
+     "opt": [
+      [
+       "unter 1 Jahr",
+       0
+      ],
+      [
+       "1 bis unter 3 Jahre",
+       12
+      ],
+      [
+       "3 bis unter 5 Jahre",
+       36
+      ],
+      [
+       "5 Jahre oder unbegrenzt",
+       60
+      ]
+     ]
+    },
+    {
+     "k": "innovationsklausel",
+     "frage": "Gelten spätere Verbesserungen von selbst für Ihren Vertrag?",
+     "wo": "Suchen Sie nach „Leistungsverbesserung“ oder „Innovation“."
+    }
+   ]
+  }
+ }
+}

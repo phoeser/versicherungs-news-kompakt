@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Versicherungs News Kompakt//Branchenkalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Versicherungsbranche: Fristen der Aufsicht
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2027-solvency-ii-quartalsmeldung-fuer-das-4-quartal-2026@versicherung
+ s-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Solvency II: Quartalsmeldung für das 4. Quartal 2026
+DESCRIPTION:Für einzelne Versicherer\, fünf Wochen nach Quartalsende be
+ rechnet. Die BaFin kann abweichen.\nQuelle: SolvencyBridge\, https://sol
+ vencybridge.com/de/ressourcen/meldekalender\nBranchenkalender: https://v
+ ersicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-solvency-ii-quartalsmeldung-fuer-das-1-quartal-2027@versicherung
+ s-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Solvency II: Quartalsmeldung für das 1. Quartal 2027
+DESCRIPTION:Für einzelne Versicherer\, fünf Wochen nach Quartalsende be
+ rechnet. Die BaFin kann abweichen.\nQuelle: SolvencyBridge\, https://sol
+ vencybridge.com/de/ressourcen/meldekalender\nBranchenkalender: https://v
+ ersicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-solvenzberichte-sfcr-fuer-2026-sind-faellig@versicherungs-news-k
+ ompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Solvenzberichte (SFCR) für 2026 sind fällig
+DESCRIPTION:Neu sind 18 Wochen nach Ende des Geschäftsjahres. Den Tag ha
+ ben wir für Versicherer mit Kalenderjahr daraus berechnet.\nQuelle: BaF
+ in\, https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmit
+ teilung/2026/aufsichtsmitteilung_09_2026_weitere_aenderungen_aus_dem_sol
+ vencyII_review_va.html\nBranchenkalender: https://versicherungs-news-kom
+ pakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-solvency-ii-quartalsmeldung-fuer-das-2-quartal-2027@versicherung
+ s-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Solvency II: Quartalsmeldung für das 2. Quartal 2027
+DESCRIPTION:Für einzelne Versicherer\, fünf Wochen nach Quartalsende be
+ rechnet. Die BaFin kann abweichen.\nQuelle: SolvencyBridge\, https://sol
+ vencybridge.com/de/ressourcen/meldekalender\nBranchenkalender: https://v
+ ersicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-solvency-ii-quartalsmeldung-fuer-das-3-quartal-2027@versicherung
+ s-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Solvency II: Quartalsmeldung für das 3. Quartal 2027
+DESCRIPTION:Für einzelne Versicherer\, fünf Wochen nach Quartalsende be
+ rechnet. Die BaFin kann abweichen.\nQuelle: SolvencyBridge\, https://sol
+ vencybridge.com/de/ressourcen/meldekalender\nBranchenkalender: https://v
+ ersicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-erster-plan-zum-liquiditaetsrisiko-muss-fertig-sein@versicherung
+ s-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Erster Plan zum Liquiditätsrisiko muss fertig sein
+DESCRIPTION:Der Plan (LRMP) ist erstmals für das Geschäftsjahr 2027 zu 
+ erstellen und bis 21. April 2028 einzureichen.\nQuelle: BaFin\, https://
+ www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/
+ aufsichtsmitteilung_09_2026_weitere_aenderungen_aus_dem_solvencyII_revie
+ w_va.html\nBranchenkalender: https://versicherungs-news-kompakt.de/kalen
+ der/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

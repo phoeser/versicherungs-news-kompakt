@@ -14,7 +14,7 @@ let geaendert = null;
 if (arg[0] === '--geaendert') {
   const { execSync } = await import('node:child_process');
   const dateien = execSync(`git diff --name-only ${arg[1]} ${arg[2]}`, { encoding: 'utf8' }).split('\n').filter(Boolean);
-  geaendert = [...new Set(dateien.filter(f => /(^|\/)index\.html$/.test(f) && !/^(tools|rohdaten|mcp|demo)\//.test(f)).map(f => SITE + '/' + f.replace(/index\.html$/, ''))
+  geaendert = [...new Set(dateien.filter(f => /(^|\/)index\.html$/.test(f) && !/^(tools|rohdaten|mcp|demo|einbau)\//.test(f)).map(f => SITE + '/' + f.replace(/index\.html$/, ''))
     .concat(dateien.filter(f => ['llms.txt', 'llms-full.txt', 'feed.xml'].includes(f)).map(f => SITE + '/' + f)))];
   if (!geaendert.length) { console.log('Keine geänderten Seiten.'); process.exit(0); }
 }

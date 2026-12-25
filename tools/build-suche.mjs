@@ -11,7 +11,7 @@ import { kopf, fuss, SITE } from './seite.mjs';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const lies = p => readFileSync(join(root, p), 'utf8');
 const json = p => JSON.parse(lies(p));
-const BEREICHE = ['avb', 'versicherer', 'folgen', 'meldungen', 'reports', 'presse', 'schadenfall', 'personalien', 'impressum', 'datenschutz', 'nutzungsbedingungen'];
+const BEREICHE = ['avb', 'versicherer', 'folgen', 'meldungen', 'reports', 'presse', 'schadenfall', 'personalien', 'kalender', 'alttarif-check', 'impressum', 'datenschutz', 'nutzungsbedingungen'];
 const ARTEN = { v: 'Versicherer', k: 'Leistungsfragen', t: 'Tarife', n: 'Nachrichten', p: 'Podcast', s: 'Vergleiche & Ranglisten', w: 'Weitere Seiten' };
 
 // ---------- HTML → Zeilen aus Textbausteinen ----------

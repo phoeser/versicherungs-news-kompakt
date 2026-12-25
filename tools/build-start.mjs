@@ -119,7 +119,7 @@ ${ld(graph)}
 <form class="sbox" role="search" action="suche/" method="get"><input name="q" type="search" placeholder="Versicherer, Tarif, Nachricht oder Klausel suchen" aria-label="Ganze Website durchsuchen" autocomplete="off" enterkeyhint="search"><button class="btn primary" type="submit">Suchen</button></form>
 <ul class="stats"><li><a href="#folgen"><b>${eps.length}</b><span>Folgen</span></a></li><li><a href="meldungen/"><b>${meldungen.length}</b><span>Meldungen mit Quelle</span></a></li><li><a href="versicherer/gesellschaften/"><b>${ges ? ges.gesellschaften.length : '–'}</b><span>Versicherer mit Kennzahlen</span></a></li><li><a href="avb/"><b>${k ? de(k.tarife, 0) : '–'}</b><span>Tarife im AVB-Check</span></a></li></ul>
 ${k ? `<a class="claim" href="avb/datenbank/"><span class="claim-k">Neu · kostenlos</span><b>Deutschlands erste offene AVB-Datenbank</b><span>${de(k.tarife, 0)} Tarife aus ${k.sparten} Sparten, ${de(k.erfasste_regelungen, 0)} bewertete Regelungen, jede mit Fundstelle. Frei nutzbar als Website, per API und über den MCP-Server für KI-Assistenten.</span><i>Zur Datenbank →</i></a>` : ''}
-<div class="cards wz"><a class="card" href="schadenfall/"><h3>Schadenfall-Check</h3><p>Fahrrad weg, Keller überflutet, Handy kaputt: Welche Versicherung zahlt, und was ist jetzt zu tun?</p></a><a class="card" href="personalien/"><h3>Personal-Radar</h3><p>Wer in der Branche wann wo startet, aufsteigt oder geht, nach Datum sortiert.</p></a><a class="card" href="avb/aenderungen/"><h3>Änderungsmelder</h3><p>Was Versicherer in ihren Bedingungen geändert haben: vorher und jetzt, mit Fundstelle.</p></a></div>
+<div class="cards wz"><a class="card" href="schadenfall/"><h3>Schadenfall-Check</h3><p>Fahrrad weg, Keller überflutet, Handy kaputt: Welche Versicherung zahlt, und was ist jetzt zu tun?</p></a><a class="card" href="personalien/"><h3>Personal-Radar</h3><p>Wer in der Branche wann wo startet, aufsteigt oder geht, nach Datum sortiert.</p></a><a class="card" href="avb/aenderungen/"><h3>Änderungsmelder</h3><p>Was Versicherer in ihren Bedingungen geändert haben: vorher und jetzt, mit Fundstelle.</p></a><a class="card" href="alttarif-check/"><h3>Alttarif-Check</h3><p>Ist Ihr Vertrag von 2015 noch gut? Fragen beantworten und mit heutigen Tarifen vergleichen.</p></a><a class="card" href="kalender/"><h3>Branchenkalender</h3><p>Messen, Bilanztermine, neue Gesetze und Fristen, auch als Abo für den eigenen Kalender.</p></a><a class="card" href="avb/einbauen/"><h3>Vergleich zum Einbauen</h3><p>Unsere Ranglisten kostenlos auf der eigenen Website zeigen, zum Beispiel als Makler.</p></a></div>
 <p class="note">Neue Folge an jedem Werktag um 6:30 Uhr. Stand der Meldungen: ${esc(vollDatum(neueste))}. Jede Meldung mit Link zur Originalquelle.</p>
 <div class="sec-head"><div><p class="kicker">Das Briefing</p><h2>Diese Woche wichtig</h2></div></div>
 <div class="cards news" id="brief">${brief.map(briefHtml).join('')}</div>
@@ -139,7 +139,7 @@ ${faqHtml}
 </div></section></main>
 <footer><div class="wrap"><div class="cols">
 <div><a class="brand" href="./" style="margin-bottom:10px"><span>Versicherungs News <b>Kompakt</b></span></a><p style="margin:8px 0 0;max-width:38ch">Die Nachrichten der Versicherungswirtschaft, montags bis freitags als Podcast, dazu das Portal. Jede Meldung mit Quelle.</p></div>
-<div><h4>Entdecken</h4><ul><li><a href="meldungen/">Nachrichtenarchiv</a></li><li><a href="folgen/">Alle Folgen</a></li><li><a href="versicherer/">Versicherer-Datenbank</a></li><li><a href="avb/">AVB-Check</a></li><li><a href="avb/klauseln/">Klausel-Finder</a></li><li><a href="schadenfall/">Schadenfall-Check</a></li><li><a href="avb/aenderungen/">Änderungsmelder</a></li><li><a href="personalien/">Personal-Radar</a></li><li><a href="avb/datenbank/">Offene Daten, API und MCP</a></li><li><a href="feed.xml">RSS-Feed</a></li><li><a href="presse/">Presse</a></li></ul></div>
+<div><h4>Entdecken</h4><ul><li><a href="meldungen/">Nachrichtenarchiv</a></li><li><a href="folgen/">Alle Folgen</a></li><li><a href="versicherer/">Versicherer-Datenbank</a></li><li><a href="avb/">AVB-Check</a></li><li><a href="avb/klauseln/">Klausel-Finder</a></li><li><a href="schadenfall/">Schadenfall-Check</a></li><li><a href="avb/aenderungen/">Änderungsmelder</a></li><li><a href="alttarif-check/">Alttarif-Check</a></li><li><a href="personalien/">Personal-Radar</a></li><li><a href="kalender/">Branchenkalender</a></li><li><a href="avb/einbauen/">Vergleich zum Einbauen</a></li><li><a href="avb/datenbank/">Offene Daten, API und MCP</a></li><li><a href="feed.xml">RSS-Feed</a></li><li><a href="presse/">Presse</a></li></ul></div>
 <div><h4>Rechtliches</h4><ul><li><a href="impressum/">Impressum</a></li><li><a href="datenschutz/">Datenschutz</a></li><li><a href="nutzungsbedingungen/">Nutzungsbedingungen</a></li></ul></div>
 </div><div class="copy">© 2026 Paul Höser · Versicherungs News Kompakt</div></div></footer>
 ${THEME_JS}
@@ -269,6 +269,7 @@ Stand: ${stand}. Alle Daten frei als JSON und über einen MCP-Server. Bitte ziti
 ## Nachrichten und Podcast
 - [Startseite mit aktuellen Meldungen](${SITE}/): Briefing der Woche, Meldungen der letzten 14 Tage
 - [Nachrichtenarchiv](${SITE}/meldungen/): alle ${order.length} Meldungen, jede mit Link zur Originalquelle
+- [Branchenkalender](${SITE}/kalender/): Messen, Bilanztermine, neue Gesetze und Fristen der Versicherungsbranche, jeder Termin mit Quelle ([JSON](${SITE}/daten/termine.json), [Kalender-Abo](${SITE}/kalender/termine.ics))
 - [Personal-Radar](${SITE}/personalien/): Wechsel in Vorständen und Führungsteams der Branche nach Startdatum, jede Angabe mit Quelle ([JSON](${SITE}/daten/personalien.json))
 - [Alle Podcastfolgen](${SITE}/folgen/): Shownotes und Transkripte
 ${eps.slice(0, 10).map(f => `- [Folge ${f.nr}: ${f.titel}](${SITE}/${folgePfad(f)}) (${f.datum}): ${f.untertitel}`).join('\n')}
@@ -281,6 +282,8 @@ ${eps.slice(0, 10).map(f => `- [Folge ${f.nr}: ${f.titel}](${SITE}/${folgePfad(f
 ${sp.map(s => `- [${s.name}](${SITE}/avb/${s.id}/): ${s.tarife.length} Tarife, ${s.kriterien.length} Kriterien`).join('\n')}
 - [Anbieter-Score](${SITE}/avb/anbieter/): Versicherer nach der Stärke ihrer Bedingungen über alle Sparten
 - [Klausel-Finder](${SITE}/avb/klauseln/): ${klauseln.length} Leistungsfragen („Welche Hausratversicherung zahlt Fahrraddiebstahl ohne Zusatzbaustein?“) mit Tarifen und Fundstellen
+- [Alttarif-Check](${SITE}/alttarif-check/): alte Verträge mit den Bedingungen heutiger Tarife vergleichen, dazu je Sparte, was heute üblich ist
+- [Vergleich zum Einbauen](${SITE}/avb/einbauen/): kostenlose Rangliste je Sparte für fremde Websites (iframe, CC BY 4.0)
 - [Schadenfall-Check](${SITE}/schadenfall/): typische Schäden im Alltag, welche Versicherung zahlt, was die erfassten Tarife regeln und was zu tun ist
 - [Änderungsmelder](${SITE}/avb/aenderungen/): alte und neue Fassung von Bedingungswerken im Vergleich ([JSON](${SITE}/daten/avb-aenderungen.json))
 - [AVB-Report](${SITE}/avb/report/): monatlicher Marktbericht
@@ -328,3 +331,4 @@ console.log(`Startseite: ${aktuell.length} von ${order.length} Meldungen, ${eps.
 
 // Personal-Radar: täglich neu, damit „Demnächst“ und „Bereits wirksam“ stimmen
 await import('./build-personalien.mjs');
+await import('./build-kalender.mjs'); // täglich, damit vergangene Termine nach unten rutschen

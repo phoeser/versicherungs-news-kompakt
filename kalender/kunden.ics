@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Versicherungs News Kompakt//Branchenkalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Versicherungsbranche: Stichtage für Kunden
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2027-neues-versicherungskennzeichen-ab-heute-gilt-blau@versicherungs-
+ news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Neues Versicherungskennzeichen: ab heute gilt Blau
+DESCRIPTION:Mofas\, Mopeds und E-Scooter brauchen das neue Kennzeichen. D
+ ie schwarzen sind dann ungültig.\nQuelle: ADAC\, https://www.adac.de/ru
+ nd-ums-fahrzeug/auto-kaufen-verkaufen/kfz-zulassung/pruefbescheinigung-v
+ ersicherungskennzeichen/\nBranchenkalender: https://versicherungs-news-k
+ ompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-stichtag-fuer-den-wechsel-der-kfz-versicherung@versicherungs-new
+ s-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Stichtag für den Wechsel der Kfz-Versicherung
+DESCRIPTION:Bis dahin muss die Kündigung beim Versicherer sein\, wenn de
+ r Vertrag zum 1. Januar läuft.\nQuelle: ADAC\, https://www.adac.de/rund
+ -ums-fahrzeug/auto-kaufen-verkaufen/kfz-zulassung/auto-neue-typklassen-2
+ 027/\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
