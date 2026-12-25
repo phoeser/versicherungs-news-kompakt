@@ -32,8 +32,8 @@ const offen = dok.filter(([, d]) => d.geaendert).sort((a, b) => b[1].geaendert.l
 const ueberwacht = dok.filter(([, d]) => d.hash).length;
 const tarifeUeberwacht = new Set(dok.filter(([, d]) => d.hash).flatMap(([, d]) => d.tarife)).size;
 const wacheHtml = `<h2 id="wache">Was gerade geprüft wird</h2>
-${ueberwacht ? `<p>Wir rufen ${ueberwacht} Bedingungswerke zu ${tarifeUeberwacht} Tarifen einmal pro Woche ab und vergleichen den Text mit der Fassung, die wir überwachen. Letzter Durchlauf: ${datum(wache.geprueft)}.</p>` : ''}
-${offen.length ? `<p>Bei diesen Dokumenten hat sich der Text geändert. Ob davon eine bewertete Regelung betroffen ist, steht erst nach der Auswertung fest:</p>
+${ueberwacht ? `<p>Wir rufen ${ueberwacht} Bedingungswerke zu ${tarifeUeberwacht} Tarifen einmal pro Woche ab und vergleichen den Text mit der Fassung, die wir überwachen. Am Anfang jedes Monats lesen wir die geänderten Dokumente und zeigen hier die Unterschiede. Letzter Durchlauf: ${datum(wache.geprueft)}.</p>` : ''}
+${offen.length ? `<p>Bei diesen Dokumenten hat sich der Text geändert. Ob davon eine bewertete Regelung betroffen ist, steht erst nach der Auswertung fest. Die machen wir jeweils am Monatsanfang:</p>
 <ul>${offen.map(([u, d]) => `<li>${d.tarife.map(id => T[id]).filter(Boolean).slice(0, 4).map(t => `<a href="../tarif/${t.id}/">${esc(name(t))}</a>`).join(', ')}${d.tarife.length > 4 ? ` und ${d.tarife.length - 4} weitere` : ''}: <a href="${esc(u)}" rel="nofollow">Dokument</a>, bemerkt am ${datum(d.geaendert)}</li>`).join('\n')}</ul>` : ueberwacht ? '<p>Zurzeit wartet kein geändertes Dokument auf die Auswertung.</p>' : '<p>Die wöchentliche Prüfung der Dokumente startet gerade.</p>'}`;
 
 const punkteGesamt = L.reduce((s, a) => s + a.punkte.length, 0);
