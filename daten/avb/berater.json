@@ -143,6 +143,12 @@
    {"frage": "Steht das Pferd in einem gemieteten Stall oder einer Box, und nutzen Sie geliehene Anhänger?", "warum": "Mietsachschäden an Stall, Box und Anhänger sind teuer und oft nur bis zu einer Grenze versichert.", "kriterien": ["mietsach_immobilie", "mietsach_summe", "mietsach_beweglich"]},
    {"frage": "Planen Sie Turniere, Kutschfahrten oder gelegentlichen Reitunterricht gegen Entgelt?", "warum": "Turniere, Kutschen und entgeltliche Nutzung sind nicht in jedem Tarif enthalten.", "kriterien": ["turniere", "kutsche", "gewerblich"]},
    {"frage": "Soll Nachwuchs (Fohlen) oder ein weiteres Pferd dazukommen?", "warum": "Fohlen sind unterschiedlich lange beitragsfrei, und die Vorsorge deckt neue Pferde bis zur Anmeldung.", "kriterien": ["fohlen", "vorsorge", "mehrere_pferde"]}
+  ],
+  "katzenop": [
+   {"frage": "Welche Rasse, wie alt ist die Katze, und gibt es bekannte Erbkrankheiten wie HCM oder PKD?", "warum": "Erbkrankheiten, Rasseausschlüsse und Altersgrenzen sind die größten Lücken.", "kriterien": ["erbkrankheiten", "keine_rasseausschluesse", "keine_altersminderung", "eintrittsalter"]},
+   {"frage": "Wie hoch darf eine OP-Rechnung höchstens werden, damit Sie sie selbst tragen können?", "warum": "Jahreshöchstleistung, GOT-Satz und Selbstbeteiligung bestimmen die Erstattung.", "kriterien": ["jahreshoechstleistung", "got_satz", "selbstbeteiligung"]},
+   {"frage": "Soll auch die Diagnostik und Nachbehandlung rund um die OP bezahlt werden?", "warum": "Röntgen, MRT und Nachbehandlung kosten oft so viel wie die OP selbst.", "kriterien": ["diagnostik_bildgebung", "vor_nachbehandlung", "physiotherapie"]},
+   {"frage": "Wie wichtig ist Ihnen, dass der Versicherer nach einem Schaden nicht kündigt?", "warum": "Ein Kündigungsverzicht sichert den Schutz für das ganze Katzenleben.", "kriterien": ["kein_kuendigungsrecht_schaden", "lebenslang"]}
   ]
  }
 }
