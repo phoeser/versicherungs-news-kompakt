@@ -17,6 +17,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/kfz/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/kranken/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/ktg/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/berater/pferdehalter/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/pflege/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/phv/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/rechtsschutz/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -135,6 +136,8 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/kranken/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/ktg/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/ktg/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/pferdehalter/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/pferdehalter/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/pflege/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/pflege/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/phv/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
@@ -197,6 +200,8 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/alte-leipziger-hausrat-classic/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/alte-leipziger-hausrat-comfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/alte-leipziger-hausrat-compact/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/alte-leipziger-pferd-classic/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/alte-leipziger-pferd-comfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/alte-leipziger-phv-classic/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/alte-leipziger-phv-comfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/alte-leipziger-phv-compact/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -261,6 +266,8 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bayerische-hausrat-prestige-plus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bayerische-hausrat-prestige/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bayerische-hausrat-smart/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bayerische-pferd-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bayerische-pferd-prestige/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bayerische-phv-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bayerische-phv-prestige-plus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bayerische-phv-prestige/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -559,6 +566,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/tchibo-fahrrad-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/tchibo-fahrrad-rundum/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/uelzener-hundeop-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/uelzener-pferdehalter/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/uelzener-phv/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/uelzener-tierhalter-hund/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/universa-ambulant-uni-med-a-exklusiv/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -670,6 +678,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-hausrat-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-kfz-kompakt/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-kfz-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-pferdehalter/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-pflege-pz/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-phv-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-phv-kompakt/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>

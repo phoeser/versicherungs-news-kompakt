@@ -1,0 +1,391 @@
+{
+ "id": "pferdehalter",
+ "name": "Pferdehalter-Haftpflicht",
+ "katalog_version": "2026-12-25 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die Pferdehalter-Haftpflichtversicherung (ein Pferd, privat). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird die Haftpflicht für ein Freizeitpferd ohne Zusatzbausteine. Bei wählbarer Deckungssumme zählt die höchste, bei wählbarer Selbstbeteiligung die niedrigste.",
+  "Euro-Sublimits, die 'bis zur Deckungssumme' gelten, werden mit 999999999 eingetragen."
+ ],
+ "kriterien": [
+  {
+   "id": "mietsach_immobilie",
+   "gruppe": "umfang",
+   "frage": "Mietsachschäden an gemieteten Stallungen, Boxen, Reithallen und Weideeinrichtungen",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "mietsach_beweglich",
+   "gruppe": "umfang",
+   "frage": "Schäden an gemieteten oder geliehenen beweglichen Sachen (z. B. Pferdeanhänger, Sattel, Zubehör)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "fremdreiter",
+   "gruppe": "umfang",
+   "frage": "Gelegentliche Fremd- und Gastreiter mitversichert",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "reitbeteiligung",
+   "gruppe": "umfang",
+   "frage": "Feste Reitbeteiligung ohne Mehrbeitrag mitversichert",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "schaeden_reiter",
+   "gruppe": "umfang",
+   "frage": "Ansprüche des Fremdreiters bzw. der Reitbeteiligung gegen den Halter (z. B. nach Sturz) mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "hueter",
+   "gruppe": "umfang",
+   "frage": "Gesetzliche Haftpflicht privater Hüter (Fremdhüter) mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "fohlen",
+   "gruppe": "umfang",
+   "frage": "Fohlen mindestens 12 Monate beitragsfrei mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "deckschaden_ungewollt",
+   "gruppe": "umfang",
+   "frage": "Schäden durch ungewollten Deckakt",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "deckschaden_gewollt",
+   "gruppe": "umfang",
+   "frage": "Schäden durch gewollten Deckakt",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "flurschaden",
+   "gruppe": "umfang",
+   "frage": "Flurschäden (z. B. an Feldern und Wiesen)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "turniere",
+   "gruppe": "umfang",
+   "frage": "Turniere, Reitunterricht und Ausritte mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "kutsche",
+   "gruppe": "umfang",
+   "frage": "Private Kutsch- und Gespannfahrten mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "forderungsausfall",
+   "gruppe": "umfang",
+   "frage": "Forderungsausfalldeckung, wenn ein fremder Tierhalter nicht zahlen kann",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "gefaelligkeit",
+   "gruppe": "umfang",
+   "frage": "Schäden bei Gefälligkeitshandlungen bzw. Verzicht auf den Einwand der Gefälligkeit",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "deckungssumme",
+   "gruppe": "summen",
+   "frage": "Pauschale Deckungssumme für Personen- und Sachschäden (Mio. €)",
+   "typ": "zahl",
+   "einheit": "Mio. €",
+   "gewicht": 6,
+   "schwellen": [
+    {
+     "ab": 50,
+     "punkte": 100
+    },
+    {
+     "ab": 20,
+     "punkte": 80
+    },
+    {
+     "ab": 15,
+     "punkte": 70
+    },
+    {
+     "ab": 10,
+     "punkte": 60
+    },
+    {
+     "ab": 5,
+     "punkte": 30
+    },
+    {
+     "ab": 1,
+     "punkte": 10
+    }
+   ],
+   "mindest": {
+    "ab": 10,
+    "text": "mindestens 10 Mio. € pauschal"
+   }
+  },
+  {
+   "id": "mietsach_summe",
+   "gruppe": "summen",
+   "frage": "Höchstbetrag für Mietsachschäden an Immobilien",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 1000000,
+     "punkte": 100
+    },
+    {
+     "ab": 500000,
+     "punkte": 80
+    },
+    {
+     "ab": 300000,
+     "punkte": 60
+    },
+    {
+     "ab": 100000,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "ausland",
+   "gruppe": "summen",
+   "frage": "Versicherungsschutz bei vorübergehendem Auslandsaufenthalt (Monate, 999 = unbegrenzt)",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 60,
+     "punkte": 100
+    },
+    {
+     "ab": 36,
+     "punkte": 80
+    },
+    {
+     "ab": 12,
+     "punkte": 60
+    },
+    {
+     "ab": 6,
+     "punkte": 40
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "selbstbeteiligung",
+   "gruppe": "summen",
+   "frage": "Selbstbeteiligung je Schaden in der Standardvariante",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 150,
+     "punkte": 70
+    },
+    {
+     "bis": 250,
+     "punkte": 40
+    },
+    {
+     "bis": 500,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "vorsatz_dritter",
+   "gruppe": "ausschluesse",
+   "frage": "Kein Ausschluss bei grob fahrlässig herbeigeführten Schäden",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "haftung_angehoerige",
+   "gruppe": "ausschluesse",
+   "frage": "Schäden an mitversicherten Personen bzw. Angehörigen nicht vollständig ausgeschlossen",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "gewerblich",
+   "gruppe": "ausschluesse",
+   "frage": "Gelegentliche entgeltliche Nutzung (z. B. Reitunterricht, Therapie) bis zu einer Umsatzgrenze nicht ausgeschlossen",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "krankheitsuebertragung",
+   "gruppe": "ausschluesse",
+   "frage": "Schäden durch Übertragung von Krankheiten auf fremde Tiere mitversichert",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "innovationsklausel",
+   "gruppe": "kunde",
+   "frage": "Künftige beitragsfreie Leistungsverbesserungen gelten automatisch (Innovationsklausel)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "besserstellung",
+   "gruppe": "kunde",
+   "frage": "Besserstellung gegenüber Vorversicherer bzw. GDV-Musterbedingungen (Leistungsgarantie)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "kuendigungsverzicht",
+   "gruppe": "kunde",
+   "frage": "Verzicht auf Kündigung durch den Versicherer nach einem Schaden",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "vorsorge",
+   "gruppe": "kunde",
+   "frage": "Vorsorgeversicherung für neu hinzukommende Pferde",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "mehrere_pferde",
+   "gruppe": "kunde",
+   "frage": "Weitere Pferde mit Rabatt bzw. günstigerem Beitrag je Pferd",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}
