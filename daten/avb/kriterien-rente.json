@@ -1,0 +1,296 @@
+{
+ "id": "rente",
+ "name": "Private Rentenversicherung",
+ "katalog_version": "2026-12-25 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die private, ungeförderte Rentenversicherung (Schicht 3, fondsgebunden oder klassisch). Bewertet werden allein die Vertragsbedingungen, nicht Kosten, Fondsauswahl oder Rendite. Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Tarif mit laufendem Beitrag ohne Zusatzversicherungen (z. B. BU-Beitragsbefreiung).",
+  "Kosten und Rendite sind nicht Teil des Bedingungsscores; sie stehen im Basisinformationsblatt."
+ ],
+ "kriterien": [
+  {
+   "id": "rentenfaktor_garantiert",
+   "gruppe": "umfang",
+   "frage": "Rentenfaktor bei Vertragsabschluss garantiert, ohne Herabsetzung durch Treuhänder",
+   "typ": "janein",
+   "gewicht": 5
+  },
+  {
+   "id": "guenstigerpruefung",
+   "gruppe": "umfang",
+   "frage": "Günstigerprüfung: bei Rentenbeginn gilt der bessere aktuelle Rentenfaktor",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "kapitalwahlrecht",
+   "gruppe": "umfang",
+   "frage": "Kapitalwahlrecht bzw. Teilkapitalauszahlung statt Rente",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "teilentnahmen",
+   "gruppe": "umfang",
+   "frage": "Teilentnahmen in der Ansparphase möglich",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "zuzahlungen",
+   "gruppe": "umfang",
+   "frage": "Zuzahlungen jederzeit möglich",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "flexibler_rentenbeginn",
+   "gruppe": "umfang",
+   "frage": "Flexibler Rentenbeginn (vorziehen und aufschieben, Abrufphase)",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "pflegeoption",
+   "gruppe": "umfang",
+   "frage": "Pflegeoption: höhere Rente bei Pflegebedürftigkeit",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "todesfall_guthaben",
+   "gruppe": "umfang",
+   "frage": "Todesfallleistung vor Rentenbeginn mindestens das Guthaben bzw. die Beiträge",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "ablaufmanagement",
+   "gruppe": "umfang",
+   "frage": "Ablaufmanagement zur Sicherung des Guthabens vor Rentenbeginn",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "dynamik",
+   "gruppe": "umfang",
+   "frage": "Beitragsdynamik ohne Gesundheitsprüfung",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "beitragsgarantie",
+   "gruppe": "summen",
+   "frage": "Garantierter Anteil der Beiträge zum Rentenbeginn (%, 0 = keine)",
+   "typ": "zahl",
+   "einheit": "%",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 100,
+     "punkte": 100
+    },
+    {
+     "ab": 80,
+     "punkte": 80
+    },
+    {
+     "ab": 50,
+     "punkte": 50
+    },
+    {
+     "ab": 1,
+     "punkte": 30
+    },
+    {
+     "ab": 0,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "beitragspause_monate",
+   "gruppe": "summen",
+   "frage": "Beitragspause bzw. befristete Beitragsfreistellung ohne Nachteile (Monate)",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 24,
+     "punkte": 100
+    },
+    {
+     "ab": 18,
+     "punkte": 80
+    },
+    {
+     "ab": 12,
+     "punkte": 60
+    },
+    {
+     "ab": 6,
+     "punkte": 30
+    },
+    {
+     "ab": 0,
+     "punkte": 0
+    }
+   ]
+  },
+  {
+   "id": "fondswechsel_frei",
+   "gruppe": "summen",
+   "frage": "Kostenfreie Fondswechsel je Jahr (999 = unbegrenzt)",
+   "typ": "zahl",
+   "einheit": "Anzahl",
+   "gewicht": 2,
+   "schwellen": [
+    {
+     "ab": 12,
+     "punkte": 100
+    },
+    {
+     "ab": 4,
+     "punkte": 60
+    },
+    {
+     "ab": 1,
+     "punkte": 30
+    },
+    {
+     "ab": 0,
+     "punkte": 0
+    }
+   ]
+  },
+  {
+   "id": "kein_stornoabzug",
+   "gruppe": "ausschluesse",
+   "frage": "Kein Stornoabzug bei Kündigung oder Beitragsfreistellung",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "keine_entnahmegebuehr",
+   "gruppe": "ausschluesse",
+   "frage": "Teilentnahmen ohne Gebühr",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "stundung",
+   "gruppe": "kunde",
+   "frage": "Beitragsstundung in finanziellen Engpässen",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "elternzeit",
+   "gruppe": "kunde",
+   "frage": "Längere Beitragspause bei Elternzeit oder Arbeitslosigkeit",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "wertmitteilung",
+   "gruppe": "kunde",
+   "frage": "Jährliche Wertmitteilung über Guthaben und Rentenhöhe",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}
