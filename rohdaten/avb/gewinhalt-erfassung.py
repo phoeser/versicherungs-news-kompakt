@@ -1,0 +1,86 @@
+# Erfassung der Inhaltsversicherungs-Tarife (Gewerbe) für den AVB-Check.
+# Je Kriterium: (wert, fundstelle, hinweis) – wert None = offen. "?" am Ende = Zweitprüfung offen.
+# Summen und SB in €.
+# Zubuchbare Bausteine (gegen Mehrbeitrag) = False. Erzeugt daten/avb/tarife-gewinhalt.json.
+import json, sys, os
+O = None
+U = 999999999
+def T(**k): return k
+NA = (O, None, "nicht angegeben")
+NG = "im Bedingungswerk nicht geregelt"
+
+def basis(**kw):
+    """Alle Kriterien offen, dann die angegebenen Werte setzen; Transparenz-Standard."""
+    kat = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "daten/avb/kriterien-gewinhalt.json")))
+    k = {c["id"]: NA for c in kat["kriterien"]}
+    k["transparenz_ein_werk"] = (O, None, "AVB nicht gelesen")
+    k["transparenz_uebersicht"] = (O, None, "nicht geprüft")
+    k["transparenz_verstaendlich"] = ("mittel", None, None)
+    for i, v in kw.items():
+        if i not in k: sys.exit(f"unbekanntes Kriterium {i}")
+        k[i] = v
+    return k
+
+
+# ---- Tarife ----
+
+IN_SRC = dict(url="https://makler.inter.de/fileadmin/user_upload/komposit/gewerbe/inhalt/INTER_BIV_Leistung.pdf",
+              dokument="INTER GewerbeSchutz Betriebsinhaltsversicherung, Leistungsübersicht (ohne Datum)", stand="2025", abgerufen="2026-12-25")
+def inter(pr):
+    P = "INTER BIV Leistungsübersicht"
+    return basis(
+     allgefahren=(pr, P, "bis 20 % der VS, max. 500.000 €" if pr else "nur Premium"),
+     betriebsunterbrechung=(False, P, "Klein-BU nur gegen Mehrbeitrag"), glasbruch=(pr, P, "10.000 €" if pr else "nur Premium"),
+     ueberspannung=(True, P, "bis VS" if pr else "25.000 €"), raub=(True, P, "60.000 €" if pr else "50.000 €"),
+     aussenversicherung=(True, P, "50.000 €"), diebstahl_kfz=(True, P, "Zuordnung der Varianten unklar?"),
+     elektronik=(True, P, "Zuordnung der Varianten unklar?"), datenrettung=(True, P, "50 % der VS"), mehrkosten=(True, P, None),
+     grobe_fahrlaessigkeit=(1000000 if pr else 100000, P, None if not pr else "Formulierung nicht eindeutig?"),
+     unterversicherungsverzicht=(2500000 if pr else 250000, P, None), vorsorge_prozent=(20 if pr else 10, P, None),
+     selbstbeteiligung=(250, P, "häufig 250 €"), leistungsgarantie_gdv=(True, P, None), besserstellung=(pr, P, "Bestklausel nur Premium"),
+     innovationsklausel=(True, P, "Leistungs-Upgrade"), transparenz_uebersicht=(True, P, "Leistungsübersicht"),
+    )
+BY_SRC = dict(url="https://www.diebayerische.de/dam/jcr:c51ee4d8-9571-452a-b8b5-d342a481dd4e/220267_highlightblatt_inhaltsversicherung%20_bf.pdf",
+              dokument="die Bayerische BayProtect Inhalt, Highlightblatt B 220267 (02.2025)", stand="2025-02", abgerufen="2026-12-25")
+def by(plus):
+    P = "Bayerische B 220267"
+    return basis(
+     allgefahren=(plus, P, "AllRisk" if plus else "nur optional"), elementar=(False, P, "optional"),
+     betriebsunterbrechung=(False, P, "optional"), glasbruch=(False, P, "optional"), elektronik=(False, P, "optional"),
+     diebstahl_kfz=(False, P, "optional (Transport/Autoinhalt)"),
+     grobe_fahrlaessigkeit=(100000, P, "50 % der VS, max. 100.000 €"), unterversicherungsverzicht=(250000, P, None),
+     besserstellung=(True, P, None), neuwert=(True, P, "Goldene Regel"), transparenz_uebersicht=(True, P, "Highlightblatt"),
+    )
+TARIFE = [
+ T(id="inter-betriebsinhalt-exklusiv", gesellschaft="inter-allgemeine-versicherung", anbieter="INTER", produkt="GewerbeSchutz Inhalt", tarif="Exklusiv", stufe="komfort", quelle=IN_SRC, k=inter(False)),
+ T(id="inter-betriebsinhalt-premium", gesellschaft="inter-allgemeine-versicherung", anbieter="INTER", produkt="GewerbeSchutz Inhalt", tarif="Premium", stufe="premium", quelle=IN_SRC, k=inter(True)),
+ T(id="bayerische-bayprotect-inhalt", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="BayProtect Inhalt", tarif="B 220267", stufe="komfort", quelle=BY_SRC, k=by(False)),
+ T(id="bayerische-bayprotect-inhalt-plus", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="BayProtect Inhalt Plus", tarif="B 220267", stufe="premium", quelle=BY_SRC, k=by(True)),
+]
+
+def wandle(k):
+    out = {}
+    for kid, (w, f, h) in k.items():
+        e = {}
+        if w == "entfaellt": e["entfaellt"] = True; w = None
+        e["wert"] = w
+        if f:
+            if f.endswith("?"): e["pruefen"] = True; f = f[:-1]
+            e["fundstelle"] = f
+        if h:
+            if h.endswith("?"): e["pruefen"] = True; h = h[:-1]
+            e["hinweis"] = h
+        out[kid] = e
+    return out
+
+root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+kat = json.load(open(os.path.join(root, "daten/avb/kriterien-gewinhalt.json")))
+ids = {k["id"] for k in kat["kriterien"]}
+res = []
+for t in TARIFE:
+    miss = ids - set(t["k"]); extra = set(t["k"]) - ids
+    if miss or extra: sys.exit(f"{t['id']}: fehlt {miss} zuviel {extra}")
+    d = {k: v for k, v in t.items() if k != "k"}
+    d["sparte"] = "gewinhalt"; d["kriterien"] = wandle(t["k"])
+    res.append(d)
+json.dump({"sparte": "gewinhalt", "stand": "2026-12-25", "tarife": res}, open(os.path.join(root, "daten/avb/tarife-gewinhalt.json"), "w"), ensure_ascii=False, indent=1)
+print(len(res), "Tarife")

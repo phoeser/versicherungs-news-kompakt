@@ -1,0 +1,307 @@
+{
+ "id": "gewinhalt",
+ "name": "Betriebs-Inhalt",
+ "katalog_version": "2026-12-25 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die Inhaltsversicherung kleiner Betriebe (Betriebseinrichtung, Waren, Vorräte). Ertragsausfall wird nur als Baustein erfasst. Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird die höchste Tarifstufe ohne zubuchbare Bausteine; Bausteine gegen Mehrbeitrag zählen als nicht enthalten.",
+  "Höchste wählbare Summe, niedrigste wählbare Selbstbeteiligung."
+ ],
+ "kriterien": [
+  {
+   "id": "allgefahren",
+   "gruppe": "umfang",
+   "frage": "Allgefahren- bzw. unbenannte Gefahren-Deckung",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "elementar",
+   "gruppe": "umfang",
+   "frage": "Elementarschäden eingeschlossen",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "betriebsunterbrechung",
+   "gruppe": "umfang",
+   "frage": "Betriebsunterbrechung bzw. Ertragsausfall eingeschlossen",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "glasbruch",
+   "gruppe": "umfang",
+   "frage": "Glasbruch eingeschlossen",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "ueberspannung",
+   "gruppe": "umfang",
+   "frage": "Überspannung durch Blitz",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "raub",
+   "gruppe": "umfang",
+   "frage": "Raub innerhalb des Betriebs",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "aussenversicherung",
+   "gruppe": "umfang",
+   "frage": "Außenversicherung (Sachen außerhalb des Betriebs)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "diebstahl_kfz",
+   "gruppe": "umfang",
+   "frage": "Diebstahl aus Kfz",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "elektronik",
+   "gruppe": "umfang",
+   "frage": "Elektronikschäden an Geräten",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "datenrettung",
+   "gruppe": "umfang",
+   "frage": "Datenrettung und Wiederherstellung von Unterlagen",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "mehrkosten",
+   "gruppe": "umfang",
+   "frage": "Mehrkosten durch Preissteigerung und behördliche Auflagen",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "grobe_fahrlaessigkeit",
+   "gruppe": "summen",
+   "frage": "Verzicht auf Kürzung bei grober Fahrlässigkeit bis (€, 999999999 = unbegrenzt)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 1000000,
+     "punkte": 100
+    },
+    {
+     "ab": 250000,
+     "punkte": 70
+    },
+    {
+     "ab": 100000,
+     "punkte": 50
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "unterversicherungsverzicht",
+   "gruppe": "summen",
+   "frage": "Unterversicherungsverzicht bis Schadenhöhe (€)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 1000000,
+     "punkte": 100
+    },
+    {
+     "ab": 250000,
+     "punkte": 60
+    },
+    {
+     "ab": 50000,
+     "punkte": 30
+    }
+   ]
+  },
+  {
+   "id": "vorsorge_prozent",
+   "gruppe": "summen",
+   "frage": "Vorsorge für unterjährige Wertsteigerung (% der Versicherungssumme)",
+   "typ": "zahl",
+   "einheit": "%",
+   "gewicht": 1,
+   "schwellen": [
+    {
+     "ab": 20,
+     "punkte": 100
+    },
+    {
+     "ab": 10,
+     "punkte": 60
+    },
+    {
+     "ab": 1,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "selbstbeteiligung",
+   "gruppe": "summen",
+   "frage": "Niedrigste Selbstbeteiligung je Schaden (€)",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 1,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 250,
+     "punkte": 70
+    },
+    {
+     "bis": 500,
+     "punkte": 40
+    },
+    {
+     "bis": 1000,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "leistungsgarantie_gdv",
+   "gruppe": "kunde",
+   "frage": "Leistungsgarantie gegenüber GDV-Musterbedingungen",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "besserstellung",
+   "gruppe": "kunde",
+   "frage": "Besserstellung gegenüber Vorversicherer",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "innovationsklausel",
+   "gruppe": "kunde",
+   "frage": "Innovations- bzw. Update-Klausel",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "neuwert",
+   "gruppe": "kunde",
+   "frage": "Neuwertentschädigung für Betriebseinrichtung",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}

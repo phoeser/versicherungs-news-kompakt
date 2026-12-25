@@ -1,0 +1,472 @@
+{
+ "sparte": "gewinhalt",
+ "stand": "2026-12-25",
+ "tarife": [
+  {
+   "id": "inter-betriebsinhalt-exklusiv",
+   "gesellschaft": "inter-allgemeine-versicherung",
+   "anbieter": "INTER",
+   "produkt": "GewerbeSchutz Inhalt",
+   "tarif": "Exklusiv",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://makler.inter.de/fileadmin/user_upload/komposit/gewerbe/inhalt/INTER_BIV_Leistung.pdf",
+    "dokument": "INTER GewerbeSchutz Betriebsinhaltsversicherung, Leistungsübersicht (ohne Datum)",
+    "stand": "2025",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "gewinhalt",
+   "kriterien": {
+    "allgefahren": {
+     "wert": false,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "nur Premium"
+    },
+    "elementar": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "betriebsunterbrechung": {
+     "wert": false,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "Klein-BU nur gegen Mehrbeitrag"
+    },
+    "glasbruch": {
+     "wert": false,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "nur Premium"
+    },
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "25.000 €"
+    },
+    "raub": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "50.000 €"
+    },
+    "aussenversicherung": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "50.000 €"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Zuordnung der Varianten unklar"
+    },
+    "elektronik": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Zuordnung der Varianten unklar"
+    },
+    "datenrettung": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "50 % der VS"
+    },
+    "mehrkosten": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100000,
+     "fundstelle": "INTER BIV Leistungsübersicht"
+    },
+    "unterversicherungsverzicht": {
+     "wert": 250000,
+     "fundstelle": "INTER BIV Leistungsübersicht"
+    },
+    "vorsorge_prozent": {
+     "wert": 10,
+     "fundstelle": "INTER BIV Leistungsübersicht"
+    },
+    "selbstbeteiligung": {
+     "wert": 250,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "häufig 250 €"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht"
+    },
+    "besserstellung": {
+     "wert": false,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "Bestklausel nur Premium"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "Leistungs-Upgrade"
+    },
+    "neuwert": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "inter-betriebsinhalt-premium",
+   "gesellschaft": "inter-allgemeine-versicherung",
+   "anbieter": "INTER",
+   "produkt": "GewerbeSchutz Inhalt",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://makler.inter.de/fileadmin/user_upload/komposit/gewerbe/inhalt/INTER_BIV_Leistung.pdf",
+    "dokument": "INTER GewerbeSchutz Betriebsinhaltsversicherung, Leistungsübersicht (ohne Datum)",
+    "stand": "2025",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "gewinhalt",
+   "kriterien": {
+    "allgefahren": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "bis 20 % der VS, max. 500.000 €"
+    },
+    "elementar": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "betriebsunterbrechung": {
+     "wert": false,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "Klein-BU nur gegen Mehrbeitrag"
+    },
+    "glasbruch": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "10.000 €"
+    },
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "bis VS"
+    },
+    "raub": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "60.000 €"
+    },
+    "aussenversicherung": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "50.000 €"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Zuordnung der Varianten unklar"
+    },
+    "elektronik": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Zuordnung der Varianten unklar"
+    },
+    "datenrettung": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "50 % der VS"
+    },
+    "mehrkosten": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 1000000,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "pruefen": true,
+     "hinweis": "Formulierung nicht eindeutig"
+    },
+    "unterversicherungsverzicht": {
+     "wert": 2500000,
+     "fundstelle": "INTER BIV Leistungsübersicht"
+    },
+    "vorsorge_prozent": {
+     "wert": 20,
+     "fundstelle": "INTER BIV Leistungsübersicht"
+    },
+    "selbstbeteiligung": {
+     "wert": 250,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "häufig 250 €"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "Bestklausel nur Premium"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "Leistungs-Upgrade"
+    },
+    "neuwert": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "INTER BIV Leistungsübersicht",
+     "hinweis": "Leistungsübersicht"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "bayerische-bayprotect-inhalt",
+   "gesellschaft": "die-bayerische-allgemeine-versicherung",
+   "anbieter": "die Bayerische",
+   "produkt": "BayProtect Inhalt",
+   "tarif": "B 220267",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:c51ee4d8-9571-452a-b8b5-d342a481dd4e/220267_highlightblatt_inhaltsversicherung%20_bf.pdf",
+    "dokument": "die Bayerische BayProtect Inhalt, Highlightblatt B 220267 (02.2025)",
+    "stand": "2025-02",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "gewinhalt",
+   "kriterien": {
+    "allgefahren": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "nur optional"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "optional"
+    },
+    "betriebsunterbrechung": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "optional"
+    },
+    "glasbruch": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "optional"
+    },
+    "ueberspannung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "raub": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "aussenversicherung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "optional (Transport/Autoinhalt)"
+    },
+    "elektronik": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "optional"
+    },
+    "datenrettung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mehrkosten": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100000,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "50 % der VS, max. 100.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": 250000,
+     "fundstelle": "Bayerische B 220267"
+    },
+    "vorsorge_prozent": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220267"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "neuwert": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "Goldene Regel"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "Highlightblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "bayerische-bayprotect-inhalt-plus",
+   "gesellschaft": "die-bayerische-allgemeine-versicherung",
+   "anbieter": "die Bayerische",
+   "produkt": "BayProtect Inhalt Plus",
+   "tarif": "B 220267",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:c51ee4d8-9571-452a-b8b5-d342a481dd4e/220267_highlightblatt_inhaltsversicherung%20_bf.pdf",
+    "dokument": "die Bayerische BayProtect Inhalt, Highlightblatt B 220267 (02.2025)",
+    "stand": "2025-02",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "gewinhalt",
+   "kriterien": {
+    "allgefahren": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "AllRisk"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "optional"
+    },
+    "betriebsunterbrechung": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "optional"
+    },
+    "glasbruch": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "optional"
+    },
+    "ueberspannung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "raub": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "aussenversicherung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "optional (Transport/Autoinhalt)"
+    },
+    "elektronik": {
+     "wert": false,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "optional"
+    },
+    "datenrettung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mehrkosten": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100000,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "50 % der VS, max. 100.000 €"
+    },
+    "unterversicherungsverzicht": {
+     "wert": 250000,
+     "fundstelle": "Bayerische B 220267"
+    },
+    "vorsorge_prozent": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220267"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "neuwert": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "Goldene Regel"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Bayerische B 220267",
+     "hinweis": "Highlightblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}

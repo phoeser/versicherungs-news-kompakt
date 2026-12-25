@@ -42,15 +42,21 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/unfall/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/wohngebaeude/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/zahn/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/bhv/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/bhv/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/bu/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/bu/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/cyber/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/cyber/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/cybergewerbe/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/cybergewerbe/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/datenbank/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/dd/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/dd/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/fahrrad/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/fahrrad/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/gewinhalt/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/gewinhalt/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/gf/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/gf/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/hausrat/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
@@ -199,6 +205,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/agila-hundeop-ops/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/agila-katzenop-ops/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-bu/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-cyberschutz/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-hausrat-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-hausrat-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-hausrat-smart/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -225,6 +232,10 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-tierhalter-smart/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-unfall-basis/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-unfall-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-unternehmensschutz-haftpflicht-basis/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-unternehmensschutz-haftpflicht-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-unternehmensschutz-haftpflicht-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-unternehmensschutz-haftpflicht-smart/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-wohngebaeude-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-wohngebaeude-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-wohngebaeude-smart/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -293,6 +304,9 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/barmenia-reise-travel-plus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/barmenia-stationaer-mehr-komfort-1bett/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/barmenia-stationaer-mehr-komfort-2bett/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bayerische-bayprotect-inhalt-plus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bayerische-bayprotect-inhalt/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bayerische-betriebshaftpflicht/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bayerische-bu-protect/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bayerische-erneuerbare-energien-plus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/bayerische-gf-body/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -463,6 +477,8 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-tierhalter-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-tierhalter-premium-plus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/helden-fahrrad-ebike/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hiscox-cyberclear-plus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hiscox-cyberclear/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/huk-ambulant-azplus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/huk-bauherren/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/huk-bu-classic/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -496,6 +512,8 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/ideal-sterbegeld-original/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/ideal-sterbegeld-pur-plus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/ideal-sterbegeld-pur/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/inter-betriebsinhalt-exklusiv/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/inter-betriebsinhalt-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/inter-cyberguard/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/inter-kranken-qualimed-basis/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/inter-photovoltaik-exklusiv/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -535,6 +553,8 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/lvm-unfall-basis/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/lvm-wohngebaeude-basis/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/lvm-wohngebaeude-plus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/mannheimer-betriebshaftpflicht/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/markel-pro-cyber/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/mecklenburgische-hausrat-grunddeckung/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/mecklenburgische-hausrat-komfortdeckung/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/mecklenburgische-phv/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>

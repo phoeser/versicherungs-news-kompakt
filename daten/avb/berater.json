@@ -1195,6 +1195,86 @@
      "kein_stornoabzug"
     ]
    }
+  ],
+  "bhv": [
+   {
+    "frage": "Arbeiten Sie bei Kunden vor Ort oder an fremden Sachen?",
+    "warum": "Tätigkeitsschäden und Schlüsselverlust sind je Tarif sehr unterschiedlich abgesichert.",
+    "kriterien": [
+     "taetigkeitsschaeden",
+     "taetigkeit_summe",
+     "schluesselverlust"
+    ]
+   },
+   {
+    "frage": "Mieten Sie Räume oder Geräte?",
+    "warum": "Mietsachschäden an Gebäuden und beweglichen Sachen fehlen in günstigen Stufen oft.",
+    "kriterien": [
+     "mietsach_gebaeude",
+     "mietsach_beweglich"
+    ]
+   },
+   {
+    "frage": "Liefern Sie ins Ausland, auch in die USA?",
+    "warum": "Viele Tarife schließen den Export in die USA und nach Kanada aus.",
+    "kriterien": [
+     "ausland_usa",
+     "produkt_erweitert"
+    ]
+   }
+  ],
+  "gewinhalt": [
+   {
+    "frage": "Liegt Ihr Betrieb in einem Gebiet mit Starkregen- oder Hochwassergefahr?",
+    "warum": "Elementarschäden sind oft nur als Baustein versichert.",
+    "kriterien": [
+     "elementar",
+     "allgefahren"
+    ]
+   },
+   {
+    "frage": "Würde ein Brand Ihren Betrieb wochenlang stilllegen?",
+    "warum": "Ohne Betriebsunterbrechung zahlt der Vertrag nur die Sachen, nicht den Ertragsausfall.",
+    "kriterien": [
+     "betriebsunterbrechung"
+    ]
+   },
+   {
+    "frage": "Sind Ihre Versicherungssummen aktuell?",
+    "warum": "Unterversicherungsverzicht und Vorsorge schützen vor Kürzungen.",
+    "kriterien": [
+     "unterversicherungsverzicht",
+     "vorsorge_prozent",
+     "grobe_fahrlaessigkeit"
+    ]
+   }
+  ],
+  "cybergewerbe": [
+   {
+    "frage": "Könnte Ihr Betrieb ohne IT mehrere Tage weiterarbeiten?",
+    "warum": "Betriebsunterbrechung und zeitlicher Selbstbehalt entscheiden über den größten Schaden.",
+    "kriterien": [
+     "betriebsunterbrechung",
+     "zeitlicher_selbstbehalt"
+    ]
+   },
+   {
+    "frage": "Überweisen Mitarbeitende Geld auf Anweisung per E-Mail?",
+    "warum": "Fake President und manipulierte Rechnungen sind oft nur als Modul versichert.",
+    "kriterien": [
+     "vertrauensschaden",
+     "zahlungsbetrug"
+    ]
+   },
+   {
+    "frage": "Speichern Sie Kundendaten?",
+    "warum": "Datenschutz-Haftpflicht, Benachrichtigung und Bußgelder fallen bei Datenpannen an.",
+    "kriterien": [
+     "haftpflicht",
+     "benachrichtigung_pr",
+     "bussgelder"
+    ]
+   }
   ]
  }
 }
