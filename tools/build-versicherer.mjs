@@ -14,6 +14,7 @@ import { esc, de, geld, anzahl, pct, datum, SITE, ICON, kopf, fuss, SORT_JS } fr
 import { schreiben as ranglistenSchreiben } from './build-ranglisten.mjs';
 import { schreiben as vergleichSchreiben, SUCHFELD } from './build-vergleich.mjs';
 import { schreiben as downloadsSchreiben } from './build-downloads.mjs';
+import { wechselVon } from './build-personalien.mjs';
 import { schreiben as gesellschaftenSchreiben, gruppenTabelle, marktZahlen, gruppenSumme, gesellschaftenListe, gesellschaftenStatistik } from './build-gesellschaften.mjs';
 const stand = datum(db.stand);
 
@@ -163,6 +164,7 @@ ${k.beitraege_hinweis ? `<p class="note">${esc(k.beitraege_hinweis)}</p>` : ''}
 ${sp.length ? `<div class="scard">${sp.sort((a, b) => b[1] - a[1]).map(([s, w]) => balken(`<span>${esc(SP[s])}</span>`, w, spMax, geld(w))).join('')}${k.sparten_hinweis ? `<p class="meta vnote">${esc(k.sparten_hinweis)}</p>` : ''}</div>` : '<p class="meta">Beiträge je Sparte sind noch offen.</p>'}
 ${v.verlauf?.length > 1 ? `<h2>Entwicklung</h2><table class="vtab vverlauf"><thead><tr><th scope="col">Jahr</th><th scope="col" class="num">Beitragseinnahmen</th></tr></thead><tbody>${v.verlauf.map(r => `<tr><td>${r.jahr}</td><td class="num">${geld(r.beitraege)}</td></tr>`).join('')}</tbody></table>` : ''}
 ${gruppenTabelle(v.id, 2)}
+${wechselVon(v.id)}
 ${v.offen?.length ? `<h2>Noch offen</h2><p class="vmute">Diese Angaben tragen wir nach, sobald eine belastbare Quelle vorliegt: ${esc(v.offen.join(', '))}.</p>` : ''}
 </div>
 <aside class="card vprofil">
@@ -214,7 +216,7 @@ await import('./build-start.mjs');
   };
   lauf(out, 'versicherer/');
   if (existsSync(join(root, 'avb'))) lauf(join(root, 'avb'), 'avb/'); // vorher: node tools/build-avb.mjs
-  for (const d of ['meldungen', 'folgen', 'reports', 'presse']) if (existsSync(join(root, d))) lauf(join(root, d), `${d}/`); // aus build-start.mjs
+  for (const d of ['meldungen', 'folgen', 'reports', 'presse', 'schadenfall', 'personalien']) if (existsSync(join(root, d))) lauf(join(root, d), `${d}/`); // aus build-start.mjs
   const basis = ['', 'impressum/', 'datenschutz/'];
   // lastmod je Bereich aus dem Datenstand der jeweiligen Quelle
   const lies = p => { try { return JSON.parse(readFileSync(join(root, p), 'utf8')); } catch { return null; } };
@@ -222,7 +224,7 @@ await import('./build-start.mjs');
   const meld = (lies('daten/meldungen.json')?.meldungen || []).map(m => m.datum).sort().pop();
   const folgenD = Object.fromEntries((lies('daten/folgen.json')?.folgen || []).map(f => [`folgen/${f.nr}-${f.slug}/`, f.datum]));
   const neu = [meld, ...Object.values(folgenD)].filter(Boolean).sort().pop();
-  const lastmod = u => folgenD[u] || (u === '' || u === 'meldungen/' || u === 'folgen/' ? neu : u.startsWith('avb/') || u.startsWith('reports/') ? avbStand : /gesellschaft|sparten|ranglisten/.test(u) ? gesStand : u.startsWith('versicherer/') ? db.stand : '2026-12-13') || db.stand;
+  const lastmod = u => folgenD[u] || (u === '' || u === 'meldungen/' || u === 'folgen/' || u === 'personalien/' ? neu : u.startsWith('avb/') || u.startsWith('reports/') || u.startsWith('schadenfall/') ? avbStand : /gesellschaft|sparten|ranglisten/.test(u) ? gesStand : u.startsWith('versicherer/') ? db.stand : '2026-12-13') || db.stand;
   const prio = u => u === '' ? '1.0' : u === 'versicherer/' || u === 'avb/' || u === 'meldungen/' ? '0.9' : /ranglisten|sparten|^avb\/([a-z]+\/)?$|^folgen\//.test(u) ? '0.8' : '0.6';
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...basis, ...urls.sort()].map(u => `<url><loc>${SITE}/${u}</loc><lastmod>${lastmod(u)}</lastmod><priority>${prio(u)}</priority></url>`).join('\n')}\n</urlset>\n`;
   writeFileSync(join(root, 'sitemap.xml'), xml);

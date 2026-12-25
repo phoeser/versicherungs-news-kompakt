@@ -3,8 +3,9 @@
 // Ausgabe:  daten/avb.json (für Website-Suche und MCP-Server), avb/ (Seiten)
 // Aufruf:   node tools/build-avb.mjs
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, existsSync } from 'node:fs';
-import { kopf, fuss, esc, de, SITE, SORT_JS } from './seite.mjs';
+import { kopf, fuss, esc, de, datum, SITE, SORT_JS } from './seite.mjs';
 import { klauselFragen } from './klauseln.mjs';
+import { punkte, ladeAenderungen } from './fassungen.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const lies = p => JSON.parse(readFileSync(ROOT + p, 'utf8'));
@@ -18,20 +19,6 @@ const ABDECKUNG_MIN = 0.9; // ab diesem Anteil erfasster Gewichte gibt es eine K
 const STUFE = { basis: 'Basis-Tarif', komfort: 'Mittlerer Tarif', premium: 'Top-Tarif des Anbieters' };
 
 // ---------- Bewertung ----------
-function punkte(k, e) {
-  if (!e) return null;
-  if (e.entfaellt) return 0;
-  const w = e.wert;
-  if (w == null) return null;
-  if (k.typ === 'janein') return w === true ? 100 : 0;
-  if (k.typ === 'stufen') { const s = k.stufen.find(s => s.wert === w); if (!s) throw new Error(`${k.id}: unbekannte Stufe ${w}`); return s.punkte; }
-  if (k.typ === 'zahl') {
-    if (typeof w !== 'number') throw new Error(`${k.id}: Zahl erwartet, ${w}`);
-    const s = k.weniger_besser ? k.schwellen.find(s => w <= s.bis) : k.schwellen.find(s => w >= s.ab);
-    return s ? s.punkte : 0;
-  }
-  throw new Error(`${k.id}: unbekannter Typ ${k.typ}`);
-}
 const mindestOk = (k, e) => {
   if (!k.mindest || !e || e.wert == null) return null;
   if (e.entfaellt) return false;
@@ -89,6 +76,7 @@ const bar = (p, label) => `<span class="avb-bar" role="img" aria-label="${esc(la
 const HINWEIS = 'Der VNK-Bedingungsscore bewertet nur die Versicherungsbedingungen, nicht Preis, Service oder Finanzstärke. Er ersetzt keine individuelle Beratung. Maßgeblich sind allein die Originalbedingungen des Versicherers.';
 const BETA = 'Beta: Die Rubrik startet mit den ersten Tarifen. Tarife mit Klasse stehen vor den vorläufig bewerteten; deren Score zählt nur die schon erfassten Kriterien und kann sich noch ändern. Werte mit dem Zeichen ⚑ warten noch auf die Zweitprüfung, „noch offen“ heißt: im Bedingungswerk noch nicht gefunden.';
 
+const GEAENDERT = ladeAenderungen().reduce((M, a) => ((M[a.id] ??= []).push(a), M), {});
 const tarifSeite = (sp, kat, t, tarife = [], alle = []) => {
   const b = t.bewertung, g = GES[t.gesellschaft];
   const titel = `${t.anbieter} ${t.produkt} ${t.tarif}`;
@@ -145,7 +133,7 @@ ${b.mindest_verfehlt.length ? `<p><b>Mindeststandard verfehlt:</b> ${esc(b.minde
 <p class="meta">Versicherer: ${g ? `<a href="../../../versicherer/gesellschaft/${g.id}/">${esc(g.name)}</a>` : esc(t.anbieter)}${kennz.length ? ` · ${esc(kennz.join(' · '))} (nicht Teil des Scores)` : ''}</p>
 ${t.hinweis ? `<p class="meta">${esc(t.hinweis)}</p>` : ''}
 </div>
-<h2>Alle Kriterien</h2>
+${(GEAENDERT[t.id] || []).slice(0, 1).map(a => `<p class="note"><b>Neue Fassung:</b> Gegenüber der Fassung ${datum(a.alt.stand)} ${a.punkte.length === 1 ? 'hat sich eine Regelung' : `haben sich ${a.punkte.length} Regelungen`} geändert. <a href="../../aenderungen/#${a.id}-${a.neu.stand}">Vorher und jetzt vergleichen →</a></p>\n`).join('')}<h2>Alle Kriterien</h2>
 <p class="meta">${esc(BETA)}</p>
 ${gruppenHtml}
 ${verwandt}
@@ -249,6 +237,7 @@ const startSeite = (daten) => {
 ${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Top 3: ${s.tarife.slice(0, 3).map(t => esc(`${t.anbieter} ${t.tarif} (${t.bewertung.score})`)).join(' · ')}</p></a>`).join('\n')}
 <a class="scard" href="klauseln/"><h2>Klausel-Finder</h2><p>Wer zahlt Fahrraddiebstahl, Marderschäden oder Schäden bei Demenz? ${klauselFragen().length} konkrete Fragen, beantwortet aus den Bedingungen.</p></a>
 <a class="scard" href="../schadenfall/"><h2>Schadenfall-Check</h2><p>Fahrrad weg, Schlüssel verloren, Keller überflutet: welche Versicherung zahlt, was Ihr Tarif dazu sagt und was jetzt zu tun ist.</p></a>
+<a class="scard" href="aenderungen/"><h2>Änderungsmelder</h2><p>Welcher Versicherer hat seine Bedingungen geändert? Alte und neue Fassung nebeneinander, Regelung für Regelung.</p></a>
 <a class="scard" href="anbieter/"><h2>Anbieter-Score</h2><p>Welcher Versicherer hat über alle Sparten die stärksten Bedingungen?</p><p class="meta">Platz 1: ${esc(daten.anbieter?.[0] ? `${daten.anbieter[0].name} (${daten.anbieter[0].score})` : '–')}</p></a>
 <a class="scard" href="../reports/"><h2>Whitepaper zum Download</h2><p>Je Sparte der Bedingungsvergleich als PDF: Rangliste, Marktstandard je Kriterium und Checkliste für die Beratung.</p></a>
 <a class="scard" href="report/"><h2>AVB-Report</h2><p>Sieger je Sparte, auffällige Klauseln, Basis gegen Premium und die stärksten Anbieter, monatlich aktualisiert.</p></a>
@@ -594,3 +583,4 @@ schreib('daten/avb.json', JSON.stringify(daten));
 await import('./build-berater.mjs'); // Vertriebshilfen für Berater aus daten/avb.json
 await import('./build-klauseln.mjs'); // Klausel-Finder und Score-Siegel aus daten/avb.json
 await import('./build-schadenfall.mjs'); // Schadenfall-Check aus daten/avb.json
+await import('./build-aenderungen.mjs'); // Änderungsmelder aus daten/avb/fassungen.json

@@ -1,0 +1,53 @@
+name: Bedingungswerke auf Änderungen prüfen
+
+# Ruft einmal pro Woche die erfassten Bedingungs-PDFs der Versicherer ab und merkt sich,
+# bei welchen sich der Text geändert hat. Die Seite /avb/aenderungen/ zeigt das Ergebnis.
+on:
+  schedule:
+    - cron: '20 2 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+  pages: write
+
+concurrency:
+  group: avb-wache
+  cancel-in-progress: false
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: node tools/avb-wache.mjs
+      - name: Seite bauen und committen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp daten/avb/wache.json /tmp/wache.json
+          for versuch in 1 2 3; do
+            node tools/build-aenderungen.mjs
+            git add daten/avb/wache.json daten/avb-aenderungen.json avb/aenderungen
+            if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
+            git commit -qm "AVB-Wache: Dokumente geprüft"
+            if git push; then
+              # Pushes mit dem Workflow-Token starten keine anderen Workflows: Suchindex (und damit Pages) von Hand anstoßen.
+              gh workflow run suchindex.yml --ref main
+              gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+              exit 0
+            fi
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/wache.json daten/avb/wache.json
+          done
+          exit 1

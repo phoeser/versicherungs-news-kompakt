@@ -249,3 +249,9 @@ details.vtop .vtab-wrap{border:0;border-radius:0;background:none}
 .pr-filter{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .pr-filter button{background:var(--card);color:var(--ink);font:inherit;font-size:14px;min-height:36px;cursor:pointer}
 .pr-filter button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+
+/* Änderungsmelder */
+.ae-b{margin:34px 0}.ae-b h2{margin-bottom:6px}
+.ae-tab td{vertical-align:top}.ae-f{font-size:13px}
+.ae-r{white-space:nowrap;font-size:14px;font-weight:650}
+.ae-besser>span{color:#1f9d63}.ae-schlechter>span{color:#d2465a}.ae-anders>span{color:var(--mute)}

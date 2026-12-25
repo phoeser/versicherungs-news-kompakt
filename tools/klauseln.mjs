@@ -22,6 +22,7 @@ export function wertText(k, e) {
   if (s) return s;
   if (k.einheit === '€') return w >= 1e6 ? `${de(w / 1e6, 1)} Mio. €` : `${de(w, 0)} €`;
   if (k.einheit === 'Monate' && w === 1) return '1 Monat';
+  if (k.einheit === 'Jahre') return w >= 99 ? 'unbegrenzt' : `${de(w, 1)} ${w === 1 ? 'Jahr' : 'Jahre'}`;
   return `${de(w, 1)} ${k.einheit || ''}`.trim();
 }
 
