@@ -1,0 +1,1757 @@
+{
+ "sparte": "tierkranken",
+ "stand": "2026-12-18",
+ "tarife": [
+  {
+   "id": "hansemerkur-hundkranken-komfort",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Hundekrankenversicherung",
+   "tarif": "Komfort",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://hansemerkur.de/hundekrankenversicherung",
+    "dokument": "HanseMerkur Hundekrankenversicherung, Tarifvergleich Komfort/Premium/Premium plus (Produktseite, Leistungsübersicht Tier-KV)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "tierkranken",
+   "kriterien": {
+    "heilbehandlung_ambulant": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "allgemeine Behandlungen"
+    },
+    "op_enthalten": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "OP inkl. Vor- und Nachbehandlung"
+    },
+    "medikamente": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "unter allgemeinen Behandlungen"
+    },
+    "vorsorge": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "nicht enthalten"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "nicht enthalten"
+    },
+    "physiotherapie": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "alternativ": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Homöopathie, Chiropraktik"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "ohne zeitliche Begrenzung"
+    },
+    "notdienst": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "nicht genannt"
+    },
+    "ausland": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "jahreshoechstleistung": {
+     "wert": 2500,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "gemeinsam für OP und allgemeine Behandlungen"
+    },
+    "got_satz": {
+     "wert": 3,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Beispiel mit 500 €, Optionen nicht genannt"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "1 Monat, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV FAQ",
+     "hinweis": "Neuabschluss bis 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "alle Rassen"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "keine altersbedingten Anpassungen"
+    },
+    "chronisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Verzicht auf Kündigung im Schadenfall"
+    },
+    "lebenslang": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Leistungsübersicht Tier-KV"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-hundkranken-premium",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Hundekrankenversicherung",
+   "tarif": "Premium",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://hansemerkur.de/hundekrankenversicherung",
+    "dokument": "HanseMerkur Hundekrankenversicherung, Tarifvergleich Komfort/Premium/Premium plus (Produktseite, Leistungsübersicht Tier-KV)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "tierkranken",
+   "kriterien": {
+    "heilbehandlung_ambulant": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "allgemeine Behandlungen"
+    },
+    "op_enthalten": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "OP inkl. Vor- und Nachbehandlung"
+    },
+    "medikamente": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "unter allgemeinen Behandlungen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "75 €/Jahr"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "nur optionaler Baustein"
+    },
+    "physiotherapie": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "alternativ": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Homöopathie, Chiropraktik"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "ohne zeitliche Begrenzung"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Notdienst im 4-fachen GOT-Satz"
+    },
+    "ausland": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "jahreshoechstleistung": {
+     "wert": 5000,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "gemeinsam für OP und allgemeine Behandlungen"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Beispiel mit 500 €, Optionen nicht genannt"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "1 Monat, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV FAQ",
+     "hinweis": "Neuabschluss bis 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "alle Rassen"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "keine altersbedingten Anpassungen"
+    },
+    "chronisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Verzicht auf Kündigung im Schadenfall"
+    },
+    "lebenslang": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Leistungsübersicht Tier-KV"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-hundkranken-premiumplus",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Hundekrankenversicherung",
+   "tarif": "Premium plus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://hansemerkur.de/hundekrankenversicherung",
+    "dokument": "HanseMerkur Hundekrankenversicherung, Tarifvergleich Komfort/Premium/Premium plus (Produktseite, Leistungsübersicht Tier-KV)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "tierkranken",
+   "kriterien": {
+    "heilbehandlung_ambulant": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "allgemeine Behandlungen"
+    },
+    "op_enthalten": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "OP inkl. Vor- und Nachbehandlung"
+    },
+    "medikamente": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "unter allgemeinen Behandlungen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "100 €/Jahr"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "nur optionaler Baustein"
+    },
+    "physiotherapie": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "alternativ": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Homöopathie, Chiropraktik"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "ohne zeitliche Begrenzung"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Notdienst im 4-fachen GOT-Satz"
+    },
+    "ausland": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "jahreshoechstleistung": {
+     "wert": 999999999,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "gemeinsam für OP und allgemeine Behandlungen"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Beispiel mit 500 €, Optionen nicht genannt"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "1 Monat, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV FAQ",
+     "hinweis": "Neuabschluss bis 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "alle Rassen"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "keine altersbedingten Anpassungen"
+    },
+    "chronisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Verzicht auf Kündigung im Schadenfall"
+    },
+    "lebenslang": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Leistungsübersicht Tier-KV"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-katzekranken-komfort",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Katzenkrankenversicherung",
+   "tarif": "Komfort",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://hansemerkur.de/katzenkrankenversicherung",
+    "dokument": "HanseMerkur Katzenkrankenversicherung, Tarifvergleich Komfort/Premium/Premium plus (Produktseite, Leistungsübersicht Tier-KV)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "tierkranken",
+   "kriterien": {
+    "heilbehandlung_ambulant": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "allgemeine Behandlungen"
+    },
+    "op_enthalten": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "OP inkl. Vor- und Nachbehandlung"
+    },
+    "medikamente": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "unter allgemeinen Behandlungen"
+    },
+    "vorsorge": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "nicht enthalten"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "nicht enthalten"
+    },
+    "physiotherapie": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "alternativ": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Homöopathie, Chiropraktik"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "ohne zeitliche Begrenzung"
+    },
+    "notdienst": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "nicht genannt"
+    },
+    "ausland": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "jahreshoechstleistung": {
+     "wert": 2500,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "gemeinsam für OP und allgemeine Behandlungen"
+    },
+    "got_satz": {
+     "wert": 3,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Beispiel mit 500 €, Optionen nicht genannt"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "1 Monat, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV FAQ",
+     "hinweis": "Neuabschluss bis 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "alle Rassen"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "keine altersbedingten Anpassungen"
+    },
+    "chronisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Verzicht auf Kündigung im Schadenfall"
+    },
+    "lebenslang": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Leistungsübersicht Tier-KV"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-katzekranken-premium",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Katzenkrankenversicherung",
+   "tarif": "Premium",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://hansemerkur.de/katzenkrankenversicherung",
+    "dokument": "HanseMerkur Katzenkrankenversicherung, Tarifvergleich Komfort/Premium/Premium plus (Produktseite, Leistungsübersicht Tier-KV)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "tierkranken",
+   "kriterien": {
+    "heilbehandlung_ambulant": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "allgemeine Behandlungen"
+    },
+    "op_enthalten": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "OP inkl. Vor- und Nachbehandlung"
+    },
+    "medikamente": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "unter allgemeinen Behandlungen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "75 €/Jahr"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "nur optionaler Baustein"
+    },
+    "physiotherapie": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "alternativ": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Homöopathie, Chiropraktik"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "ohne zeitliche Begrenzung"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Notdienst im 4-fachen GOT-Satz"
+    },
+    "ausland": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "jahreshoechstleistung": {
+     "wert": 5000,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "gemeinsam für OP und allgemeine Behandlungen"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Beispiel mit 500 €, Optionen nicht genannt"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "1 Monat, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV FAQ",
+     "hinweis": "Neuabschluss bis 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "alle Rassen"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "keine altersbedingten Anpassungen"
+    },
+    "chronisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Verzicht auf Kündigung im Schadenfall"
+    },
+    "lebenslang": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Leistungsübersicht Tier-KV"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-katzekranken-premiumplus",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Katzenkrankenversicherung",
+   "tarif": "Premium plus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://hansemerkur.de/katzenkrankenversicherung",
+    "dokument": "HanseMerkur Katzenkrankenversicherung, Tarifvergleich Komfort/Premium/Premium plus (Produktseite, Leistungsübersicht Tier-KV)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "tierkranken",
+   "kriterien": {
+    "heilbehandlung_ambulant": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "allgemeine Behandlungen"
+    },
+    "op_enthalten": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "OP inkl. Vor- und Nachbehandlung"
+    },
+    "medikamente": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "unter allgemeinen Behandlungen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "100 €/Jahr"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "nur optionaler Baustein"
+    },
+    "physiotherapie": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "alternativ": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Homöopathie, Chiropraktik"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "ohne zeitliche Begrenzung"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Notdienst im 4-fachen GOT-Satz"
+    },
+    "ausland": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "jahreshoechstleistung": {
+     "wert": 999999999,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "gemeinsam für OP und allgemeine Behandlungen"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Beispiel mit 500 €, Optionen nicht genannt"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "1 Monat, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV FAQ",
+     "hinweis": "Neuabschluss bis 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "alle Rassen"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "pruefen": true,
+     "hinweis": "keine altersbedingten Anpassungen"
+    },
+    "chronisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Verzicht auf Kündigung im Schadenfall"
+    },
+    "lebenslang": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Tier-KV",
+     "hinweis": "Leistungsübersicht Tier-KV"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-hundekranken-basis",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Hunde-Krankenversicherung Vollschutz",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2338Z0.pdf.open.pdf",
+    "dokument": "Allianz Tierkrankenversicherung Hund, Leistungsübersicht OP-Schutz und Vollschutz Basis/Smart/Komfort/Premium, MMS--2338Z0 (00) PDF.1.26",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "tierkranken",
+   "kriterien": {
+    "heilbehandlung_ambulant": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Behandlungen ohne Operation"
+    },
+    "op_enthalten": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "OP-Schutz enthalten"
+    },
+    "medikamente": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Medikamente in der Behandlung"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Basisvorsorge bis 50 €"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "nicht versichert"
+    },
+    "physiotherapie": {
+     "wert": false,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "nicht versichert"
+    },
+    "alternativ": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "z. B. Homöopathie"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Röntgen, MRT, CT"
+    },
+    "unterbringung_klinik": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Notdienstgebühr"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "weltweit 12 Monate"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "nicht versichert"
+    },
+    "jahreshoechstleistung": {
+     "wert": 1000,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "für Behandlungen ohne OP"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "2- bis 4-fach, 4-fach im Notdienst"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "0 %, 10 % oder 20 % wählbar"
+    },
+    "wartezeit": {
+     "wert": 90,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "3 Monate bei Krankheit, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "auch ältere Hunde versicherbar"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "nicht versichert"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "chronisch": {
+     "wert": false,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "direktabrechnung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Kündigungsverzicht erst ab 4. Jahr, bis 20.000 €"
+    },
+    "lebenslang": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "lebenslanger Schutz"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Leistungsübersicht je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-hundekranken-smart",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Hunde-Krankenversicherung Vollschutz",
+   "tarif": "Smart",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2338Z0.pdf.open.pdf",
+    "dokument": "Allianz Tierkrankenversicherung Hund, Leistungsübersicht OP-Schutz und Vollschutz Basis/Smart/Komfort/Premium, MMS--2338Z0 (00) PDF.1.26",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "tierkranken",
+   "kriterien": {
+    "heilbehandlung_ambulant": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Behandlungen ohne Operation"
+    },
+    "op_enthalten": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "OP-Schutz enthalten"
+    },
+    "medikamente": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Medikamente in der Behandlung"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Basisvorsorge bis 100 €"
+    },
+    "zahn_op": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "alternativ": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "z. B. Homöopathie"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Röntgen, MRT, CT"
+    },
+    "unterbringung_klinik": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Notdienstgebühr"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "weltweit 12 Monate"
+    },
+    "kastration_medizinisch": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "jahreshoechstleistung": {
+     "wert": 2000,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "für Behandlungen ohne OP"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "2- bis 4-fach, 4-fach im Notdienst"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "0 %, 10 % oder 20 % wählbar"
+    },
+    "wartezeit": {
+     "wert": 90,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "3 Monate bei Krankheit, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "auch ältere Hunde versicherbar"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "begrenzt je Diagnose"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "chronisch": {
+     "wert": false,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "direktabrechnung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Kündigungsverzicht erst ab 4. Jahr, bis 20.000 €"
+    },
+    "lebenslang": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "lebenslanger Schutz"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Leistungsübersicht je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-hundekranken-komfort",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Hunde-Krankenversicherung Vollschutz",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2338Z0.pdf.open.pdf",
+    "dokument": "Allianz Tierkrankenversicherung Hund, Leistungsübersicht OP-Schutz und Vollschutz Basis/Smart/Komfort/Premium, MMS--2338Z0 (00) PDF.1.26",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "tierkranken",
+   "kriterien": {
+    "heilbehandlung_ambulant": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Behandlungen ohne Operation"
+    },
+    "op_enthalten": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "OP-Schutz enthalten"
+    },
+    "medikamente": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Medikamente in der Behandlung"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Basisvorsorge bis 100 €"
+    },
+    "zahn_op": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "alternativ": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "z. B. Homöopathie"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Röntgen, MRT, CT"
+    },
+    "unterbringung_klinik": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Notdienstgebühr"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "weltweit 12 Monate"
+    },
+    "kastration_medizinisch": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "jahreshoechstleistung": {
+     "wert": 4000,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "für Behandlungen ohne OP"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "2- bis 4-fach, 4-fach im Notdienst"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "0 %, 10 % oder 20 % wählbar"
+    },
+    "wartezeit": {
+     "wert": 90,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "3 Monate bei Krankheit, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "auch ältere Hunde versicherbar"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "begrenzt je Diagnose"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "chronisch": {
+     "wert": false,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "direktabrechnung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Kündigungsverzicht erst ab 4. Jahr, bis 20.000 €"
+    },
+    "lebenslang": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "lebenslanger Schutz"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Leistungsübersicht je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-hundekranken-premium",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Hunde-Krankenversicherung Vollschutz",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2338Z0.pdf.open.pdf",
+    "dokument": "Allianz Tierkrankenversicherung Hund, Leistungsübersicht OP-Schutz und Vollschutz Basis/Smart/Komfort/Premium, MMS--2338Z0 (00) PDF.1.26",
+    "stand": "2026-01",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "tierkranken",
+   "kriterien": {
+    "heilbehandlung_ambulant": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Behandlungen ohne Operation"
+    },
+    "op_enthalten": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "OP-Schutz enthalten"
+    },
+    "medikamente": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Medikamente in der Behandlung"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Basisvorsorge bis 100 €"
+    },
+    "zahn_op": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "alternativ": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "z. B. Homöopathie"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Röntgen, MRT, CT"
+    },
+    "unterbringung_klinik": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Notdienstgebühr"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "weltweit 12 Monate"
+    },
+    "kastration_medizinisch": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "begrenzt"
+    },
+    "jahreshoechstleistung": {
+     "wert": 8000,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "für Behandlungen ohne OP"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "2- bis 4-fach, 4-fach im Notdienst"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "0 %, 10 % oder 20 % wählbar"
+    },
+    "wartezeit": {
+     "wert": 90,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "3 Monate bei Krankheit, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "auch ältere Hunde versicherbar"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "begrenzt je Diagnose"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "chronisch": {
+     "wert": false,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "direktabrechnung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "pruefen": true,
+     "hinweis": "Kündigungsverzicht erst ab 4. Jahr, bis 20.000 €"
+    },
+    "lebenslang": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "lebenslanger Schutz"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2338Z0",
+     "hinweis": "Leistungsübersicht je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "uelzener-katzenkranken",
+   "gesellschaft": "uelzener-allgemeine-versicherung",
+   "anbieter": "Uelzener",
+   "produkt": "OP- und Krankenversicherung für Katzen",
+   "tarif": "OP + KV",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://uelzener.de/app/uploads/2025/07/Leistungsuebersicht_Katze_OP_KV_0725.pdf",
+    "dokument": "Uelzener OP- und Krankenversicherung für Katzen, Leistungsübersicht DOC-397_0625_V02 (Krankenversicherung)",
+    "stand": "2025-06",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "tierkranken",
+   "kriterien": {
+    "heilbehandlung_ambulant": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV"
+    },
+    "op_enthalten": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "OP-Versicherung im Paket"
+    },
+    "medikamente": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "pruefen": true,
+     "hinweis": ""
+    },
+    "vorsorge": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "Gesundheit PLUS nur gegen Mehrbeitrag"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "pruefen": true,
+     "hinweis": "Zahnreinigung nur im Baustein"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "12 Wochen nach OP"
+    },
+    "alternativ": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "bis 14 Tage"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "Notdienstgebühren"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "weltweit bis 12 Monate"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "nur Kastrationszuschuss"
+    },
+    "jahreshoechstleistung": {
+     "wert": 999999999,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "unbegrenzt, 1.000 € oder 500 € wählbar"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "pruefen": true,
+     "hinweis": "unabhängig vom GOT-Satz"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "ohne, 20 % oder 40 % wählbar"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "30 Tage, Unfall 7 Tage"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "keine Altersgrenze"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "pruefen": true,
+     "hinweis": "besondere OPs nach 1 Jahr"
+    },
+    "keine_sonderwartezeit": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "1 Jahr für besondere Operationen"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "Beitrag +5 % p. a. ab 6 Jahren, keine Leistungskürzung"
+    },
+    "chronisch": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "lebenslang": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze KV"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}

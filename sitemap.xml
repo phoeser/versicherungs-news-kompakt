@@ -28,6 +28,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/stationaer/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/sterbegeld/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/tierhalter/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/berater/tierkranken/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/tierop/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/unfall/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/berater/wohngebaeude/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -182,6 +183,10 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-hausrat-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-hausrat-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-hausrat-smart/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-hundekranken-basis/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-hundekranken-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-hundekranken-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-hundekranken-smart/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-hundeop-basis/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-hundeop-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/allianz-hundeop-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -414,7 +419,13 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-hundeop-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-hundeop-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-hundeop-premiumplus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-hundkranken-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-hundkranken-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-hundkranken-premiumplus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-jahres-reiseruecktritt/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-katzekranken-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-katzekranken-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-katzekranken-premiumplus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-katzenop-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-katzenop-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-katzenop-premiumplus/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -577,6 +588,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/tchibo-fahrrad-komfort/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/tchibo-fahrrad-rundum/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/uelzener-hundeop-premium/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tarif/uelzener-katzenkranken/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/uelzener-katzenop/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/uelzener-pferdehalter/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/uelzener-phv/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -727,6 +739,8 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/tarif/zurich-wohngebaeude-top/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tierhalter/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tierhalter/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tierkranken/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/avb/tierkranken/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tierop/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/tierop/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/unfall/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
