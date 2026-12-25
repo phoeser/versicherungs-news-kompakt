@@ -149,6 +149,12 @@
    {"frage": "Wie hoch darf eine OP-Rechnung höchstens werden, damit Sie sie selbst tragen können?", "warum": "Jahreshöchstleistung, GOT-Satz und Selbstbeteiligung bestimmen die Erstattung.", "kriterien": ["jahreshoechstleistung", "got_satz", "selbstbeteiligung"]},
    {"frage": "Soll auch die Diagnostik und Nachbehandlung rund um die OP bezahlt werden?", "warum": "Röntgen, MRT und Nachbehandlung kosten oft so viel wie die OP selbst.", "kriterien": ["diagnostik_bildgebung", "vor_nachbehandlung", "physiotherapie"]},
    {"frage": "Wie wichtig ist Ihnen, dass der Versicherer nach einem Schaden nicht kündigt?", "warum": "Ein Kündigungsverzicht sichert den Schutz für das ganze Katzenleben.", "kriterien": ["kein_kuendigungsrecht_schaden", "lebenslang"]}
+  ],
+  "tierkranken": [
+   {"frage": "Geht es Ihnen um den großen OP-Fall oder auch um laufende Tierarztkosten wie Impfungen und Behandlungen?", "warum": "Ein Vollschutz zahlt auch ambulante Behandlungen und oft eine Vorsorgepauschale, kostet aber deutlich mehr als ein OP-Schutz.", "kriterien": ["heilbehandlung_ambulant", "vorsorge", "medikamente"]},
+   {"frage": "Wie hoch sind die Tierarztkosten, die Sie im Jahr höchstens selbst tragen könnten?", "warum": "Jahreshöchstleistung und GOT-Satz entscheiden, wie viel einer teuren Behandlung erstattet wird.", "kriterien": ["jahreshoechstleistung", "got_satz", "selbstbeteiligung"]},
+   {"frage": "Hat Ihr Tier eine Rasse mit bekannten Erbkrankheiten oder eine chronische Erkrankung?", "warum": "Angeborene und chronische Erkrankungen sind häufig ausgeschlossen oder begrenzt.", "kriterien": ["erbkrankheiten", "chronisch", "keine_sonderwartezeit"]},
+   {"frage": "Soll der Schutz bis ins hohe Alter laufen, ohne Kündigung nach Schäden?", "warum": "Kündigungsverzicht und lebenslanger Schutz sichern ältere Tiere ab.", "kriterien": ["kein_kuendigungsrecht_schaden", "lebenslang", "keine_altersminderung"]}
   ]
  }
 }
