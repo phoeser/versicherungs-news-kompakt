@@ -173,6 +173,12 @@
    {"frage": "Wie wichtig ist Ihnen der Ersatz der entgangenen Einspeisevergütung nach einem Schaden?", "warum": "Ertragsausfall wird unterschiedlich lange und mit unterschiedlichen Tagessätzen ersetzt.", "kriterien": ["ertragsausfall", "ertragsausfall_monate", "minderertrag"]},
    {"frage": "Ist die Anlage schon älter, oder wurde sie gebraucht gekauft?", "warum": "Ob Neuwert ohne Altersabzug gezahlt wird und ob Wartungsnachweise verlangt werden, entscheidet über die Entschädigung.", "kriterien": ["neuwert", "keine_wartungspflicht", "konstruktionsfehler"]},
    {"frage": "Ist die Anlage schon über die Wohngebäudeversicherung gegen Sturm und Hagel versichert?", "warum": "Manche PV-Bausteine decken Elementargefahren selbst, andere nur über die Gebäudeversicherung.", "kriterien": ["elementar", "feuer_blitz"]}
+  ],
+  "cyber": [
+   {"frage": "Kaufen oder verkaufen Sie regelmäßig online, etwa auf Kleinanzeigen-Portalen?", "warum": "Betrug beim Online-Handel ist der häufigste Schaden, aber nicht jeder Tarif erstattet ihn.", "kriterien": ["online_shopping", "shopping_summe"]},
+   {"frage": "Nutzen Sie Online-Banking und Kreditkarten im Netz?", "warum": "Phishing- und Kartenschäden werden unterschiedlich hoch erstattet, und grobe Fahrlässigkeit führt oft zu Kürzungen.", "kriterien": ["online_banking", "banking_summe", "grobe_fahrlaessigkeit"]},
+   {"frage": "Sind Kinder oder Jugendliche im Haushalt viel online unterwegs?", "warum": "Cybermobbing-Hilfe und die Mitversicherung der Familie unterscheiden sich stark.", "kriterien": ["cybermobbing", "familie", "internet_haftpflicht"]},
+   {"frage": "Wie wichtig ist Ihnen schnelle Hilfe, wenn Daten verschlüsselt oder Konten gekapert werden?", "warum": "Datenrettung, Erpressung und eine 24-Stunden-Hotline sind nicht überall enthalten.", "kriterien": ["datenrettung", "erpressung", "assistance"]}
   ]
  }
 }
