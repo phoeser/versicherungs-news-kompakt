@@ -1,0 +1,869 @@
+{
+ "hinweis": "Alltagsfälle für den Schadenfall-Check (tools/build-schadenfall.mjs). Je Fall eine Seite schadenfall/<slug>/. kriterien = „sparte/kriterium“ aus dem AVB-Katalog, das erste ist die Hauptfrage. antwort (freiwillig) ersetzt den automatischen Satz, Platzhalter {anzahl}, {ja}, {top}, {min}, {max} füllt der Generator aus den Daten.",
+ "gruppen": {
+  "andere": "Ich habe jemandem geschadet",
+  "tier": "Rund um den Hund",
+  "diebstahl": "Diebstahl und Betrug",
+  "haus": "Haus und Wohnung",
+  "auto": "Auto",
+  "koerper": "Gesundheit, Unfall und Reise",
+  "recht": "Recht und Streit"
+ },
+ "faelle": [
+  {
+   "slug": "geliehenes-beschaedigt",
+   "gruppe": "andere",
+   "titel": "Geliehene Sache beschädigt: Wer zahlt?",
+   "situation": "Die Kamera der Freundin fällt herunter oder das geliehene Werkzeug geht kaputt.",
+   "kriterien": [
+    "phv/mietsachen_beweglich",
+    "phv/mietsachen_beweglich_summe"
+   ],
+   "achtung": "Der Höchstbetrag für geliehene Sachen liegt oft weit unter der Deckungssumme. Verschleiß und verlorene Sachen sind häufig ausgenommen.",
+   "schritte": [
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Keine Schuld anerkennen und nichts aus eigener Tasche bezahlen, bevor der Haftpflichtversicherer geprüft hat.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "schaden-beim-umzug-helfen",
+   "gruppe": "andere",
+   "titel": "Beim Umzug von Freunden etwas kaputt gemacht: Wer zahlt?",
+   "situation": "Sie helfen unentgeltlich beim Umzug und lassen den Fernseher fallen.",
+   "kriterien": [
+    "phv/gefaelligkeit"
+   ],
+   "achtung": "Wer aus Gefälligkeit hilft, haftet bei leichter Fahrlässigkeit oft gar nicht. Ohne die passende Klausel kann der Versicherer deshalb ablehnen, und der Freund bleibt auf dem Schaden sitzen.",
+   "schritte": [
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Keine Schuld anerkennen und nichts aus eigener Tasche bezahlen, bevor der Haftpflichtversicherer geprüft hat.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "kind-verursacht-schaden",
+   "gruppe": "andere",
+   "titel": "Kind unter sieben zerkratzt ein Auto: Wer zahlt?",
+   "situation": "Ihr fünfjähriges Kind fährt mit dem Roller an einem geparkten Auto entlang.",
+   "kriterien": [
+    "phv/deliktunfaehige_kinder"
+   ],
+   "achtung": "Kinder unter sieben Jahren haften nicht selbst, im fließenden Verkehr gilt das bis zum zehnten Geburtstag. Haben die Eltern ihre Aufsichtspflicht erfüllt, bekommt der Geschädigte nur Geld, wenn der Tarif solche Schäden ausdrücklich einschließt.",
+   "schritte": [
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Aufschreiben, wer das Kind beaufsichtigt hat und was genau passiert ist.",
+    "Keine Schuld anerkennen und nichts aus eigener Tasche bezahlen, bevor der Haftpflichtversicherer geprüft hat."
+   ]
+  },
+  {
+   "slug": "angehoeriger-mit-demenz-verursacht-schaden",
+   "gruppe": "andere",
+   "titel": "Angehöriger mit Demenz verursacht einen Schaden: Wer zahlt?",
+   "situation": "Der demenzkranke Vater beschädigt beim Besuch die Einrichtung der Nachbarn.",
+   "kriterien": [
+    "phv/deliktunfaehige_erwachsene"
+   ],
+   "achtung": "Wer krankheitsbedingt nicht verantwortlich ist, haftet in der Regel nicht. Der Tarif muss deliktunfähige Erwachsene deshalb eigens nennen, und die Person muss mitversichert sein.",
+   "schritte": [
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Prüfen, ob der Angehörige über den eigenen oder Ihren Vertrag mitversichert ist.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "schluessel-verloren",
+   "gruppe": "andere",
+   "titel": "Schlüssel verloren: Wer zahlt die neue Schließanlage?",
+   "situation": "Der Schlüssel zur Mietwohnung oder zum Büro ist weg, und der Vermieter oder Arbeitgeber will die Schließanlage tauschen.",
+   "kriterien": [
+    "phv/schluessel_privat",
+    "phv/schluessel_beruflich",
+    "phv/schluessel_summe"
+   ],
+   "achtung": "Private und berufliche Schlüssel sind getrennt geregelt. Der eigene Haustürschlüssel ist kein Haftpflichtschaden, denn es geht immer um fremde Schlüssel.",
+   "schritte": [
+    "Den Verlust sofort dem Vermieter oder Arbeitgeber melden.",
+    "Vor dem Austausch der Anlage die Zustimmung des Versicherers einholen.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "mietwohnung-beschaedigt",
+   "gruppe": "andere",
+   "titel": "Mietwohnung oder Ferienwohnung beschädigt: Wer zahlt?",
+   "situation": "Ein Parfümflakon schlägt das Waschbecken kaputt, oder im Urlaub geht der Tisch der Ferienwohnung zu Bruch.",
+   "kriterien": [
+    "phv/mietsachen_immobilie"
+   ],
+   "achtung": "Schäden an fest eingebauten Teilen und am Inventar sind unterschiedlich geregelt. Abnutzung, Glas und Heizgeräte sind häufig ausgenommen.",
+   "schritte": [
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Den Schaden dem Vermieter melden und eine Rechnung über den Zeitwert verlangen.",
+    "Keine Schuld anerkennen und nichts aus eigener Tasche bezahlen, bevor der Haftpflichtversicherer geprüft hat."
+   ],
+   "antwort": "Gemietete Wohnräume sind in allen {anzahl} geprüften Privathaftpflicht-Tarifen versichert. {top} davon schließen auch das Inventar von Ferienunterkünften ein."
+  },
+  {
+   "slug": "verursacher-kann-nicht-zahlen",
+   "gruppe": "andere",
+   "titel": "Der Verursacher hat kein Geld und keine Versicherung: Wer zahlt?",
+   "situation": "Ein Fremder verletzt Sie oder beschädigt Ihr Eigentum, ist aber nicht versichert und zahlungsunfähig.",
+   "kriterien": [
+    "phv/forderungsausfall",
+    "phv/forderungsausfall_vorsatz",
+    "phv/forderungsausfall_mindestschaden",
+    "tierhalter/forderungsausfall"
+   ],
+   "achtung": "Hier hilft Ihre eigene Haftpflicht. Meist brauchen Sie zuerst ein rechtskräftiges Urteil oder einen Vollstreckungsbescheid gegen den Verursacher.",
+   "schritte": [
+    "Name und Anschrift des Verursachers sichern.",
+    "Sofort Anzeige bei der Polizei erstatten und das Aktenzeichen aufheben.",
+    "Früh beim eigenen Haftpflichtversicherer nachfragen, welche Nachweise er verlangt."
+   ]
+  },
+  {
+   "slug": "schaden-mit-geliehenem-auto",
+   "gruppe": "andere",
+   "titel": "Schaden beim Rangieren mit einem fremden Auto: Wer zahlt?",
+   "situation": "Sie parken das Auto eines Freundes um oder fahren im Urlaub einen Mietwagen, und es kracht.",
+   "kriterien": [
+    "phv/fremde_kfz",
+    "kfz/mallorca"
+   ],
+   "achtung": "Zuständig ist zuerst die Kfz-Versicherung des gefahrenen Autos. Die Privathaftpflicht ergänzt je nach Klausel nur bestimmte Fälle, zum Beispiel eine höhere Rückstufung oder zu niedrige Summen im Ausland.",
+   "schritte": [
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Den Halter oder die Mietwagenfirma sofort informieren.",
+    "Beide Versicherer fragen, bevor Sie etwas bezahlen."
+   ]
+  },
+  {
+   "slug": "drohne-verursacht-schaden",
+   "gruppe": "andere",
+   "titel": "Drohne stürzt auf ein Auto: Wer zahlt?",
+   "situation": "Beim Filmen verlieren Sie die Kontrolle, und die Drohne beschädigt ein Auto oder verletzt jemanden.",
+   "kriterien": [
+    "phv/drohnen"
+   ],
+   "achtung": "Für Drohnen gilt in Deutschland eine Versicherungspflicht. Viele Tarife begrenzen Gewicht oder Einsatz, gewerbliche Flüge sind meist ausgeschlossen.",
+   "schritte": [
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Keine Schuld anerkennen und nichts aus eigener Tasche bezahlen, bevor der Haftpflichtversicherer geprüft hat.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "virus-weitergeleitet",
+   "gruppe": "andere",
+   "titel": "Virus per E-Mail weitergegeben: Wer zahlt?",
+   "situation": "Ihr Rechner verschickt unbemerkt Schadsoftware, und beim Empfänger gehen Daten verloren.",
+   "kriterien": [
+    "phv/internet"
+   ],
+   "achtung": "Versichert ist der Schaden bei anderen, nicht Ihr eigener Rechner. Üblich ist die Bedingung, dass Ihr Gerät mit einem aktuellen Virenschutz gesichert war.",
+   "schritte": [
+    "Das Gerät vom Netz trennen und nichts löschen.",
+    "Nachrichten und Forderungen des Geschädigten aufheben.",
+    "Keine Schuld anerkennen und nichts aus eigener Tasche bezahlen, bevor der Haftpflichtversicherer geprüft hat."
+   ]
+  },
+  {
+   "slug": "schaden-im-ehrenamt",
+   "gruppe": "andere",
+   "titel": "Schaden im Ehrenamt verursacht: Wer zahlt?",
+   "situation": "Beim Vereinsfest oder in der Nachbarschaftshilfe beschädigen Sie fremdes Eigentum.",
+   "kriterien": [
+    "phv/ehrenamt"
+   ],
+   "achtung": "Verantwortliche Ämter wie der Vereinsvorstand sind oft ausgenommen. Häufig gilt vorrangig die Versicherung des Vereins oder der Gemeinde.",
+   "schritte": [
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Den Verein nach seiner Haftpflichtversicherung fragen.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "hund-ohne-leine",
+   "gruppe": "tier",
+   "titel": "Hund ohne Leine verursacht einen Unfall: Wer zahlt?",
+   "situation": "Ihr Hund läuft trotz Leinenpflicht auf die Straße, und ein Radfahrer stürzt.",
+   "kriterien": [
+    "tierhalter/leinenzwang",
+    "tierhalter/deckungssumme"
+   ],
+   "achtung": "Als Halter haften Sie auch ohne eigenes Verschulden. Die private Haftpflicht hilft bei eigenen Hunden nicht, dafür gibt es die Hundehalter-Haftpflicht.",
+   "schritte": [
+    "Verletzten helfen und Kontaktdaten austauschen.",
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Keine Schuld anerkennen und nichts aus eigener Tasche bezahlen, bevor der Haftpflichtversicherer geprüft hat."
+   ]
+  },
+  {
+   "slug": "hund-beschaedigt-ferienwohnung",
+   "gruppe": "tier",
+   "titel": "Hund zerkratzt Tür oder Boden der Mietwohnung: Wer zahlt?",
+   "situation": "Der Hund bleibt allein in der Ferienwohnung und zerkratzt die Tür.",
+   "kriterien": [
+    "tierhalter/mietsach_immobilie",
+    "tierhalter/mietsach_summe",
+    "tierhalter/allmaehlichkeit"
+   ],
+   "achtung": "Ein einmaliger Schaden ist anders geregelt als Kratzer, die über Monate entstehen. Solche allmählichen Schäden schließt mancher Tarif aus.",
+   "schritte": [
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Den Vermieter informieren und einen Kostenvoranschlag verlangen.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "schaden-beim-hund-hueten",
+   "gruppe": "tier",
+   "titel": "Fremden Hund gehütet und dann passiert ein Schaden: Wer zahlt?",
+   "situation": "Sie passen auf den Hund der Nachbarn auf, und er beißt einen Spaziergänger.",
+   "kriterien": [
+    "tierhalter/fremdhueter",
+    "phv/fremde_hunde_pferde"
+   ],
+   "achtung": "Zuständig ist zuerst die Hundehalter-Haftpflicht des Besitzers, wenn sie private Hüter mitversichert. Wer gegen Geld hütet, gilt meist als gewerblich und ist nicht erfasst.",
+   "schritte": [
+    "Halter informieren und dessen Versicherung nennen lassen.",
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Keine Schuld anerkennen und nichts aus eigener Tasche bezahlen, bevor der Haftpflichtversicherer geprüft hat."
+   ]
+  },
+  {
+   "slug": "hund-muss-operiert-werden",
+   "gruppe": "tier",
+   "titel": "Hund muss notoperiert werden: Wer zahlt?",
+   "situation": "Der Hund verschluckt einen Fremdkörper und muss nachts in die Tierklinik.",
+   "kriterien": [
+    "tierop/jahreshoechstleistung",
+    "tierop/got_satz",
+    "tierop/notdienst",
+    "tierop/wartezeit"
+   ],
+   "achtung": "Entscheidend sind der erstattete Satz der Gebührenordnung und die Wartezeit nach Vertragsbeginn. Nachts und am Wochenende rechnen Kliniken höhere Sätze und eine Notdienstgebühr ab.",
+   "schritte": [
+    "Die Klinik nach einem Kostenplan und nach Direktabrechnung fragen.",
+    "Die Rechnung mit Diagnose, Datum und angesetztem Gebührensatz verlangen.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ],
+   "antwort": "Eine Hunde-OP-Versicherung zahlt je nach Tarif {min} im Jahr oder ohne Höchstgrenze. {top} von {anzahl} Tarifen haben keine Jahresgrenze."
+  },
+  {
+   "slug": "fahrrad-gestohlen",
+   "gruppe": "diebstahl",
+   "titel": "Fahrrad gestohlen: Welche Versicherung zahlt?",
+   "situation": "Das abgeschlossene Rad ist nach dem Einkauf oder am nächsten Morgen weg.",
+   "kriterien": [
+    "hausrat/fahrrad",
+    "hausrat/fahrrad_summe",
+    "hausrat/fahrrad_nachtzeit",
+    "fahrrad/diebstahl",
+    "fahrrad/keine_nachtzeitklausel"
+   ],
+   "achtung": "Aus dem verschlossenen Keller ist das Rad als Einbruchdiebstahl in der Hausratversicherung meist ohnehin versichert. Draußen kommt es auf die Fahrradklausel, die Höchstsumme und das Schloss an.",
+   "schritte": [
+    "Sofort Anzeige bei der Polizei erstatten und das Aktenzeichen aufheben.",
+    "Kaufbeleg, Rahmennummer und Fotos des Rades heraussuchen.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ],
+   "antwort": "{ja} von {anzahl} geprüften Hausrattarifen zahlen den Fahrraddiebstahl außerhalb der Wohnung schon ohne Zusatzbaustein. Sonst brauchen Sie den Baustein oder eine eigene Fahrradversicherung."
+  },
+  {
+   "slug": "e-bike-sturz-akku-defekt",
+   "gruppe": "diebstahl",
+   "titel": "E-Bike nach Sturz oder mit defektem Akku: Wer zahlt?",
+   "situation": "Nach einem Sturz ist der Rahmen verbogen, oder der Akku fällt durch Feuchtigkeit aus.",
+   "kriterien": [
+    "fahrrad/unfall_sturz",
+    "fahrrad/elektronik_akku",
+    "fahrrad/selbstbeteiligung",
+    "fahrrad/verschleiss"
+   ],
+   "achtung": "Die Hausratversicherung zahlt solche Schäden in der Regel nicht. Bei neuen Rädern zuerst die Gewährleistung und Garantie des Herstellers prüfen.",
+   "schritte": [
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Vor der Reparatur einen Kostenvoranschlag beim Versicherer einreichen.",
+    "Defekte Teile aufheben, bis der Fall geklärt ist."
+   ]
+  },
+  {
+   "slug": "phishing-konto-leergeraeumt",
+   "gruppe": "diebstahl",
+   "titel": "Konto nach Phishing leergeräumt: Wer zahlt?",
+   "situation": "Sie geben auf einer gefälschten Bankseite Ihre Zugangsdaten ein, und Geld wird abgebucht.",
+   "kriterien": [
+    "hausrat/phishing",
+    "hausrat/kartenmissbrauch"
+   ],
+   "achtung": "Zuerst ist die Bank gefragt: Sie muss nicht autorisierte Zahlungen erstatten, außer Sie haben grob fahrlässig gehandelt. Die Hausratklausel greift meist nur für den Rest und bis zu einem Höchstbetrag.",
+   "schritte": [
+    "Konto und Karten sofort über den Sperr-Notruf 116 116 sperren.",
+    "Sofort Anzeige bei der Polizei erstatten und das Aktenzeichen aufheben.",
+    "Der Bank die Abbuchung schriftlich als nicht autorisiert melden und danach den Hausratversicherer informieren."
+   ]
+  },
+  {
+   "slug": "trickbetrueger-in-der-wohnung",
+   "gruppe": "diebstahl",
+   "titel": "Trickdieb in der Wohnung: Zahlt die Hausratversicherung?",
+   "situation": "Ein angeblicher Handwerker lenkt Sie ab, und danach fehlt der Schmuck.",
+   "kriterien": [
+    "hausrat/trickdiebstahl",
+    "hausrat/wertsachen",
+    "hausrat/bargeld"
+   ],
+   "achtung": "Trickdiebstahl ist kein Einbruch und deshalb nur versichert, wenn der Tarif ihn nennt. Oft gilt ein eigener, niedrigerer Höchstbetrag.",
+   "schritte": [
+    "Sofort Anzeige bei der Polizei erstatten und das Aktenzeichen aufheben.",
+    "Eine Liste der gestohlenen Sachen mit Kaufdatum und Wert erstellen und auch der Polizei geben.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "schmuck-und-bargeld-gestohlen",
+   "gruppe": "diebstahl",
+   "titel": "Schmuck und Bargeld beim Einbruch gestohlen: Wie viel wird ersetzt?",
+   "situation": "Einbrecher nehmen Goldschmuck und 3.000 Euro Bargeld mit.",
+   "kriterien": [
+    "hausrat/wertsachen",
+    "hausrat/bargeld"
+   ],
+   "achtung": "Für Wertsachen gelten eigene Grenzen, vor allem außerhalb eines Tresors. Fotos und Belege entscheiden oft darüber, was Sie bekommen.",
+   "schritte": [
+    "Sofort Anzeige bei der Polizei erstatten und das Aktenzeichen aufheben.",
+    "Eine Liste der gestohlenen Sachen mit Belegen und Fotos erstellen und auch der Polizei geben.",
+    "Türen und Fenster provisorisch sichern und Einbruchspuren fotografieren."
+   ],
+   "antwort": "Wertsachen sind je nach Hausrattarif bis {min} oder bis {max} der Versicherungssumme versichert. Für Bargeld gilt eine eigene, meist viel niedrigere Grenze."
+  },
+  {
+   "slug": "diebstahl-aus-dem-auto",
+   "gruppe": "diebstahl",
+   "titel": "Laptop aus dem Auto gestohlen: Wer zahlt?",
+   "situation": "Die Scheibe ist eingeschlagen, und die Tasche mit dem Laptop fehlt.",
+   "kriterien": [
+    "hausrat/diebstahl_kfz"
+   ],
+   "achtung": "Die Kaskoversicherung zahlt die Scheibe und fest eingebaute Teile, nicht Ihr Gepäck. Dafür kommt nur die Hausratversicherung infrage, oft ohne Elektronik oder nur zu bestimmten Uhrzeiten.",
+   "schritte": [
+    "Sofort Anzeige bei der Polizei erstatten und das Aktenzeichen aufheben.",
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Hausrat- und Kfz-Versicherer getrennt informieren."
+   ]
+  },
+  {
+   "slug": "gartenmoebel-kinderwagen-gestohlen",
+   "gruppe": "diebstahl",
+   "titel": "Gartenmöbel oder Kinderwagen gestohlen: Wer zahlt?",
+   "situation": "Über Nacht verschwinden Gartenstühle von der Terrasse oder der Kinderwagen aus dem Hausflur.",
+   "kriterien": [
+    "hausrat/einfacher_diebstahl"
+   ],
+   "achtung": "Ohne Einbruch gilt das als einfacher Diebstahl. Der ist nur versichert, wenn der Tarif Ort und Gegenstand ausdrücklich nennt.",
+   "schritte": [
+    "Sofort Anzeige bei der Polizei erstatten und das Aktenzeichen aufheben.",
+    "Kaufbelege und Fotos heraussuchen.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "herd-angelassen-kueche-brennt",
+   "gruppe": "haus",
+   "titel": "Herd angelassen, Küche brennt: Kürzt die Versicherung?",
+   "situation": "Sie lassen die Pfanne kurz allein, und die Küche steht in Flammen.",
+   "kriterien": [
+    "hausrat/grobe_fahrlaessigkeit",
+    "wohngebaeude/grobe_fahrlaessigkeit"
+   ],
+   "achtung": "Bei grober Fahrlässigkeit darf der Versicherer kürzen, außer der Tarif verzichtet darauf. Ein Verzicht bis 100 Prozent der Versicherungssumme ist die stärkste Regelung. Verstöße gegen Sicherheitsvorschriften können ausgenommen sein.",
+   "schritte": [
+    "Bei Feuer sofort die 112 rufen.",
+    "Beschädigte Sachen erst entsorgen, wenn der Versicherer zugestimmt hat.",
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten."
+   ],
+   "antwort": "{top} von {anzahl} geprüften Hausrattarifen verzichten bei grober Fahrlässigkeit vollständig auf eine Kürzung. Bei den übrigen bekommen Sie womöglich nur einen Teil. Für das Gebäude gilt der Wohngebäudevertrag."
+  },
+  {
+   "slug": "blitzschlag-geraete-defekt",
+   "gruppe": "haus",
+   "titel": "Fernseher und Router nach Blitz kaputt: Wer zahlt?",
+   "situation": "Ein Blitz schlägt in der Nähe ein, und die Überspannung zerstört mehrere Geräte.",
+   "kriterien": [
+    "hausrat/ueberspannung",
+    "hausrat/ueberspannung_summe",
+    "wohngebaeude/ueberspannung"
+   ],
+   "achtung": "Bewegliche Geräte gehören zum Hausrat, fest eingebaute wie die Heizungssteuerung zum Gebäude.",
+   "schritte": [
+    "Defekte Geräte aufheben und von einer Werkstatt den Überspannungsschaden bestätigen lassen.",
+    "Datum und Uhrzeit des Gewitters notieren.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "stromausfall-gefriertruhe",
+   "gruppe": "haus",
+   "titel": "Gefriertruhe nach Stromausfall aufgetaut: Wer zahlt?",
+   "situation": "Der Strom fällt einen Tag aus, und der gesamte Inhalt der Truhe ist verdorben.",
+   "kriterien": [
+    "hausrat/gefriergut"
+   ],
+   "achtung": "Es gilt oft ein kleiner Höchstbetrag. Ein versehentlich gezogener Stecker zählt meist nicht.",
+   "schritte": [
+    "Den Inhalt fotografieren und eine Liste mit Preisen anlegen.",
+    "Beim Netzbetreiber eine Bestätigung über den Stromausfall holen.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "wasser-aus-aquarium",
+   "gruppe": "haus",
+   "titel": "Aquarium oder Wasserbett läuft aus: Wer zahlt?",
+   "situation": "Die Scheibe des Aquariums reißt, und das Wasser ruiniert den Boden und die Möbel.",
+   "kriterien": [
+    "hausrat/aquarium_wasserbett"
+   ],
+   "achtung": "Klassisch versichert ist nur Leitungswasser. Wasser aus Aquarien und Wasserbetten muss der Tarif eigens einschließen. Schäden beim Nachbarn unter Ihnen sind ein Fall für die Privathaftpflicht.",
+   "schritte": [
+    "Wasser stoppen, Strom im betroffenen Raum abschalten.",
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "keller-nach-starkregen-ueberflutet",
+   "gruppe": "haus",
+   "titel": "Keller nach Starkregen überflutet: Wer zahlt?",
+   "situation": "Nach einem Unwetter steht das Wasser im Keller oder drückt aus dem Abfluss.",
+   "kriterien": [
+    "wohngebaeude/elementar",
+    "hausrat/elementar"
+   ],
+   "achtung": "Ohne Elementarschutz zahlen Hausrat- und Wohngebäudeversicherung bei Überschwemmung und Rückstau nicht. Er kostet meist extra. Für Rückstau verlangen viele Versicherer eine funktionierende Rückstauklappe.",
+   "schritte": [
+    "Erst den Strom abschalten, dann den Keller betreten.",
+    "Wasserstand und Schäden fotografieren, bevor Sie aufräumen.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ],
+   "antwort": "Nur {ja} von {anzahl} geprüften Wohngebäudetarifen schließen Elementarschäden ohne Zusatzbaustein ein. Bei den übrigen zahlt die Versicherung nur, wenn der Elementarschutz dazugebucht ist. Für die Möbel gilt dasselbe in der Hausratversicherung."
+  },
+  {
+   "slug": "wohnung-unbewohnbar-hotel",
+   "gruppe": "haus",
+   "titel": "Wohnung nach Brand oder Wasserschaden unbewohnbar: Wer zahlt das Hotel?",
+   "situation": "Nach einem Leitungswasserschaden laufen wochenlang die Trockner, und Sie müssen ausziehen.",
+   "kriterien": [
+    "hausrat/hotelkosten",
+    "wohngebaeude/hotelkosten",
+    "wohngebaeude/mietausfall"
+   ],
+   "achtung": "Meist gelten eine Höchstdauer und ein Höchstbetrag je Tag. Nebenkosten wie Frühstück oder Telefon sind oft nicht dabei.",
+   "schritte": [
+    "Vor der Buchung die Kostenzusage des Versicherers einholen.",
+    "Alle Rechnungen sammeln.",
+    "Schriftlich festhalten lassen, dass die Wohnung unbewohnbar ist."
+   ],
+   "antwort": "Die Hausratversicherung zahlt das Hotel in allen Tarifen, zu denen eine Angabe vorliegt. Die kürzeste Höchstdauer sind {min}, manche Tarife haben keine feste Grenze. Für Eigentümer zählt auch der Wohngebäudevertrag."
+  },
+  {
+   "slug": "rohrbruch-abwasser-im-garten",
+   "gruppe": "haus",
+   "titel": "Abwasserrohr im Garten gebrochen: Wer zahlt?",
+   "situation": "Die Grundstücksentwässerung ist undicht, und der Garten muss aufgegraben werden.",
+   "kriterien": [
+    "wohngebaeude/ableitungsrohre",
+    "wohngebaeude/ableitungsrohre_summe",
+    "wohngebaeude/rohre_ausserhalb"
+   ],
+   "achtung": "Für Rohre auf dem Grundstück und außerhalb gelten verschiedene Regeln. Wurzeleinwuchs, Muffenversatz und alte Rohre sind häufige Streitpunkte.",
+   "schritte": [
+    "Eine Kamerabefahrung machen lassen und das Protokoll aufheben.",
+    "Mit der Reparatur warten, bis der Versicherer zugestimmt hat, außer im Notfall.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "baum-nach-sturm-umgestuerzt",
+   "gruppe": "haus",
+   "titel": "Baum nach Sturm umgestürzt: Wer zahlt das Wegräumen?",
+   "situation": "Der Sturm wirft die alte Fichte im eigenen Garten um, das Haus bleibt heil.",
+   "kriterien": [
+    "wohngebaeude/baeume"
+   ],
+   "achtung": "Trifft der Baum Ihr Haus, ist das ein normaler Sturmschaden. Fällt er nur in den Garten, zahlt nur, wer die Beseitigung ausdrücklich einschließt.",
+   "schritte": [
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Eine Bestätigung über die Windstärke aufheben, üblich ist mindestens Windstärke 8.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "marderschaden",
+   "gruppe": "haus",
+   "titel": "Marder beißt Kabel durch: Wer zahlt am Auto und am Haus?",
+   "situation": "Der Marder zerbeißt Kabel im Motorraum oder die Dämmung im Dach.",
+   "kriterien": [
+    "kfz/marder",
+    "wohngebaeude/tierbiss"
+   ],
+   "achtung": "Beim Auto ist der Biss selbst in der Teilkasko meist versichert, teuer werden aber die Folgeschäden an Motor und Elektronik. Beim Haus muss der Tarif Tierbiss eigens nennen.",
+   "schritte": [
+    "Nicht weiterfahren, wenn eine Warnleuchte brennt.",
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Bissspuren von der Werkstatt oder dem Handwerker bestätigen lassen."
+   ],
+   "antwort": "Beim Auto zahlen {top} von {anzahl} geprüften Kfz-Tarifen Folgeschäden durch Tierbiss ohne Höchstbetrag, andere begrenzen sie oder schließen sie aus. Beim Haus kommt es auf den Wohngebäudetarif an."
+  },
+  {
+   "slug": "graffiti-an-der-hauswand",
+   "gruppe": "haus",
+   "titel": "Graffiti an der Hauswand: Zahlt die Wohngebäudeversicherung?",
+   "situation": "Unbekannte besprühen über Nacht die Fassade.",
+   "kriterien": [
+    "wohngebaeude/graffiti"
+   ],
+   "achtung": "Häufig gelten ein Höchstbetrag und eine Selbstbeteiligung.",
+   "schritte": [
+    "Sofort Anzeige bei der Polizei erstatten und das Aktenzeichen aufheben.",
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Vor der Reinigung einen Kostenvoranschlag einreichen."
+   ]
+  },
+  {
+   "slug": "photovoltaik-waermepumpe-beschaedigt",
+   "gruppe": "haus",
+   "titel": "Photovoltaik oder Wärmepumpe beschädigt: Wer zahlt?",
+   "situation": "Hagel beschädigt die Module auf dem Dach, oder die Wärmepumpe im Garten wird zerstört.",
+   "kriterien": [
+    "wohngebaeude/photovoltaik",
+    "wohngebaeude/waermepumpe",
+    "phv/photovoltaik"
+   ],
+   "achtung": "Der Gebäudevertrag deckt meist nur seine üblichen Gefahren wie Feuer, Sturm und Hagel. Diebstahl, Bedienfehler und Ertragsausfall brauchen oft eine eigene Versicherung. Die Privathaftpflicht zählt, wenn die Anlage andere schädigt.",
+   "schritte": [
+    "Die Anlage von einem Fachbetrieb abschalten lassen.",
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Dem Versicherer Anschaffungsjahr und Leistung der Anlage nennen."
+   ],
+   "antwort": "{ja} von {anzahl} geprüften Wohngebäudetarifen versichern die Photovoltaikanlage auf dem Dach ohne Zusatzbaustein mit. Für Schäden, die Ihre Anlage bei anderen verursacht, ist die Privathaftpflicht zuständig."
+  },
+  {
+   "slug": "unfall-mit-tier",
+   "gruppe": "auto",
+   "titel": "Zusammenstoß mit Reh, Hund oder Kuh: Zahlt die Teilkasko?",
+   "situation": "Auf der Landstraße läuft ein Tier vor das Auto.",
+   "kriterien": [
+    "kfz/tierkollision"
+   ],
+   "achtung": "Einfache Tarife zahlen nur bei Haarwild wie Reh oder Wildschwein. Ein Zusammenstoß mit Hund, Kuh oder Vogel ist dort nicht versichert.",
+   "schritte": [
+    "Unfallstelle sichern und die Polizei rufen, bei Wild auch den Jagdpächter.",
+    "Eine Wildunfallbescheinigung geben lassen.",
+    "Spuren wie Haare am Auto fotografieren und nicht abwischen."
+   ]
+  },
+  {
+   "slug": "rote-ampel-ueberfahren",
+   "gruppe": "auto",
+   "titel": "Rote Ampel übersehen und Unfall gebaut: Zahlt die Kasko?",
+   "situation": "Sie sind kurz abgelenkt, fahren bei Rot, und das eigene Auto ist stark beschädigt.",
+   "kriterien": [
+    "kfz/grobe_fahrlaessigkeit"
+   ],
+   "achtung": "Den Schaden der anderen zahlt Ihre Kfz-Haftpflicht. Beim eigenen Auto darf die Kasko bei grober Fahrlässigkeit kürzen, wenn der Tarif nicht darauf verzichtet. Alkohol und Drogen sind praktisch überall ausgenommen.",
+   "schritte": [
+    "Unfallstelle sichern und bei Verletzten die 112 rufen.",
+    "Schaden mit Fotos, Datum und Namen von Zeugen festhalten.",
+    "Gegenüber der Polizei und dem Unfallgegner keine Schuld anerkennen."
+   ]
+  },
+  {
+   "slug": "neuwagen-totalschaden",
+   "gruppe": "auto",
+   "titel": "Neuwagen nach wenigen Monaten Totalschaden: Wie viel zahlt die Kasko?",
+   "situation": "Das acht Monate alte Auto ist nach einem Unfall nicht mehr zu retten, der Kredit läuft noch.",
+   "kriterien": [
+    "kfz/neuwert",
+    "kfz/kaufpreis",
+    "kfz/gap"
+   ],
+   "achtung": "Ohne Neupreisklausel gibt es nur den Wiederbeschaffungswert. Bei Leasing oder Finanzierung kann dann trotz Kasko eine Lücke bleiben.",
+   "schritte": [
+    "Das Auto erst verkaufen, wenn der Versicherer zugestimmt hat.",
+    "Leasinggeber oder Bank informieren.",
+    "Kaufvertrag und Rechnung bereitlegen."
+   ],
+   "antwort": "Je nach Tarif gibt es den Neupreis bis zu {max} nach der Erstzulassung, in manchen Tarifen gar nicht. Geprüft wurden {anzahl} Kfz-Tarife."
+  },
+  {
+   "slug": "e-auto-akku-beschaedigt",
+   "gruppe": "auto",
+   "titel": "Akku des E-Autos beschädigt: Wer zahlt?",
+   "situation": "Der Akku nimmt beim Aufsetzen oder durch einen Bedienfehler beim Laden Schaden.",
+   "kriterien": [
+    "kfz/akku_allgefahren",
+    "kfz/ladekabel_wallbox"
+   ],
+   "achtung": "Der Akku ist das teuerste Teil des Autos. Eine Allgefahrendeckung zahlt auch bei Bedienfehlern und Kurzschluss, normaler Kapazitätsverlust ist ein Fall für die Garantie.",
+   "schritte": [
+    "Das Auto abstellen und nicht weiter laden, bei Rauch oder Geruch die 112 rufen.",
+    "In eine Werkstatt bringen lassen, die Hochvolt-Akkus prüfen darf.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "unfall-selbst-verschuldet-fahrer-verletzt",
+   "gruppe": "auto",
+   "titel": "Unfall selbst verschuldet und verletzt: Wer zahlt Verdienstausfall und Schmerzensgeld?",
+   "situation": "Sie kommen von der Straße ab und sind monatelang verletzt.",
+   "kriterien": [
+    "kfz/fahrerschutz"
+   ],
+   "achtung": "Mitfahrer sind über die Kfz-Haftpflicht geschützt, der Fahrer selbst nicht. Diese Lücke schließt ein Fahrerschutz, den die meisten Versicherer nur als Zusatzbaustein anbieten, oder eine eigene Unfall- oder Berufsunfähigkeitsversicherung.",
+   "schritte": [
+    "Verletzungen sofort ärztlich dokumentieren lassen.",
+    "Belege über Verdienstausfall und Hilfe im Haushalt sammeln.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ],
+   "antwort": "Nur {ja} von {anzahl} geprüften Kfz-Tarifen enthält den Fahrerschutz ohne Aufpreis. Bei vielen anderen gibt es ihn als Zusatzbaustein."
+  },
+  {
+   "slug": "autoschluessel-gestohlen",
+   "gruppe": "auto",
+   "titel": "Autoschlüssel verloren oder gestohlen: Wer zahlt neue Schlösser?",
+   "situation": "Der Funkschlüssel ist weg, und die Werkstatt will Schlösser und Steuergerät tauschen.",
+   "kriterien": [
+    "kfz/schluesselverlust"
+   ],
+   "achtung": "Wird das Auto mit dem Schlüssel gestohlen, kommt es zusätzlich darauf an, wie sorgfältig der Schlüssel aufbewahrt war.",
+   "schritte": [
+    "Den Schlüssel in der Werkstatt sperren lassen.",
+    "Sofort Anzeige bei der Polizei erstatten und das Aktenzeichen aufheben.",
+    "Den Schaden sofort beim eigenen Versicherer melden, telefonisch oder in der App, und die Schadennummer notieren."
+   ]
+  },
+  {
+   "slug": "zeckenbiss-borreliose",
+   "gruppe": "koerper",
+   "titel": "Borreliose nach Zeckenbiss: Zahlt die Unfallversicherung?",
+   "situation": "Wochen nach dem Biss stellt der Arzt eine Borreliose fest.",
+   "kriterien": [
+    "unfall/zecken",
+    "unfall/infektion_haut"
+   ],
+   "achtung": "Eine Infektion ist kein klassischer Unfall. Sie ist nur versichert, wenn die Bedingungen Zeckenbisse nennen, oft mit eigener Frist ab Diagnose.",
+   "schritte": [
+    "Datum des Bisses und der Diagnose notieren.",
+    "Alle Befunde aufheben.",
+    "Die Fristen für die Meldung im Vertrag prüfen."
+   ]
+  },
+  {
+   "slug": "sturz-nach-alkohol-oder-schwindel",
+   "gruppe": "koerper",
+   "titel": "Sturz nach Alkohol oder Schwindelanfall: Zahlt die Unfallversicherung?",
+   "situation": "Nach einer Feier stürzen Sie auf der Treppe, oder Ihnen wird schwarz vor Augen.",
+   "kriterien": [
+    "unfall/alkohol",
+    "unfall/bewusstsein",
+    "unfall/herzinfarkt"
+   ],
+   "achtung": "Bewusstseinsstörungen sind im Standard ausgeschlossen. Gute Tarife erlauben Alkohol bis zu einer Promillegrenze und schließen Ohnmacht oder Schlaganfall als Ursache ein.",
+   "schritte": [
+    "Sofort zum Arzt gehen und den Hergang ehrlich schildern.",
+    "Die Unfallmeldung zeitnah abgeben.",
+    "Die Frist für die ärztliche Feststellung einer Invalidität im Kalender eintragen."
+   ],
+   "antwort": "{top} von {anzahl} geprüften Unfalltarifen schließen Unfälle durch Alkohol ohne feste Promillegrenze ein, solange Sie nicht am Steuer eines Fahrzeugs saßen. In einzelnen Tarifen gibt es dafür nichts."
+  },
+  {
+   "slug": "sehne-beim-heben-gerissen",
+   "gruppe": "koerper",
+   "titel": "Sehne beim Heben gerissen: Ist das ein Unfall?",
+   "situation": "Beim Umzug reißt beim Anheben eines Schranks die Bizepssehne.",
+   "kriterien": [
+    "unfall/kraftanstrengung",
+    "unfall/bandscheibe",
+    "unfall/mitwirkung"
+   ],
+   "achtung": "Ein Unfall kommt eigentlich von außen. Risse durch eigene Kraft müssen eigens eingeschlossen sein, und der Versicherer kann einen Vorschaden abziehen.",
+   "schritte": [
+    "Den genauen Ablauf direkt nach dem Vorfall aufschreiben.",
+    "Vom Arzt festhalten lassen, was frisch verletzt ist.",
+    "Die Unfallmeldung zeitnah abgeben."
+   ]
+  },
+  {
+   "slug": "bergrettung-hubschrauber",
+   "gruppe": "koerper",
+   "titel": "Rettung mit dem Hubschrauber in den Bergen: Wer zahlt?",
+   "situation": "Beim Wandern verletzen Sie sich am Knöchel, und die Bergrettung fliegt Sie aus.",
+   "kriterien": [
+    "unfall/bergungskosten",
+    "reise/such_rettung",
+    "reise/such_rettung_summe"
+   ],
+   "achtung": "Die gesetzliche Krankenkasse zahlt in Deutschland nur medizinisch notwendige Rettung. Suche, Bergung und Rettung im Ausland bleiben sonst oft an Ihnen hängen.",
+   "schritte": [
+    "Im Notfall die 112 rufen, sie gilt in der ganzen EU.",
+    "Rechnung und Einsatzbericht aufheben.",
+    "Unfall- und Reiseversicherer fragen, wer zuerst zahlt, auch eine Vereinsmitgliedschaft prüfen."
+   ],
+   "antwort": "Die Unfallversicherung zahlt Such- und Rettungskosten je nach Tarif bis {min} oder ohne Grenze. Im Ausland hilft oft auch die Auslandsreisekrankenversicherung."
+  },
+  {
+   "slug": "krank-im-urlaub-ruecktransport",
+   "gruppe": "koerper",
+   "titel": "Im Urlaub schwer erkrankt: Wer zahlt den Rücktransport?",
+   "situation": "Sie liegen im Ausland im Krankenhaus und möchten nach Hause verlegt werden.",
+   "kriterien": [
+    "reise/ruecktransport_sinnvoll",
+    "reise/verlaengerung_transportunfaehig",
+    "reise/begleitperson"
+   ],
+   "achtung": "Den Rücktransport übernimmt die gesetzliche Kasse in der Regel nicht. „Medizinisch sinnvoll“ ist für Kunden deutlich besser als „medizinisch notwendig“.",
+   "schritte": [
+    "Zuerst den Notruf der Reisekrankenversicherung anrufen, bevor Sie etwas organisieren.",
+    "Name und Telefonnummer der behandelnden Ärzte durchgeben.",
+    "Rechnungen mit Diagnose und Datum verlangen."
+   ]
+  },
+  {
+   "slug": "monatelang-krankgeschrieben",
+   "gruppe": "koerper",
+   "titel": "Monatelang krankgeschrieben: Welche Versicherung zahlt?",
+   "situation": "Sie fallen mit einer Depression oder nach einer Operation für ein halbes Jahr aus.",
+   "kriterien": [
+    "bu/au_klausel",
+    "ktg/psychische_erkrankungen",
+    "ktg/wiedereingliederung"
+   ],
+   "achtung": "Der Arbeitgeber zahlt in der Regel sechs Wochen, danach folgt bei gesetzlich Versicherten das Krankengeld. Es liegt unter dem Nettolohn. Private Verträge schließen die Lücke nur, wenn die passende Klausel vereinbart ist.",
+   "schritte": [
+    "Krankschreibungen lückenlos sammeln.",
+    "Den Versicherer früh informieren, nicht erst nach Monaten.",
+    "Vor dem Antrag auf Berufsunfähigkeit Beratung holen, zum Beispiel bei einer Verbraucherzentrale oder einem Fachanwalt."
+   ],
+   "antwort": "{ja} von {anzahl} geprüften Berufsunfähigkeitstarifen zahlen schon bei längerer Krankschreibung. Wer ein Krankentagegeld abgeschlossen hat, bekommt es ab dem vereinbarten Tag."
+  },
+  {
+   "slug": "zahnimplantat-kosten",
+   "gruppe": "koerper",
+   "titel": "Zahnimplantat für mehrere Tausend Euro: Was zahlt die Zusatzversicherung?",
+   "situation": "Der Zahnarzt empfiehlt ein Implantat, die Kasse zahlt nur den Festzuschuss.",
+   "kriterien": [
+    "zahn/implantate",
+    "zahn/ersatz_quote",
+    "zahn/anfangsbegrenzung",
+    "zahn/wartezeit"
+   ],
+   "achtung": "In den ersten Jahren gelten fast immer niedrige Höchstbeträge. Eine Behandlung, die bei Vertragsabschluss schon angeraten war, ist meist ausgeschlossen.",
+   "schritte": [
+    "Den Heil- und Kostenplan vor der Behandlung bei Kasse und Versicherer einreichen.",
+    "Mit der Behandlung warten, bis beide geantwortet haben.",
+    "Prüfen, welche Jahresgrenze gerade gilt."
+   ]
+  },
+  {
+   "slug": "kuendigung-vom-arbeitgeber",
+   "gruppe": "recht",
+   "titel": "Kündigung vom Arbeitgeber bekommen: Zahlt der Rechtsschutz?",
+   "situation": "Der Arbeitgeber kündigt oder legt einen Aufhebungsvertrag vor.",
+   "kriterien": [
+    "rechtsschutz/arbeitsrecht",
+    "rechtsschutz/aufhebungsvertrag",
+    "rechtsschutz/wartezeit",
+    "rechtsschutz/selbstbeteiligung"
+   ],
+   "achtung": "Für eine Kündigungsschutzklage bleiben nur drei Wochen ab Zugang der Kündigung. In der ersten Instanz trägt vor dem Arbeitsgericht jede Seite ihre Anwaltskosten selbst, auch wer gewinnt.",
+   "schritte": [
+    "Das Datum notieren, an dem die Kündigung ankam.",
+    "Nichts unterschreiben, auch keinen Aufhebungsvertrag.",
+    "Beim Rechtsschutzversicherer eine Kostenzusage holen und zügig einen Anwalt einschalten."
+   ]
+  },
+  {
+   "slug": "abmahnung-filesharing",
+   "gruppe": "recht",
+   "titel": "Abmahnung wegen Film, Musik oder Foto: Zahlt der Rechtsschutz?",
+   "situation": "Eine Kanzlei fordert Geld, weil über Ihren Anschluss ein Film geteilt wurde.",
+   "kriterien": [
+    "rechtsschutz/urheberrecht"
+   ],
+   "achtung": "Urheberrecht ist in manchen Tarifen ausgeschlossen. Wo es eingeschlossen ist, gibt es oft nur eine Beratung oder einen festen Höchstbetrag.",
+   "schritte": [
+    "Die Frist im Schreiben notieren.",
+    "Die vorformulierte Unterlassungserklärung nicht ungeprüft unterschreiben.",
+    "Beim Versicherer nach einer telefonischen Erstberatung fragen."
+   ]
+  },
+  {
+   "slug": "cybermobbing-beleidigung-im-netz",
+   "gruppe": "recht",
+   "titel": "Im Netz beleidigt oder Identität gestohlen: Zahlt der Rechtsschutz?",
+   "situation": "Jemand verbreitet Lügen über Sie oder legt ein falsches Profil in Ihrem Namen an.",
+   "kriterien": [
+    "rechtsschutz/internet",
+    "rechtsschutz/opferschutz"
+   ],
+   "achtung": "Nicht jeder Tarif schließt Streit um das Persönlichkeitsrecht ein, und oft gilt ein eigener Höchstbetrag.",
+   "schritte": [
+    "Screenshots mit Datum und Internetadresse sichern.",
+    "Die Inhalte beim Betreiber der Plattform melden.",
+    "Sofort Anzeige bei der Polizei erstatten und das Aktenzeichen aufheben."
+   ]
+  },
+  {
+   "slug": "widerspruch-gegen-bescheid",
+   "gruppe": "recht",
+   "titel": "Rente oder Pflegegrad abgelehnt: Zahlt der Rechtsschutz schon den Widerspruch?",
+   "situation": "Die Rentenversicherung oder Pflegekasse lehnt Ihren Antrag ab.",
+   "kriterien": [
+    "rechtsschutz/sozialrecht_widerspruch",
+    "rechtsschutz/verwaltungsrecht",
+    "rechtsschutz/steuerrecht_vorgericht"
+   ],
+   "achtung": "Einfache Tarife zahlen erst vor Gericht. Die meisten Fälle entscheiden sich aber schon im Widerspruch. Die Frist beträgt in der Regel einen Monat.",
+   "schritte": [
+    "Das Datum notieren, an dem der Bescheid ankam.",
+    "Widerspruch fristgerecht einlegen, die Begründung kann nachkommen.",
+    "Beim Versicherer eine Kostenzusage holen, sonst hilft auch ein Sozialverband."
+   ]
+  },
+  {
+   "slug": "scheidung-und-erbe",
+   "gruppe": "recht",
+   "titel": "Scheidung oder Erbstreit: Was zahlt der Rechtsschutz?",
+   "situation": "Die Ehe geht auseinander, oder die Geschwister streiten um das Erbe.",
+   "kriterien": [
+    "rechtsschutz/scheidung",
+    "rechtsschutz/familie_erbe",
+    "rechtsschutz/mediation"
+   ],
+   "achtung": "Üblich ist nur ein Beratungsgespräch, nicht das ganze Verfahren. Manche Tarife zahlen einen Teil der Scheidung nach langer Wartezeit.",
+   "schritte": [
+    "Beim Versicherer fragen, ob Beratung oder Mediation gedeckt ist.",
+    "Unterlagen zu Einkommen, Vermögen und Verträgen sammeln.",
+    "Vor dem ersten Anwaltstermin die Kosten klären."
+   ]
+  },
+  {
+   "slug": "streit-mit-baufirma",
+   "gruppe": "recht",
+   "titel": "Streit mit der Baufirma beim Hausbau: Zahlt der Rechtsschutz?",
+   "situation": "Das neue Haus hat Mängel, und die Baufirma reagiert nicht.",
+   "kriterien": [
+    "rechtsschutz/baurisiko"
+   ],
+   "achtung": "Streit rund um Bau und Kauf ist einer der häufigsten Ausschlüsse. Wo er eingeschlossen ist, gilt meist ein kleiner Höchstbetrag.",
+   "schritte": [
+    "Mängel mit Fotos dokumentieren und schriftlich mit Frist anzeigen.",
+    "Einen Bausachverständigen hinzuziehen.",
+    "Vor dem Anwaltstermin eine Kostenzusage anfragen."
+   ]
+  }
+ ]
+}
