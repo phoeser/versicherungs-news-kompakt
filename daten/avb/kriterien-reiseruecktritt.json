@@ -1,0 +1,387 @@
+{
+ "id": "reiseruecktritt",
+ "name": "Reiserücktrittsversicherung",
+ "katalog_version": "2026-12-25 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die Jahres-Reiserücktrittsversicherung (Privatkunde, beliebig viele Reisen im Versicherungsjahr). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Versicherte Rücktrittsgründe und Leistungen",
+   "anteil": 40,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen, Selbstbehalt und Fristen",
+   "anteil": 20,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Jahresvertrag im Standard. Bei wählbarem Selbstbehalt zählt die Variante ohne Selbstbehalt; Reiseabbruch zählt nur, wenn er im Tarif fest enthalten ist.",
+  "Höchste Versicherungssumme und Höchstdauer je Reise sind Annahmegrenzen: sie zählen, wenn bekannt, verhindern aber keine Klasse."
+ ],
+ "kriterien": [
+  {
+   "id": "krankheit_unfall_tod",
+   "gruppe": "umfang",
+   "frage": "Unerwartete schwere Erkrankung, schwere Unfallverletzung und Tod der versicherten Person oder einer Risikoperson",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "verschlechterung_vorerkrankung",
+   "gruppe": "umfang",
+   "frage": "Unerwartete Verschlechterung einer bestehenden Erkrankung als Rücktrittsgrund",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "psychische_erkrankung",
+   "gruppe": "umfang",
+   "frage": "Psychische Erkrankung als versicherter Rücktrittsgrund (nicht nur bei Unglücksfällen ausgeschlossen)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "impf_schwanger",
+   "gruppe": "umfang",
+   "frage": "Schwangerschaft bzw. Schwangerschaftskomplikationen und Impfunverträglichkeit",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "quarantaene_pandemie",
+   "gruppe": "umfang",
+   "frage": "Ausdrücklich versichert: Erkrankung bei Epidemie/Pandemie (z. B. COVID-19) und persönlich angeordnete Quarantäne",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "arbeitsplatz",
+   "gruppe": "umfang",
+   "frage": "Betriebsbedingte Kündigung durch den Arbeitgeber und neuer Arbeitsplatz nach Arbeitslosigkeit",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "kurzarbeit_jobwechsel",
+   "gruppe": "umfang",
+   "frage": "Kurzarbeit und Arbeitsplatzwechsel",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "pruefung",
+   "gruppe": "umfang",
+   "frage": "Wiederholungsprüfung an Schule, Hochschule oder in der Ausbildung",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "eigentum",
+   "gruppe": "umfang",
+   "frage": "Erheblicher Schaden am Eigentum (Feuer, Leitungswasser, Elementar, Straftat)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "scheidung",
+   "gruppe": "umfang",
+   "frage": "Trennung bzw. eingereichte Scheidung",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "haustier",
+   "gruppe": "umfang",
+   "frage": "Erkrankung oder Tod eines Haustiers als Rücktrittsgrund",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "reiseabbruch",
+   "gruppe": "umfang",
+   "frage": "Reiseabbruch (Mehrkosten der Rückreise, nicht genutzte Reiseleistungen) im Tarif enthalten",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "verspaetete_anreise",
+   "gruppe": "umfang",
+   "frage": "Mehrkosten bei verspäteter Anreise, z. B. durch Verspätung öffentlicher Verkehrsmittel oder Kfz-Panne",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "risikopersonen_weit",
+   "gruppe": "umfang",
+   "frage": "Weiter Kreis der Risikopersonen (Angehörige, Betreuungspersonen, Mitreisende)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "selbstbehalt",
+   "gruppe": "summen",
+   "frage": "Selbstbehalt in Prozent des Schadens (0 = ohne Selbstbehalt wählbar)",
+   "typ": "zahl",
+   "gewicht": 4,
+   "einheit": "%",
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 10,
+     "punkte": 60
+    },
+    {
+     "bis": 20,
+     "punkte": 30
+    },
+    {
+     "bis": 100,
+     "punkte": 0
+    }
+   ]
+  },
+  {
+   "id": "versicherungssumme_max",
+   "gruppe": "summen",
+   "frage": "Höchste wählbare Versicherungssumme je Reise",
+   "typ": "zahl",
+   "gewicht": 2,
+   "einheit": "€",
+   "schwellen": [
+    {
+     "ab": 10000,
+     "punkte": 100
+    },
+    {
+     "ab": 5000,
+     "punkte": 70
+    },
+    {
+     "ab": 3000,
+     "punkte": 40
+    },
+    {
+     "ab": 0,
+     "punkte": 10
+    }
+   ],
+   "annahme": true
+  },
+  {
+   "id": "umbuchung_ohne_grund",
+   "gruppe": "summen",
+   "frage": "Umbuchungsgebühren auch ohne versicherten Grund (frühzeitige Umbuchung)",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "abschlussfrist",
+   "gruppe": "summen",
+   "frage": "Spätester Abschluss vor Reiseantritt für bereits gebuchte Reisen (Tage)",
+   "typ": "zahl",
+   "gewicht": 1,
+   "einheit": "Tage",
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 14,
+     "punkte": 100
+    },
+    {
+     "bis": 21,
+     "punkte": 70
+    },
+    {
+     "bis": 30,
+     "punkte": 40
+    },
+    {
+     "bis": 9999,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "reisedauer_max",
+   "gruppe": "summen",
+   "frage": "Höchstdauer je versicherter Reise im Jahresvertrag",
+   "typ": "zahl",
+   "gewicht": 2,
+   "einheit": "Tage",
+   "schwellen": [
+    {
+     "ab": 90,
+     "punkte": 100
+    },
+    {
+     "ab": 56,
+     "punkte": 70
+    },
+    {
+     "ab": 42,
+     "punkte": 40
+    },
+    {
+     "ab": 0,
+     "punkte": 10
+    }
+   ],
+   "annahme": true
+  },
+  {
+   "id": "vorerkrankung_frist",
+   "gruppe": "ausschluesse",
+   "frage": "Ausschluss von Erkrankungen, die in diesem Zeitraum vor Abschluss bzw. Buchung behandelt wurden (Monate, 0 = kein Ausschluss)",
+   "typ": "zahl",
+   "gewicht": 3,
+   "einheit": "Monate",
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 6,
+     "punkte": 60
+    },
+    {
+     "bis": 12,
+     "punkte": 30
+    },
+    {
+     "bis": 9999,
+     "punkte": 0
+    }
+   ]
+  },
+  {
+   "id": "grobe_fahrlaessigkeit",
+   "gruppe": "ausschluesse",
+   "frage": "Verzicht auf Leistungskürzung bei grober Fahrlässigkeit",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "terror_naturkatastrophe",
+   "gruppe": "ausschluesse",
+   "frage": "Rücktritt bzw. Abbruch bei Terroranschlag oder Naturkatastrophe am Zielort versichert",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "keine_unterversicherung",
+   "gruppe": "ausschluesse",
+   "frage": "Keine anteilige Kürzung bei Unterversicherung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "stornoberatung",
+   "gruppe": "kunde",
+   "frage": "Stornoberatung bzw. Beratung vor dem Rücktritt",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "kuendigungsverzicht",
+   "gruppe": "kunde",
+   "frage": "Versicherer verzichtet auf Kündigung nach einem Schadenfall",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "weltweit",
+   "gruppe": "kunde",
+   "frage": "Weltweiter Geltungsbereich",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf weitere Unterlagen",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Leistungen",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}

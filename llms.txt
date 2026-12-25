@@ -1,6 +1,6 @@
 # Versicherungs News Kompakt
 
-> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 547 Tarifen in 20 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
+> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 551 Tarifen in 21 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
 
 Stand: 2026-12-25. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
@@ -43,6 +43,7 @@ Stand: 2026-12-25. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 - [Krankentagegeld](https://versicherungs-news-kompakt.de/avb/ktg/): 6 Tarife, 24 Kriterien
 - [E-Bike- und Fahrradversicherung](https://versicherungs-news-kompakt.de/avb/fahrrad/): 11 Tarife, 25 Kriterien
 - [Grundfähigkeitsversicherung](https://versicherungs-news-kompakt.de/avb/gf/): 11 Tarife, 32 Kriterien
+- [Reiserücktrittsversicherung](https://versicherungs-news-kompakt.de/avb/reiseruecktritt/): 4 Tarife, 29 Kriterien
 - [Anbieter-Score](https://versicherungs-news-kompakt.de/avb/anbieter/): Versicherer nach der Stärke ihrer Bedingungen über alle Sparten
 - [Klausel-Finder](https://versicherungs-news-kompakt.de/avb/klauseln/): 89 Leistungsfragen („Welche Hausratversicherung zahlt Fahrraddiebstahl ohne Zusatzbaustein?“) mit Tarifen und Fundstellen
 - [AVB-Report](https://versicherungs-news-kompakt.de/avb/report/): monatlicher Marktbericht

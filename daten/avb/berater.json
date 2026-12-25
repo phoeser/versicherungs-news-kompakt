@@ -131,6 +131,12 @@
    {"frage": "Soll auch ein Verlust der geistigen Leistungsfähigkeit oder Pflegebedürftigkeit abgesichert sein?", "warum": "Geistige Fähigkeiten und Pflege fehlen in manchen Grundtarifen oder kosten extra.", "kriterien": ["geistig", "pflege", "psyche"]},
    {"frage": "Wie lange könnten Sie finanziell überbrücken, bis die Rente fließt?", "warum": "Prognosezeitraum, rückwirkende Leistung und Stundung entscheiden, wann Geld kommt.", "kriterien": ["prognose_monate", "rueckwirkend", "stundung", "arbeitsunfaehigkeit"]},
    {"frage": "Möchten Sie später in eine Berufsunfähigkeitsversicherung wechseln oder die Rente erhöhen?", "warum": "Wechselrecht und Nachversicherung sichern den Schutz bei steigendem Bedarf.", "kriterien": ["umtausch_bu", "nachversicherung", "leistungsdynamik"]}
+  ],
+  "reiseruecktritt": [
+   {"frage": "Reisen Sie mehrmals im Jahr, und wie teuer ist die teuerste Reise pro Jahr?", "warum": "Die Versicherungssumme muss zum Reisepreis passen, sonst kürzen manche Versicherer bei Unterversicherung.", "kriterien": ["versicherungssumme_max", "keine_unterversicherung", "reisedauer_max"]},
+   {"frage": "Haben Sie oder nahe Angehörige eine Vorerkrankung, die in den letzten Monaten behandelt wurde?", "warum": "Viele Tarife schließen Erkrankungen aus, die kurz vor Abschluss oder Buchung behandelt wurden.", "kriterien": ["vorerkrankung_frist", "verschlechterung_vorerkrankung", "psychische_erkrankung"]},
+   {"frage": "Soll auch ein Abbruch während der Reise abgesichert sein?", "warum": "Reiseabbruch ist nicht in jedem Rücktrittstarif enthalten und muss oft extra vereinbart werden.", "kriterien": ["reiseabbruch", "verspaetete_anreise", "terror_naturkatastrophe"]},
+   {"frage": "Könnte ein beruflicher Grund die Reise verhindern, etwa Jobverlust, neue Stelle oder Kurzarbeit?", "warum": "Berufliche Rücktrittsgründe sind je nach Tarif unterschiedlich weit versichert.", "kriterien": ["arbeitsplatz", "kurzarbeit_jobwechsel", "pruefung"]}
   ]
  }
 }
