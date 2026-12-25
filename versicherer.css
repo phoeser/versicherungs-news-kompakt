@@ -255,3 +255,24 @@ details.vtop .vtab-wrap{border:0;border-radius:0;background:none}
 .ae-tab td{vertical-align:top}.ae-f{font-size:13px}
 .ae-r{white-space:nowrap;font-size:14px;font-weight:650}
 .ae-besser>span{color:#1f9d63}.ae-schlechter>span{color:#d2465a}.ae-anders>span{color:var(--mute)}
+/* Branchenkalender */
+.kd-abo h2{margin-top:0;font-size:20px}.kd-abo #kd-url{overflow-wrap:anywhere}
+.kd-l{list-style:none;margin:0;padding:0}
+.kd-t{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.kd-t h3{margin:2px 0 4px;font-size:17px}.kd-t p{margin:0 0 4px}
+.kd-d b{display:block;font-size:19px;white-space:nowrap}.kd-d span{font-size:13px;color:var(--mute)}
+.kd-a{font-size:13px;font-weight:700;color:var(--mute)}
+@media(max-width:480px){.kd-t{grid-template-columns:78px 1fr;gap:12px}.kd-d b{font-size:16px}}
+/* Vergleich zum Einbauen */
+.eb-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;align-items:start}.eb-g>*{min-width:0}
+.eb-c{width:100%;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card2);color:var(--ink);resize:vertical}
+.eb-a{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:2px 12px;max-height:260px;overflow:auto}.eb-a label{padding:6px 0;font-size:14px}
+.eb-v{margin-top:0}.eb-g details{margin:14px 0 24px}
+/* Alttarif-Check */
+.at-q{margin:0 0 14px;min-width:0}.at-q legend{float:left;width:100%;font-weight:700;font-size:17px;padding:0;margin:0 0 4px}.at-q .meta{clear:both;margin:0 0 8px}
+.at-o{display:flex;flex-wrap:wrap;gap:8px}.at-o label{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;cursor:pointer}
+.at-o label:has(input:checked){border-color:currentColor;font-weight:700}
+.at-bsp .chip{font:inherit;font-size:14px;min-height:40px;cursor:pointer;background:var(--card);color:var(--ink);text-align:left;white-space:normal}
+#at-r{margin:24px 0;scroll-margin-top:90px}#at-r li{margin:8px 0}
+.at-t{list-style:none;margin:0 0 16px;padding:0}.at-t li{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px;padding:10px 0;border-top:1px solid var(--line)}.at-t b{font-weight:500}
+@media(max-width:600px){.at-t li{grid-template-columns:1fr}}

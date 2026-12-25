@@ -236,6 +236,8 @@ const startSeite = (daten) => {
 <div class="vsp-grid">
 ${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Top 3: ${s.tarife.slice(0, 3).map(t => esc(`${t.anbieter} ${t.tarif} (${t.bewertung.score})`)).join(' · ')}</p></a>`).join('\n')}
 <a class="scard" href="klauseln/"><h2>Klausel-Finder</h2><p>Wer zahlt Fahrraddiebstahl, Marderschäden oder Schäden bei Demenz? ${klauselFragen().length} konkrete Fragen, beantwortet aus den Bedingungen.</p></a>
+<a class="scard" href="../alttarif-check/"><h2>Alttarif-Check</h2><p>Ist der Vertrag von 2015 noch gut? Einige Fragen beantworten und mit heutigen Tarifen vergleichen.</p></a>
+<a class="scard" href="einbauen/"><h2>Vergleich zum Einbauen</h2><p>Unsere Ranglisten kostenlos auf der eigenen Website zeigen, zum Beispiel als Makler.</p></a>
 <a class="scard" href="../schadenfall/"><h2>Schadenfall-Check</h2><p>Fahrrad weg, Schlüssel verloren, Keller überflutet: welche Versicherung zahlt, was Ihr Tarif dazu sagt und was jetzt zu tun ist.</p></a>
 <a class="scard" href="aenderungen/"><h2>Änderungsmelder</h2><p>Welcher Versicherer hat seine Bedingungen geändert? Alte und neue Fassung nebeneinander, Regelung für Regelung.</p></a>
 <a class="scard" href="anbieter/"><h2>Anbieter-Score</h2><p>Welcher Versicherer hat über alle Sparten die stärksten Bedingungen?</p><p class="meta">Platz 1: ${esc(daten.anbieter?.[0] ? `${daten.anbieter[0].name} (${daten.anbieter[0].score})` : '–')}</p></a>
@@ -582,5 +584,7 @@ schreib('avb/avb.js', readFileSync(ROOT + 'tools/avb-client.js', 'utf8'));
 schreib('daten/avb.json', JSON.stringify(daten));
 await import('./build-berater.mjs'); // Vertriebshilfen für Berater aus daten/avb.json
 await import('./build-klauseln.mjs'); // Klausel-Finder und Score-Siegel aus daten/avb.json
+await import('./build-einbau.mjs'); // Ranglisten für fremde Websites
+await import('./build-alttarif.mjs'); // Alttarif-Check aus daten/avb/alttarif.json
 await import('./build-schadenfall.mjs'); // Schadenfall-Check aus daten/avb.json
 await import('./build-aenderungen.mjs'); // Änderungsmelder aus daten/avb/fassungen.json

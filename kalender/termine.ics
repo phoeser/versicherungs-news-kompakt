@@ -1,0 +1,904 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Versicherungs News Kompakt//Branchenkalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Versicherungsbranche: alle Termine
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2027-altersvorsorgedepot-startet-und-loest-die-riester-rente-ab@versi
+ cherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Altersvorsorgedepot startet und löst die Riester-Rente ab
+DESCRIPTION:Der Staat gibt bis zu 540 Euro Grundzulage im Jahr und bis zu
+  300 Euro je Kind. Bestehende Riester-Verträge laufen weiter.\nQuelle: 
+ transparent-beraten.de\, https://www.transparent-beraten.de/2026/12/09/a
+ enderungen-regelungen-2027/\nBranchenkalender: https://versicherungs-new
+ s-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fruehstart-rente-beginnt@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Frühstart-Rente beginnt
+DESCRIPTION:Der Staat zahlt 10 Euro im Monat in ein Altersvorsorgedepot\,
+  zuerst für die Jahrgänge 2020 und 2021.\nQuelle: Bundesregierung\, ht
+ tps://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen
+ -2027-2467604\nBranchenkalender: https://versicherungs-news-kompakt.de/k
+ alender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mehr-foerderung-fuer-betriebsrenten-von-geringverdienern@versich
+ erungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Mehr Förderung für Betriebsrenten von Geringverdienern
+DESCRIPTION:Der höchste Zuschuss für Arbeitgeberbeiträge steigt von 28
+ 8 auf 360 Euro im Jahr.\nQuelle: Bundesregierung\, https://www.bundesreg
+ ierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604\nBran
+ chenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-neue-beitragsbemessungsgrenzen-und-versicherungspflichtgrenze@ve
+ rsicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Neue Beitragsbemessungsgrenzen und Versicherungspflichtgrenze
+DESCRIPTION:Kranken- und Pflegeversicherung: 6.375 Euro im Monat. Rentenv
+ ersicherung: 8.850 Euro. Der Wechsel in die private Krankenversicherung 
+ ist für Angestellte erst über 84.150 Euro Jahreseinkommen möglich.\nQ
+ uelle: transparent-beraten.de\, https://www.transparent-beraten.de/2026/
+ 12/09/aenderungen-regelungen-2027/\nBranchenkalender: https://versicheru
+ ngs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-cyber-versicherung-in-der-praxis@versicherungs-new
+ s-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270121
+SUMMARY:Fachkonferenz Cyber-Versicherung in der Praxis
+LOCATION:LF Gruppe\, Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fonds-professionell-kongress@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:FONDS professionell KONGRESS
+LOCATION:Congress Center Rosengarten\, Mannheim
+DESCRIPTION:Quelle: messen.de\, https://www.messen.de/de/17243/mannheim/f
+ onds-professionell-kongress/info\nBranchenkalender: https://versicherung
+ s-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sz-versicherungstag@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:SZ-Versicherungstag
+LOCATION:Schloss Bensberg\, Bergisch Gladbach
+DESCRIPTION:Quelle: versicherungstag.com\, https://www.versicherungstag.c
+ om/\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-neues-aufsichtsrecht-fuer-versicherer-vsaag-tritt-in-kraft@versi
+ cherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Neues Aufsichtsrecht für Versicherer (VSAAG) tritt in Kraft
+DESCRIPTION:Das Gesetz setzt die EU-Regeln zur Sanierung und Abwicklung v
+ on Versicherern um.\nQuelle: PwC\, https://blogs.pwc.de/de/insurance-new
+ s/article/257157/verabschiedung-des-versicherungs-sanierungs-abwicklungs
+ -und-aufsichtsaenderungsgesetzes-vsaag/\nBranchenkalender: https://versi
+ cherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hannover-rueck-ergebnis-der-vertragserneuerung-zum-1-januar@vers
+ icherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Hannover Rück: Ergebnis der Vertragserneuerung zum 1. Januar
+DESCRIPTION:Quelle: Hannover Rück\, https://www.hannover-re.com/en/inves
+ tors/events-and-presentations/\nBranchenkalender: https://versicherungs-
+ news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-solvency-ii-quartalsmeldung-fuer-das-4-quartal-2026@versicherung
+ s-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Solvency II: Quartalsmeldung für das 4. Quartal 2026
+DESCRIPTION:Für einzelne Versicherer\, fünf Wochen nach Quartalsende be
+ rechnet. Die BaFin kann abweichen.\nQuelle: SolvencyBridge\, https://sol
+ vencybridge.com/de/ressourcen/meldekalender\nBranchenkalender: https://v
+ ersicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-talanx-hdi-vorlaeufige-zahlen-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Talanx (HDI): vorläufige Zahlen 2026
+DESCRIPTION:Quelle: boersengefluester.de\, https://app.boersengefluester.
+ de/de/c/profile/p/DE000TLX1005/events\nBranchenkalender: https://versich
+ erungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-dunkelverarbeitung-und-workflow@versicherungs-news
+ -kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270218
+SUMMARY:Fachkonferenz Dunkelverarbeitung und Workflow
+LOCATION:Kongresshalle am Zoo\, Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-allianz-ergebnisse-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Allianz: Ergebnisse 2026
+DESCRIPTION:Quelle: Allianz\, https://www.allianz.com/de/investor_relatio
+ ns/konferenzen-praesentationen/finanzkalender.html\nBranchenkalender: ht
+ tps://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-axa-ergebnisse-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:AXA: Ergebnisse 2026
+DESCRIPTION:Quelle: AXA\, https://www.axa.com/\nBranchenkalender: https:/
+ /versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-munich-re-und-ergo-bilanz-medienkonferenz-2026@versicherungs-new
+ s-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Munich Re und ERGO: Bilanz-Medienkonferenz 2026
+DESCRIPTION:Quelle: Munich Re\, https://www.munichre.com/de/unternehmen/i
+ nvestoren/terminkalender.html\nBranchenkalender: https://versicherungs-n
+ ews-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-neues-versicherungskennzeichen-ab-heute-gilt-blau@versicherungs-
+ news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Neues Versicherungskennzeichen: ab heute gilt Blau
+DESCRIPTION:Mofas\, Mopeds und E-Scooter brauchen das neue Kennzeichen. D
+ ie schwarzen sind dann ungültig.\nQuelle: ADAC\, https://www.adac.de/ru
+ nd-ums-fahrzeug/auto-kaufen-verkaufen/kfz-zulassung/pruefbescheinigung-v
+ ersicherungskennzeichen/\nBranchenkalender: https://versicherungs-news-k
+ ompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-swiss-life-ergebnisse-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Swiss Life: Ergebnisse 2026
+DESCRIPTION:Quelle: Swiss Life\, https://www.swisslife.com/financialcalen
+ dar\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-open-insurance@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:Fachkonferenz Open Insurance
+LOCATION:Mediencampus Villa Ida\, Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-generali-ergebnisse-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Generali: Ergebnisse 2026
+DESCRIPTION:Quelle: Generali\, https://www.generali.com/doc/jcr:e7a24db1-
+ aeba-4f5e-b4d1-df4aae04cc72/10.23%20PR_Generali%202027%20Corporate%20Eve
+ nt%20Calendar.pdf/lang:en/10.23_PR_Generali_2027_Corporate_Event_Calenda
+ r.pdf\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-gvnw-fachtagung-cyber-und-financial-lines@versicherungs-news-kom
+ pakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:GVNW-Fachtagung Cyber und Financial Lines
+LOCATION:Köln
+DESCRIPTION:Quelle: GVNW\, https://www.gvnw.de/\nBranchenkalender: https:
+ //versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hannover-rueck-ergebnisse-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Hannover Rück: Ergebnisse 2026
+DESCRIPTION:Quelle: Hannover Rück\, https://www.hannover-re.com/en/inves
+ tors/events-and-presentations/\nBranchenkalender: https://versicherungs-
+ news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-allianz-geschaeftsbericht-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Allianz: Geschäftsbericht 2026
+DESCRIPTION:Quelle: Allianz\, https://www.allianz.com/de/investor_relatio
+ ns/konferenzen-praesentationen/finanzkalender.html\nBranchenkalender: ht
+ tps://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-munich-re-geschaeftsbericht-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Munich Re: Geschäftsbericht 2026
+DESCRIPTION:Quelle: Munich Re\, https://www.munichre.com/de/unternehmen/i
+ nvestoren/terminkalender.html\nBranchenkalender: https://versicherungs-n
+ ews-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-talanx-hdi-geschaeftsbericht-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Talanx (HDI): Geschäftsbericht 2026
+DESCRIPTION:Quelle: boersengefluester.de\, https://app.boersengefluester.
+ de/de/c/profile/p/DE000TLX1005/events\nBranchenkalender: https://versich
+ erungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-wuestenrot-wuerttembergische-geschaeftsbericht-2026@versicherung
+ s-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Wüstenrot & Württembergische: Geschäftsbericht 2026
+DESCRIPTION:Quelle: boersengefluester.de\, https://app.boersengefluester.
+ de/en/c/profile/p/DE0008051004/events\nBranchenkalender: https://versich
+ erungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-risikomanagement-und-kapitalanlage@versicherungs-n
+ ews-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:Fachkonferenz Risikomanagement und Kapitalanlage
+LOCATION:Design Offices\, Frankfurt am Main
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mmm-messe-fuer-makler-und-mehrfachagenten@versicherungs-news-kom
+ pakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:MMM-Messe für Makler und Mehrfachagenten
+LOCATION:MOC\, München
+DESCRIPTION:Veranstalter ist die Fonds Finanz.\nQuelle: messen.de\, https
+ ://www.messen.de/de/10974/muenchen/mmm-messe-muenchen/info\nBranchenkale
+ nder: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-axa-hauptversammlung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:AXA: Hauptversammlung
+DESCRIPTION:Quelle: AXA\, https://www.axa.com/\nBranchenkalender: https:/
+ /versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-generali-hauptversammlung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Generali: Hauptversammlung
+DESCRIPTION:Quelle: Generali\, https://www.generali.com/doc/jcr:e7a24db1-
+ aeba-4f5e-b4d1-df4aae04cc72/10.23%20PR_Generali%202027%20Corporate%20Eve
+ nt%20Calendar.pdf/lang:en/10.23_PR_Generali_2027_Corporate_Event_Calenda
+ r.pdf\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-messekongress-schadenmanagement-und-assistance@versicherungs-new
+ s-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:Messekongress Schadenmanagement und Assistance
+LOCATION:Congress Center Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-it-woche-der-versicherungsforen@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270501
+SUMMARY:IT-Woche der Versicherungsforen
+LOCATION:Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-jahrestagung-der-aktuare-dav-und-dgvfm@versicherungs-news-kompak
+ t.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:Jahrestagung der Aktuare (DAV und DGVFM)
+LOCATION:Maritim Hotel\, Dresden\, und online
+DESCRIPTION:Quelle: aktuar.de\, https://aktuar.de/en/events/offers/annual
+ -meeting/\nBranchenkalender: https://versicherungs-news-kompakt.de/kalen
+ der/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-munich-re-hauptversammlung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Munich Re: Hauptversammlung
+DESCRIPTION:Quelle: Munich Re\, https://www.munichre.com/de/unternehmen/i
+ nvestoren/terminkalender.html\nBranchenkalender: https://versicherungs-n
+ ews-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-axa-zahlen-zum-1-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:AXA: Zahlen zum 1. Quartal
+DESCRIPTION:Quelle: AXA\, https://www.axa.com/\nBranchenkalender: https:/
+ /versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-gvnw-industrieversicherungstag@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:GVNW-Industrieversicherungstag
+LOCATION:Köln
+DESCRIPTION:Am Vorabend gibt es einen Networking-Abend.\nQuelle: GVNW\, h
+ ttps://www.gvnw.de/\nBranchenkalender: https://versicherungs-news-kompak
+ t.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hannover-rueck-hauptversammlung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Hannover Rück: Hauptversammlung
+DESCRIPTION:Quelle: Hannover Rück\, https://www.hannover-re.com/en/inves
+ tors/events-and-presentations/\nBranchenkalender: https://versicherungs-
+ news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-allianz-hauptversammlung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Allianz: Hauptversammlung
+DESCRIPTION:Quelle: Allianz\, https://www.allianz.com/de/investor_relatio
+ ns/konferenzen-praesentationen/finanzkalender.html\nBranchenkalender: ht
+ tps://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-solvency-ii-quartalsmeldung-fuer-das-1-quartal-2027@versicherung
+ s-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Solvency II: Quartalsmeldung für das 1. Quartal 2027
+DESCRIPTION:Für einzelne Versicherer\, fünf Wochen nach Quartalsende be
+ rechnet. Die BaFin kann abweichen.\nQuelle: SolvencyBridge\, https://sol
+ vencybridge.com/de/ressourcen/meldekalender\nBranchenkalender: https://v
+ ersicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-talanx-hdi-hauptversammlung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Talanx (HDI): Hauptversammlung
+DESCRIPTION:Quelle: Talanx\, https://www.talanx.com/en/investor_relations
+ /agm_-_events/annual_general_meeting\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-solvenzberichte-sfcr-fuer-2026-sind-faellig@versicherungs-news-k
+ ompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Solvenzberichte (SFCR) für 2026 sind fällig
+DESCRIPTION:Neu sind 18 Wochen nach Ende des Geschäftsjahres. Den Tag ha
+ ben wir für Versicherer mit Kalenderjahr daraus berechnet.\nQuelle: BaF
+ in\, https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmit
+ teilung/2026/aufsichtsmitteilung_09_2026_weitere_aenderungen_aus_dem_sol
+ vencyII_review_va.html\nBranchenkalender: https://versicherungs-news-kom
+ pakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hannover-rueck-zahlen-zum-1-quartal@versicherungs-news-kompakt.d
+ e
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Hannover Rück: Zahlen zum 1. Quartal
+DESCRIPTION:Quelle: Hannover Rück\, https://www.hannover-re.com/en/inves
+ tors/events-and-presentations/\nBranchenkalender: https://versicherungs-
+ news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-swiss-life-generalversammlung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Swiss Life: Generalversammlung
+DESCRIPTION:Quelle: Swiss Life\, https://www.swisslife.com/financialcalen
+ dar\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-insurenxt@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270514
+SUMMARY:insureNXT
+LOCATION:Koelnmesse\, Köln
+DESCRIPTION:Messe und Kongress für neue Technik und Start-ups in der Ver
+ sicherung.\nQuelle: insurenxt.com\, https://www.insurenxt.com/\nBranchen
+ kalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-munich-re-zahlen-zum-1-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Munich Re: Zahlen zum 1. Quartal
+DESCRIPTION:Quelle: Munich Re\, https://www.munichre.com/de/unternehmen/i
+ nvestoren/terminkalender.html\nBranchenkalender: https://versicherungs-n
+ ews-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-allianz-zahlen-zum-1-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Allianz: Zahlen zum 1. Quartal
+DESCRIPTION:Quelle: Allianz\, https://www.allianz.com/de/investor_relatio
+ ns/konferenzen-praesentationen/finanzkalender.html\nBranchenkalender: ht
+ tps://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-swiss-life-zahlen-zum-1-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Swiss Life: Zahlen zum 1. Quartal
+DESCRIPTION:Quelle: Swiss Life\, https://www.swisslife.com/financialcalen
+ dar\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-talanx-hdi-zahlen-zum-1-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Talanx (HDI): Zahlen zum 1. Quartal
+DESCRIPTION:Quelle: boersengefluester.de\, https://app.boersengefluester.
+ de/de/c/profile/p/DE000TLX1005/events\nBranchenkalender: https://versich
+ erungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-generali-zahlen-zum-1-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Generali: Zahlen zum 1. Quartal
+DESCRIPTION:Quelle: Generali\, https://www.generali.com/doc/jcr:e7a24db1-
+ aeba-4f5e-b4d1-df4aae04cc72/10.23%20PR_Generali%202027%20Corporate%20Eve
+ nt%20Calendar.pdf/lang:en/10.23_PR_Generali_2027_Corporate_Event_Calenda
+ r.pdf\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-agenturberatung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270604
+SUMMARY:Fachkonferenz Agenturberatung
+LOCATION:Dortmund
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sustainable-insurance-convention@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:Sustainable Insurance Convention
+LOCATION:Leipziger KUBUS
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-messekongress-kunden-und-vertriebsmanagement@versicherungs-news-
+ kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270624
+SUMMARY:Messekongress Kunden- und Vertriebsmanagement
+LOCATION:Kongresshalle am Zoo\, Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-solvency-ii-quartalsmeldung-fuer-das-2-quartal-2027@versicherung
+ s-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Solvency II: Quartalsmeldung für das 2. Quartal 2027
+DESCRIPTION:Für einzelne Versicherer\, fünf Wochen nach Quartalsende be
+ rechnet. Die BaFin kann abweichen.\nQuelle: SolvencyBridge\, https://sol
+ vencybridge.com/de/ressourcen/meldekalender\nBranchenkalender: https://v
+ ersicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-generali-halbjahreszahlen@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Generali: Halbjahreszahlen
+DESCRIPTION:Quelle: Generali\, https://www.generali.com/doc/jcr:e7a24db1-
+ aeba-4f5e-b4d1-df4aae04cc72/10.23%20PR_Generali%202027%20Corporate%20Eve
+ nt%20Calendar.pdf/lang:en/10.23_PR_Generali_2027_Corporate_Event_Calenda
+ r.pdf\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-allianz-zahlen-zum-2-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Allianz: Zahlen zum 2. Quartal
+DESCRIPTION:Quelle: Allianz\, https://www.allianz.com/de/investor_relatio
+ ns/konferenzen-praesentationen/finanzkalender.html\nBranchenkalender: ht
+ tps://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-munich-re-halbjahresbericht@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Munich Re: Halbjahresbericht
+DESCRIPTION:Quelle: Munich Re\, https://www.munichre.com/de/unternehmen/i
+ nvestoren/terminkalender.html\nBranchenkalender: https://versicherungs-n
+ ews-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hannover-rueck-halbjahresbericht@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Hannover Rück: Halbjahresbericht
+DESCRIPTION:Quelle: Hannover Rück\, https://www.hannover-re.com/en/inves
+ tors/events-and-presentations/\nBranchenkalender: https://versicherungs-
+ news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-talanx-hdi-zahlen-zum-2-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Talanx (HDI): Zahlen zum 2. Quartal
+DESCRIPTION:Quelle: boersengefluester.de\, https://app.boersengefluester.
+ de/de/c/profile/p/DE000TLX1005/events\nBranchenkalender: https://versich
+ erungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-swiss-life-halbjahreszahlen@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Swiss Life: Halbjahreszahlen
+DESCRIPTION:Quelle: Swiss Life\, https://www.swisslife.com/financialcalen
+ dar\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-gvnw-symposium@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:GVNW-Symposium
+LOCATION:Unterschleißheim bei München
+DESCRIPTION:Treffen der Industrie als Versicherungskunde mit Maklern und 
+ Versicherern.\nQuelle: GVNW\, https://www.gvnw.de/\nBranchenkalender: ht
+ tps://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-zukunftsmarkt-arbeitskraftabsicherung@versicherung
+ s-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270916
+SUMMARY:Fachkonferenz Zukunftsmarkt Arbeitskraftabsicherung
+LOCATION:Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-data-driven-insurance@versicherungs-news-kompakt.d
+ e
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271007
+SUMMARY:Fachkonferenz Data Driven Insurance
+LOCATION:Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-dkm-die-leitmesse-der-branche@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271021
+SUMMARY:DKM\, die Leitmesse der Branche
+LOCATION:Messe Dortmund
+DESCRIPTION:Quelle: messen.de\, https://www.messen.de/de/1214/branche/ver
+ sicherungen\nBranchenkalender: https://versicherungs-news-kompakt.de/kal
+ ender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-solvency-ii-quartalsmeldung-fuer-das-3-quartal-2027@versicherung
+ s-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Solvency II: Quartalsmeldung für das 3. Quartal 2027
+DESCRIPTION:Für einzelne Versicherer\, fünf Wochen nach Quartalsende be
+ rechnet. Die BaFin kann abweichen.\nQuelle: SolvencyBridge\, https://sol
+ vencybridge.com/de/ressourcen/meldekalender\nBranchenkalender: https://v
+ ersicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-versicherungsbetrug@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271111
+SUMMARY:Fachkonferenz Versicherungsbetrug
+LOCATION:Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hannover-rueck-zahlen-zum-3-quartal@versicherungs-news-kompakt.d
+ e
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Hannover Rück: Zahlen zum 3. Quartal
+DESCRIPTION:Quelle: Hannover Rück\, https://www.hannover-re.com/en/inves
+ tors/events-and-presentations/\nBranchenkalender: https://versicherungs-
+ news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-allianz-zahlen-zum-3-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Allianz: Zahlen zum 3. Quartal
+DESCRIPTION:Quelle: Allianz\, https://www.allianz.com/de/investor_relatio
+ ns/konferenzen-praesentationen/finanzkalender.html\nBranchenkalender: ht
+ tps://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-munich-re-zahlen-zum-3-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Munich Re: Zahlen zum 3. Quartal
+DESCRIPTION:Quelle: Munich Re\, https://www.munichre.com/de/unternehmen/i
+ nvestoren/terminkalender.html\nBranchenkalender: https://versicherungs-n
+ ews-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-swiss-life-zahlen-zum-3-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Swiss Life: Zahlen zum 3. Quartal
+DESCRIPTION:Quelle: Swiss Life\, https://www.swisslife.com/financialcalen
+ dar\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-generali-zahlen-zum-3-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Generali: Zahlen zum 3. Quartal
+DESCRIPTION:Quelle: Generali\, https://www.generali.com/doc/jcr:e7a24db1-
+ aeba-4f5e-b4d1-df4aae04cc72/10.23%20PR_Generali%202027%20Corporate%20Eve
+ nt%20Calendar.pdf/lang:en/10.23_PR_Generali_2027_Corporate_Event_Calenda
+ r.pdf\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-handelsblatt-insurance-summit@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271125
+SUMMARY:Handelsblatt Insurance Summit
+LOCATION:Handelsblatt Media Group\, Düsseldorf
+DESCRIPTION:Quelle: live.handelsblatt.com\, https://live.handelsblatt.com
+ /event/handelsblatt-insurance-summit/\nBranchenkalender: https://versich
+ erungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-messekongress-it-fuer-versicherungen@versicherungs-news-kompakt.
+ de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271125
+SUMMARY:Messekongress IT für Versicherungen
+LOCATION:Congress Center Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-stichtag-fuer-den-wechsel-der-kfz-versicherung@versicherungs-new
+ s-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Stichtag für den Wechsel der Kfz-Versicherung
+DESCRIPTION:Bis dahin muss die Kündigung beim Versicherer sein\, wenn de
+ r Vertrag zum 1. Januar läuft.\nQuelle: ADAC\, https://www.adac.de/rund
+ -ums-fahrzeug/auto-kaufen-verkaufen/kfz-zulassung/auto-neue-typklassen-2
+ 027/\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-swiss-life-investorentag@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Swiss Life: Investorentag
+DESCRIPTION:Quelle: Swiss Life\, https://www.swisslife.com/financialcalen
+ dar\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-ki-verordnung-pflichten-fuer-hochrisiko-ki-gelten@versicherungs-
+ news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:KI-Verordnung: Pflichten für Hochrisiko-KI gelten
+DESCRIPTION:Betroffen ist auch KI\, die in der Lebens- und Krankenversich
+ erung Risiken prüft oder Preise berechnet.\nQuelle: ITMR\, https://itmr
+ -legal.de/blog/digitaler-omnibus-in-kraft\nBranchenkalender: https://ver
+ sicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-erster-plan-zum-liquiditaetsrisiko-muss-fertig-sein@versicherung
+ s-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Erster Plan zum Liquiditätsrisiko muss fertig sein
+DESCRIPTION:Der Plan (LRMP) ist erstmals für das Geschäftsjahr 2027 zu 
+ erstellen und bis 21. April 2028 einzureichen.\nQuelle: BaFin\, https://
+ www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/
+ aufsichtsmitteilung_09_2026_weitere_aenderungen_aus_dem_solvencyII_revie
+ w_va.html\nBranchenkalender: https://versicherungs-news-kompakt.de/kalen
+ der/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

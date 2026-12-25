@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Versicherungs News Kompakt//Branchenkalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Versicherungsbranche: Neue Gesetze
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2027-altersvorsorgedepot-startet-und-loest-die-riester-rente-ab@versi
+ cherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Altersvorsorgedepot startet und löst die Riester-Rente ab
+DESCRIPTION:Der Staat gibt bis zu 540 Euro Grundzulage im Jahr und bis zu
+  300 Euro je Kind. Bestehende Riester-Verträge laufen weiter.\nQuelle: 
+ transparent-beraten.de\, https://www.transparent-beraten.de/2026/12/09/a
+ enderungen-regelungen-2027/\nBranchenkalender: https://versicherungs-new
+ s-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fruehstart-rente-beginnt@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Frühstart-Rente beginnt
+DESCRIPTION:Der Staat zahlt 10 Euro im Monat in ein Altersvorsorgedepot\,
+  zuerst für die Jahrgänge 2020 und 2021.\nQuelle: Bundesregierung\, ht
+ tps://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen
+ -2027-2467604\nBranchenkalender: https://versicherungs-news-kompakt.de/k
+ alender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mehr-foerderung-fuer-betriebsrenten-von-geringverdienern@versich
+ erungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Mehr Förderung für Betriebsrenten von Geringverdienern
+DESCRIPTION:Der höchste Zuschuss für Arbeitgeberbeiträge steigt von 28
+ 8 auf 360 Euro im Jahr.\nQuelle: Bundesregierung\, https://www.bundesreg
+ ierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604\nBran
+ chenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-neue-beitragsbemessungsgrenzen-und-versicherungspflichtgrenze@ve
+ rsicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Neue Beitragsbemessungsgrenzen und Versicherungspflichtgrenze
+DESCRIPTION:Kranken- und Pflegeversicherung: 6.375 Euro im Monat. Rentenv
+ ersicherung: 8.850 Euro. Der Wechsel in die private Krankenversicherung 
+ ist für Angestellte erst über 84.150 Euro Jahreseinkommen möglich.\nQ
+ uelle: transparent-beraten.de\, https://www.transparent-beraten.de/2026/
+ 12/09/aenderungen-regelungen-2027/\nBranchenkalender: https://versicheru
+ ngs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-neues-aufsichtsrecht-fuer-versicherer-vsaag-tritt-in-kraft@versi
+ cherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Neues Aufsichtsrecht für Versicherer (VSAAG) tritt in Kraft
+DESCRIPTION:Das Gesetz setzt die EU-Regeln zur Sanierung und Abwicklung v
+ on Versicherern um.\nQuelle: PwC\, https://blogs.pwc.de/de/insurance-new
+ s/article/257157/verabschiedung-des-versicherungs-sanierungs-abwicklungs
+ -und-aufsichtsaenderungsgesetzes-vsaag/\nBranchenkalender: https://versi
+ cherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-ki-verordnung-pflichten-fuer-hochrisiko-ki-gelten@versicherungs-
+ news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:KI-Verordnung: Pflichten für Hochrisiko-KI gelten
+DESCRIPTION:Betroffen ist auch KI\, die in der Lebens- und Krankenversich
+ erung Risiken prüft oder Preise berechnet.\nQuelle: ITMR\, https://itmr
+ -legal.de/blog/digitaler-omnibus-in-kraft\nBranchenkalender: https://ver
+ sicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

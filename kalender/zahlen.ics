@@ -1,0 +1,428 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Versicherungs News Kompakt//Branchenkalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Versicherungsbranche: Zahlen der Versicherer
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2027-hannover-rueck-ergebnis-der-vertragserneuerung-zum-1-januar@vers
+ icherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Hannover Rück: Ergebnis der Vertragserneuerung zum 1. Januar
+DESCRIPTION:Quelle: Hannover Rück\, https://www.hannover-re.com/en/inves
+ tors/events-and-presentations/\nBranchenkalender: https://versicherungs-
+ news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-talanx-hdi-vorlaeufige-zahlen-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Talanx (HDI): vorläufige Zahlen 2026
+DESCRIPTION:Quelle: boersengefluester.de\, https://app.boersengefluester.
+ de/de/c/profile/p/DE000TLX1005/events\nBranchenkalender: https://versich
+ erungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-allianz-ergebnisse-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Allianz: Ergebnisse 2026
+DESCRIPTION:Quelle: Allianz\, https://www.allianz.com/de/investor_relatio
+ ns/konferenzen-praesentationen/finanzkalender.html\nBranchenkalender: ht
+ tps://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-axa-ergebnisse-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:AXA: Ergebnisse 2026
+DESCRIPTION:Quelle: AXA\, https://www.axa.com/\nBranchenkalender: https:/
+ /versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-munich-re-und-ergo-bilanz-medienkonferenz-2026@versicherungs-new
+ s-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Munich Re und ERGO: Bilanz-Medienkonferenz 2026
+DESCRIPTION:Quelle: Munich Re\, https://www.munichre.com/de/unternehmen/i
+ nvestoren/terminkalender.html\nBranchenkalender: https://versicherungs-n
+ ews-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-swiss-life-ergebnisse-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Swiss Life: Ergebnisse 2026
+DESCRIPTION:Quelle: Swiss Life\, https://www.swisslife.com/financialcalen
+ dar\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-generali-ergebnisse-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Generali: Ergebnisse 2026
+DESCRIPTION:Quelle: Generali\, https://www.generali.com/doc/jcr:e7a24db1-
+ aeba-4f5e-b4d1-df4aae04cc72/10.23%20PR_Generali%202027%20Corporate%20Eve
+ nt%20Calendar.pdf/lang:en/10.23_PR_Generali_2027_Corporate_Event_Calenda
+ r.pdf\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hannover-rueck-ergebnisse-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Hannover Rück: Ergebnisse 2026
+DESCRIPTION:Quelle: Hannover Rück\, https://www.hannover-re.com/en/inves
+ tors/events-and-presentations/\nBranchenkalender: https://versicherungs-
+ news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-allianz-geschaeftsbericht-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Allianz: Geschäftsbericht 2026
+DESCRIPTION:Quelle: Allianz\, https://www.allianz.com/de/investor_relatio
+ ns/konferenzen-praesentationen/finanzkalender.html\nBranchenkalender: ht
+ tps://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-munich-re-geschaeftsbericht-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Munich Re: Geschäftsbericht 2026
+DESCRIPTION:Quelle: Munich Re\, https://www.munichre.com/de/unternehmen/i
+ nvestoren/terminkalender.html\nBranchenkalender: https://versicherungs-n
+ ews-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-talanx-hdi-geschaeftsbericht-2026@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Talanx (HDI): Geschäftsbericht 2026
+DESCRIPTION:Quelle: boersengefluester.de\, https://app.boersengefluester.
+ de/de/c/profile/p/DE000TLX1005/events\nBranchenkalender: https://versich
+ erungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-wuestenrot-wuerttembergische-geschaeftsbericht-2026@versicherung
+ s-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Wüstenrot & Württembergische: Geschäftsbericht 2026
+DESCRIPTION:Quelle: boersengefluester.de\, https://app.boersengefluester.
+ de/en/c/profile/p/DE0008051004/events\nBranchenkalender: https://versich
+ erungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-axa-hauptversammlung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:AXA: Hauptversammlung
+DESCRIPTION:Quelle: AXA\, https://www.axa.com/\nBranchenkalender: https:/
+ /versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-generali-hauptversammlung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Generali: Hauptversammlung
+DESCRIPTION:Quelle: Generali\, https://www.generali.com/doc/jcr:e7a24db1-
+ aeba-4f5e-b4d1-df4aae04cc72/10.23%20PR_Generali%202027%20Corporate%20Eve
+ nt%20Calendar.pdf/lang:en/10.23_PR_Generali_2027_Corporate_Event_Calenda
+ r.pdf\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-munich-re-hauptversammlung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Munich Re: Hauptversammlung
+DESCRIPTION:Quelle: Munich Re\, https://www.munichre.com/de/unternehmen/i
+ nvestoren/terminkalender.html\nBranchenkalender: https://versicherungs-n
+ ews-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-axa-zahlen-zum-1-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:AXA: Zahlen zum 1. Quartal
+DESCRIPTION:Quelle: AXA\, https://www.axa.com/\nBranchenkalender: https:/
+ /versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hannover-rueck-hauptversammlung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Hannover Rück: Hauptversammlung
+DESCRIPTION:Quelle: Hannover Rück\, https://www.hannover-re.com/en/inves
+ tors/events-and-presentations/\nBranchenkalender: https://versicherungs-
+ news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-allianz-hauptversammlung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Allianz: Hauptversammlung
+DESCRIPTION:Quelle: Allianz\, https://www.allianz.com/de/investor_relatio
+ ns/konferenzen-praesentationen/finanzkalender.html\nBranchenkalender: ht
+ tps://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-talanx-hdi-hauptversammlung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Talanx (HDI): Hauptversammlung
+DESCRIPTION:Quelle: Talanx\, https://www.talanx.com/en/investor_relations
+ /agm_-_events/annual_general_meeting\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hannover-rueck-zahlen-zum-1-quartal@versicherungs-news-kompakt.d
+ e
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Hannover Rück: Zahlen zum 1. Quartal
+DESCRIPTION:Quelle: Hannover Rück\, https://www.hannover-re.com/en/inves
+ tors/events-and-presentations/\nBranchenkalender: https://versicherungs-
+ news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-swiss-life-generalversammlung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Swiss Life: Generalversammlung
+DESCRIPTION:Quelle: Swiss Life\, https://www.swisslife.com/financialcalen
+ dar\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-munich-re-zahlen-zum-1-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Munich Re: Zahlen zum 1. Quartal
+DESCRIPTION:Quelle: Munich Re\, https://www.munichre.com/de/unternehmen/i
+ nvestoren/terminkalender.html\nBranchenkalender: https://versicherungs-n
+ ews-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-allianz-zahlen-zum-1-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Allianz: Zahlen zum 1. Quartal
+DESCRIPTION:Quelle: Allianz\, https://www.allianz.com/de/investor_relatio
+ ns/konferenzen-praesentationen/finanzkalender.html\nBranchenkalender: ht
+ tps://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-swiss-life-zahlen-zum-1-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Swiss Life: Zahlen zum 1. Quartal
+DESCRIPTION:Quelle: Swiss Life\, https://www.swisslife.com/financialcalen
+ dar\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-talanx-hdi-zahlen-zum-1-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Talanx (HDI): Zahlen zum 1. Quartal
+DESCRIPTION:Quelle: boersengefluester.de\, https://app.boersengefluester.
+ de/de/c/profile/p/DE000TLX1005/events\nBranchenkalender: https://versich
+ erungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-generali-zahlen-zum-1-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Generali: Zahlen zum 1. Quartal
+DESCRIPTION:Quelle: Generali\, https://www.generali.com/doc/jcr:e7a24db1-
+ aeba-4f5e-b4d1-df4aae04cc72/10.23%20PR_Generali%202027%20Corporate%20Eve
+ nt%20Calendar.pdf/lang:en/10.23_PR_Generali_2027_Corporate_Event_Calenda
+ r.pdf\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-generali-halbjahreszahlen@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Generali: Halbjahreszahlen
+DESCRIPTION:Quelle: Generali\, https://www.generali.com/doc/jcr:e7a24db1-
+ aeba-4f5e-b4d1-df4aae04cc72/10.23%20PR_Generali%202027%20Corporate%20Eve
+ nt%20Calendar.pdf/lang:en/10.23_PR_Generali_2027_Corporate_Event_Calenda
+ r.pdf\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-allianz-zahlen-zum-2-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Allianz: Zahlen zum 2. Quartal
+DESCRIPTION:Quelle: Allianz\, https://www.allianz.com/de/investor_relatio
+ ns/konferenzen-praesentationen/finanzkalender.html\nBranchenkalender: ht
+ tps://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-munich-re-halbjahresbericht@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Munich Re: Halbjahresbericht
+DESCRIPTION:Quelle: Munich Re\, https://www.munichre.com/de/unternehmen/i
+ nvestoren/terminkalender.html\nBranchenkalender: https://versicherungs-n
+ ews-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hannover-rueck-halbjahresbericht@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Hannover Rück: Halbjahresbericht
+DESCRIPTION:Quelle: Hannover Rück\, https://www.hannover-re.com/en/inves
+ tors/events-and-presentations/\nBranchenkalender: https://versicherungs-
+ news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-talanx-hdi-zahlen-zum-2-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Talanx (HDI): Zahlen zum 2. Quartal
+DESCRIPTION:Quelle: boersengefluester.de\, https://app.boersengefluester.
+ de/de/c/profile/p/DE000TLX1005/events\nBranchenkalender: https://versich
+ erungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-swiss-life-halbjahreszahlen@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Swiss Life: Halbjahreszahlen
+DESCRIPTION:Quelle: Swiss Life\, https://www.swisslife.com/financialcalen
+ dar\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hannover-rueck-zahlen-zum-3-quartal@versicherungs-news-kompakt.d
+ e
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Hannover Rück: Zahlen zum 3. Quartal
+DESCRIPTION:Quelle: Hannover Rück\, https://www.hannover-re.com/en/inves
+ tors/events-and-presentations/\nBranchenkalender: https://versicherungs-
+ news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-allianz-zahlen-zum-3-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Allianz: Zahlen zum 3. Quartal
+DESCRIPTION:Quelle: Allianz\, https://www.allianz.com/de/investor_relatio
+ ns/konferenzen-praesentationen/finanzkalender.html\nBranchenkalender: ht
+ tps://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-munich-re-zahlen-zum-3-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Munich Re: Zahlen zum 3. Quartal
+DESCRIPTION:Quelle: Munich Re\, https://www.munichre.com/de/unternehmen/i
+ nvestoren/terminkalender.html\nBranchenkalender: https://versicherungs-n
+ ews-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-swiss-life-zahlen-zum-3-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Swiss Life: Zahlen zum 3. Quartal
+DESCRIPTION:Quelle: Swiss Life\, https://www.swisslife.com/financialcalen
+ dar\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-generali-zahlen-zum-3-quartal@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Generali: Zahlen zum 3. Quartal
+DESCRIPTION:Quelle: Generali\, https://www.generali.com/doc/jcr:e7a24db1-
+ aeba-4f5e-b4d1-df4aae04cc72/10.23%20PR_Generali%202027%20Corporate%20Eve
+ nt%20Calendar.pdf/lang:en/10.23_PR_Generali_2027_Corporate_Event_Calenda
+ r.pdf\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-swiss-life-investorentag@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Swiss Life: Investorentag
+DESCRIPTION:Quelle: Swiss Life\, https://www.swisslife.com/financialcalen
+ dar\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

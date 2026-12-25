@@ -1,0 +1,294 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Versicherungs News Kompakt//Branchenkalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Versicherungsbranche: Messen und Kongresse
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2027-fachkonferenz-cyber-versicherung-in-der-praxis@versicherungs-new
+ s-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270121
+SUMMARY:Fachkonferenz Cyber-Versicherung in der Praxis
+LOCATION:LF Gruppe\, Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fonds-professionell-kongress@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:FONDS professionell KONGRESS
+LOCATION:Congress Center Rosengarten\, Mannheim
+DESCRIPTION:Quelle: messen.de\, https://www.messen.de/de/17243/mannheim/f
+ onds-professionell-kongress/info\nBranchenkalender: https://versicherung
+ s-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sz-versicherungstag@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:SZ-Versicherungstag
+LOCATION:Schloss Bensberg\, Bergisch Gladbach
+DESCRIPTION:Quelle: versicherungstag.com\, https://www.versicherungstag.c
+ om/\nBranchenkalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-dunkelverarbeitung-und-workflow@versicherungs-news
+ -kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270218
+SUMMARY:Fachkonferenz Dunkelverarbeitung und Workflow
+LOCATION:Kongresshalle am Zoo\, Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-open-insurance@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:Fachkonferenz Open Insurance
+LOCATION:Mediencampus Villa Ida\, Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-gvnw-fachtagung-cyber-und-financial-lines@versicherungs-news-kom
+ pakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:GVNW-Fachtagung Cyber und Financial Lines
+LOCATION:Köln
+DESCRIPTION:Quelle: GVNW\, https://www.gvnw.de/\nBranchenkalender: https:
+ //versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-risikomanagement-und-kapitalanlage@versicherungs-n
+ ews-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:Fachkonferenz Risikomanagement und Kapitalanlage
+LOCATION:Design Offices\, Frankfurt am Main
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mmm-messe-fuer-makler-und-mehrfachagenten@versicherungs-news-kom
+ pakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:MMM-Messe für Makler und Mehrfachagenten
+LOCATION:MOC\, München
+DESCRIPTION:Veranstalter ist die Fonds Finanz.\nQuelle: messen.de\, https
+ ://www.messen.de/de/10974/muenchen/mmm-messe-muenchen/info\nBranchenkale
+ nder: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-messekongress-schadenmanagement-und-assistance@versicherungs-new
+ s-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:Messekongress Schadenmanagement und Assistance
+LOCATION:Congress Center Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-it-woche-der-versicherungsforen@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270501
+SUMMARY:IT-Woche der Versicherungsforen
+LOCATION:Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-jahrestagung-der-aktuare-dav-und-dgvfm@versicherungs-news-kompak
+ t.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:Jahrestagung der Aktuare (DAV und DGVFM)
+LOCATION:Maritim Hotel\, Dresden\, und online
+DESCRIPTION:Quelle: aktuar.de\, https://aktuar.de/en/events/offers/annual
+ -meeting/\nBranchenkalender: https://versicherungs-news-kompakt.de/kalen
+ der/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-gvnw-industrieversicherungstag@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:GVNW-Industrieversicherungstag
+LOCATION:Köln
+DESCRIPTION:Am Vorabend gibt es einen Networking-Abend.\nQuelle: GVNW\, h
+ ttps://www.gvnw.de/\nBranchenkalender: https://versicherungs-news-kompak
+ t.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-insurenxt@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270514
+SUMMARY:insureNXT
+LOCATION:Koelnmesse\, Köln
+DESCRIPTION:Messe und Kongress für neue Technik und Start-ups in der Ver
+ sicherung.\nQuelle: insurenxt.com\, https://www.insurenxt.com/\nBranchen
+ kalender: https://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-agenturberatung@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270604
+SUMMARY:Fachkonferenz Agenturberatung
+LOCATION:Dortmund
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sustainable-insurance-convention@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:Sustainable Insurance Convention
+LOCATION:Leipziger KUBUS
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-messekongress-kunden-und-vertriebsmanagement@versicherungs-news-
+ kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270624
+SUMMARY:Messekongress Kunden- und Vertriebsmanagement
+LOCATION:Kongresshalle am Zoo\, Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-gvnw-symposium@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:GVNW-Symposium
+LOCATION:Unterschleißheim bei München
+DESCRIPTION:Treffen der Industrie als Versicherungskunde mit Maklern und 
+ Versicherern.\nQuelle: GVNW\, https://www.gvnw.de/\nBranchenkalender: ht
+ tps://versicherungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-zukunftsmarkt-arbeitskraftabsicherung@versicherung
+ s-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270916
+SUMMARY:Fachkonferenz Zukunftsmarkt Arbeitskraftabsicherung
+LOCATION:Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-data-driven-insurance@versicherungs-news-kompakt.d
+ e
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271007
+SUMMARY:Fachkonferenz Data Driven Insurance
+LOCATION:Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-dkm-die-leitmesse-der-branche@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271021
+SUMMARY:DKM\, die Leitmesse der Branche
+LOCATION:Messe Dortmund
+DESCRIPTION:Quelle: messen.de\, https://www.messen.de/de/1214/branche/ver
+ sicherungen\nBranchenkalender: https://versicherungs-news-kompakt.de/kal
+ ender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fachkonferenz-versicherungsbetrug@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271111
+SUMMARY:Fachkonferenz Versicherungsbetrug
+LOCATION:Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-handelsblatt-insurance-summit@versicherungs-news-kompakt.de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271125
+SUMMARY:Handelsblatt Insurance Summit
+LOCATION:Handelsblatt Media Group\, Düsseldorf
+DESCRIPTION:Quelle: live.handelsblatt.com\, https://live.handelsblatt.com
+ /event/handelsblatt-insurance-summit/\nBranchenkalender: https://versich
+ erungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-messekongress-it-fuer-versicherungen@versicherungs-news-kompakt.
+ de
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271125
+SUMMARY:Messekongress IT für Versicherungen
+LOCATION:Congress Center Leipzig
+DESCRIPTION:Quelle: Versicherungsforen Leipzig\, https://www.versicherung
+ sforen.net/fachkonferenzen-kongresse\nBranchenkalender: https://versiche
+ rungs-news-kompakt.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
