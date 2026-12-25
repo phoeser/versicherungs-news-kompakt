@@ -222,3 +222,36 @@ details.vtop .vtab-wrap{border:0;border-radius:0;background:none}
 .avb-weiter h3{font-size:1rem;margin:0 0 8px}
 .avb-weiter ul{margin:0;padding-left:18px}
 .avb-weiter li{margin:4px 0}
+
+/* Schadenfall-Check */
+.kf-g .scard{margin:0}
+.sf-mein h2{margin-top:0}
+.sf-wahl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin:10px 0}
+.sf-wahl label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--mute);min-width:0}
+.sf-wahl select{font:inherit;font-size:16px;width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card2);color:var(--ink)}
+.sf-antwort h3{margin:16px 0 6px;font-size:17px}
+.sf-liste{list-style:none;padding:0;margin:0 0 12px}
+.sf-liste li{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.sf-liste small{display:block;color:var(--mute)}
+.sf-z{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:14px;background:var(--line);color:var(--ink)}
+.sf-ja .sf-z{background:#1f9d63;color:#fff}.sf-nein .sf-z{background:#d2465a;color:#fff}.sf-zusatz .sf-z{background:#b07a00;color:#fff}
+.sf-schritte li{margin:6px 0}
+.sf-marke{display:flex;flex-direction:column;gap:6px;align-items:flex-start;margin:10px 0 0}
+.sf-chip{font-size:13px;font-weight:650;padding:3px 10px;border-radius:12px;border:1px solid var(--line)}
+.sf-chip.sf-ja{border-color:#1f9d63}.sf-chip.sf-nein{border-color:#d2465a}.sf-chip.sf-zusatz{border-color:#b07a00}
+
+/* Personal-Radar */
+.pr-k{margin:0;padding:18px 20px}.pr-k h3{margin:0 0 2px;font-size:18px}.pr-k p{margin:4px 0}
+.pr-f{font-weight:650}
+.pr-art{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:999px;border:1px solid var(--line)}
+.pr-neu{border-color:#1f9d63}.pr-aufstieg{border-color:var(--teal)}.pr-geht{border-color:#d2465a}
+.pr-d{margin:22px 0 8px}.pr-d small{color:var(--mute);font-weight:400}
+.pr-filter{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.pr-filter button{background:var(--card);color:var(--ink);font:inherit;font-size:14px;min-height:36px;cursor:pointer}
+.pr-filter button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+
+/* Änderungsmelder */
+.ae-b{margin:34px 0}.ae-b h2{margin-bottom:6px}
+.ae-tab td{vertical-align:top}.ae-f{font-size:13px}
+.ae-r{white-space:nowrap;font-size:14px;font-weight:650}
+.ae-besser>span{color:#1f9d63}.ae-schlechter>span{color:#d2465a}.ae-anders>span{color:var(--mute)}

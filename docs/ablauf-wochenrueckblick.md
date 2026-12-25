@@ -46,6 +46,7 @@ Schreibt `daten/zahl-der-woche.json` (Archiv). Jeder Eintrag hat Zahl, Überschr
 ## Website eintragen (seit 18.12.2026)
 
 - Meldungen in `daten/meldungen.json` eintragen (Datum im Format 2026-12-21, wichtigste mit `"top": true`), Folge in `daten/folgen.json` (neue Nummer oben, `slug` z. B. `wochenstart-21-dezember`, Skript als `daten/skripte/folge-NN.txt` ablegen und unter `skript` verlinken).
+- Jede Personalie der Folge zusätzlich in `daten/personalien.json` eintragen, eine Zeile je Person (Felder wie bei den vorhandenen Einträgen, `ab` = Startdatum, `url` = Quelle). Daraus entsteht der Personal-Radar unter `/personalien/`.
 - Danach `node tools/build-versicherer.mjs` (oder nur `node tools/build-start.mjs`) und die erzeugten Dateien committen. `index.html` nicht mehr von Hand bearbeiten.
 - Nach dem Merge `node tools/indexnow.mjs` laufen lassen, damit Bing (und damit ChatGPT-Suche/Copilot) die neue Folge sofort kennt.
 
