@@ -1,0 +1,974 @@
+{
+ "sparte": "pferdehalter",
+ "stand": "2026-12-25",
+ "tarife": [
+  {
+   "id": "alte-leipziger-pferd-classic",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Pferdehalterhaftpflicht",
+   "tarif": "classic",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.alte-leipziger.de/-/media/druckstuecke/deklarationsvergleich/pp/701/deklarationsvergleichpferdehalterhaftpflichtpp701pdf/deklarationsvergleich-pferdehalterhaftpflicht-pp701.pdf",
+    "dokument": "Alte Leipziger Deklarationsvergleich Pferdehalterhaftpflicht pp 701.05 (04.2025), Tarife classic/comfort",
+    "stand": "2025-04",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "pferdehalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "bis zur Versicherungssumme, SB 250 €"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "Anhänger und sonstige Sachen je 5.000 €"
+    },
+    "fremdreiter": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701"
+    },
+    "reitbeteiligung": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "pruefen": true,
+     "hinweis": "Mehrbeitrag nicht genannt"
+    },
+    "schaeden_reiter": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "Ansprüche von Fremdreitern und Reitbeteiligten"
+    },
+    "hueter": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "nicht gewerbsmäßig"
+    },
+    "fohlen": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "bis 18 Monate nach Geburt"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701"
+    },
+    "turniere": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "Rennen nur nach Vereinbarung"
+    },
+    "kutsche": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "eigene und fremde Kutschen"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701"
+    },
+    "gefaelligkeit": {
+     "wert": false,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "deckungssumme": {
+     "wert": 10,
+     "fundstelle": "AL Deklarationsvergleich pp 701"
+    },
+    "mietsach_summe": {
+     "wert": 999999999,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "bis Versicherungssumme"
+    },
+    "ausland": {
+     "wert": 999,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "Europa unbegrenzt, sonst 3 Jahre"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "pruefen": true,
+     "hinweis": "SB nur für Mietsachschäden (250 €) bzw. Mietsachen (100 €)"
+    },
+    "vorsatz_dritter": {
+     "wert": false,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "haftung_angehoerige": {
+     "wert": false,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "gewerblich": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "gelegentlicher Reitunterricht mitversichert"
+    },
+    "krankheitsuebertragung": {
+     "wert": false,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "Leistungsgarantie GDV"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "mehrere_pferde": {
+     "wert": false,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "Deklarationsvergleich, AVB separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "tabellarischer Vergleich"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "alte-leipziger-pferd-comfort",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Pferdehalterhaftpflicht",
+   "tarif": "comfort",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.alte-leipziger.de/-/media/druckstuecke/deklarationsvergleich/pp/701/deklarationsvergleichpferdehalterhaftpflichtpp701pdf/deklarationsvergleich-pferdehalterhaftpflicht-pp701.pdf",
+    "dokument": "Alte Leipziger Deklarationsvergleich Pferdehalterhaftpflicht pp 701.05 (04.2025), Tarife classic/comfort",
+    "stand": "2025-04",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "pferdehalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "bis zur Versicherungssumme, SB 250 €"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "Anhänger und sonstige Sachen je 10.000 €"
+    },
+    "fremdreiter": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701"
+    },
+    "reitbeteiligung": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "pruefen": true,
+     "hinweis": "Mehrbeitrag nicht genannt"
+    },
+    "schaeden_reiter": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "Ansprüche von Fremdreitern und Reitbeteiligten"
+    },
+    "hueter": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "nicht gewerbsmäßig"
+    },
+    "fohlen": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "bis 18 Monate nach Geburt"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701"
+    },
+    "turniere": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "Rennen nur nach Vereinbarung"
+    },
+    "kutsche": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "eigene und fremde Kutschen"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701"
+    },
+    "gefaelligkeit": {
+     "wert": false,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "deckungssumme": {
+     "wert": 20,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "max. 15 Mio. € je Person"
+    },
+    "mietsach_summe": {
+     "wert": 999999999,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "bis Versicherungssumme"
+    },
+    "ausland": {
+     "wert": 999,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "Europa unbegrenzt, sonst 5 Jahre"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "pruefen": true,
+     "hinweis": "SB nur für Mietsachschäden (250 €) bzw. Mietsachen (100 €)"
+    },
+    "vorsatz_dritter": {
+     "wert": false,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "haftung_angehoerige": {
+     "wert": false,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "gewerblich": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "gelegentlicher Reitunterricht mitversichert"
+    },
+    "krankheitsuebertragung": {
+     "wert": false,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "Leistungsgarantie GDV und Best-Leistungs-Garantie"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "mehrere_pferde": {
+     "wert": false,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "Deklarationsvergleich, AVB separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "AL Deklarationsvergleich pp 701",
+     "hinweis": "tabellarischer Vergleich"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "bayerische-pferd-komfort",
+   "gesellschaft": "die-bayerische-allgemeine-versicherung",
+   "anbieter": "die Bayerische",
+   "produkt": "Tierhalterhaftpflicht Pferd",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:a7a03965-924b-4655-9ad7-ba77943289a2/B%20299352_THV2025_Pferde_Tarifvergleich_bf.pdf",
+    "dokument": "die Bayerische Tierhalterhaftpflicht Pferde THV2025, Tarifvergleich B 299352 (06.2025), Tarife Komfort/Prestige",
+    "stand": "2025-06",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "pferdehalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "Stallungen, Boxen, Reithallen, Weiden"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "Sattel, Putzzeug, Anhänger; geliehene Anhänger bis 10.000 €"
+    },
+    "fremdreiter": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "nicht gewerbsmäßige Fremd- und Gastreiter"
+    },
+    "reitbeteiligung": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "nur gegen Zuschlag"
+    },
+    "schaeden_reiter": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "hueter": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "nicht gewerbsmäßig"
+    },
+    "fohlen": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "12 Monate"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352"
+    },
+    "turniere": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "Turniere ja, unentgeltlicher Reitunterricht nein"
+    },
+    "kutsche": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "nur geliehene Kutschen bis 50.000 €"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "nicht enthalten"
+    },
+    "gefaelligkeit": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "deckungssumme": {
+     "wert": 25,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "max. 15 Mio. € je Person"
+    },
+    "mietsach_summe": {
+     "wert": 50000,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "pruefen": true,
+     "hinweis": "50.000 €, SB 250 €"
+    },
+    "ausland": {
+     "wert": 999,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "pruefen": true,
+     "hinweis": "Europa unbegrenzt, nicht weltweit"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "0, 150 oder 500 € wählbar"
+    },
+    "vorsatz_dritter": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "haftung_angehoerige": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "Familien- und Haushaltsangehörige"
+    },
+    "gewerblich": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "krankheitsuebertragung": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352"
+    },
+    "besserstellung": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "nur Warentest-Garantie"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "Vorsorgeversicherung bis zur vollen Summe"
+    },
+    "mehrere_pferde": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "Tarifvergleich, AVB separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "tabellarischer Tarifvergleich"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "bayerische-pferd-prestige",
+   "gesellschaft": "die-bayerische-allgemeine-versicherung",
+   "anbieter": "die Bayerische",
+   "produkt": "Tierhalterhaftpflicht Pferd",
+   "tarif": "Prestige",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:a7a03965-924b-4655-9ad7-ba77943289a2/B%20299352_THV2025_Pferde_Tarifvergleich_bf.pdf",
+    "dokument": "die Bayerische Tierhalterhaftpflicht Pferde THV2025, Tarifvergleich B 299352 (06.2025), Tarife Komfort/Prestige",
+    "stand": "2025-06",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "pferdehalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "pruefen": true,
+     "hinweis": "ohne gesonderte Grenze"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "Sattel, Putzzeug, Anhänger; geliehene Anhänger bis 10.000 €"
+    },
+    "fremdreiter": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "nicht gewerbsmäßige Fremd- und Gastreiter"
+    },
+    "reitbeteiligung": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "nur gegen Zuschlag"
+    },
+    "schaeden_reiter": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "hueter": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "nicht gewerbsmäßig"
+    },
+    "fohlen": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "18 Monate"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352"
+    },
+    "turniere": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "Turniere und unentgeltlicher Reitunterricht"
+    },
+    "kutsche": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "eigene und geliehene Kutschen"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "ab 500 € Schaden"
+    },
+    "gefaelligkeit": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "deckungssumme": {
+     "wert": 50,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "max. 15 Mio. € je Person"
+    },
+    "mietsach_summe": {
+     "wert": 999999999,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "pruefen": true,
+     "hinweis": "ohne Begrenzung"
+    },
+    "ausland": {
+     "wert": 999,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "Europa und weltweit"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "0, 150 oder 500 € wählbar"
+    },
+    "vorsatz_dritter": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "haftung_angehoerige": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "Familien- und Haushaltsangehörige"
+    },
+    "gewerblich": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "krankheitsuebertragung": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "Best-Leistungs- und Besitzstandsgarantie"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "Vorsorgeversicherung bis zur vollen Summe"
+    },
+    "mehrere_pferde": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "Tarifvergleich, AVB separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Bayerische Tarifvergleich B 299352",
+     "hinweis": "tabellarischer Tarifvergleich"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "uelzener-pferdehalter",
+   "gesellschaft": "uelzener-allgemeine-versicherung",
+   "anbieter": "Uelzener",
+   "produkt": "Pferdehalter-Haftpflicht",
+   "tarif": "Standard",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://mas.uelzener.de/frontend/uelzener/assets/pdf/pferd/haftpflicht/Haftpflicht_Leistung.pdf",
+    "dokument": "Uelzener Pferdehalter-Haftpflicht, Leistungsübersicht DOC-43_0325_V01",
+    "stand": "2025-03",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "pferdehalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "Stallungen, Reithallen, Weiden bis 100.000 €; Räume bis Deckungssumme"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "Pferdeanhänger bis 100.000 €"
+    },
+    "fremdreiter": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "Fremd- und Gastreiterrisiko"
+    },
+    "reitbeteiligung": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "pruefen": true,
+     "hinweis": "inkl. Regressverzicht"
+    },
+    "schaeden_reiter": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "hueter": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "nicht gewerbsmäßig"
+    },
+    "fohlen": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "bis 24. Lebensmonat beitragsfrei"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter"
+    },
+    "turniere": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "Turniere, Wander- und Distanzritte, Rennen"
+    },
+    "kutsche": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "ab 2.500 € Forderung"
+    },
+    "gefaelligkeit": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "deckungssumme": {
+     "wert": 50,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "wählbar 5, 10 oder 50 Mio. €"
+    },
+    "mietsach_summe": {
+     "wert": 100000,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "Stallungen, Reithallen, Weiden"
+    },
+    "ausland": {
+     "wert": null,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "vorübergehend, ohne USA/Kanada; Dauer nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "ohne, 150 € oder 300 € wählbar"
+    },
+    "vorsatz_dritter": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "haftung_angehoerige": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "gewerblich": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "bis 22.000 € Jahresumsatz"
+    },
+    "krankheitsuebertragung": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "Innovationsgarantie"
+    },
+    "besserstellung": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "Best-Leistung nur als Baustein gegen Mehrbeitrag"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "vorsorge": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mehrere_pferde": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "Beitrag je Pferd sinkt mit der Anzahl"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter",
+     "hinweis": "Leistungsübersicht, AVB separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Pferdehalter"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "wuerttembergische-pferdehalter",
+   "gesellschaft": "wurttembergische-versicherung",
+   "anbieter": "Württembergische",
+   "produkt": "Pferdehalter-Haftpflicht",
+   "tarif": "AVB 2026",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/haftpflicht/tierhalter_haftpflichtversicherung/3083_AVB_Pferdehalter-HV_privat.pdf",
+    "dokument": "Württembergische AVB Pferdehalter-HV privat 2026 (Formular 3083, Stand 01.06.2026) und Produktseite",
+    "stand": "2026-06",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "pferdehalter",
+   "kriterien": {
+    "mietsach_immobilie": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-6.3.1",
+     "hinweis": "Räume, Stall- und Pferdeboxen, Koppelzäune"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-6.3.2/6.3.3",
+     "hinweis": "Mietsachen; Pferdeanhänger bis 10.000 €"
+    },
+    "fremdreiter": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-6.12.2",
+     "hinweis": "nicht gewerbsmäßige Überlassung"
+    },
+    "reitbeteiligung": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-6.12.1",
+     "hinweis": "laut Produktseite ohne Mehrbeitrag"
+    },
+    "schaeden_reiter": {
+     "wert": true,
+     "fundstelle": "Produktseite",
+     "hinweis": "Ansprüche des Reiters gegen den Halter"
+    },
+    "hueter": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-2.1",
+     "hinweis": "nicht gewerbsmäßig"
+    },
+    "fohlen": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-6.10",
+     "hinweis": "bis 36 Monate beitragsfrei"
+    },
+    "deckschaden_ungewollt": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-6.8"
+    },
+    "deckschaden_gewollt": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-6.8"
+    },
+    "flurschaden": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-6.13"
+    },
+    "turniere": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-6.7.1"
+    },
+    "kutsche": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-6.11",
+     "hinweis": "Kutsch- und Planwagenfahrten"
+    },
+    "forderungsausfall": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A3"
+    },
+    "gefaelligkeit": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "deckungssumme": {
+     "wert": 50,
+     "fundstelle": "Produktseite",
+     "hinweis": "wählbar 10, 20 oder 50 Mio. €"
+    },
+    "mietsach_summe": {
+     "wert": null,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026",
+     "hinweis": "Summe laut Versicherungsschein"
+    },
+    "ausland": {
+     "wert": 999,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-6.5",
+     "hinweis": "Europa unbegrenzt, weltweit 5 Jahre"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-5.4",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "vorsatz_dritter": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "haftung_angehoerige": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-7.4",
+     "hinweis": "Angehörige im Haushalt ausgeschlossen"
+    },
+    "gewerblich": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-6.20",
+     "hinweis": "bis 25.000 € Jahreseinnahmen"
+    },
+    "krankheitsuebertragung": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-7.11",
+     "hinweis": "wenn weder Vorsatz noch grobe Fahrlässigkeit"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-6.22",
+     "hinweis": "Update-Garantie"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-6.23–6.25",
+     "hinweis": "Besserstellungs-, Markt- und Leistungsgarantie"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 C 2.2",
+     "hinweis": "nicht gelesen"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026 A1-9"
+    },
+    "mehrere_pferde": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026",
+     "hinweis": "Gemeinsame Bestimmungen separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Württ. AVB Pferdehalter-HV 2026",
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
