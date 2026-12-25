@@ -2,189 +2,1199 @@
  "beschreibung": "Bedarfsfragen für die Gesprächshilfen der Berater (avb/berater/). Je Sparte Fragen an den Kunden, jede mit den Kriterien des AVB-Checks, die sie berühren. Wird von tools/build-berater.mjs gelesen.",
  "sparten": {
   "phv": [
-   { "frage": "Wohnen Sie zur Miete, oder gehört Ihnen die Wohnung bzw. das Haus? Vermieten Sie etwas?", "warum": "Mietsachschäden, selbst genutzte und vermietete Immobilien sind je Tarif sehr unterschiedlich geregelt.", "kriterien": ["mietsachen_immobilie", "immobilie_selbstgenutzt", "vermietung", "photovoltaik"] },
-   { "frage": "Leihen oder mieten Sie öfter Dinge (Werkzeug, E-Bike, Kamera, Ferienwohnung)?", "warum": "Schäden an geliehenen beweglichen Sachen sind in vielen Basis-Tarifen nicht versichert.", "kriterien": ["mietsachen_beweglich", "mietsachen_beweglich_summe", "gefaelligkeit"] },
-   { "frage": "Leben Kinder unter 7 Jahren oder volljährige Kinder in Ausbildung im Haushalt?", "warum": "Deliktunfähige Kinder und die Mitversicherung erwachsener Kinder sind typische Lücken.", "kriterien": ["deliktunfaehige_kinder", "kinder_ausbildung"] },
-   { "frage": "Haben Sie Schlüssel vom Arbeitgeber, einer Schließanlage oder der Vermietung?", "warum": "Der Verlust fremder Schlüssel kann teuer werden und ist nicht überall versichert.", "kriterien": ["schluessel_privat", "schluessel_beruflich", "schluessel_summe"] },
-   { "frage": "Engagieren Sie sich ehrenamtlich, fliegen Sie Drohne, sind Sie länger im Ausland?", "warum": "Ehrenamt, Drohnen und Auslandsdauer trennen Basis- von Top-Tarifen.", "kriterien": ["ehrenamt", "drohnen", "ausland"] },
-   { "frage": "Wäre es für Sie wichtig, dass Ihr Versicherer einspringt, wenn jemand Sie schädigt und nicht zahlen kann?", "warum": "Die Forderungsausfalldeckung ist ein Mindeststandard im AVB-Check.", "kriterien": ["forderungsausfall", "forderungsausfall_mindestschaden"] }
+   {
+    "frage": "Wohnen Sie zur Miete, oder gehört Ihnen die Wohnung bzw. das Haus? Vermieten Sie etwas?",
+    "warum": "Mietsachschäden, selbst genutzte und vermietete Immobilien sind je Tarif sehr unterschiedlich geregelt.",
+    "kriterien": [
+     "mietsachen_immobilie",
+     "immobilie_selbstgenutzt",
+     "vermietung",
+     "photovoltaik"
+    ]
+   },
+   {
+    "frage": "Leihen oder mieten Sie öfter Dinge (Werkzeug, E-Bike, Kamera, Ferienwohnung)?",
+    "warum": "Schäden an geliehenen beweglichen Sachen sind in vielen Basis-Tarifen nicht versichert.",
+    "kriterien": [
+     "mietsachen_beweglich",
+     "mietsachen_beweglich_summe",
+     "gefaelligkeit"
+    ]
+   },
+   {
+    "frage": "Leben Kinder unter 7 Jahren oder volljährige Kinder in Ausbildung im Haushalt?",
+    "warum": "Deliktunfähige Kinder und die Mitversicherung erwachsener Kinder sind typische Lücken.",
+    "kriterien": [
+     "deliktunfaehige_kinder",
+     "kinder_ausbildung"
+    ]
+   },
+   {
+    "frage": "Haben Sie Schlüssel vom Arbeitgeber, einer Schließanlage oder der Vermietung?",
+    "warum": "Der Verlust fremder Schlüssel kann teuer werden und ist nicht überall versichert.",
+    "kriterien": [
+     "schluessel_privat",
+     "schluessel_beruflich",
+     "schluessel_summe"
+    ]
+   },
+   {
+    "frage": "Engagieren Sie sich ehrenamtlich, fliegen Sie Drohne, sind Sie länger im Ausland?",
+    "warum": "Ehrenamt, Drohnen und Auslandsdauer trennen Basis- von Top-Tarifen.",
+    "kriterien": [
+     "ehrenamt",
+     "drohnen",
+     "ausland"
+    ]
+   },
+   {
+    "frage": "Wäre es für Sie wichtig, dass Ihr Versicherer einspringt, wenn jemand Sie schädigt und nicht zahlen kann?",
+    "warum": "Die Forderungsausfalldeckung ist ein Mindeststandard im AVB-Check.",
+    "kriterien": [
+     "forderungsausfall",
+     "forderungsausfall_mindestschaden"
+    ]
+   }
   ],
   "hausrat": [
-   { "frage": "Wie teuer sind Ihre Fahrräder oder E-Bikes, und wo stehen sie nachts?", "warum": "Fahrraddiebstahl, Entschädigungsgrenze und Nachtzeitklausel unterscheiden sich stark.", "kriterien": ["fahrrad", "fahrrad_summe", "fahrrad_nachtzeit"] },
-   { "frage": "Haben Sie Schmuck, Uhren, Bargeld oder Kunst im Haus?", "warum": "Wertsachen und Bargeld sind nur bis zu Grenzen versichert.", "kriterien": ["wertsachen", "bargeld"] },
-   { "frage": "Wohnen Sie in einer Gegend mit Starkregen- oder Hochwassergefahr? Wohnen Sie im Erdgeschoss oder Keller?", "warum": "Elementarschäden sind oft nur über einen Zusatzbaustein versichert.", "kriterien": ["elementar"] },
-   { "frage": "Erledigen Sie Bankgeschäfte und Einkäufe online?", "warum": "Phishing und Kartenmissbrauch sind neue Risiken, die nicht alle Tarife abdecken.", "kriterien": ["phishing", "kartenmissbrauch"] },
-   { "frage": "Was soll passieren, wenn mal etwas aus Unachtsamkeit passiert, z. B. die Kerze brennt unbeaufsichtigt?", "warum": "Der Verzicht auf Kürzung bei grober Fahrlässigkeit ist Mindeststandard.", "kriterien": ["grobe_fahrlaessigkeit", "unterversicherungsverzicht"] }
+   {
+    "frage": "Wie teuer sind Ihre Fahrräder oder E-Bikes, und wo stehen sie nachts?",
+    "warum": "Fahrraddiebstahl, Entschädigungsgrenze und Nachtzeitklausel unterscheiden sich stark.",
+    "kriterien": [
+     "fahrrad",
+     "fahrrad_summe",
+     "fahrrad_nachtzeit"
+    ]
+   },
+   {
+    "frage": "Haben Sie Schmuck, Uhren, Bargeld oder Kunst im Haus?",
+    "warum": "Wertsachen und Bargeld sind nur bis zu Grenzen versichert.",
+    "kriterien": [
+     "wertsachen",
+     "bargeld"
+    ]
+   },
+   {
+    "frage": "Wohnen Sie in einer Gegend mit Starkregen- oder Hochwassergefahr? Wohnen Sie im Erdgeschoss oder Keller?",
+    "warum": "Elementarschäden sind oft nur über einen Zusatzbaustein versichert.",
+    "kriterien": [
+     "elementar"
+    ]
+   },
+   {
+    "frage": "Erledigen Sie Bankgeschäfte und Einkäufe online?",
+    "warum": "Phishing und Kartenmissbrauch sind neue Risiken, die nicht alle Tarife abdecken.",
+    "kriterien": [
+     "phishing",
+     "kartenmissbrauch"
+    ]
+   },
+   {
+    "frage": "Was soll passieren, wenn mal etwas aus Unachtsamkeit passiert, z. B. die Kerze brennt unbeaufsichtigt?",
+    "warum": "Der Verzicht auf Kürzung bei grober Fahrlässigkeit ist Mindeststandard.",
+    "kriterien": [
+     "grobe_fahrlaessigkeit",
+     "unterversicherungsverzicht"
+    ]
+   }
   ],
   "wohngebaeude": [
-   { "frage": "Haben Sie eine Photovoltaikanlage, Wärmepumpe oder Wallbox?", "warum": "Moderne Haustechnik ist nicht in jedem Tarif ohne Zusatzbaustein versichert.", "kriterien": ["photovoltaik", "waermepumpe", "ueberspannung"] },
-   { "frage": "Gibt es Garage, Carport, Gartenhaus oder lange Leitungen auf dem Grundstück?", "warum": "Nebengebäude und Ableitungsrohre außerhalb des Gebäudes sind häufige Streitpunkte.", "kriterien": ["nebengebaeude", "ableitungsrohre", "ableitungsrohre_summe", "rohre_ausserhalb"] },
-   { "frage": "Vermieten Sie das Haus oder einen Teil davon?", "warum": "Die Dauer des Mietausfalls entscheidet, wie lange Einnahmen gesichert sind.", "kriterien": ["mietausfall"] },
-   { "frage": "Wie hoch schätzen Sie das Risiko durch Starkregen, Hochwasser oder Rückstau?", "warum": "Elementarschäden sind meist ein Zusatzbaustein.", "kriterien": ["elementar"] },
-   { "frage": "Wie wurde die Versicherungssumme ermittelt (Wert 1914, Wohnfläche)?", "warum": "Unterversicherungsverzicht und grobe Fahrlässigkeit schützen vor Kürzungen.", "kriterien": ["unterversicherungsverzicht", "grobe_fahrlaessigkeit"] }
+   {
+    "frage": "Haben Sie eine Photovoltaikanlage, Wärmepumpe oder Wallbox?",
+    "warum": "Moderne Haustechnik ist nicht in jedem Tarif ohne Zusatzbaustein versichert.",
+    "kriterien": [
+     "photovoltaik",
+     "waermepumpe",
+     "ueberspannung"
+    ]
+   },
+   {
+    "frage": "Gibt es Garage, Carport, Gartenhaus oder lange Leitungen auf dem Grundstück?",
+    "warum": "Nebengebäude und Ableitungsrohre außerhalb des Gebäudes sind häufige Streitpunkte.",
+    "kriterien": [
+     "nebengebaeude",
+     "ableitungsrohre",
+     "ableitungsrohre_summe",
+     "rohre_ausserhalb"
+    ]
+   },
+   {
+    "frage": "Vermieten Sie das Haus oder einen Teil davon?",
+    "warum": "Die Dauer des Mietausfalls entscheidet, wie lange Einnahmen gesichert sind.",
+    "kriterien": [
+     "mietausfall"
+    ]
+   },
+   {
+    "frage": "Wie hoch schätzen Sie das Risiko durch Starkregen, Hochwasser oder Rückstau?",
+    "warum": "Elementarschäden sind meist ein Zusatzbaustein.",
+    "kriterien": [
+     "elementar"
+    ]
+   },
+   {
+    "frage": "Wie wurde die Versicherungssumme ermittelt (Wert 1914, Wohnfläche)?",
+    "warum": "Unterversicherungsverzicht und grobe Fahrlässigkeit schützen vor Kürzungen.",
+    "kriterien": [
+     "unterversicherungsverzicht",
+     "grobe_fahrlaessigkeit"
+    ]
+   }
   ],
   "unfall": [
-   { "frage": "Haben Sie Vorerkrankungen oder Verschleiß (Rücken, Gelenke)?", "warum": "Wie stark Mitwirkung von Krankheiten abgezogen wird, ist der Mindeststandard der Sparte.", "kriterien": ["mitwirkung", "bandscheibe", "kraftanstrengung"] },
-   { "frage": "Sind Sie viel in der Natur, beim Sport oder in den Bergen unterwegs?", "warum": "Zeckenbiss, Bergungskosten und Luftsport sind je Tarif sehr unterschiedlich.", "kriterien": ["zecken", "bergungskosten", "luftsport"] },
-   { "frage": "Was soll schon bei leichten bleibenden Schäden passieren?", "warum": "Ab welchem Invaliditätsgrad gezahlt wird und die Gliedertaxe bestimmen die Leistung.", "kriterien": ["leistung_ab_grad", "gliedertaxe_hand", "gliedertaxe_auge"] },
-   { "frage": "Nehmen Sie Medikamente, oder hatten Sie schon Schwindel oder Ohnmacht?", "warum": "Unfälle durch Bewusstseinsstörungen sind in vielen Tarifen ausgeschlossen.", "kriterien": ["bewusstsein", "herzinfarkt"] },
-   { "frage": "Wie schnell muss eine Invalidität eintreten und gemeldet sein?", "warum": "Kurze Fristen sind ein häufiger Grund für abgelehnte Leistungen.", "kriterien": ["invaliditaet_eintritt", "invaliditaet_feststellung"] }
+   {
+    "frage": "Haben Sie Vorerkrankungen oder Verschleiß (Rücken, Gelenke)?",
+    "warum": "Wie stark Mitwirkung von Krankheiten abgezogen wird, ist der Mindeststandard der Sparte.",
+    "kriterien": [
+     "mitwirkung",
+     "bandscheibe",
+     "kraftanstrengung"
+    ]
+   },
+   {
+    "frage": "Sind Sie viel in der Natur, beim Sport oder in den Bergen unterwegs?",
+    "warum": "Zeckenbiss, Bergungskosten und Luftsport sind je Tarif sehr unterschiedlich.",
+    "kriterien": [
+     "zecken",
+     "bergungskosten",
+     "luftsport"
+    ]
+   },
+   {
+    "frage": "Was soll schon bei leichten bleibenden Schäden passieren?",
+    "warum": "Ab welchem Invaliditätsgrad gezahlt wird und die Gliedertaxe bestimmen die Leistung.",
+    "kriterien": [
+     "leistung_ab_grad",
+     "gliedertaxe_hand",
+     "gliedertaxe_auge"
+    ]
+   },
+   {
+    "frage": "Nehmen Sie Medikamente, oder hatten Sie schon Schwindel oder Ohnmacht?",
+    "warum": "Unfälle durch Bewusstseinsstörungen sind in vielen Tarifen ausgeschlossen.",
+    "kriterien": [
+     "bewusstsein",
+     "herzinfarkt"
+    ]
+   },
+   {
+    "frage": "Wie schnell muss eine Invalidität eintreten und gemeldet sein?",
+    "warum": "Kurze Fristen sind ein häufiger Grund für abgelehnte Leistungen.",
+    "kriterien": [
+     "invaliditaet_eintritt",
+     "invaliditaet_feststellung"
+    ]
+   }
   ],
   "rechtsschutz": [
-   { "frage": "Sind Sie angestellt, selbstständig oder im Ruhestand?", "warum": "Arbeitsrecht und Aufhebungsvertrag sind für Angestellte der Kern des Schutzes.", "kriterien": ["arbeitsrecht", "aufhebungsvertrag"] },
-   { "frage": "Gibt es gerade schon Streit oder absehbaren Ärger?", "warum": "Wartezeit und Vorvertraglichkeit entscheiden, ob ein Fall gedeckt ist.", "kriterien": ["wartezeit", "vorvertraglich", "wartezeit_verzicht"] },
-   { "frage": "Haben Sie mit Behörden, Rentenversicherung oder Krankenkasse zu tun?", "warum": "Sozialrecht schon im Widerspruchsverfahren und Verwaltungsrecht fehlen oft.", "kriterien": ["sozialrecht_widerspruch", "verwaltungsrecht", "steuerrecht_vorgericht"] },
-   { "frage": "Wie viel Selbstbeteiligung möchten Sie tragen?", "warum": "Selbstbeteiligung und Rückstufung nach Schadenfreiheit beeinflussen den Nutzen.", "kriterien": ["selbstbeteiligung", "sb_rueckstufung"] },
-   { "frage": "Planen Sie zu bauen, oder haben Sie Geldanlagen?", "warum": "Baurisiko und Kapitalanlage sind meist ausgeschlossen, Top-Tarife öffnen sie teilweise.", "kriterien": ["baurisiko", "kapitalanlage"] }
+   {
+    "frage": "Sind Sie angestellt, selbstständig oder im Ruhestand?",
+    "warum": "Arbeitsrecht und Aufhebungsvertrag sind für Angestellte der Kern des Schutzes.",
+    "kriterien": [
+     "arbeitsrecht",
+     "aufhebungsvertrag"
+    ]
+   },
+   {
+    "frage": "Gibt es gerade schon Streit oder absehbaren Ärger?",
+    "warum": "Wartezeit und Vorvertraglichkeit entscheiden, ob ein Fall gedeckt ist.",
+    "kriterien": [
+     "wartezeit",
+     "vorvertraglich",
+     "wartezeit_verzicht"
+    ]
+   },
+   {
+    "frage": "Haben Sie mit Behörden, Rentenversicherung oder Krankenkasse zu tun?",
+    "warum": "Sozialrecht schon im Widerspruchsverfahren und Verwaltungsrecht fehlen oft.",
+    "kriterien": [
+     "sozialrecht_widerspruch",
+     "verwaltungsrecht",
+     "steuerrecht_vorgericht"
+    ]
+   },
+   {
+    "frage": "Wie viel Selbstbeteiligung möchten Sie tragen?",
+    "warum": "Selbstbeteiligung und Rückstufung nach Schadenfreiheit beeinflussen den Nutzen.",
+    "kriterien": [
+     "selbstbeteiligung",
+     "sb_rueckstufung"
+    ]
+   },
+   {
+    "frage": "Planen Sie zu bauen, oder haben Sie Geldanlagen?",
+    "warum": "Baurisiko und Kapitalanlage sind meist ausgeschlossen, Top-Tarife öffnen sie teilweise.",
+    "kriterien": [
+     "baurisiko",
+     "kapitalanlage"
+    ]
+   }
   ],
   "tierhalter": [
-   { "frage": "Passt manchmal jemand anderes auf den Hund auf (Familie, Freunde, Gassigeher)?", "warum": "Fremdhüter sind nicht überall mitversichert.", "kriterien": ["fremdhueter"] },
-   { "frage": "Nehmen Sie den Hund mit in Ferienwohnung, Hotel oder Mietwohnung?", "warum": "Mietsachschäden durch den Hund sind ein großer Unterschied zwischen Tarifen.", "kriterien": ["mietsach_immobilie", "mietsach_summe", "mietsach_beweglich"] },
-   { "frage": "Läuft der Hund auch ohne Leine, oder machen Sie Hundesport?", "warum": "Leinenzwang-Verstöße und Hundesport sind teils ausgeschlossen.", "kriterien": ["leinenzwang", "hundesport"] },
-   { "frage": "Ist Ihre Hündin unkastriert, oder planen Sie Welpen?", "warum": "Welpen und Deckschäden sind je Tarif unterschiedlich geregelt.", "kriterien": ["welpen", "deckschaden_ungewollt", "deckschaden_gewollt"] }
+   {
+    "frage": "Passt manchmal jemand anderes auf den Hund auf (Familie, Freunde, Gassigeher)?",
+    "warum": "Fremdhüter sind nicht überall mitversichert.",
+    "kriterien": [
+     "fremdhueter"
+    ]
+   },
+   {
+    "frage": "Nehmen Sie den Hund mit in Ferienwohnung, Hotel oder Mietwohnung?",
+    "warum": "Mietsachschäden durch den Hund sind ein großer Unterschied zwischen Tarifen.",
+    "kriterien": [
+     "mietsach_immobilie",
+     "mietsach_summe",
+     "mietsach_beweglich"
+    ]
+   },
+   {
+    "frage": "Läuft der Hund auch ohne Leine, oder machen Sie Hundesport?",
+    "warum": "Leinenzwang-Verstöße und Hundesport sind teils ausgeschlossen.",
+    "kriterien": [
+     "leinenzwang",
+     "hundesport"
+    ]
+   },
+   {
+    "frage": "Ist Ihre Hündin unkastriert, oder planen Sie Welpen?",
+    "warum": "Welpen und Deckschäden sind je Tarif unterschiedlich geregelt.",
+    "kriterien": [
+     "welpen",
+     "deckschaden_ungewollt",
+     "deckschaden_gewollt"
+    ]
+   }
   ],
   "kfz": [
-   { "frage": "Wie neu ist das Fahrzeug, ist es geleast oder finanziert?", "warum": "Neupreisentschädigung und GAP-Deckung entscheiden bei Totalschaden über tausende Euro.", "kriterien": ["neuwert", "kaufpreis", "gap"] },
-   { "frage": "Fahren Sie viel über Land oder parken draußen (Wild, Marder)?", "warum": "Tierkollision mit Tieren aller Art und Marderfolgeschäden sind nicht überall drin.", "kriterien": ["tierkollision", "marder"] },
-   { "frage": "Ist es ein E-Auto oder Hybrid?", "warum": "Akku-Schäden, Ladekabel und Wallbox sind neue Leistungsbausteine.", "kriterien": ["akku_allgefahren", "ladekabel_wallbox", "kurzschluss_folge"] },
-   { "frage": "Fahren Sie ins Ausland oder mieten dort Autos?", "warum": "Mallorca-Police und Auslandsschadenschutz helfen bei Unfällen im Ausland.", "kriterien": ["mallorca", "auslandsschadenschutz"] },
-   { "frage": "Was soll gelten, wenn Ihnen beim Fahren ein grober Fehler passiert (z. B. Rotlicht)?", "warum": "Der Verzicht auf den Einwand grober Fahrlässigkeit ist Mindeststandard.", "kriterien": ["grobe_fahrlaessigkeit", "fahrerschutz"] }
+   {
+    "frage": "Wie neu ist das Fahrzeug, ist es geleast oder finanziert?",
+    "warum": "Neupreisentschädigung und GAP-Deckung entscheiden bei Totalschaden über tausende Euro.",
+    "kriterien": [
+     "neuwert",
+     "kaufpreis",
+     "gap"
+    ]
+   },
+   {
+    "frage": "Fahren Sie viel über Land oder parken draußen (Wild, Marder)?",
+    "warum": "Tierkollision mit Tieren aller Art und Marderfolgeschäden sind nicht überall drin.",
+    "kriterien": [
+     "tierkollision",
+     "marder"
+    ]
+   },
+   {
+    "frage": "Ist es ein E-Auto oder Hybrid?",
+    "warum": "Akku-Schäden, Ladekabel und Wallbox sind neue Leistungsbausteine.",
+    "kriterien": [
+     "akku_allgefahren",
+     "ladekabel_wallbox",
+     "kurzschluss_folge"
+    ]
+   },
+   {
+    "frage": "Fahren Sie ins Ausland oder mieten dort Autos?",
+    "warum": "Mallorca-Police und Auslandsschadenschutz helfen bei Unfällen im Ausland.",
+    "kriterien": [
+     "mallorca",
+     "auslandsschadenschutz"
+    ]
+   },
+   {
+    "frage": "Was soll gelten, wenn Ihnen beim Fahren ein grober Fehler passiert (z. B. Rotlicht)?",
+    "warum": "Der Verzicht auf den Einwand grober Fahrlässigkeit ist Mindeststandard.",
+    "kriterien": [
+     "grobe_fahrlaessigkeit",
+     "fahrerschutz"
+    ]
+   }
   ],
   "sterbegeld": [
-   { "frage": "Wie alt sind Sie, und wie ist Ihr Gesundheitszustand?", "warum": "Eintrittsalter, Gesundheitsfragen und Wartezeit bestimmen, ob und wann voll geleistet wird.", "kriterien": ["eintrittsalter", "ohne_gesundheitsfragen", "wartezeit", "staffel_wartezeit"] },
-   { "frage": "Welche Summe brauchen Ihre Angehörigen für die Bestattung?", "warum": "Höchstsumme und Unfall-Sofortschutz sind je Tarif unterschiedlich.", "kriterien": ["versicherungssumme", "unfall_sofort", "unfall_doppelt"] },
-   { "frage": "Bis wann möchten Sie Beiträge zahlen?", "warum": "Lebenslange Beitragszahlung kann teurer werden als die Leistung.", "kriterien": ["beitragsende_alter"] },
-   { "frage": "Soll das Geld direkt an einen Bestatter gehen, und wünschen Sie Hilfe bei der Organisation?", "warum": "Abtretung an den Bestatter und Bestattungsservice entlasten die Familie.", "kriterien": ["abtretung_bestatter", "bestattungsservice", "ueberfuehrung"] }
+   {
+    "frage": "Wie alt sind Sie, und wie ist Ihr Gesundheitszustand?",
+    "warum": "Eintrittsalter, Gesundheitsfragen und Wartezeit bestimmen, ob und wann voll geleistet wird.",
+    "kriterien": [
+     "eintrittsalter",
+     "ohne_gesundheitsfragen",
+     "wartezeit",
+     "staffel_wartezeit"
+    ]
+   },
+   {
+    "frage": "Welche Summe brauchen Ihre Angehörigen für die Bestattung?",
+    "warum": "Höchstsumme und Unfall-Sofortschutz sind je Tarif unterschiedlich.",
+    "kriterien": [
+     "versicherungssumme",
+     "unfall_sofort",
+     "unfall_doppelt"
+    ]
+   },
+   {
+    "frage": "Bis wann möchten Sie Beiträge zahlen?",
+    "warum": "Lebenslange Beitragszahlung kann teurer werden als die Leistung.",
+    "kriterien": [
+     "beitragsende_alter"
+    ]
+   },
+   {
+    "frage": "Soll das Geld direkt an einen Bestatter gehen, und wünschen Sie Hilfe bei der Organisation?",
+    "warum": "Abtretung an den Bestatter und Bestattungsservice entlasten die Familie.",
+    "kriterien": [
+     "abtretung_bestatter",
+     "bestattungsservice",
+     "ueberfuehrung"
+    ]
+   }
   ],
   "risikoleben": [
-   { "frage": "Wen soll die Versicherung absichern: Familie, Partner, einen Kredit?", "warum": "Fallende Summe und verbundene Leben passen zur Kreditabsicherung.", "kriterien": ["summe_fallend_waehlbar", "verbundene_leben"] },
-   { "frage": "Planen Sie Heirat, Kinder oder einen Immobilienkauf?", "warum": "Nachversicherung ohne Gesundheitsprüfung hält den Schutz passend.", "kriterien": ["nachversicherung_ereignis", "nachversicherung_summe", "nachversicherung_ohne_anlass"] },
-   { "frage": "Wie lange soll der Schutz laufen? Könnte er später länger nötig sein?", "warum": "Verlängerung ohne Gesundheitsprüfung und Endalter sichern Flexibilität.", "kriterien": ["verlaengerung_ohne_gp", "endalter", "umtausch"] },
-   { "frage": "Rauchen Sie, oder haben Sie in den letzten 12 Monaten aufgehört?", "warum": "Raucher-Umstellung senkt später den Beitrag.", "kriterien": ["raucher_umstellung"] }
+   {
+    "frage": "Wen soll die Versicherung absichern: Familie, Partner, einen Kredit?",
+    "warum": "Fallende Summe und verbundene Leben passen zur Kreditabsicherung.",
+    "kriterien": [
+     "summe_fallend_waehlbar",
+     "verbundene_leben"
+    ]
+   },
+   {
+    "frage": "Planen Sie Heirat, Kinder oder einen Immobilienkauf?",
+    "warum": "Nachversicherung ohne Gesundheitsprüfung hält den Schutz passend.",
+    "kriterien": [
+     "nachversicherung_ereignis",
+     "nachversicherung_summe",
+     "nachversicherung_ohne_anlass"
+    ]
+   },
+   {
+    "frage": "Wie lange soll der Schutz laufen? Könnte er später länger nötig sein?",
+    "warum": "Verlängerung ohne Gesundheitsprüfung und Endalter sichern Flexibilität.",
+    "kriterien": [
+     "verlaengerung_ohne_gp",
+     "endalter",
+     "umtausch"
+    ]
+   },
+   {
+    "frage": "Rauchen Sie, oder haben Sie in den letzten 12 Monaten aufgehört?",
+    "warum": "Raucher-Umstellung senkt später den Beitrag.",
+    "kriterien": [
+     "raucher_umstellung"
+    ]
+   }
   ],
   "bu": [
-   { "frage": "Was machen Sie beruflich, und wie sicher ist Ihr Beruf in zehn Jahren?", "warum": "Verzicht auf abstrakte Verweisung ist Mindeststandard; Umorganisation zählt bei Selbstständigen.", "kriterien": ["verzicht_abstrakte_verweisung", "umorganisation_ma", "ausscheiden_beruf"] },
-   { "frage": "Wie lange könnten Sie ohne Einkommen auskommen?", "warum": "Prognose 6 Monate, AU-Klausel und rückwirkende Leistung bestimmen, wie schnell Geld kommt.", "kriterien": ["prognose_6_monate", "au_klausel", "rueckwirkend"] },
-   { "frage": "Erwarten Sie Gehaltssprünge, Heirat, Kinder oder Selbstständigkeit?", "warum": "Nachversicherungsgarantien erhöhen die Rente ohne Gesundheitsprüfung.", "kriterien": ["nachversicherung_ereignis", "nachversicherung_ohne_anlass", "nachversicherung_rente"] },
-   { "frage": "Bis zu welchem Alter möchten Sie abgesichert sein?", "warum": "Endalter und Leistungsdynamik entscheiden über die Höhe im Ernstfall.", "kriterien": ["endalter", "leistungsdynamik"] },
-   { "frage": "Was passiert, wenn der Versicherer im Leistungsfall länger prüft?", "warum": "Stundung, Entscheidungsfrist und Befristung des Anerkenntnisses schützen in der Prüfung.", "kriterien": ["stundung_pruefung", "entscheidung_frist", "befristung_anerkenntnis"] }
+   {
+    "frage": "Was machen Sie beruflich, und wie sicher ist Ihr Beruf in zehn Jahren?",
+    "warum": "Verzicht auf abstrakte Verweisung ist Mindeststandard; Umorganisation zählt bei Selbstständigen.",
+    "kriterien": [
+     "verzicht_abstrakte_verweisung",
+     "umorganisation_ma",
+     "ausscheiden_beruf"
+    ]
+   },
+   {
+    "frage": "Wie lange könnten Sie ohne Einkommen auskommen?",
+    "warum": "Prognose 6 Monate, AU-Klausel und rückwirkende Leistung bestimmen, wie schnell Geld kommt.",
+    "kriterien": [
+     "prognose_6_monate",
+     "au_klausel",
+     "rueckwirkend"
+    ]
+   },
+   {
+    "frage": "Erwarten Sie Gehaltssprünge, Heirat, Kinder oder Selbstständigkeit?",
+    "warum": "Nachversicherungsgarantien erhöhen die Rente ohne Gesundheitsprüfung.",
+    "kriterien": [
+     "nachversicherung_ereignis",
+     "nachversicherung_ohne_anlass",
+     "nachversicherung_rente"
+    ]
+   },
+   {
+    "frage": "Bis zu welchem Alter möchten Sie abgesichert sein?",
+    "warum": "Endalter und Leistungsdynamik entscheiden über die Höhe im Ernstfall.",
+    "kriterien": [
+     "endalter",
+     "leistungsdynamik"
+    ]
+   },
+   {
+    "frage": "Was passiert, wenn der Versicherer im Leistungsfall länger prüft?",
+    "warum": "Stundung, Entscheidungsfrist und Befristung des Anerkenntnisses schützen in der Prüfung.",
+    "kriterien": [
+     "stundung_pruefung",
+     "entscheidung_frist",
+     "befristung_anerkenntnis"
+    ]
+   }
   ],
   "zahn": [
-   { "frage": "Steht bei Ihnen schon eine Behandlung an, oder fehlen Zähne?", "warum": "Laufende Behandlungen und fehlende Zähne sind meist ausgeschlossen.", "kriterien": ["fehlende_zaehne", "laufende_behandlung_info", "wartezeit"] },
-   { "frage": "Möchten Sie bei Zahnersatz Implantate und hochwertige Lösungen?", "warum": "Erstattungsquote und Implantate sind der Kern des Tarifs.", "kriterien": ["ersatz_quote", "implantate", "inlays"] },
-   { "frage": "Wie wichtig sind Ihnen Zahnreinigung und Füllungen?", "warum": "Prophylaxe und Zahnbehandlung zahlen sich jedes Jahr aus.", "kriterien": ["prophylaxe", "prophylaxe_betrag", "zahnbehandlung", "behandlung_quote"] },
-   { "frage": "Wie viel Leistung brauchen Sie in den ersten Jahren?", "warum": "Die Anfangsbegrenzung (Zahnstaffel) deckelt die Leistung am Anfang.", "kriterien": ["anfangsbegrenzung", "unfall_ohne_grenze"] },
-   { "frage": "Haben Ihre Kinder eine Zahnspange vor sich?", "warum": "Kieferorthopädie für Kinder ist nicht in jedem Tarif enthalten.", "kriterien": ["kfo_kinder"] }
+   {
+    "frage": "Steht bei Ihnen schon eine Behandlung an, oder fehlen Zähne?",
+    "warum": "Laufende Behandlungen und fehlende Zähne sind meist ausgeschlossen.",
+    "kriterien": [
+     "fehlende_zaehne",
+     "laufende_behandlung_info",
+     "wartezeit"
+    ]
+   },
+   {
+    "frage": "Möchten Sie bei Zahnersatz Implantate und hochwertige Lösungen?",
+    "warum": "Erstattungsquote und Implantate sind der Kern des Tarifs.",
+    "kriterien": [
+     "ersatz_quote",
+     "implantate",
+     "inlays"
+    ]
+   },
+   {
+    "frage": "Wie wichtig sind Ihnen Zahnreinigung und Füllungen?",
+    "warum": "Prophylaxe und Zahnbehandlung zahlen sich jedes Jahr aus.",
+    "kriterien": [
+     "prophylaxe",
+     "prophylaxe_betrag",
+     "zahnbehandlung",
+     "behandlung_quote"
+    ]
+   },
+   {
+    "frage": "Wie viel Leistung brauchen Sie in den ersten Jahren?",
+    "warum": "Die Anfangsbegrenzung (Zahnstaffel) deckelt die Leistung am Anfang.",
+    "kriterien": [
+     "anfangsbegrenzung",
+     "unfall_ohne_grenze"
+    ]
+   },
+   {
+    "frage": "Haben Ihre Kinder eine Zahnspange vor sich?",
+    "warum": "Kieferorthopädie für Kinder ist nicht in jedem Tarif enthalten.",
+    "kriterien": [
+     "kfo_kinder"
+    ]
+   }
   ],
   "stationaer": [
-   { "frage": "Was ist Ihnen im Krankenhaus am wichtigsten: Einbettzimmer, Chefarzt oder freie Klinikwahl?", "warum": "Unterbringung, Chefarzt und freie Krankenhauswahl sind die Hauptleistungen.", "kriterien": ["zimmer", "chefarzt", "freie_krankenhauswahl", "privatklinik"] },
-   { "frage": "Sollen auch Rechnungen über dem Höchstsatz der Gebührenordnung bezahlt werden?", "warum": "Spezialisten rechnen oft über 3,5-fach ab.", "kriterien": ["ueber_hoechstsatz", "erstattung_quote", "ohne_jahreshoechstbetrag"] },
-   { "frage": "Soll der Beitrag im Alter stabil bleiben?", "warum": "Alterungsrückstellungen verhindern Sprünge mit dem Alter.", "kriterien": ["altersrueckstellungen", "kuendigungsverzicht"] },
-   { "frage": "Ist bald ein Klinikaufenthalt geplant?", "warum": "Wartezeiten und Sonderausschlüsse gelten auch hier.", "kriterien": ["wartezeit", "unfall_ohne_wartezeit", "keine_sonderausschluesse"] }
+   {
+    "frage": "Was ist Ihnen im Krankenhaus am wichtigsten: Einbettzimmer, Chefarzt oder freie Klinikwahl?",
+    "warum": "Unterbringung, Chefarzt und freie Krankenhauswahl sind die Hauptleistungen.",
+    "kriterien": [
+     "zimmer",
+     "chefarzt",
+     "freie_krankenhauswahl",
+     "privatklinik"
+    ]
+   },
+   {
+    "frage": "Sollen auch Rechnungen über dem Höchstsatz der Gebührenordnung bezahlt werden?",
+    "warum": "Spezialisten rechnen oft über 3,5-fach ab.",
+    "kriterien": [
+     "ueber_hoechstsatz",
+     "erstattung_quote",
+     "ohne_jahreshoechstbetrag"
+    ]
+   },
+   {
+    "frage": "Soll der Beitrag im Alter stabil bleiben?",
+    "warum": "Alterungsrückstellungen verhindern Sprünge mit dem Alter.",
+    "kriterien": [
+     "altersrueckstellungen",
+     "kuendigungsverzicht"
+    ]
+   },
+   {
+    "frage": "Ist bald ein Klinikaufenthalt geplant?",
+    "warum": "Wartezeiten und Sonderausschlüsse gelten auch hier.",
+    "kriterien": [
+     "wartezeit",
+     "unfall_ohne_wartezeit",
+     "keine_sonderausschluesse"
+    ]
+   }
   ],
   "ambulant": [
-   { "frage": "Gehen Sie zum Heilpraktiker oder zur Osteopathie?", "warum": "Heilpraktiker-Höchstbeträge und Quoten unterscheiden sich stark.", "kriterien": ["heilpraktiker", "heilpraktiker_betrag", "heilpraktiker_quote", "osteopathie"] },
-   { "frage": "Tragen Sie Brille oder Kontaktlinsen, denken Sie über Augenlasern nach?", "warum": "Sehhilfen und LASIK sind häufige Abschlussgründe.", "kriterien": ["sehhilfen", "sehhilfe_betrag", "lasik", "lasik_betrag"] },
-   { "frage": "Welche Vorsorge und Impfungen nutzen Sie über die Kasse hinaus?", "warum": "Vorsorge und Reiseimpfungen sind nicht überall drin.", "kriterien": ["vorsorge", "vorsorge_betrag", "impfungen"] },
-   { "frage": "Reisen Sie ins Ausland?", "warum": "Manche Tarife enthalten bereits eine Auslandsreise-Krankenversicherung.", "kriterien": ["auslandsreise"] }
+   {
+    "frage": "Gehen Sie zum Heilpraktiker oder zur Osteopathie?",
+    "warum": "Heilpraktiker-Höchstbeträge und Quoten unterscheiden sich stark.",
+    "kriterien": [
+     "heilpraktiker",
+     "heilpraktiker_betrag",
+     "heilpraktiker_quote",
+     "osteopathie"
+    ]
+   },
+   {
+    "frage": "Tragen Sie Brille oder Kontaktlinsen, denken Sie über Augenlasern nach?",
+    "warum": "Sehhilfen und LASIK sind häufige Abschlussgründe.",
+    "kriterien": [
+     "sehhilfen",
+     "sehhilfe_betrag",
+     "lasik",
+     "lasik_betrag"
+    ]
+   },
+   {
+    "frage": "Welche Vorsorge und Impfungen nutzen Sie über die Kasse hinaus?",
+    "warum": "Vorsorge und Reiseimpfungen sind nicht überall drin.",
+    "kriterien": [
+     "vorsorge",
+     "vorsorge_betrag",
+     "impfungen"
+    ]
+   },
+   {
+    "frage": "Reisen Sie ins Ausland?",
+    "warum": "Manche Tarife enthalten bereits eine Auslandsreise-Krankenversicherung.",
+    "kriterien": [
+     "auslandsreise"
+    ]
+   }
   ],
   "kranken": [
-   { "frage": "Wie wichtig ist Ihnen freie Arztwahl ohne Hausarzt-Pflicht?", "warum": "Primärarzttarife kürzen bei direktem Facharztbesuch.", "kriterien": ["ohne_primaerarzt", "ambulant_quote", "ueber_hoechstsatz"] },
-   { "frage": "Was erwarten Sie bei Zahnersatz und Zahnbehandlung?", "warum": "Zahnquoten und Zahnstaffel sind große Unterschiede in der PKV.", "kriterien": ["zahnersatz_quote", "zahnbehandlung_quote", "zahnstaffel"] },
-   { "frage": "Gab es psychische Belastungen oder brauchen Sie Hilfsmittel?", "warum": "Begrenzte Psychotherapie und geschlossene Hilfsmittelkataloge sind typische Lücken.", "kriterien": ["psychotherapie_unbegrenzt", "hilfsmittel_offen"] },
-   { "frage": "Wie viel Selbstbehalt möchten Sie tragen, und wie wichtig ist Beitragsstabilität im Alter?", "warum": "Selbstbehalt, Beitragsentlastung und Optionsrecht steuern die Kosten.", "kriterien": ["selbstbehalt", "beitragsentlastung", "optionsrecht"] },
-   { "frage": "Welche Leistung möchten Sie im Krankenhaus?", "warum": "Unterbringung und Chefarzt sind in Einsteigertarifen oft nicht enthalten.", "kriterien": ["zimmer", "chefarzt"] }
+   {
+    "frage": "Wie wichtig ist Ihnen freie Arztwahl ohne Hausarzt-Pflicht?",
+    "warum": "Primärarzttarife kürzen bei direktem Facharztbesuch.",
+    "kriterien": [
+     "ohne_primaerarzt",
+     "ambulant_quote",
+     "ueber_hoechstsatz"
+    ]
+   },
+   {
+    "frage": "Was erwarten Sie bei Zahnersatz und Zahnbehandlung?",
+    "warum": "Zahnquoten und Zahnstaffel sind große Unterschiede in der PKV.",
+    "kriterien": [
+     "zahnersatz_quote",
+     "zahnbehandlung_quote",
+     "zahnstaffel"
+    ]
+   },
+   {
+    "frage": "Gab es psychische Belastungen oder brauchen Sie Hilfsmittel?",
+    "warum": "Begrenzte Psychotherapie und geschlossene Hilfsmittelkataloge sind typische Lücken.",
+    "kriterien": [
+     "psychotherapie_unbegrenzt",
+     "hilfsmittel_offen"
+    ]
+   },
+   {
+    "frage": "Wie viel Selbstbehalt möchten Sie tragen, und wie wichtig ist Beitragsstabilität im Alter?",
+    "warum": "Selbstbehalt, Beitragsentlastung und Optionsrecht steuern die Kosten.",
+    "kriterien": [
+     "selbstbehalt",
+     "beitragsentlastung",
+     "optionsrecht"
+    ]
+   },
+   {
+    "frage": "Welche Leistung möchten Sie im Krankenhaus?",
+    "warum": "Unterbringung und Chefarzt sind in Einsteigertarifen oft nicht enthalten.",
+    "kriterien": [
+     "zimmer",
+     "chefarzt"
+    ]
+   }
   ],
   "reise": [
-   { "frage": "Wie lange sind Sie am Stück im Ausland, und reisen Sie in die USA oder nach Kanada?", "warum": "Höchstdauer je Reise und USA/Kanada im Grundtarif sind die wichtigsten Grenzen.", "kriterien": ["reisedauer", "usa_kanada"] },
-   { "frage": "Haben Sie Vorerkrankungen, oder ist jemand in der Familie schwanger?", "warum": "Akute Verschlechterung von Vorerkrankungen und Schwangerschaftskomplikationen sind oft ausgeschlossen.", "kriterien": ["vorerkrankung_akut", "schwangerschaft"] },
-   { "frage": "Was ist Ihnen beim Rücktransport wichtig?", "warum": "„Medizinisch sinnvoll“ statt „notwendig“ macht im Ernstfall den Unterschied.", "kriterien": ["ruecktransport_sinnvoll", "verlaengerung_transportunfaehig", "notruf_kostenuebernahme"] },
-   { "frage": "Machen Sie Aktivurlaub, Bergtouren oder Tauchreisen?", "warum": "Such- und Rettungskosten sowie Sport-Ausschlüsse unterscheiden sich.", "kriterien": ["such_rettung", "such_rettung_summe", "sport"] }
+   {
+    "frage": "Wie lange sind Sie am Stück im Ausland, und reisen Sie in die USA oder nach Kanada?",
+    "warum": "Höchstdauer je Reise und USA/Kanada im Grundtarif sind die wichtigsten Grenzen.",
+    "kriterien": [
+     "reisedauer",
+     "usa_kanada"
+    ]
+   },
+   {
+    "frage": "Haben Sie Vorerkrankungen, oder ist jemand in der Familie schwanger?",
+    "warum": "Akute Verschlechterung von Vorerkrankungen und Schwangerschaftskomplikationen sind oft ausgeschlossen.",
+    "kriterien": [
+     "vorerkrankung_akut",
+     "schwangerschaft"
+    ]
+   },
+   {
+    "frage": "Was ist Ihnen beim Rücktransport wichtig?",
+    "warum": "„Medizinisch sinnvoll“ statt „notwendig“ macht im Ernstfall den Unterschied.",
+    "kriterien": [
+     "ruecktransport_sinnvoll",
+     "verlaengerung_transportunfaehig",
+     "notruf_kostenuebernahme"
+    ]
+   },
+   {
+    "frage": "Machen Sie Aktivurlaub, Bergtouren oder Tauchreisen?",
+    "warum": "Such- und Rettungskosten sowie Sport-Ausschlüsse unterscheiden sich.",
+    "kriterien": [
+     "such_rettung",
+     "such_rettung_summe",
+     "sport"
+    ]
+   }
   ],
   "pflege": [
-   { "frage": "Wie möchten Sie im Pflegefall versorgt werden: zu Hause oder im Heim?", "warum": "Ob ambulante Pflege gleich hoch geleistet wird, bestimmt den Nutzen für die meisten Menschen.", "kriterien": ["ambulant_gleich_stationaer", "leistung_pg2_prozent", "leistung_pg3_prozent"] },
-   { "frage": "Soll schon ab einem niedrigen Pflegegrad etwas gezahlt werden?", "warum": "Leistung ab Pflegegrad 1 und Einmalleistungen helfen am Anfang.", "kriterien": ["leistung_pg1", "einmalleistung"] },
-   { "frage": "Wie unkompliziert soll die Leistung im Ernstfall kommen?", "warum": "Anerkennung der gesetzlichen Einstufung und rückwirkende Leistung vermeiden Streit.", "kriterien": ["anerkennung_spv", "rueckwirkend", "keine_pflichtbegutachtung"] },
-   { "frage": "Sollen die Leistungen mit den Pflegekosten steigen?", "warum": "Dynamik ohne Gesundheitsprüfung hält das Tagegeld wertstabil.", "kriterien": ["dynamik", "beitragsbefreiung_ab"] }
+   {
+    "frage": "Wie möchten Sie im Pflegefall versorgt werden: zu Hause oder im Heim?",
+    "warum": "Ob ambulante Pflege gleich hoch geleistet wird, bestimmt den Nutzen für die meisten Menschen.",
+    "kriterien": [
+     "ambulant_gleich_stationaer",
+     "leistung_pg2_prozent",
+     "leistung_pg3_prozent"
+    ]
+   },
+   {
+    "frage": "Soll schon ab einem niedrigen Pflegegrad etwas gezahlt werden?",
+    "warum": "Leistung ab Pflegegrad 1 und Einmalleistungen helfen am Anfang.",
+    "kriterien": [
+     "leistung_pg1",
+     "einmalleistung"
+    ]
+   },
+   {
+    "frage": "Wie unkompliziert soll die Leistung im Ernstfall kommen?",
+    "warum": "Anerkennung der gesetzlichen Einstufung und rückwirkende Leistung vermeiden Streit.",
+    "kriterien": [
+     "anerkennung_spv",
+     "rueckwirkend",
+     "keine_pflichtbegutachtung"
+    ]
+   },
+   {
+    "frage": "Sollen die Leistungen mit den Pflegekosten steigen?",
+    "warum": "Dynamik ohne Gesundheitsprüfung hält das Tagegeld wertstabil.",
+    "kriterien": [
+     "dynamik",
+     "beitragsbefreiung_ab"
+    ]
+   }
   ],
   "tierop": [
-   { "frage": "Welche Rasse, wie alt ist der Hund, und gibt es bekannte Erbkrankheiten wie HD oder ED?", "warum": "Erbkrankheiten, Rasseausschlüsse und Altersgrenzen sind die größten Lücken.", "kriterien": ["erbkrankheiten", "keine_rasseausschluesse", "keine_altersminderung", "eintrittsalter"] },
-   { "frage": "Wie hoch darf eine OP-Rechnung höchstens werden, damit Sie sie selbst tragen können?", "warum": "Jahreshöchstleistung, GOT-Satz und Selbstbeteiligung bestimmen die Erstattung.", "kriterien": ["jahreshoechstleistung", "got_satz", "selbstbeteiligung"] },
-   { "frage": "Soll auch die Diagnostik und Nachbehandlung rund um die OP bezahlt werden?", "warum": "Röntgen, MRT und Nachbehandlung kosten oft so viel wie die OP selbst.", "kriterien": ["diagnostik_bildgebung", "vor_nachbehandlung", "physiotherapie"] },
-   { "frage": "Wie wichtig ist Ihnen, dass der Versicherer nach einem Schaden nicht kündigt?", "warum": "Ein Kündigungsverzicht sichert den Schutz für das ganze Hundeleben.", "kriterien": ["kein_kuendigungsrecht_schaden", "lebenslang"] }
+   {
+    "frage": "Welche Rasse, wie alt ist der Hund, und gibt es bekannte Erbkrankheiten wie HD oder ED?",
+    "warum": "Erbkrankheiten, Rasseausschlüsse und Altersgrenzen sind die größten Lücken.",
+    "kriterien": [
+     "erbkrankheiten",
+     "keine_rasseausschluesse",
+     "keine_altersminderung",
+     "eintrittsalter"
+    ]
+   },
+   {
+    "frage": "Wie hoch darf eine OP-Rechnung höchstens werden, damit Sie sie selbst tragen können?",
+    "warum": "Jahreshöchstleistung, GOT-Satz und Selbstbeteiligung bestimmen die Erstattung.",
+    "kriterien": [
+     "jahreshoechstleistung",
+     "got_satz",
+     "selbstbeteiligung"
+    ]
+   },
+   {
+    "frage": "Soll auch die Diagnostik und Nachbehandlung rund um die OP bezahlt werden?",
+    "warum": "Röntgen, MRT und Nachbehandlung kosten oft so viel wie die OP selbst.",
+    "kriterien": [
+     "diagnostik_bildgebung",
+     "vor_nachbehandlung",
+     "physiotherapie"
+    ]
+   },
+   {
+    "frage": "Wie wichtig ist Ihnen, dass der Versicherer nach einem Schaden nicht kündigt?",
+    "warum": "Ein Kündigungsverzicht sichert den Schutz für das ganze Hundeleben.",
+    "kriterien": [
+     "kein_kuendigungsrecht_schaden",
+     "lebenslang"
+    ]
+   }
   ],
   "ktg": [
-   { "frage": "Sind Sie selbstständig oder angestellt, und ab dem wievielten Tag fehlt Ihnen Einkommen?", "warum": "Karenzzeit und Leistungsdauer müssen zur Einkommenslücke passen.", "kriterien": ["karenzzeit_min", "leistungsdauer_unbegrenzt"] },
-   { "frage": "Was passiert, wenn Ihr Einkommen einmal sinkt?", "warum": "Das Herabsetzungsrecht des Versicherers ist die größte Falle im Krankentagegeld.", "kriterien": ["keine_herabsetzung", "nachversicherung"] },
-   { "frage": "Was soll bei psychischen Erkrankungen und langer Krankheit gelten?", "warum": "Psychische Erkrankungen, Wiedereingliederung und BU-Übergang sind oft eingeschränkt.", "kriterien": ["psychische_erkrankungen", "wiedereingliederung", "bu_nachleistung"] },
-   { "frage": "Wie wichtig ist Ihnen, dass der Versicherer nicht kündigen kann?", "warum": "Ein Kündigungsverzicht des Versicherers sichert den Schutz dauerhaft.", "kriterien": ["kuendigungsverzicht", "beitragsbefreiung"] }
+   {
+    "frage": "Sind Sie selbstständig oder angestellt, und ab dem wievielten Tag fehlt Ihnen Einkommen?",
+    "warum": "Karenzzeit und Leistungsdauer müssen zur Einkommenslücke passen.",
+    "kriterien": [
+     "karenzzeit_min",
+     "leistungsdauer_unbegrenzt"
+    ]
+   },
+   {
+    "frage": "Was passiert, wenn Ihr Einkommen einmal sinkt?",
+    "warum": "Das Herabsetzungsrecht des Versicherers ist die größte Falle im Krankentagegeld.",
+    "kriterien": [
+     "keine_herabsetzung",
+     "nachversicherung"
+    ]
+   },
+   {
+    "frage": "Was soll bei psychischen Erkrankungen und langer Krankheit gelten?",
+    "warum": "Psychische Erkrankungen, Wiedereingliederung und BU-Übergang sind oft eingeschränkt.",
+    "kriterien": [
+     "psychische_erkrankungen",
+     "wiedereingliederung",
+     "bu_nachleistung"
+    ]
+   },
+   {
+    "frage": "Wie wichtig ist Ihnen, dass der Versicherer nicht kündigen kann?",
+    "warum": "Ein Kündigungsverzicht des Versicherers sichert den Schutz dauerhaft.",
+    "kriterien": [
+     "kuendigungsverzicht",
+     "beitragsbefreiung"
+    ]
+   }
   ],
   "fahrrad": [
-   { "frage": "Wo steht das Rad nachts und unterwegs, und mit welchem Schloss wird es gesichert?", "warum": "Nachtzeitklauseln und Schlossvorgaben sind die häufigsten Gründe für Ablehnungen bei Diebstahl.", "kriterien": ["diebstahl", "keine_nachtzeitklausel", "keine_schlossauflage", "grobe_fahrlaessigkeit"]},
-   { "frage": "Wie alt ist das Rad, und was hat es mit Akku gekostet?", "warum": "Neuwertentschädigung und Aufnahmealter entscheiden, ob nach einem Diebstahl ein neues Rad bezahlt wird.", "kriterien": ["neuwert_jahre", "aufnahme_alter", "keine_entschaedigungsabzuege"]},
-   { "frage": "Wie oft fahren Sie, und sollen auch Verschleißteile wie Kette, Bremsen und Akku übernommen werden?", "warum": "Verschleiß und Akkuschäden sind bei E-Bikes die teuersten laufenden Kosten.", "kriterien": ["verschleiss", "elektronik_akku", "wartezeit"]},
-   { "frage": "Fahren Sie auch im Ausland, auf Touren oder bei Veranstaltungen?", "warum": "Weltweiter Schutz, Schutzbrief und Rennausschlüsse unterscheiden die Tarife stark.", "kriterien": ["weltweit", "schutzbrief", "rennen_training", "ersatzrad"]},
-   { "frage": "Wie viel Selbstbeteiligung würden Sie im Schadenfall tragen?", "warum": "Die Selbstbeteiligung senkt den Beitrag, mindert aber jede Erstattung.", "kriterien": ["selbstbeteiligung", "freie_werkstatt"]}
+   {
+    "frage": "Wo steht das Rad nachts und unterwegs, und mit welchem Schloss wird es gesichert?",
+    "warum": "Nachtzeitklauseln und Schlossvorgaben sind die häufigsten Gründe für Ablehnungen bei Diebstahl.",
+    "kriterien": [
+     "diebstahl",
+     "keine_nachtzeitklausel",
+     "keine_schlossauflage",
+     "grobe_fahrlaessigkeit"
+    ]
+   },
+   {
+    "frage": "Wie alt ist das Rad, und was hat es mit Akku gekostet?",
+    "warum": "Neuwertentschädigung und Aufnahmealter entscheiden, ob nach einem Diebstahl ein neues Rad bezahlt wird.",
+    "kriterien": [
+     "neuwert_jahre",
+     "aufnahme_alter",
+     "keine_entschaedigungsabzuege"
+    ]
+   },
+   {
+    "frage": "Wie oft fahren Sie, und sollen auch Verschleißteile wie Kette, Bremsen und Akku übernommen werden?",
+    "warum": "Verschleiß und Akkuschäden sind bei E-Bikes die teuersten laufenden Kosten.",
+    "kriterien": [
+     "verschleiss",
+     "elektronik_akku",
+     "wartezeit"
+    ]
+   },
+   {
+    "frage": "Fahren Sie auch im Ausland, auf Touren oder bei Veranstaltungen?",
+    "warum": "Weltweiter Schutz, Schutzbrief und Rennausschlüsse unterscheiden die Tarife stark.",
+    "kriterien": [
+     "weltweit",
+     "schutzbrief",
+     "rennen_training",
+     "ersatzrad"
+    ]
+   },
+   {
+    "frage": "Wie viel Selbstbeteiligung würden Sie im Schadenfall tragen?",
+    "warum": "Die Selbstbeteiligung senkt den Beitrag, mindert aber jede Erstattung.",
+    "kriterien": [
+     "selbstbeteiligung",
+     "freie_werkstatt"
+    ]
+   }
   ],
   "gf": [
-   {"frage": "Welche Tätigkeiten im Alltag und Beruf wären für Sie am schlimmsten zu verlieren: Hände, Gehen, Sehen oder Autofahren?", "warum": "Die Tarife unterscheiden sich vor allem darin, welche Fähigkeiten im Grundtarif enthalten sind.", "kriterien": ["anzahl_faehigkeiten", "haende", "arme", "gehen", "autofahren"]},
-   {"frage": "Soll auch ein Verlust der geistigen Leistungsfähigkeit oder Pflegebedürftigkeit abgesichert sein?", "warum": "Geistige Fähigkeiten und Pflege fehlen in manchen Grundtarifen oder kosten extra.", "kriterien": ["geistig", "pflege", "psyche"]},
-   {"frage": "Wie lange könnten Sie finanziell überbrücken, bis die Rente fließt?", "warum": "Prognosezeitraum, rückwirkende Leistung und Stundung entscheiden, wann Geld kommt.", "kriterien": ["prognose_monate", "rueckwirkend", "stundung", "arbeitsunfaehigkeit"]},
-   {"frage": "Möchten Sie später in eine Berufsunfähigkeitsversicherung wechseln oder die Rente erhöhen?", "warum": "Wechselrecht und Nachversicherung sichern den Schutz bei steigendem Bedarf.", "kriterien": ["umtausch_bu", "nachversicherung", "leistungsdynamik"]}
+   {
+    "frage": "Welche Tätigkeiten im Alltag und Beruf wären für Sie am schlimmsten zu verlieren: Hände, Gehen, Sehen oder Autofahren?",
+    "warum": "Die Tarife unterscheiden sich vor allem darin, welche Fähigkeiten im Grundtarif enthalten sind.",
+    "kriterien": [
+     "anzahl_faehigkeiten",
+     "haende",
+     "arme",
+     "gehen",
+     "autofahren"
+    ]
+   },
+   {
+    "frage": "Soll auch ein Verlust der geistigen Leistungsfähigkeit oder Pflegebedürftigkeit abgesichert sein?",
+    "warum": "Geistige Fähigkeiten und Pflege fehlen in manchen Grundtarifen oder kosten extra.",
+    "kriterien": [
+     "geistig",
+     "pflege",
+     "psyche"
+    ]
+   },
+   {
+    "frage": "Wie lange könnten Sie finanziell überbrücken, bis die Rente fließt?",
+    "warum": "Prognosezeitraum, rückwirkende Leistung und Stundung entscheiden, wann Geld kommt.",
+    "kriterien": [
+     "prognose_monate",
+     "rueckwirkend",
+     "stundung",
+     "arbeitsunfaehigkeit"
+    ]
+   },
+   {
+    "frage": "Möchten Sie später in eine Berufsunfähigkeitsversicherung wechseln oder die Rente erhöhen?",
+    "warum": "Wechselrecht und Nachversicherung sichern den Schutz bei steigendem Bedarf.",
+    "kriterien": [
+     "umtausch_bu",
+     "nachversicherung",
+     "leistungsdynamik"
+    ]
+   }
   ],
   "reiseruecktritt": [
-   {"frage": "Reisen Sie mehrmals im Jahr, und wie teuer ist die teuerste Reise pro Jahr?", "warum": "Die Versicherungssumme muss zum Reisepreis passen, sonst kürzen manche Versicherer bei Unterversicherung.", "kriterien": ["versicherungssumme_max", "keine_unterversicherung", "reisedauer_max"]},
-   {"frage": "Haben Sie oder nahe Angehörige eine Vorerkrankung, die in den letzten Monaten behandelt wurde?", "warum": "Viele Tarife schließen Erkrankungen aus, die kurz vor Abschluss oder Buchung behandelt wurden.", "kriterien": ["vorerkrankung_frist", "verschlechterung_vorerkrankung", "psychische_erkrankung"]},
-   {"frage": "Soll auch ein Abbruch während der Reise abgesichert sein?", "warum": "Reiseabbruch ist nicht in jedem Rücktrittstarif enthalten und muss oft extra vereinbart werden.", "kriterien": ["reiseabbruch", "verspaetete_anreise", "terror_naturkatastrophe"]},
-   {"frage": "Könnte ein beruflicher Grund die Reise verhindern, etwa Jobverlust, neue Stelle oder Kurzarbeit?", "warum": "Berufliche Rücktrittsgründe sind je nach Tarif unterschiedlich weit versichert.", "kriterien": ["arbeitsplatz", "kurzarbeit_jobwechsel", "pruefung"]}
+   {
+    "frage": "Reisen Sie mehrmals im Jahr, und wie teuer ist die teuerste Reise pro Jahr?",
+    "warum": "Die Versicherungssumme muss zum Reisepreis passen, sonst kürzen manche Versicherer bei Unterversicherung.",
+    "kriterien": [
+     "versicherungssumme_max",
+     "keine_unterversicherung",
+     "reisedauer_max"
+    ]
+   },
+   {
+    "frage": "Haben Sie oder nahe Angehörige eine Vorerkrankung, die in den letzten Monaten behandelt wurde?",
+    "warum": "Viele Tarife schließen Erkrankungen aus, die kurz vor Abschluss oder Buchung behandelt wurden.",
+    "kriterien": [
+     "vorerkrankung_frist",
+     "verschlechterung_vorerkrankung",
+     "psychische_erkrankung"
+    ]
+   },
+   {
+    "frage": "Soll auch ein Abbruch während der Reise abgesichert sein?",
+    "warum": "Reiseabbruch ist nicht in jedem Rücktrittstarif enthalten und muss oft extra vereinbart werden.",
+    "kriterien": [
+     "reiseabbruch",
+     "verspaetete_anreise",
+     "terror_naturkatastrophe"
+    ]
+   },
+   {
+    "frage": "Könnte ein beruflicher Grund die Reise verhindern, etwa Jobverlust, neue Stelle oder Kurzarbeit?",
+    "warum": "Berufliche Rücktrittsgründe sind je nach Tarif unterschiedlich weit versichert.",
+    "kriterien": [
+     "arbeitsplatz",
+     "kurzarbeit_jobwechsel",
+     "pruefung"
+    ]
+   }
   ],
   "pferdehalter": [
-   {"frage": "Reiten auch andere Ihr Pferd, etwa Freunde oder eine feste Reitbeteiligung?", "warum": "Ob Fremdreiter und Reitbeteiligung ohne Mehrbeitrag mitversichert sind und ihre eigenen Ansprüche gedeckt sind, unterscheidet die Tarife stark.", "kriterien": ["fremdreiter", "reitbeteiligung", "schaeden_reiter"]},
-   {"frage": "Steht das Pferd in einem gemieteten Stall oder einer Box, und nutzen Sie geliehene Anhänger?", "warum": "Mietsachschäden an Stall, Box und Anhänger sind teuer und oft nur bis zu einer Grenze versichert.", "kriterien": ["mietsach_immobilie", "mietsach_summe", "mietsach_beweglich"]},
-   {"frage": "Planen Sie Turniere, Kutschfahrten oder gelegentlichen Reitunterricht gegen Entgelt?", "warum": "Turniere, Kutschen und entgeltliche Nutzung sind nicht in jedem Tarif enthalten.", "kriterien": ["turniere", "kutsche", "gewerblich"]},
-   {"frage": "Soll Nachwuchs (Fohlen) oder ein weiteres Pferd dazukommen?", "warum": "Fohlen sind unterschiedlich lange beitragsfrei, und die Vorsorge deckt neue Pferde bis zur Anmeldung.", "kriterien": ["fohlen", "vorsorge", "mehrere_pferde"]}
+   {
+    "frage": "Reiten auch andere Ihr Pferd, etwa Freunde oder eine feste Reitbeteiligung?",
+    "warum": "Ob Fremdreiter und Reitbeteiligung ohne Mehrbeitrag mitversichert sind und ihre eigenen Ansprüche gedeckt sind, unterscheidet die Tarife stark.",
+    "kriterien": [
+     "fremdreiter",
+     "reitbeteiligung",
+     "schaeden_reiter"
+    ]
+   },
+   {
+    "frage": "Steht das Pferd in einem gemieteten Stall oder einer Box, und nutzen Sie geliehene Anhänger?",
+    "warum": "Mietsachschäden an Stall, Box und Anhänger sind teuer und oft nur bis zu einer Grenze versichert.",
+    "kriterien": [
+     "mietsach_immobilie",
+     "mietsach_summe",
+     "mietsach_beweglich"
+    ]
+   },
+   {
+    "frage": "Planen Sie Turniere, Kutschfahrten oder gelegentlichen Reitunterricht gegen Entgelt?",
+    "warum": "Turniere, Kutschen und entgeltliche Nutzung sind nicht in jedem Tarif enthalten.",
+    "kriterien": [
+     "turniere",
+     "kutsche",
+     "gewerblich"
+    ]
+   },
+   {
+    "frage": "Soll Nachwuchs (Fohlen) oder ein weiteres Pferd dazukommen?",
+    "warum": "Fohlen sind unterschiedlich lange beitragsfrei, und die Vorsorge deckt neue Pferde bis zur Anmeldung.",
+    "kriterien": [
+     "fohlen",
+     "vorsorge",
+     "mehrere_pferde"
+    ]
+   }
   ],
   "katzenop": [
-   {"frage": "Welche Rasse, wie alt ist die Katze, und gibt es bekannte Erbkrankheiten wie HCM oder PKD?", "warum": "Erbkrankheiten, Rasseausschlüsse und Altersgrenzen sind die größten Lücken.", "kriterien": ["erbkrankheiten", "keine_rasseausschluesse", "keine_altersminderung", "eintrittsalter"]},
-   {"frage": "Wie hoch darf eine OP-Rechnung höchstens werden, damit Sie sie selbst tragen können?", "warum": "Jahreshöchstleistung, GOT-Satz und Selbstbeteiligung bestimmen die Erstattung.", "kriterien": ["jahreshoechstleistung", "got_satz", "selbstbeteiligung"]},
-   {"frage": "Soll auch die Diagnostik und Nachbehandlung rund um die OP bezahlt werden?", "warum": "Röntgen, MRT und Nachbehandlung kosten oft so viel wie die OP selbst.", "kriterien": ["diagnostik_bildgebung", "vor_nachbehandlung", "physiotherapie"]},
-   {"frage": "Wie wichtig ist Ihnen, dass der Versicherer nach einem Schaden nicht kündigt?", "warum": "Ein Kündigungsverzicht sichert den Schutz für das ganze Katzenleben.", "kriterien": ["kein_kuendigungsrecht_schaden", "lebenslang"]}
+   {
+    "frage": "Welche Rasse, wie alt ist die Katze, und gibt es bekannte Erbkrankheiten wie HCM oder PKD?",
+    "warum": "Erbkrankheiten, Rasseausschlüsse und Altersgrenzen sind die größten Lücken.",
+    "kriterien": [
+     "erbkrankheiten",
+     "keine_rasseausschluesse",
+     "keine_altersminderung",
+     "eintrittsalter"
+    ]
+   },
+   {
+    "frage": "Wie hoch darf eine OP-Rechnung höchstens werden, damit Sie sie selbst tragen können?",
+    "warum": "Jahreshöchstleistung, GOT-Satz und Selbstbeteiligung bestimmen die Erstattung.",
+    "kriterien": [
+     "jahreshoechstleistung",
+     "got_satz",
+     "selbstbeteiligung"
+    ]
+   },
+   {
+    "frage": "Soll auch die Diagnostik und Nachbehandlung rund um die OP bezahlt werden?",
+    "warum": "Röntgen, MRT und Nachbehandlung kosten oft so viel wie die OP selbst.",
+    "kriterien": [
+     "diagnostik_bildgebung",
+     "vor_nachbehandlung",
+     "physiotherapie"
+    ]
+   },
+   {
+    "frage": "Wie wichtig ist Ihnen, dass der Versicherer nach einem Schaden nicht kündigt?",
+    "warum": "Ein Kündigungsverzicht sichert den Schutz für das ganze Katzenleben.",
+    "kriterien": [
+     "kein_kuendigungsrecht_schaden",
+     "lebenslang"
+    ]
+   }
   ],
   "tierkranken": [
-   {"frage": "Geht es Ihnen um den großen OP-Fall oder auch um laufende Tierarztkosten wie Impfungen und Behandlungen?", "warum": "Ein Vollschutz zahlt auch ambulante Behandlungen und oft eine Vorsorgepauschale, kostet aber deutlich mehr als ein OP-Schutz.", "kriterien": ["heilbehandlung_ambulant", "vorsorge", "medikamente"]},
-   {"frage": "Wie hoch sind die Tierarztkosten, die Sie im Jahr höchstens selbst tragen könnten?", "warum": "Jahreshöchstleistung und GOT-Satz entscheiden, wie viel einer teuren Behandlung erstattet wird.", "kriterien": ["jahreshoechstleistung", "got_satz", "selbstbeteiligung"]},
-   {"frage": "Hat Ihr Tier eine Rasse mit bekannten Erbkrankheiten oder eine chronische Erkrankung?", "warum": "Angeborene und chronische Erkrankungen sind häufig ausgeschlossen oder begrenzt.", "kriterien": ["erbkrankheiten", "chronisch", "keine_sonderwartezeit"]},
-   {"frage": "Soll der Schutz bis ins hohe Alter laufen, ohne Kündigung nach Schäden?", "warum": "Kündigungsverzicht und lebenslanger Schutz sichern ältere Tiere ab.", "kriterien": ["kein_kuendigungsrecht_schaden", "lebenslang", "keine_altersminderung"]}
+   {
+    "frage": "Geht es Ihnen um den großen OP-Fall oder auch um laufende Tierarztkosten wie Impfungen und Behandlungen?",
+    "warum": "Ein Vollschutz zahlt auch ambulante Behandlungen und oft eine Vorsorgepauschale, kostet aber deutlich mehr als ein OP-Schutz.",
+    "kriterien": [
+     "heilbehandlung_ambulant",
+     "vorsorge",
+     "medikamente"
+    ]
+   },
+   {
+    "frage": "Wie hoch sind die Tierarztkosten, die Sie im Jahr höchstens selbst tragen könnten?",
+    "warum": "Jahreshöchstleistung und GOT-Satz entscheiden, wie viel einer teuren Behandlung erstattet wird.",
+    "kriterien": [
+     "jahreshoechstleistung",
+     "got_satz",
+     "selbstbeteiligung"
+    ]
+   },
+   {
+    "frage": "Hat Ihr Tier eine Rasse mit bekannten Erbkrankheiten oder eine chronische Erkrankung?",
+    "warum": "Angeborene und chronische Erkrankungen sind häufig ausgeschlossen oder begrenzt.",
+    "kriterien": [
+     "erbkrankheiten",
+     "chronisch",
+     "keine_sonderwartezeit"
+    ]
+   },
+   {
+    "frage": "Soll der Schutz bis ins hohe Alter laufen, ohne Kündigung nach Schäden?",
+    "warum": "Kündigungsverzicht und lebenslanger Schutz sichern ältere Tiere ab.",
+    "kriterien": [
+     "kein_kuendigungsrecht_schaden",
+     "lebenslang",
+     "keine_altersminderung"
+    ]
+   }
   ],
   "hug": [
-   {"frage": "Hat das Haus einen Heizöltank oder eine Photovoltaikanlage auf dem Dach?", "warum": "Gewässerschaden-Anlagenrisiko und PV-Einspeisung sind oft nur bis zu bestimmten Litern bzw. kWp mitversichert.", "kriterien": ["gewaesserschaden", "tank_liter", "photovoltaik", "pv_kwp"]},
-   {"frage": "Sind Umbauten, Sanierungen oder ein Anbau geplant?", "warum": "Bauarbeiten sind nur bis zu einer Bausumme mitversichert, darüber braucht es eine eigene Bauherren-Haftpflicht.", "kriterien": ["bauherren", "bausumme"]},
-   {"frage": "Wer kümmert sich um Winterdienst und Hausmeisterarbeiten, und ist das Objekt Teil einer Eigentümergemeinschaft?", "warum": "Beauftragte Personen, Streupflicht und WEG-Konstellationen sind nicht in jedem Tarif eingeschlossen.", "kriterien": ["personal", "winterdienst", "weg"]},
-   {"frage": "Wie hoch soll die Deckungssumme sein, und sind Ihnen Garantien gegenüber dem Markt wichtig?", "warum": "Deckungssumme, Innovations- und Besserstellungsgarantie unterscheiden die Tarife stark.", "kriterien": ["deckungssumme", "innovationsklausel", "besserstellung", "leistungsgarantie_gdv"]}
+   {
+    "frage": "Hat das Haus einen Heizöltank oder eine Photovoltaikanlage auf dem Dach?",
+    "warum": "Gewässerschaden-Anlagenrisiko und PV-Einspeisung sind oft nur bis zu bestimmten Litern bzw. kWp mitversichert.",
+    "kriterien": [
+     "gewaesserschaden",
+     "tank_liter",
+     "photovoltaik",
+     "pv_kwp"
+    ]
+   },
+   {
+    "frage": "Sind Umbauten, Sanierungen oder ein Anbau geplant?",
+    "warum": "Bauarbeiten sind nur bis zu einer Bausumme mitversichert, darüber braucht es eine eigene Bauherren-Haftpflicht.",
+    "kriterien": [
+     "bauherren",
+     "bausumme"
+    ]
+   },
+   {
+    "frage": "Wer kümmert sich um Winterdienst und Hausmeisterarbeiten, und ist das Objekt Teil einer Eigentümergemeinschaft?",
+    "warum": "Beauftragte Personen, Streupflicht und WEG-Konstellationen sind nicht in jedem Tarif eingeschlossen.",
+    "kriterien": [
+     "personal",
+     "winterdienst",
+     "weg"
+    ]
+   },
+   {
+    "frage": "Wie hoch soll die Deckungssumme sein, und sind Ihnen Garantien gegenüber dem Markt wichtig?",
+    "warum": "Deckungssumme, Innovations- und Besserstellungsgarantie unterscheiden die Tarife stark.",
+    "kriterien": [
+     "deckungssumme",
+     "innovationsklausel",
+     "besserstellung",
+     "leistungsgarantie_gdv"
+    ]
+   }
   ],
   "bauherren": [
-   {"frage": "Wollen Sie selbst mit anpacken oder Freunde helfen lassen?", "warum": "Eigenleistung und Nachbarschaftshilfe sind oft nur nach besonderer Vereinbarung versichert, Ansprüche der Helfer meist gar nicht.", "kriterien": ["eigenleistung", "mithelfende"]},
-   {"frage": "Wie lange wird der Bau voraussichtlich dauern?", "warum": "Viele Verträge enden nach zwei oder drei Jahren und verlängern sich nicht von selbst.", "kriterien": ["bauzeit_monate", "verlaengerung"]},
-   {"frage": "Grenzt die Baustelle direkt an Nachbarhäuser oder liegen Leitungen im Boden?", "warum": "Senkungen, Unterfangungen und beschädigte Erdleitungen sind typische teure Bauherrenschäden.", "kriterien": ["nachbar_senkung", "abbruch_grabe", "leitungsschaeden"]},
-   {"frage": "Übernehmen Sie Planung oder Bauleitung selbst?", "warum": "Die meisten Bedingungen setzen voraus, dass Planung und Bauleitung an Fachleute vergeben sind.", "kriterien": ["eigene_planung"]}
+   {
+    "frage": "Wollen Sie selbst mit anpacken oder Freunde helfen lassen?",
+    "warum": "Eigenleistung und Nachbarschaftshilfe sind oft nur nach besonderer Vereinbarung versichert, Ansprüche der Helfer meist gar nicht.",
+    "kriterien": [
+     "eigenleistung",
+     "mithelfende"
+    ]
+   },
+   {
+    "frage": "Wie lange wird der Bau voraussichtlich dauern?",
+    "warum": "Viele Verträge enden nach zwei oder drei Jahren und verlängern sich nicht von selbst.",
+    "kriterien": [
+     "bauzeit_monate",
+     "verlaengerung"
+    ]
+   },
+   {
+    "frage": "Grenzt die Baustelle direkt an Nachbarhäuser oder liegen Leitungen im Boden?",
+    "warum": "Senkungen, Unterfangungen und beschädigte Erdleitungen sind typische teure Bauherrenschäden.",
+    "kriterien": [
+     "nachbar_senkung",
+     "abbruch_grabe",
+     "leitungsschaeden"
+    ]
+   },
+   {
+    "frage": "Übernehmen Sie Planung oder Bauleitung selbst?",
+    "warum": "Die meisten Bedingungen setzen voraus, dass Planung und Bauleitung an Fachleute vergeben sind.",
+    "kriterien": [
+     "eigene_planung"
+    ]
+   }
   ],
   "photovoltaik": [
-   {"frage": "Gehören ein Batteriespeicher oder eine Wallbox zur Anlage?", "warum": "Speicher und Wallbox sind nicht in jedem PV-Schutz automatisch mitversichert.", "kriterien": ["speicher", "wallbox"]},
-   {"frage": "Wie wichtig ist Ihnen der Ersatz der entgangenen Einspeisevergütung nach einem Schaden?", "warum": "Ertragsausfall wird unterschiedlich lange und mit unterschiedlichen Tagessätzen ersetzt.", "kriterien": ["ertragsausfall", "ertragsausfall_monate", "minderertrag"]},
-   {"frage": "Ist die Anlage schon älter, oder wurde sie gebraucht gekauft?", "warum": "Ob Neuwert ohne Altersabzug gezahlt wird und ob Wartungsnachweise verlangt werden, entscheidet über die Entschädigung.", "kriterien": ["neuwert", "keine_wartungspflicht", "konstruktionsfehler"]},
-   {"frage": "Ist die Anlage schon über die Wohngebäudeversicherung gegen Sturm und Hagel versichert?", "warum": "Manche PV-Bausteine decken Elementargefahren selbst, andere nur über die Gebäudeversicherung.", "kriterien": ["elementar", "feuer_blitz"]}
+   {
+    "frage": "Gehören ein Batteriespeicher oder eine Wallbox zur Anlage?",
+    "warum": "Speicher und Wallbox sind nicht in jedem PV-Schutz automatisch mitversichert.",
+    "kriterien": [
+     "speicher",
+     "wallbox"
+    ]
+   },
+   {
+    "frage": "Wie wichtig ist Ihnen der Ersatz der entgangenen Einspeisevergütung nach einem Schaden?",
+    "warum": "Ertragsausfall wird unterschiedlich lange und mit unterschiedlichen Tagessätzen ersetzt.",
+    "kriterien": [
+     "ertragsausfall",
+     "ertragsausfall_monate",
+     "minderertrag"
+    ]
+   },
+   {
+    "frage": "Ist die Anlage schon älter, oder wurde sie gebraucht gekauft?",
+    "warum": "Ob Neuwert ohne Altersabzug gezahlt wird und ob Wartungsnachweise verlangt werden, entscheidet über die Entschädigung.",
+    "kriterien": [
+     "neuwert",
+     "keine_wartungspflicht",
+     "konstruktionsfehler"
+    ]
+   },
+   {
+    "frage": "Ist die Anlage schon über die Wohngebäudeversicherung gegen Sturm und Hagel versichert?",
+    "warum": "Manche PV-Bausteine decken Elementargefahren selbst, andere nur über die Gebäudeversicherung.",
+    "kriterien": [
+     "elementar",
+     "feuer_blitz"
+    ]
+   }
   ],
   "cyber": [
-   {"frage": "Kaufen oder verkaufen Sie regelmäßig online, etwa auf Kleinanzeigen-Portalen?", "warum": "Betrug beim Online-Handel ist der häufigste Schaden, aber nicht jeder Tarif erstattet ihn.", "kriterien": ["online_shopping", "shopping_summe"]},
-   {"frage": "Nutzen Sie Online-Banking und Kreditkarten im Netz?", "warum": "Phishing- und Kartenschäden werden unterschiedlich hoch erstattet, und grobe Fahrlässigkeit führt oft zu Kürzungen.", "kriterien": ["online_banking", "banking_summe", "grobe_fahrlaessigkeit"]},
-   {"frage": "Sind Kinder oder Jugendliche im Haushalt viel online unterwegs?", "warum": "Cybermobbing-Hilfe und die Mitversicherung der Familie unterscheiden sich stark.", "kriterien": ["cybermobbing", "familie", "internet_haftpflicht"]},
-   {"frage": "Wie wichtig ist Ihnen schnelle Hilfe, wenn Daten verschlüsselt oder Konten gekapert werden?", "warum": "Datenrettung, Erpressung und eine 24-Stunden-Hotline sind nicht überall enthalten.", "kriterien": ["datenrettung", "erpressung", "assistance"]}
+   {
+    "frage": "Kaufen oder verkaufen Sie regelmäßig online, etwa auf Kleinanzeigen-Portalen?",
+    "warum": "Betrug beim Online-Handel ist der häufigste Schaden, aber nicht jeder Tarif erstattet ihn.",
+    "kriterien": [
+     "online_shopping",
+     "shopping_summe"
+    ]
+   },
+   {
+    "frage": "Nutzen Sie Online-Banking und Kreditkarten im Netz?",
+    "warum": "Phishing- und Kartenschäden werden unterschiedlich hoch erstattet, und grobe Fahrlässigkeit führt oft zu Kürzungen.",
+    "kriterien": [
+     "online_banking",
+     "banking_summe",
+     "grobe_fahrlaessigkeit"
+    ]
+   },
+   {
+    "frage": "Sind Kinder oder Jugendliche im Haushalt viel online unterwegs?",
+    "warum": "Cybermobbing-Hilfe und die Mitversicherung der Familie unterscheiden sich stark.",
+    "kriterien": [
+     "cybermobbing",
+     "familie",
+     "internet_haftpflicht"
+    ]
+   },
+   {
+    "frage": "Wie wichtig ist Ihnen schnelle Hilfe, wenn Daten verschlüsselt oder Konten gekapert werden?",
+    "warum": "Datenrettung, Erpressung und eine 24-Stunden-Hotline sind nicht überall enthalten.",
+    "kriterien": [
+     "datenrettung",
+     "erpressung",
+     "assistance"
+    ]
+   }
   ],
   "dd": [
-   {"frage": "Wollen Sie nur die großen Diagnosen absichern oder eine möglichst lange Krankheitsliste?", "warum": "Die Zahl der versicherten Krankheiten reicht von etwa zehn bis über fünfzig.", "kriterien": ["anzahl_krankheiten", "demenz_parkinson", "ms"]},
-   {"frage": "Soll schon ein Frühstadium, etwa ein früh entdeckter Krebs, Geld auslösen?", "warum": "Teilleistungen bei Frühstadien sind ein großer Unterschied zwischen den Tarifen.", "kriterien": ["teilleistungen", "ueberlebenszeit_tage"]},
-   {"frage": "Sollen Ihre Kinder mitversichert sein, und was passiert nach einer zweiten Diagnose?", "warum": "Kindermitversicherung und Mehrfachleistung sind nicht in jedem Tarif enthalten.", "kriterien": ["kinder", "mehrfachleistung"]},
-   {"frage": "Planen Sie Familie oder steigende Kosten, sodass die Summe später wachsen soll?", "warum": "Nachversicherung und Dynamik erhöhen die Summe ohne neue Gesundheitsfragen.", "kriterien": ["nachversicherung", "leistungsdynamik"]}
+   {
+    "frage": "Wollen Sie nur die großen Diagnosen absichern oder eine möglichst lange Krankheitsliste?",
+    "warum": "Die Zahl der versicherten Krankheiten reicht von etwa zehn bis über fünfzig.",
+    "kriterien": [
+     "anzahl_krankheiten",
+     "demenz_parkinson",
+     "ms"
+    ]
+   },
+   {
+    "frage": "Soll schon ein Frühstadium, etwa ein früh entdeckter Krebs, Geld auslösen?",
+    "warum": "Teilleistungen bei Frühstadien sind ein großer Unterschied zwischen den Tarifen.",
+    "kriterien": [
+     "teilleistungen",
+     "ueberlebenszeit_tage"
+    ]
+   },
+   {
+    "frage": "Sollen Ihre Kinder mitversichert sein, und was passiert nach einer zweiten Diagnose?",
+    "warum": "Kindermitversicherung und Mehrfachleistung sind nicht in jedem Tarif enthalten.",
+    "kriterien": [
+     "kinder",
+     "mehrfachleistung"
+    ]
+   },
+   {
+    "frage": "Planen Sie Familie oder steigende Kosten, sodass die Summe später wachsen soll?",
+    "warum": "Nachversicherung und Dynamik erhöhen die Summe ohne neue Gesundheitsfragen.",
+    "kriterien": [
+     "nachversicherung",
+     "leistungsdynamik"
+    ]
+   }
+  ],
+  "rente": [
+   {
+    "frage": "Wollen Sie später sicher eine feste Rente oder lieber flexibel Kapital entnehmen?",
+    "warum": "Ein voll garantierter Rentenfaktor und das Kapitalwahlrecht sind die wichtigsten Unterschiede.",
+    "kriterien": [
+     "rentenfaktor_garantiert",
+     "kapitalwahlrecht",
+     "guenstigerpruefung"
+    ]
+   },
+   {
+    "frage": "Kann es sein, dass Sie die Beiträge einmal für einige Monate nicht zahlen können?",
+    "warum": "Beitragspause, Stundung und Elternzeit-Regeln unterscheiden sich stark.",
+    "kriterien": [
+     "beitragspause_monate",
+     "stundung",
+     "elternzeit"
+    ]
+   },
+   {
+    "frage": "Möchten Sie vor Rentenbeginn an Ihr Geld kommen oder zuzahlen können?",
+    "warum": "Teilentnahmen, Zuzahlungen und Gebühren dafür sind sehr unterschiedlich geregelt.",
+    "kriterien": [
+     "teilentnahmen",
+     "zuzahlungen",
+     "keine_entnahmegebuehr"
+    ]
+   },
+   {
+    "frage": "Wie wichtig ist Ihnen, dass bei Kündigung kein Abzug anfällt?",
+    "warum": "Viele Tarife ziehen bei Kündigung oder Beitragsfreistellung Gebühren ab.",
+    "kriterien": [
+     "kein_stornoabzug"
+    ]
+   }
   ]
  }
 }

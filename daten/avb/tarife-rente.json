@@ -1,0 +1,354 @@
+{
+ "sparte": "rente",
+ "stand": "2026-12-25",
+ "tarife": [
+  {
+   "id": "bayerische-hallo-zukunft",
+   "gesellschaft": "die-bayerische-lebensversicherung-ag",
+   "anbieter": "die Bayerische",
+   "produkt": "Hallo Zukunft (fondsgebundene Rente)",
+   "tarif": "B 191041",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:35a382fe-12fd-4e9e-a5a1-8be43a474700/B%20191041%20AVB%20Hallo%20Zukunft%2004_26.pdf",
+    "dokument": "die Bayerische Hallo Zukunft, fondsgebundene Rentenversicherung, AVB B 191041 (Stand 08/2026)",
+    "stand": "2026-08",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "rente",
+   "kriterien": {
+    "rentenfaktor_garantiert": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041 § 2 Abs. 3a",
+     "hinweis": "Untergrenze 85 % bzw. 75 % eines Faktors auf DAV 2004 R, 1,0 %"
+    },
+    "guenstigerpruefung": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041 § 2 Abs. 2b"
+    },
+    "kapitalwahlrecht": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041 § 2 Abs. 5, § 32",
+     "hinweis": "ganz oder teilweise"
+    },
+    "teilentnahmen": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041 § 18",
+     "hinweis": "Restguthaben mind. 1.500 €"
+    },
+    "zuzahlungen": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041 § 17",
+     "hinweis": "ab 250 €, bis 500.000 €"
+    },
+    "flexibler_rentenbeginn": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041 § 24",
+     "hinweis": "Verschiebung möglich"
+    },
+    "pflegeoption": {
+     "wert": false,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041",
+     "pruefen": true,
+     "hinweis": "nicht im gelesenen Teil"
+    },
+    "todesfall_guthaben": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041 § 2 Abs. 8",
+     "hinweis": "Vertragswert, mind. eingezahlte Beiträge"
+    },
+    "ablaufmanagement": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041 § 31"
+    },
+    "dynamik": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041 § 14"
+    },
+    "beitragsgarantie": {
+     "wert": 100,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041 § 2 Abs. 8",
+     "pruefen": true,
+     "hinweis": "nur im Todesfall; zum Rentenbeginn nicht genannt"
+    },
+    "beitragspause_monate": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "fondswechsel_frei": {
+     "wert": 12,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041 § 19 Abs. 3"
+    },
+    "kein_stornoabzug": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_entnahmegebuehr": {
+     "wert": false,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041 § 18",
+     "hinweis": "Gebühr fällt an"
+    },
+    "stundung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "elternzeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wertmitteilung": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041 § 3 Abs. 11"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Bayerische AVB Hallo Zukunft B 191041",
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "universa-topinvest-rentegarant",
+   "gesellschaft": "universa-leben",
+   "anbieter": "uniVersa",
+   "produkt": "topinvest RENTEgarant",
+   "tarif": "LVB-004",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://universa.de/site/assets/files/111321/lvb-004_01_2025.pdf",
+    "dokument": "uniVersa topinvest RENTEgarant, fondsgebundene Rentenversicherung mit Garantie, LVB-004 (01.25)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "rente",
+   "kriterien": {
+    "rentenfaktor_garantiert": {
+     "wert": true,
+     "fundstelle": "uniVersa LVB-004 § 1 Abs. 9",
+     "hinweis": "für die ganze Laufzeit, keine Herabsetzungsklausel"
+    },
+    "guenstigerpruefung": {
+     "wert": true,
+     "fundstelle": "uniVersa LVB-004 § 1 Abs. 9"
+    },
+    "kapitalwahlrecht": {
+     "wert": true,
+     "fundstelle": "uniVersa LVB-004 § 1 Abs. 11–12",
+     "hinweis": "ab 6. Jahr, auch Teilkapital"
+    },
+    "teilentnahmen": {
+     "wert": true,
+     "fundstelle": "uniVersa LVB-004 § 3 Abs. 1",
+     "hinweis": "Rest mind. 5.000 €"
+    },
+    "zuzahlungen": {
+     "wert": true,
+     "fundstelle": "uniVersa LVB-004 § 12",
+     "hinweis": "500 € bis 50.000 € je Jahr"
+    },
+    "flexibler_rentenbeginn": {
+     "wert": true,
+     "fundstelle": "uniVersa LVB-004 § 3 Abs. 6–7",
+     "hinweis": "vorziehen; Zuwachsphase bis 85"
+    },
+    "pflegeoption": {
+     "wert": true,
+     "fundstelle": "uniVersa LVB-004 § 3 Abs. 11",
+     "hinweis": "doppelte Rente im Pflegefall"
+    },
+    "todesfall_guthaben": {
+     "wert": true,
+     "fundstelle": "uniVersa LVB-004 § 1 Abs. 15",
+     "hinweis": "Deckungskapital"
+    },
+    "ablaufmanagement": {
+     "wert": true,
+     "fundstelle": "uniVersa LVB-004 § 1 Abs. 17",
+     "hinweis": "5 Jahre vor Rentenbeginn"
+    },
+    "dynamik": {
+     "wert": null,
+     "fundstelle": "uniVersa LVB-004",
+     "hinweis": "in Besonderen Bedingungen"
+    },
+    "beitragsgarantie": {
+     "wert": 80,
+     "fundstelle": "uniVersa LVB-004 § 2 Abs. 2",
+     "hinweis": "wählbar 50 bis 80 %"
+    },
+    "beitragspause_monate": {
+     "wert": 0,
+     "fundstelle": "uniVersa LVB-004 § 7 Abs. 6",
+     "hinweis": "keine Pause, nur Stundung bis 24 Monate gegen Zins"
+    },
+    "fondswechsel_frei": {
+     "wert": 999,
+     "fundstelle": "uniVersa LVB-004 § 6 Abs. 5",
+     "hinweis": "jederzeit kostenlos"
+    },
+    "kein_stornoabzug": {
+     "wert": false,
+     "fundstelle": "uniVersa LVB-004 § 9 Abs. 4",
+     "hinweis": "50 € plus 0,3 % der ausstehenden Beiträge"
+    },
+    "keine_entnahmegebuehr": {
+     "wert": false,
+     "fundstelle": "uniVersa LVB-004 § 3 Abs. 3",
+     "hinweis": "Gebühr"
+    },
+    "stundung": {
+     "wert": true,
+     "fundstelle": "uniVersa LVB-004 § 7 Abs. 6",
+     "hinweis": "bis 24 Monate"
+    },
+    "elternzeit": {
+     "wert": false,
+     "fundstelle": "uniVersa LVB-004",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "wertmitteilung": {
+     "wert": true,
+     "fundstelle": "uniVersa LVB-004 § 16 Abs. 6"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "uniVersa LVB-004",
+     "hinweis": "Besondere Bedingungen separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "uniVersa LVB-004",
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "swiss-life-investo",
+   "gesellschaft": "swiss-life-se",
+   "anbieter": "Swiss Life",
+   "produkt": "Investo (fondsgebundene Rente)",
+   "tarif": "2026/04",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.swisslife.de/content/dam/de/documents/b0/22449.pdf",
+    "dokument": "Swiss Life Investo, fondsgebundene Rentenversicherung, AVB_FF_REN_2026_04 (Stand 04.2026)",
+    "stand": "2026-04",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "rente",
+   "kriterien": {
+    "rentenfaktor_garantiert": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04 § 12.1",
+     "hinweis": "garantiert, DAV 2004 R, 1,0 %"
+    },
+    "guenstigerpruefung": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04 § 12.1"
+    },
+    "kapitalwahlrecht": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04 § 12.2",
+     "hinweis": "ab 62 Jahren, auch teilweise"
+    },
+    "teilentnahmen": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04 § 12.3",
+     "hinweis": "ab Flexibilitätsphase, mind. 500 €"
+    },
+    "zuzahlungen": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04 § 9",
+     "hinweis": "ab 200 €, bis 1 Mio. €"
+    },
+    "flexibler_rentenbeginn": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04 § 12.1",
+     "hinweis": "Verrentung zwischen 50 und 88 Jahren"
+    },
+    "pflegeoption": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04",
+     "hinweis": "nicht erkennbar"
+    },
+    "todesfall_guthaben": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04 § 13.1",
+     "hinweis": "Vertragsguthaben"
+    },
+    "ablaufmanagement": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04",
+     "hinweis": "nur Einstiegsmanagement"
+    },
+    "dynamik": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04 § 8",
+     "hinweis": "optional"
+    },
+    "beitragsgarantie": {
+     "wert": 0,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04",
+     "hinweis": "keine Beitragsgarantie, Rente garantiert"
+    },
+    "beitragspause_monate": {
+     "wert": 18,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04 § 11.3",
+     "hinweis": "bei Elternzeit bis 36 Monate"
+    },
+    "fondswechsel_frei": {
+     "wert": 12,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04 § 28",
+     "hinweis": "ab dem 13. Wechsel 25 €"
+    },
+    "kein_stornoabzug": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04 § 10.4–10.5",
+     "hinweis": "80 € Bearbeitungsgebühr bei Kündigung bis 62"
+    },
+    "keine_entnahmegebuehr": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04 § 10.4",
+     "hinweis": "ab 2. Entnahme je Jahr 40 €"
+    },
+    "stundung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "elternzeit": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04 § 11.3",
+     "hinweis": "bis 36 Monate"
+    },
+    "wertmitteilung": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04 § 32.2"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB_FF_REN_2026_04",
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
