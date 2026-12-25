@@ -73,6 +73,48 @@ TARIFE = [T(id=f"allianz-unternehmensschutz-haftpflicht-{s}", gesellschaft="alli
  T(id="bayerische-betriebshaftpflicht", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="Betriebs- und Berufshaftpflicht", tarif="B 220124", stufe="komfort", quelle=BY_SRC, k=by()),
 ]
 
+
+VHV_SRC = dict(url="https://www.vhv.de/ds/101.0031.289.pdf", dokument="VHV FIRMENPROTECT Haftpflicht für Handel, Handwerk, Dienstleistung, Produktinformation 101.0031.289 (Druck 08.2019)", stand="2019-08", abgerufen="2026-12-25")
+def vhv():
+    P = "VHV 101.0031.289"
+    return basis(
+     mietsach_gebaeude=(True, P, None), mietsach_beweglich=(True, P, "300.000 €, Mietdauer bis 3 Monate"),
+     taetigkeitsschaeden=(True, P, "inkl. Bearbeitungsschäden"), taetigkeit_summe=(5, P, "bis zur Versicherungssumme?") if False else (5000000, P, "bis zur Versicherungssumme"),
+     schluesselverlust=(True, P, "Folgeschäden 300.000 €"), abwasser=(True, P, None), umweltschaden=(True, P, "USchadG inkl. Grundwasser"),
+     produkt_erweitert=(True, P, "inkl. vereinbarte Eigenschaften"), datenhaftpflicht=(True, P, "Internetschäden 1 Mio. €"), be_entladen=(True, P, None),
+     deckungssumme=(5, P, "pauschal"), selbstbeteiligung=(0, P, "keine generelle SB"), ausland_usa=(False, P, "Betriebsstätten ohne USA/Kanada"),
+     subunternehmer=(True, P, None), innovationsklausel=(True, P, "Leistungs-Update-Garantie"), transparenz_uebersicht=(True, P, "Produktinformation"),
+    )
+HK_SRC = dict(url="https://www.haftpflichtkasse.de/export/sites/default/.downloads/Downloadcenter/Broschueren/Broschuere_Firmenkunden.pdf", dokument="Haftpflichtkasse Firmenkunden-Broschüre, Betriebshaftpflicht (Stand 01.07.2023)", stand="2023-07", abgerufen="2026-12-25")
+def hk():
+    P = "Haftpflichtkasse Broschüre Firmenkunden"
+    return basis(
+     mietsach_gebaeude=(True, P, "Brand, Leitungswasser, Abwasser; sonst SB 10 %"), mietsach_beweglich=(False, P, "für BHV nicht genannt"),
+     taetigkeitsschaeden=(True, P, "SB 10 %, mind. 100 €"), taetigkeit_summe=(100000, P, None), schluesselverlust=(True, P, "100.000 €"),
+     abwasser=(True, P, None), umweltschaden=(True, P, "3 Mio. €"), nachbesserung=(True, P, "100.000 €"), produkt_erweitert=(True, P, None),
+     datenhaftpflicht=(True, P, "100.000 €"), be_entladen=(True, P, None), forderungsausfall=(False, P, "nicht in der BHV"),
+     deckungssumme=(10, P, "3 Mio. €, wählbar 5 oder 10 Mio. €"), selbstbeteiligung=(100, P, "meist 10 %, mind. 100 €"),
+     ausland_usa=(False, P, "direkte Exporte nur Europa"), vorsorge=(True, P, None), transparenz_uebersicht=(False, P, "Broschüre"),
+    )
+RV_SRC = dict(url="https://www.ruv.de/dam/jcr:19b3eb8b-6002-434d-984c-4a7145b9a1b7/HAI_Hersteller_H%C3%A4ndler_ITK_Leistungs%C3%BCbersicht_flach.2024-11-20-11-23-39.pdf", dokument="R+V Haftpflicht All Inclusive Hersteller und Händler, Leistungsübersicht HAI Individual (11/2024)", stand="2024-11", abgerufen="2026-12-25")
+def rv():
+    P = "R+V HAI Leistungsübersicht"
+    return basis(
+     mietsach_gebaeude=(True, P, "Ziffer 2.5"), mietsach_beweglich=(True, P, "Ziffer 2.5.1, SB 250 €"),
+     taetigkeitsschaeden=(True, P, "Ziffer 2.7.1"), taetigkeit_summe=(5000000, P, "SB 250 €"), schluesselverlust=(True, P, "Ziffer 2.6"),
+     allmaehlichkeit=NA, abwasser=(True, P, "Ziffer 2.15"), umweltschaden=(True, P, "Ziffer 4.3, 3 Mio. €"),
+     nachbesserung=(True, P, "Ziffer 3.4.3–3.4.4, bis 5 Mio. €"), produkt_erweitert=(True, P, "Ziffer 3.6, 10 Mio. €"),
+     datenhaftpflicht=(True, P, "Ziffer 2.28, 5 Mio. €"), be_entladen=(True, P, "Ziffer 2.7.7"), forderungsausfall=(False, P, "nicht enthalten"),
+     deckungssumme=(3, P, "3-fach maximiert"), selbstbeteiligung=(250, P, None), ausland_usa=(True, P, "Ziffer 2.25.1, 10 Mio. €, SB 10.000 €"),
+     subunternehmer=(True, P, "Ziffer 2.3, 2.8"), innovationsklausel=(True, P, "Aktualisierungs-Versprechen Ziffer 1.13"), vorsorge=(True, P, "Ziffer 1.16"),
+     transparenz_uebersicht=(True, P, "Leistungsübersicht mit Ziffern"),
+    )
+TARIFE += [
+ T(id="vhv-firmenprotect-hhd", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="FIRMENPROTECT Handel, Handwerk, Dienstleistung", tarif="09/2019", stufe="komfort", quelle=VHV_SRC, k=vhv()),
+ T(id="haftpflichtkasse-betriebshaftpflicht", gesellschaft="haftpflichtkasse", anbieter="Haftpflichtkasse", produkt="Betriebshaftpflicht", tarif="2023", stufe="komfort", quelle=HK_SRC, k=hk()),
+ T(id="ruv-hai-hersteller-haendler", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Haftpflicht All Inclusive Hersteller/Händler", tarif="HAI Individual", stufe="premium", quelle=RV_SRC, k=rv()),
+]
+
 def wandle(k):
     out = {}
     for kid, (w, f, h) in k.items():

@@ -467,6 +467,237 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "allianz-inhaltsversicherung-betriebe",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Inhaltsversicherung für Betriebe",
+   "tarif": "MMS--4104Z0",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--4/MMS--4104Z0.pdf.open.pdf",
+    "dokument": "Allianz Inhaltsversicherung für Betriebe, Produktinformation MMS--4104Z0 (Druck 7.22)",
+    "stand": "2022-07",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "gewinhalt",
+   "kriterien": {
+    "allgefahren": {
+     "wert": false,
+     "fundstelle": "Allianz MMS--4104Z0",
+     "hinweis": "Baustein, nur kombinierbar"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Allianz MMS--4104Z0",
+     "hinweis": "Baustein"
+    },
+    "betriebsunterbrechung": {
+     "wert": false,
+     "fundstelle": "Allianz MMS--4104Z0",
+     "hinweis": "Baustein E, bis 12 Monate"
+    },
+    "glasbruch": {
+     "wert": false,
+     "fundstelle": "Allianz MMS--4104Z0",
+     "hinweis": "Baustein"
+    },
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Allianz MMS--4104Z0",
+     "hinweis": "bei Blitz"
+    },
+    "raub": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "aussenversicherung": {
+     "wert": true,
+     "fundstelle": "Allianz MMS--4104Z0",
+     "hinweis": "europaweit"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "fundstelle": "Allianz MMS--4104Z0",
+     "hinweis": "Kfz ausgenommen"
+    },
+    "elektronik": {
+     "wert": false,
+     "fundstelle": "Allianz MMS--4104Z0",
+     "hinweis": "Baustein Betriebstechnik"
+    },
+    "datenrettung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "mehrkosten": {
+     "wert": true,
+     "fundstelle": "Allianz MMS--4104Z0",
+     "hinweis": "Preissteigerung bis 750.000 €"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "unterversicherungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge_prozent": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "neuwert": {
+     "wert": true,
+     "fundstelle": "Allianz MMS--4104Z0"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Allianz MMS--4104Z0",
+     "hinweis": "Broschüre"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "nuernberger-business-line-inhalt",
+   "gesellschaft": "nurnberger-allgemeine",
+   "anbieter": "NÜRNBERGER",
+   "produkt": "Geschäftsinhaltsversicherung Business Line",
+   "tarif": "F094",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.nuernberger.de/pdf/F094_pf.pdf",
+    "dokument": "NÜRNBERGER Geschäftsinhaltsversicherung Business Line, Produktblatt F094 (202612)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "gewinhalt",
+   "kriterien": {
+    "allgefahren": {
+     "wert": false,
+     "fundstelle": "Nürnberger F094",
+     "hinweis": "nicht genannt"
+    },
+    "elementar": {
+     "wert": true,
+     "fundstelle": "Nürnberger F094",
+     "pruefen": true,
+     "hinweis": "wählbar"
+    },
+    "betriebsunterbrechung": {
+     "wert": true,
+     "fundstelle": "Nürnberger F094",
+     "pruefen": true,
+     "hinweis": "Ertragsausfall wählbar"
+    },
+    "glasbruch": {
+     "wert": true,
+     "fundstelle": "Nürnberger F094",
+     "hinweis": "inkl. Werbeanlagen"
+    },
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Nürnberger F094",
+     "hinweis": "nach Blitz inklusive"
+    },
+    "raub": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "aussenversicherung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "diebstahl_kfz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "elektronik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "datenrettung": {
+     "wert": true,
+     "fundstelle": "Nürnberger F094",
+     "hinweis": "Reproduktion von Unterlagen"
+    },
+    "mehrkosten": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100000,
+     "fundstelle": "Nürnberger F094",
+     "hinweis": "voll bis 100.000 €, darüber max. 20 % Kürzung"
+    },
+    "unterversicherungsverzicht": {
+     "wert": 500000,
+     "fundstelle": "Nürnberger F094"
+    },
+    "vorsorge_prozent": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Nürnberger F094",
+     "hinweis": "5 Jahre"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Nürnberger F094",
+     "hinweis": "Innovationsgarantie"
+    },
+    "neuwert": {
+     "wert": true,
+     "fundstelle": "Nürnberger F094",
+     "hinweis": "Goldene Regel"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Nürnberger F094",
+     "hinweis": "Produktblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

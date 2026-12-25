@@ -1,6 +1,6 @@
 # Versicherungs News Kompakt
 
-> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 613 Tarifen in 33 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
+> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 620 Tarifen in 33 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
 
 Stand: 2026-12-25. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
@@ -54,9 +54,9 @@ Stand: 2026-12-25. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 - [Cyberversicherung privat](https://versicherungs-news-kompakt.de/avb/cyber/): 4 Tarife, 24 Kriterien
 - [Schwere-Krankheiten-Versicherung (Dread Disease)](https://versicherungs-news-kompakt.de/avb/dd/): 3 Tarife, 21 Kriterien
 - [Private Rentenversicherung](https://versicherungs-news-kompakt.de/avb/rente/): 3 Tarife, 21 Kriterien
-- [Betriebshaftpflicht](https://versicherungs-news-kompakt.de/avb/bhv/): 6 Tarife, 23 Kriterien
-- [Betriebs-Inhalt](https://versicherungs-news-kompakt.de/avb/gewinhalt/): 4 Tarife, 22 Kriterien
-- [Cyber Gewerbe](https://versicherungs-news-kompakt.de/avb/cybergewerbe/): 4 Tarife, 23 Kriterien
+- [Betriebshaftpflicht](https://versicherungs-news-kompakt.de/avb/bhv/): 9 Tarife, 23 Kriterien
+- [Betriebs-Inhalt](https://versicherungs-news-kompakt.de/avb/gewinhalt/): 6 Tarife, 22 Kriterien
+- [Cyber Gewerbe](https://versicherungs-news-kompakt.de/avb/cybergewerbe/): 6 Tarife, 23 Kriterien
 - [Anbieter-Score](https://versicherungs-news-kompakt.de/avb/anbieter/): Versicherer nach der Stärke ihrer Bedingungen über alle Sparten
 - [Klausel-Finder](https://versicherungs-news-kompakt.de/avb/klauseln/): 89 Leistungsfragen („Welche Hausratversicherung zahlt Fahrraddiebstahl ohne Zusatzbaustein?“) mit Tarifen und Fundstellen
 - [Schadenfall-Check](https://versicherungs-news-kompakt.de/schadenfall/): typische Schäden im Alltag, welche Versicherung zahlt, was die erfassten Tarife regeln und was zu tun ist

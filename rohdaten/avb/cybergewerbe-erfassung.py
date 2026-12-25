@@ -65,6 +65,28 @@ TARIFE = [
  T(id="markel-pro-cyber", gesellschaft="markel-insurance", anbieter="Markel", produkt="Pro Cyber", tarif="Grunddeckung", stufe="basis", quelle=MK_SRC, k=mk()),
 ]
 
+
+VHVC_SRC = dict(url="https://www.vhv.de/ds/400.0031.74.pdf", dokument="VHV CYBERPROTECT, Produktinformation 400.0031.74 (01.2026)", stand="2026-01", abgerufen="2026-12-25")
+def vhvc():
+    P = "VHV 400.0031.74"
+    return basis(
+     betriebsunterbrechung=(True, P, None), datenwiederherstellung=(True, P, None), forensik=(True, P, None), krisenhotline=(True, P, "365 Tage, rund um die Uhr"),
+     erpressung=(True, P, "inkl. Ransomware"), haftpflicht=(True, P, None), zahlungsbetrug=(False, P, "Baustein Cyberbetrug"),
+     praevention=(True, P, "Cyber-Fuchs-Schulung"), transparenz_uebersicht=(False, P, "Produktinformation"),
+    )
+WUC_SRC = dict(url="https://www.wuerttembergische.de/geschaeftskunden/cyber-versicherung", dokument="Württembergische Cyber-Versicherung für Unternehmen, Produktseite", stand="2026-12", abgerufen="2026-12-25")
+def wuc():
+    P = "Württembergische Produktseite Cyber"
+    return basis(
+     betriebsunterbrechung=(True, P, "Baustein Eigenschaden"), datenwiederherstellung=(True, P, None), forensik=(True, P, "ohne Selbstbehalt"),
+     haftpflicht=(True, P, "inkl. PCI-Vertragsstrafen"), benachrichtigung_pr=(True, P, None), bussgelder=(False, P, "ausgeschlossen"),
+     hardware=(True, P, "Austausch von IT-Hardware"), praevention=(True, P, "Cyber Portal"), transparenz_uebersicht=(False, P, "nur Produktseite"),
+    )
+TARIFE += [
+ T(id="vhv-cyberprotect", gesellschaft="vhv-allgemeine-versicherung", anbieter="VHV", produkt="CYBERPROTECT", tarif="01/2026", stufe="komfort", quelle=VHVC_SRC, k=vhvc()),
+ T(id="wuerttembergische-cyber-unternehmen", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Cyber-Versicherung für Unternehmen", tarif="Standard", stufe="komfort", quelle=WUC_SRC, k=wuc()),
+]
+
 def wandle(k):
     out = {}
     for kid, (w, f, h) in k.items():

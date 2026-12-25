@@ -703,6 +703,372 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "vhv-firmenprotect-hhd",
+   "gesellschaft": "vhv-allgemeine-versicherung",
+   "anbieter": "VHV",
+   "produkt": "FIRMENPROTECT Handel, Handwerk, Dienstleistung",
+   "tarif": "09/2019",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vhv.de/ds/101.0031.289.pdf",
+    "dokument": "VHV FIRMENPROTECT Haftpflicht für Handel, Handwerk, Dienstleistung, Produktinformation 101.0031.289 (Druck 08.2019)",
+    "stand": "2019-08",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "bhv",
+   "kriterien": {
+    "mietsach_gebaeude": {
+     "wert": true,
+     "fundstelle": "VHV 101.0031.289"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "VHV 101.0031.289",
+     "hinweis": "300.000 €, Mietdauer bis 3 Monate"
+    },
+    "taetigkeitsschaeden": {
+     "wert": true,
+     "fundstelle": "VHV 101.0031.289",
+     "hinweis": "inkl. Bearbeitungsschäden"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "VHV 101.0031.289",
+     "hinweis": "Folgeschäden 300.000 €"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abwasser": {
+     "wert": true,
+     "fundstelle": "VHV 101.0031.289"
+    },
+    "umweltschaden": {
+     "wert": true,
+     "fundstelle": "VHV 101.0031.289",
+     "hinweis": "USchadG inkl. Grundwasser"
+    },
+    "nachbesserung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "produkt_erweitert": {
+     "wert": true,
+     "fundstelle": "VHV 101.0031.289",
+     "hinweis": "inkl. vereinbarte Eigenschaften"
+    },
+    "datenhaftpflicht": {
+     "wert": true,
+     "fundstelle": "VHV 101.0031.289",
+     "hinweis": "Internetschäden 1 Mio. €"
+    },
+    "be_entladen": {
+     "wert": true,
+     "fundstelle": "VHV 101.0031.289"
+    },
+    "forderungsausfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": 5,
+     "fundstelle": "VHV 101.0031.289",
+     "hinweis": "pauschal"
+    },
+    "taetigkeit_summe": {
+     "wert": 5000000,
+     "fundstelle": "VHV 101.0031.289",
+     "hinweis": "bis zur Versicherungssumme"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "VHV 101.0031.289",
+     "hinweis": "keine generelle SB"
+    },
+    "ausland_usa": {
+     "wert": false,
+     "fundstelle": "VHV 101.0031.289",
+     "hinweis": "Betriebsstätten ohne USA/Kanada"
+    },
+    "subunternehmer": {
+     "wert": true,
+     "fundstelle": "VHV 101.0031.289"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "VHV 101.0031.289",
+     "hinweis": "Leistungs-Update-Garantie"
+    },
+    "vorsorge": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "VHV 101.0031.289",
+     "hinweis": "Produktinformation"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "haftpflichtkasse-betriebshaftpflicht",
+   "gesellschaft": "haftpflichtkasse",
+   "anbieter": "Haftpflichtkasse",
+   "produkt": "Betriebshaftpflicht",
+   "tarif": "2023",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.haftpflichtkasse.de/export/sites/default/.downloads/Downloadcenter/Broschueren/Broschuere_Firmenkunden.pdf",
+    "dokument": "Haftpflichtkasse Firmenkunden-Broschüre, Betriebshaftpflicht (Stand 01.07.2023)",
+    "stand": "2023-07",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "bhv",
+   "kriterien": {
+    "mietsach_gebaeude": {
+     "wert": true,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden",
+     "hinweis": "Brand, Leitungswasser, Abwasser; sonst SB 10 %"
+    },
+    "mietsach_beweglich": {
+     "wert": false,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden",
+     "hinweis": "für BHV nicht genannt"
+    },
+    "taetigkeitsschaeden": {
+     "wert": true,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden",
+     "hinweis": "SB 10 %, mind. 100 €"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden",
+     "hinweis": "100.000 €"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abwasser": {
+     "wert": true,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden"
+    },
+    "umweltschaden": {
+     "wert": true,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden",
+     "hinweis": "3 Mio. €"
+    },
+    "nachbesserung": {
+     "wert": true,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden",
+     "hinweis": "100.000 €"
+    },
+    "produkt_erweitert": {
+     "wert": true,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden"
+    },
+    "datenhaftpflicht": {
+     "wert": true,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden",
+     "hinweis": "100.000 €"
+    },
+    "be_entladen": {
+     "wert": true,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden",
+     "hinweis": "nicht in der BHV"
+    },
+    "deckungssumme": {
+     "wert": 10,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden",
+     "hinweis": "3 Mio. €, wählbar 5 oder 10 Mio. €"
+    },
+    "taetigkeit_summe": {
+     "wert": 100000,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden"
+    },
+    "selbstbeteiligung": {
+     "wert": 100,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden",
+     "hinweis": "meist 10 %, mind. 100 €"
+    },
+    "ausland_usa": {
+     "wert": false,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden",
+     "hinweis": "direkte Exporte nur Europa"
+    },
+    "subunternehmer": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Haftpflichtkasse Broschüre Firmenkunden",
+     "hinweis": "Broschüre"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "ruv-hai-hersteller-haendler",
+   "gesellschaft": "r-und-v-allgemeine-versicherung",
+   "anbieter": "R+V",
+   "produkt": "Haftpflicht All Inclusive Hersteller/Händler",
+   "tarif": "HAI Individual",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.ruv.de/dam/jcr:19b3eb8b-6002-434d-984c-4a7145b9a1b7/HAI_Hersteller_H%C3%A4ndler_ITK_Leistungs%C3%BCbersicht_flach.2024-11-20-11-23-39.pdf",
+    "dokument": "R+V Haftpflicht All Inclusive Hersteller und Händler, Leistungsübersicht HAI Individual (11/2024)",
+    "stand": "2024-11",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "bhv",
+   "kriterien": {
+    "mietsach_gebaeude": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Ziffer 2.5"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Ziffer 2.5.1, SB 250 €"
+    },
+    "taetigkeitsschaeden": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Ziffer 2.7.1"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Ziffer 2.6"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abwasser": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Ziffer 2.15"
+    },
+    "umweltschaden": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Ziffer 4.3, 3 Mio. €"
+    },
+    "nachbesserung": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Ziffer 3.4.3–3.4.4, bis 5 Mio. €"
+    },
+    "produkt_erweitert": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Ziffer 3.6, 10 Mio. €"
+    },
+    "datenhaftpflicht": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Ziffer 2.28, 5 Mio. €"
+    },
+    "be_entladen": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Ziffer 2.7.7"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "nicht enthalten"
+    },
+    "deckungssumme": {
+     "wert": 3,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "3-fach maximiert"
+    },
+    "taetigkeit_summe": {
+     "wert": 5000000,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "SB 250 €"
+    },
+    "selbstbeteiligung": {
+     "wert": 250,
+     "fundstelle": "R+V HAI Leistungsübersicht"
+    },
+    "ausland_usa": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Ziffer 2.25.1, 10 Mio. €, SB 10.000 €"
+    },
+    "subunternehmer": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Ziffer 2.3, 2.8"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Aktualisierungs-Versprechen Ziffer 1.13"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Ziffer 1.16"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "R+V HAI Leistungsübersicht",
+     "hinweis": "Leistungsübersicht mit Ziffern"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
