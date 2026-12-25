@@ -1,0 +1,540 @@
+{
+ "sparte": "photovoltaik",
+ "stand": "2026-12-25",
+ "tarife": [
+  {
+   "id": "inter-photovoltaik-exklusiv",
+   "gesellschaft": "inter-allgemeine-versicherung",
+   "anbieter": "INTER",
+   "produkt": "Photovoltaikversicherung",
+   "tarif": "Exklusiv",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.inter.de/fileadmin/user_upload/inter/sach-und-haftpflicht/privat/photovoltaik/INTER_Leistungsuebersicht_Photovoltaik.pdf",
+    "dokument": "INTER Photovoltaikversicherung, Leistungsübersicht Exklusiv/Premium",
+    "stand": "2026",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "photovoltaik",
+   "kriterien": {
+    "allgefahren": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 1",
+     "hinweis": "unvorhergesehene Sachschäden; innere Betriebsschäden 500 €"
+    },
+    "diebstahl": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "hinweis": "nicht genannt"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 1"
+    },
+    "elementar": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 1–2",
+     "pruefen": true,
+     "hinweis": "Sturm/Hagel, Erdbeben 100.000 €; Überschwemmung nicht genannt"
+    },
+    "feuer_blitz": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 1–2",
+     "pruefen": true,
+     "hinweis": "Feuer; Blitz nicht ausdrücklich genannt"
+    },
+    "konstruktionsfehler": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 3",
+     "hinweis": "nur De-/Remontage bei Montagemängeln"
+    },
+    "speicher": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "hinweis": "nicht genannt"
+    },
+    "wallbox": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "hinweis": "nicht genannt"
+    },
+    "ertragsausfall": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 2",
+     "hinweis": "max. 2,00 €/kWp"
+    },
+    "minderertrag": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 2",
+     "hinweis": "optionale Minderertragsversicherung"
+    },
+    "betreiberhaftpflicht": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 4",
+     "hinweis": "separat abzuschließen"
+    },
+    "neuwert": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "hinweis": "nicht genannt"
+    },
+    "ertragsausfall_monate": {
+     "wert": 6,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 2",
+     "hinweis": "Haftzeit"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "pruefen": true,
+     "hinweis": "keine allgemeine SB genannt"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 2",
+     "pruefen": true,
+     "hinweis": "Vorsorge gegen Unterversicherung 20 %"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 2",
+     "hinweis": "bis 25.000 €"
+    },
+    "keine_wartungspflicht": {
+     "wert": null,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "hinweis": "nicht genannt"
+    },
+    "garantie_vorleistung": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 2",
+     "hinweis": "Garantieschäden 5.000 €"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 1–2",
+     "hinweis": "Leistungs-Upgrade, Technologiefortschritt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 2",
+     "hinweis": "25 % der VS"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "hinweis": "Leistungsübersicht, AVB separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "inter-photovoltaik-premium",
+   "gesellschaft": "inter-allgemeine-versicherung",
+   "anbieter": "INTER",
+   "produkt": "Photovoltaikversicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.inter.de/fileadmin/user_upload/inter/sach-und-haftpflicht/privat/photovoltaik/INTER_Leistungsuebersicht_Photovoltaik.pdf",
+    "dokument": "INTER Photovoltaikversicherung, Leistungsübersicht Exklusiv/Premium",
+    "stand": "2026",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "photovoltaik",
+   "kriterien": {
+    "allgefahren": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 1",
+     "hinweis": "unvorhergesehene Sachschäden; innere Betriebsschäden 1.000 €"
+    },
+    "diebstahl": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "hinweis": "nicht genannt"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 1"
+    },
+    "elementar": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 1–2",
+     "pruefen": true,
+     "hinweis": "Sturm/Hagel, Erdbeben 150.000 €; Überschwemmung nicht genannt"
+    },
+    "feuer_blitz": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 1–2",
+     "pruefen": true,
+     "hinweis": "Feuer; Blitz nicht ausdrücklich genannt"
+    },
+    "konstruktionsfehler": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 3",
+     "hinweis": "nur De-/Remontage bei Montagemängeln"
+    },
+    "speicher": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "hinweis": "nicht genannt"
+    },
+    "wallbox": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "hinweis": "nicht genannt"
+    },
+    "ertragsausfall": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 2",
+     "hinweis": "max. 2,50 €/kWp"
+    },
+    "minderertrag": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 2",
+     "hinweis": "optionale Minderertragsversicherung"
+    },
+    "betreiberhaftpflicht": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 4",
+     "hinweis": "separat abzuschließen"
+    },
+    "neuwert": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "hinweis": "nicht genannt"
+    },
+    "ertragsausfall_monate": {
+     "wert": 12,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 2",
+     "hinweis": "Haftzeit"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "pruefen": true,
+     "hinweis": "keine allgemeine SB genannt"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 2",
+     "pruefen": true,
+     "hinweis": "Vorsorge gegen Unterversicherung 30 %"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 2",
+     "hinweis": "bis 50.000 €"
+    },
+    "keine_wartungspflicht": {
+     "wert": null,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "hinweis": "nicht genannt"
+    },
+    "garantie_vorleistung": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 2",
+     "hinweis": "Garantieschäden 10.000 €"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 1–2",
+     "hinweis": "Leistungs-Upgrade, Technologiefortschritt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik S. 2",
+     "hinweis": "50 % der VS"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik",
+     "hinweis": "Leistungsübersicht, AVB separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "INTER Leistungsübersicht Photovoltaik"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "bayerische-erneuerbare-energien-plus",
+   "gesellschaft": "die-bayerische-allgemeine-versicherung",
+   "anbieter": "die Bayerische",
+   "produkt": "Erneuerbare Energien Plus",
+   "tarif": "VGB EE 2026",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:0fb5f36b-d748-4a86-9908-e794becf4241/B%20299502%20AVB%20Erneuerbare%20Energien%20PLUS%202025_bf.pdf",
+    "dokument": "die Bayerische Sonderbedingungen Erneuerbare Energien Plus (VGB EE 2026, Baustein zur Wohngebäudeversicherung, B 299502)",
+    "stand": "2026",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "photovoltaik",
+   "kriterien": {
+    "allgefahren": {
+     "wert": true,
+     "fundstelle": "Bayerische VGB EE Plus B 2.1",
+     "hinweis": "Bedienungsfehler, Kurzschluss, Überspannung"
+    },
+    "diebstahl": {
+     "wert": true,
+     "fundstelle": "Bayerische VGB EE Plus B 2.1",
+     "hinweis": "Diebstahl, Einbruch, Vandalismus, Raub"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "Bayerische VGB EE Plus B 2.1 h"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "Bayerische VGB EE Plus B 2.3",
+     "hinweis": "über Wohngebäude bzw. separaten Baustein"
+    },
+    "feuer_blitz": {
+     "wert": true,
+     "fundstelle": "Bayerische VGB EE Plus B 1.1",
+     "pruefen": true,
+     "hinweis": "über Wohngebäude; Blitzschutz mitversichert"
+    },
+    "konstruktionsfehler": {
+     "wert": true,
+     "fundstelle": "Bayerische VGB EE Plus B 2.1 b"
+    },
+    "speicher": {
+     "wert": true,
+     "fundstelle": "Bayerische VGB EE Plus B 1.1 a",
+     "hinweis": "wenn mit der PV verbunden"
+    },
+    "wallbox": {
+     "wert": false,
+     "fundstelle": "Bayerische VGB EE Plus",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ertragsausfall": {
+     "wert": true,
+     "fundstelle": "Bayerische VGB EE Plus B 8 f",
+     "hinweis": "2 € je kWp und Tag, 1 Tag Selbstbehalt"
+    },
+    "minderertrag": {
+     "wert": true,
+     "fundstelle": "Bayerische VGB EE Plus B 4",
+     "hinweis": "unter 90 % der Prognose, max. 10.000 €"
+    },
+    "betreiberhaftpflicht": {
+     "wert": false,
+     "fundstelle": "Bayerische VGB EE Plus",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "neuwert": {
+     "wert": true,
+     "fundstelle": "Bayerische VGB EE Plus B 7 a, 8 d",
+     "hinweis": "Neuwert, ohne Wiederherstellung Zeitwert"
+    },
+    "ertragsausfall_monate": {
+     "wert": 12,
+     "fundstelle": "Bayerische VGB EE Plus B 8 f"
+    },
+    "selbstbeteiligung": {
+     "wert": 150,
+     "fundstelle": "Bayerische VGB EE Plus B 8 l"
+    },
+    "unterversicherungsverzicht": {
+     "wert": false,
+     "fundstelle": "Bayerische VGB EE Plus B 8 j",
+     "hinweis": "anteilige Kürzung"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "Bayerische VGB EE Plus B 8 k",
+     "hinweis": "nur bis 5.000 €"
+    },
+    "keine_wartungspflicht": {
+     "wert": false,
+     "fundstelle": "Bayerische VGB EE Plus B 10 a 1",
+     "hinweis": "Wartung im Herstellerintervall durch Fachbetrieb"
+    },
+    "garantie_vorleistung": {
+     "wert": true,
+     "fundstelle": "Bayerische VGB EE Plus B 2.3 a 7",
+     "hinweis": "Vorleistung, wenn Dritter bestreitet"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "Bayerische VGB EE Plus C 3",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Bayerische VGB EE Plus B 6 b, 8 a"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Bayerische VGB EE Plus B 7 c",
+     "hinweis": "20 %, max. 5.000 €"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "Bayerische VGB EE Plus",
+     "hinweis": "Baustein zur Wohngebäudeversicherung"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Bayerische VGB EE Plus",
+     "hinweis": "keine Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "vpv-photovoltaik-solarsafe",
+   "gesellschaft": "vpv-allgemeine-versicherung",
+   "anbieter": "VPV",
+   "produkt": "Photovoltaikversicherung",
+   "tarif": "SolarSafe",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://vpv.de/content/produkte/dokumente/prospekte-und-bedingungen/photovoltaik-prospekt.pdf",
+    "dokument": "VPV Photovoltaikversicherung SolarSafe/SolarExtra, Prospekt (Bedingungen ABE 2024)",
+    "stand": "2024",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "photovoltaik",
+   "kriterien": {
+    "allgefahren": {
+     "wert": true,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "Bedienungsfehler, Überspannung, Kurzschluss"
+    },
+    "diebstahl": {
+     "wert": true,
+     "fundstelle": "VPV Prospekt Photovoltaik"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "Marder"
+    },
+    "elementar": {
+     "wert": true,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "Hagel, Sturm, Frost, Schneedruck, Überschwemmung"
+    },
+    "feuer_blitz": {
+     "wert": true,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "Feuer, Blitz, Explosion"
+    },
+    "konstruktionsfehler": {
+     "wert": false,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "vorhandene Mängel und Garantieschäden ausgeschlossen"
+    },
+    "speicher": {
+     "wert": true,
+     "fundstelle": "VPV Prospekt Photovoltaik"
+    },
+    "wallbox": {
+     "wert": true,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "Allgefahrenschutz"
+    },
+    "ertragsausfall": {
+     "wert": true,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "bis 2,50 € je kWp und Tag"
+    },
+    "minderertrag": {
+     "wert": true,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "ab 10 % Unterschreitung, max. 50 %"
+    },
+    "betreiberhaftpflicht": {
+     "wert": false,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "optional"
+    },
+    "neuwert": {
+     "wert": false,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "Totalschaden zum Zeitwert, mind. Restschuld"
+    },
+    "ertragsausfall_monate": {
+     "wert": 9,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "pruefen": true,
+     "hinweis": "9 Monate, Erhöhung auf 12 möglich"
+    },
+    "selbstbeteiligung": {
+     "wert": 150,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "150 € je Schaden"
+    },
+    "unterversicherungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_wartungspflicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "garantie_vorleistung": {
+     "wert": false,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "Garantieschäden ausgeschlossen"
+    },
+    "kuendigungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "Technologiefortschritt"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "VPV Prospekt Photovoltaik"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "Prospekt, AVB separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "VPV Prospekt Photovoltaik",
+     "hinweis": "Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
