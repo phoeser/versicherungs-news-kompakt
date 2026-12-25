@@ -1,0 +1,1203 @@
+{
+ "sparte": "katzenop",
+ "stand": "2026-12-18",
+ "tarife": [
+  {
+   "id": "agila-katzenop-ops",
+   "gesellschaft": "agila-haustier-ag",
+   "anbieter": "AGILA",
+   "produkt": "Katzen-OP-Kostenschutz",
+   "tarif": "OPS",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.agila.de/images/pdf/Vertragswerke/2026-07-15_DE_AGILA_Vertragswerk_barrierefrei.pdf",
+    "dokument": "AGILA Vertragswerk Deutschland, Katzen-OP-Kostenschutz (OPS) 11/2025, Stand 15.07.2026",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "katzenop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "Nachbehandlung inkl. physikalischer Therapie"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "Diagnostik vor der OP"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "stationäre Unterbringung"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "physikalische Therapie in der Nachbehandlung"
+    },
+    "kastration_medizinisch": {
+     "wert": true,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "nur bei medizinischer Indikation"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "nur als Zusatzbaustein"
+    },
+    "notdienst": {
+     "wert": false,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "Notdienstgebühr nur im Krankenschutz"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "vorübergehender Auslandsaufenthalt"
+    },
+    "jahreshoechstleistung": {
+     "wert": null,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "Versicherungssumme laut Versicherungsschein"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "bis 4-facher GOT-Satz"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "1 Monat, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 10,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "Katzen bis 10 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "angeborene Krankheiten ausgeschlossen"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "keine Rasseliste"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "fremdkoerper_unfall": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "freie Tierarzt- und Klinikwahl"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025 AHKV § 3 Abs. 4",
+     "pruefen": true,
+     "hinweis": "Kündigungsverzicht wie im Hundetarif"
+    },
+    "lebenslang": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "AGILA Katzen-OP-Kostenschutz OPS 11/2025",
+     "hinweis": "ein Vertragswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "hinweis": "keine tabellarische Übersicht in der Quelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-katzenop-komfort",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Katzen-OP-Versicherung",
+   "tarif": "Komfort",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://hansemerkur.de/katzen-op-versicherung",
+    "dokument": "HanseMerkur Katzen-OP-Versicherung, Tarifvergleich Komfort/Premium/Premium plus (Produktseite, Leistungsübersicht MS 125)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "katzenop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "Nachbehandlung 15 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "letzter Vorbereitungstag und OP-Tag"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "15 Tage"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "Physio/Osteopathie 15 Tage"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "nicht versichert"
+    },
+    "notdienst": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "nicht genannt"
+    },
+    "ausland": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "jahreshoechstleistung": {
+     "wert": 2500,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP"
+    },
+    "got_satz": {
+     "wert": 3,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "ohne, 250 oder 500 € wählbar"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "1 Monat, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP FAQ",
+     "hinweis": "Höchstalter 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "pruefen": true,
+     "hinweis": "alle rassespezifischen Erkrankungen versichert"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "pruefen": true,
+     "hinweis": "keine besondere Wartezeit genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "alle Rassen versicherbar"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "keine altersbedingten Anpassungen"
+    },
+    "fremdkoerper_unfall": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "Kündigungsschutz im Schadenfall ab Beginn"
+    },
+    "lebenslang": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "Leistungsübersicht MS 125"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-katzenop-premium",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Katzen-OP-Versicherung",
+   "tarif": "Premium",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://hansemerkur.de/katzen-op-versicherung",
+    "dokument": "HanseMerkur Katzen-OP-Versicherung, Tarifvergleich Komfort/Premium/Premium plus (Produktseite, Leistungsübersicht MS 125)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "katzenop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "Nachbehandlung 30 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "letzter Vorbereitungstag und OP-Tag"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "30 Tage"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "Physio/Osteopathie 30 Tage"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "nur optionaler Baustein"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "Notdienstgebühren inkl."
+    },
+    "ausland": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "jahreshoechstleistung": {
+     "wert": 5000,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "ohne, 250 oder 500 € wählbar"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "1 Monat, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP FAQ",
+     "hinweis": "Höchstalter 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "pruefen": true,
+     "hinweis": "alle rassespezifischen Erkrankungen versichert"
+    },
+    "keine_sonderwartezeit": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "besondere Diagnosen 12 Monate"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "alle Rassen versicherbar"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "keine altersbedingten Anpassungen"
+    },
+    "fremdkoerper_unfall": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "Kündigungsschutz im Schadenfall ab Beginn"
+    },
+    "lebenslang": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "Leistungsübersicht MS 125"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-katzenop-premiumplus",
+   "gesellschaft": "hansemerkur-allgemeine",
+   "anbieter": "HanseMerkur",
+   "produkt": "Katzen-OP-Versicherung",
+   "tarif": "Premium plus",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://hansemerkur.de/katzen-op-versicherung",
+    "dokument": "HanseMerkur Katzen-OP-Versicherung, Tarifvergleich Komfort/Premium/Premium plus (Produktseite, Leistungsübersicht MS 125)",
+    "stand": "2026-12",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "katzenop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "Nachbehandlung 60 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "letzter Vorbereitungstag und OP-Tag"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "60 Tage"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "Physio/Osteopathie 60 Tage"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "nur optionaler Baustein"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "Notdienstgebühren inkl."
+    },
+    "ausland": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "jahreshoechstleistung": {
+     "wert": 999999999,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "ohne, 250 oder 500 € wählbar"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "1 Monat, Unfall keine"
+    },
+    "eintrittsalter": {
+     "wert": 8,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP FAQ",
+     "hinweis": "Höchstalter 8 Jahre"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "pruefen": true,
+     "hinweis": "alle rassespezifischen Erkrankungen versichert"
+    },
+    "keine_sonderwartezeit": {
+     "wert": false,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "besondere Diagnosen 6 Monate"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "alle Rassen versicherbar"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "keine altersbedingten Anpassungen"
+    },
+    "fremdkoerper_unfall": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "Kündigungsschutz im Schadenfall ab Beginn"
+    },
+    "lebenslang": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "HanseMerkur Tarifvergleich Katzen-OP",
+     "hinweis": "Leistungsübersicht MS 125"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "uelzener-katzenop",
+   "gesellschaft": "uelzener-allgemeine-versicherung",
+   "anbieter": "Uelzener",
+   "produkt": "OP-Versicherung für Katzen",
+   "tarif": "OP",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://uelzener.de/app/uploads/2025/07/Leistungsuebersicht_Katze_OP_KV_0725.pdf",
+    "dokument": "Uelzener OP- und Krankenversicherung für Katzen, Leistungsübersicht DOC-397_0625_V02 (OP-Versicherung)",
+    "stand": "2025-06",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "katzenop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "2 Untersuchungstage vor, 14 Tage nach der OP"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "Bildgebung unter Narkose im Rahmen der OP"
+    },
+    "unterbringung_klinik": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "bis 14 Tage"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "12 Wochen nach OP"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "nur Kastrationszuschuss 100/150 €"
+    },
+    "zahn_op": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "Notdienstgebühren bei OP"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "weltweit bis 12 Monate"
+    },
+    "jahreshoechstleistung": {
+     "wert": 999999999,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "unbegrenzt, 1.000 € oder 500 € wählbar"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "pruefen": true,
+     "hinweis": "bis 100 % unabhängig vom GOT-Satz"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "ohne, 20 % oder 40 % wählbar"
+    },
+    "wartezeit": {
+     "wert": 30,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "30 Tage, Unfall 7 Tage"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "keine Altersgrenze"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "pruefen": true,
+     "hinweis": "besondere OPs (Herz, Brachycephalie, Kryptorchismus) nach 1 Jahr"
+    },
+    "keine_sonderwartezeit": {
+     "wert": false,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "1 Jahr für besondere Operationen"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "alle Rassen versicherbar"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP",
+     "hinweis": "keine Leistungskürzung, Beitrag +5 % p. a. ab 6 Jahren"
+    },
+    "fremdkoerper_unfall": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "lebenslang": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Uelzener Leistungsübersicht Katze OP"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-katzenop-basis",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Katzen-OP-Versicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2335Z0.pdf.open.pdf",
+    "dokument": "Allianz Tierkrankenversicherung Hunde und Katzen, Leistungsübersicht Basis/Smart/Komfort/Premium, MMS--2335Z0 (Druckvermerk 8.24)",
+    "stand": "2024-08",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "katzenop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "bis 15 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "Röntgen, MRT, CT"
+    },
+    "unterbringung_klinik": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "bis 500 €"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "zahn_op": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "Zahnbehandlung unter Narkose"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "pruefen": true,
+     "hinweis": "Notfallgebühr je nach Tarif"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "weltweit bis 12 Monate"
+    },
+    "jahreshoechstleistung": {
+     "wert": 3000,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0"
+    },
+    "got_satz": {
+     "wert": 2,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 90,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "3 Monate bei Krankheit, Unfall sofort"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "pruefen": true,
+     "hinweis": "ältere Tiere lebenslang versicherbar"
+    },
+    "erbkrankheiten": {
+     "wert": false,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "nicht versichert"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "fremdkoerper_unfall": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "lebenslang": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "lebenslanger Schutz"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "Leistungsübersicht je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-katzenop-smart",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Katzen-OP-Versicherung",
+   "tarif": "Smart",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2335Z0.pdf.open.pdf",
+    "dokument": "Allianz Tierkrankenversicherung Hunde und Katzen, Leistungsübersicht Basis/Smart/Komfort/Premium, MMS--2335Z0 (Druckvermerk 8.24)",
+    "stand": "2024-08",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "katzenop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "bis 15 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "Röntgen, MRT, CT"
+    },
+    "unterbringung_klinik": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "bis 500 €"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "zahn_op": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "Zahnbehandlung unter Narkose"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "pruefen": true,
+     "hinweis": "Notfallgebühr je nach Tarif"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "weltweit bis 12 Monate"
+    },
+    "jahreshoechstleistung": {
+     "wert": 7500,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 90,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "3 Monate bei Krankheit, Unfall sofort"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "pruefen": true,
+     "hinweis": "ältere Tiere lebenslang versicherbar"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "besondere Erkrankungen einmalig begrenzt"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "fremdkoerper_unfall": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "lebenslang": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "lebenslanger Schutz"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "Leistungsübersicht je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-katzenop-komfort",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Katzen-OP-Versicherung",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2335Z0.pdf.open.pdf",
+    "dokument": "Allianz Tierkrankenversicherung Hunde und Katzen, Leistungsübersicht Basis/Smart/Komfort/Premium, MMS--2335Z0 (Druckvermerk 8.24)",
+    "stand": "2024-08",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "katzenop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "bis 20 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "Röntgen, MRT, CT"
+    },
+    "unterbringung_klinik": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "bis 500 €"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "zahn_op": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "Zahnbehandlung unter Narkose"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "pruefen": true,
+     "hinweis": "Notfallgebühr je nach Tarif"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "weltweit bis 12 Monate"
+    },
+    "jahreshoechstleistung": {
+     "wert": 999999999,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "unbegrenzt"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 90,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "3 Monate bei Krankheit, Unfall sofort"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "pruefen": true,
+     "hinweis": "ältere Tiere lebenslang versicherbar"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "besondere Erkrankungen einmalig begrenzt"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "fremdkoerper_unfall": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "lebenslang": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "lebenslanger Schutz"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "Leistungsübersicht je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "allianz-katzenop-premium",
+   "gesellschaft": "allianz-versicherung",
+   "anbieter": "Allianz",
+   "produkt": "Katzen-OP-Versicherung",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2335Z0.pdf.open.pdf",
+    "dokument": "Allianz Tierkrankenversicherung Hunde und Katzen, Leistungsübersicht Basis/Smart/Komfort/Premium, MMS--2335Z0 (Druckvermerk 8.24)",
+    "stand": "2024-08",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "katzenop",
+   "kriterien": {
+    "vor_nachbehandlung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "bis 20 Tage"
+    },
+    "diagnostik_bildgebung": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "Röntgen, MRT, CT"
+    },
+    "unterbringung_klinik": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "physiotherapie": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "bis 500 €"
+    },
+    "kastration_medizinisch": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "zahn_op": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "Zahnbehandlung unter Narkose"
+    },
+    "notdienst": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "pruefen": true,
+     "hinweis": "Notfallgebühr je nach Tarif"
+    },
+    "ausland": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "weltweit bis 12 Monate"
+    },
+    "jahreshoechstleistung": {
+     "wert": 999999999,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "unbegrenzt"
+    },
+    "got_satz": {
+     "wert": 4,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "wartezeit": {
+     "wert": 90,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "3 Monate bei Krankheit, Unfall sofort"
+    },
+    "eintrittsalter": {
+     "wert": 999,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "pruefen": true,
+     "hinweis": "ältere Tiere lebenslang versicherbar"
+    },
+    "erbkrankheiten": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "besondere Erkrankungen einmalig begrenzt"
+    },
+    "keine_sonderwartezeit": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "keine_rasseausschluesse": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0"
+    },
+    "keine_altersminderung": {
+     "wert": true,
+     "pruefen": true,
+     "hinweis": "keine Einschränkung in der Quelle genannt"
+    },
+    "fremdkoerper_unfall": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "freie_tierarztwahl": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "direktabrechnung": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "kein_kuendigungsrecht_schaden": {
+     "wert": false,
+     "hinweis": "in der Quelle nicht geregelt"
+    },
+    "lebenslang": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "lebenslanger Schutz"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "hinweis": "Leistungen auf mehrere Dokumente verteilt"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Allianz Leistungsübersicht MMS--2335Z0",
+     "hinweis": "Leistungsübersicht je Tarif"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
