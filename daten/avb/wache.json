@@ -1,0 +1,2387 @@
+{
+ "geprueft": "2026-12-25",
+ "dokumente": {
+  "https://aks.devk.de/media/content/download/produkte/kranken/DEVK-Krankenzusatz-Kundeninfo-90039-2024-07.pdf": {
+   "tarife": [
+    "devk-stationaer-st-g1"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://ammerlaender-versicherung.de/magnoliaPublic/dam/jcr:a9dd3900-5cce-4ed7-81aa-27d7baace5d1/Kundeninformation%20zum%20Comfort-Schutz.pdf": {
+   "tarife": [
+    "ammerlaender-hausrat-comfort"
+   ],
+   "hash": "5e20365c5f5db6a31005a9a3462b3b86",
+   "seit": "2026-12-25"
+  },
+  "https://anwendung.cosmosdirekt.de/resource/blob/11064/00449018b95697dddc831467d650cbc1/allgemeine-bedingungen-sterbegeldversicherung-la-1233-a--data.pdf": {
+   "tarife": [
+    "cosmosdirekt-sterbegeld"
+   ],
+   "fehler": "nicht erreichbar"
+  },
+  "https://arnd-pahl.devk.de/media/content/download/produkte/kranken/DEVK-ARK-Kundeninfo-90006-008-2024-05.pdf": {
+   "tarife": [
+    "devk-reise-r2"
+   ],
+   "fehler": "nicht erreichbar"
+  },
+  "https://assets.ctfassets.net/4b9zk5bbf1ft/3lZ56guKMKsX3qhhjFsMt4/58e946379adb581ea3817aff06bf6eb7/Privathaftpflichtversicherung_Kundeninformation.pdf": {
+   "tarife": [
+    "sparkassen-direkt-phv-basis",
+    "sparkassen-direkt-phv-plusprotect"
+   ],
+   "hash": "cd4677606751d9999ba2215670e98a10",
+   "seit": "2026-12-25"
+  },
+  "https://assets.ottonova.de/root/TB_ottonova_BusinessClassPro-v2.pdf": {
+   "tarife": [
+    "ottonova-kranken-business-class-pro"
+   ],
+   "fehler": "HTTP 403"
+  },
+  "https://assets.ottonova.de/root/TB_ottonova_FirstClassPro-v2.pdf": {
+   "tarife": [
+    "ottonova-kranken-first-class-pro"
+   ],
+   "fehler": "HTTP 403"
+  },
+  "https://assets.ottonova.de/root/TVB_Zusatzversicherung_Stationaer_1Bett-v3.pdf": {
+   "tarife": [
+    "ottonova-stationaer-klinik-einbett"
+   ],
+   "fehler": "HTTP 403"
+  },
+  "https://barmenia-direkt.de/wp-content/uploads/2023/05/A-3805-03_AVB-Fahrrad-E-Bike_Smart_2023-04.pdf": {
+   "tarife": [
+    "barmenia-fahrrad-smart"
+   ],
+   "fehler": "nicht erreichbar"
+  },
+  "https://bav.volkswohl-bund.de/wp-content/uploads/2025/08/BED.SBU_.0625.pdf": {
+   "tarife": [
+    "volkswohl-bu-sbu",
+    "volkswohl-bu-sbu-plus"
+   ],
+   "hash": "0fa5ca368e416bd15859c5f6ade854a9",
+   "seit": "2026-12-25"
+  },
+  "https://cdn.barmeniagothaer.de/barmeniagothaer/media/gesundheit_pflege/gesundheit/private_krankenvollversicherung/avb-expert-2.pdf": {
+   "tarife": [
+    "barmenia-kranken-einsa-expert-plus"
+   ],
+   "hash": "4061cbddab3ac0c22e21dcdce24845a1",
+   "seit": "2026-12-25"
+  },
+  "https://cdn.barmeniagothaer.de/barmeniagothaer/media/tiere_freizeit/reise/reise_kranken/avb-auslandsreise-krankenversicherung-travelk9000.pdf": {
+   "tarife": [
+    "barmenia-reise-travel-plus"
+   ],
+   "hash": "4cec41a289aa7ba3fc875067dd83efd2",
+   "seit": "2026-12-25"
+  },
+  "https://continentale.de/documents/39054/16670358/Vertragsinformation+ImmoGuard+%E2%80%93+die+Wohngeba%CC%88udeversicherung.pdf/Vertragsinformation%20ImmoGuard%20%E2%80%93%20die%20Wohngeba%CC%88udeversicherung.pdf": {
+   "tarife": [
+    "continentale-wohngebaeude-xl",
+    "continentale-wohngebaeude-xxl",
+    "continentale-wohngebaeude-top"
+   ],
+   "fehler": "weg"
+  },
+  "https://diebayerische.de/dam/jcr:c558b98c-36b0-4ce5-9f14-f4778af12ff3/660110_avb_bu-protect.pdf": {
+   "tarife": [
+    "bayerische-bu-protect"
+   ],
+   "fehler": "weg"
+  },
+  "https://direkt.muenchener-verein.de/ARKV_T501T502_20240401_Bedingungen_MuenchenerVerein_PKV_Zusatz_Auslandsreise_KV.pdf": {
+   "tarife": [
+    "muenchener-verein-reise-501"
+   ],
+   "fehler": "weg"
+  },
+  "https://direkt.muenchener-verein.de/Ambulant_T172_20260717_Bedingungen_MuenchenerVerein_PKV-Zusatz_DeutscheAmbulantV.pdf": {
+   "tarife": [
+    "muenchener-verein-ambulant-172-173-178"
+   ],
+   "hash": "76dc31293a15f79f85f24f57e58cb6ab",
+   "seit": "2026-12-25"
+  },
+  "https://direkt.muenchener-verein.de/Pflege_tDPP_20240401_lokal_Bedingungen_MuenchenerVerein_PKV-Zusatz_DeutschePrivatPflege.pdf": {
+   "tarife": [
+    "muenchener-verein-pflege-dpp430"
+   ],
+   "fehler": "weg"
+  },
+  "https://downloads.ammerlaender-versicherung.de/downloads/Downloads/Haftpflicht/Privat/Kundeninformation%20zur%20Privathaftpflicht%20Excellent.pdf": {
+   "tarife": [
+    "ammerlaender-phv-excellent"
+   ],
+   "hash": "1f98ea5643afc31eb638347d20cafcc7",
+   "seit": "2026-12-25"
+  },
+  "https://edge.sitecorecloud.io/zurichinsur2cd7-zwpde6f08-prodd5db-4bb2/media/project/zurich-headless/germany/br/documents/prospekte-broschueren/deckungskonzept_rechtsschutz_2024_10.pdf": {
+   "tarife": [
+    "zurich-rechtsschutz-basis",
+    "zurich-rechtsschutz-top"
+   ],
+   "hash": "a3c8645060d800467f369bca92aa8297",
+   "seit": "2026-12-25"
+  },
+  "https://edge.sitecorecloud.io/zurichinsur2cd7-zwpde6f08-prodd5db-4bb2/media/project/zurich-headless/germany/docs/downloads/zas/zurich-leistungsuebersicht-privathaftpflicht.pdf": {
+   "tarife": [
+    "zurich-phv-privatschutz-basis",
+    "zurich-phv-privatschutz-top"
+   ],
+   "hash": "17ada786239c4c548fd8fd8b292d596f",
+   "seit": "2026-12-25"
+  },
+  "https://edge.sitecorecloud.io/zurichinsur2cd7-zwpde6f08-prodd5db-4bb2/media/project/zurich-headless/germany/docs/downloads/zas/zurich-leistungsuebersicht-unfallversicherung.pdf": {
+   "tarife": [
+    "zurich-unfall-basis",
+    "zurich-unfall-top"
+   ],
+   "hash": "304429d7581a53ced1ec0f9cf9d1bb84",
+   "seit": "2026-12-25"
+  },
+  "https://elke-pekrul.ergo.de/content/dam/ergo/pdf/sach/bedingungen-e-bike-versicherung.pdf.coredownload.pdf": {
+   "tarife": [
+    "ergo-fahrrad-ebike"
+   ],
+   "fehler": "HTTP 503"
+  },
+  "https://envivas.de/resource/blob/10484/03d636091bf9a8c5d0b9dfd45170e4e7/digitale-broschuere-zahnflex-data.pdf": {
+   "tarife": [
+    "envivas-zahn-zahnflex-max",
+    "envivas-zahn-zahnflex-l"
+   ],
+   "fehler": "weg"
+  },
+  "https://futterhaus.de/assets/download/71/MS-201_1024_Leistungsu%CC%88bersicht_Hundehalter-Haftpflicht-4571.pdf": {
+   "tarife": [
+    "hansemerkur-tierhalter-komfort",
+    "hansemerkur-tierhalter-premium-plus"
+   ],
+   "hash": "f3372dcbf52a577299bfda79d5343769",
+   "seit": "2026-12-25"
+  },
+  "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2335Z0.pdf.open.pdf": {
+   "tarife": [
+    "allianz-katzenop-basis",
+    "allianz-katzenop-smart",
+    "allianz-katzenop-komfort",
+    "allianz-katzenop-premium"
+   ],
+   "fehler": "weg"
+  },
+  "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2338Z0.pdf.open.pdf": {
+   "tarife": [
+    "allianz-hundekranken-basis",
+    "allianz-hundekranken-smart",
+    "allianz-hundekranken-komfort",
+    "allianz-hundekranken-premium",
+    "allianz-hundeop-basis",
+    "allianz-hundeop-smart",
+    "allianz-hundeop-komfort",
+    "allianz-hundeop-premium"
+   ],
+   "hash": "74f98f1a08cff8325f6894385fcc8f7f",
+   "seit": "2026-12-25"
+  },
+  "https://goa-cdeportale.allianz.de/MMS/--9/MMS--9156Z0.pdf.open.pdf": {
+   "tarife": [
+    "allianz-tierhalter-smart",
+    "allianz-tierhalter-komfort",
+    "allianz-tierhalter-premium"
+   ],
+   "hash": "9ff48e50d5d41ac07a5c9a03fe6345d3",
+   "seit": "2026-12-25"
+  },
+  "https://goa-cdeportale.allianz.de/PHA/--2/PHA--2601Z0.pdf.download.pdf": {
+   "tarife": [
+    "allianz-phv-smart"
+   ],
+   "fehler": "weg"
+  },
+  "https://goa-cdeportale.allianz.de/PHA/--2/PHA--2602Z0.pdf.download.pdf": {
+   "tarife": [
+    "allianz-phv-komfort"
+   ],
+   "fehler": "weg"
+  },
+  "https://goa-cdeportale.allianz.de/PSV/--2/PSV--2505Z0.pdf.download.pdf": {
+   "tarife": [
+    "allianz-wohngebaeude-smart"
+   ],
+   "hash": "c298cc5140e0b6b5ae1452771d187489",
+   "seit": "2026-12-25"
+  },
+  "https://goa-cdeportale.allianz.de/PSV/--2/PSV--2506Z0.pdf.download.pdf": {
+   "tarife": [
+    "allianz-wohngebaeude-komfort"
+   ],
+   "hash": "ec59f2c870db20ff8dcc63d4fdd36898",
+   "seit": "2026-12-25"
+  },
+  "https://goa-cdeportale.allianz.de/PSV/--2/PSV--2507Z0.pdf.download.pdf": {
+   "tarife": [
+    "allianz-wohngebaeude-premium"
+   ],
+   "hash": "aaec94efa7784cdf2b919802540a6dce",
+   "seit": "2026-12-25"
+  },
+  "https://goa-eportale.allianz.de/B5U/220/B5U220000Z0.pdf.download.pdf": {
+   "tarife": [
+    "allianz-kranken-plus-70"
+   ],
+   "fehler": "HTTP 403"
+  },
+  "https://goa-eportale.allianz.de/B5U/232/B5U232000Z0.pdf.download.pdf": {
+   "tarife": [
+    "allianz-zahn-75"
+   ],
+   "fehler": "HTTP 403"
+  },
+  "https://goa-eportale.allianz.de/E--/--0/E----0159Z0.pdf.download.pdf": {
+   "tarife": [
+    "allianz-sterbegeld-bestattungsschutzbrief"
+   ],
+   "fehler": "HTTP 403"
+  },
+  "https://goa-eportale.allianz.de/E-F/ID0/E-FID0356Z0.pdf.open.pdf": {
+   "tarife": [
+    "allianz-bu"
+   ],
+   "fehler": "HTTP 403"
+  },
+  "https://goa-eportale.allianz.de/PSV/--2/PSV--2510Z0.pdf.download.pdf": {
+   "tarife": [
+    "allianz-hausrat-smart",
+    "allianz-hausrat-komfort",
+    "allianz-hausrat-premium"
+   ],
+   "fehler": "HTTP 403"
+  },
+  "https://goa-eportale.allianz.de/PU-/--7/PU---7050Z0.pdf.download.pdf": {
+   "tarife": [
+    "allianz-unfall-basis"
+   ],
+   "fehler": "HTTP 403"
+  },
+  "https://goa-eportale.allianz.de/PU-/--7/PU---7052Z0.pdf.download.pdf": {
+   "tarife": [
+    "allianz-unfall-komfort"
+   ],
+   "fehler": "HTTP 403"
+  },
+  "https://hannoversche.de/dam/stg/bedingungen/bedingungen-sterbegeldversicherung-2024-03.pdf": {
+   "tarife": [
+    "hannoversche-sterbegeld-basis",
+    "hannoversche-sterbegeld-plus",
+    "hannoversche-sterbegeld-exklusiv"
+   ],
+   "hash": "b28ab68d4b0e61f15248ce1e64572238",
+   "seit": "2026-12-25"
+  },
+  "https://hansemerkur.de/hundekrankenversicherung": {
+   "tarife": [
+    "hansemerkur-hundkranken-komfort",
+    "hansemerkur-hundkranken-premium",
+    "hansemerkur-hundkranken-premiumplus"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://hansemerkur.de/katzen-op-versicherung": {
+   "tarife": [
+    "hansemerkur-katzenop-komfort",
+    "hansemerkur-katzenop-premium",
+    "hansemerkur-katzenop-premiumplus"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://hansemerkur.de/katzenkrankenversicherung": {
+   "tarife": [
+    "hansemerkur-katzekranken-komfort",
+    "hansemerkur-katzekranken-premium",
+    "hansemerkur-katzekranken-premiumplus"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://helden.de/dokumente/E-Bike_&_Fahrradschutz_V2/Bedingungswerk_E-Bike-_&_Fahrradschutz_helden_de_V5.1.pdf": {
+   "tarife": [
+    "helden-fahrrad-ebike"
+   ],
+   "hash": "2e4223c36df9d7eccd00f8f9c6964438",
+   "seit": "2026-12-25"
+  },
+  "https://insurance.wertgarantie.com/downloads/5d2f9717-d793-44d1-b127-4f0c3e17c602": {
+   "tarife": [
+    "wertgarantie-komplettschutz-bike"
+   ],
+   "hash": "f6896affc4de0d29e939d5390b8b5086",
+   "seit": "2026-12-25"
+  },
+  "https://interrisk.de/wMedia/docs/berufsunfaehigkeit-downloads/versicherungsbedingungen/B922_pdf-12.25.19.pdf": {
+   "tarife": [
+    "interrisk-bu-xxl"
+   ],
+   "hash": "fa69c163b7624148c43cbdd776a310f3",
+   "seit": "2026-12-25"
+  },
+  "https://interrisk.de/wMedia/docs/risikoleben-downloads/versicherungsbedingungen/B932_pdf-12.25.9.pdf": {
+   "tarife": [
+    "interrisk-risikoleben-xxl-plus"
+   ],
+   "hash": "17c17d59ed3241e415f2697988b36247",
+   "seit": "2026-12-25"
+  },
+  "https://interrisk.de/wMedia/docs/sterbegeld-downloads/versicherungsbedingungen/B98_pdf-12.25.18.pdf": {
+   "tarife": [
+    "interrisk-sterbegeld"
+   ],
+   "hash": "6b06b29fc43c16df2c8a093a5f8bbc25",
+   "seit": "2026-12-25"
+  },
+  "https://jahangir-sanaie.ergo.de/content/dam/ergo/pdf/leben/rlv_highlightblatt_premium.pdf.coredownload.pdf": {
+   "tarife": [
+    "ergo-risikoleben-grundschutz",
+    "ergo-risikoleben-komfort",
+    "ergo-risikoleben-premium"
+   ],
+   "fehler": "HTTP 503"
+  },
+  "https://k.hansemerkur.de/resource/blob/333360/cd80854983845697ea0b448e6567335a/allgemeine-versicherungsbedingungen-avb--data.pdf": {
+   "tarife": [
+    "hansemerkur-sterbegeld-senior-care"
+   ],
+   "hash": "289f7682d16febfbdc95f591b07b1fd3",
+   "seit": "2026-12-25"
+  },
+  "https://kvoptimal.de/wp-content/uploads/2017/10/AVB_Inter_Qualimed.pdf": {
+   "tarife": [
+    "inter-kranken-qualimed-basis"
+   ],
+   "hash": "3386ee643fedd55256c2f5bbb5a6ca91",
+   "seit": "2026-12-25"
+  },
+  "https://landingpage.vema-eg.de/MWY5Nnw%3D/hk-phv/prod/hk-phv/media/verbraucherinformationen.pdf": {
+   "tarife": [
+    "haftpflichtkasse-phv-einfach-gut",
+    "haftpflichtkasse-phv-einfach-besser",
+    "haftpflichtkasse-phv-einfach-komplett"
+   ],
+   "hash": "78c00209fbcefd4757cb5c8ab26f9481",
+   "seit": "2026-12-25"
+  },
+  "https://makler.neodigital.de/app/uploads/sites/2/2025/07/Bedingungen_PHV_NEO_M.pdf": {
+   "tarife": [
+    "neodigital-phv-neo-m"
+   ],
+   "fehler": "weg"
+  },
+  "https://mas.uelzener.de/frontend/uelzener/assets/dokumente/Hundehalter-Haftpflicht_Leistungs%C3%BCbersicht.pdf": {
+   "tarife": [
+    "uelzener-tierhalter-hund"
+   ],
+   "hash": "f8f0b05111dee563c87489ab6c519892",
+   "seit": "2026-12-25"
+  },
+  "https://mas.uelzener.de/frontend/uelzener/assets/pdf/pferd/haftpflicht/Haftpflicht_Leistung.pdf": {
+   "tarife": [
+    "uelzener-pferdehalter"
+   ],
+   "hash": "be491e614e841e25e4af19004399f082",
+   "seit": "2026-12-25"
+  },
+  "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bk/bedingungen_2/K3868.pdf": {
+   "tarife": [
+    "barmenia-ktg"
+   ],
+   "hash": "c94483363f0461d3e32523161a8fc6ce",
+   "seit": "2026-12-25"
+  },
+  "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bk/bedingungen_2/K4932.pdf": {
+   "tarife": [
+    "barmenia-pflege-100"
+   ],
+   "hash": "1b9a476eaaf3b2c5b12290fb3c44d811",
+   "seit": "2026-12-25"
+  },
+  "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bk/bedingungen_2/K5286.pdf": {
+   "tarife": [
+    "barmenia-ambulant-mehr-gesundheit-500"
+   ],
+   "hash": "28be35d0a861953e06cd9d0639c7535a",
+   "seit": "2026-12-25"
+  },
+  "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bk/bedingungen_2/K5288.pdf": {
+   "tarife": [
+    "barmenia-ambulant-mehr-gesundheit-2000"
+   ],
+   "hash": "164175292edd25803be403389514a9ba",
+   "seit": "2026-12-25"
+  },
+  "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bl/bedingungen_3/216805.pdf": {
+   "tarife": [
+    "gothaer-sterbegeld"
+   ],
+   "hash": "964675d8679d3b7f6b6abaeaa5237b77",
+   "seit": "2026-12-25"
+  },
+  "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bl/bedingungen_3/216810.pdf": {
+   "tarife": [
+    "gothaer-risikoleben-basis",
+    "gothaer-risikoleben-komfort",
+    "gothaer-risikoleben-premium"
+   ],
+   "hash": "f5d40014ca10ced9003f34e40dc7847d",
+   "seit": "2026-12-25"
+  },
+  "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bl/bedingungen_3/216821.pdf": {
+   "tarife": [
+    "barmenia-gf-basis",
+    "barmenia-gf-plus",
+    "barmenia-gf-premium"
+   ],
+   "hash": "84f61188f43a0f8f28c37f70c83915cb",
+   "seit": "2026-12-25"
+  },
+  "https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/f9601-verbraucherinformation-wohngebaeude.pdf": {
+   "tarife": [
+    "bgv-wohngebaeude-klassik",
+    "bgv-wohngebaeude-exklusiv"
+   ],
+   "hash": "bebd418fdcba044b57c77db15f5622b1",
+   "seit": "2026-12-25"
+  },
+  "https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/f9632-verbraucherinformation-hausrat.pdf": {
+   "tarife": [
+    "bgv-hausrat-klassik",
+    "bgv-hausrat-exklusiv"
+   ],
+   "hash": "00f5fc00f4e3f03cd5eb0774537a1b1c",
+   "seit": "2026-12-25"
+  },
+  "https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/f9635-verbraucherinformation-privathaftpflicht.pdf": {
+   "tarife": [
+    "bgv-phv-basis",
+    "bgv-phv-klassik",
+    "bgv-phv-exklusiv"
+   ],
+   "hash": "bdc0e216eaf0bcbc8cb637197f1ebade",
+   "seit": "2026-12-25"
+  },
+  "https://medien.devk.de/assets/content/download/produkte/haftpflicht/devk-haftpflicht-kundeninfo-41064-2025-05.pdf?versionId=Ij7laGBNrekT7cvJyGk8bEe3M4rYBKWe": {
+   "tarife": [
+    "devk-phv-basis",
+    "devk-phv-komfort",
+    "devk-phv-premium"
+   ],
+   "hash": "d8ff8002dcd1fef1df9cad7463426b85",
+   "seit": "2026-12-25"
+  },
+  "https://medien.devk.de/assets/content/download/produkte/kranken/devk-krankenvoll-kundeninfo-90038-2024-07.pdf": {
+   "tarife": [
+    "devk-kranken-am-v0"
+   ],
+   "hash": "14c0d828c14afc5de867fd8ce386960b",
+   "seit": "2026-12-25"
+  },
+  "https://neodigital.de/app/uploads/2025/06/PHV_NEO_L_2025_D01.pdf": {
+   "tarife": [
+    "neodigital-phv-neo-l"
+   ],
+   "fehler": "weg"
+  },
+  "https://neodigital.de/app/uploads/2025/06/PHV_NEO_S_2025_D01.pdf": {
+   "tarife": [
+    "neodigital-phv-neo-s"
+   ],
+   "fehler": "weg"
+  },
+  "https://partner-dok.signal-iduna.de/content/dam/si-documents/2/23/23196xx.pdf.coredownload.inline.pdf": {
+   "tarife": [
+    "signal-bu-worklife-exklusiv-plus"
+   ],
+   "hash": "948ee9191427f3d1f2bcd5e0d84a2eca",
+   "seit": "2026-12-25"
+  },
+  "https://partner.hannoversche.de/dam/gfv/bedingungen/bedingungen-grundfaehigkeitsversicherung-aktuell.pdf": {
+   "tarife": [
+    "hannoversche-gf-basis",
+    "hannoversche-gf-premium"
+   ],
+   "hash": "ca4a1e622b77089d3dd2e493bdd2fa67",
+   "seit": "2026-12-25"
+  },
+  "https://reisekranken.signal-iduna.de/assets/pdf/SI-JRK.pdf": {
+   "tarife": [
+    "signal-iduna-reise-jrk"
+   ],
+   "fehler": "nicht erreichbar"
+  },
+  "https://reiseversicherung.com/fileadmin/user_upload/VB-RS_2024__JRV-D_.pdf": {
+   "tarife": [
+    "hansemerkur-jahres-reiseruecktritt"
+   ],
+   "hash": "b4bdc0caf47f5042e69a5e4cf8fa5627",
+   "seit": "2026-12-25"
+  },
+  "https://reiseversicherung.com/fileadmin/user_upload/Versicherungsbedingungen_ERGO_Direkt_Jahresreisekrankenversicherung.pdf": {
+   "tarife": [
+    "ergo-reise-rd"
+   ],
+   "hash": "2a13e70e4f1c84a6a7a377edea47ef17",
+   "seit": "2026-12-25"
+  },
+  "https://rhion.digital/fileadmin/redaktion/DOWNLOADS/Bedingungen/1_Privatkunden/4-1_Haftpflicht/1_Allgemeine_Bedingungen_und_Informationen/HP2901_2026_10_AVB_PHV2026.pdf": {
+   "tarife": [
+    "rhion-phv-standard",
+    "rhion-phv-plus",
+    "rhion-phv-premium"
+   ],
+   "hash": "4d31753402ba272feb6ad360ce8c7a30",
+   "seit": "2026-12-25"
+  },
+  "https://signal-iduna.de/content/dam/si-documents/2/23/23197xx.pdf.coredownload.inline.pdf": {
+   "tarife": [
+    "signal-gf-worklife-komfort"
+   ],
+   "hash": "0f60819c02909edfd68bac4c7be43324",
+   "seit": "2026-12-25"
+  },
+  "https://signal-iduna.de/content/dam/si-documents/5/53/hausrat-avb/versicherungsbedingungen_hausrat_premium.pdf.coredownload.inline.pdf": {
+   "tarife": [
+    "signal-iduna-hausrat-pur",
+    "signal-iduna-hausrat-basis",
+    "signal-iduna-hausrat-premium"
+   ],
+   "hash": "e77f4f8fd350ffc76e834cbd538d175a",
+   "seit": "2026-12-25"
+  },
+  "https://signal-iduna.de/content/dam/si-documents/6/63/63023xx.pdf.coredownload.inline.pdf": {
+   "tarife": [
+    "signal-iduna-phv-pur"
+   ],
+   "hash": "0ba244ecb31bfaf70417fe00a34ceba6",
+   "seit": "2026-12-25"
+  },
+  "https://signal-iduna.de/content/dam/si-documents/6/63/63025xx.pdf.coredownload.inline.pdf": {
+   "tarife": [
+    "signal-iduna-phv-premium"
+   ],
+   "hash": "7f35eafeba5a387e3057af0adfa1cc27",
+   "seit": "2026-12-25"
+  },
+  "https://signal-iduna.de/content/dam/si-documents/6/63/versicherungsbedingungen_fuer_privathaftpflicht(basis).pdf.coredownload.inline.pdf": {
+   "tarife": [
+    "signal-iduna-phv-basis"
+   ],
+   "hash": "134c9172027c163eb7a7c7e482da09d7",
+   "seit": "2026-12-25"
+  },
+  "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_ambulanterzusatz_tarifazplus.pdf": {
+   "tarife": [
+    "huk-ambulant-azplus"
+   ],
+   "hash": "032118135b32254fb2e4579b74ab9341",
+   "seit": "2026-12-25"
+  },
+  "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_fahrradschutz.pdf": {
+   "tarife": [
+    "huk-fahrrad-schutz"
+   ],
+   "hash": "610f6a877761aae0358507851cf12656",
+   "seit": "2026-12-25"
+  },
+  "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_hausratversicherung.pdf": {
+   "tarife": [
+    "huk-hausrat-basis",
+    "huk-hausrat-classic",
+    "huk-hausrat-classic-plus"
+   ],
+   "hash": "1c12fc9f6d7dd5e7849203f9f02fc433",
+   "seit": "2026-12-25"
+  },
+  "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_krankentagegeld.pdf": {
+   "tarife": [
+    "huk-ktg"
+   ],
+   "hash": "ccebc6e270c1a78d10d8093cba87d39e",
+   "seit": "2026-12-25"
+  },
+  "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_privathaftpflicht.pdf": {
+   "tarife": [
+    "huk-coburg-phv-basis",
+    "huk-coburg-phv-classic",
+    "huk-coburg-phv-classic-plus"
+   ],
+   "hash": "dae7ae6b397f8c818bc851835cc4e560",
+   "seit": "2026-12-25"
+  },
+  "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_rechtsschutz.pdf": {
+   "tarife": [
+    "huk-rechtsschutz-basis",
+    "huk-rechtsschutz-plus"
+   ],
+   "hash": "cc368fb45c256175140b15c94d874dc4",
+   "seit": "2026-12-25"
+  },
+  "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_risikolebensversicherung.pdf": {
+   "tarife": [
+    "huk-risikoleben-classic",
+    "huk-risikoleben-premium",
+    "huk-risikoleben-premiumplus"
+   ],
+   "hash": "0c582d7b5f77768ef13bf8a127690a69",
+   "seit": "2026-12-25"
+  },
+  "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_tierhalterhaftpflicht.pdf": {
+   "tarife": [
+    "huk-tierhalter-hund"
+   ],
+   "hash": "ffaa2ade1531b52149f9b28d8a86b80c",
+   "seit": "2026-12-25"
+  },
+  "https://static.c.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_wohngebaudeversicherung.pdf": {
+   "tarife": [
+    "huk-wohngebaeude-basis",
+    "huk-wohngebaeude-classic",
+    "huk-wohngebaeude-plus"
+   ],
+   "hash": "72bcd514f8c64c3651203ef9be8fbd46",
+   "seit": "2026-12-25"
+  },
+  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/APV204U_0125.pdf": {
+   "tarife": [
+    "vrk-kranken-eco1"
+   ],
+   "fehler": "weg"
+  },
+  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/HSV41124_10-24.pdf": {
+   "tarife": [
+    "vrk-unfall-basis",
+    "vrk-unfall-classic"
+   ],
+   "fehler": "weg"
+  },
+  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/HSV61126_0626.pdf": {
+   "tarife": [
+    "vrk-wohngebaeude-basis",
+    "vrk-wohngebaeude-classic",
+    "vrk-wohngebaeude-plus"
+   ],
+   "fehler": "weg"
+  },
+  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/PKV-Tarif-Premium-avb-APV1000U_01-25_avb.pdf": {
+   "tarife": [
+    "vrk-kranken-premium0"
+   ],
+   "fehler": "weg"
+  },
+  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_hausratversicherung.pdf": {
+   "tarife": [
+    "vrk-hausrat-basis",
+    "vrk-hausrat-classic",
+    "vrk-hausrat-classic-plus"
+   ],
+   "hash": "701c1fe2692e0bd234d9917fa0fa4f41",
+   "seit": "2026-12-25"
+  },
+  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_privat-haftpflicht.pdf": {
+   "tarife": [
+    "vrk-phv-basis",
+    "vrk-phv-classic",
+    "vrk-phv-classic-plus"
+   ],
+   "hash": "5383d93e03798f9cc774872fc27e63dd",
+   "seit": "2026-12-25"
+  },
+  "https://tk.de/resource/blob/2172184/21421b792abc4c3abf4f783717cb4ea6/envivas-vertragsunterlagen-klinikflex-data-data.pdf": {
+   "tarife": [
+    "envivas-stationaer-klinikflex-max",
+    "envivas-stationaer-klinikflex-m"
+   ],
+   "fehler": "weg"
+  },
+  "https://uelzener.de/app/uploads/2025/07/Leistungsuebersicht_Katze_OP_KV_0725.pdf": {
+   "tarife": [
+    "uelzener-katzenop",
+    "uelzener-katzenkranken"
+   ],
+   "hash": "9090da8f51576238c2f472866d02e989",
+   "seit": "2026-12-25"
+  },
+  "https://universa.de/site/assets/files/112016/lvb-001_avb_exklusivsbu.pdf": {
+   "tarife": [
+    "universa-bu-exklusiv"
+   ],
+   "fehler": "weg"
+  },
+  "https://universa.de/site/assets/files/112017/lvb-002_avb_premium_sbu.pdf": {
+   "tarife": [
+    "universa-bu-premium"
+   ],
+   "hash": "52f537d519a11ac04b27c45007da1314",
+   "seit": "2026-12-25"
+  },
+  "https://universa.de/site/assets/files/133733/bedingungen-private_zusatzversicherung-stationaer-uni_sz_e-uni_opti.pdf": {
+   "tarife": [
+    "universa-stationaer-uni-sz-e"
+   ],
+   "hash": "9573a88ddb3ddd783fc50174b2640d51",
+   "seit": "2026-12-25"
+  },
+  "https://universa.de/site/assets/files/133757/bedingungen-private_zusatzversicherung-krankentagegeld-uni_kt.pdf": {
+   "tarife": [
+    "universa-ktg-uni-kt"
+   ],
+   "hash": "8fb0cf86a38f7958dca372be49f04e80",
+   "seit": "2026-12-25"
+  },
+  "https://vgh.de/rechtsschutzleistungen": {
+   "tarife": [
+    "vgh-rechtsschutz-pbv",
+    "vgh-rechtsschutz-plus"
+   ],
+   "hash": "7941deae1dba7ed7da0fec0240dfe3a6",
+   "seit": "2026-12-25"
+  },
+  "https://vhv.de/ds/102.0005.71.pdf": {
+   "tarife": [
+    "vhv-phv-klassik-garant",
+    "vhv-phv-klassik-garant-exklusiv"
+   ],
+   "hash": "816f0f23bbcc161b4f165e887b05d3f6",
+   "seit": "2026-12-25"
+  },
+  "https://vhv.de/ds/102.0031.88.pdf": {
+   "tarife": [
+    "vhv-tierhalter-klassik-garant"
+   ],
+   "hash": "cf623da4f4a170ae04dc392541753eff",
+   "seit": "2026-12-25"
+  },
+  "https://vpv.de/content/produkte/dokumente/prospekte-und-bedingungen/volkspflege-bedingungen.pdf": {
+   "tarife": [
+    "vpv-pflege-basis",
+    "vpv-pflege-exklusiv"
+   ],
+   "fehler": "weg"
+  },
+  "https://wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/krankenversicherung/40257_AVB-Pflegezusatzversicherung.pdf": {
+   "tarife": [
+    "wuerttembergische-pflege-pz"
+   ],
+   "hash": "2269a297ba104971cddf68aa6601f332",
+   "seit": "2026-12-25"
+  },
+  "https://www.adac.de/-/media/pdf/versicherungen/aks/adac_auslandskrankenschutz-basis_informationsblatt_und_versicherungsdokumente_07_26.pdf": {
+   "tarife": [
+    "adac-reise-basis"
+   ],
+   "hash": "3d2715cf8f7dee074919077f9fb2f124",
+   "seit": "2026-12-25"
+  },
+  "https://www.adac.de/-/media/pdf/versicherungen/aks/adac_auslandskrankenschutz-exklusiv_informationsblatt_und_versicherungsdokumente_07_26.pdf": {
+   "tarife": [
+    "adac-reise-exklusiv"
+   ],
+   "hash": "5865872a858785dabf125a892f86677e",
+   "seit": "2026-12-25"
+  },
+  "https://www.adac.de/-/media/pdf/versicherungen/aks/adac_auslandskrankenschutz-premium_informationsblatt_und_versicherungsdokumente_07_26.pdf": {
+   "tarife": [
+    "adac-reise-premium"
+   ],
+   "hash": "70de8be408118dd77a5f4315123df818",
+   "seit": "2026-12-25"
+  },
+  "https://www.adac.de/-/media/pdf/versicherungen/brs/verbraucherinfo_rechtschutzversicherung.pdf": {
+   "tarife": [
+    "adac-rechtsschutz-grundschutz",
+    "adac-rechtsschutz-premium"
+   ],
+   "hash": "a38944173e471a344639a208de1dd50c",
+   "seit": "2026-12-25"
+  },
+  "https://www.adac.de/-/media/pdf/versicherungen/fvr/informationsblatt-und-vertragsdokumente_adac_fahrrad-versicherung_11_26.pdf": {
+   "tarife": [
+    "adac-fahrrad-einzel"
+   ],
+   "hash": "b6060a2090727c919aedac9ded6e2e94",
+   "seit": "2026-12-25"
+  },
+  "https://www.adac.de/-/media/pdf/versicherungen/phv/adac_privathaftpflicht-versicherung-basis_informationsblatt_und_versicherungsdokumente_08_26.pdf": {
+   "tarife": [
+    "adac-phv-basis"
+   ],
+   "hash": "d12c720e14af65d0c0cb32a84ead6bb1",
+   "seit": "2026-12-25"
+  },
+  "https://www.adac.de/-/media/pdf/versicherungen/phv/adac_privathaftpflicht-versicherung-exklusiv_informationsblatt_und_versicherungsdokumente_08_26.pdf": {
+   "tarife": [
+    "adac-phv-exklusiv"
+   ],
+   "fehler": "weg"
+  },
+  "https://www.adac.de/-/media/pdf/versicherungen/rrv/adac_reiseruecktritts-versicherung-exklusiv_informationsblatt_und_versicherungsdokumente_07_26.pdf": {
+   "tarife": [
+    "adac-reiseruecktritt-basis",
+    "adac-reiseruecktritt-exklusiv"
+   ],
+   "hash": "4cda2eb4846c60a669156ab38e0ba098",
+   "seit": "2026-12-25"
+  },
+  "https://www.adac.de/produkte/versicherungen/autoversicherung/tarife-und-leistungen/": {
+   "tarife": [
+    "adac-kfz-basis",
+    "adac-kfz-komfort",
+    "adac-kfz-premium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.adam-riese.de/downloads/AVB_EBIKE_Besser.pdf": {
+   "tarife": [
+    "adam-riese-ebike-besser"
+   ],
+   "hash": "71f223c7e8923553e541061e1edfb58d",
+   "seit": "2026-12-25"
+  },
+  "https://www.adam-riese.de/downloads/AVB_HHV_Besser.pdf": {
+   "tarife": [
+    "adam-riese-tierhalter-besser"
+   ],
+   "hash": "1f9a4f00caabf74c9d362c736e69c16a",
+   "seit": "2026-12-25"
+  },
+  "https://www.adam-riese.de/downloads/AVB_HHV_Riesig.pdf": {
+   "tarife": [
+    "adam-riese-tierhalter-riesig"
+   ],
+   "hash": "e177ab1ecd59c17fa89c33247c1e0ad4",
+   "seit": "2026-12-25"
+  },
+  "https://www.advocard.de/files/userdata/content/pdf/arb/advocard_allgemeine-rechtsschutzbedingungen.pdf": {
+   "tarife": [
+    "advocard-rechtsschutz-360-privat"
+   ],
+   "hash": "32d7325d7e83e173d1356be52fbdedb5",
+   "seit": "2026-12-25"
+  },
+  "https://www.agila.de/images/pdf/Vertragswerke/2026-07-15_DE_AGILA_Vertragswerk_barrierefrei.pdf": {
+   "tarife": [
+    "agila-katzenop-ops",
+    "agila-hundeop-ops"
+   ],
+   "hash": "224384f46cd4231e1f8025ef37da9c4f",
+   "seit": "2026-12-25"
+  },
+  "https://www.allianz.de/vorsorge/risikolebensversicherung/vergleich/": {
+   "tarife": [
+    "allianz-risikoleben-basis",
+    "allianz-risikoleben-plus"
+   ],
+   "fehler": "HTTP 403"
+  },
+  "https://www.alte-leipziger.de/-/media/druckstuecke/deklarationsvergleich/pp/701/deklarationsvergleichpferdehalterhaftpflichtpp701pdf/deklarationsvergleich-pferdehalterhaftpflicht-pp701.pdf": {
+   "tarife": [
+    "alte-leipziger-pferd-classic",
+    "alte-leipziger-pferd-comfort"
+   ],
+   "hash": "642624f6b83d54c8dfb41e51a668033f",
+   "seit": "2026-12-25"
+  },
+  "https://www.alte-leipziger.de/bedingungen-allgemeine-bedingungen-berufsunfaehigkeitsversicherung-pm2300.pdf": {
+   "tarife": [
+    "alteleipziger-bu-bv10"
+   ],
+   "hash": "3a885ee6c776b887c65ff1a788b93c15",
+   "seit": "2026-12-25"
+  },
+  "https://www.alte-leipziger.de/deklarationsvergleich-hausrat-pp136.pdf": {
+   "tarife": [
+    "alte-leipziger-hausrat-compact",
+    "alte-leipziger-hausrat-classic",
+    "alte-leipziger-hausrat-comfort"
+   ],
+   "hash": "1d14b83bc5ff396a05176055b5fa4488",
+   "seit": "2026-12-25"
+  },
+  "https://www.alte-leipziger.de/deklarationsvergleich-hundehalterhaftpflicht-pp702.pdf": {
+   "tarife": [
+    "alte-leipziger-tierhalter-classic",
+    "alte-leipziger-tierhalter-comfort"
+   ],
+   "hash": "90a7bfa87f7240378cf6f8b76f0d576d",
+   "seit": "2026-12-25"
+  },
+  "https://www.alte-leipziger.de/tarif-nk-pm19.pdf": {
+   "tarife": [
+    "hallesche-kranken-nk"
+   ],
+   "hash": "97fb42ec1e323b975613fef8d19c590f",
+   "seit": "2026-12-25"
+  },
+  "https://www.arag.de/assets/document/arag-bedingungen-haushalt-schutz.pdf": {
+   "tarife": [
+    "arag-hausrat-basis",
+    "arag-hausrat-komfort",
+    "arag-hausrat-premium"
+   ],
+   "hash": "094ee439f8123a3a397a2af9c30c7511",
+   "seit": "2026-12-25"
+  },
+  "https://www.arag.de/assets/document/arag-bedingungen-kv-zusatz.pdf": {
+   "tarife": [
+    "arag-ambulant-483",
+    "arag-ktg-37",
+    "arag-stationaer-medklinik-1bett",
+    "arag-stationaer-medklinik-2bett"
+   ],
+   "hash": "dfdb38aa83fc49888b6affe71b403794",
+   "seit": "2026-12-25"
+  },
+  "https://www.arag.de/assets/document/arag-bedingungen-pflegezusatz.pdf": {
+   "tarife": [
+    "arag-pflege-pin"
+   ],
+   "hash": "a76384c7e8ee3985f7de1b38c2d9ce47",
+   "seit": "2026-12-25"
+  },
+  "https://www.arag.de/assets/document/arag-bedingungen-phv-thv.pdf": {
+   "tarife": [
+    "arag-phv-basis",
+    "arag-phv-komfort",
+    "arag-phv-premium"
+   ],
+   "hash": "d3849a4300cbf3563beda4aedcacfe2d",
+   "seit": "2026-12-25"
+  },
+  "https://www.arag.de/assets/document/arag-bedingungen-rs-arb.pdf": {
+   "tarife": [
+    "arag-rechtsschutz-kompakt",
+    "arag-rechtsschutz-komfort",
+    "arag-rechtsschutz-premium"
+   ],
+   "hash": "3c0a8a7c226e3b845edd85a5dfb2d55e",
+   "seit": "2026-12-25"
+  },
+  "https://www.arag.de/assets/document/arag-bedingungen-unfall-schutz.pdf": {
+   "tarife": [
+    "arag-unfall-basis",
+    "arag-unfall-komfort",
+    "arag-unfall-premium"
+   ],
+   "hash": "a783cb5c3f6d7947c4ce09ff613e5435",
+   "seit": "2026-12-25"
+  },
+  "https://www.arag.de/assets/document/arag-bedingungen-wohngebaeude.pdf": {
+   "tarife": [
+    "arag-wohngebaeude-basis",
+    "arag-wohngebaeude-komfort"
+   ],
+   "hash": "da9e3e868d3614fdcb821af3d6739959",
+   "seit": "2026-12-25"
+  },
+  "https://www.arag.de/assets/document/arag-bedingungen-zahnzusatz.pdf": {
+   "tarife": [
+    "arag-zahn-dent70",
+    "arag-zahn-dent90",
+    "arag-zahn-dent90plus",
+    "arag-zahn-dent100"
+   ],
+   "hash": "368f0085e62d6274790d7a96133d2b95",
+   "seit": "2026-12-25"
+  },
+  "https://www.arag.de/assets/document/bedingungen-arag-auslandsreise-5.2024.pdf": {
+   "tarife": [
+    "arag-reise-rkj"
+   ],
+   "hash": "f43483f587f8f16f25c6227ad70f1432",
+   "seit": "2026-12-25"
+  },
+  "https://www.arag.de/medien/pdf/bedingungen/gesundheit/arag-pkv-bedingungen.pdf": {
+   "tarife": [
+    "arag-kranken-medbest"
+   ],
+   "hash": "3afbe719785502341f09bc1fbb48e9d4",
+   "seit": "2026-12-25"
+  },
+  "https://www.arag.de/tierversicherung/hundehaftpflicht/": {
+   "tarife": [
+    "arag-tierhalter-basis",
+    "arag-tierhalter-komfort",
+    "arag-tierhalter-premium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.arcd.de/fileadmin/Dokumente/Versicherungen/Kfz-Versicherung/Tarifvergleich-Basis-Premium.pdf": {
+   "tarife": [
+    "arcd-kfz-basis",
+    "arcd-kfz-premium"
+   ],
+   "hash": "795a9b23e6125be2bd87d1605e4e0daf",
+   "seit": "2026-12-25"
+  },
+  "https://www.barmeniagothaer.de/app/dvzui/ui-api/download?artNr=216485": {
+   "tarife": [
+    "gothaer-wohngebaeude-basis",
+    "gothaer-wohngebaeude-plus",
+    "gothaer-wohngebaeude-premium"
+   ],
+   "hash": "2f1bfcfa28cfc557dbf8c41b77d54c41",
+   "seit": "2026-12-25"
+  },
+  "https://www.barmeniagothaer.de/hausratversicherung/": {
+   "tarife": [
+    "gothaer-hausrat-klassik",
+    "gothaer-hausrat-plus",
+    "gothaer-hausrat-premium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.barmeniagothaer.de/private-unfallversicherung/": {
+   "tarife": [
+    "gothaer-unfall-basis",
+    "gothaer-unfall-klassik",
+    "gothaer-unfall-premium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.bgv.de/media/verbraucherinfos/privat/verbraucherinfo-rechtsschutz-2024.pdf": {
+   "tarife": [
+    "bgv-rechtsschutz-exklusiv"
+   ],
+   "fehler": "weg"
+  },
+  "https://www.concordia.de/fileadmin/user_upload/Website/Produkte/Gesundheit-Pflege/Kranken-und-Pflege/Zahn-Zusatz/Zahnaktion/KVu-501-2022-07.pdf": {
+   "tarife": [
+    "concordia-zahn-plus"
+   ],
+   "fehler": "weg"
+  },
+  "https://www.concordia.de/fileadmin/user_upload/Website/Unternehmen/Dateien/Umwelt-Nachhaltigkeit/VH-210-2023-07.pdf": {
+   "tarife": [
+    "concordia-hausrat-basis",
+    "concordia-hausrat-basis-plus",
+    "concordia-hausrat-sorglos"
+   ],
+   "hash": "088d20425080dee736a65f1ce7ce7b32",
+   "seit": "2026-12-25"
+  },
+  "https://www.continentale.de/documents/39054/1531286855/continentale-sv-protectionplus-top-schutz-versicherungsbedingungen-5180.pdf": {
+   "tarife": [
+    "continentale-phv-top"
+   ],
+   "hash": "d24a4f93f39bf893dbeeac33f417fe87",
+   "seit": "2026-12-25"
+  },
+  "https://www.continentale.de/documents/39054/1531286855/continentale-sv-protectionplus-xl-versicherungsbedingungen-5178.pdf": {
+   "tarife": [
+    "continentale-phv-xl"
+   ],
+   "hash": "0e2a2128814ace9a5c2eb226425433ae",
+   "seit": "2026-12-25"
+  },
+  "https://www.continentale.de/documents/39054/1531286855/continentale-sv-protectionplus-xxl-versicherungsbedingungen-5179.pdf": {
+   "tarife": [
+    "continentale-phv-xxl"
+   ],
+   "hash": "e1f76a852146a5d3a9e9e8757820f55e",
+   "seit": "2026-12-25"
+  },
+  "https://www.continentale.de/documents/39054/16670191/continentale-kv-avb-zusatzversicherte-versicherungsbedingungen-2106.pdf/33481af8-ae36-c93f-1793-e8a73ddad364": {
+   "tarife": [
+    "continentale-ambulant-cek-plus",
+    "continentale-stationaer-sg1",
+    "continentale-stationaer-sg2",
+    "continentale-zahn-cezp"
+   ],
+   "hash": "0e1bf9b0ea4184fd23c3b2806c9035d2",
+   "seit": "2026-12-25"
+  },
+  "https://www.continentale.de/hausratversicherung": {
+   "tarife": [
+    "continentale-hausrat-xl",
+    "continentale-hausrat-xxl",
+    "continentale-hausrat-top"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.cosmosdirekt.de/autoversicherung/": {
+   "tarife": [
+    "cosmosdirekt-kfz-basis",
+    "cosmosdirekt-kfz-comfort"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.cosmosdirekt.de/resource/blob/88938/6e8caa7125a3fa6868a476f25be46150/allg-bedingungen-berufsunfaehigkeitsversicherung-la-1235-a--data.pdf": {
+   "tarife": [
+    "cosmosdirekt-bu"
+   ],
+   "hash": "5049950d007af2797930584111eb3da9",
+   "seit": "2026-12-25"
+  },
+  "https://www.cosmosdirekt.de/risikolebensversicherung/risikolebensversicherung-vergleich/": {
+   "tarife": [
+    "cosmosdirekt-risikoleben-basis",
+    "cosmosdirekt-risikoleben-comfort",
+    "cosmosdirekt-risikoleben-premium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.da-direkt.de/-/media/Project/DADirekt/Website/dateien-pdf/Versicherungen-PDS/Zahnzusatz/DA-Direkt-Zahnschutz_AZB_Tarifblatt-V3-NL.pdf": {
+   "tarife": [
+    "da-direkt-zahn-komfort",
+    "da-direkt-zahn-premium",
+    "da-direkt-zahn-premium-plus"
+   ],
+   "hash": "7c678f5060c796b92cf6ecb133f09aa0",
+   "seit": "2026-12-25"
+  },
+  "https://www.da-direkt.de/autoversicherung/": {
+   "tarife": [
+    "da-direkt-kfz-basis",
+    "da-direkt-kfz-komfort",
+    "da-direkt-kfz-komfortplus"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.deutsche-bank.de/dam/deutschebank/de/shared/pdf/versichern-vorsorge/Zurich_Leistungsuebersicht_Wohngebaeude.pdf": {
+   "tarife": [
+    "zurich-wohngebaeude-basis",
+    "zurich-wohngebaeude-top"
+   ],
+   "hash": "77957c5e63b7419215a7c588a1115362",
+   "seit": "2026-12-25"
+  },
+  "https://www.deutsche-familienversicherung.de/fileadmin/media/pdf/produkte/pflege/versicherungsbedingungen.pdf": {
+   "tarife": [
+    "dfv-pflege-deutschlandpflege"
+   ],
+   "hash": "c4f9c5cee4013e7e68a99bab15d6cc82",
+   "seit": "2026-12-25"
+  },
+  "https://www.deutsche-familienversicherung.de/fileadmin/media/pdf/produkte/stationaer/versicherungsbedingungen-auslandskranken.pdf": {
+   "tarife": [
+    "dfv-reise"
+   ],
+   "hash": "7c17ae2afc206b150a8ddd1e266db501",
+   "seit": "2026-12-25"
+  },
+  "https://www.deutsche-familienversicherung.de/fileadmin/media/pdf/produkte/tierkranken/versicherungsbedingungen.pdf": {
+   "tarife": [
+    "dfv-hundeop"
+   ],
+   "hash": "7f252ab5b15f1818bc2be101d2e20362",
+   "seit": "2026-12-25"
+  },
+  "https://www.deutsche-familienversicherung.de/fileadmin/media/pdf/produkte/zahnzusatz/versicherungsbedingungen.pdf": {
+   "tarife": [
+    "dfv-zahn-komfort",
+    "dfv-zahn-premium",
+    "dfv-zahn-exklusiv"
+   ],
+   "hash": "18d67ea8821cf8a94ae8dc38b51f6901",
+   "seit": "2026-12-25"
+  },
+  "https://www.devk.de/media/content/download/produkte/hauswohnen/DEVK-Hausrat-Kundeninfo-41018-2024-08.pdf": {
+   "tarife": [
+    "devk-hausrat-basis",
+    "devk-hausrat-komfort",
+    "devk-hausrat-premium"
+   ],
+   "hash": "0b50d62da313abc8e628f59eaf321402",
+   "seit": "2026-12-25"
+  },
+  "https://www.devk.de/media/content/download/produkte/rechtsschutz/DEVK-RS-Produktinfo-08505-500-2024-01.pdf": {
+   "tarife": [
+    "devk-rechtsschutz-komfort",
+    "devk-rechtsschutz-premium"
+   ],
+   "hash": "32f92238789b874bf9b4f53796e2dcaa",
+   "seit": "2026-12-25"
+  },
+  "https://www.devk.de/media/content/download/produkte/unfall/DEVK-Unfall-Kundeninfo-41070-2024-03.pdf": {
+   "tarife": [
+    "devk-unfall-basis",
+    "devk-unfall-komfort",
+    "devk-unfall-premium"
+   ],
+   "hash": "ab84dbe9d07901450dcfab10fa133a70",
+   "seit": "2026-12-25"
+  },
+  "https://www.dieBayerische.de/dam/jcr:bd6878a7-e7ef-41e0-8d88-6301ff62fc98/333502_besondere-bedingungen_zahn-komfort.pdf": {
+   "tarife": [
+    "bayerische-zahn-komfort"
+   ],
+   "hash": "f3aeab1b9c48d520e6b23a45322a4ce7",
+   "seit": "2026-12-25"
+  },
+  "https://www.diebayerische.de/dam/jcr:092a53f0-46a4-43ae-96be-caf259f7ed31/B333243_Wohngebaeude_EFH_Tarifuebersicht_bf.pdf": {
+   "tarife": [
+    "bayerische-wohngebaeude-smart",
+    "bayerische-wohngebaeude-komfort",
+    "bayerische-wohngebaeude-prestige"
+   ],
+   "hash": "4d931012b4f99d89079c5dcc5520dfef",
+   "seit": "2026-12-25"
+  },
+  "https://www.diebayerische.de/dam/jcr:27c56ece-4294-4a5b-981d-c1b1d4017fb2/B%20299442_Hausrat%202025_Leistungs%C3%BCbersicht_bf.pdf": {
+   "tarife": [
+    "bayerische-hausrat-smart",
+    "bayerische-hausrat-komfort",
+    "bayerische-hausrat-prestige",
+    "bayerische-hausrat-prestige-plus"
+   ],
+   "hash": "e17b9667b18f22df3fa947c373ec85f6",
+   "seit": "2026-12-25"
+  },
+  "https://www.diebayerische.de/dam/jcr:58eb969d-2ec3-4b0a-b943-d7cceb67639d/B%20299342%20Leistungs%C3%BCbersicht_Privathaftpflicht_2025_bf.PDF": {
+   "tarife": [
+    "bayerische-phv-smart",
+    "bayerische-phv-komfort",
+    "bayerische-phv-prestige",
+    "bayerische-phv-prestige-plus"
+   ],
+   "hash": "ee72d5fce7d66b83b5b436aae1495083",
+   "seit": "2026-12-25"
+  },
+  "https://www.diebayerische.de/dam/jcr:6dafe8d5-2833-4df2-81c6-5d903767371e/B%20660702_AVB-GF_07-2026.pdf": {
+   "tarife": [
+    "bayerische-gf-body"
+   ],
+   "hash": "5a7b4447b6e7e1feb9723c03fc95c021",
+   "seit": "2026-12-25"
+  },
+  "https://www.diebayerische.de/dam/jcr:7e15b426-3bc6-4cd6-905a-41cc2a1b6a29/333620_leistungsuebersicht_unfall_2025_bf.pdf": {
+   "tarife": [
+    "bayerische-unfall-smart",
+    "bayerische-unfall-komfort",
+    "bayerische-unfall-prestige"
+   ],
+   "hash": "c4faf601520761cac473f46682632154",
+   "seit": "2026-12-25"
+  },
+  "https://www.diebayerische.de/dam/jcr:9d7559c3-1cae-492a-afdd-4639ea60a13b/660800_avb_sterbegeldversicherung.pdf": {
+   "tarife": [
+    "bayerische-sterbegeld"
+   ],
+   "hash": "2dfedb2837cf37e4789a5de74827f4fe",
+   "seit": "2026-12-25"
+  },
+  "https://www.diebayerische.de/dam/jcr:a3206ec2-eed5-435d-877c-2f8df1fb08f0/B%20299353_THV2025_Hunde_Leistungs%C3%BCbersicht_bf.pdf": {
+   "tarife": [
+    "bayerische-tierhalter-komfort",
+    "bayerische-tierhalter-prestige"
+   ],
+   "hash": "92ae9acb9149b8d09bd0a05def47b6a5",
+   "seit": "2026-12-25"
+  },
+  "https://www.diebayerische.de/dam/jcr:a7a03965-924b-4655-9ad7-ba77943289a2/B%20299352_THV2025_Pferde_Tarifvergleich_bf.pdf": {
+   "tarife": [
+    "bayerische-pferd-komfort",
+    "bayerische-pferd-prestige"
+   ],
+   "hash": "1f92a8adb1e474969bedb7e5c9e898fe",
+   "seit": "2026-12-25"
+  },
+  "https://www.dkv.com/productdb_img/pdf/B546.pdf": {
+   "tarife": [
+    "dkv-reise-rd"
+   ],
+   "hash": "921358a779987fd190fdf096fff5bbe2",
+   "seit": "2026-12-25"
+  },
+  "https://www.gev-versicherung.de/downloads/pdf/AB-PH-AVB-PHV-Max-2025.pdf": {
+   "tarife": [
+    "gev-phv-careplus-max"
+   ],
+   "hash": "20926e338a8f89cf0af4c11c67583fce",
+   "seit": "2026-12-25"
+  },
+  "https://www.gev-versicherung.de/downloads/pdf/AB-PH-AVB-PHV-Smart-2025.pdf": {
+   "tarife": [
+    "gev-phv-careplus-smart"
+   ],
+   "hash": "b289d0fe8546c3ab30c555a9f21010a3",
+   "seit": "2026-12-25"
+  },
+  "https://www.gev-versicherung.de/downloads/pdf/AB-PH-AVB-PHV-Top-2025.pdf": {
+   "tarife": [
+    "gev-phv-top"
+   ],
+   "hash": "4e8eaf4f41cc31fc83b83a1758710f98",
+   "seit": "2026-12-25"
+  },
+  "https://www.gev-versicherung.de/downloads/pdf/TI-TIB-HR-Direkt-2024.pdf": {
+   "tarife": [
+    "gev-hausrat-smart",
+    "gev-hausrat-top",
+    "gev-hausrat-max"
+   ],
+   "hash": "05046e4f2f6b1a6ad31a61a0d1a93d48",
+   "seit": "2026-12-25"
+  },
+  "https://www.gothaer.de/StreamingServlet/app/dvz/DocumentDownload/216986?scope=gothaer_scope": {
+   "tarife": [
+    "gothaer-phv-privat-kompakt-spar"
+   ],
+   "hash": "80fde4d0c90b42727f2c29d6ed5c1a7e",
+   "seit": "2026-12-25"
+  },
+  "https://www.gothaer.de/StreamingServlet/app/dvz/DocumentDownload/216987?scope=gothaer_scope": {
+   "tarife": [
+    "gothaer-phv-privat-kompakt-basis"
+   ],
+   "hash": "76d256edafaa66d9a313ecf1a40a7a26",
+   "seit": "2026-12-25"
+  },
+  "https://www.gothaer.de/StreamingServlet/app/dvz/DocumentDownload/216990?scope=gothaer_scope": {
+   "tarife": [
+    "gothaer-phv-privat-kompakt-premium"
+   ],
+   "hash": "fe7bbae1aad353a24da0c4a63ea219d2",
+   "seit": "2026-12-25"
+  },
+  "https://www.haftpflichtkasse.de/export/sites/default/.downloads/Verbraucherinformationen/Verbraucherinformationen-Hausrat-Stand.pdf": {
+   "tarife": [
+    "haftpflichtkasse-hausrat-einfach-besser",
+    "haftpflichtkasse-hausrat-einfach-komplett"
+   ],
+   "fehler": "nicht erreichbar"
+  },
+  "https://www.hallesche.de/-/media/druckstuecke/bedingungen/pm/25/bedingungenmbktpm25pdf/bedingungen-mbkt-pm25.pdf": {
+   "tarife": [
+    "hallesche-ktg"
+   ],
+   "hash": "932f74fd6bb8496f5813affa75385187",
+   "seit": "2026-12-25"
+  },
+  "https://www.hallesche.de/-/media/druckstuecke/tarif/pm/244/tarifgigaclinicpm244updf/tarifgigaclinicpm244u.pdf": {
+   "tarife": [
+    "hallesche-stationaer-giga-clinic"
+   ],
+   "hash": "43dcb29a292d11478412f6e0d79872f6",
+   "seit": "2026-12-25"
+  },
+  "https://www.hallesche.de/deklarationsvergleich-unfall-pp141.pdf": {
+   "tarife": [
+    "alte-leipziger-unfall-compact",
+    "alte-leipziger-unfall-classic",
+    "alte-leipziger-unfall-comfort"
+   ],
+   "hash": "a04af2e426784569433a869297b33a19",
+   "seit": "2026-12-25"
+  },
+  "https://www.hallesche.de/deklarationsvergleich-wohngebaeude-pp142.pdf": {
+   "tarife": [
+    "alte-leipziger-wohngebaeude-compact",
+    "alte-leipziger-wohngebaeude-classic",
+    "alte-leipziger-wohngebaeude-comfort"
+   ],
+   "hash": "c37503936f0d5689b3a69c1b10f5bce5",
+   "seit": "2026-12-25"
+  },
+  "https://www.hallesche.de/tarif-bedingungen-dent-plusZ.pdf": {
+   "tarife": [
+    "hallesche-zahn-dentze100",
+    "hallesche-zahn-dentze90"
+   ],
+   "hash": "5a84b567e8678ce5bc5317a349d4e50b",
+   "seit": "2026-12-25"
+  },
+  "https://www.hallesche.de/tarif-nk-select-l-pm254u.pdf": {
+   "tarife": [
+    "hallesche-kranken-nk-select-l"
+   ],
+   "hash": "e878788402dd98802838f22f11b2e216",
+   "seit": "2026-12-25"
+  },
+  "https://www.hallesche.de/tarif-nk-select-xl-pm253u.pdf": {
+   "tarife": [
+    "hallesche-kranken-nk-select-xl"
+   ],
+   "hash": "79967ec44da432f2eee73575a0b89cd5",
+   "seit": "2026-12-25"
+  },
+  "https://www.hannoversche.de/dam/bu-eu/bedingungen/bedingungen-einkommensabsicherung-aktuell.pdf": {
+   "tarife": [
+    "hannoversche-bu-premium",
+    "hannoversche-bu-plus",
+    "hannoversche-bu-exklusiv"
+   ],
+   "hash": "b0bf01bc499e6d7fd4fc7c24b9da2abc",
+   "seit": "2026-12-25"
+  },
+  "https://www.hannoversche.de/dam/risiko/bedingungen/bedingungen-risikolebensversicherung-2023-09.pdf": {
+   "tarife": [
+    "hannoversche-risikoleben-basis",
+    "hannoversche-risikoleben-plus"
+   ],
+   "hash": "e0d3b20a85174a562e62237df51c67f2",
+   "seit": "2026-12-25"
+  },
+  "https://www.hansemerkur.de/kfz-versicherung": {
+   "tarife": [
+    "hansemerkur-kfz-smart",
+    "hansemerkur-kfz-easy",
+    "hansemerkur-kfz-best"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.hansemerkur.de/tierversicherung/hunde-op-versicherung": {
+   "tarife": [
+    "hansemerkur-hundeop-komfort",
+    "hansemerkur-hundeop-premium",
+    "hansemerkur-hundeop-premiumplus"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_auslandsreisekranken_365tage.pdf": {
+   "tarife": [
+    "huk-reise-rvl20",
+    "huk-reise-rvu20"
+   ],
+   "hash": "778e2de790748ffe2c8928ba14adf2ef",
+   "seit": "2026-12-25"
+  },
+  "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_berufsunfaehigkeit.pdf": {
+   "tarife": [
+    "huk-bu-classic",
+    "huk-bu-premium",
+    "huk-bu-premiumplus"
+   ],
+   "hash": "83c989005300d13911b2ee699f4eaf8b",
+   "seit": "2026-12-25"
+  },
+  "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_sterbegeld.pdf": {
+   "tarife": [
+    "huk-sterbegeld"
+   ],
+   "hash": "068f8fa54ad1886924b2858d446144d0",
+   "seit": "2026-12-25"
+  },
+  "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_unfall_kinderunfall.pdf": {
+   "tarife": [
+    "huk-unfall-basis",
+    "huk-unfall-classic"
+   ],
+   "hash": "32b0ae6ab423555e3b0b48d9f799f67a",
+   "seit": "2026-12-25"
+  },
+  "https://www.huk.de/gs/hamm/content/dam/hukde/dokumente/produkte/zahnzusatz_ZZ_Pro90.pdf": {
+   "tarife": [
+    "huk-zahn-zz-pro90"
+   ],
+   "hash": "13f616eae48287e6d5dd3188f8e36b3a",
+   "seit": "2026-12-25"
+  },
+  "https://www.hvs-online.de/inc/products/downloads/1751613751-download.pdf": {
+   "tarife": [
+    "ergo-rechtsschutz-smart",
+    "ergo-rechtsschutz-best"
+   ],
+   "hash": "9df8b2840665350e2136e6723bd142a2",
+   "seit": "2026-12-25"
+  },
+  "https://www.ideal-versicherung.de/idam2.0/Dokumente/Produkte/ISG/Flyer_IDEAL_SterbeGeld.pdf": {
+   "tarife": [
+    "ideal-sterbegeld-pur",
+    "ideal-sterbegeld-pur-plus",
+    "ideal-sterbegeld-original"
+   ],
+   "hash": "21fe6c9f87178d21b86a2fc981394480",
+   "seit": "2026-12-25"
+  },
+  "https://www.interlloyd.de/medien/pdf/service/bedingungen/haftpflicht-versicherungsbedingungen.pdf": {
+   "tarife": [
+    "interlloyd-phv-classic",
+    "interlloyd-phv-eurosecure-plus",
+    "interlloyd-phv-infinitus"
+   ],
+   "hash": "50578e24b3cc9a11885a160967d9eb40",
+   "seit": "2026-12-25"
+  },
+  "https://www.interlloyd.de/medien/pdf/service/leistungsvergleiche/interlloyd_wohngebäude_leistungsübersicht_konzeptvergleich_02.2025.pdf": {
+   "tarife": [
+    "interlloyd-wohngebaeude-classic",
+    "interlloyd-wohngebaeude-protect",
+    "interlloyd-wohngebaeude-eurosecure",
+    "interlloyd-wohngebaeude-infinitus"
+   ],
+   "hash": "a3b55efa783b94470c0bf1c654a4af23",
+   "seit": "2026-12-25"
+  },
+  "https://www.interlloyd.de/medien/pdf/service/leistungsvergleiche/konzeptvergleich_hausrat.pdf": {
+   "tarife": [
+    "interlloyd-hausrat-classic",
+    "interlloyd-hausrat-protect-plus",
+    "interlloyd-hausrat-eurosecure-plus",
+    "interlloyd-hausrat-infinitus"
+   ],
+   "hash": "468ff8e3ca5dac524f215738d5386d24",
+   "seit": "2026-12-25"
+  },
+  "https://www.interlloyd.de/medien/pdf/service/produkthandbuch/handbuch_unfall.pdf": {
+   "tarife": [
+    "interlloyd-unfall-protect-plus",
+    "interlloyd-unfall-eurosecure-plus",
+    "interlloyd-unfall-infinitus"
+   ],
+   "hash": "3d3f49ced2c38da77430d80f5a811b63",
+   "seit": "2026-12-25"
+  },
+  "https://www.interrisk.de/wMedia/docs/haftpflicht-downloads/privathaftpflicht/versicherungsbedingungen/B672_pdf-06.26.2.pdf": {
+   "tarife": [
+    "interrisk-phv-xl"
+   ],
+   "hash": "6ce7e8e27f709bb243583051eef9ea7f",
+   "seit": "2026-12-25"
+  },
+  "https://www.interrisk.de/wMedia/docs/haftpflicht-downloads/privathaftpflicht/versicherungsbedingungen/B682_pdf-06.26.2.pdf": {
+   "tarife": [
+    "interrisk-phv-xxl"
+   ],
+   "hash": "8c7760be249a6491d618132ea1c7ec4b",
+   "seit": "2026-12-25"
+  },
+  "https://www.itzehoer.de/dokumente/produkte/haftpflicht-und-recht/fuer-privatpersonen/h-500-verbraucherinformationen-fuer-hafpflichtversicherungen_01-2024_mit_schutz.pdf": {
+   "tarife": [
+    "itzehoer-phv-komfort",
+    "itzehoer-phv-top"
+   ],
+   "hash": "f483c0cd2dffdd94f46c8b657e461780",
+   "seit": "2026-12-25"
+  },
+  "https://www.krankenkassen.de/download/tarif-vollversicherung-versicherungsbedingungen/14/einsprima.pdf": {
+   "tarife": [
+    "barmenia-kranken-einsa-prima"
+   ],
+   "hash": "72590a21c501b5323a519444a20d3e55",
+   "seit": "2026-12-25"
+  },
+  "https://www.krankenkassen.de/download/tarif-vollversicherung-versicherungsbedingungen/18/216867_medicompactplus.pdf": {
+   "tarife": [
+    "gothaer-kranken-medicompact-premium"
+   ],
+   "hash": "88ff8fb7bfa9c0e924305ebf408eac7d",
+   "seit": "2026-12-25"
+  },
+  "https://www.krankenkassen.de/download/tarif-zusatzversicherung-versicherungsbedingungen/48/MehrKomfort.pdf": {
+   "tarife": [
+    "barmenia-stationaer-mehr-komfort-1bett",
+    "barmenia-stationaer-mehr-komfort-2bett"
+   ],
+   "hash": "03b7e0385882b214f0af516ba49992d4",
+   "seit": "2026-12-25"
+  },
+  "https://www.ks-auxilia.de/fileadmin/Dokumente/Produktblaetter/I-100_GK_JURPRIVAT.pdf": {
+   "tarife": [
+    "auxilia-rechtsschutz-jurprivat"
+   ],
+   "fehler": "weg"
+  },
+  "https://www.lv1871.de/sterbegeldversicherung/": {
+   "tarife": [
+    "lv1871-sterbegeld-basis",
+    "lv1871-sterbegeld-comfort-plus",
+    "lv1871-sterbegeld-premium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.lvm.de/cms/359eadcd-f978-4424-9dfc-e3aa06a987e0/021-privathaftpflicht-h700.pdf": {
+   "tarife": [
+    "lvm-phv-komfort"
+   ],
+   "hash": "2fa98a3245284d1cd06685eb1f4c195f",
+   "seit": "2026-12-25"
+  },
+  "https://www.lvm.de/dam/jcr:5d0b7dc5-717f-49c7-9eaf-2ef6ab6a5a3b/051-vertragsgrundlagen-wohngebaeude-s230.6e5aeacce37183e58f30ebab13a9a1c3.pdf": {
+   "tarife": [
+    "lvm-wohngebaeude-basis",
+    "lvm-wohngebaeude-plus"
+   ],
+   "hash": "6ad5795fd687142762a9ac8d374f3ce8",
+   "seit": "2026-12-25"
+  },
+  "https://www.lvm.de/dam/jcr:7ab82ff3-4f1f-45f8-a27b-38e37011a494/041-kfz-w4141.75e2b068f13384de49ef5e98c1942463.pdf": {
+   "tarife": [
+    "lvm-kfz",
+    "lvm-kfz-autoplus"
+   ],
+   "hash": "a505ab66fb0ed8d69539b2379ece08f6",
+   "seit": "2026-12-25"
+  },
+  "https://www.lvm.de/dam/jcr:96eba700-8e33-42c9-9a52-42aff8dab146/021-privathaftpflicht-h700a.2025-12-11-15-49-41.pdf": {
+   "tarife": [
+    "lvm-phv-premium"
+   ],
+   "hash": "2ccc4db1c651f8d1fb31e5bfa1467a32",
+   "seit": "2026-12-25"
+  },
+  "https://www.lvm.de/dam/jcr:c96cbc31-77ef-4415-969d-78f6eb71a3cc/031-unfall-vertragsunterlagen-u-528.2024-05-06-13-32-30.pdf": {
+   "tarife": [
+    "lvm-unfall-basis"
+   ],
+   "hash": "7e5bf14393f4e0b92e999984c2fe93d6",
+   "seit": "2026-12-25"
+  },
+  "https://www.lvm.de/dam/jcr:e3824163-4e5c-4ded-8ae6-27cc293db49a/071-vertragsgrundlagen-rechtsschutz-r011.2025-12-30-10-03-54.pdf": {
+   "tarife": [
+    "lvm-rechtsschutz-klassik",
+    "lvm-rechtsschutz-premium"
+   ],
+   "hash": "c1657e71a5570c5cfd20b7a4f64f7bda",
+   "seit": "2026-12-25"
+  },
+  "https://www.lvm.de/versicherungen-und-finanzen/wohnen/hausratversicherung": {
+   "tarife": [
+    "lvm-hausrat-meineklassik",
+    "lvm-hausrat-meinpremium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/Vertragsinformationen-zu-Leben/risikoleben-vertragsinformationen.pdf": {
+   "tarife": [
+    "mecklenburgische-risikoleben"
+   ],
+   "hash": "b6e1999a077d51acd2770d3edb010d68",
+   "seit": "2026-12-25"
+  },
+  "https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/haftpflichtversicherung_vertragsinformationen.pdf": {
+   "tarife": [
+    "mecklenburgische-phv"
+   ],
+   "hash": "fa8476748dfac28955d5154c6c735733",
+   "seit": "2026-12-25"
+  },
+  "https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/hausratversicherung_vertragsinformationen.pdf": {
+   "tarife": [
+    "mecklenburgische-hausrat-grunddeckung",
+    "mecklenburgische-hausrat-komfortdeckung"
+   ],
+   "hash": "e6009dca5728259a53e206bba609c364",
+   "seit": "2026-12-25"
+  },
+  "https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/wohngebaeudeversicherung_vertragsinformationen.pdf": {
+   "tarife": [
+    "mecklenburgische-wohngebaeude-grunddeckung",
+    "mecklenburgische-wohngebaeude-komfortdeckung"
+   ],
+   "hash": "d17d896706e17283423c591695fa75a6",
+   "seit": "2026-12-25"
+  },
+  "https://www.muenchener-verein.de/fileadmin/mediadb/Homepage/07-Uebergreifend/10-AVB/BestensGesund/KK2026_Bedingungen_MuenchenerVerein_Krankheitskostenvoll-und-Krankenhaustagegeldversicherung.pdf": {
+   "tarife": [
+    "muenchener-verein-bestensgesund-premium"
+   ],
+   "hash": "5e61de20359b5872e52c153ac18a819c",
+   "seit": "2026-12-25"
+  },
+  "https://www.nuernberger.de/medien/4allportal/ah204_p.pdf": {
+   "tarife": [
+    "nuernberger-phv-kompakt",
+    "nuernberger-phv-komfort",
+    "nuernberger-phv-premium"
+   ],
+   "hash": "28538fd0fc35f094e5d80471a8d4b6ce",
+   "seit": "2026-12-25"
+  },
+  "https://www.nuernberger.de/medien/4allportal/gn331010_p.pdf": {
+   "tarife": [
+    "nuernberger-gf-kompakt"
+   ],
+   "hash": "cdced5e0e293699d3dbdf380e3c10629",
+   "seit": "2026-12-25"
+  },
+  "https://www.nuernberger.de/pdf/AU692_p.pdf": {
+   "tarife": [
+    "nuernberger-unfall-kompakt",
+    "nuernberger-unfall-komfort",
+    "nuernberger-unfall-premium"
+   ],
+   "hash": "78e22ff0f08c795f239ff137c86c601b",
+   "seit": "2026-12-25"
+  },
+  "https://www.oeffentliche.de/dam/jcr:805bd8b9-b792-4f3e-8732-b9f1d61847b6/Leistungs%C3%BCbersicht%20Geb%C3%A4udeSchutz%202025.pdf": {
+   "tarife": [
+    "oeffentliche-braunschweig-wohngebaeude-gebaeudeschutz"
+   ],
+   "fehler": "HTTP 405"
+  },
+  "https://www.online-pkv.de/wp-content/uploads/2025/09/AVB_Signal_Iduna_1395301_Okt25_EXKLUSIV-SI.pdf": {
+   "tarife": [
+    "signal-iduna-kranken-exklusiv-si"
+   ],
+   "hash": "0d21869c88f87d07f16ee77f8280b044",
+   "seit": "2026-12-25"
+  },
+  "https://www.roland-rechtsschutz.de/privat/rechtsschutzversicherung/": {
+   "tarife": [
+    "roland-rechtsschutz-komfort",
+    "roland-rechtsschutz-premium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.ruv.de/dam/jcr:41df7b64-f3f4-48be-9230-0a74d7760284/ruv-kpr-privatkunden-privatpolice-verbraucherinfo.pdf": {
+   "tarife": [
+    "ruv-phv-classic"
+   ],
+   "hash": "a09c8da9e405b91093159f1e2a160c31",
+   "seit": "2026-12-25"
+  },
+  "https://www.ruv.de/dam/jcr:454128d9-56f7-424c-a705-81bbdf4d8f31/privatkunden-verbraucherinformation-hausrat-haftpflicht-premium.pdf": {
+   "tarife": [
+    "ruv-phv-premium"
+   ],
+   "hash": "9fda45db40345cae7e7901f6c8db20cd",
+   "seit": "2026-12-25"
+  },
+  "https://www.ruv.de/dam/jcr:536cbb74-a0e6-47d3-be55-f2d2860f5030/ruv-kpp-privatkunden-privatpolice-comfort-verbraucherinfo.2026-06-29-14-56-43.pdf": {
+   "tarife": [
+    "ruv-phv-comfort"
+   ],
+   "hash": "a6dd15c0977019930bbcce45604d4651",
+   "seit": "2026-12-25"
+  },
+  "https://www.ruv.de/dam/jcr:ad41bf3b-b039-43b4-ad19-ff70ae96e839/privatpolice-hausrat-leistungsuebersicht-oas.2026-06-09-09-48-25.pdf": {
+   "tarife": [
+    "ruv-hausrat-classic",
+    "ruv-hausrat-comfort",
+    "ruv-hausrat-premium"
+   ],
+   "hash": "88d327bb4265c6a98d774cbff35c8a24",
+   "seit": "2026-12-25"
+  },
+  "https://www.ruv.de/kfz-versicherung/versicherungsvergleich": {
+   "tarife": [
+    "ruv-kfz-classic",
+    "ruv-kfz-comfort",
+    "ruv-kfz-premium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.ruv.de/rechtsschutzversicherung/privatrechtsschutz": {
+   "tarife": [
+    "ruv-rechtsschutz-classic",
+    "ruv-rechtsschutz-comfort"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.ruv.de/sterbegeldversicherung": {
+   "tarife": [
+    "ruv-sterbegeld"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.ruv.de/tierversicherung/hundeversicherung/hunde-op-versicherung": {
+   "tarife": [
+    "ruv-hundeop-basis",
+    "ruv-hundeop-premium",
+    "ruv-hundeop-exzellent"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.ruv.de/tierversicherung/hundeversicherung/hundehaftpflicht": {
+   "tarife": [
+    "ruv-tierhalter-classic",
+    "ruv-tierhalter-comfort",
+    "ruv-tierhalter-premium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.sdk.de/downloads/Bedingungen/AVB-Auslandsversicherung.pdf": {
+   "tarife": [
+    "sdk-reise-ar"
+   ],
+   "hash": "13a63d5882c10e1ead8b0a5534490c7b",
+   "seit": "2026-12-25"
+  },
+  "https://www.sdk.de/downloads/Bedingungen/AVB-Krankheitskosten-Vollversicherung-AM1x-Reihe-1.567b.pdf": {
+   "tarife": [
+    "sdk-kranken-gesundheitsfair"
+   ],
+   "hash": "2ca8c26f8d48ac45d2b983756bbe162f",
+   "seit": "2026-12-25"
+  },
+  "https://www.sdk.de/downloads/Bedingungen/AVB-Pflegeergaenzung-Tarif-PG-1.519.pdf": {
+   "tarife": [
+    "sdk-pflege-pg"
+   ],
+   "hash": "006aefd4d7dea95546d11da8a8145842",
+   "seit": "2026-12-25"
+  },
+  "https://www.sdk.de/downloads/sdk/AVB_Krankentagegeld_TA_1.513_01.22.pdf": {
+   "tarife": [
+    "sdk-ktg-ta"
+   ],
+   "fehler": "weg"
+  },
+  "https://www.sdk.de/downloads/sdk/Tarifbeschreibung_ZP_1.671a_12.20.pdf": {
+   "tarife": [
+    "sdk-zahn-zp5",
+    "sdk-zahn-zp7",
+    "sdk-zahn-zp9",
+    "sdk-zahn-zp1"
+   ],
+   "fehler": "weg"
+  },
+  "https://www.signal-iduna.de/media/RRV_1344105_Apr24_gesamt.pdf": {
+   "tarife": [
+    "signal-iduna-jahres-reiseruecktritt"
+   ],
+   "fehler": "weg"
+  },
+  "https://www.sparkassenversicherung.de/export/sites/svag/_resources/download_galerien/bedingungen/23-701.pdf": {
+   "tarife": [
+    "sv-unfall-basis",
+    "sv-unfall-komfort",
+    "sv-unfall-top"
+   ],
+   "hash": "1250c423a22b49f83172d5a363794da1",
+   "seit": "2026-12-25"
+  },
+  "https://www.sparkassenversicherung.de/export/sites/svag/_resources/download_galerien/haftpflicht/tierhalterhaftpflicht-leistungsuebersicht.pdf": {
+   "tarife": [
+    "sv-tierhalter-basis",
+    "sv-tierhalter-komfort",
+    "sv-tierhalter-top"
+   ],
+   "hash": "1b96e39834a3f5d3838acbdc5cc74ed7",
+   "seit": "2026-12-25"
+  },
+  "https://www.swisslife.de/content/dam/de/documents/0f/4975.pdf": {
+   "tarife": [
+    "swisslife-risikoleben"
+   ],
+   "hash": "4823ebae743e5791365c236bd0a7790a",
+   "seit": "2026-12-25"
+  },
+  "https://www.swisslife.de/content/dam/de/documents/49/8855.pdf": {
+   "tarife": [
+    "swisslife-bu"
+   ],
+   "hash": "2c4b7daf473488daa34ac8076c3df784",
+   "seit": "2026-12-25"
+  },
+  "https://www.swisslife.de/content/dam/de/documents/5a/18324.pdf": {
+   "tarife": [
+    "swisslife-gf-komfort",
+    "swisslife-gf-premium"
+   ],
+   "hash": "c3a663dba41531945e49e4f01e331400",
+   "seit": "2026-12-25"
+  },
+  "https://www.tchibo.de/documents/kundeninformation-phv-2025-komfort.pdf": {
+   "tarife": [
+    "hansemerkur-phv-komfort"
+   ],
+   "hash": "8280594addf5353fabce847f06065f90",
+   "seit": "2026-12-25"
+  },
+  "https://www.tchibo.de/documents/kundeninformation-phv-2025-premium-plus.pdf": {
+   "tarife": [
+    "hansemerkur-phv-premium-plus"
+   ],
+   "hash": "1ff8c22935cd9f0a1757165d9beef2fa",
+   "seit": "2026-12-25"
+  },
+  "https://www.tchibo.de/documents/kundeninformation-phv-2025-premium.pdf": {
+   "tarife": [
+    "hansemerkur-phv-premium"
+   ],
+   "hash": "ea21584e82dfb1203da855bf93a33873",
+   "seit": "2026-12-25"
+  },
+  "https://www.tchibo.de/newmedia/document/949f714976db9513/e-bike-versicherung-classic-komfort-rundum.pdf": {
+   "tarife": [
+    "tchibo-fahrrad-komfort",
+    "tchibo-fahrrad-rundum"
+   ],
+   "hash": "ef7785a3de58b4892443faf821118fb0",
+   "seit": "2026-12-25"
+  },
+  "https://www.uelzener.de/formulare/download/4d6eee6c-352d-44e1-940d-e8e7252c8c00": {
+   "tarife": [
+    "uelzener-phv"
+   ],
+   "hash": "ac7fda93de0757639da7abd6336b1e3b",
+   "seit": "2026-12-25"
+  },
+  "https://www.uelzener.de/formulare/download/a4ebc09b-2c29-4bd9-ac16-da6306a8c86d": {
+   "tarife": [
+    "uelzener-hundeop-premium"
+   ],
+   "hash": "07c16a94886df7504694b6f7ac3a1511",
+   "seit": "2026-12-25"
+  },
+  "https://www.universa.de/site/assets/files/112013/lvb-010.pdf": {
+   "tarife": [
+    "universa-risikoleben-unirisk"
+   ],
+   "hash": "df2b185074099f1ce9c85346402149bb",
+   "seit": "2026-12-25"
+  },
+  "https://www.universa.de/site/assets/files/113015/shb-994_09_26.pdf": {
+   "tarife": [
+    "universa-phv-flexxprotect-easy",
+    "universa-phv-flexxprotect-allround",
+    "universa-phv-flexxprotect-best"
+   ],
+   "hash": "e432be0677395297e306b97d2fa70640",
+   "seit": "2026-12-25"
+  },
+  "https://www.universa.de/site/assets/files/114790/bedingungen-private_krankenversicherung-classic.pdf": {
+   "tarife": [
+    "universa-kranken-classic"
+   ],
+   "hash": "00d0117e3976b44b25cf0387c5a6ec6a",
+   "seit": "2026-12-25"
+  },
+  "https://www.universa.de/site/assets/files/121599/bedingungen-private_krankenversicherung-top_privat-1.pdf": {
+   "tarife": [
+    "universa-kranken-top-privat"
+   ],
+   "fehler": "weg"
+  },
+  "https://www.universa.de/site/assets/files/133630/bedingungen-private_zusatzversicherung-ambulant-uni_med_a.pdf": {
+   "tarife": [
+    "universa-ambulant-uni-med-a-komfort",
+    "universa-ambulant-uni-med-a-premium",
+    "universa-ambulant-uni-med-a-exklusiv"
+   ],
+   "hash": "1c7f29c939a3836532b7dcca9962212e",
+   "seit": "2026-12-25"
+  },
+  "https://www.universa.de/site/assets/files/140105/shb-400-bedingungen-flexxhouse_08_2026_wf.pdf": {
+   "tarife": [
+    "universa-wohngebaeude-easy",
+    "universa-wohngebaeude-allround",
+    "universa-wohngebaeude-best"
+   ],
+   "fehler": "weg"
+  },
+  "https://www.universa.de/site/assets/files/164167/bedingungen-private_zusatzversicherung-zahn-uni_dent_top.pdf": {
+   "tarife": [
+    "universa-zahn-unident-top-75",
+    "universa-zahn-unident-top-90",
+    "universa-zahn-unident-top-100"
+   ],
+   "hash": "d9451cc29f2f209f41d6e241a2cbdb8a",
+   "seit": "2026-12-25"
+  },
+  "https://www.universa.de/site/assets/files/62536/versicherungsbedingungen_unfallversicherung_uvb-100_04_23.pdf": {
+   "tarife": [
+    "universa-unfall-komfort",
+    "universa-unfall-exklusiv"
+   ],
+   "hash": "95ae9966b105b387c2eaa7bea6aa8a54",
+   "seit": "2026-12-25"
+  },
+  "https://www.vermittlerportal.de/-/media/druckstuecke/tarif/pm/94/tarifolgaflexpm94updf/tarif-olgaflex-pm94u.pdf": {
+   "tarife": [
+    "hallesche-pflege-olgaflex"
+   ],
+   "hash": "ac0b718fb70b61f731c3be67eb69bda3",
+   "seit": "2026-12-25"
+  },
+  "https://www.vermittlerportal.de/deklarationsvergleich-privathaftpflicht-pp703.pdf": {
+   "tarife": [
+    "alte-leipziger-phv-compact",
+    "alte-leipziger-phv-classic",
+    "alte-leipziger-phv-comfort"
+   ],
+   "hash": "bc83fa6b120003c26aa2e2224726d761",
+   "seit": "2026-12-25"
+  },
+  "https://www.verti.de/autoversicherung/": {
+   "tarife": [
+    "verti-kfz-basis",
+    "verti-kfz-klassik",
+    "verti-kfz-premium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.verti.de/info/b2b/download/RLV_Premium_AVB.pdf": {
+   "tarife": [
+    "verti-risikoleben-premium"
+   ],
+   "hash": "bbdef99f624268a36846abe2670a858d",
+   "seit": "2026-12-25"
+  },
+  "https://www.verti.de/info/legal/arb_prs.pdf": {
+   "tarife": [
+    "verti-rechtsschutz"
+   ],
+   "hash": "9ed91611e778516a14ee2f08627d3eb0",
+   "seit": "2026-12-25"
+  },
+  "https://www.verti.de/media/indoc/ahb_phv.pdf": {
+   "tarife": [
+    "verti-phv-klassik",
+    "verti-phv-premium"
+   ],
+   "hash": "77d5b6a75148a747a73c34909efd4960",
+   "seit": "2026-12-25"
+  },
+  "https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/bauenundwohnen/vgh-versicherungsbedingungen-hausratversicherung.pdf": {
+   "tarife": [
+    "vgh-hausrat-basis",
+    "vgh-hausrat-komfort",
+    "vgh-hausrat-premium"
+   ],
+   "fehler": "Zeitüberschreitung"
+  },
+  "https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/bauenundwohnen/vgh_leistungsuebersicht_wohngebaeudeversicherung.pdf": {
+   "tarife": [
+    "vgh-wohngebaeude-basis",
+    "vgh-wohngebaeude-komfort",
+    "vgh-wohngebaeude-premium"
+   ],
+   "hash": "cda093107cb73dd3c31bafacab75c2a3",
+   "seit": "2026-12-25"
+  },
+  "https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/VGH_Hundehalterhaftpflicht_Leistungsuebersicht.pdf": {
+   "tarife": [
+    "vgh-tierhalter-hund"
+   ],
+   "fehler": "weg"
+  },
+  "https://www.vgh.de/vgh/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/VGH_Haftpflicht_Versicherungsbedingungen_avb.pdf": {
+   "tarife": [
+    "vgh-phv-basis",
+    "vgh-phv-komfort",
+    "vgh-phv-premium"
+   ],
+   "hash": "4c0613a05893e1f5472dd40d43122c99",
+   "seit": "2026-12-25"
+  },
+  "https://www.vgh.de/vgh/resources/pdf/produkt/kfz/Leistungsuebersicht_Kfz__VGH.pdf": {
+   "tarife": [
+    "vgh-kfz-basis",
+    "vgh-kfz-komfort",
+    "vgh-kfz-premium"
+   ],
+   "hash": "9bd682e277ad445bbf43a8f1b761fc39",
+   "seit": "2026-12-25"
+  },
+  "https://www.vhv.de/ds/300.0005.41.pdf": {
+   "tarife": [
+    "vhv-unfall-klassik-garant",
+    "vhv-unfall-exklusiv"
+   ],
+   "hash": "3efbe7068b72e28b73c737e5dd70a087",
+   "seit": "2026-12-25"
+  },
+  "https://www.vhv.de/ds/650.0005.73.pdf": {
+   "tarife": [
+    "vhv-hausrat-klassik-garant",
+    "vhv-hausrat-klassik-garant-exklusiv"
+   ],
+   "hash": "76c7b0230326403e96e60e738f78414f",
+   "seit": "2026-12-25"
+  },
+  "https://www.vhv.de/ds/660.0005.130.pdf": {
+   "tarife": [
+    "vhv-wohngebaeude-klassik-garant",
+    "vhv-wohngebaeude-klassik-garant-exklusiv"
+   ],
+   "hash": "0193503ccc58886696c37c5eef364924",
+   "seit": "2026-12-25"
+  },
+  "https://www.vpv.de/media/content/produkte/dokumente/recht-und-haftpflicht/privathaftpflicht/vpv-privathaftpflichtversicherung-bedingungen.pdf": {
+   "tarife": [
+    "vpv-phv-kompakt",
+    "vpv-phv-exklusiv"
+   ],
+   "hash": "df7d60af054fce868ee85cac9cf4e82c",
+   "seit": "2026-12-25"
+  },
+  "https://www.vpv.de/media/content/produkte/dokumente/recht-und-haftpflicht/tierhalterhaftpflicht/vpv-tierhalterhaftpflichtversicherung-bedingungen.pdf": {
+   "tarife": [
+    "vpv-tierhalter-kompakt",
+    "vpv-tierhalter-exklusiv"
+   ],
+   "hash": "353a3ad78c3e9b5322234498d701245f",
+   "seit": "2026-12-25"
+  },
+  "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/hausrat/vpv-hausratversicherung-bedingungen.pdf": {
+   "tarife": [
+    "vpv-hausrat-kompakt",
+    "vpv-hausrat-exklusiv"
+   ],
+   "hash": "98073e3616b4d14836354ddd9ed728ff",
+   "seit": "2026-12-25"
+  },
+  "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/kfz/huk-kfz-broschuere-ma1vpv-0825.pdf": {
+   "tarife": [
+    "huk-kfz-classic",
+    "huk-kfz-kasko-plus"
+   ],
+   "hash": "ec8c0a1edb0dbcd9391838eedee6b6e0",
+   "seit": "2026-12-25"
+  },
+  "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/wohngebaeude/vpv-wohngebaeudeversicherung-bedingungen.pdf": {
+   "tarife": [
+    "vpv-wohngebaeude-kompakt",
+    "vpv-wohngebaeude-exklusiv"
+   ],
+   "hash": "bb65d602c1e4798533eb1b6920bd3000",
+   "seit": "2026-12-25"
+  },
+  "https://www.vrk.de/content/dam/vrk/pdfs/produkte/zahnzusatzversicherung-professional_avb.pdf": {
+   "tarife": [
+    "vrk-zahn-professional"
+   ],
+   "fehler": "weg"
+  },
+  "https://www.vrk.de/content/dam/vrk/pdfs/produkte/zahnzusatzversicherung-start_avb.pdf": {
+   "tarife": [
+    "vrk-zahn-start"
+   ],
+   "fehler": "weg"
+  },
+  "https://www.waizmanntabelle.de/download/358_1622034742.pdf": {
+   "tarife": [
+    "gothaer-zahn-mediz-duo-100"
+   ],
+   "hash": "401b027337585a4a7ee2f13e9d802586",
+   "seit": "2026-12-25"
+  },
+  "https://www.waizmanntabelle.de/download/407_1707485959.pdf": {
+   "tarife": [
+    "ergo-zahn-ds75-dvb",
+    "ergo-zahn-ds90-dvb",
+    "ergo-zahn-ds100-dvb-dve"
+   ],
+   "hash": "20adb1d2c6b2f9148516febd961d413f",
+   "seit": "2026-12-25"
+  },
+  "https://www.waizmanntabelle.de/download/419_1730132661.pdf": {
+   "tarife": [
+    "dkv-zahn-kombimed-z90"
+   ],
+   "hash": "b274f7d1962994d845077eef5d1c289c",
+   "seit": "2026-12-25"
+  },
+  "https://www.wgv.de/auto-mobilitaet/fahrzeuge/autoversicherung/": {
+   "tarife": [
+    "wgv-kfz-basis",
+    "wgv-kfz-optimal"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.wgv.de/docs/vertragsunterlagen/auslandskranken_urlaubsreisen.pdf": {
+   "tarife": [
+    "wgv-reise"
+   ],
+   "hash": "a452dfc638d8e8a6f03e35926d605ae8",
+   "seit": "2026-12-25"
+  },
+  "https://www.wgv.de/docs/vertragsunterlagen/bu.pdf": {
+   "tarife": [
+    "wgv-bu"
+   ],
+   "hash": "664815baecbfa81a2e1f823373351dad",
+   "seit": "2026-12-25"
+  },
+  "https://www.wgv.de/docs/vertragsunterlagen/fahrrad.pdf": {
+   "tarife": [
+    "wgv-fahrrad-basis",
+    "wgv-fahrrad-optimal"
+   ],
+   "hash": "453c73202eda40cfb060f4e2678cbd9e",
+   "seit": "2026-12-25"
+  },
+  "https://www.wgv.de/docs/vertragsunterlagen/gebaeude.pdf": {
+   "tarife": [
+    "wgv-wohngebaeude-basis",
+    "wgv-wohngebaeude-optimal",
+    "wgv-wohngebaeude-plus"
+   ],
+   "hash": "63e506986764998b34cb6369f5db1ac0",
+   "seit": "2026-12-25"
+  },
+  "https://www.wgv.de/docs/vertragsunterlagen/hausrat.pdf": {
+   "tarife": [
+    "wgv-hausrat-basis",
+    "wgv-hausrat-optimal",
+    "wgv-hausrat-plus"
+   ],
+   "hash": "c08f486a12751d5181073294e057f7bb",
+   "seit": "2026-12-25"
+  },
+  "https://www.wgv.de/docs/vertragsunterlagen/krankenzusatz.pdf": {
+   "tarife": [
+    "wgv-ambulant",
+    "wgv-stationaer"
+   ],
+   "hash": "224c00c0fa2df7daa257b0f9c2799122",
+   "seit": "2026-12-25"
+  },
+  "https://www.wgv.de/docs/vertragsunterlagen/leben_sterbegeld.pdf": {
+   "tarife": [
+    "wgv-sterbegeld"
+   ],
+   "hash": "2d7abc88e3d2fbc6195348bafb5391c2",
+   "seit": "2026-12-25"
+  },
+  "https://www.wgv.de/docs/vertragsunterlagen/php_dienst.pdf": {
+   "tarife": [
+    "wgv-phv-basis",
+    "wgv-phv-optimal",
+    "wgv-phv-plus"
+   ],
+   "hash": "56a608c09a556bcdcf2c31c8ad1b5294",
+   "seit": "2026-12-25"
+  },
+  "https://www.wgv.de/docs/vertragsunterlagen/rechtsschutz_pbv.pdf": {
+   "tarife": [
+    "wgv-rechtsschutz-basis",
+    "wgv-rechtsschutz-optimal"
+   ],
+   "hash": "d293f6e4910e5ad90fb7e593ff7e3fe2",
+   "seit": "2026-12-25"
+  },
+  "https://www.wgv.de/docs/vertragsunterlagen/unfall.pdf": {
+   "tarife": [
+    "wgv-unfall-basis",
+    "wgv-unfall-optimal",
+    "wgv-unfall-plus"
+   ],
+   "hash": "e7338b2b271476b875f74b60659c8d92",
+   "seit": "2026-12-25"
+  },
+  "https://www.wuerttembergische.de/existenz/rechtsschutzversicherung/": {
+   "tarife": [
+    "wuerttembergische-rechtsschutz-komfort",
+    "wuerttembergische-rechtsschutz-premium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.wuerttembergische.de/gesundheit/unfallversicherung/": {
+   "tarife": [
+    "wuerttembergische-unfall-kompakt",
+    "wuerttembergische-unfall-komfort",
+    "wuerttembergische-unfall-premium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/altersvorsorge_und_bu/Grundfaehigkeitsversicherung.pdf": {
+   "tarife": [
+    "wuerttembergische-gf"
+   ],
+   "hash": "3725037cdd1c2671f78eda3cc8b1b6ff",
+   "seit": "2026-12-25"
+  },
+  "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/altersvorsorge_und_bu/Risiko_Kompakt_Premium.pdf": {
+   "tarife": [
+    "wuerttembergische-risikoleben-kompakt",
+    "wuerttembergische-risikoleben-premium"
+   ],
+   "hash": "a6690f5b0e8cb996dfdca0d5a13630d9",
+   "seit": "2026-12-25"
+  },
+  "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/haftpflicht/privat_haftpflichtversicherung/3046_AVB_PHV_Kompakt.pdf": {
+   "tarife": [
+    "wuerttembergische-phv-kompakt"
+   ],
+   "hash": "b659e2716f443755fc6e52a17764b656",
+   "seit": "2026-12-25"
+  },
+  "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/haftpflicht/privat_haftpflichtversicherung/3047_AVB_PHV_Komfort.pdf": {
+   "tarife": [
+    "wuerttembergische-phv-komfort"
+   ],
+   "hash": "b11b61abcce6159703dd491328d5a7fd",
+   "seit": "2026-12-25"
+  },
+  "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/haftpflicht/privat_haftpflichtversicherung/3048_AVB_PHV_Premium.pdf": {
+   "tarife": [
+    "wuerttembergische-phv-premiumschutz"
+   ],
+   "hash": "e134dd32886a8b7d6a69e81e35b4fbeb",
+   "seit": "2026-12-25"
+  },
+  "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/haftpflicht/tierhalter_haftpflichtversicherung/3083_AVB_Pferdehalter-HV_privat.pdf": {
+   "tarife": [
+    "wuerttembergische-pferdehalter"
+   ],
+   "hash": "80ddbd90a55230ca0f8ade2382000d05",
+   "seit": "2026-12-25"
+  },
+  "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/hausratversicherung/0001_AllgemeineBedingungen-Hausratversicherung.pdf": {
+   "tarife": [
+    "wuerttembergische-hausrat-kompakt",
+    "wuerttembergische-hausrat-komfort",
+    "wuerttembergische-hausrat-premium"
+   ],
+   "hash": "84ca22d06c99b42a210835649bc6c730",
+   "seit": "2026-12-25"
+  },
+  "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/krankenversicherung/40254-Bedingungen_Zahnzusatz_3-2022.pdf": {
+   "tarife": [
+    "wuerttembergische-zahn-zz75",
+    "wuerttembergische-zahn-zz90",
+    "wuerttembergische-zahn-zz100"
+   ],
+   "hash": "6958f3171f1d7c6165da02de3f6ad55b",
+   "seit": "2026-12-25"
+  },
+  "https://www.wuerttembergische.de/mobilitaet/kfz-versicherung/": {
+   "tarife": [
+    "wuerttembergische-kfz-kompakt",
+    "wuerttembergische-kfz-premium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.wuerttembergische.de/wohnen/wohngebaeudeversicherung/": {
+   "tarife": [
+    "wuerttembergische-wohngebaeude-kompakt",
+    "wuerttembergische-wohngebaeude-komfort",
+    "wuerttembergische-wohngebaeude-premium"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.wuerttembergische.de/zukunft/sterbegeldversicherung-bestattungsvorsorge/": {
+   "tarife": [
+    "wuerttembergische-sterbegeld"
+   ],
+   "fehler": "kein PDF"
+  },
+  "https://www.wwk.de/medien/dokumente/bedingungen/privathaftpflicht_bedingungen.pdf": {
+   "tarife": [
+    "wwk-phv",
+    "wwk-phv-plus"
+   ],
+   "hash": "50104de72d1e6b9af459535a595efb6a",
+   "seit": "2026-12-25"
+  },
+  "https://www.wwk.de/medien/dokumente/vertrieb-verkaufsunterlagen/sach/produktuebersicht-wwk-hausratversicherung.pdf": {
+   "tarife": [
+    "wwk-hausrat-standard",
+    "wwk-hausrat-plus"
+   ],
+   "hash": "d5b1bed628cfabb4cebe7d7eb2ec3d70",
+   "seit": "2026-12-25"
+  },
+  "https://www.wwk.de/medien/dokumente/vertrieb-verkaufsunterlagen/sach/produktuebersicht-wwk-wohngebaeudeversicherung.pdf": {
+   "tarife": [
+    "wwk-wohngebaeude-standard",
+    "wwk-wohngebaeude-plus"
+   ],
+   "hash": "d69821b8e0135cc08952130de9e4e916",
+   "seit": "2026-12-25"
+  },
+  "https://www.zurich.de/-/media-assets/project/zurich-headless/germany/br/documents/prospekte-broschueren/hausratversicherung_leistungsuebersicht_2026_04.pdf": {
+   "tarife": [
+    "zurich-hausrat-privatschutz-basis",
+    "zurich-hausrat-privatschutz-top"
+   ],
+   "hash": "ed51eeb42385fdae7972cd2571fb9bf8",
+   "seit": "2026-12-25"
+  }
+ }
+}
