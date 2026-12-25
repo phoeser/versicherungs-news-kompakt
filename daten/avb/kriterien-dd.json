@@ -1,0 +1,314 @@
+{
+ "id": "dd",
+ "name": "Schwere-Krankheiten-Versicherung (Dread Disease)",
+ "katalog_version": "2026-12-25 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die Schwere-Krankheiten-Versicherung (Dread Disease): Einmalzahlung bei Diagnose einer versicherten schweren Krankheit, als eigener Vertrag oder Zusatzbaustein. Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Versicherte Fähigkeiten",
+   "anteil": 40,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Leistungsauslöser und Leistung",
+   "anteil": 20,
+   "kurz": "Leistung"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Anzeigepflicht",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Tarif im Standard, ohne zubuchbare Optionen.",
+  "Zusatzbausteine zu einer BU werden mit ihren eigenen Bedingungen bewertet."
+ ],
+ "kriterien": [
+  {
+   "id": "anzahl_krankheiten",
+   "gruppe": "umfang",
+   "frage": "Anzahl der versicherten schweren Krankheiten",
+   "typ": "zahl",
+   "einheit": "Krankheiten",
+   "gewicht": 5,
+   "schwellen": [
+    {
+     "ab": 50,
+     "punkte": 100
+    },
+    {
+     "ab": 40,
+     "punkte": 85
+    },
+    {
+     "ab": 30,
+     "punkte": 70
+    },
+    {
+     "ab": 20,
+     "punkte": 50
+    },
+    {
+     "ab": 10,
+     "punkte": 30
+    },
+    {
+     "ab": 1,
+     "punkte": 15
+    }
+   ]
+  },
+  {
+   "id": "teilleistungen",
+   "gruppe": "umfang",
+   "frage": "Teilleistungen bei weniger schweren Formen bzw. Frühstadien (z. B. Krebs im Frühstadium)",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "kinder",
+   "gruppe": "umfang",
+   "frage": "Kinder automatisch und beitragsfrei mitversichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "mehrfachleistung",
+   "gruppe": "umfang",
+   "frage": "Erneute Leistung bei einer weiteren schweren Erkrankung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "demenz_parkinson",
+   "gruppe": "umfang",
+   "frage": "Demenz bzw. Alzheimer und Parkinson versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "ms",
+   "gruppe": "umfang",
+   "frage": "Multiple Sklerose versichert",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "soforthilfe",
+   "gruppe": "umfang",
+   "frage": "Soforthilfe bzw. Vorschuss ab Diagnose",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "todesfall",
+   "gruppe": "umfang",
+   "frage": "Vorgezogene Leistung bei begrenzter Lebenserwartung oder Todesfallleistung",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "ueberlebenszeit_tage",
+   "gruppe": "summen",
+   "frage": "Erforderliche Überlebenszeit nach Diagnose (Tage)",
+   "typ": "zahl",
+   "einheit": "Tage",
+   "gewicht": 3,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 14,
+     "punkte": 70
+    },
+    {
+     "bis": 28,
+     "punkte": 40
+    },
+    {
+     "bis": 9999,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "wartezeit_monate",
+   "gruppe": "summen",
+   "frage": "Wartezeit ab Versicherungsbeginn (Monate, 0 = keine)",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 3,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 3,
+     "punkte": 60
+    },
+    {
+     "bis": 6,
+     "punkte": 30
+    },
+    {
+     "bis": 99,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "nachversicherung",
+   "gruppe": "summen",
+   "frage": "Nachversicherungsgarantie ohne neue Gesundheitsprüfung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "leistungsdynamik",
+   "gruppe": "summen",
+   "frage": "Dynamik bzw. Inflationsschutz ohne erneute Gesundheitsprüfung",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "krieg_passiv",
+   "gruppe": "ausschluesse",
+   "frage": "Leistung bei passiver Kriegsbeteiligung im Ausland",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "abc_terror",
+   "gruppe": "ausschluesse",
+   "frage": "ABC-Ausschluss nur bei Großschadenereignis mit Treuhänderprüfung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "verzicht_19_4",
+   "gruppe": "ausschluesse",
+   "frage": "Verzicht auf Vertragsanpassung nach § 19 Abs. 4 VVG auch bei fahrlässiger Anzeigepflichtverletzung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "ruecktritt_frist",
+   "gruppe": "ausschluesse",
+   "frage": "Frist für Rücktritt wegen fahrlässiger Anzeigepflichtverletzung (Jahre)",
+   "typ": "zahl",
+   "gewicht": 2,
+   "einheit": "Jahre",
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 3,
+     "punkte": 100
+    },
+    {
+     "bis": 5,
+     "punkte": 70
+    },
+    {
+     "bis": 99,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "stundung",
+   "gruppe": "kunde",
+   "frage": "Zinslose Beitragsstundung während der Leistungsprüfung",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "weltweit",
+   "gruppe": "kunde",
+   "frage": "Versicherungsschutz weltweit",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Grundfähigkeiten und Schwellenwerte",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}

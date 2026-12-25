@@ -179,6 +179,12 @@
    {"frage": "Nutzen Sie Online-Banking und Kreditkarten im Netz?", "warum": "Phishing- und Kartenschäden werden unterschiedlich hoch erstattet, und grobe Fahrlässigkeit führt oft zu Kürzungen.", "kriterien": ["online_banking", "banking_summe", "grobe_fahrlaessigkeit"]},
    {"frage": "Sind Kinder oder Jugendliche im Haushalt viel online unterwegs?", "warum": "Cybermobbing-Hilfe und die Mitversicherung der Familie unterscheiden sich stark.", "kriterien": ["cybermobbing", "familie", "internet_haftpflicht"]},
    {"frage": "Wie wichtig ist Ihnen schnelle Hilfe, wenn Daten verschlüsselt oder Konten gekapert werden?", "warum": "Datenrettung, Erpressung und eine 24-Stunden-Hotline sind nicht überall enthalten.", "kriterien": ["datenrettung", "erpressung", "assistance"]}
+  ],
+  "dd": [
+   {"frage": "Wollen Sie nur die großen Diagnosen absichern oder eine möglichst lange Krankheitsliste?", "warum": "Die Zahl der versicherten Krankheiten reicht von etwa zehn bis über fünfzig.", "kriterien": ["anzahl_krankheiten", "demenz_parkinson", "ms"]},
+   {"frage": "Soll schon ein Frühstadium, etwa ein früh entdeckter Krebs, Geld auslösen?", "warum": "Teilleistungen bei Frühstadien sind ein großer Unterschied zwischen den Tarifen.", "kriterien": ["teilleistungen", "ueberlebenszeit_tage"]},
+   {"frage": "Sollen Ihre Kinder mitversichert sein, und was passiert nach einer zweiten Diagnose?", "warum": "Kindermitversicherung und Mehrfachleistung sind nicht in jedem Tarif enthalten.", "kriterien": ["kinder", "mehrfachleistung"]},
+   {"frage": "Planen Sie Familie oder steigende Kosten, sodass die Summe später wachsen soll?", "warum": "Nachversicherung und Dynamik erhöhen die Summe ohne neue Gesundheitsfragen.", "kriterien": ["nachversicherung", "leistungsdynamik"]}
   ]
  }
 }

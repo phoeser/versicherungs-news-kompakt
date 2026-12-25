@@ -1,0 +1,344 @@
+{
+ "sparte": "dd",
+ "stand": "2026-12-25",
+ "tarife": [
+  {
+   "id": "nuernberger-dread-disease-komfort",
+   "gesellschaft": "nurnberger-leben",
+   "anbieter": "NÜRNBERGER",
+   "produkt": "Dread Disease",
+   "tarif": "Komfort",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.nuernberger.de/pdf/LV304_500_pf.pdf",
+    "dokument": "NÜRNBERGER Dread Disease Komfort/Premium, Produktbroschüre LV304 (Stand 07.2026)",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "dd",
+   "kriterien": {
+    "anzahl_krankheiten": {
+     "wert": 50,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "mehr als 50 schwere Erkrankungen"
+    },
+    "teilleistungen": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "50 % bei Krebs, Herzinfarkt, Schlaganfall, MS im Frühstadium"
+    },
+    "kinder": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "bis 18 Jahre beitragsfrei mit 50 %"
+    },
+    "mehrfachleistung": {
+     "wert": false,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "Zweitschutz nur im Premium"
+    },
+    "demenz_parkinson": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ms": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304"
+    },
+    "soforthilfe": {
+     "wert": false,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "nur Premium"
+    },
+    "todesfall": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "vorgezogene Leistung bei Lebenserwartung unter 12 Monaten"
+    },
+    "ueberlebenszeit_tage": {
+     "wert": 14,
+     "fundstelle": "Nürnberger Broschüre LV304"
+    },
+    "wartezeit_monate": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "mit und ohne Ereignis"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "pruefen": true,
+     "hinweis": "Inflations-Schutz optional"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abc_terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "verzicht_19_4": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ruecktritt_frist": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "stundung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "Broschüre, AVB separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "nuernberger-dread-disease-premium",
+   "gesellschaft": "nurnberger-leben",
+   "anbieter": "NÜRNBERGER",
+   "produkt": "Dread Disease",
+   "tarif": "Premium",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.nuernberger.de/pdf/LV304_500_pf.pdf",
+    "dokument": "NÜRNBERGER Dread Disease Komfort/Premium, Produktbroschüre LV304 (Stand 07.2026)",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "dd",
+   "kriterien": {
+    "anzahl_krankheiten": {
+     "wert": 50,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "mehr als 50 schwere Erkrankungen"
+    },
+    "teilleistungen": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "50 % bei Krebs, Herzinfarkt, Schlaganfall, MS im Frühstadium"
+    },
+    "kinder": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "bis 18 Jahre beitragsfrei mit 50 %"
+    },
+    "mehrfachleistung": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "Zweitschutz: 2. Kapital"
+    },
+    "demenz_parkinson": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ms": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304"
+    },
+    "soforthilfe": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "bis 5.000 € ab Diagnose"
+    },
+    "todesfall": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "vorgezogene Leistung bei Lebenserwartung unter 12 Monaten"
+    },
+    "ueberlebenszeit_tage": {
+     "wert": 14,
+     "fundstelle": "Nürnberger Broschüre LV304"
+    },
+    "wartezeit_monate": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "nachversicherung": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "mit und ohne Ereignis"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "pruefen": true,
+     "hinweis": "Inflations-Schutz optional"
+    },
+    "krieg_passiv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abc_terror": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "verzicht_19_4": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ruecktritt_frist": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "stundung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "weltweit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "Nürnberger Broschüre LV304",
+     "hinweis": "Broschüre, AVB separat"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Nürnberger Broschüre LV304"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "swiss-life-schwere-krankheiten-option",
+   "gesellschaft": "swiss-life-se",
+   "anbieter": "Swiss Life",
+   "produkt": "Schwere-Krankheiten-Option (zur BU)",
+   "tarif": "SKZ 2025",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.swisslife.de/content/dam/de/documents/db/18329.pdf",
+    "dokument": "Swiss Life Schwere-Krankheiten-Option, Zusatzversicherung zur BU (AVB_BC_SKZ_2025_01, Stand 01.2025)",
+    "stand": "2025-01",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "dd",
+   "kriterien": {
+    "anzahl_krankheiten": {
+     "wert": 10,
+     "fundstelle": "Swiss Life AVB SKZ 2025",
+     "hinweis": "Krebs, Herzinfarkt, Schlaganfall, MS, Querschnitt, Koma, Blindheit, Taubheit, Sprachverlust, Hirnverletzung"
+    },
+    "teilleistungen": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB SKZ 2025",
+     "hinweis": "Frühstadien von Krebs ausgeschlossen"
+    },
+    "kinder": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB SKZ 2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "mehrfachleistung": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB SKZ 2025",
+     "hinweis": "jede Krankheit einmal, 3 Monate Abstand"
+    },
+    "demenz_parkinson": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB SKZ 2025",
+     "hinweis": "nicht versichert"
+    },
+    "ms": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB SKZ 2025 Ziff. 1.8"
+    },
+    "soforthilfe": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB SKZ 2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "todesfall": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB SKZ 2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "ueberlebenszeit_tage": {
+     "wert": 28,
+     "fundstelle": "Swiss Life AVB SKZ 2025 Ziff. 1.1",
+     "hinweis": "Fälligkeit 28 Tage nach Diagnose"
+    },
+    "wartezeit_monate": {
+     "wert": 0,
+     "fundstelle": "Swiss Life AVB SKZ 2025",
+     "pruefen": true,
+     "hinweis": "keine Wartezeit genannt"
+    },
+    "nachversicherung": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB SKZ 2025 Ziff. 8.3",
+     "hinweis": "nur bei sinkendem Bonus"
+    },
+    "leistungsdynamik": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB SKZ 2025",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB SKZ 2025 § 4",
+     "hinweis": "passive Kriegsrisiken versichert"
+    },
+    "abc_terror": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB SKZ 2025 § 4",
+     "hinweis": "Ausschluss nur bei Massengefährdung mit Treuhänder"
+    },
+    "verzicht_19_4": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB SKZ 2025 Ziff. 5.3.5",
+     "hinweis": "Verzicht bei schuldloser Verletzung"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "Swiss Life AVB SKZ 2025 Ziff. 5.3.5"
+    },
+    "stundung": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB SKZ 2025 Ziff. 6.4",
+     "hinweis": "wie Hauptversicherung"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "Swiss Life AVB SKZ 2025 Ziff. 2.4"
+    },
+    "transparenz_ein_werk": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB SKZ 2025",
+     "hinweis": "Zusatzbedingungen zur BU"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Swiss Life AVB SKZ 2025",
+     "hinweis": "keine Tabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}
