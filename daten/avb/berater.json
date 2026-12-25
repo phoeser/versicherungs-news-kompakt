@@ -167,6 +167,12 @@
    {"frage": "Wie lange wird der Bau voraussichtlich dauern?", "warum": "Viele Verträge enden nach zwei oder drei Jahren und verlängern sich nicht von selbst.", "kriterien": ["bauzeit_monate", "verlaengerung"]},
    {"frage": "Grenzt die Baustelle direkt an Nachbarhäuser oder liegen Leitungen im Boden?", "warum": "Senkungen, Unterfangungen und beschädigte Erdleitungen sind typische teure Bauherrenschäden.", "kriterien": ["nachbar_senkung", "abbruch_grabe", "leitungsschaeden"]},
    {"frage": "Übernehmen Sie Planung oder Bauleitung selbst?", "warum": "Die meisten Bedingungen setzen voraus, dass Planung und Bauleitung an Fachleute vergeben sind.", "kriterien": ["eigene_planung"]}
+  ],
+  "photovoltaik": [
+   {"frage": "Gehören ein Batteriespeicher oder eine Wallbox zur Anlage?", "warum": "Speicher und Wallbox sind nicht in jedem PV-Schutz automatisch mitversichert.", "kriterien": ["speicher", "wallbox"]},
+   {"frage": "Wie wichtig ist Ihnen der Ersatz der entgangenen Einspeisevergütung nach einem Schaden?", "warum": "Ertragsausfall wird unterschiedlich lange und mit unterschiedlichen Tagessätzen ersetzt.", "kriterien": ["ertragsausfall", "ertragsausfall_monate", "minderertrag"]},
+   {"frage": "Ist die Anlage schon älter, oder wurde sie gebraucht gekauft?", "warum": "Ob Neuwert ohne Altersabzug gezahlt wird und ob Wartungsnachweise verlangt werden, entscheidet über die Entschädigung.", "kriterien": ["neuwert", "keine_wartungspflicht", "konstruktionsfehler"]},
+   {"frage": "Ist die Anlage schon über die Wohngebäudeversicherung gegen Sturm und Hagel versichert?", "warum": "Manche PV-Bausteine decken Elementargefahren selbst, andere nur über die Gebäudeversicherung.", "kriterien": ["elementar", "feuer_blitz"]}
   ]
  }
 }

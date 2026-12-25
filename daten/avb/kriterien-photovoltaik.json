@@ -1,0 +1,295 @@
+{
+ "id": "photovoltaik",
+ "name": "Photovoltaikversicherung",
+ "katalog_version": "2026-12-25 (Entwurf 1)",
+ "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die Photovoltaikversicherung privater Anlagen auf dem eigenen Wohngebäude (Elektronik/Allgefahren und Ertragsausfall, als eigener Vertrag oder Baustein). Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
+ "gruppen": [
+  {
+   "id": "umfang",
+   "name": "Deckungsumfang",
+   "anteil": 35,
+   "kurz": "Umfang"
+  },
+  {
+   "id": "summen",
+   "name": "Summen und Grenzen",
+   "anteil": 25,
+   "kurz": "Summen"
+  },
+  {
+   "id": "ausschluesse",
+   "name": "Ausschlüsse und Einschränkungen",
+   "anteil": 15,
+   "kurz": "Ausschlüsse"
+  },
+  {
+   "id": "kunde",
+   "name": "Kundenfreundlichkeit",
+   "anteil": 15,
+   "kurz": "Kunde"
+  },
+  {
+   "id": "transparenz",
+   "name": "Transparenz",
+   "anteil": 10,
+   "kurz": "Transparenz"
+  }
+ ],
+ "klassen": [
+  {
+   "name": "Top",
+   "ab": 90
+  },
+  {
+   "name": "Stark",
+   "ab": 80
+  },
+  {
+   "name": "Gut",
+   "ab": 65
+  },
+  {
+   "name": "Solide",
+   "ab": 50
+  },
+  {
+   "name": "Basis",
+   "ab": 0
+  }
+ ],
+ "regeln": [
+  "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
+  "Bewertet wird der Tarif bzw. Baustein im Standard, ohne zubuchbare Optionen.",
+  "Elementargefahren zählen nur, wenn sie im PV-Schutz selbst enthalten sind, nicht über eine separate Wohngebäude-Elementardeckung."
+ ],
+ "kriterien": [
+  {
+   "id": "allgefahren",
+   "gruppe": "umfang",
+   "frage": "Allgefahrendeckung für unvorhergesehene Schäden einschließlich Bedienungsfehler, Kurzschluss und Überspannung",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "diebstahl",
+   "gruppe": "umfang",
+   "frage": "Diebstahl, Raub und Vandalismus versichert",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "tierbiss",
+   "gruppe": "umfang",
+   "frage": "Tierverbiss (z. B. Marder) an Kabeln und Bauteilen versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "elementar",
+   "gruppe": "umfang",
+   "frage": "Sturm, Hagel, Schneedruck und Überschwemmung im Baustein enthalten",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "feuer_blitz",
+   "gruppe": "umfang",
+   "frage": "Feuer, Blitzschlag und Explosion versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "konstruktionsfehler",
+   "gruppe": "umfang",
+   "frage": "Konstruktions-, Material- und Ausführungsfehler versichert",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "speicher",
+   "gruppe": "umfang",
+   "frage": "Batteriespeicher mitversichert",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "wallbox",
+   "gruppe": "umfang",
+   "frage": "Wallbox bzw. private Ladestation mitversichert",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "ertragsausfall",
+   "gruppe": "umfang",
+   "frage": "Ertragsausfall nach einem Sachschaden versichert",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "minderertrag",
+   "gruppe": "umfang",
+   "frage": "Minderertrag bei Leistungsabfall ohne Sachschaden versicherbar bzw. enthalten",
+   "typ": "janein",
+   "gewicht": 1
+  },
+  {
+   "id": "betreiberhaftpflicht",
+   "gruppe": "umfang",
+   "frage": "Betreiber-Haftpflicht ohne separaten Vertrag enthalten",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "neuwert",
+   "gruppe": "summen",
+   "frage": "Entschädigung zum Neuwert ohne Altersabzüge für Wechselrichter oder Speicher",
+   "typ": "janein",
+   "gewicht": 4
+  },
+  {
+   "id": "ertragsausfall_monate",
+   "gruppe": "summen",
+   "frage": "Höchstdauer der Ertragsausfallentschädigung (Monate)",
+   "typ": "zahl",
+   "einheit": "Monate",
+   "gewicht": 3,
+   "schwellen": [
+    {
+     "ab": 12,
+     "punkte": 100
+    },
+    {
+     "ab": 9,
+     "punkte": 75
+    },
+    {
+     "ab": 6,
+     "punkte": 50
+    },
+    {
+     "ab": 3,
+     "punkte": 25
+    },
+    {
+     "ab": 1,
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "selbstbeteiligung",
+   "gruppe": "summen",
+   "frage": "Selbstbeteiligung je Schaden in der Standardvariante",
+   "typ": "zahl",
+   "einheit": "€",
+   "gewicht": 3,
+   "weniger_besser": true,
+   "schwellen": [
+    {
+     "bis": 0,
+     "punkte": 100
+    },
+    {
+     "bis": 150,
+     "punkte": 70
+    },
+    {
+     "bis": 250,
+     "punkte": 40
+    },
+    {
+     "bis": 500,
+     "punkte": 20
+    }
+   ]
+  },
+  {
+   "id": "unterversicherungsverzicht",
+   "gruppe": "summen",
+   "frage": "Verzicht auf Kürzung wegen Unterversicherung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "grobe_fahrlaessigkeit",
+   "gruppe": "ausschluesse",
+   "frage": "Verzicht auf Kürzung bei grober Fahrlässigkeit (mindestens 10.000 €)",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "keine_wartungspflicht",
+   "gruppe": "ausschluesse",
+   "frage": "Keine Pflicht zur regelmäßigen Wartung durch einen Fachbetrieb als Leistungsvoraussetzung",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "garantie_vorleistung",
+   "gruppe": "ausschluesse",
+   "frage": "Versicherer leistet vor, wenn Hersteller oder Errichter die Gewährleistung bestreiten",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "kuendigungsverzicht",
+   "gruppe": "kunde",
+   "frage": "Verzicht auf Kündigung durch den Versicherer nach einem Schaden",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "innovationsklausel",
+   "gruppe": "kunde",
+   "frage": "Künftige beitragsfreie Leistungsverbesserungen gelten automatisch (Innovationsklausel)",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "vorsorge",
+   "gruppe": "kunde",
+   "frage": "Vorsorgeversicherung für Erweiterungen der Anlage",
+   "typ": "janein",
+   "gewicht": 2
+  },
+  {
+   "id": "transparenz_ein_werk",
+   "gruppe": "transparenz",
+   "frage": "Alle Leistungen in einem Bedingungswerk, ohne Verweise auf verstreute Zusatzklauseln",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_uebersicht",
+   "gruppe": "transparenz",
+   "frage": "Tabellarische Übersicht aller Summen und Sublimits",
+   "typ": "janein",
+   "gewicht": 3
+  },
+  {
+   "id": "transparenz_verstaendlich",
+   "gruppe": "transparenz",
+   "frage": "Verständliche Sprache mit Beispielen bzw. Erläuterungen",
+   "typ": "stufen",
+   "gewicht": 2,
+   "stufen": [
+    {
+     "wert": "gut",
+     "punkte": 100,
+     "text": "gut"
+    },
+    {
+     "wert": "mittel",
+     "punkte": 50,
+     "text": "mittel"
+    },
+    {
+     "wert": "schwach",
+     "punkte": 0,
+     "text": "schwach"
+    }
+   ]
+  }
+ ]
+}
