@@ -1,0 +1,637 @@
+{
+ "sparte": "reiseruecktritt",
+ "stand": "2026-12-25",
+ "tarife": [
+  {
+   "id": "adac-reiseruecktritt-basis",
+   "gesellschaft": "adac-versicherung",
+   "anbieter": "ADAC",
+   "produkt": "Reiserücktritts-Versicherung",
+   "tarif": "Basis",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.adac.de/-/media/pdf/versicherungen/rrv/adac_reiseruecktritts-versicherung-exklusiv_informationsblatt_und_versicherungsdokumente_07_26.pdf",
+    "dokument": "ADAC Reiserücktritts-Versicherung, Informationsblatt und Versicherungsbedingungen (Basis/Exklusiv, Bedingungen Stand 01.07.2023, Unterlagen 07/26), ADAC Versicherung AG",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "reiseruecktritt",
+   "kriterien": {
+    "krankheit_unfall_tod": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen Teil B 1.1",
+     "hinweis": "auch nicht mitreisende Risikopersonen"
+    },
+    "verschlechterung_vorerkrankung": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen Anhang",
+     "pruefen": true,
+     "hinweis": "chronische Erkrankung gilt als unerwartet, wenn stabil"
+    },
+    "psychische_erkrankung": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen Anhang, B 3.3",
+     "hinweis": "bei Behandlung durch Psychiater/Neurologen; nicht als Reaktion auf Unglücke"
+    },
+    "impf_schwanger": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 1.1"
+    },
+    "quarantaene_pandemie": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 1.2.1.3",
+     "hinweis": "persönliche Quarantäne (COVID als Beispiel); nicht bei Gebiets- oder Schiffsquarantäne"
+    },
+    "arbeitsplatz": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 1.2",
+     "hinweis": "betriebsbedingte Kündigung, Aufnahme Arbeit oder Ausbildung"
+    },
+    "kurzarbeit_jobwechsel": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 1.2",
+     "hinweis": "Kurzarbeit ab 35 % Entgeltkürzung, Arbeitsplatzwechsel"
+    },
+    "pruefung": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 1.2"
+    },
+    "eigentum": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 1.2",
+     "hinweis": "Feuer, Explosion, Wasser, Elementar, Straftat"
+    },
+    "scheidung": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 1.2",
+     "hinweis": "eingereichte Scheidung"
+    },
+    "haustier": {
+     "wert": false,
+     "fundstelle": "ADAC RRV Bedingungen",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "reiseabbruch": {
+     "wert": false,
+     "fundstelle": "ADAC RRV Bedingungen",
+     "hinweis": "Basis ohne Reiseabbruch"
+    },
+    "verspaetete_anreise": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 2.5–2.7",
+     "hinweis": "ÖPNV-Verspätung ab 2 Std. bis 2.000 €, Kfz-Panne bis 500 €"
+    },
+    "risikopersonen_weit": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen Teil A 4",
+     "hinweis": "Angehörige bis Neffen/Nichten, Betreuer, Mitreisende"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "ADAC RRV Bedingungen Teil A 7",
+     "hinweis": "ohne SB wählbar; sonst 20 %, mind. 25 €"
+    },
+    "versicherungssumme_max": {
+     "wert": 20000,
+     "fundstelle": "ADAC RRV Bedingungen Teil A 5",
+     "hinweis": "Stufen bis 20.000 € je Reise"
+    },
+    "umbuchung_ohne_grund": {
+     "wert": false,
+     "fundstelle": "ADAC RRV Bedingungen B 2.3",
+     "hinweis": "Umbuchung nur bei versichertem Grund"
+    },
+    "abschlussfrist": {
+     "wert": 14,
+     "fundstelle": "ADAC RRV Bedingungen Teil A",
+     "hinweis": "mind. 14 Tage vor Abreise bzw. 3 Tage nach Buchung"
+    },
+    "reisedauer_max": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorerkrankung_frist": {
+     "wert": 6,
+     "fundstelle": "ADAC RRV Bedingungen B 3.2",
+     "hinweis": "in 6 Monaten vor Abschluss bzw. Buchung behandelt"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "ADAC RRV Bedingungen",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "terror_naturkatastrophe": {
+     "wert": false,
+     "fundstelle": "ADAC RRV Bedingungen",
+     "hinweis": "nur im Reiseabbruch-Teil"
+    },
+    "keine_unterversicherung": {
+     "wert": false,
+     "fundstelle": "ADAC RRV Bedingungen Teil A 6",
+     "hinweis": "Kürzung bei Unterversicherung"
+    },
+    "stornoberatung": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 2.9",
+     "hinweis": "Telefonkosten werden erstattet"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "ADAC RRV Bedingungen Teil A",
+     "hinweis": "Kündigung nach Schadenfall für beide Seiten"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen",
+     "hinweis": "weltweit"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen",
+     "hinweis": "Informationsblatt und Bedingungen in einem Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen",
+     "pruefen": true,
+     "hinweis": "Leistungsübersicht im Informationsblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "adac-reiseruecktritt-exklusiv",
+   "gesellschaft": "adac-versicherung",
+   "anbieter": "ADAC",
+   "produkt": "Reiserücktritts-Versicherung",
+   "tarif": "Exklusiv (mit Reiseabbruch)",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.adac.de/-/media/pdf/versicherungen/rrv/adac_reiseruecktritts-versicherung-exklusiv_informationsblatt_und_versicherungsdokumente_07_26.pdf",
+    "dokument": "ADAC Reiserücktritts-Versicherung, Informationsblatt und Versicherungsbedingungen (Basis/Exklusiv, Bedingungen Stand 01.07.2023, Unterlagen 07/26), ADAC Versicherung AG",
+    "stand": "2026-07",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "reiseruecktritt",
+   "kriterien": {
+    "krankheit_unfall_tod": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen Teil B 1.1",
+     "hinweis": "auch nicht mitreisende Risikopersonen"
+    },
+    "verschlechterung_vorerkrankung": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen Anhang",
+     "pruefen": true,
+     "hinweis": "chronische Erkrankung gilt als unerwartet, wenn stabil"
+    },
+    "psychische_erkrankung": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen Anhang, B 3.3",
+     "hinweis": "bei Behandlung durch Psychiater/Neurologen; nicht als Reaktion auf Unglücke"
+    },
+    "impf_schwanger": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 1.1"
+    },
+    "quarantaene_pandemie": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 1.2.1.3",
+     "hinweis": "persönliche Quarantäne (COVID als Beispiel); nicht bei Gebiets- oder Schiffsquarantäne"
+    },
+    "arbeitsplatz": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 1.2",
+     "hinweis": "betriebsbedingte Kündigung, Aufnahme Arbeit oder Ausbildung"
+    },
+    "kurzarbeit_jobwechsel": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 1.2",
+     "hinweis": "Kurzarbeit ab 35 % Entgeltkürzung, Arbeitsplatzwechsel"
+    },
+    "pruefung": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 1.2"
+    },
+    "eigentum": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 1.2",
+     "hinweis": "Feuer, Explosion, Wasser, Elementar, Straftat"
+    },
+    "scheidung": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 1.2",
+     "hinweis": "eingereichte Scheidung"
+    },
+    "haustier": {
+     "wert": false,
+     "fundstelle": "ADAC RRV Bedingungen",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "reiseabbruch": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen Teil C",
+     "hinweis": "Reiseabbruch-Vertrag im Paket"
+    },
+    "verspaetete_anreise": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 2.5–2.7",
+     "hinweis": "ÖPNV-Verspätung ab 2 Std. bis 2.000 €, Kfz-Panne bis 500 €"
+    },
+    "risikopersonen_weit": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen Teil A 4",
+     "hinweis": "Angehörige bis Neffen/Nichten, Betreuer, Mitreisende"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "ADAC RRV Bedingungen Teil A 7",
+     "hinweis": "ohne SB wählbar; sonst 20 %, mind. 25 €"
+    },
+    "versicherungssumme_max": {
+     "wert": 20000,
+     "fundstelle": "ADAC RRV Bedingungen Teil A 5",
+     "hinweis": "Stufen bis 20.000 € je Reise"
+    },
+    "umbuchung_ohne_grund": {
+     "wert": false,
+     "fundstelle": "ADAC RRV Bedingungen B 2.3",
+     "hinweis": "Umbuchung nur bei versichertem Grund"
+    },
+    "abschlussfrist": {
+     "wert": 14,
+     "fundstelle": "ADAC RRV Bedingungen Teil A",
+     "hinweis": "mind. 14 Tage vor Abreise bzw. 3 Tage nach Buchung"
+    },
+    "reisedauer_max": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorerkrankung_frist": {
+     "wert": 6,
+     "fundstelle": "ADAC RRV Bedingungen B 3.2",
+     "hinweis": "in 6 Monaten vor Abschluss bzw. Buchung behandelt"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "ADAC RRV Bedingungen",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "terror_naturkatastrophe": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen C 1.2.4",
+     "hinweis": "nur Reiseabbruch: Terror/Naturkatastrophe im Umkreis 50 km"
+    },
+    "keine_unterversicherung": {
+     "wert": false,
+     "fundstelle": "ADAC RRV Bedingungen Teil A 6",
+     "hinweis": "Kürzung bei Unterversicherung"
+    },
+    "stornoberatung": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen B 2.9",
+     "hinweis": "Telefonkosten werden erstattet"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "ADAC RRV Bedingungen Teil A",
+     "hinweis": "Kündigung nach Schadenfall für beide Seiten"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen",
+     "hinweis": "weltweit"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen",
+     "hinweis": "Informationsblatt und Bedingungen in einem Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "ADAC RRV Bedingungen",
+     "pruefen": true,
+     "hinweis": "Leistungsübersicht im Informationsblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "hansemerkur-jahres-reiseruecktritt",
+   "gesellschaft": "hansemerkur-reise",
+   "anbieter": "HanseMerkur",
+   "produkt": "Jahres-Reiseversicherung",
+   "tarif": "Reise-Rücktritt mit Reiseabbruch (JRV-D)",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://reiseversicherung.com/fileadmin/user_upload/VB-RS_2024__JRV-D_.pdf",
+    "dokument": "HanseMerkur Versicherungsbedingungen VB-RS 2024 (JRV-D), Jahres-Reiseversicherung, Stand 8.23",
+    "stand": "2023-08",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "reiseruecktritt",
+   "kriterien": {
+    "krankheit_unfall_tod": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV Ziff. 2"
+    },
+    "verschlechterung_vorerkrankung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV Ziff. 2",
+     "hinweis": "ausdrücklich genannt"
+    },
+    "psychische_erkrankung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV Ziff. 3.2",
+     "pruefen": true,
+     "hinweis": "nur als Reaktion auf Terror, Unglücke, Krieg, Seuchen ausgeschlossen"
+    },
+    "impf_schwanger": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV Ziff. 2"
+    },
+    "quarantaene_pandemie": {
+     "wert": false,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D)",
+     "hinweis": "Pandemie und Quarantäne nicht ausdrücklich genannt"
+    },
+    "arbeitsplatz": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV Ziff. 2",
+     "hinweis": "betriebsbedingte Kündigung, neue Stelle ab 15 Wochenstunden"
+    },
+    "kurzarbeit_jobwechsel": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV Ziff. 2"
+    },
+    "pruefung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV Ziff. 2"
+    },
+    "eigentum": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV Ziff. 2",
+     "hinweis": "ab 2.500 €"
+    },
+    "scheidung": {
+     "wert": false,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D)",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "haustier": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV Ziff. 2.21",
+     "hinweis": "zur Reise angemeldeter Hund bzw. Katze"
+    },
+    "reiseabbruch": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RAB",
+     "pruefen": true,
+     "hinweis": "wenn im Versicherungsschein dokumentiert"
+    },
+    "verspaetete_anreise": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV",
+     "hinweis": "Verkehrsmittel über 2 Std., Unfall, Kfz-Panne"
+    },
+    "risikopersonen_weit": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV Ziff. 1.2.2",
+     "hinweis": "Angehörige, Betreuer, Mitreisende"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV Ziff. 1.5",
+     "hinweis": "ohne SB, falls nicht anders vereinbart"
+    },
+    "versicherungssumme_max": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "umbuchung_ohne_grund": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV",
+     "hinweis": "bis 30 € je Person bis 42 Tage vor Reiseantritt"
+    },
+    "abschlussfrist": {
+     "wert": 30,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) I",
+     "hinweis": "spätestens 30 Tage vor Reiseantritt bzw. 3. Werktag nach Buchung"
+    },
+    "reisedauer_max": {
+     "wert": 56,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) I Ziff. 1.3.2",
+     "hinweis": "Schutz endet nach den ersten 56 Reisetagen"
+    },
+    "vorerkrankung_frist": {
+     "wert": 6,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV",
+     "hinweis": "in 6 Monaten vor Abschluss bzw. Buchung behandelt"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D)",
+     "hinweis": "Kürzung nach Schwere des Verschuldens"
+    },
+    "terror_naturkatastrophe": {
+     "wert": false,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D)",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "keine_unterversicherung": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) II RRV Ziff. 1",
+     "hinweis": "nur Begrenzung auf die Versicherungssumme, keine Quote"
+    },
+    "stornoberatung": {
+     "wert": false,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D)",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) I",
+     "pruefen": true,
+     "hinweis": "kein Kündigungsrecht nach Schadenfall geregelt"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D)",
+     "hinweis": "weltweit, ab 50 km und einer Übernachtung"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D)",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "HanseMerkur VB-RS 2024 (JRV-D) S. 1",
+     "hinweis": "Leistungstabelle"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "signal-iduna-jahres-reiseruecktritt",
+   "gesellschaft": "signal-iduna-allgemeine",
+   "anbieter": "SIGNAL IDUNA",
+   "produkt": "Jahres-Reise-Rücktrittskosten- und Abbruchkosten-Versicherung",
+   "tarif": "ohne Selbstbehalt",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.signal-iduna.de/media/RRV_1344105_Apr24_gesamt.pdf",
+    "dokument": "SIGNAL IDUNA Jahres-Reise-Rücktrittskosten- und Abbruchkosten-Versicherung ohne Selbstbehalt, AB-JRRV 2024 (1344105 Apr24)",
+    "stand": "2024-04",
+    "abgerufen": "2026-12-25"
+   },
+   "sparte": "reiseruecktritt",
+   "kriterien": {
+    "krankheit_unfall_tod": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.2.1"
+    },
+    "verschlechterung_vorerkrankung": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.4",
+     "pruefen": true,
+     "hinweis": "nur bei Behandlung in 6 Monaten vor Buchung ausgeschlossen"
+    },
+    "psychische_erkrankung": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.4.1",
+     "hinweis": "bei Psychotherapie mit Attest oder stationär"
+    },
+    "impf_schwanger": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.2.1"
+    },
+    "quarantaene_pandemie": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.2.1",
+     "hinweis": "COVID-19-Verdacht/-Erkrankung, Quarantäne, verweigerte Beförderung"
+    },
+    "arbeitsplatz": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.2.1",
+     "hinweis": "Kündigung, neue Stelle ab 15 Wochenstunden"
+    },
+    "kurzarbeit_jobwechsel": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.2.1.2"
+    },
+    "pruefung": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.2.1.2"
+    },
+    "eigentum": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.2.1",
+     "hinweis": "ab 2.500 €"
+    },
+    "scheidung": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.2.1.2",
+     "hinweis": "eingereichte Scheidung"
+    },
+    "haustier": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.2.1.2",
+     "hinweis": "schwere Erkrankung oder Tod"
+    },
+    "reiseabbruch": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 Teil B",
+     "hinweis": "Abbruchkosten fest enthalten"
+    },
+    "verspaetete_anreise": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.1",
+     "hinweis": "Verspätung über 2 Std. bis 150 €, Kfz-Panne bis 1.500 €"
+    },
+    "risikopersonen_weit": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.2.2",
+     "hinweis": "Tanten/Onkel nur bei Tod"
+    },
+    "selbstbehalt": {
+     "wert": 0,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024",
+     "hinweis": "ohne Selbstbehalt"
+    },
+    "versicherungssumme_max": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "umbuchung_ohne_grund": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.1.1.2 b",
+     "hinweis": "bis 40 € je Person bis 42 Tage vor Reiseantritt"
+    },
+    "abschlussfrist": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "reisedauer_max": {
+     "wert": 65,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024",
+     "hinweis": "Urlaubsreisen bis 65 Tage, Geschäftsreisen bis 10 Tage"
+    },
+    "vorerkrankung_frist": {
+     "wert": 6,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.4",
+     "hinweis": "in 6 Monaten vor Buchung behandelt"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": false,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "terror_naturkatastrophe": {
+     "wert": false,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.4",
+     "hinweis": "Krieg/Unruhen ausgeschlossen; nur Eigentumsschaden und verlängerter Aufenthalt"
+    },
+    "keine_unterversicherung": {
+     "wert": false,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024 A.6.2",
+     "hinweis": "Kürzung bei Unterversicherung"
+    },
+    "stornoberatung": {
+     "wert": false,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024",
+     "hinweis": "Kündigung nach Versicherungsfall möglich"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024",
+     "hinweis": "weltweit"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "SIGNAL IDUNA AB-JRRV 2024",
+     "hinweis": "Leistungen nur als Aufzählung"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  }
+ ]
+}

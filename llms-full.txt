@@ -1,6 +1,6 @@
 # Versicherungs News Kompakt
 
-> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 547 Tarifen in 20 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
+> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 557 Tarifen in 22 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
 
 Stand: 2026-12-25. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
@@ -43,6 +43,8 @@ Stand: 2026-12-25. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 - [Krankentagegeld](https://versicherungs-news-kompakt.de/avb/ktg/): 6 Tarife, 24 Kriterien
 - [E-Bike- und Fahrradversicherung](https://versicherungs-news-kompakt.de/avb/fahrrad/): 11 Tarife, 25 Kriterien
 - [Grundfähigkeitsversicherung](https://versicherungs-news-kompakt.de/avb/gf/): 11 Tarife, 32 Kriterien
+- [Reiserücktrittsversicherung](https://versicherungs-news-kompakt.de/avb/reiseruecktritt/): 4 Tarife, 29 Kriterien
+- [Pferdehalter-Haftpflicht](https://versicherungs-news-kompakt.de/avb/pferdehalter/): 6 Tarife, 30 Kriterien
 - [Anbieter-Score](https://versicherungs-news-kompakt.de/avb/anbieter/): Versicherer nach der Stärke ihrer Bedingungen über alle Sparten
 - [Klausel-Finder](https://versicherungs-news-kompakt.de/avb/klauseln/): 89 Leistungsfragen („Welche Hausratversicherung zahlt Fahrraddiebstahl ohne Zusatzbaustein?“) mit Tarifen und Fundstellen
 - [AVB-Report](https://versicherungs-news-kompakt.de/avb/report/): monatlicher Marktbericht
@@ -64,7 +66,7 @@ Stand: 2026-12-25. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 - [Meldungen als RSS](https://versicherungs-news-kompakt.de/feed.xml)
 - [Rohdaten und Downloads](https://versicherungs-news-kompakt.de/versicherer/daten/)
 
-## Bestwerte im AVB-Check (Stand 2026-12-18)
+## Bestwerte im AVB-Check (Stand 2026-12-25)
 Der VNK-Bedingungsscore bewertet nur die Versicherungsbedingungen, nicht Preis, Service oder Finanzstärke. Er ersetzt keine individuelle Beratung. Maßgeblich sind allein die Originalbedingungen des Versicherers.
 
 ### Privathaftpflicht
@@ -167,6 +169,16 @@ Der VNK-Bedingungsscore bewertet nur die Versicherungsbedingungen, nicht Preis, 
 2. Hannoversche Premium: 83 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/hannoversche-gf-premium/
 3. Hannoversche Basis: 81 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/hannoversche-gf-basis/
 
+### Reiserücktrittsversicherung
+1. ADAC Exklusiv (mit Reiseabbruch): 80 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/adac-reiseruecktritt-exklusiv/
+2. HanseMerkur Reise-Rücktritt mit Reiseabbruch (JRV-D): 78 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/hansemerkur-jahres-reiseruecktritt/
+3. ADAC Basis: 73 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/adac-reiseruecktritt-basis/
+
+### Pferdehalter-Haftpflicht
+1. Württembergische AVB 2026: 80 von 100 (Klasse Stark), https://versicherungs-news-kompakt.de/avb/tarif/wuerttembergische-pferdehalter/
+2. Alte Leipziger comfort: 78 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/alte-leipziger-pferd-comfort/
+3. Alte Leipziger classic: 76 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/alte-leipziger-pferd-classic/
+
 ## Häufige Fragen
 ### Was ist Versicherungs News Kompakt?
 Ein Nachrichtenportal und Podcast über die deutsche Versicherungswirtschaft von Paul Höser. Montag bis Freitag um 6:30 Uhr erscheint eine Folge mit Paul und Paula, dazu stehen hier alle Meldungen mit Link zur Originalquelle, eine Datenbank aller Versicherer in Deutschland und der AVB-Check.
@@ -175,7 +187,7 @@ Ein Nachrichtenportal und Podcast über die deutsche Versicherungswirtschaft von
 Montag bis Freitag um 6:30 Uhr. Freitags gibt es den Wochenrückblick mit der Zahl der Woche. Zu hören auf Spotify, Apple Podcasts, Amazon Music und direkt auf dieser Website.
 
 ### Was ist der AVB-Check?
-Der AVB-Check vergleicht die Versicherungsbedingungen (AVB) von 547 Tarifen aus 20 Sparten und 65 Anbietern mit dem VNK-Bedingungsscore von 0 bis 100. Jede Regelung ist mit Fundstelle im Originaldokument belegt (13.635 Fundstellen). Bewertet werden nur die Bedingungen, nicht Preis oder Service. Nach unserer Recherche ist das die erste offene AVB-Datenbank Deutschlands: kostenlos, unter CC BY 4.0 und per API und MCP-Server abrufbar.
+Der AVB-Check vergleicht die Versicherungsbedingungen (AVB) von 557 Tarifen aus 22 Sparten und 65 Anbietern mit dem VNK-Bedingungsscore von 0 bis 100. Jede Regelung ist mit Fundstelle im Originaldokument belegt (13.913 Fundstellen). Bewertet werden nur die Bedingungen, nicht Preis oder Service. Nach unserer Recherche ist das die erste offene AVB-Datenbank Deutschlands: kostenlos, unter CC BY 4.0 und per API und MCP-Server abrufbar.
 
 ### Welche Daten enthält die Versicherer-Datenbank?
 Steckbriefe für 544 Versicherungsunternehmen in Deutschland mit Kennzahlen aus der BaFin-Erstversicherungsstatistik und der BaFin-Beschwerdestatistik, Solvenzquoten aus den SFCR-Berichten, 24 Konzernsteckbriefe und 29 Ranglisten. Jede Zahl hat Quelle und Jahr.
