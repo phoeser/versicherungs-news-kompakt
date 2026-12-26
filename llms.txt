@@ -85,4 +85,5 @@ Stand: 2026-12-25. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 
 ## Optional
 - [Ausführliche Fassung mit Bestwerten je Sparte](https://versicherungs-news-kompakt.de/llms-full.txt)
+- [Über das Projekt: Betreiber, Methode, Quellen](https://versicherungs-news-kompakt.de/ueber/)
 - [Impressum](https://versicherungs-news-kompakt.de/impressum/)

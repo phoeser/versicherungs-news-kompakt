@@ -383,4 +383,5 @@ Ja. Alle Daten gibt es offen als JSON (zum Beispiel https://versicherungs-news-k
 
 ## Optional
 - [Ausführliche Fassung mit Bestwerten je Sparte](https://versicherungs-news-kompakt.de/llms-full.txt)
+- [Über das Projekt: Betreiber, Methode, Quellen](https://versicherungs-news-kompakt.de/ueber/)
 - [Impressum](https://versicherungs-news-kompakt.de/impressum/)
