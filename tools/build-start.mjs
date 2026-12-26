@@ -148,7 +148,7 @@ ${faqHtml}
 <footer><div class="wrap"><div class="cols">
 <div><a class="brand" href="./" style="margin-bottom:10px"><span>Versicherungs News <b>Kompakt</b></span></a><p style="margin:8px 0 0;max-width:38ch">Die Nachrichten der Versicherungswirtschaft, montags bis freitags als Podcast, dazu das Portal. Jede Meldung mit Quelle.</p></div>
 <div><h4>Entdecken</h4><ul><li><a href="meldungen/">Nachrichtenarchiv</a></li><li><a href="folgen/">Alle Folgen</a></li><li><a href="versicherer/">Versicherer-Datenbank</a></li><li><a href="avb/">AVB-Check</a></li><li><a href="avb/klauseln/">Klausel-Finder</a></li><li><a href="schadenfall/">Schadenfall-Check</a></li><li><a href="avb/aenderungen/">Änderungsmelder</a></li><li><a href="alttarif-check/">Alttarif-Check</a></li><li><a href="personalien/">Personal-Radar</a></li><li><a href="kalender/">Branchenkalender</a></li><li><a href="avb/einbauen/">Vergleich zum Einbauen</a></li><li><a href="avb/datenbank/">Offene Daten, API und MCP</a></li><li><a href="feed.xml">RSS-Feed</a></li><li><a href="presse/">Presse</a></li></ul></div>
-<div><h4>Rechtliches</h4><ul><li><a href="impressum/">Impressum</a></li><li><a href="datenschutz/">Datenschutz</a></li><li><a href="nutzungsbedingungen/">Nutzungsbedingungen</a></li></ul></div>
+<div><h4>Rechtliches</h4><ul><li><a href="ueber/">Über das Projekt</a></li><li><a href="impressum/">Impressum</a></li><li><a href="datenschutz/">Datenschutz</a></li><li><a href="nutzungsbedingungen/">Nutzungsbedingungen</a></li></ul></div>
 </div><div class="copy">© 2026 Paul Höser · Versicherungs News Kompakt</div></div></footer>
 ${THEME_JS}
 ${FILTER_JS}
@@ -226,6 +226,44 @@ ${fuss(2)}</body></html>
 <title>Versicherungs News Kompakt</title><link>${SITE}/</link><description>Nachrichten der Versicherungswirtschaft, montags bis freitags, jede Meldung mit Quelle.</description><language>de-DE</language><lastBuildDate>${zeit(stand)}</lastBuildDate><atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/>
 ${items.map(i => `<item><title>${esc(i.titel)}</title><link>${esc(i.url)}</link><guid isPermaLink="true">${esc(i.url)}</guid><pubDate>${zeit(i.datum)}</pubDate><category>${esc(i.kat)}</category><description>${esc(i.text)}</description></item>`).join('\n')}
 </channel></rss>
+`);
+}
+
+// ---------- Über das Projekt (wer, wie, Quellen; für Leser, Suchmaschinen und KI-Assistenten) ----------
+// Paul 26.12.2026: privates Hobbyprojekt, berufliche Tätigkeit nicht nennen. Nicht „unabhängig“ nennen.
+{
+  const ldU = { '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Über Versicherungs News Kompakt', url: `${SITE}/ueber/`, inLanguage: 'de-DE',
+    mainEntity: { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'Versicherungs News Kompakt', url: `${SITE}/`, founder: { '@type': 'Person', name: show.autor },
+      email: 'kontakt@versicherungs-news-kompakt.de', description: 'Privates Projekt von Paul Höser: Nachrichten und Podcast zur Versicherungswirtschaft, Versicherer-Datenbank und AVB-Check.' } };
+  schreib('ueber/index.html', kopf('Über das Projekt: wer dahintersteht und wie die Inhalte entstehen – Versicherungs News Kompakt',
+    'Versicherungs News Kompakt ist ein privates Projekt von Paul Höser. Wie Nachrichten, Podcast, Versicherer-Datenbank und AVB-Check entstehen, woher die Zahlen kommen und wo die Grenzen liegen.', 1,
+    `<link rel="canonical" href="${SITE}/ueber/">\n${ld(ldU)}\n`, '') + `
+<main class="wrap">
+<section class="vhero"><p class="meta crumbs"><a href="../">Start</a> › Über das Projekt</p><p class="kicker">Über uns</p><h1>Über das Projekt</h1>
+<p class="lead">Versicherungs News Kompakt ist ein privates Hobbyprojekt von ${esc(show.autor)}. Es bündelt die Nachrichten der Versicherungswirtschaft, macht öffentliche Kennzahlen der Versicherer leicht zugänglich und vergleicht Versicherungsbedingungen nachvollziehbar Punkt für Punkt.</p></section>
+<h2>Was es hier gibt</h2>
+<ul>
+<li><a href="../meldungen/">Nachrichten</a> und <a href="../folgen/">Podcast</a>: ${esc(show.rhythmus)} die wichtigsten Meldungen der Branche, gesprochen von Paul und Paula. Jede Meldung hat einen eigenen Text und einen Link zur Originalquelle.</li>
+${ges ? `<li><a href="../versicherer/">Versicherer-Datenbank</a>: ${ges.gesellschaften.length} Versicherungsunternehmen mit Kennzahlen aus der BaFin-Erstversicherungsstatistik, der BaFin-Beschwerdestatistik und den Solvenzberichten (SFCR).</li>` : ''}
+${k ? `<li><a href="../avb/">AVB-Check</a>: ${de(k.tarife, 0)} Tarife aus ${k.sparten} Sparten, bewertet nach einem offenen Kriterienkatalog. Jede Regelung ist mit Fundstelle im Bedingungswerk belegt.</li>` : ''}
+<li><a href="../avb/datenbank/">Offene Daten</a>: alles frei als JSON und über einen MCP-Server für KI-Assistenten.</li>
+</ul>
+<h2>Wie die Inhalte entstehen</h2>
+<ul>
+<li>Texte, Auswertungen und die Stimmen im Podcast entstehen mit Unterstützung durch KI. Die Verantwortung für alle Inhalte liegt beim Betreiber.</li>
+<li>Keine Zahl ohne Quelle und Jahr. Was nicht belegt ist, steht als „offen“ da und wird nicht geschätzt.</li>
+<li>Im AVB-Check gilt: Was im Bedingungswerk nicht eindeutig geregelt ist, zählt als nicht versichert. Bewertet werden nur die Bedingungen, nicht Preis, Service oder Finanzstärke. Die <a href="../avb/#methode">Methode</a> und alle Gewichte sind offen.</li>
+<li>Bedingungstexte werden nicht veröffentlicht, nur die Auswertung mit Fundstelle, Bedingungsstand und Link zum Original.</li>
+<li>Für Meldungen gilt: Paywall-Artikel nur über den frei sichtbaren Teil, eigener Text statt Übernahme.</li>
+</ul>
+<h2>Was das Projekt nicht ist</h2>
+<p>Keine Versicherungsberatung und keine Kaufempfehlung. Kein Vergleichsrechner mit Preisen, keine Vermittlung von Verträgen. Maßgeblich sind immer die Originalbedingungen des Versicherers.</p>
+<h2>Fehler gefunden?</h2>
+<p>Hinweise auf Fehler, neue Bedingungsfassungen oder fehlende Tarife bitte an <a href="mailto:kontakt@versicherungs-news-kompakt.de">kontakt@versicherungs-news-kompakt.de</a>. Korrekturen fließen in die nächste Aktualisierung ein, Änderungen an Tarifen stehen im <a href="../avb/aenderungen/">Änderungsprotokoll</a>.</p>
+<h2>Weitere Projekte</h2>
+<p>Aus derselben Reihe: <a href="https://ki-news-kompakt.de" rel="noopener">KI News Kompakt</a>, <a href="https://marketing-facts.de" rel="noopener">Marketing Facts Kompakt</a> und <a href="https://biohackingkompakt.de" rel="noopener">Biohacking Kompakt</a>.</p>
+</main>
+${fuss(1)}</body></html>
 `);
 }
 
@@ -315,6 +353,7 @@ ${sp.map(s => `- [${s.name}](${SITE}/avb/${s.id}/): ${s.tarife.length} Tarife, $
 
 ## Optional
 - [Ausführliche Fassung mit Bestwerten je Sparte](${SITE}/llms-full.txt)
+- [Über das Projekt: Betreiber, Methode, Quellen](${SITE}/ueber/)
 - [Impressum](${SITE}/impressum/)
 `;
   schreib('llms.txt', kurz);
