@@ -95,6 +95,17 @@ ${zeilen}
     g.beschwerden?.quote != null ? `Beschwerden je 100.000 Verträge: ${de(g.beschwerden.quote, 2)}` : null].filter(Boolean) : [];
   // Antwort zuerst (für Suchmaschinen und KI-Assistenten): ein Satz, der die Frage „Wie gut sind die Bedingungen?“ beantwortet.
   const gr = kat.gruppen.filter(x => b.gruppen[x.id] != null).sort((x, y) => b.gruppen[y.id] - b.gruppen[x.id]);
+  // Eigener Text je Tarif: wo er besser oder schwächer ist als die meisten anderen Tarife der Sparte (für Leser, Suchmaschinen und KI-Assistenten).
+  const anteil = (id, fn) => { const L = tarife.filter(x => x.bewertung.punkte[id] != null); return L.length ? L.filter(x => fn(x.bewertung.punkte[id])).length / L.length : 1; };
+  const stark = kat.kriterien.filter(k => b.punkte[k.id] === 100 && anteil(k.id, p => p === 100) <= 0.5)
+    .sort((x, y) => anteil(x.id, p => p === 100) - anteil(y.id, p => p === 100) || y.gewicht - x.gewicht).slice(0, 5);
+  const luecken = kat.kriterien.filter(k => b.punkte[k.id] != null && b.punkte[k.id] <= 25 && anteil(k.id, p => p > 25) >= 0.5)
+    .sort((x, y) => anteil(y.id, p => p > 25) - anteil(x.id, p => p > 25) || y.gewicht - x.gewicht).slice(0, 5);
+  const pct = x => `${Math.round(x * 100)} %`;
+  const profil = tarife.length >= 5 && (stark.length || luecken.length) ? `<h2 id="profil">Stärken und Lücken im Marktvergleich</h2>
+<p class="meta">Verglichen mit den ${tarife.length} ${esc(kat.name)}-Tarifen im AVB-Check.</p>
+<div class="avb-weiter">${stark.length ? `<div><h3>Besser als die meisten</h3><ul>${stark.map(k => `<li>${esc(k.frage)}: <b>${esc(wertText(k, t.kriterien[k.id]))}</b> <span class="vmute">(volle Punkte haben nur ${pct(anteil(k.id, p => p === 100))} der Tarife)</span></li>`).join('')}</ul></div>` : ''}${luecken.length ? `<div><h3>Schwächer als die meisten</h3><ul>${luecken.map(k => `<li>${esc(k.frage)}: <b>${esc(wertText(k, t.kriterien[k.id]))}</b> <span class="vmute">(${pct(anteil(k.id, p => p > 25))} der Tarife regeln das besser)</span></li>`).join('')}</ul></div>` : ''}</div>
+` : '';
   const kurz = b.score == null ? `Für ${titel} sind noch nicht genug Kriterien erfasst, um einen Score zu berechnen.`
     : `${titel} erreicht im VNK-Bedingungsscore ${b.score} von 100 Punkten${b.klasse ? ` (Klasse ${b.klasse})` : ' (vorläufig)'} und liegt damit auf Rang ${t.rang} von ${t.rang_von} bewerteten ${kat.name}-Tarifen.`
       + (gr.length > 1 ? ` Am stärksten: ${gr[0].name} (${b.gruppen[gr[0].id]} Punkte), am schwächsten: ${gr[gr.length - 1].name} (${b.gruppen[gr[gr.length - 1].id]} Punkte).` : '')
@@ -133,7 +144,7 @@ ${b.mindest_verfehlt.length ? `<p><b>Mindeststandard verfehlt:</b> ${esc(b.minde
 <p class="meta">Versicherer: ${g ? `<a href="../../../versicherer/gesellschaft/${g.id}/">${esc(g.name)}</a>` : esc(t.anbieter)}${kennz.length ? ` · ${esc(kennz.join(' · '))} (nicht Teil des Scores)` : ''}</p>
 ${t.hinweis ? `<p class="meta">${esc(t.hinweis)}</p>` : ''}
 </div>
-${(GEAENDERT[t.id] || []).slice(0, 1).map(a => `<p class="note"><b>Neue Fassung:</b> Gegenüber der Fassung ${datum(a.alt.stand)} ${a.punkte.length === 1 ? 'hat sich eine Regelung' : `haben sich ${a.punkte.length} Regelungen`} geändert. <a href="../../aenderungen/#${a.id}-${a.neu.stand}">Vorher und jetzt vergleichen →</a></p>\n`).join('')}<h2>Alle Kriterien</h2>
+${(GEAENDERT[t.id] || []).slice(0, 1).map(a => `<p class="note"><b>Neue Fassung:</b> Gegenüber der Fassung ${datum(a.alt.stand)} ${a.punkte.length === 1 ? 'hat sich eine Regelung' : `haben sich ${a.punkte.length} Regelungen`} geändert. <a href="../../aenderungen/#${a.id}-${a.neu.stand}">Vorher und jetzt vergleichen →</a></p>\n`).join('')}${profil}<h2>Alle Kriterien</h2>
 <p class="meta">${esc(BETA)}</p>
 ${gruppenHtml}
 ${verwandt}
