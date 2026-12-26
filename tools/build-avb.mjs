@@ -447,7 +447,7 @@ ${s.tarife.slice(0, TOP_N).map(t => `<tr><td class="num" data-l="Rang">${t.rang}
 <div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Werkzeug</th><th scope="col">Wofür</th></tr></thead><tbody>
 ${MCP_TOOLS.map(([a, b]) => `<tr><th scope="row"><code>${a}</code></th><td data-l="Wofür">${esc(b)}</td></tr>`).join('\n')}
 </tbody></table></div>
-<p class="meta">Derselbe Server liefert auch die Versicherer-Datenbank (Kennzahlen, Solvenz, Beschwerden, Ranglisten). Plugin und Doku: <a href="https://github.com/phoeser/versicherungs-news-kompakt-plugin">GitHub</a>.</p>
+<p class="meta">Derselbe Server liefert auch die Versicherer-Datenbank (Kennzahlen, Solvenz, Beschwerden, Ranglisten). Plugin und Doku: <a href="https://github.com/phoeser/versicherungs-news-kompakt-plugin">GitHub</a>. Verzeichniseintrag: <a href="https://glama.ai/mcp/connectors/de.versicherungs-news-kompakt/versicherer-datenbank">Glama</a>.</p>
 
 <h2 id="lizenz">Lizenz und Quellenangabe</h2>
 <p>Unsere Auswertungen (Scores, Klassen, Ranglisten, erfasste Werte und Kriterienkataloge) stehen unter der Lizenz <a href="${LIZENZ.url}">${LIZENZ.name}</a>. Sie dürfen sie für eigene Vergleiche, Artikel, Studien, Apps und Beratungstools nutzen, auch gewerblich, wenn Sie die Quelle nennen:</p>
