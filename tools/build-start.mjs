@@ -54,6 +54,13 @@ const SERIE = { '@type': 'PodcastSeries', '@id': `${SITE}/#podcast`, name: show.
 const meldungHtml = (n, h = 'h3') => `<article id="m-${n.datum}-${slug(n.titel).slice(0, 40)}" data-c="${esc(n.rubrik)}"><p class="k"><b>${esc(C[n.rubrik])}</b><time datetime="${n.datum}">${esc(kurzDatum(n.datum))}</time></p><${h}>${esc(n.titel)}</${h}><p>${esc(n.text)}</p><a class="q" href="${esc(n.url)}" rel="noopener">Quelle: ${esc(n.quelle)} →</a></article>`;
 const briefHtml = n => `<div class="card"><p class="kicker">${esc(C[n.rubrik])}</p><h3><a href="${esc(n.url)}" rel="noopener">${esc(n.titel)}</a></h3><p>${esc(n.text)}</p><p class="s"><time datetime="${n.datum}">${esc(kurzDatum(n.datum))}</time> · Quelle: <a href="${esc(n.url)}" rel="noopener">${esc(n.quelle)}</a></p></div>`;
 const folgeKarte = (f, up) => `<article class="ep"><span class="tile"><span>FOLGE</span><b>${f.nr}</b></span><div><p class="meta"><time datetime="${f.datum}">${esc(langDatum(f.datum))}</time> · ${f.dauer_min} Min.</p><h3><a href="${up}${folgePfad(f)}">${esc(f.titel)}</a><small>${esc(f.untertitel)}</small></h3><p class="t">${esc(f.text)}</p><audio controls preload="none" src="${up}${esc(f.audio)}"></audio><p class="meta"><a href="${up}${folgePfad(f)}">Shownotes${f.skript ? ' und Transkript' : ''}</a> · <a href="${esc(f.spotify)}">Auf Spotify hören</a></p></div></article>`;
+// Die neuesten Folgen als Kasten, alle älteren darunter als Einzeiler (Nummer und Titel).
+const GROSSE_FOLGEN = 5;
+const folgeZeile = (f, up) => `<li><a href="${up}${folgePfad(f)}"><b>Folge ${f.nr}</b><span>${esc(f.titel)}</span></a></li>`;
+const folgenListe = up => {
+  const alt = eps.slice(GROSSE_FOLGEN);
+  return `<div class="eps">${eps.slice(0, GROSSE_FOLGEN).map(f => folgeKarte(f, up)).join('')}</div>${alt.length ? `\n<h3 class="ep-alt-h">Ältere Folgen</h3>\n<ul class="ep-alt">${alt.map(f => folgeZeile(f, up)).join('')}</ul>` : ''}`;
+};
 function slug(s) { return s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
 
 // Filter und Suche: arbeitet auf den fertigen Artikeln, blendet nur aus.
@@ -137,7 +144,7 @@ ${k ? `<a class="claim" href="avb/datenbank/"><span class="claim-k">Neu · koste
 <p class="meta"><a href="meldungen/">Alle ${order.length} Meldungen im Nachrichtenarchiv →</a></p>
 ${klauselHtml}
 <div class="sec-head" id="folgen"><div><p class="kicker">Podcast</p><h2>Alle Folgen</h2></div></div>
-<div class="eps">${eps.map(f => folgeKarte(f, '')).join('')}</div>
+${folgenListe('')}
 ${faqHtml}
 <section id="weitere-podcasts"><div class="sec-head"><div><p class="kicker">Auch von Paul Höser</p><h2>Weitere Podcasts</h2></div></div>
 <div class="family">
@@ -183,7 +190,7 @@ ${fuss(1)}${FILTER_JS}
 <main class="wrap">
 <section class="vhero"><p class="meta crumbs"><a href="../">Start</a> › Folgen</p><p class="kicker">Podcast</p><h1>Alle Folgen</h1>
 <p class="lead">${esc(show.rhythmus)}: die Nachrichten der Versicherungswirtschaft in acht bis zehn Minuten, gesprochen von Paul und Paula. Auch auf <a href="${esc(show.spotify)}">Spotify</a>, <a href="${esc(show.apple)}">Apple Podcasts</a> und <a href="${esc(show.amazon)}">Amazon Music</a>.</p></section>
-<div class="eps">${eps.map(f => folgeKarte(f, '../')).join('')}</div>
+${folgenListe('../')}
 </main>
 ${fuss(1)}</body></html>
 `);
