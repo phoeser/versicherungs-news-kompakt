@@ -254,7 +254,7 @@ ${rl ? `<li><a href="../versicherer/ranglisten/">${rl.ranglisten.length} Ranglis
 <li><a href="../img/cover.png">Logo und Podcast-Cover (PNG)</a> · <a href="../img/og.jpg">Querformat (JPG)</a></li>
 </ul>
 <h2>Kurzprofil</h2>
-<p>Versicherungs News Kompakt ist ein Nachrichtenportal mit Podcast zur deutschen Versicherungswirtschaft. ${esc(show.rhythmus)} erscheint eine Folge mit Paul und Paula, dazu alle Meldungen mit Link zur Originalquelle. Der AVB-Check bewertet Versicherungsbedingungen nach einem offenen Kriterienkatalog und ist nach unserer Recherche die erste offene AVB-Datenbank Deutschlands. Betreiber ist ${esc(show.autor)}. Texte und Stimmen entstehen mit Unterstützung durch KI, die Verantwortung liegt beim Betreiber.</p>
+<p>Versicherungs News Kompakt ist ein Nachrichtenportal mit Podcast zur deutschen Versicherungswirtschaft. ${esc(show.rhythmus)} erscheint eine Folge mit Paul und Paula, dazu alle Meldungen mit Link zur Originalquelle. Der AVB-Check bewertet Versicherungsbedingungen nach einem offenen Kriterienkatalog und ist nach unserer Recherche die erste offene AVB-Datenbank Deutschlands. ${esc(show.autor)} betreibt es als privates Hobbyprojekt. Texte und Stimmen entstehen mit Unterstützung durch KI, die Verantwortung liegt beim Betreiber.</p>
 <h2>Zitieren</h2>
 <p>Die Auswertungen des AVB-Checks stehen unter <a href="${esc(avb.lizenz.url)}">${esc(avb.lizenz.name)}</a>. Bitte so angeben: „${esc(avb.lizenz.namensnennung)}“, dazu den Datenstand. Der Score bewertet nur die Bedingungen, nicht Preis, Service oder Finanzstärke.</p>
 <h2>Kontakt</h2>
