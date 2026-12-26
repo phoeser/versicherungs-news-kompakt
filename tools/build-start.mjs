@@ -31,12 +31,14 @@ const order = [...meldungen].sort((a, b) => b.datum.localeCompare(a.datum));
 const neueste = order[0]?.datum || new Date().toISOString().slice(0, 10);
 const eps = [...folgen].sort((a, b) => b.nr - a.nr);
 const stand = [neueste, eps[0]?.datum].filter(Boolean).sort().pop();
-// Startseite: nur Meldungen der letzten 14 Tage (ab Bau-Datum), der Rest steht im Archiv.
-// Zusätzlich blendet FILTER_JS im Browser alles aus, was beim Besuch älter als 14 Tage ist.
-const TAGE = 14;
+// Startseite: offen stehen nur Meldungen, die höchstens eine Woche alt sind (ab Bau-Datum). Ältere liegen
+// zugeklappt direkt darunter (bis ARCHIV_TAGE), alles zusammen steht auf /meldungen/.
+// Zusätzlich verschiebt FILTER_JS im Browser, was beim Besuch inzwischen älter als eine Woche ist.
+const TAGE = 7, ARCHIV_TAGE = 35;
 const heute = new Date().toISOString().slice(0, 10);
-const grenze = new Date(dt(heute).getTime() - (TAGE - 1) * 864e5).toISOString().slice(0, 10);
-const aktuell = order.filter(n => n.datum >= grenze);
+const vorTagen = t => new Date(dt(heute).getTime() - t * 864e5).toISOString().slice(0, 10);
+const aktuell = order.filter(n => n.datum >= vorTagen(TAGE));
+const aelter = order.filter(n => n.datum < vorTagen(TAGE) && n.datum >= vorTagen(ARCHIV_TAGE));
 const woche = new Date(dt(neueste).getTime() - 6 * 864e5).toISOString().slice(0, 10);
 let brief = order.filter(n => n.top && n.datum >= woche);
 if (!brief.length) brief = order.filter(n => n.top).slice(0, 6);
@@ -57,12 +59,17 @@ function slug(s) { return s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'o
 // Filter und Suche: arbeitet auf den fertigen Artikeln, blendet nur aus.
 const FILTER_JS = `<script>
 (()=>{const C=${JSON.stringify(C)};const f=document.getElementById('flt'),L=document.getElementById('list');if(!f||!L)return;
-if(L.dataset.tage){const g=new Date(Date.now()-(+L.dataset.tage-1)*864e5).toISOString().slice(0,10);for(const a of L.querySelectorAll('article')){const t=a.querySelector('time');if(t&&t.getAttribute('datetime')<g)a.remove();}}
-const arts=[...L.querySelectorAll('article')],leer=document.createElement('p');leer.className='note';leer.textContent='Keine Meldung passt zu dieser Auswahl.';leer.hidden=true;L.appendChild(leer);
-let cat='',q='';f.insertAdjacentHTML('afterbegin',[['','Alle'],...Object.entries(C)].map(([k,v])=>'<button type="button" data-c="'+k+'" aria-pressed="'+(k==='')+'">'+v.replace(/&/g,'&amp;')+'</button>').join(''));
-function draw(){const t=q.toLowerCase();let n=0;for(const a of arts){const ok=(!cat||a.dataset.c===cat)&&(!t||a.textContent.toLowerCase().includes(t));a.hidden=!ok;if(ok)n++;}leer.hidden=n>0;}
+const A=document.getElementById('aelter'),AL=A&&A.querySelector('.nl'),AZ=A&&A.querySelector('summary span'),frei=document.getElementById('frei');
+if(A){const g=new Date(Date.now()-L.dataset.tage*864e5).toISOString().slice(0,10);
+AL.prepend(...[...L.querySelectorAll('article')].filter(a=>a.querySelector('time').getAttribute('datetime')<g));A.hidden=!AL.children.length;}
+const neu=[...L.querySelectorAll('article')],alt=A?[...AL.querySelectorAll('article')]:[],leer=document.createElement('p');leer.className='note';leer.textContent='Keine Meldung passt zu dieser Auswahl.';leer.hidden=true;L.appendChild(leer);
+if(frei)frei.hidden=neu.length>0;
+let cat='',q='',auto=false;f.insertAdjacentHTML('afterbegin',[['','Alle'],...Object.entries(C)].map(([k,v])=>'<button type="button" data-c="'+k+'" aria-pressed="'+(k==='')+'">'+v.replace(/&/g,'&amp;')+'</button>').join(''));
+function draw(){const t=q.trim().toLowerCase(),akt=!!(cat||t);const zeig=x=>{let n=0;for(const a of x){const ok=(!cat||a.dataset.c===cat)&&(!t||a.textContent.toLowerCase().includes(t));a.hidden=!ok;if(ok)n++;}return n;};
+const n=zeig(neu),m=zeig(alt);leer.hidden=!akt||n>0;leer.textContent=m?'In den letzten sieben Tagen keine passende Meldung, ältere Treffer stehen darunter.':'Keine Meldung passt zu dieser Auswahl.';if(frei)frei.hidden=akt||n>0;
+if(A){A.hidden=!m;AZ.textContent='('+m+')';const auf=akt&&m>0&&(!!t||!n);if(auf&&!A.open){A.open=true;auto=true;}else if(!auf&&auto){A.open=false;auto=false;}}}
 f.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;for(const x of f.querySelectorAll('button'))x.setAttribute('aria-pressed',x===b);draw()});
-document.getElementById('q').addEventListener('input',e=>{q=e.target.value;draw()});})();
+document.getElementById('q').addEventListener('input',e=>{q=e.target.value;draw()});if(A)draw();})();
 </script>`;
 const THEME_JS = `<script>function vnkTheme(){var r=document.documentElement,n=(r.getAttribute('data-theme')||'dark')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('vnk-theme',n)}catch(e){}}</script>`;
 
@@ -125,8 +132,9 @@ ${k ? `<a class="claim" href="avb/datenbank/"><span class="claim-k">Neu · koste
 <div class="cards news" id="brief">${brief.map(briefHtml).join('')}</div>
 <div class="sec-head" id="meldungen"><div><p class="kicker">Nachrichten</p><h2>Aktuelle Meldungen</h2></div></div>
 <div class="flt" id="flt"><input id="q" type="search" placeholder="Meldungen durchsuchen" aria-label="Meldungen durchsuchen"></div>
-<div class="nl" id="list" data-tage="${TAGE}">${aktuell.map(n => meldungHtml(n)).join('\n')}</div>
-${order.length > aktuell.length ? `<p class="meta"><a href="meldungen/">Alle ${order.length} Meldungen im Archiv →</a></p>` : `<p class="meta"><a href="meldungen/">Zum Nachrichtenarchiv →</a></p>`}
+<div class="nl" id="list" data-tage="${TAGE}">${aktuell.map(n => meldungHtml(n)).join('\n')}<p class="note" id="frei"${aktuell.length ? ' hidden' : ''}>In den letzten sieben Tagen gab es keine neuen Meldungen.</p></div>
+<details class="aelter" id="aelter"${aelter.length ? '' : ' hidden'}><summary>Ältere Meldungen <span>(${aelter.length})</span></summary><div class="nl">${aelter.map(n => meldungHtml(n)).join('\n')}</div></details>
+<p class="meta"><a href="meldungen/">Alle ${order.length} Meldungen im Nachrichtenarchiv →</a></p>
 ${klauselHtml}
 <div class="sec-head" id="folgen"><div><p class="kicker">Podcast</p><h2>Alle Folgen</h2></div></div>
 <div class="eps">${eps.map(f => folgeKarte(f, '')).join('')}</div>
@@ -267,7 +275,7 @@ ${fuss(1)}</body></html>
 Stand: ${stand}. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
 ## Nachrichten und Podcast
-- [Startseite mit aktuellen Meldungen](${SITE}/): Briefing der Woche, Meldungen der letzten 14 Tage
+- [Startseite mit aktuellen Meldungen](${SITE}/): Briefing der Woche, Meldungen der letzten 7 Tage, ältere zugeklappt darunter
 - [Nachrichtenarchiv](${SITE}/meldungen/): alle ${order.length} Meldungen, jede mit Link zur Originalquelle
 - [Branchenkalender](${SITE}/kalender/): Messen, Bilanztermine, neue Gesetze und Fristen der Versicherungsbranche, jeder Termin mit Quelle ([JSON](${SITE}/daten/termine.json), [Kalender-Abo](${SITE}/kalender/termine.ics))
 - [Personal-Radar](${SITE}/personalien/): Wechsel in Vorständen und Führungsteams der Branche nach Startdatum, jede Angabe mit Quelle ([JSON](${SITE}/daten/personalien.json))

@@ -119,11 +119,16 @@
 <script>(function(){try{if(location.hostname!=='versicherungs-news-kompakt.de'||navigator.doNotTrack==='1'||/bot|crawl|spider|preview/i.test(navigator.userAgent))return;var u='https://mcp.versicherungs-news-kompakt.de/z',d=JSON.stringify({p:location.pathname,r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:'POST',body:d,keepalive:true})}catch(e){}})()</script>
 <script>
 (()=>{const C={"koepfe":"Leute","bilanzen":"Versicherer & Bilanzen","rueck":"Rückversicherer","makler":"Makler & Vertrieb","marketing":"Marketing & Marke","tarife":"Produkte & Tarife","regulatorik":"Aufsicht & Regeln","deals":"Deals & Bestände","insurtech":"Insurtech","cyber":"Cyber & Schaden"};const f=document.getElementById('flt'),L=document.getElementById('list');if(!f||!L)return;
-if(L.dataset.tage){const g=new Date(Date.now()-(+L.dataset.tage-1)*864e5).toISOString().slice(0,10);for(const a of L.querySelectorAll('article')){const t=a.querySelector('time');if(t&&t.getAttribute('datetime')<g)a.remove();}}
-const arts=[...L.querySelectorAll('article')],leer=document.createElement('p');leer.className='note';leer.textContent='Keine Meldung passt zu dieser Auswahl.';leer.hidden=true;L.appendChild(leer);
-let cat='',q='';f.insertAdjacentHTML('afterbegin',[['','Alle'],...Object.entries(C)].map(([k,v])=>'<button type="button" data-c="'+k+'" aria-pressed="'+(k==='')+'">'+v.replace(/&/g,'&amp;')+'</button>').join(''));
-function draw(){const t=q.toLowerCase();let n=0;for(const a of arts){const ok=(!cat||a.dataset.c===cat)&&(!t||a.textContent.toLowerCase().includes(t));a.hidden=!ok;if(ok)n++;}leer.hidden=n>0;}
+const A=document.getElementById('aelter'),AL=A&&A.querySelector('.nl'),AZ=A&&A.querySelector('summary span'),frei=document.getElementById('frei');
+if(A){const g=new Date(Date.now()-L.dataset.tage*864e5).toISOString().slice(0,10);
+AL.prepend(...[...L.querySelectorAll('article')].filter(a=>a.querySelector('time').getAttribute('datetime')<g));A.hidden=!AL.children.length;}
+const neu=[...L.querySelectorAll('article')],alt=A?[...AL.querySelectorAll('article')]:[],leer=document.createElement('p');leer.className='note';leer.textContent='Keine Meldung passt zu dieser Auswahl.';leer.hidden=true;L.appendChild(leer);
+if(frei)frei.hidden=neu.length>0;
+let cat='',q='',auto=false;f.insertAdjacentHTML('afterbegin',[['','Alle'],...Object.entries(C)].map(([k,v])=>'<button type="button" data-c="'+k+'" aria-pressed="'+(k==='')+'">'+v.replace(/&/g,'&amp;')+'</button>').join(''));
+function draw(){const t=q.trim().toLowerCase(),akt=!!(cat||t);const zeig=x=>{let n=0;for(const a of x){const ok=(!cat||a.dataset.c===cat)&&(!t||a.textContent.toLowerCase().includes(t));a.hidden=!ok;if(ok)n++;}return n;};
+const n=zeig(neu),m=zeig(alt);leer.hidden=!akt||n>0;leer.textContent=m?'In den letzten sieben Tagen keine passende Meldung, ältere Treffer stehen darunter.':'Keine Meldung passt zu dieser Auswahl.';if(frei)frei.hidden=akt||n>0;
+if(A){A.hidden=!m;AZ.textContent='('+m+')';const auf=akt&&m>0&&(!!t||!n);if(auf&&!A.open){A.open=true;auto=true;}else if(!auf&&auto){A.open=false;auto=false;}}}
 f.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;for(const x of f.querySelectorAll('button'))x.setAttribute('aria-pressed',x===b);draw()});
-document.getElementById('q').addEventListener('input',e=>{q=e.target.value;draw()});})();
+document.getElementById('q').addEventListener('input',e=>{q=e.target.value;draw()});if(A)draw();})();
 </script>
 </body></html>
