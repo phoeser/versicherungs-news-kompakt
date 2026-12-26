@@ -5,7 +5,7 @@
 Stand: 2026-12-25. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
 ## Nachrichten und Podcast
-- [Startseite mit aktuellen Meldungen](https://versicherungs-news-kompakt.de/): Briefing der Woche, Meldungen der letzten 14 Tage
+- [Startseite mit aktuellen Meldungen](https://versicherungs-news-kompakt.de/): Briefing der Woche, Meldungen der letzten 7 Tage, ältere zugeklappt darunter
 - [Nachrichtenarchiv](https://versicherungs-news-kompakt.de/meldungen/): alle 90 Meldungen, jede mit Link zur Originalquelle
 - [Branchenkalender](https://versicherungs-news-kompakt.de/kalender/): Messen, Bilanztermine, neue Gesetze und Fristen der Versicherungsbranche, jeder Termin mit Quelle ([JSON](https://versicherungs-news-kompakt.de/daten/termine.json), [Kalender-Abo](https://versicherungs-news-kompakt.de/kalender/termine.ics))
 - [Personal-Radar](https://versicherungs-news-kompakt.de/personalien/): Wechsel in Vorständen und Führungsteams der Branche nach Startdatum, jede Angabe mit Quelle ([JSON](https://versicherungs-news-kompakt.de/daten/personalien.json))
