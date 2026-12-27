@@ -13,6 +13,47 @@
  },
  "meldungen": [
   {
+   "datum": "2026-12-26",
+   "rubrik": "tarife",
+   "titel": "Altersvorsorgedepot: BarmeniaGothaer steigt aus dem Provisionswettlauf aus",
+   "text": "Die BarmeniaGothaer startet am 4. Januar mit drei Produkten: Standarddepot, Premium-Depot mit Fondsvermögensverwaltung und ein Versicherungsprodukt mit 80 Prozent Beitragsgarantie. Eine Vollgarantie gibt es nicht. Vermittler erhalten weniger als bei der Konkurrenz, dafür eine Mischung aus Abschluss- und laufender Provision.",
+   "quelle": "cash.",
+   "url": "https://www.cash-online.de/a/altersvorsorgedepot-barmeniagothaer-steigt-aus-dem-provisionswettlauf-aus-734256/",
+   "top": true
+  },
+  {
+   "datum": "2026-12-26",
+   "rubrik": "regulatorik",
+   "titel": "Krankenkassen 2027: 20 senken den Zusatzbeitrag, zehn erhöhen",
+   "text": "Laut einer Verivox-Auswertung senken 20 von 78 Kassen mit bekannten Sätzen den Zusatzbeitrag, 48 halten ihn, zehn erhöhen. Die Versicherungspflichtgrenze steigt 2027 auf 84.150 Euro, die Beitragsbemessungsgrenze auf 76.500 Euro.",
+   "quelle": "cash.",
+   "url": "https://www.cash-online.de/a/krankenkassen-2027-20-senken-den-zusatzbeitrag-zehn-erhoehen-734246/"
+  },
+  {
+   "datum": "2026-12-22",
+   "rubrik": "bilanzen",
+   "titel": "BarmeniaGothaer: PKV-Beiträge steigen 2027 um 7,9 Prozent",
+   "text": "In der Krankenvollversicherung steigen die Beiträge 2027 um weitere 7,9 Prozent; rund 80 Prozent des Wachstums dort gehen laut Vorstand Christian Ritz auf Beitragsanpassungen zurück. Der Konzern investiert rund 40 Millionen Euro in KI, Daten und Kernsysteme.",
+   "quelle": "cash.",
+   "url": "https://www.cash-online.de/a/teure-schaeden-preissensible-kunden-wie-die-barmeniagothaer-gegensteuern-will-734030/"
+  },
+  {
+   "datum": "2026-12-21",
+   "rubrik": "tarife",
+   "titel": "Hannoversche überarbeitet die Risikolebensversicherung",
+   "text": "Neu kalkulierte, für viele Profile niedrigere Beiträge, Familienantrag bis 650.000 Euro und im Exklusiv-Tarif eine Kinderleistung von zehn Prozent der Versicherungssumme, höchstens 25.000 Euro, bei schwerer Erkrankung eines Kindes.",
+   "quelle": "cash.",
+   "url": "https://www.cash-online.de/a/familienantrag-bis-650-000-euro-hannoversche-ueberarbeitet-ihre-risikolebensversicherung-734024/"
+  },
+  {
+   "datum": "2026-12-19",
+   "rubrik": "deals",
+   "titel": "TK und HEK prüfen Fusion",
+   "text": "Die Verwaltungsräte von Techniker Krankenkasse und Hanseatischer Krankenkasse haben ihre Vorstände mit der Fusionsplanung beauftragt. Entscheidung im April 2027, Wirksamkeit zum 1. Juli 2027, zusammen rund 13,2 Millionen Versicherte.",
+   "quelle": "cash.",
+   "url": "https://www.cash-online.de/a/tk-und-hek-wollen-fusionieren-das-ist-bislang-bekannt-733961/"
+  },
+  {
    "datum": "2026-12-24",
    "rubrik": "cyber",
    "titel": "Auch R+V und Zurich schränken digitale Dienste ein",

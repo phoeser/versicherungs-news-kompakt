@@ -13,6 +13,18 @@
  },
  "folgen": [
   {
+   "nr": 9,
+   "slug": "wochenstart-28-dezember",
+   "datum": "2026-12-28",
+   "dauer_min": 9,
+   "titel": "Wochenstart 28. Dezember",
+   "untertitel": "Wer zum 1. Januar antritt, BarmeniaGothaer beim Altersvorsorgedepot, Zusatzbeiträge 2027",
+   "text": "Zum Jahreswechsel treten fast 30 neue Vorstände und Funktionsträger an: der Personal-Radar von Allianz und Axa über Concordia, LKH und InterRisk bis zur Zurich. Dazu startet die BarmeniaGothaer beim Altersvorsorgedepot mit drei Produkten und ohne Provisionswettlauf, und die Krankenkassen haben ihre Zusatzbeiträge für 2027 festgelegt.",
+   "audio": "audio/folge-09-wochenstart-28-dezember.mp3",
+   "spotify": "https://open.spotify.com/show/5Zc1sP2PSvbGFGGc9mT791",
+   "skript": "daten/skripte/folge-09.txt"
+  },
+  {
    "nr": 8,
    "slug": "wochenrueckblick-kw-52",
    "datum": "2026-12-25",
@@ -21,7 +33,7 @@
    "untertitel": "Versicherer gehen offline, Endspurt beim Altersvorsorgedepot, Provinzial und VKB bündeln Leben",
    "text": "Nach Signal Iduna und Axa schränken auch Zurich und R+V über die Feiertage Online-Dienste ein. Dazu der Wettbewerb um das Altersvorsorgedepot, der gemeinsame Lebensversicherer von Provinzial und Versicherungskammer Bayern und die Zahl der Woche: 79,7 Prozent Combined Ratio in der Kfz-Haftpflicht.",
    "audio": "audio/folge-08-wochenrueckblick-kw-52.mp3",
-   "spotify": "https://open.spotify.com/show/5Zc1sP2PSvbGFGGc9mT791",
+   "spotify": "https://open.spotify.com/episode/22tjEthxt2I56TLxGSL7em",
    "skript": "daten/skripte/folge-08.txt"
   },
   {

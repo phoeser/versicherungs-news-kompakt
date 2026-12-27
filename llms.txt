@@ -2,14 +2,15 @@
 
 > Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 620 Tarifen in 33 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
 
-Stand: 2026-12-25. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
+Stand: 2026-12-28. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
 ## Nachrichten und Podcast
 - [Startseite mit aktuellen Meldungen](https://versicherungs-news-kompakt.de/): Briefing der Woche, Meldungen der letzten 7 Tage, ältere zugeklappt darunter
-- [Nachrichtenarchiv](https://versicherungs-news-kompakt.de/meldungen/): alle 90 Meldungen, jede mit Link zur Originalquelle
+- [Nachrichtenarchiv](https://versicherungs-news-kompakt.de/meldungen/): alle 95 Meldungen, jede mit Link zur Originalquelle
 - [Branchenkalender](https://versicherungs-news-kompakt.de/kalender/): Messen, Bilanztermine, neue Gesetze und Fristen der Versicherungsbranche, jeder Termin mit Quelle ([JSON](https://versicherungs-news-kompakt.de/daten/termine.json), [Kalender-Abo](https://versicherungs-news-kompakt.de/kalender/termine.ics))
 - [Personal-Radar](https://versicherungs-news-kompakt.de/personalien/): Wechsel in Vorständen und Führungsteams der Branche nach Startdatum, jede Angabe mit Quelle ([JSON](https://versicherungs-news-kompakt.de/daten/personalien.json))
 - [Alle Podcastfolgen](https://versicherungs-news-kompakt.de/folgen/): Shownotes und Transkripte
+- [Folge 9: Wochenstart 28. Dezember](https://versicherungs-news-kompakt.de/folgen/9-wochenstart-28-dezember/) (2026-12-28): Wer zum 1. Januar antritt, BarmeniaGothaer beim Altersvorsorgedepot, Zusatzbeiträge 2027
 - [Folge 8: Wochenrückblick KW 52](https://versicherungs-news-kompakt.de/folgen/8-wochenrueckblick-kw-52/) (2026-12-25): Versicherer gehen offline, Endspurt beim Altersvorsorgedepot, Provinzial und VKB bündeln Leben
 - [Folge 7: Aufsicht & Regeln 24. Dezember](https://versicherungs-news-kompakt.de/folgen/7-aufsicht-regeln-24-dezember/) (2026-12-24): Versicherer schalten Online-Dienste ab, BaFin-Fristen für Quantenschutz, was ab 1. Januar gilt
 - [Folge 6: Marketing & Marke 23. Dezember](https://versicherungs-news-kompakt.de/folgen/6-marketing-marke-23-dezember/) (2026-12-23): Versicherer im Mystery-Shopping, Barmer und Agila werben, Trade Republic wird Versicherer
