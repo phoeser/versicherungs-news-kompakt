@@ -1,5 +1,5 @@
 {
- "geprueft": "2026-12-25",
+ "geprueft": "2026-12-27",
  "dokumente": {
   "https://aks.devk.de/media/content/download/produkte/kranken/DEVK-Krankenzusatz-Kundeninfo-90039-2024-07.pdf": {
    "tarife": [
@@ -66,6 +66,14 @@
    "hash": "0fa5ca368e416bd15859c5f6ade854a9",
    "seit": "2026-12-25"
   },
+  "https://brochureware.hiscox.de/system/files/documents/2026/highlights-cyberclear-kleinunternehmen.pdf": {
+   "tarife": [
+    "hiscox-cyberclear",
+    "hiscox-cyberclear-plus"
+   ],
+   "hash": "e5c7f3e69a833640d243d7cafe18a2b6",
+   "seit": "2026-12-27"
+  },
   "https://cdn.barmeniagothaer.de/barmeniagothaer/media/gesundheit_pflege/gesundheit/private_krankenvollversicherung/avb-expert-2.pdf": {
    "tarife": [
     "barmenia-kranken-einsa-expert-plus"
@@ -79,6 +87,12 @@
    ],
    "hash": "4cec41a289aa7ba3fc875067dd83efd2",
    "seit": "2026-12-25"
+  },
+  "https://content.markel.com/api/public/content/MARKEL-Cyber-Sektorbroschure-GER": {
+   "tarife": [
+    "markel-pro-cyber"
+   ],
+   "fehler": "kein Text lesbar"
   },
   "https://continentale.de/documents/39054/16670358/Vertragsinformation+ImmoGuard+%E2%80%93+die+Wohngeba%CC%88udeversicherung.pdf/Vertragsinformation%20ImmoGuard%20%E2%80%93%20die%20Wohngeba%CC%88udeversicherung.pdf": {
    "tarife": [
@@ -165,6 +179,16 @@
    "hash": "f3372dcbf52a577299bfda79d5343769",
    "seit": "2026-12-25"
   },
+  "https://goa-cdeportale.allianz.de/FH-/--0/FH---0102Z0.pdf.open.pdf": {
+   "tarife": [
+    "allianz-unternehmensschutz-haftpflicht-basis",
+    "allianz-unternehmensschutz-haftpflicht-smart",
+    "allianz-unternehmensschutz-haftpflicht-komfort",
+    "allianz-unternehmensschutz-haftpflicht-premium"
+   ],
+   "hash": "7caf3b3d42db6244113dc1167d7eb76b",
+   "seit": "2026-12-27"
+  },
   "https://goa-cdeportale.allianz.de/MMS/--2/MMS--2335Z0.pdf.open.pdf": {
    "tarife": [
     "allianz-katzenop-basis",
@@ -187,6 +211,19 @@
    ],
    "hash": "74f98f1a08cff8325f6894385fcc8f7f",
    "seit": "2026-12-25"
+  },
+  "https://goa-cdeportale.allianz.de/MMS/--4/MMS--4104Z0.pdf.open.pdf": {
+   "tarife": [
+    "allianz-inhaltsversicherung-betriebe"
+   ],
+   "fehler": "weg"
+  },
+  "https://goa-cdeportale.allianz.de/MMS/--7/MMS--7200Z0.pdf.open.pdf": {
+   "tarife": [
+    "allianz-cyberschutz"
+   ],
+   "hash": "7994a0e1bddbdddf173dd280af80b5a3",
+   "seit": "2026-12-27"
   },
   "https://goa-cdeportale.allianz.de/MMS/--9/MMS--9156Z0.pdf.open.pdf": {
    "tarife": [
@@ -373,6 +410,28 @@
    "hash": "78c00209fbcefd4757cb5c8ab26f9481",
    "seit": "2026-12-25"
   },
+  "https://makler.inter.de/fileadmin/user_upload/komposit/gewerbe/inhalt/INTER_BIV_Leistung.pdf": {
+   "tarife": [
+    "inter-betriebsinhalt-exklusiv",
+    "inter-betriebsinhalt-premium"
+   ],
+   "hash": "883b06d68140403cb91bf7e899b41845",
+   "seit": "2026-12-27"
+  },
+  "https://makler.inter.de/fileadmin/user_upload/komposit/privat/cyber/INTER_Cyber_Leistung.pdf": {
+   "tarife": [
+    "inter-cyberguard"
+   ],
+   "hash": "360fe8a6c76253dfebd3328c3d190b78",
+   "seit": "2026-12-27"
+  },
+  "https://makler.mannheimer.de/cms-media/g/makler_portal/betriebs_und_berufshaftpflicht/angebot_und_beratung/hf_022_0725.pdf": {
+   "tarife": [
+    "mannheimer-betriebshaftpflicht"
+   ],
+   "hash": "dc7a9d2a8aee6c54f92c08907ffb7b6e",
+   "seit": "2026-12-27"
+  },
   "https://makler.neodigital.de/app/uploads/sites/2/2025/07/Bedingungen_PHV_NEO_M.pdf": {
    "tarife": [
     "neodigital-phv-neo-m"
@@ -392,6 +451,13 @@
    ],
    "hash": "be491e614e841e25e4af19004399f082",
    "seit": "2026-12-25"
+  },
+  "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/ba/bedingungen/A3430.pdf": {
+   "tarife": [
+    "barmenia-internet-schutzbrief"
+   ],
+   "hash": "387578bea76290361dd46e68a7890c0e",
+   "seit": "2026-12-27"
   },
   "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/bk/bedingungen_2/K3868.pdf": {
    "tarife": [
@@ -712,6 +778,12 @@
    "hash": "9090da8f51576238c2f472866d02e989",
    "seit": "2026-12-25"
   },
+  "https://universa.de/site/assets/files/111321/lvb-004_01_2025.pdf": {
+   "tarife": [
+    "universa-topinvest-rentegarant"
+   ],
+   "fehler": "weg"
+  },
   "https://universa.de/site/assets/files/112016/lvb-001_avb_exklusivsbu.pdf": {
    "tarife": [
     "universa-bu-exklusiv"
@@ -761,6 +833,12 @@
    ],
    "hash": "cf623da4f4a170ae04dc392541753eff",
    "seit": "2026-12-25"
+  },
+  "https://vpv.de/content/produkte/dokumente/prospekte-und-bedingungen/photovoltaik-prospekt.pdf": {
+   "tarife": [
+    "vpv-photovoltaik-solarsafe"
+   ],
+   "fehler": "weg"
   },
   "https://vpv.de/content/produkte/dokumente/prospekte-und-bedingungen/volkspflege-bedingungen.pdf": {
    "tarife": [
@@ -1219,6 +1297,13 @@
    "hash": "f3aeab1b9c48d520e6b23a45322a4ce7",
    "seit": "2026-12-25"
   },
+  "https://www.dieBayerische.de/dam/jcr:dce2639f-bb53-4f88-a4e7-4221f0449331/220101_leistungsuebersicht_gewerbe.pdf": {
+   "tarife": [
+    "bayerische-betriebshaftpflicht"
+   ],
+   "hash": "f447f1a9306e1c003eadde7f533fd310",
+   "seit": "2026-12-27"
+  },
   "https://www.diebayerische.de/dam/jcr:092a53f0-46a4-43ae-96be-caf259f7ed31/B333243_Wohngebaeude_EFH_Tarifuebersicht_bf.pdf": {
    "tarife": [
     "bayerische-wohngebaeude-smart",
@@ -1227,6 +1312,13 @@
    ],
    "hash": "4d931012b4f99d89079c5dcc5520dfef",
    "seit": "2026-12-25"
+  },
+  "https://www.diebayerische.de/dam/jcr:0fb5f36b-d748-4a86-9908-e794becf4241/B%20299502%20AVB%20Erneuerbare%20Energien%20PLUS%202025_bf.pdf": {
+   "tarife": [
+    "bayerische-erneuerbare-energien-plus"
+   ],
+   "hash": "438ab1abc7391d4e36d84bdac0622be4",
+   "seit": "2026-12-27"
   },
   "https://www.diebayerische.de/dam/jcr:27c56ece-4294-4a5b-981d-c1b1d4017fb2/B%20299442_Hausrat%202025_Leistungs%C3%BCbersicht_bf.pdf": {
    "tarife": [
@@ -1238,6 +1330,13 @@
    "hash": "e17b9667b18f22df3fa947c373ec85f6",
    "seit": "2026-12-25"
   },
+  "https://www.diebayerische.de/dam/jcr:35a382fe-12fd-4e9e-a5a1-8be43a474700/B%20191041%20AVB%20Hallo%20Zukunft%2004_26.pdf": {
+   "tarife": [
+    "bayerische-hallo-zukunft"
+   ],
+   "hash": "c4bbbe08002dfedae54cfad77c4a62b1",
+   "seit": "2026-12-27"
+  },
   "https://www.diebayerische.de/dam/jcr:58eb969d-2ec3-4b0a-b943-d7cceb67639d/B%20299342%20Leistungs%C3%BCbersicht_Privathaftpflicht_2025_bf.PDF": {
    "tarife": [
     "bayerische-phv-smart",
@@ -1247,6 +1346,13 @@
    ],
    "hash": "ee72d5fce7d66b83b5b436aae1495083",
    "seit": "2026-12-25"
+  },
+  "https://www.diebayerische.de/dam/jcr:62fde983-865f-4732-abb3-df62daa41b0e/299304_avb_bbr_haus-und-grundbesitzerhaftpflicht_2025_bf.pdf": {
+   "tarife": [
+    "bayerische-hug"
+   ],
+   "hash": "416333bda11fbab01ca05e58466d452a",
+   "seit": "2026-12-27"
   },
   "https://www.diebayerische.de/dam/jcr:6dafe8d5-2833-4df2-81c6-5d903767371e/B%20660702_AVB-GF_07-2026.pdf": {
    "tarife": [
@@ -1287,12 +1393,27 @@
    "hash": "1f92a8adb1e474969bedb7e5c9e898fe",
    "seit": "2026-12-25"
   },
+  "https://www.diebayerische.de/dam/jcr:c51ee4d8-9571-452a-b8b5-d342a481dd4e/220267_highlightblatt_inhaltsversicherung%20_bf.pdf": {
+   "tarife": [
+    "bayerische-bayprotect-inhalt",
+    "bayerische-bayprotect-inhalt-plus"
+   ],
+   "hash": "0169dc1ef53d0ade32b17a4d2a123467",
+   "seit": "2026-12-27"
+  },
   "https://www.dkv.com/productdb_img/pdf/B546.pdf": {
    "tarife": [
     "dkv-reise-rd"
    ],
    "hash": "921358a779987fd190fdf096fff5bbe2",
    "seit": "2026-12-25"
+  },
+  "https://www.gev-versicherung.de/downloads/pdf/AB-BH-AVB-2026.pdf": {
+   "tarife": [
+    "gev-bauherren"
+   ],
+   "hash": "c5bceeae4636051d8fcdd39beb32e615",
+   "seit": "2026-12-27"
   },
   "https://www.gev-versicherung.de/downloads/pdf/AB-PH-AVB-PHV-Max-2025.pdf": {
    "tarife": [
@@ -1344,6 +1465,12 @@
    ],
    "hash": "fe7bbae1aad353a24da0c4a63ea219d2",
    "seit": "2026-12-25"
+  },
+  "https://www.haftpflichtkasse.de/export/sites/default/.downloads/Downloadcenter/Broschueren/Broschuere_Firmenkunden.pdf": {
+   "tarife": [
+    "haftpflichtkasse-betriebshaftpflicht"
+   ],
+   "fehler": "nicht erreichbar"
   },
   "https://www.haftpflichtkasse.de/export/sites/default/.downloads/Verbraucherinformationen/Verbraucherinformationen-Hausrat-Stand.pdf": {
    "tarife": [
@@ -1447,6 +1574,13 @@
    "hash": "778e2de790748ffe2c8928ba14adf2ef",
    "seit": "2026-12-25"
   },
+  "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_bauherrenhaftpflicht.pdf": {
+   "tarife": [
+    "huk-bauherren"
+   ],
+   "hash": "1b8353bef5715491f19a35c4e2637446",
+   "seit": "2026-12-27"
+  },
   "https://www.huk.de/content/dam/hukde/dokumente/produkte/allgemeine_versicherungsbedingungen_berufsunfaehigkeit.pdf": {
    "tarife": [
     "huk-bu-classic",
@@ -1494,6 +1628,14 @@
    ],
    "hash": "21fe6c9f87178d21b86a2fc981394480",
    "seit": "2026-12-25"
+  },
+  "https://www.inter.de/fileadmin/user_upload/inter/sach-und-haftpflicht/privat/photovoltaik/INTER_Leistungsuebersicht_Photovoltaik.pdf": {
+   "tarife": [
+    "inter-photovoltaik-exklusiv",
+    "inter-photovoltaik-premium"
+   ],
+   "hash": "1711e87ab76e91510f83c7bb0717254b",
+   "seit": "2026-12-27"
   },
   "https://www.interlloyd.de/medien/pdf/service/bedingungen/haftpflicht-versicherungsbedingungen.pdf": {
    "tarife": [
@@ -1705,6 +1847,21 @@
    "hash": "78e22ff0f08c795f239ff137c86c601b",
    "seit": "2026-12-25"
   },
+  "https://www.nuernberger.de/pdf/F094_pf.pdf": {
+   "tarife": [
+    "nuernberger-business-line-inhalt"
+   ],
+   "hash": "ab7ebc3678d56f17912f04efdd56ae94",
+   "seit": "2026-12-27"
+  },
+  "https://www.nuernberger.de/pdf/LV304_500_pf.pdf": {
+   "tarife": [
+    "nuernberger-dread-disease-komfort",
+    "nuernberger-dread-disease-premium"
+   ],
+   "hash": "1f2df548b1cd5644c46dab3fcc689e14",
+   "seit": "2026-12-27"
+  },
   "https://www.oeffentliche.de/dam/jcr:805bd8b9-b792-4f3e-8732-b9f1d61847b6/Leistungs%C3%BCbersicht%20Geb%C3%A4udeSchutz%202025.pdf": {
    "tarife": [
     "oeffentliche-braunschweig-wohngebaeude-gebaeudeschutz"
@@ -1724,6 +1881,13 @@
     "roland-rechtsschutz-premium"
    ],
    "fehler": "kein PDF"
+  },
+  "https://www.ruv.de/dam/jcr:19b3eb8b-6002-434d-984c-4a7145b9a1b7/HAI_Hersteller_H%C3%A4ndler_ITK_Leistungs%C3%BCbersicht_flach.2024-11-20-11-23-39.pdf": {
+   "tarife": [
+    "ruv-hai-hersteller-haendler"
+   ],
+   "hash": "1968a0ed3a1de969f28f89f7ab120317",
+   "seit": "2026-12-27"
   },
   "https://www.ruv.de/dam/jcr:41df7b64-f3f4-48be-9230-0a74d7760284/ruv-kpr-privatkunden-privatpolice-verbraucherinfo.pdf": {
    "tarife": [
@@ -1852,6 +2016,13 @@
    "hash": "1b96e39834a3f5d3838acbdc5cc74ed7",
    "seit": "2026-12-25"
   },
+  "https://www.sparkassenversicherung.de/export/sites/svag/_resources/download_galerien/internetschutz/leistungsuebersicht-internetschutz.pdf": {
+   "tarife": [
+    "sv-internetschutz"
+   ],
+   "hash": "c96f95f54449cf33ebeee5e8680eaaa2",
+   "seit": "2026-12-27"
+  },
   "https://www.swisslife.de/content/dam/de/documents/0f/4975.pdf": {
    "tarife": [
     "swisslife-risikoleben"
@@ -1873,6 +2044,20 @@
    ],
    "hash": "c3a663dba41531945e49e4f01e331400",
    "seit": "2026-12-25"
+  },
+  "https://www.swisslife.de/content/dam/de/documents/b0/22449.pdf": {
+   "tarife": [
+    "swiss-life-investo"
+   ],
+   "hash": "359d90e4b57240d5bff4110d82b65db5",
+   "seit": "2026-12-27"
+  },
+  "https://www.swisslife.de/content/dam/de/documents/db/18329.pdf": {
+   "tarife": [
+    "swiss-life-schwere-krankheiten-option"
+   ],
+   "hash": "c1048c4fd7fc5218db68e923f50d70d9",
+   "seit": "2026-12-27"
   },
   "https://www.tchibo.de/documents/kundeninformation-phv-2025-komfort.pdf": {
    "tarife": [
@@ -2032,7 +2217,8 @@
     "vgh-hausrat-komfort",
     "vgh-hausrat-premium"
    ],
-   "fehler": "Zeitüberschreitung"
+   "hash": "0b1f2d8bb27dc4aea589f54e5ba6edfa",
+   "seit": "2026-12-27"
   },
   "https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/bauenundwohnen/vgh_leistungsuebersicht_wohngebaeudeversicherung.pdf": {
    "tarife": [
@@ -2042,6 +2228,13 @@
    ],
    "hash": "cda093107cb73dd3c31bafacab75c2a3",
    "seit": "2026-12-25"
+  },
+  "https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/CyberSchutz_Prospekt_Privatkunden.pdf": {
+   "tarife": [
+    "vgh-cyberschutz-privat"
+   ],
+   "hash": "f6b348be8af16da4fba18fabebeac7ae",
+   "seit": "2026-12-27"
   },
   "https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/VGH_Hundehalterhaftpflicht_Leistungsuebersicht.pdf": {
    "tarife": [
@@ -2067,6 +2260,20 @@
    "hash": "9bd682e277ad445bbf43a8f1b761fc39",
    "seit": "2026-12-25"
   },
+  "https://www.vhv.de/ds/101.0031.289.pdf": {
+   "tarife": [
+    "vhv-firmenprotect-hhd"
+   ],
+   "hash": "a37aa8a70749214633274ecc4454642e",
+   "seit": "2026-12-27"
+  },
+  "https://www.vhv.de/ds/102.0005.73.pdf": {
+   "tarife": [
+    "vhv-hug-klassik-garant"
+   ],
+   "hash": "632fbf3d246ce4f1eee0b5f01c8335bb",
+   "seit": "2026-12-27"
+  },
   "https://www.vhv.de/ds/300.0005.41.pdf": {
    "tarife": [
     "vhv-unfall-klassik-garant",
@@ -2074,6 +2281,13 @@
    ],
    "hash": "3efbe7068b72e28b73c737e5dd70a087",
    "seit": "2026-12-25"
+  },
+  "https://www.vhv.de/ds/400.0031.74.pdf": {
+   "tarife": [
+    "vhv-cyberprotect"
+   ],
+   "hash": "7aae02eb7bab263f1bfe82ccb525f313",
+   "seit": "2026-12-27"
   },
   "https://www.vhv.de/ds/650.0005.73.pdf": {
    "tarife": [
@@ -2090,6 +2304,14 @@
    ],
    "hash": "0193503ccc58886696c37c5eef364924",
    "seit": "2026-12-25"
+  },
+  "https://www.vpv.de/media/content/produkte/dokumente/recht-und-haftpflicht/haus-und-grundbesitzerhaftpflicht/haus-und-grund-bauherren-photovoltaik-gewaesserschadenhaftpflicht-bedingungen-7447-1024.pdf": {
+   "tarife": [
+    "vpv-hug",
+    "vpv-hug-exklusiv"
+   ],
+   "hash": "a97af6123016981572640ae279c2b149",
+   "seit": "2026-12-27"
   },
   "https://www.vpv.de/media/content/produkte/dokumente/recht-und-haftpflicht/privathaftpflicht/vpv-privathaftpflichtversicherung-bedingungen.pdf": {
    "tarife": [
@@ -2180,6 +2402,13 @@
    "hash": "a452dfc638d8e8a6f03e35926d605ae8",
    "seit": "2026-12-25"
   },
+  "https://www.wgv.de/docs/vertragsunterlagen/bauleistung_bauherren.pdf": {
+   "tarife": [
+    "wgv-bauherren"
+   ],
+   "hash": "51bc53c667423ea22bcb931639fece13",
+   "seit": "2026-12-27"
+  },
   "https://www.wgv.de/docs/vertragsunterlagen/bu.pdf": {
    "tarife": [
     "wgv-bu"
@@ -2261,6 +2490,12 @@
    ],
    "fehler": "kein PDF"
   },
+  "https://www.wuerttembergische.de/geschaeftskunden/cyber-versicherung": {
+   "tarife": [
+    "wuerttembergische-cyber-unternehmen"
+   ],
+   "fehler": "kein PDF"
+  },
   "https://www.wuerttembergische.de/gesundheit/unfallversicherung/": {
    "tarife": [
     "wuerttembergische-unfall-kompakt",
@@ -2283,6 +2518,13 @@
    ],
    "hash": "a6690f5b0e8cb996dfdca0d5a13630d9",
    "seit": "2026-12-25"
+  },
+  "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/haftpflicht/bauherren_haftpflichtversicherung/3033_AVB_Bauherren-HV_privat.pdf": {
+   "tarife": [
+    "wuerttembergische-bauherren"
+   ],
+   "hash": "b4e0d9235f4e8039c78ce44de0b542f0",
+   "seit": "2026-12-27"
   },
   "https://www.wuerttembergische.de/media/media/ref/pk/bedingungen_avb_1/haftpflicht/privat_haftpflichtversicherung/3046_AVB_PHV_Kompakt.pdf": {
    "tarife": [
