@@ -112,6 +112,22 @@
    "bis": 23,
    "hook": "Zahl der Woche: 79,7 Prozent Combined Ratio",
    "unterzeile": "Bestwert der Top 20 in der Kfz-Haftpflicht 2025"
+  },
+  {
+   "id": "f09-provisionswettlauf",
+   "folge": 9,
+   "von": 17,
+   "bis": 18,
+   "hook": "BarmeniaGothaer: kein Provisionswettlauf",
+   "unterzeile": "Altersvorsorgedepot: Start am 4. Januar"
+  },
+  {
+   "id": "f09-zusatzbeitraege",
+   "folge": 9,
+   "von": 22,
+   "bis": 24,
+   "hook": "20 Krankenkassen senken, zehn erhöhen",
+   "unterzeile": "Zusatzbeiträge 2027: 78 von 89 Kassen"
   }
  ]
 }
