@@ -13,6 +13,55 @@
  },
  "meldungen": [
   {
+   "datum": "2026-12-28",
+   "rubrik": "tarife",
+   "titel": "Altersvorsorgedepot: Versicherer bleiben beim Standarddepot klar unter dem Kostendeckel",
+   "text": "Franke und Bornberg hat die Angebote von 13 Versicherern verglichen (Stand 21. Dezember). Beim Standarddepot liegen die Effektivkosten zwischen 0,20 und 0,61 Prozent pro Jahr, Median 0,53 Prozent, der gesetzliche Deckel liegt bei 1,0 Prozent. Mit 80 Prozent Garantie und Leibrente liegt der Median bei 0,97 Prozent, garantiefreie Depots mit Auszahlplan reichen von 0,67 bis 1,80 Prozent.",
+   "quelle": "cash.",
+   "url": "https://www.cash-online.de/a/altersvorsorgedepot-versicherer-bleiben-beim-standarddepot-klar-unter-dem-kostendeckel-734276/",
+   "top": true
+  },
+  {
+   "datum": "2026-12-27",
+   "rubrik": "tarife",
+   "titel": "IVFP: Altersvorsorgedepot bringt alternative Investments vorerst kaum voran",
+   "text": "Das Standarddepot ist auf zwei OGAW-Fonds beschränkt, ELTIFs sind zwar erlaubt, werden von den Anbietern aber nicht vorangetrieben. Ein offenes EuGH-Verfahren zur Risikoeinstufung von Privatmarktprodukten bremst zusätzlich. Knapp 40 Prozent von rund 140 befragten Beratern beraten bereits zu Policen mit alternativen Investments.",
+   "quelle": "cash.",
+   "url": "https://www.cash-online.de/a/ivfp-das-altersvorsorgedepot-duerfte-die-integration-alternativer-investments-vorerst-kaum-beschleunigen-734263/"
+  },
+  {
+   "datum": "2026-12-18",
+   "rubrik": "tarife",
+   "titel": "Helvetia startet Altersvorsorgedepot als Versicherung oder Investment",
+   "text": "Ab 4. Januar bietet die Helvetia drei Produkte an: die fondsgebundene Rentenversicherung Best Invest Altersvorsorgedepot mit mehr als 100 Fonds und bis zu zwölf kostenfreien Wechseln pro Jahr, ein Standarddepot aus Aktien- und Geldmarkt-ETF (Abschluss bis 64 Jahre) und ein Premium-Depot mit drei Strategien und Lebenszyklusmanagement (bis 69 Jahre).",
+   "quelle": "cash.",
+   "url": "https://www.cash-online.de/a/helvetia-startet-altersvorsorgedepot-2027-als-versicherung-oder-investment-733902/"
+  },
+  {
+   "datum": "2026-12-27",
+   "rubrik": "regulatorik",
+   "titel": "Was sich 2027 für Kranken- und Pflegeversicherte ändert",
+   "text": "Laut Verband der Ersatzkassen liegt die Beitragsbemessungsgrenze in Kranken- und Pflegeversicherung 2027 bei 76.500 Euro im Jahr, der Kinderlosenzuschlag in der Pflege steigt von 0,6 auf 0,9 Prozent. Ein Überbrückungsbetrag ersetzt den gemeinsamen Jahresbetrag für Kurzzeit- und Verhinderungspflege, der Anspruch auf Pflegehilfsmittel zum Verbrauch entfällt für Pflegebedürftige über 25.",
+   "quelle": "cash.",
+   "url": "https://www.cash-online.de/a/was-sich-2027-fuer-kranken-und-pflegeversicherte-aendert-734260/"
+  },
+  {
+   "datum": "2026-12-27",
+   "rubrik": "regulatorik",
+   "titel": "Betriebsrente: Ab 2027 reicht eine gesetzliche Teilrente für den vorzeitigen Bezug",
+   "text": "Das zweite Betriebsrentenstärkungsgesetz streicht in Paragraf 6 BetrAVG die Worte \"als Vollrente\". Wartezeit und Bedingungen der Zusage gelten weiter, für die VBL bleibt es vorerst bei der Vollrente. Beim Krankengeld entfällt der Anspruch künftig, wenn eine vorgezogene Teilrente mehr als zwei Drittel der Vollrente beträgt.",
+   "quelle": "cash.",
+   "url": "https://www.cash-online.de/a/warum-fruehrentner-bald-einfacher-an-ihre-betriebsrente-kommen-734305/"
+  },
+  {
+   "datum": "2026-12-26",
+   "rubrik": "regulatorik",
+   "titel": "Mütterrente: Ein halber Entgeltpunkt mehr je Kind",
+   "text": "Für vor 1992 geborene Kinder steigt die angerechnete Erziehungszeit von 30 auf 36 Monate. Für Bestandsrentner gilt das ab 1. Januar 2027, ausgezahlt wird ab 2028 rückwirkend. Die Umstellung kostet die Deutsche Rentenversicherung laut Normenkontrollrat einmalig rund 32 Millionen Euro.",
+   "quelle": "cash.",
+   "url": "https://www.cash-online.de/a/muetterrente-2027-ein-entgeltpunkt-mehr-fuer-eltern-mit-zwei-kindern-734281/"
+  },
+  {
    "datum": "2026-12-26",
    "rubrik": "tarife",
    "titel": "Altersvorsorgedepot: BarmeniaGothaer steigt aus dem Provisionswettlauf aus",

@@ -13,6 +13,18 @@
  },
  "folgen": [
   {
+   "nr": 10,
+   "slug": "produkte-tarife-29-dezember",
+   "datum": "2026-12-29",
+   "dauer_min": 9,
+   "titel": "Produkte & Tarife 29. Dezember",
+   "untertitel": "Kostenvergleich Altersvorsorgedepot, Helvetia-Produkte, was sich 2027 bei Kranken, Pflege und Betriebsrente ändert",
+   "text": "Am 1. Januar startet das Altersvorsorgedepot: Franke und Bornberg hat die Kosten von 13 Versicherern verglichen, beim Standarddepot liegen alle klar unter dem Deckel von 1,0 Prozent. Dazu die drei Helvetia-Produkte, warum alternative Investments vorerst kaum ins Depot kommen, die Änderungen 2027 in Kranken- und Pflegeversicherung, die Teilrente als Schlüssel zur vorzeitigen Betriebsrente und die neue Mütterrente.",
+   "audio": "audio/folge-10-produkte-tarife-29-dezember.mp3",
+   "spotify": "https://open.spotify.com/show/5Zc1sP2PSvbGFGGc9mT791",
+   "skript": "daten/skripte/folge-10.txt"
+  },
+  {
    "nr": 9,
    "slug": "wochenstart-28-dezember",
    "datum": "2026-12-28",
