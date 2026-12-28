@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { esc, de, SITE, ICON, kopf, fuss } from './seite.mjs';
+import { esc, de, SITE, ICON, kopf, fuss, ZAEHLER_JS } from './seite.mjs';
 import { ladeKlauseln } from './klauseln.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -158,6 +158,7 @@ ${faqHtml}
 <div><h4>Rechtliches</h4><ul><li><a href="ueber/">Über das Projekt</a></li><li><a href="impressum/">Impressum</a></li><li><a href="datenschutz/">Datenschutz</a></li><li><a href="nutzungsbedingungen/">Nutzungsbedingungen</a></li></ul></div>
 </div><div class="copy">© 2026 Paul Höser · Versicherungs News Kompakt</div></div></footer>
 ${THEME_JS}
+${ZAEHLER_JS}
 ${FILTER_JS}
 </body></html>
 `;
