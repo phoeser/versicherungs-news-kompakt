@@ -60,7 +60,7 @@ const fuss = tiefe => {
 <div><h4>Rechtliches</h4><ul><li><a href="${up}ueber/">Über das Projekt</a></li><li><a href="${up}impressum/">Impressum</a></li><li><a href="${up}datenschutz/">Datenschutz</a></li><li><a href="${up}nutzungsbedingungen/">Nutzungsbedingungen</a></li></ul></div>
 </div><div class="copy">© 2026 Paul Höser · Versicherungs News Kompakt</div></div></footer>
 <script>function vnkTheme(){var r=document.documentElement,n=(r.getAttribute('data-theme')||'dark')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('vnk-theme',n)}catch(e){}}</script>
-<script>(function(){try{if(location.hostname!=='versicherungs-news-kompakt.de'||navigator.doNotTrack==='1'||/bot|crawl|spider|preview/i.test(navigator.userAgent))return;var u='https://mcp.versicherungs-news-kompakt.de/z',d=JSON.stringify({p:location.pathname,r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:'POST',body:d,keepalive:true})}catch(e){}})()</script>
+${ZAEHLER_JS}
 `;
 };
 
@@ -78,3 +78,6 @@ bs.forEach(b=>b.addEventListener('click',()=>setTimeout(sync)));wrap.parentNode.
 </script>`;
 
 export { SORT_JS, esc, de, geld, anzahl, pct, datum, SITE, ICON, kopf, fuss };
+
+// Zählskript für den Wochenbericht (ohne Cookies, siehe docs/wochenbericht.md); steht in jeder Seite.
+export const ZAEHLER_JS = `<script>(function(){try{if(location.hostname!=='versicherungs-news-kompakt.de'||navigator.doNotTrack==='1'||/bot|crawl|spider|preview/i.test(navigator.userAgent))return;var u='https://mcp.versicherungs-news-kompakt.de/z',d=JSON.stringify({p:location.pathname,r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:'POST',body:d,keepalive:true})}catch(e){}})()</script>`;
