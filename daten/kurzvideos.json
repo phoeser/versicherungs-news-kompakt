@@ -128,6 +128,22 @@
    "bis": 24,
    "hook": "20 Krankenkassen senken, zehn erhöhen",
    "unterzeile": "Zusatzbeiträge 2027: 78 von 89 Kassen"
+  },
+  {
+   "id": "f10-kosten-standarddepot",
+   "folge": 10,
+   "von": 4,
+   "bis": 6,
+   "hook": "Standarddepot kostet im Median 0,53 Prozent",
+   "unterzeile": "13 Versicherer im Vergleich, Deckel bei 1,0"
+  },
+  {
+   "id": "f10-betriebsrente-teilrente",
+   "folge": 10,
+   "von": 30,
+   "bis": 31,
+   "hook": "Betriebsrente vorzeitig: Teilrente reicht ab 2027",
+   "unterzeile": "Ausnahme vorerst: VBL im öffentlichen Dienst"
   }
  ]
 }
