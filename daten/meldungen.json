@@ -13,6 +13,71 @@
  },
  "meldungen": [
   {
+   "datum": "2026-12-01",
+   "rubrik": "marketing",
+   "titel": "Altersvorsorgedepot: Rund 1.300 Meta-Anzeigen schon vor dem Start",
+   "text": "Eine Auswertung der Meta-Werbebibliothek zählte zum 30. November rund 1.300 aktive Anzeigen mit dem Wort Altersvorsorgedepot. Trade Republic wirbt seit Mitte Oktober im TV, ING und comdirect locken mit 50 Euro Bonus, die Deutsche Vermögensberatung startet mit der Generali „Deutschland macht Rente“. Allianz, Debeka und Concordia laden per Anzeige zum Beratungstermin. Sirius Campus erwartet im Startjahr rund 4,5 Millionen neue Verträge.",
+   "quelle": "Die Privatbank",
+   "url": "https://www.die-privatbank.de/artikel/altersvorsorgedepot-der-werbemarkt-ist-gesaettigt-bevor-das-produkt-startet",
+   "top": true
+  },
+  {
+   "datum": "2026-12-27",
+   "rubrik": "marketing",
+   "titel": "GDV-Umfrage: Mehrheit plant kleine Beiträge fürs Altersvorsorgedepot",
+   "text": "In einer YouGov-Umfrage im Auftrag des GDV halten 60,6 Prozent derer, die selbst einzahlen wollen, höchstens 100 Euro im Monat für realistisch, bis 199 Euro sind es 74,8 Prozent. 25,6 Prozent der Erwachsenen wollen in den nächsten zwölf Monaten mit dem Sparen beginnen, wieder anfangen oder mehr sparen, bei den 18- bis 24-Jährigen 50,5 Prozent.",
+   "quelle": "dts / FinanzNachrichten.de",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70471689-umfrage-mehrheit-plant-nur-kleine-beitraege-fuer-altersvorsorgedepot-003.htm"
+  },
+  {
+   "datum": "2026-12-22",
+   "rubrik": "makler",
+   "titel": "Vema-Vorstand Neder: Makler sollen das Depot nicht den Neobrokern überlassen",
+   "text": "Johannes Neder nennt das Altersvorsorgedepot „die größte Vertriebschance der letzten 20 Jahre“. Nullkosten-Angebote hält er mittelfristig für nicht haltbar, Versicherer müssten ihre Vergütung womöglich auf Raten umstellen. Weniger als 20 Prozent der Vema-Partner vermitteln offene Fonds oder ETFs.",
+   "quelle": "cash.",
+   "url": "https://www.cash-online.de/a/vema-vorstand-johannes-neder-makler-sollten-den-neobrokern-dieses-feld-nicht-einfach-ueberlassen-734006/"
+  },
+  {
+   "datum": "2026-11-20",
+   "rubrik": "regulatorik",
+   "titel": "Verbraucherzentrale mahnt Finanzen.net wegen Depot-Werbung ab",
+   "text": "Die Verbraucherzentrale Baden-Württemberg hat Finanzen.net wegen irreführender Werbung für das Altersvorsorgedepot über den Neobroker Finanzen.net Zero abgemahnt, etwa mit dem Satz „Jeder Tag Verzögerung ist ein Tag ohne Förderung“. Finanzen.net gab eine Unterlassungserklärung ab.",
+   "quelle": "Pfefferminzia",
+   "url": "https://www.pfefferminzia.de/branche/avd-verbraucherschutz-stoppt-aussagen-von-neobroker/"
+  },
+  {
+   "datum": "2026-11-13",
+   "rubrik": "regulatorik",
+   "titel": "BaFin warnt vor Lockangeboten zum Altersvorsorgedepot",
+   "text": "Prämien und Fristen sollen Sparer zur frühen Vorregistrierung drängen, doch die Förderung hängt nicht vom Anmeldezeitpunkt ab. BaFin-Verbraucherschutzbeauftragter Christian Bock: „Es besteht kein Zeitdruck.“ Wer 2027 später abschließt, bekommt trotzdem die volle Zulage.",
+   "quelle": "cash.",
+   "url": "https://www.cash-online.de/a/altersvorsorgedepot-anbieter-bafin-warnt-vor-lockangeboten-730410/"
+  },
+  {
+   "datum": "2026-12-23",
+   "rubrik": "marketing",
+   "titel": "Allianz aktualisiert die Schadenakte für „Dinner for One“",
+   "text": "Wie jedes Jahr zu Silvester rechnet die Allianz aus, was James' Missgeschicke im TV-Klassiker kosten würden, diesmal mit Blick auf die Schadeninflation.",
+   "quelle": "VWheute",
+   "url": "https://versicherungswirtschaft-heute.de/maerkte-und-vertrieb/2026-12-23/dinner-for-one-allianz-aktualisiert-schadenakte-fuer-james-missgeschicke/"
+  },
+  {
+   "datum": "2026-12-28",
+   "rubrik": "koepfe",
+   "titel": "Jan Riedesel wird Chef von Howden Marine Germany",
+   "text": "Riedesel übernimmt als CEO und Head of Marine die deutsche Transport- und Marineeinheit des britischen Maklers Howden.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/28/jan-riedesel-wird-chef-von-howden-marine-germany/"
+  },
+  {
+   "datum": "2026-12-29",
+   "rubrik": "rueck",
+   "titel": "Marsh Re: Nachfrage nach Cyberrückversicherung steigt",
+   "text": "Zur Erneuerung am 1. Januar 2027 beobachtet der Rückversicherungsmakler eine deutlich höhere Nachfrage nach Cyberrückversicherung. Die strengere Zeichnung der Rückversicherer dürfte 2027 auch den Erstversicherungsmarkt treffen.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/29/marsh-re-nachfrage-nach-cyberrueckversicherung-nimmt-zu/"
+  },
+  {
    "datum": "2026-12-28",
    "rubrik": "tarife",
    "titel": "Altersvorsorgedepot: Versicherer bleiben beim Standarddepot klar unter dem Kostendeckel",

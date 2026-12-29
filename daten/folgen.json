@@ -13,6 +13,18 @@
  },
  "folgen": [
   {
+   "nr": 11,
+   "slug": "marketing-marke-30-dezember",
+   "datum": "2026-12-30",
+   "dauer_min": 9,
+   "titel": "Marketing & Marke 30. Dezember",
+   "untertitel": "Werbeschlacht ums Altersvorsorgedepot, Warnungen der Aufsicht, was Kunden wirklich einzahlen wollen",
+   "text": "Rund 1.300 Meta-Anzeigen, TV-Spots, Boni und ein Heißluftballon: Wie Banken, Neobroker und Versicherer schon vor dem Start ums Altersvorsorgedepot werben, warum BaFin und Verbraucherzentralen bremsen, was die GDV-Umfrage über realistische Beiträge sagt und warum Vema-Vorstand Neder Makler nicht abseits sehen will. Dazu die Allianz-Rechnung zu „Dinner for One“, Howden Marine und Cyberrückversicherung.",
+   "audio": "audio/folge-11-marketing-marke-30-dezember.mp3",
+   "spotify": "https://open.spotify.com/show/5Zc1sP2PSvbGFGGc9mT791",
+   "skript": "daten/skripte/folge-11.txt"
+  },
+  {
    "nr": 10,
    "slug": "produkte-tarife-29-dezember",
    "datum": "2026-12-29",
