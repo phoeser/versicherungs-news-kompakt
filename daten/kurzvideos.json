@@ -144,6 +144,22 @@
    "bis": 31,
    "hook": "Betriebsrente vorzeitig: Teilrente reicht ab 2027",
    "unterzeile": "Ausnahme vorerst: VBL im öffentlichen Dienst"
+  },
+  {
+   "id": "f11-finanzen-net-abmahnung",
+   "folge": 11,
+   "von": 17,
+   "bis": 19,
+   "hook": "Finanzen.net wegen Depot-Werbung abgemahnt",
+   "unterzeile": "Altersvorsorgedepot: irreführender Zeitdruck"
+  },
+  {
+   "id": "f11-umfrage-beitraege",
+   "folge": 11,
+   "von": 20,
+   "bis": 22,
+   "hook": "60,6 Prozent: höchstens 100 Euro im Monat",
+   "unterzeile": "YouGov: Befragte, die selbst einzahlen wollen"
   }
  ]
 }
