@@ -13,6 +13,71 @@
  },
  "meldungen": [
   {
+   "datum": "2026-12-18",
+   "rubrik": "regulatorik",
+   "titel": "Ab 1. Januar: Altersvorsorgedepot ersetzt Riester für Neuverträge",
+   "text": "Ab dem 1. Januar 2027 werden keine neuen Riester-Verträge mehr abgeschlossen, an ihre Stelle tritt das Altersvorsorgedepot. Die Grundzulage beträgt bis zu 540 Euro im Jahr, der Mindestbeitrag steigt von 60 auf 120 Euro. Für das Standarddepot gilt ein Kostendeckel, eine Beitragsgarantie ist nicht mehr vorgeschrieben. Selbstständige können erstmals gefördert sparen, das Auszahlungsalter steigt von 62 auf 65. Bestehende Riester-Verträge haben Bestandsschutz.",
+   "quelle": "Cash",
+   "url": "https://www.cash-online.de/a/altersvorsorgedepot-statt-riester-was-sich-2027-fuer-versicherte-aendert-733752/",
+   "top": true
+  },
+  {
+   "datum": "2026-11-20",
+   "rubrik": "regulatorik",
+   "titel": "Wechsel von Riester ins Altersvorsorgedepot ist endgültig",
+   "text": "Wer einen Riester-Vertrag ins Altersvorsorgedepot überträgt, kann nicht in die alte Förderlogik zurück. Ende 2025 gab es rund 14,66 Millionen Riester-Verträge, geschätzt ein Fünftel bis ein Viertel ist beitragsfrei gestellt. Berater müssen begründen, wenn sie von einem Garantievertrag in ein Depot ohne Garantie raten. BaFin-Exekutivdirektorin Julia Wiens: „Eine rein provisionsgetriebene Vertriebssteuerung ist aufsichtsrechtlich unzulässig.“",
+   "quelle": "Cash",
+   "url": "https://www.cash-online.de/a/altersvorsorgedepot-2027-warum-der-wechsel-vom-riester-vertrag-endgueltig-ist-731084/"
+  },
+  {
+   "datum": "2026-12-29",
+   "rubrik": "regulatorik",
+   "titel": "Pflegende Angehörige: Frist zur Vollrente läuft am 31. Dezember ab",
+   "text": "Wer die Regelaltersgrenze erreicht hat und mit einer Teilrente von 99,99 Prozent weiter Rentenpunkte für die Pflege sammelt, bekommt ab 2027 keine Beiträge der Pflegekasse mehr. 2024 nutzten rund 39.000 Menschen dieses Modell. Die volle Rente ab Januar muss bis 31. Dezember bei der Deutschen Rentenversicherung beantragt werden, sonst bleibt der Abschlag von 0,01 Prozentpunkten bestehen.",
+   "quelle": "Cash",
+   "url": "https://www.cash-online.de/a/rentenpunkte-fuer-pflegende-angehoerige-frist-zur-vollrente-laeuft-ab-734391/"
+  },
+  {
+   "datum": "2026-12-18",
+   "rubrik": "regulatorik",
+   "titel": "Versorgungsausgleich: Kapitalzusagen der bAV fallen künftig hinein",
+   "text": "Der Bundestag hat die erste große Reform des Versorgungsausgleichs seit 2009 beschlossen. Kapitalzusagen der betrieblichen Altersversorgung zählen künftig zum Versorgungsausgleich, auch bei beherrschenden Gesellschafter-Geschäftsführern und im Ausland erworbenen Ansprüchen. Kleine Anrechte sollen nicht mehr ausgeglichen werden, Abänderungsanträge sind 24 statt 12 Monate vor Leistungsbeginn möglich. In Kraft tritt die Reform am ersten Tag des Quartals nach der Verkündung.",
+   "quelle": "Cash",
+   "url": "https://www.cash-online.de/a/bundestag-beschliesst-reform-des-versorgungsausgleichs-bei-scheidung-733858/"
+  },
+  {
+   "datum": "2026-12-18",
+   "rubrik": "tarife",
+   "titel": "Baupreisindex, Regional- und Typklassen: die Werte für 2027",
+   "text": "Der Baupreisindex für die Wohngebäudeversicherung (Basis 1914) steigt von 22,636 auf 23,771, rund 5 Prozent. Bei den Kfz-Regionalklassen steigen 46 Bezirke mit rund 4,8 Millionen Fahrern auf, 63 Bezirke mit rund 5,2 Millionen ab. Bei den Haftpflicht-Typklassen steigen rund 7,4 Millionen Fahrer auf und 5,1 Millionen ab, für 71 Prozent bleibt alles gleich.",
+   "quelle": "Cash",
+   "url": "https://www.cash-online.de/a/altersvorsorgedepot-statt-riester-was-sich-2027-fuer-versicherte-aendert-733752/"
+  },
+  {
+   "datum": "2026-12-29",
+   "rubrik": "cyber",
+   "titel": "GDV: Naturgefahrenschäden 2026 mehr als verdoppelt",
+   "text": "Nach Schätzung des GDV haben sich die versicherten Naturgefahrenschäden 2026 vor allem wegen Hagel mehr als verdoppelt. Bei der geplanten Reform der Elementarschadenversicherung sieht der Verband erheblichen Nachbesserungsbedarf.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/29/hagel-treibt-naturgefahrenschaeden-in-die-hoehe/"
+  },
+  {
+   "datum": "2026-12-28",
+   "rubrik": "cyber",
+   "titel": "Cyberangriff auf IT-Dienstleister Adesso",
+   "text": "Der IT-Dienstleister Adesso, der auch für Versicherer arbeitet, ist Opfer eines Angriffs auf Anwendungen seines Bereichs Mobile Solutions geworden. Welche Daten betroffen sind und ob Versicherer darunter sind, ist noch offen.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/28/cyberangriff-auf-it-dienstleister-adesso/"
+  },
+  {
+   "datum": "2026-12-29",
+   "rubrik": "koepfe",
+   "titel": "Generali Österreich holt Risikomanagerin Mammerler von Zurich",
+   "text": "Isabella Mammerler wechselt von Zurich zur Generali Österreich und leitet dort die interne Revision. Laut Bericht verstärkt sich außerdem Munich Re mit einem Investmentbanker der Unicredit.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/29/generali-holt-risikochefin-von-zurich/"
+  },
+  {
    "datum": "2026-12-01",
    "rubrik": "marketing",
    "titel": "Altersvorsorgedepot: Rund 1.300 Meta-Anzeigen schon vor dem Start",
