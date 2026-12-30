@@ -160,6 +160,22 @@
    "bis": 22,
    "hook": "60,6 Prozent: höchstens 100 Euro im Monat",
    "unterzeile": "YouGov: Befragte, die selbst einzahlen wollen"
+  },
+  {
+   "id": "f12-riester-wechsel",
+   "folge": 12,
+   "von": 10,
+   "bis": 12,
+   "hook": "Riester-Wechsel ins neue Depot ist endgültig",
+   "unterzeile": "Und: BaFin-Ansage zur Provisionssteuerung"
+  },
+  {
+   "id": "f12-baupreisindex-kfz",
+   "folge": 12,
+   "von": 27,
+   "bis": 29,
+   "hook": "Wohngebäude: Baupreisindex steigt um rund 5 Prozent",
+   "unterzeile": "Dazu: Regional- und Typklassen für Kfz 2027"
   }
  ]
 }
