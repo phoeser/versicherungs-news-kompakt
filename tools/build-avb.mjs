@@ -4,7 +4,7 @@
 // Aufruf:   node tools/build-avb.mjs
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, existsSync } from 'node:fs';
 import { kopf, fuss, esc, de, datum, SITE, SORT_JS } from './seite.mjs';
-import { klauselFragen } from './klauseln.mjs';
+import { klauselFragen, wertText as wertK, auswerten } from './klauseln.mjs';
 import { punkte, ladeAenderungen } from './fassungen.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
@@ -123,8 +123,34 @@ ${zeilen}
   const verwandt = (nachbarn.length || gleicherAnbieter.length || fragen.length) ? `<h2 id="weiter">Weiter vergleichen</h2>
 <div class="avb-weiter">${nachbarn.length ? `<div><h3>Ähnlich platziert (${esc(kat.name)})</h3><ul>${nachbarn.map(tl).join('')}</ul></div>` : ''}${gleicherAnbieter.length ? `<div><h3>Weitere Tarife von ${esc(t.anbieter)}</h3><ul>${gleicherAnbieter.map(tl).join('')}</ul></div>` : ''}${fragen.length ? `<div><h3>Häufige Fragen: ${esc(kat.name)}</h3><ul>${fragen.map(f => `<li><a href="../../klauseln/${sp}/${f.slug}/">${esc(f.frage)}</a></li>`).join('')}</ul></div>` : ''}</div>
 <p class="meta"><a href="../../${sp}/">Alle ${t.rang_von} ${esc(kat.name)}-Tarife in der Rangliste →</a></p>` : '';
+  // Tarifstufen desselben Anbieters in dieser Sparte: wo sie sich unterscheiden (eigener Text je Seite, beantwortet „Basis oder Premium?“).
+  const W = (k, x) => { const e = x.kriterien[k.id]; return e && (e.wert != null || e.entfaellt) ? wertK(k, e) : 'noch offen'; };
+  const stufen = tarife.filter(x => x.id !== t.id && x.anbieter === t.anbieter).sort((x, y) => (y.bewertung.score ?? 0) - (x.bewertung.score ?? 0));
+  const diff = (o, besser) => kat.kriterien.filter(k => { const a = b.punkte[k.id], c = o.bewertung.punkte[k.id]; return a != null && c != null && (besser ? a > c : a < c); })
+    .sort((x, y) => y.gewicht - x.gewicht).slice(0, 6);
+  const stufenHtml = stufen.length ? `<h2 id="stufen">${esc(t.tarif)} im Vergleich zu den anderen Tarifen von ${esc(t.anbieter)}</h2>
+${stufen.map(o => { const plus = diff(o, true), minus = diff(o, false);
+    const name = `<a href="../${o.id}/">${esc(o.anbieter)} ${esc(o.tarif)}</a> <span class="vmute">(${o.bewertung.score ?? '–'} Punkte${o.bewertung.klasse ? ', ' + esc(o.bewertung.klasse) : ''})</span>`;
+    if (!plus.length && !minus.length) return `<p>${name}: in allen erfassten Kriterien gleich geregelt.</p>`;
+    const L = (ks, x, y) => ks.map(k => `${esc(k.frage)} <span class="vmute">(${esc(W(k, x))} statt ${esc(W(k, y))})</span>`).join('; ');
+    return `<p>${name}${minus.length ? `<br>Dort besser geregelt: ${L(minus, o, t)}.` : ''}${plus.length ? `<br>Hier besser geregelt: ${L(plus, t, o)}.` : ''}</p>`; }).join('\n')}
+` : '';
+  // Häufige Fragen zu genau diesem Tarif, beantwortet aus den erfassten Bedingungen (sichtbar und als FAQPage).
+  const tfaq = [];
+  if (b.score != null) tfaq.push([`Wie gut sind die Bedingungen von ${titel}?`, kurz]);
+  for (const f of klauselFragen().filter(f => f.sparte === sp)) {
+    const k = kat.kriterien.find(k => k.id === f.kriterium), e = t.kriterien[f.kriterium];
+    if (!k || !e || (e.wert == null && !e.entfaellt)) continue;
+    let markt = '';
+    try { const r = auswerten({ tarife }, k); markt = k.typ === 'janein' ? ` Zum Vergleich: ${r.ja.length} von ${r.mit.length} erfassten ${kat.name}-Tarifen enthalten diese Leistung.` : ` Spanne im Markt: ${r.zahl}.`; } catch { }
+    tfaq.push([`${f.kurz}: Was gilt bei ${t.anbieter} ${t.tarif}?`, `${k.frage}: ${wertK(k, e)}${e.hinweis ? ` (${e.hinweis})` : ''}.${e.fundstelle ? ` Fundstelle: ${e.fundstelle}.` : ''}${markt}`]);
+    if (tfaq.length >= 7) break;
+  }
+  if (luecken.length) tfaq.push([`Wo ist ${titel} schwächer als andere Tarife?`, `Im Vergleich mit ${tarife.length} ${kat.name}-Tarifen: ${luecken.map(k => `${k.frage}: ${wertK(k, t.kriterien[k.id])}`).join('; ')}.`]);
+  const tfaqHtml = tfaq.length > 1 ? `<h2 id="fragen">Häufige Fragen zu ${esc(titel)}</h2>\n${tfaq.map(([q, a]) => `<details class="scard"><summary><b>${esc(q)}</b></summary><p>${esc(a)}</p></details>`).join('\n')}\n` : '';
+  const tfaqLd = tfaq.length > 1 ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: tfaq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })}</script>\n` : '';
   const sTitel = `${titel}: Bedingungen im Check${b.score != null ? ` (${b.score}/100${b.klasse ? ', ' + b.klasse : ''})` : ''}`;
-  return kopf(`${sTitel} – Versicherungs News Kompakt`, b.score == null ? besch : `${titel}: ${b.score} von 100 Punkten im VNK-Bedingungsscore${b.klasse ? ` (${b.klasse})` : ' (vorläufig)'}, Rang ${t.rang} von ${t.rang_von} ${kat.name}-Tarifen. Stärken, Schwächen und alle ${kat.kriterien.length} Kriterien mit Fundstelle in den AVB.`, 3, `<link rel="canonical" href="${SITE}/avb/tarif/${t.id}/">\n<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`, 'avb') + `
+  return kopf(`${sTitel} – Versicherungs News Kompakt`, b.score == null ? besch : `${titel}: ${b.score} von 100 Punkten im VNK-Bedingungsscore${b.klasse ? ` (${b.klasse})` : ' (vorläufig)'}, Rang ${t.rang} von ${t.rang_von} ${kat.name}-Tarifen. Stärken, Schwächen und alle ${kat.kriterien.length} Kriterien mit Fundstelle in den AVB.`, 3, `<link rel="canonical" href="${SITE}/avb/tarif/${t.id}/">\n<script type="application/ld+json">${JSON.stringify(ld)}</script>\n${tfaqLd}`, 'avb') + `
 <main class="wrap">
 <section class="vhero">
 <p class="meta crumbs"><a href="../../../">Start</a> › <a href="../../">AVB-Check</a> › <a href="../../${sp}/">${esc(kat.name)}</a> › ${esc(t.tarif)}</p>
@@ -144,7 +170,7 @@ ${b.mindest_verfehlt.length ? `<p><b>Mindeststandard verfehlt:</b> ${esc(b.minde
 <p class="meta">Versicherer: ${g ? `<a href="../../../versicherer/gesellschaft/${g.id}/">${esc(g.name)}</a>` : esc(t.anbieter)}${kennz.length ? ` · ${esc(kennz.join(' · '))} (nicht Teil des Scores)` : ''}</p>
 ${t.hinweis ? `<p class="meta">${esc(t.hinweis)}</p>` : ''}
 </div>
-${(GEAENDERT[t.id] || []).slice(0, 1).map(a => `<p class="note"><b>Neue Fassung:</b> Gegenüber der Fassung ${datum(a.alt.stand)} ${a.punkte.length === 1 ? 'hat sich eine Regelung' : `haben sich ${a.punkte.length} Regelungen`} geändert. <a href="../../aenderungen/#${a.id}-${a.neu.stand}">Vorher und jetzt vergleichen →</a></p>\n`).join('')}${profil}<h2>Alle Kriterien</h2>
+${(GEAENDERT[t.id] || []).slice(0, 1).map(a => `<p class="note"><b>Neue Fassung:</b> Gegenüber der Fassung ${datum(a.alt.stand)} ${a.punkte.length === 1 ? 'hat sich eine Regelung' : `haben sich ${a.punkte.length} Regelungen`} geändert. <a href="../../aenderungen/#${a.id}-${a.neu.stand}">Vorher und jetzt vergleichen →</a></p>\n`).join('')}${profil}${stufenHtml}${tfaqHtml}<h2>Alle Kriterien</h2>
 <p class="meta">${esc(BETA)}</p>
 ${gruppenHtml}
 ${verwandt}
