@@ -13,6 +13,95 @@
  },
  "meldungen": [
   {
+   "datum": "2026-12-30",
+   "rubrik": "regulatorik",
+   "titel": "Pflegereform im Bundesgesetzblatt: Pflegegeld steigt 2028, ab 2029 jährliche Anpassung",
+   "text": "Das Pflegeneuordnungsgesetz ist am 30. Dezember im Bundesgesetzblatt erschienen und gilt überwiegend ab 1. Januar 2027. Die reguläre Anpassung zum 1. Januar 2028 entfällt, stattdessen steigt das Pflegegeld in den Pflegegraden 2 bis 5 um 9 Euro auf 356, 608, 809 und 999 Euro. Ab 2029 sollen die Leistungen jährlich nach der Kerninflation steigen, gedeckelt durch die Lohnentwicklung. Der PKV-Verband hält das für nicht finanzierbar.",
+   "quelle": "Cash",
+   "url": "https://www.cash-online.de/a/pflegereform-2027-diese-aenderungen-bringt-das-neue-pflegegesetz-734466/",
+   "top": true
+  },
+  {
+   "datum": "2026-12-30",
+   "rubrik": "rueck",
+   "titel": "Gallagher Re: Rekordkapital drückt Preise zur Januar-Erneuerung",
+   "text": "Laut einem Bericht von Gallagher Re drücken Rekordkapital, alternative Finanzierungen und moderate Großschäden die Rückversicherungspreise zum Jahreswechsel weiter nach unten. Geopolitische Risiken und Unsicherheit durch KI sorgen für Spannung.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/30/gallagher-re-rekordkapital-drueckt-preise-zum-jahreswechsel/"
+  },
+  {
+   "datum": "2026-12-30",
+   "rubrik": "rueck",
+   "titel": "Aon: Nachfrage nach Rückversicherung zur Januar-Erneuerung um rund 5 Prozent gestiegen",
+   "text": "Laut dem Makler Aon nutzen Erstversicherer die günstigeren Bedingungen, um höhere Limits, mehr Schutz gegen Volatilität und mehr strukturierte Deckungen einzukaufen.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/30/mehr-schutz-gegen-volatilitaet-erstversicherer-kaufen-mehr-rueckversicherung/"
+  },
+  {
+   "datum": "2026-12-30",
+   "rubrik": "cyber",
+   "titel": "Cyberversicherer: Branche erwartet 2027 höhere Prämien",
+   "text": "Nach Angriffen über die Feiertage, unter anderem auf Adesso, die GLS Bank und Coinbase, erwarten laut Versicherungswirtschaft heute Munich Re, S&P und Fitch für 2027 höhere Prämien in der Cyberversicherung. Makler melden mehr Schadenmeldungen.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/maerkte-und-vertrieb/2026-12-30/schwarzer-dezember-beendet-den-preiskampf-cyberversicherer-stehen-2027-vor-einer-harten-korrektur/"
+  },
+  {
+   "datum": "2026-12-30",
+   "rubrik": "cyber",
+   "titel": "Adesso: Angreifer stehlen Projektdaten",
+   "text": "Beim IT-Dienstleister Adesso haben Angreifer Projektdokumentation und Projektkommunikation gestohlen, nach Angaben des Unternehmens mithilfe von KI. Ob Versicherer unter den betroffenen Kunden sind, ist offen.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/30/cyberangriff-auf-adesso-angreifer-stehlen-projektdaten/"
+  },
+  {
+   "datum": "2026-12-30",
+   "rubrik": "bilanzen",
+   "titel": "Allianz erhält Lizenz für Schaden- und Unfallversicherer in Indien",
+   "text": "Die indische Aufsicht IRDAI hat dem Gemeinschaftsunternehmen Jio Allianz General Insurance von Allianz und Jio Financial Services die Zulassung erteilt. Geplant ist ein digitaler Ansatz.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/politik-und-regulierung/2026-12-30/allianz-erhaelt-lizenz-fuer-schaden-und-unfallversicherer-in-indien/"
+  },
+  {
+   "datum": "2026-12-30",
+   "rubrik": "koepfe",
+   "titel": "Oliver Bäte: Zu wenig in Nvidia und SpaceX investiert war „vielleicht ein Fehler“",
+   "text": "Allianz-Chef Oliver Bäte räumte laut Versicherungswirtschaft heute ein, die Allianz habe zu wenig in Nvidia und SpaceX investiert.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-30/war-vielleicht-ein-fehler-allianz-chef-oliver-baete-spricht-ueber-verpasste-tech-chancen-nvidia-turbulenzen-und-ki/"
+  },
+  {
+   "datum": "2026-12-30",
+   "rubrik": "bilanzen",
+   "titel": "BarmeniaGothaer droht Millionenbuße in Österreich",
+   "text": "Mehr als zwei Jahre nach der Fusion werfen österreichische Wettbewerbshüter den Versicherern laut Versicherungsmonitor einen Kartellverstoß vor. Eine Summe nennt der frei lesbare Teil nicht.",
+   "quelle": "Versicherungsmonitor",
+   "url": "https://versicherungsmonitor.de/2026/12/30/barmenia-gothaer-droht-millionengeldbusse-in-oesterreich/"
+  },
+  {
+   "datum": "2026-12-29",
+   "rubrik": "regulatorik",
+   "titel": "Studie: Gesetzliche Rente bringt nach 45 Beitragsjahren gut 3 Prozent Rendite",
+   "text": "Nach Berechnungen von IMK, WSI und HTW Berlin liegt die Rendite der gesetzlichen Rente nach 45 Beitragsjahren für Männer bei 3,1 bis gut 3,3 Prozent im Jahr, für Frauen bei knapp 3,6 bis 3,8 Prozent. Zwischen den Jahrgängen gibt es kaum Unterschiede.",
+   "quelle": "Cash",
+   "url": "https://www.cash-online.de/a/rente-nach-45-beitragsjahren-kaum-unterschiede-zwischen-den-jahrgaengen-734397/"
+  },
+  {
+   "datum": "2026-12-28",
+   "rubrik": "tarife",
+   "titel": "Alte Leipziger startet ALfonds-Plus mit 80-Prozent-Garantie",
+   "text": "Die neue Produktfamilie zum Altersvorsorgedepot hat drei Bausteine: ein Depot ohne Garantie, eine fondsgebundene Variante mit 80 Prozent Beitragsgarantie und ein Standarddepot zum Online-Abschluss. Vorstand Jürgen Bierbaum nennt die 80-Prozent-Garantie einen überzeugenden Kompromiss.",
+   "quelle": "Cash",
+   "url": "https://www.cash-online.de/a/alte-leiziger-die-80-prozentige-beitragsgarantie-ist-ein-ueberzeugender-kompromiss-734270/"
+  },
+  {
+   "datum": "2026-12-31",
+   "rubrik": "cyber",
+   "titel": "Einbruchsserie in Offenbach: Ammerländer verweigert Zahlung",
+   "text": "Nach acht Wohnungseinbrüchen haben laut Versicherungswirtschaft heute Allianz, Debeka und HUK-Coburg bei Nachbarn gezahlt. Die Ammerländer lehnt die Entschädigung eines Familienvaters ab, Streitpunkt sind fehlende Aufbruchspuren an der Wohnungstür.",
+   "quelle": "Versicherungswirtschaft heute",
+   "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-31/einbruchsserie-in-offenbach-allianz-debeka-und-huk-coburg-zahlen-nur-die-ammerlaender-blockt-ab/"
+  },
+  {
    "datum": "2026-12-18",
    "rubrik": "regulatorik",
    "titel": "Ab 1. Januar: Altersvorsorgedepot ersetzt Riester für Neuverträge",
@@ -51,7 +140,8 @@
    "titel": "Baupreisindex, Regional- und Typklassen: die Werte für 2027",
    "text": "Der Baupreisindex für die Wohngebäudeversicherung (Basis 1914) steigt von 22,636 auf 23,771, rund 5 Prozent. Bei den Kfz-Regionalklassen steigen 46 Bezirke mit rund 4,8 Millionen Fahrern auf, 63 Bezirke mit rund 5,2 Millionen ab. Bei den Haftpflicht-Typklassen steigen rund 7,4 Millionen Fahrer auf und 5,1 Millionen ab, für 71 Prozent bleibt alles gleich.",
    "quelle": "Cash",
-   "url": "https://www.cash-online.de/a/altersvorsorgedepot-statt-riester-was-sich-2027-fuer-versicherte-aendert-733752/"
+   "url": "https://www.cash-online.de/a/altersvorsorgedepot-statt-riester-was-sich-2027-fuer-versicherte-aendert-733752/",
+   "top": true
   },
   {
    "datum": "2026-12-29",
@@ -272,7 +362,8 @@
    "titel": "Vaudoise: Datendiebstahl mithilfe von KI-Agenten",
    "text": "Beim Schweizer Versicherer Vaudoise haben Kriminelle über eine angebundene Anwendung und mithilfe von KI-Agenten Kundendaten abgegriffen, entdeckt am 10. Dezember. Passwörter sind laut Vaudoise nicht betroffen.",
    "quelle": "Versicherungswirtschaft heute",
-   "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-23/ergo-wieder-online-signal-iduna-schaltet-ab-vaudoise-gehackt/"
+   "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-23/ergo-wieder-online-signal-iduna-schaltet-ab-vaudoise-gehackt/",
+   "top": true
   },
   {
    "datum": "2026-12-07",
