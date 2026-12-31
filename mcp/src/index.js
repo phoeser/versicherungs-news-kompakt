@@ -2,7 +2,7 @@
 // Liest die öffentliche Versicherer-Datenbank (daten/versicherer.json) und stellt sie
 // über MCP (Streamable HTTP, zustandslos, JSON-Antworten) unter /mcp bereit.
 
-const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.7.1' };
+const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.8.0' };
 const PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const SITE = 'https://versicherungs-news-kompakt.de';
 const CACHE_MS = 10 * 60 * 1000;
@@ -254,6 +254,7 @@ async function loadAVB(env) {
   acache = { at: Date.now(), data: await res.json() };
   return acache.data;
 }
+const INSTRUCTIONS_CHATGPT = INSTRUCTIONS + ' In dieser Fassung enthält der AVB-Check keine Kranken-, Pflege- oder sonstigen Gesundheitssparten; zu Kranken- und Pflegetarifen keine Vergleiche oder Empfehlungen geben.';
 const HINWEIS_A = 'VNK-Bedingungsscore (0–100) bewertet nur die Versicherungsbedingungen (AVB), nicht Preis, Service oder Finanzstärke; keine Beratung. "vorlaeufig" = noch nicht 90 % der gewichteten Kriterien erfasst, dann keine Klasse. Wert null = im Bedingungswerk noch nicht gefunden (nicht als "nicht versichert" ausgeben). pruefen = Zweitprüfung offen. Immer Bedingungsstand und Fundstelle nennen.';
 const TOOLS_A = [
   { name: 'vnk_avb_sparten', title: 'AVB-Check: Sparten und Methode',
@@ -317,8 +318,21 @@ const detailA = (t, s) => ({ ...kurzA(t, s), gesellschaft_id: t.gesellschaft, gr
   mindeststandard_verfehlt: t.bewertung.mindest_verfehlt, hinweis_tarif: t.hinweis || null, quelle: t.quelle,
   kriterien: s.kriterien.map(k => { const e = t.kriterien[k.id] || {}; return { id: k.id, gruppe: k.gruppe, frage: k.frage, regelung: wertA(k, e), punkte: t.bewertung.punkte[k.id], fundstelle: e.fundstelle || null, hinweis: e.hinweis || null, pruefen: Boolean(e.pruefen) }; }) });
 
-async function callToolA(name, args, env) {
-  const A = await loadAVB(env);
+// ChatGPT-Fassung (/chatgpt/mcp): ohne Gesundheitssparten. OpenAI lässt Vergleiche von
+// Krankenversicherungstarifen im Plugin-Verzeichnis (noch) nicht zu (Prüfung 31.12.2026).
+const GESUNDHEIT = new Set(['zahn', 'stationaer', 'ambulant', 'kranken', 'reise', 'pflege', 'ktg', 'dd']);
+let ohneG = null;
+function ohneGesundheit(A) {
+  if (ohneG?.src === A) return ohneG.data;
+  const sparten = A.sparten.filter(s => !GESUNDHEIT.has(s.id));
+  const anbieter = (A.anbieter || []).map(a => ({ ...a, sparten: a.sparten.filter(x => !GESUNDHEIT.has(x.sparte)) })).filter(a => a.sparten.length);
+  const data = { ...A, sparten, anbieter, hinweis_auswahl: 'In dieser Fassung ohne Kranken-, Pflege- und Gesundheitssparten; vollständig auf versicherungs-news-kompakt.de/avb/.' };
+  ohneG = { src: A, data };
+  return data;
+}
+
+async function callToolA(name, args, env, profil) {
+  const A0 = await loadAVB(env), A = profil === 'chatgpt' ? ohneGesundheit(A0) : A0;
   const lim = (d, max) => Math.min(Math.max(args.limit || d, 1), max);
   const sparteOderFehler = () => { const s = avbSparte(A, args.sparte); if (!s) return [null, { fehler: `Sparte "${args.sparte}" ist noch nicht im AVB-Check.`, sparten: A.sparten.map(x => ({ id: x.id, name: x.name })) }]; return [s, null]; };
   switch (name) {
@@ -555,9 +569,9 @@ async function callToolG(name, args, env) {
 }
 
 
-async function callTool(name, args, env) {
+async function callTool(name, args, env, profil) {
   if (TOOLS_G.some(t => t.name === name)) return callToolG(name, args, env);
-  if (TOOLS_A.some(t => t.name === name)) return callToolA(name, args, env);
+  if (TOOLS_A.some(t => t.name === name)) return callToolA(name, args, env, profil);
   const db = await loadData(env);
   switch (name) {
     case 'vnk_versicherer_suche': {
@@ -686,16 +700,16 @@ async function seitenaufruf(request, env, ctx) {
 const ok = (id, result) => ({ jsonrpc: '2.0', id, result });
 const err = (id, code, message) => ({ jsonrpc: '2.0', id, error: { code, message } });
 
-async function handle(msg, env, ctx) {
+async function handle(msg, env, ctx, profil) {
   if (!msg || msg.jsonrpc !== '2.0' || typeof msg.method !== 'string') return err(msg?.id ?? null, -32600, 'Invalid Request');
   const { id, method, params = {} } = msg;
   const isNotification = id === undefined;
   try {
     switch (method) {
       case 'initialize': {
-        zaehle(env, ctx, 'mcp_client', SAUBER(params.clientInfo?.name || 'unbekannt', 60));
+        zaehle(env, ctx, 'mcp_client', SAUBER((profil ? profil + ':' : '') + (params.clientInfo?.name || 'unbekannt'), 60));
         const v = PROTOCOLS.includes(params.protocolVersion) ? params.protocolVersion : PROTOCOLS[0];
-        return ok(id, { protocolVersion: v, capabilities: { tools: { listChanged: false } }, serverInfo: SERVER, instructions: INSTRUCTIONS });
+        return ok(id, { protocolVersion: v, capabilities: { tools: { listChanged: false } }, serverInfo: SERVER, instructions: profil === 'chatgpt' ? INSTRUCTIONS_CHATGPT : INSTRUCTIONS });
       }
       case 'ping': return ok(id, {});
       case 'tools/list': return ok(id, { tools: TOOLS });
@@ -703,7 +717,7 @@ async function handle(msg, env, ctx) {
         if (!TOOLS.some(t => t.name === params.name)) return err(id, -32602, `Unbekanntes Werkzeug: ${params.name}`);
         zaehle(env, ctx, 'mcp_tool', params.name);
         try {
-          const data = await callTool(params.name, params.arguments || {}, env);
+          const data = await callTool(params.name, params.arguments || {}, env, profil);
           return ok(id, { content: [{ type: 'text', text: JSON.stringify(data, null, 2) }], structuredContent: data, isError: Boolean(data.fehler) });
         } catch (e) {
           return ok(id, { content: [{ type: 'text', text: `Fehler: ${e.message}` }], isError: true });
@@ -745,16 +759,18 @@ export default {
       await seitenaufruf(request, env, ctx);
       return new Response(null, { status: 204, headers: CORS });
     }
-    if (pathname !== '/mcp') return json({ error: 'Not found' }, 404);
+    // /chatgpt/mcp = Fassung für das ChatGPT-Plugin (ohne Gesundheitssparten im AVB-Check).
+    const profil = pathname === '/chatgpt/mcp' ? 'chatgpt' : pathname === '/mcp' ? '' : null;
+    if (profil === null) return json({ error: 'Not found' }, 404);
     if (request.method === 'GET' || request.method === 'DELETE') return new Response(null, { status: 405, headers: { allow: 'POST, OPTIONS', ...CORS } });
     if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
     let body;
     try { body = await request.json(); } catch { return json(err(null, -32700, 'Parse error'), 400); }
     if (Array.isArray(body)) {
-      const out = (await Promise.all(body.map(m => handle(m, env, ctx)))).filter(Boolean);
+      const out = (await Promise.all(body.map(m => handle(m, env, ctx, profil)))).filter(Boolean);
       return out.length ? json(out) : new Response(null, { status: 202, headers: CORS });
     }
-    const res = await handle(body, env, ctx);
+    const res = await handle(body, env, ctx, profil);
     return res ? json(res) : new Response(null, { status: 202, headers: CORS });
   },
 };

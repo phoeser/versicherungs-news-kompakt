@@ -102,3 +102,8 @@ const a9 = await call('vnk_avb_anbieter', {});
 assert(a9.structuredContent.rangliste?.length > 5 && a9.structuredContent.rangliste[0].rang === 1, `AVB Anbieter-Score: ${a9.structuredContent.rangliste?.slice(0, 3).map(a => a.anbieter + ' ' + a.score).join(', ')}`);
 const a10 = await call('vnk_avb_anbieter', { anbieter: 'HUK' });
 assert(a10.structuredContent.name === 'HUK-COBURG' && a10.structuredContent.sparten.length >= 6, `AVB Anbieter HUK: ${a10.structuredContent.score}`);
+// ChatGPT-Fassung ohne Gesundheitssparten
+const cg = async (name, args) => (await (await worker.fetch(new Request('https://x/chatgpt/mcp', { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name, arguments: args } }) }), env)).json()).result;
+const cgs = (await cg('vnk_avb_sparten', {})).structuredContent.sparten.map(x => x.id);
+assert(!['zahn', 'stationaer', 'ambulant', 'kranken', 'reise', 'pflege', 'ktg', 'dd'].some(x => cgs.includes(x)) && cgs.includes('phv'), `ChatGPT: ${cgs.length} Sparten ohne Gesundheit`);
+assert((await cg('vnk_avb_rangliste', { sparte: 'zahn' })).isError === true, 'ChatGPT: Zahn-Rangliste gesperrt');
