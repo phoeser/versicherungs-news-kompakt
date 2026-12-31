@@ -77,6 +77,19 @@ const HINWEIS = 'Der VNK-Bedingungsscore bewertet nur die Versicherungsbedingung
 const BETA = 'Beta: Die Rubrik startet mit den ersten Tarifen. Tarife mit Klasse stehen vor den vorläufig bewerteten; deren Score zählt nur die schon erfassten Kriterien und kann sich noch ändern. Werte mit dem Zeichen ⚑ warten noch auf die Zweitprüfung, „noch offen“ heißt: im Bedingungswerk noch nicht gefunden.';
 
 const GEAENDERT = ladeAenderungen().reduce((M, a) => ((M[a.id] ??= []).push(a), M), {});
+// Prüfvermerk: wann gelesen, ob die wöchentliche Dokumenten-Wache das Dokument abrufen kann, ob der Versicherer gegengelesen hat.
+const WACHE = existsSync(ROOT + 'daten/avb/wache.json') ? lies('daten/avb/wache.json') : { dokumente: {} };
+const DOK = Object.values(WACHE.dokumente).reduce((M, d) => { for (const id of d.tarife) if (d.hash) M[id] = d; return M; }, {});
+const KORR = lies('daten/avb/korrekturen.json');
+const pruefvermerk = t => {
+  const d = DOK[t.id], k = KORR.korrekturen.filter(x => x.tarif === t.id).sort((a, b) => b.datum.localeCompare(a.datum));
+  const wache = !d ? 'Dieses Dokument können wir nicht automatisch überwachen. Neue Fassungen bemerken wir hier nur von Hand oder durch Hinweise.'
+    : `<span data-wache>${d.geaendert ? `Der Versicherer hat das Dokument geändert (bemerkt am ${datum(d.geaendert)}). Die Auswertung folgt am Monatsanfang.` : `Wöchentliche Kontrolle: Dokument unverändert, zuletzt am ${datum(WACHE.geprueft)}.`}</span>`;
+  return `<div class="scard avb-pv" id="pruefvermerk" data-tarif="${t.id}" data-score="${t.bewertung.score ?? ''}" data-stand="${esc(t.quelle.stand)}"><h2>Prüfvermerk</h2>
+<ul><li>Bedingungen gelesen am ${datum(t.quelle.abgerufen)}, Fassung ${datum(t.quelle.stand)}.</li><li>${wache}</li>${KORR.bestaetigt[t.id] ? `<li>Vom Versicherer gegengelesen am ${datum(KORR.bestaetigt[t.id])}.</li>` : ''}${k.length ? `<li>Zuletzt korrigiert am ${datum(k[0].datum)}, siehe <a href="../../korrektur/#protokoll">Protokoll</a>.</li>` : ''}</ul>
+<p class="bt-aktion"><a class="btn" href="../../vergleich/?t=${t.id}">Mit anderen Tarifen vergleichen</a> <button type="button" class="btn" data-merken aria-pressed="false" hidden>☆ Tarif merken</button> <a class="btn" href="../../korrektur/?t=${t.id}">Fehler melden</a></p></div>
+`;
+};
 const tarifSeite = (sp, kat, t, tarife = [], alle = []) => {
   const b = t.bewertung, g = GES[t.gesellschaft];
   const titel = `${t.anbieter} ${t.produkt} ${t.tarif}`;
@@ -170,13 +183,14 @@ ${b.mindest_verfehlt.length ? `<p><b>Mindeststandard verfehlt:</b> ${esc(b.minde
 <p class="meta">Versicherer: ${g ? `<a href="../../../versicherer/gesellschaft/${g.id}/">${esc(g.name)}</a>` : esc(t.anbieter)}${kennz.length ? ` · ${esc(kennz.join(' · '))} (nicht Teil des Scores)` : ''}</p>
 ${t.hinweis ? `<p class="meta">${esc(t.hinweis)}</p>` : ''}
 </div>
-${(GEAENDERT[t.id] || []).slice(0, 1).map(a => `<p class="note"><b>Neue Fassung:</b> Gegenüber der Fassung ${datum(a.alt.stand)} ${a.punkte.length === 1 ? 'hat sich eine Regelung' : `haben sich ${a.punkte.length} Regelungen`} geändert. <a href="../../aenderungen/#${a.id}-${a.neu.stand}">Vorher und jetzt vergleichen →</a></p>\n`).join('')}${profil}${stufenHtml}${tfaqHtml}<h2>Alle Kriterien</h2>
+${pruefvermerk(t)}${(GEAENDERT[t.id] || []).slice(0, 1).map(a => `<p class="note"><b>Neue Fassung:</b> Gegenüber der Fassung ${datum(a.alt.stand)} ${a.punkte.length === 1 ? 'hat sich eine Regelung' : `haben sich ${a.punkte.length} Regelungen`} geändert. <a href="../../aenderungen/#${a.id}-${a.neu.stand}">Vorher und jetzt vergleichen →</a></p>\n`).join('')}${profil}${stufenHtml}${tfaqHtml}<h2>Alle Kriterien</h2>
 <p class="meta">${esc(BETA)}</p>
 ${gruppenHtml}
 ${verwandt}
 <p class="meta vfoot">Quelle: <a href="${esc(t.quelle.url)}" rel="nofollow">${esc(t.quelle.dokument)}</a>, Bedingungsstand ${esc(t.quelle.stand)}, abgerufen ${esc(t.quelle.abgerufen)}. Fundstellen beziehen sich auf dieses Dokument. ${esc(HINWEIS)} <a href="../../#methode">Methode</a>${b.klasse ? ` · <a href="../../siegel/?t=${t.id}">Score-Siegel für die eigene Website</a>` : ''}</p>
 </main>
-${fuss(3)}</body></html>
+${fuss(3)}<script src="../../tarif.js" defer></script>
+</body></html>
 `;
 };
 
@@ -240,25 +254,54 @@ ${SORT_JS}
 `;
 };
 
-const vergleichSeite = (sp, kat) => kopf(`${kat.name}: Tarife vergleichen – AVB-Check – Versicherungs News Kompakt`, `Bis zu vier ${kat.name}-Tarife Punkt für Punkt nach ihren Versicherungsbedingungen vergleichen, mit Fundstellen.`, 3, `<link rel="canonical" href="${SITE}/avb/${sp}/vergleich/">\n`, 'avb') + `
-<main class="wrap">
+const vergleichSeite = (sp, kat) => kopf(`${kat.name}: Tarife vergleichen – AVB-Check – Versicherungs News Kompakt`, `Bis zu vier ${kat.name}-Tarife Punkt für Punkt nach ihren Versicherungsbedingungen vergleichen, mit Fundstellen und als PDF.`, 3, `<link rel="canonical" href="${SITE}/avb/${sp}/vergleich/">\n`, 'avb') + `
+<main class="wrap bt">
 <section class="vhero">
 <p class="meta crumbs"><a href="../../../">Start</a> › <a href="../../">AVB-Check</a> › <a href="../">${esc(kat.name)}</a> › Vergleich</p>
-<p class="kicker">AVB-Check · Beta</p>
+<p class="kicker">AVB-Check · Direktvergleich</p>
 <h1>${esc(kat.name)}: Tarife vergleichen</h1>
-<p class="lead">Wählen Sie bis zu vier Tarife. Grün heißt: Regelung nahe der besten im Markt, rot: deutlich schwächer oder nicht versichert.</p>
+<p class="lead bt-nodruck">Wählen Sie bis zu vier Tarife. Jede Zeile zeigt die Regelung und die Fundstelle in den Bedingungen. Den fertigen Vergleich können Sie als PDF sichern, zum Beispiel für die eigenen Unterlagen oder eine Beratungsdokumentation.</p>
 </section>
 <div data-avb="${sp}" data-base="../../../">
-<div class="scard avb-wahl" id="avb-wahl"></div>
-<p><label><input type="checkbox" id="avb-diff"> Nur Unterschiede zeigen</label></p>
+<div class="scard avb-wahl bt-nodruck" id="avb-wahl"></div>
+<div class="avb-vw bt-nodruck"><label><input type="checkbox" id="avb-diff"> Nur Unterschiede zeigen</label><label class="avb-vn">Vorgang oder Name (nur für das PDF)<input id="avb-vorgang" autocomplete="off" placeholder="z. B. Beratung Familie Muster"></label><button type="button" class="btn primary" id="avb-druck">Als PDF speichern oder drucken</button></div>
+<p class="meta bt-nodruck">Im Druckfenster als Ziel „Als PDF speichern“ wählen. Der eingetragene Name bleibt in Ihrem Browser.</p>
 <div id="avb-vergleich"><p class="meta">Vergleich wird geladen …</p></div>
 </div>
 <noscript><p>Für den Vergleich wird JavaScript benötigt. Alle Werte stehen auch auf den einzelnen Tarifseiten.</p></noscript>
-<p class="meta vfoot">${esc(HINWEIS)} <a href="../../#methode">Methode</a></p>
+<p class="bt-nodruck">Alten Vertrag gegen ein neues Angebot stellen? Dafür gibt es den <a href="../../berater/check/?sp=${sp}">Kunden-Check</a>.</p>
+<p class="meta vfoot">Grün: Regelung nahe der besten im Markt, gelb: mittel, rot: deutlich schwächer oder nicht versichert. ${esc(HINWEIS)} <a class="bt-nodruck" href="../../#methode">Methode</a></p>
 </main>
 ${fuss(3)}<script src="../../avb.js" defer></script>
 </body></html>
 `;
+
+// Einstieg in den Direktvergleich: Sparte und Tarife wählen, dann weiter zur Vergleichsseite der Sparte.
+const vergleichStart = daten => {
+  const D = daten.sparten.map(s => [s.id, s.name, s.tarife.map(t => [t.id, `${t.anbieter} ${t.tarif}`]).sort((a, b) => a[1].localeCompare(b[1], 'de'))]);
+  return kopf('Versicherungstarife direkt vergleichen, mit Fundstellen und als PDF – Versicherungs News Kompakt', `Zwei bis vier Tarife nebeneinander: jede Regelung aus den Versicherungsbedingungen mit Fundstelle, als PDF speicherbar. ${daten.kennzahlen.tarife} Tarife aus ${daten.sparten.length} Sparten, kostenlos.`, 2, `<link rel="canonical" href="${SITE}/avb/vergleich/">\n`, 'avb') + `
+<main class="wrap">
+<section class="vhero"><p class="meta crumbs"><a href="../../">Start</a> › <a href="../">AVB-Check</a> › Direktvergleich</p><p class="kicker">Kostenlos und ohne Anmeldung</p><h1>Tarife direkt vergleichen</h1>
+<p class="lead">Wählen Sie eine Sparte und zwei bis drei Tarife. Sie sehen jede Regelung nebeneinander, mit Fundstelle in den Bedingungen, und können den Vergleich als PDF speichern.</p></section>
+<form class="scard" id="dv"><div class="bt-felder"><label>Sparte<select id="dv-s"></select></label><label>Tarif 1<select class="dv-t"></select></label><label>Tarif 2<select class="dv-t"></select></label><label>Tarif 3 (freiwillig)<select class="dv-t"></select></label></div>
+<p class="bt-aktion"><button type="submit" class="btn primary">Vergleichen</button> <span class="meta" id="dv-o" role="status"></span></p></form>
+<noscript><p>Die Auswahl braucht JavaScript. Alle Werte stehen auch auf den <a href="../">Seiten der Sparten</a>.</p></noscript>
+<h2>Das steht im PDF</h2>
+<ul><li>Alle Kriterien der Sparte mit der Regelung jedes Tarifs, auf Wunsch nur die Unterschiede.</li><li>Zu jeder Regelung die Fundstelle, zum Beispiel Ziffer oder Seite im Bedingungswerk.</li><li>Die verwendeten Dokumente mit Fassung und dem Tag, an dem wir sie gelesen haben.</li><li>Datum des Ausdrucks und ein freies Feld für Vorgang oder Name.</li></ul>
+<p>Der Vergleich zeigt nur Bedingungen, keine Preise. Er ersetzt keine Beratung und keine eigene Prüfung der Originaldokumente.</p>
+<h2>Weitere Vergleiche</h2>
+<ul><li><a href="../berater/check/">Kunden-Check</a>: bestehender Tarif gegen bis zu zwei Angebote.</li><li><a href="../../alttarif-check/">Alttarif-Check</a>: alter Vertrag gegen heutige Tarife, ohne den Tarifnamen zu kennen.</li><li><a href="../beste-bedingungen-2027/">Beste Bedingungen 2027</a>: die ersten drei Plätze je Sparte.</li></ul>
+<p class="meta vfoot">${esc(HINWEIS)}</p>
+</main>
+${fuss(2)}<script>
+(()=>{const D=${JSON.stringify(D).replace(/</g, '\\u003c')},S=document.getElementById('dv-s'),T=[...document.querySelectorAll('.dv-t')],o=document.getElementById('dv-o'),O=(v,t)=>{const e=document.createElement('option');e.value=v;e.textContent=t;return e;};
+D.forEach((d,i)=>S.appendChild(O(i,d[1])));const fuell=()=>T.forEach(t=>t.replaceChildren(O('','Bitte wählen'),...D[S.value][2].map(x=>O(x[0],x[1]))));
+const w=new URLSearchParams(location.search).get('t'),i=w?D.findIndex(d=>d[2].some(t=>t[0]===w)):-1;if(i>=0)S.value=i;fuell();if(i>=0)T[0].value=w;S.addEventListener('change',fuell);
+document.getElementById('dv').addEventListener('submit',e=>{e.preventDefault();const L=[...new Set(T.map(t=>t.value).filter(Boolean))];if(L.length<2){o.textContent='Bitte mindestens zwei verschiedene Tarife wählen.';return;}location.href='../'+D[S.value][0]+'/vergleich/?t='+L.join(',');});})();
+</script>
+</body></html>
+`;
+};
 
 const startSeite = (daten) => {
   const kat0 = daten.sparten[0];
@@ -272,6 +315,8 @@ const startSeite = (daten) => {
 </section>
 <div class="vsp-grid">
 ${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Top 3: ${s.tarife.slice(0, 3).map(t => esc(`${t.anbieter} ${t.tarif} (${t.bewertung.score})`)).join(' · ')}</p></a>`).join('\n')}
+<a class="scard" href="vergleich/"><h2>Direktvergleich als PDF</h2><p>Zwei bis vier Tarife Punkt für Punkt nebeneinander, jede Regelung mit Fundstelle.</p></a>
+<a class="scard" href="beste-bedingungen-2027/"><h2>Beste Bedingungen 2027</h2><p>Die ersten drei Plätze je Sparte und was die Tarife von den meisten abhebt.</p></a>
 <a class="scard" href="klauseln/"><h2>Klausel-Finder</h2><p>Wer zahlt Fahrraddiebstahl, Marderschäden oder Schäden bei Demenz? ${klauselFragen().length} konkrete Fragen, beantwortet aus den Bedingungen.</p></a>
 <a class="scard" href="../alttarif-check/"><h2>Alttarif-Check</h2><p>Ist der Vertrag von 2015 noch gut? Einige Fragen beantworten und mit heutigen Tarifen vergleichen.</p></a>
 <a class="scard" href="einbauen/"><h2>Vergleich zum Einbauen</h2><p>Unsere Ranglisten kostenlos auf der eigenen Website zeigen, zum Beispiel als Makler.</p></a>
@@ -295,7 +340,7 @@ ${kat0.gruppen.map(g => `<tr><th scope="row">${esc(g.name)}</th><td class="num" 
 ${kat0.klassen.map((c, i, a) => `<tr><th scope="row"><span class="avb-kl ${KL_CSS[c.name]}">${esc(c.name)}</span></th><td data-l="Score">${i === 0 ? `ab ${c.ab}` : i === a.length - 1 ? `unter ${a[i - 1].ab}` : `${c.ab} bis ${a[i - 1].ab - 1}`}</td></tr>`).join('\n')}
 </tbody></table></div>
 <p>Erfüllt ein Tarif einen Mindeststandard seiner Sparte nicht (in der Privathaftpflicht etwa mindestens 10 Mio. € Deckungssumme und eine Forderungsausfalldeckung, in der Hausrat ein zumindest teilweiser Verzicht auf Kürzung bei grober Fahrlässigkeit), ist die Klasse höchstens „Solide“. Eine Klasse gibt es erst, wenn mindestens 90 % der gewichteten Kriterien erfasst sind; vorher heißt die Bewertung „vorläufig“. Annahmegrenzen wie Höchstsumme oder höchstes Eintrittsalter stehen meist nicht in den Bedingungen, sondern in den Annahmerichtlinien: Sie zählen in den Score, wenn sie bekannt sind, verhindern aber keine Klasse, wenn sie fehlen.</p>
-<p>Wir veröffentlichen keine Bedingungstexte, nur unsere Auswertung, kurze Fundstellen und den Link zum Dokument des Versicherers. Preise, Service und Finanzstärke fließen nicht ein; Solvenz- und Beschwerdequote stehen getrennt daneben. Fehler gefunden? Bitte über das <a href="../impressum/">Impressum</a> melden, Korrekturen erscheinen mit Datum.</p>
+<p>Wir veröffentlichen keine Bedingungstexte, nur unsere Auswertung, kurze Fundstellen und den Link zum Dokument des Versicherers. Preise, Service und Finanzstärke fließen nicht ein; Solvenz- und Beschwerdequote stehen getrennt daneben. Fehler gefunden? Bitte <a href="korrektur/">hier melden</a>, Korrekturen erscheinen mit Datum im Protokoll.</p>
 <p class="meta vfoot">${esc(HINWEIS)} Alle Daten als <a href="../daten/avb.json">JSON</a> (<a href="datenbank/#api">Doku</a>), Kriterien und Gewichte offen im <a href="https://github.com/phoeser/versicherungs-news-kompakt/tree/main/daten/avb">Repository</a>.</p>
 </main>
 ${fuss(1)}</body></html>
@@ -617,6 +662,8 @@ schreib('avb/datenbank/index.html', datenbankSeite(daten));
 schreib('avb/anbieter/index.html', anbieterSeite(daten));
 schreib('avb/index.html', startSeite(daten));
 console.log('Anbieter-Score:', daten.anbieter.filter(a => a.gewertet).map(a => `${a.rang}. ${a.name} ${a.score}/${a.klasse} (${a.sparten_gewertet})`).join(', '));
+schreib('avb/vergleich/index.html', vergleichStart(daten));
+schreib('avb/tarif.js', readFileSync(ROOT + 'tools/tarif-client.js', 'utf8'));
 schreib('avb/avb.js', readFileSync(ROOT + 'tools/avb-client.js', 'utf8'));
 schreib('daten/avb.json', JSON.stringify(daten));
 await import('./build-berater.mjs'); // Vertriebshilfen für Berater aus daten/avb.json
@@ -624,4 +671,6 @@ await import('./build-klauseln.mjs'); // Klausel-Finder und Score-Siegel aus dat
 await import('./build-einbau.mjs'); // Ranglisten für fremde Websites
 await import('./build-alttarif.mjs'); // Alttarif-Check aus daten/avb/alttarif.json
 await import('./build-schadenfall.mjs'); // Schadenfall-Check aus daten/avb.json
+await import('./build-auswertung.mjs'); // Beste Bedingungen <Jahr> aus daten/avb/auswertung-<jahr>.json
+await import('./build-korrektur.mjs'); // Korrekturweg und Protokoll aus daten/avb/korrekturen.json
 await import('./build-aenderungen.mjs'); // Änderungsmelder aus daten/avb/fassungen.json
