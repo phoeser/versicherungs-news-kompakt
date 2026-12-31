@@ -73,6 +73,7 @@
 .gk tbody th{font-weight:500;font-size:15px}
 .gl tbody th a{font-size:16px}
 @media (max-width:720px){
+.vtab td.num[data-l]:nth-of-type(n)::before{content:attr(data-l) " ";color:var(--mute)}
 .vtab.gtab td.num:nth-of-type(n)::before{content:attr(data-l) " ";color:var(--mute);display:block;font-size:12px}
 .gtab tr{grid-template-columns:repeat(2,minmax(0,1fr))}
 .gk thead{display:none}.gk tr{grid-template-columns:repeat(3,auto)}
@@ -160,7 +161,8 @@
 td.wahl b{display:block}td.wahl span{display:block;font-size:12px;color:var(--mute);white-space:nowrap}
 .avb-wahl{display:flex;flex-wrap:wrap;gap:12px}
 .avb-wahl label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mute)}
-.avb-wahl select{font:inherit;font-size:15px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-width:220px}
+.avb-wahl label{max-width:100%}
+.avb-wahl select{font:inherit;font-size:15px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-width:min(220px,100%);max-width:100%}
 .avb-vgl th span,.avb-vgl td span{display:block;font-size:12px;color:var(--mute);font-weight:400}
 .avb-vgl td small{display:block;font-size:11px;color:var(--mute);opacity:.8}
 .avb-vgl td{vertical-align:top;min-width:140px}
@@ -194,8 +196,28 @@ details.vtop .vtab-wrap{border:0;border-radius:0;background:none}
 .bt-kopf{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:14px}
 .bt-blatt{margin-top:20px}
 @media(max-width:720px){.bt-zwei{grid-template-columns:1fr}}
+/* Direktvergleich, Prüfvermerk, Beste Bedingungen, Korrekturweg */
+.avb-nurdruck{display:none}
+.avb-vw{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin:14px 0 4px}
+.avb-vw>label:first-child{align-self:center}
+.avb-vn{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mute);flex:1 1 240px;max-width:340px}
+.avb-vn input,#ko textarea,#bg select{font:inherit;font-size:16px;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:100%}
+#ko textarea{width:100%;box-sizing:border-box;margin-top:6px}
+#ko [hidden]{display:none}
+.avb-dok{padding-left:20px}.avb-dok li{margin:6px 0}.avb-url{overflow-wrap:anywhere;font-size:13px}
+.avb-pv h2{font-size:1.05rem;margin:0 0 6px}.avb-pv ul{margin:0;padding-left:20px}.avb-pv li{margin:3px 0}
+.bb-nav{display:flex;flex-wrap:wrap;gap:8px}
+.vsp-grid h2{overflow-wrap:break-word;hyphens:auto}
+#ko .bt-felder label{min-width:0}
+.bb-s{scroll-margin-top:80px;margin-top:34px}
+.bb-v ul{margin:0;padding-left:16px;font-size:14px}.bb-v li{margin:2px 0}
+#bg img{max-width:100%;height:auto}
 @media print{
   @page{size:A4;margin:14mm 12mm}
+  @page quer{size:A4 landscape;margin:12mm}
+  .avb-quer main{page:quer}
+  .avb-nurdruck{display:block}.avb-url{font-size:7.5pt}
+  .avb-dok li{break-inside:avoid}
   :root,:root[data-theme]{color-scheme:light;--bg:#fff;--bg2:#fff;--card:#fff;--card2:#f3f3f6;--ink:#111;--mute:#555;--line:#ccc}
   html,body{background:#fff!important;color:#111;font-size:9.5pt}
   main.bt{padding:0!important;max-width:none}

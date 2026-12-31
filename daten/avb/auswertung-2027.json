@@ -1,0 +1,2070 @@
+{
+ "jahr": 2027,
+ "stichtag": "2026-12-31",
+ "datenstand": "2026-12-25",
+ "min_tarife": 10,
+ "min_score": 65,
+ "korrekturen": [],
+ "sparten": [
+  {
+   "id": "phv",
+   "name": "Privathaftpflicht",
+   "tarife": 87,
+   "anbieter": 33,
+   "median": 80,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "vhv-phv-klassik-garant-exklusiv",
+     "anbieter": "VHV",
+     "tarif": "KLASSIK-GARANT mit EXKLUSIV",
+     "produkt": "Privat-Haftpflichtversicherung",
+     "score": 97,
+     "klasse": "Top",
+     "stand": "06/2026",
+     "zweitpruefung_offen": 0,
+     "vorn": [
+      {
+       "frage": "Pauschale Deckungssumme für Personen- und Sachschäden",
+       "wert": "50 Mio. €",
+       "anteil": 45
+      },
+      {
+       "frage": "Höchstbetrag für Schäden an gemieteten/geliehenen beweglichen Sachen",
+       "wert": "50 Mio. €",
+       "anteil": 26
+      },
+      {
+       "frage": "Besserstellung: Leistung nach den Bedingungen des Vorversicherers, falls dort besser",
+       "wert": "ja",
+       "anteil": 30
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "bayerische-phv-prestige-plus",
+     "anbieter": "die Bayerische",
+     "tarif": "Prestige Plus",
+     "produkt": "Private Haftpflichtversicherung",
+     "score": 96,
+     "klasse": "Top",
+     "stand": "2026-09",
+     "zweitpruefung_offen": 3,
+     "vorn": [
+      {
+       "frage": "Pauschale Deckungssumme für Personen- und Sachschäden",
+       "wert": "100 Mio. €",
+       "anteil": 45
+      },
+      {
+       "frage": "Höchstbetrag für Schäden an gemieteten/geliehenen beweglichen Sachen",
+       "wert": "100 Mio. €",
+       "anteil": 26
+      },
+      {
+       "frage": "Besserstellung: Leistung nach den Bedingungen des Vorversicherers, falls dort besser",
+       "wert": "ja",
+       "anteil": 30
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "hansemerkur-phv-premium-plus",
+     "anbieter": "HanseMerkur",
+     "tarif": "Premium plus",
+     "produkt": "Privat-Haftpflichtversicherung",
+     "score": 96,
+     "klasse": "Top",
+     "stand": "04/2025",
+     "zweitpruefung_offen": 0,
+     "vorn": [
+      {
+       "frage": "Pauschale Deckungssumme für Personen- und Sachschäden",
+       "wert": "50 Mio. €",
+       "anteil": 45
+      },
+      {
+       "frage": "Höchstbetrag für Schäden an gemieteten/geliehenen beweglichen Sachen",
+       "wert": "50 Mio. €",
+       "anteil": 26
+      },
+      {
+       "frage": "Besserstellung: Leistung nach den Bedingungen des Vorversicherers, falls dort besser",
+       "wert": "ja",
+       "anteil": 30
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 26,
+   "einstieg": [
+    {
+     "id": "wwk-phv",
+     "anbieter": "WWK",
+     "tarif": "Basis",
+     "produkt": "Privathaftpflichtversicherung",
+     "score": 78,
+     "klasse": "Gut",
+     "stand": "02/2022",
+     "zweitpruefung_offen": 2
+    }
+   ]
+  },
+  {
+   "id": "hausrat",
+   "name": "Hausrat",
+   "tarife": 70,
+   "anbieter": 26,
+   "median": 69,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "interlloyd-hausrat-infinitus",
+     "anbieter": "Interlloyd",
+     "tarif": "Infinitus",
+     "produkt": "Hausratversicherung",
+     "score": 93,
+     "klasse": "Top",
+     "stand": "2025-01",
+     "zweitpruefung_offen": 0,
+     "vorn": [
+      {
+       "frage": "Fahrraddiebstahl ohne Zusatzbaustein mitversichert (auch außerhalb der Wohnung)",
+       "wert": "ja",
+       "anteil": 17
+      },
+      {
+       "frage": "Entschädigungsgrenze für Fahrraddiebstahl, in % der Versicherungssumme",
+       "wert": "100 %",
+       "anteil": 7
+      },
+      {
+       "frage": "Entschädigungsgrenze für Wertsachen insgesamt, in % der Versicherungssumme",
+       "wert": "100 %",
+       "anteil": 34
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "gothaer-hausrat-premium",
+     "anbieter": "BarmeniaGothaer",
+     "tarif": "Premium",
+     "produkt": "Privat Kompakt Hausratversicherung",
+     "score": 86,
+     "klasse": "Stark",
+     "stand": "2026-06",
+     "zweitpruefung_offen": 0,
+     "vorn": [
+      {
+       "frage": "Fahrraddiebstahl ohne Zusatzbaustein mitversichert (auch außerhalb der Wohnung)",
+       "wert": "ja",
+       "anteil": 17
+      },
+      {
+       "frage": "Entschädigungsgrenze für Fahrraddiebstahl, in % der Versicherungssumme",
+       "wert": "100 %",
+       "anteil": 7
+      },
+      {
+       "frage": "Entschädigungsgrenze für Wertsachen insgesamt, in % der Versicherungssumme",
+       "wert": "100 %",
+       "anteil": 34
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "wuerttembergische-hausrat-premium",
+     "anbieter": "Württembergische",
+     "tarif": "PremiumSchutz",
+     "produkt": "Hausratversicherung",
+     "score": 86,
+     "klasse": "Stark",
+     "stand": "2025-03",
+     "zweitpruefung_offen": 0,
+     "vorn": [
+      {
+       "frage": "Fahrraddiebstahl ohne Zusatzbaustein mitversichert (auch außerhalb der Wohnung)",
+       "wert": "ja",
+       "anteil": 17
+      },
+      {
+       "frage": "Entschädigungsgrenze für Fahrraddiebstahl, in % der Versicherungssumme",
+       "wert": "100 %",
+       "anteil": 7
+      },
+      {
+       "frage": "Entschädigungsgrenze für Wertsachen insgesamt, in % der Versicherungssumme",
+       "wert": "100 %",
+       "anteil": 34
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 19,
+   "einstieg": [
+    {
+     "id": "interlloyd-hausrat-classic",
+     "anbieter": "Interlloyd",
+     "tarif": "Classic",
+     "produkt": "Hausratversicherung",
+     "score": 73,
+     "klasse": "Gut",
+     "stand": "2025-01",
+     "zweitpruefung_offen": 0
+    }
+   ]
+  },
+  {
+   "id": "wohngebaeude",
+   "name": "Wohngebäude",
+   "tarife": 53,
+   "anbieter": 20,
+   "median": 69,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "interlloyd-wohngebaeude-infinitus",
+     "anbieter": "Interlloyd",
+     "tarif": "Infinitus",
+     "produkt": "Wohngebäudeversicherung",
+     "score": 93,
+     "klasse": "Top",
+     "stand": "2025-02",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Mietausfall bzw. Mietwert bei unbewohnbarem Gebäude, Höchstdauer",
+       "wert": "36 Monate",
+       "anteil": 26
+      },
+      {
+       "frage": "Entschädigungsgrenze für Ableitungsrohre auf dem Grundstück",
+       "wert": "400.000 €",
+       "anteil": 13
+      },
+      {
+       "frage": "Bruchschäden an Ableitungsrohren auf dem Versicherungsgrundstück (außerhalb des Gebäudes)",
+       "wert": "ja",
+       "anteil": 42
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "interlloyd-wohngebaeude-eurosecure",
+     "anbieter": "Interlloyd",
+     "tarif": "Eurosecure Plus",
+     "produkt": "Wohngebäudeversicherung",
+     "score": 91,
+     "klasse": "Top",
+     "stand": "2025-02",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Mietausfall bzw. Mietwert bei unbewohnbarem Gebäude, Höchstdauer",
+       "wert": "36 Monate",
+       "anteil": 26
+      },
+      {
+       "frage": "Entschädigungsgrenze für Ableitungsrohre auf dem Grundstück",
+       "wert": "400.000 €",
+       "anteil": 13
+      },
+      {
+       "frage": "Bruchschäden an Ableitungsrohren auf dem Versicherungsgrundstück (außerhalb des Gebäudes)",
+       "wert": "ja",
+       "anteil": 42
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "universa-wohngebaeude-best",
+     "anbieter": "uniVersa",
+     "tarif": "best",
+     "produkt": "FLEXXhouse",
+     "score": 91,
+     "klasse": "Top",
+     "stand": "2026-08",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Mietausfall bzw. Mietwert bei unbewohnbarem Gebäude, Höchstdauer",
+       "wert": "36 Monate",
+       "anteil": 26
+      },
+      {
+       "frage": "Bruchschäden an Ableitungsrohren auf dem Versicherungsgrundstück (außerhalb des Gebäudes)",
+       "wert": "ja",
+       "anteil": 42
+      },
+      {
+       "frage": "Nebengebäude wie Garagen, Carports und Gartenhäuser ohne gesonderte Anmeldung mitversichert",
+       "wert": "ja",
+       "anteil": 43
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 17,
+   "einstieg": [
+    {
+     "id": "allianz-wohngebaeude-smart",
+     "anbieter": "Allianz",
+     "tarif": "Smart",
+     "produkt": "Wohngebäudeversicherung",
+     "score": 69,
+     "klasse": "Gut",
+     "stand": "2026-04",
+     "zweitpruefung_offen": 1
+    }
+   ]
+  },
+  {
+   "id": "unfall",
+   "name": "Unfall",
+   "tarife": 39,
+   "anbieter": 16,
+   "median": 67,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "alte-leipziger-unfall-comfort",
+     "anbieter": "Alte Leipziger",
+     "tarif": "comfort",
+     "produkt": "Unfallversicherung",
+     "score": 93,
+     "klasse": "Top",
+     "stand": "2024-10",
+     "zweitpruefung_offen": 0,
+     "vorn": [
+      {
+       "frage": "Abzug für Mitwirkung von Krankheiten oder Gebrechen erst ab einem Anteil von … % (100 = kein Abzug)",
+       "wert": "kein Abzug",
+       "anteil": 15
+      },
+      {
+       "frage": "Garantie, nicht schlechter als GDV-Musterbedingungen bzw. Mindeststandards des Arbeitskreises Beratungsprozesse",
+       "wert": "ja",
+       "anteil": 36
+      },
+      {
+       "frage": "Psychische Folgen eines Unfalls (z. B. posttraumatische Belastungsstörung) mitversichert",
+       "wert": "ja",
+       "anteil": 10
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "bayerische-unfall-prestige",
+     "anbieter": "die Bayerische",
+     "tarif": "Prestige",
+     "produkt": "Unfallversicherung",
+     "score": 90,
+     "klasse": "Top",
+     "stand": "2026-08",
+     "zweitpruefung_offen": 3,
+     "vorn": [
+      {
+       "frage": "Abzug für Mitwirkung von Krankheiten oder Gebrechen erst ab einem Anteil von … % (100 = kein Abzug)",
+       "wert": "kein Abzug",
+       "anteil": 15
+      },
+      {
+       "frage": "Frist, innerhalb der die Invalidität eingetreten sein muss",
+       "wert": "36 Monate",
+       "anteil": 3
+      },
+      {
+       "frage": "Gliedertaxe: Invaliditätsgrad bei Verlust einer Hand im Handgelenk",
+       "wert": "90 %",
+       "anteil": 35
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "interlloyd-unfall-infinitus",
+     "anbieter": "Interlloyd",
+     "tarif": "Infinitus",
+     "produkt": "Unfallversicherung",
+     "score": 85,
+     "klasse": "Stark",
+     "stand": "2025",
+     "zweitpruefung_offen": 0,
+     "vorn": [
+      {
+       "frage": "Abzug für Mitwirkung von Krankheiten oder Gebrechen erst ab einem Anteil von … % (100 = kein Abzug)",
+       "wert": "kein Abzug",
+       "anteil": 15
+      },
+      {
+       "frage": "Gliedertaxe: Invaliditätsgrad bei Verlust einer Hand im Handgelenk",
+       "wert": "75 %",
+       "anteil": 35
+      },
+      {
+       "frage": "Garantie, nicht schlechter als GDV-Musterbedingungen bzw. Mindeststandards des Arbeitskreises Beratungsprozesse",
+       "wert": "ja",
+       "anteil": 36
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 13,
+   "einstieg": [
+    {
+     "id": "interlloyd-unfall-protect-plus",
+     "anbieter": "Interlloyd",
+     "tarif": "Protect Plus",
+     "produkt": "Unfallversicherung",
+     "score": 67,
+     "klasse": "Gut",
+     "stand": "2025",
+     "zweitpruefung_offen": 1
+    }
+   ]
+  },
+  {
+   "id": "rechtsschutz",
+   "name": "Rechtsschutz",
+   "tarife": 21,
+   "anbieter": 12,
+   "median": 80,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "arag-rechtsschutz-premium",
+     "anbieter": "ARAG",
+     "tarif": "Premium",
+     "produkt": "Privat-, Berufs- und Verkehrs-Rechtsschutz",
+     "score": 93,
+     "klasse": "Top",
+     "stand": "2026-03",
+     "zweitpruefung_offen": 4,
+     "vorn": [
+      {
+       "frage": "Selbstbeteiligung je Rechtsschutzfall im Standard (0 = ohne SB wählbar)",
+       "wert": "ohne SB wählbar",
+       "anteil": 36
+      },
+      {
+       "frage": "Streit rund um Bau oder Kauf des selbst genutzten Eigenheims nicht vollständig ausgeschlossen",
+       "wert": "ja",
+       "anteil": 14
+      },
+      {
+       "frage": "Versicherungssumme für Fälle im außereuropäischen Ausland",
+       "wert": "unbegrenzt",
+       "anteil": 33
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "wgv-rechtsschutz-optimal",
+     "anbieter": "WGV",
+     "tarif": "OPTIMAL",
+     "produkt": "Privat-, Berufs- und Verkehrs-Rechtsschutz",
+     "score": 91,
+     "klasse": "Top",
+     "stand": "2026",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Streit rund um Bau oder Kauf des selbst genutzten Eigenheims nicht vollständig ausgeschlossen",
+       "wert": "ja",
+       "anteil": 14
+      },
+      {
+       "frage": "Streit aus Kapitalanlagen nicht vollständig ausgeschlossen",
+       "wert": "ja",
+       "anteil": 43
+      },
+      {
+       "frage": "Spezial-Straf-Rechtsschutz bei Vorwurf eines Vorsatzdelikts (Kostenerstattung nach Freispruch nicht nur Fahrlässigkeit)",
+       "wert": "ja",
+       "anteil": 47
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "arag-rechtsschutz-komfort",
+     "anbieter": "ARAG",
+     "tarif": "Komfort",
+     "produkt": "Privat-, Berufs- und Verkehrs-Rechtsschutz",
+     "score": 87,
+     "klasse": "Stark",
+     "stand": "2026-03",
+     "zweitpruefung_offen": 4,
+     "vorn": [
+      {
+       "frage": "Selbstbeteiligung je Rechtsschutzfall im Standard (0 = ohne SB wählbar)",
+       "wert": "ohne SB wählbar",
+       "anteil": 36
+      },
+      {
+       "frage": "Versicherungssumme für Fälle im außereuropäischen Ausland",
+       "wert": "unbegrenzt",
+       "anteil": 33
+      },
+      {
+       "frage": "Streit aus Kapitalanlagen nicht vollständig ausgeschlossen",
+       "wert": "ja",
+       "anteil": 43
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "bgv-rechtsschutz-exklusiv",
+     "anbieter": "BGV",
+     "tarif": "Exklusiv",
+     "produkt": "Rechtsschutzversicherung",
+     "score": 87,
+     "klasse": "Stark",
+     "stand": "2024",
+     "zweitpruefung_offen": 0,
+     "vorn": [
+      {
+       "frage": "Streit rund um Bau oder Kauf des selbst genutzten Eigenheims nicht vollständig ausgeschlossen",
+       "wert": "ja",
+       "anteil": 14
+      },
+      {
+       "frage": "Streit aus Kapitalanlagen nicht vollständig ausgeschlossen",
+       "wert": "ja",
+       "anteil": 43
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 4,
+   "einstieg": [
+    {
+     "id": "arag-rechtsschutz-kompakt",
+     "anbieter": "ARAG",
+     "tarif": "Kompakt",
+     "produkt": "Privat-, Berufs- und Verkehrs-Rechtsschutz",
+     "score": 83,
+     "klasse": "Stark",
+     "stand": "2026-03",
+     "zweitpruefung_offen": 4
+    }
+   ]
+  },
+  {
+   "id": "tierhalter",
+   "name": "Tierhalter-Haftpflicht",
+   "tarife": 21,
+   "anbieter": 12,
+   "median": 73,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "uelzener-tierhalter-hund",
+     "anbieter": "Uelzener",
+     "tarif": "Hundehalter-Haftpflicht",
+     "produkt": "Hundehalter-Haftpflicht",
+     "score": 93,
+     "klasse": "Top",
+     "stand": "2026-02",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Pauschale Deckungssumme für Personen- und Sachschäden (Mio. €)",
+       "wert": "50 Mio. €",
+       "anteil": 43
+      },
+      {
+       "frage": "Listenhunde bzw. als gefährlich eingestufte Rassen grundsätzlich versicherbar",
+       "wert": "ja",
+       "anteil": 10
+      },
+      {
+       "frage": "Weitere Hunde ohne Mehrbeitrag oder mit Rabatt mitversicherbar",
+       "wert": "ja",
+       "anteil": 19
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "ruv-tierhalter-premium",
+     "anbieter": "R+V",
+     "tarif": "premium",
+     "produkt": "Hundehaftpflicht",
+     "score": 85,
+     "klasse": "Stark",
+     "stand": "2026-07",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Pauschale Deckungssumme für Personen- und Sachschäden (Mio. €)",
+       "wert": "100 Mio. €",
+       "anteil": 43
+      },
+      {
+       "frage": "Kosten für die Heilbehandlung fremder Tiere über deren Wert hinaus",
+       "wert": "ja",
+       "anteil": 5
+      },
+      {
+       "frage": "Schäden an mitversicherten Personen bzw. Angehörigen nicht vollständig ausgeschlossen",
+       "wert": "ja",
+       "anteil": 33
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "hansemerkur-tierhalter-premium-plus",
+     "anbieter": "HanseMerkur",
+     "tarif": "Premium plus",
+     "produkt": "Hundehalter-Haftpflicht",
+     "score": 82,
+     "klasse": "Stark",
+     "stand": "2024-10",
+     "zweitpruefung_offen": 5,
+     "vorn": [
+      {
+       "frage": "Pauschale Deckungssumme für Personen- und Sachschäden (Mio. €)",
+       "wert": "50 Mio. €",
+       "anteil": 43
+      },
+      {
+       "frage": "Weitere Hunde ohne Mehrbeitrag oder mit Rabatt mitversicherbar",
+       "wert": "ja",
+       "anteil": 19
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 4,
+   "einstieg": [
+    {
+     "id": "allianz-tierhalter-smart",
+     "anbieter": "Allianz",
+     "tarif": "Smart",
+     "produkt": "Tierhalter-Haftpflicht",
+     "score": 67,
+     "klasse": "Gut",
+     "stand": "2023-12",
+     "zweitpruefung_offen": 1
+    }
+   ]
+  },
+  {
+   "id": "kfz",
+   "name": "Kfz",
+   "tarife": 28,
+   "anbieter": 11,
+   "median": 66,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "lvm-kfz-autoplus",
+     "anbieter": "LVM",
+     "tarif": "Kasko mit AutoPlus",
+     "produkt": "Kfz-Versicherung",
+     "score": 82,
+     "klasse": "Stark",
+     "stand": "2026-11",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Neupreisentschädigung bei Totalschaden/Diebstahl eines Neuwagens (Monate nach Erstzulassung)",
+       "wert": "36 Monate",
+       "anteil": 25
+      },
+      {
+       "frage": "E-Auto: Akku-Schäden auch durch Bedienfehler, Tierbiss und Kurzschluss (Allgefahrendeckung)",
+       "wert": "ja",
+       "anteil": 50
+      },
+      {
+       "frage": "Schutzbrief (Pannen- und Unfallhilfe) im Tarif enthalten",
+       "wert": "ja",
+       "anteil": 4
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "adac-kfz-premium",
+     "anbieter": "ADAC",
+     "tarif": "Premium",
+     "produkt": "Autoversicherung",
+     "score": 79,
+     "klasse": "Gut",
+     "stand": "2026-09",
+     "zweitpruefung_offen": 2,
+     "vorn": [
+      {
+       "frage": "Neupreisentschädigung bei Totalschaden/Diebstahl eines Neuwagens (Monate nach Erstzulassung)",
+       "wert": "36 Monate",
+       "anteil": 25
+      },
+      {
+       "frage": "Kaufpreisentschädigung für Gebrauchtwagen (Monate nach Kauf)",
+       "wert": "36 Monate",
+       "anteil": 14
+      },
+      {
+       "frage": "E-Auto: Akku-Schäden auch durch Bedienfehler, Tierbiss und Kurzschluss (Allgefahrendeckung)",
+       "wert": "ja",
+       "anteil": 50
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "cosmosdirekt-kfz-comfort",
+     "anbieter": "CosmosDirekt",
+     "tarif": "Comfort",
+     "produkt": "Autoversicherung",
+     "score": 77,
+     "klasse": "Gut",
+     "stand": "2026",
+     "zweitpruefung_offen": 0,
+     "vorn": [
+      {
+       "frage": "Auslandsschadenschutz: Regulierung nach deutschem Recht bei unverschuldetem Unfall im Ausland",
+       "wert": "ja",
+       "anteil": 14
+      },
+      {
+       "frage": "E-Auto: Akku-Schäden auch durch Bedienfehler, Tierbiss und Kurzschluss (Allgefahrendeckung)",
+       "wert": "ja",
+       "anteil": 50
+      },
+      {
+       "frage": "Kosten für Schlossaustausch nach Verlust oder Diebstahl des Schlüssels",
+       "wert": "ja",
+       "anteil": 36
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "verti-kfz-premium",
+     "anbieter": "Verti",
+     "tarif": "Premium",
+     "produkt": "Autoversicherung",
+     "score": 77,
+     "klasse": "Gut",
+     "stand": "2024-09",
+     "zweitpruefung_offen": 2,
+     "vorn": [
+      {
+       "frage": "Neupreisentschädigung bei Totalschaden/Diebstahl eines Neuwagens (Monate nach Erstzulassung)",
+       "wert": "36 Monate",
+       "anteil": 25
+      },
+      {
+       "frage": "Auslandsschadenschutz: Regulierung nach deutschem Recht bei unverschuldetem Unfall im Ausland",
+       "wert": "ja",
+       "anteil": 14
+      },
+      {
+       "frage": "Kaufpreisentschädigung für Gebrauchtwagen (Monate nach Kauf)",
+       "wert": "36 Monate",
+       "anteil": 14
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "wuerttembergische-kfz-premium",
+     "anbieter": "Württembergische",
+     "tarif": "PremiumSchutz",
+     "produkt": "Kfz-Versicherung",
+     "score": 77,
+     "klasse": "Gut",
+     "stand": "2025-06",
+     "zweitpruefung_offen": 2,
+     "vorn": [
+      {
+       "frage": "Auslandsschadenschutz: Regulierung nach deutschem Recht bei unverschuldetem Unfall im Ausland",
+       "wert": "ja",
+       "anteil": 14
+      },
+      {
+       "frage": "E-Auto: Akku-Schäden auch durch Bedienfehler, Tierbiss und Kurzschluss (Allgefahrendeckung)",
+       "wert": "ja",
+       "anteil": 50
+      },
+      {
+       "frage": "Künftige beitragsfreie Leistungsverbesserungen gelten automatisch (Innovationsklausel)",
+       "wert": "ja",
+       "anteil": 46
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 10,
+   "einstieg": [
+    {
+     "id": "lvm-kfz",
+     "anbieter": "LVM",
+     "tarif": "Kasko",
+     "produkt": "Kfz-Versicherung",
+     "score": 73,
+     "klasse": "Gut",
+     "stand": "2026-11",
+     "zweitpruefung_offen": 2
+    }
+   ]
+  },
+  {
+   "id": "sterbegeld",
+   "name": "Sterbegeld",
+   "tarife": 11,
+   "anbieter": 9,
+   "median": 63,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "allianz-sterbegeld-bestattungsschutzbrief",
+     "anbieter": "Allianz",
+     "tarif": "BestattungsSchutzbrief",
+     "produkt": "BestattungsSchutzbrief",
+     "score": 80,
+     "klasse": "Stark",
+     "stand": "2026-12",
+     "zweitpruefung_offen": 2,
+     "vorn": [
+      {
+       "frage": "Bestattungsvorsorge-Service (Hinterlegung von Wünschen, Bestatter-Netzwerk, Assistance) enthalten",
+       "wert": "ja",
+       "anteil": 9
+      },
+      {
+       "frage": "Doppelte Leistung bei Unfalltod im Tarif enthalten",
+       "wert": "ja",
+       "anteil": 18
+      },
+      {
+       "frage": "Überführung/Rückholung aus dem Ausland mitversichert oder als Service enthalten",
+       "wert": "ja",
+       "anteil": 36
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "hannoversche-sterbegeld-exklusiv",
+     "anbieter": "Hannoversche",
+     "tarif": "L 6-Exklusiv",
+     "produkt": "Sterbegeldversicherung",
+     "score": 70,
+     "klasse": "Gut",
+     "stand": "2024-03",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Vorgezogene Auszahlung oder Beitragsbefreiung bei Pflegebedürftigkeit bzw. schwerer Krankheit",
+       "wert": "ja",
+       "anteil": 9
+      },
+      {
+       "frage": "Überführung/Rückholung aus dem Ausland mitversichert oder als Service enthalten",
+       "wert": "ja",
+       "anteil": 36
+      },
+      {
+       "frage": "Erhöhung der Summe (z. B. Dynamik) ohne erneute Gesundheitsprüfung",
+       "wert": "ja",
+       "anteil": 36
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "cosmosdirekt-sterbegeld",
+     "anbieter": "CosmosDirekt",
+     "tarif": "CRS.85",
+     "produkt": "Sterbegeldversicherung",
+     "score": 66,
+     "klasse": "Gut",
+     "stand": "2022-11",
+     "zweitpruefung_offen": 2,
+     "vorn": [
+      {
+       "frage": "Terroranschläge und ABC-Ereignisse nicht oder nur eingeschränkt ausgeschlossen",
+       "wert": "ja",
+       "anteil": 36
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "hannoversche-sterbegeld-plus",
+     "anbieter": "Hannoversche",
+     "tarif": "L 6-Plus",
+     "produkt": "Sterbegeldversicherung",
+     "score": 66,
+     "klasse": "Gut",
+     "stand": "2024-03",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Überführung/Rückholung aus dem Ausland mitversichert oder als Service enthalten",
+       "wert": "ja",
+       "anteil": 36
+      },
+      {
+       "frage": "Erhöhung der Summe (z. B. Dynamik) ohne erneute Gesundheitsprüfung",
+       "wert": "ja",
+       "anteil": 36
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 1,
+   "einstieg": []
+  },
+  {
+   "id": "risikoleben",
+   "name": "Risikoleben",
+   "tarife": 16,
+   "anbieter": 8,
+   "median": 65,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "hannoversche-risikoleben-plus",
+     "anbieter": "Hannoversche",
+     "tarif": "Plus",
+     "produkt": "Risikolebensversicherung",
+     "score": 79,
+     "klasse": "Gut",
+     "stand": "2023-09",
+     "zweitpruefung_offen": 2,
+     "vorn": [
+      {
+       "frage": "Zugesagte Auszahlungsfrist oder Verzicht auf Unterlagen (z. B. Erbschein)",
+       "wert": "ja",
+       "anteil": 40
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "gothaer-risikoleben-premium",
+     "anbieter": "BarmeniaGothaer",
+     "tarif": "Premium",
+     "produkt": "Gothaer Risikolebensversicherung",
+     "score": 74,
+     "klasse": "Gut",
+     "stand": "2024-12",
+     "zweitpruefung_offen": 3,
+     "vorn": [
+      {
+       "frage": "Kein Leistungsabzug bei späteren riskanten Hobbys, Berufswechsel oder Rauchbeginn",
+       "wert": "ja",
+       "anteil": 38
+      },
+      {
+       "frage": "Umtauschrecht in eine kapitalbildende oder Renten-Versicherung ohne Gesundheitsprüfung",
+       "wert": "ja",
+       "anteil": 31
+      },
+      {
+       "frage": "Längste wählbare Laufzeit",
+       "wert": "50 Jahre",
+       "anteil": 38
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "huk-risikoleben-premium",
+     "anbieter": "HUK-COBURG",
+     "tarif": "Premium",
+     "produkt": "Risikolebensversicherung",
+     "score": 74,
+     "klasse": "Gut",
+     "stand": "2024-01",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Höchste Erhöhung je Ereignis ohne Gesundheitsprüfung",
+       "wert": "100.000 €",
+       "anteil": 31
+      },
+      {
+       "frage": "Kein Leistungsabzug bei späteren riskanten Hobbys, Berufswechsel oder Rauchbeginn",
+       "wert": "ja",
+       "anteil": 38
+      },
+      {
+       "frage": "Längste wählbare Laufzeit",
+       "wert": "50 Jahre",
+       "anteil": 38
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "huk-risikoleben-premiumplus",
+     "anbieter": "HUK-COBURG",
+     "tarif": "Premium Plus",
+     "produkt": "Risikolebensversicherung",
+     "score": 74,
+     "klasse": "Gut",
+     "stand": "2024-01",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Höchste Erhöhung je Ereignis ohne Gesundheitsprüfung",
+       "wert": "100.000 €",
+       "anteil": 31
+      },
+      {
+       "frage": "Kein Leistungsabzug bei späteren riskanten Hobbys, Berufswechsel oder Rauchbeginn",
+       "wert": "ja",
+       "anteil": 38
+      },
+      {
+       "frage": "Längste wählbare Laufzeit",
+       "wert": "50 Jahre",
+       "anteil": 38
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 5,
+   "einstieg": [
+    {
+     "id": "hannoversche-risikoleben-basis",
+     "anbieter": "Hannoversche",
+     "tarif": "Basis",
+     "produkt": "Risikolebensversicherung",
+     "score": 66,
+     "klasse": "Gut",
+     "stand": "2023-09",
+     "zweitpruefung_offen": 2
+    }
+   ]
+  },
+  {
+   "id": "bu",
+   "name": "Berufsunfähigkeit",
+   "tarife": 18,
+   "anbieter": 12,
+   "median": 85,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "alteleipziger-bu-bv10",
+     "anbieter": "Alte Leipziger",
+     "tarif": "BV10",
+     "produkt": "Berufsunfähigkeitsversicherung",
+     "score": 91,
+     "klasse": "Top",
+     "stand": "2026-01",
+     "zweitpruefung_offen": 2,
+     "vorn": []
+    },
+    {
+     "platz": 2,
+     "id": "interrisk-bu-xxl",
+     "anbieter": "InterRisk",
+     "tarif": "XXL",
+     "produkt": "Berufsunfähigkeitsversicherung",
+     "score": 90,
+     "klasse": "Top",
+     "stand": "2026-12",
+     "zweitpruefung_offen": 0,
+     "vorn": [
+      {
+       "frage": "Frist für Rücktritt/Anfechtung wegen Anzeigepflichtverletzung (Jahre, ohne Vorsatz)",
+       "wert": "3 Jahre",
+       "anteil": 6
+      },
+      {
+       "frage": "Höchste Rentenerhöhung je Ereignis ohne Gesundheitsprüfung (€ monatlich)",
+       "wert": "1.500 €",
+       "anteil": 8
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "universa-bu-premium",
+     "anbieter": "uniVersa",
+     "tarif": "Premium SBU 25",
+     "produkt": "Premium SBU",
+     "score": 90,
+     "klasse": "Top",
+     "stand": "2025-01",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Nachprüfung: neu erworbene Kenntnisse führen nicht zur Verweisung bzw. Lebensstellung bleibt geschützt",
+       "wert": "ja",
+       "anteil": 28
+      },
+      {
+       "frage": "Verzicht auf Umorganisation bei Selbstständigen bis zu dieser Mitarbeiterzahl",
+       "wert": "11 Mitarbeiter",
+       "anteil": 39
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 2,
+   "einstieg": []
+  },
+  {
+   "id": "zahn",
+   "name": "Zahnzusatz",
+   "tarife": 36,
+   "anbieter": 17,
+   "median": 79,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "arag-zahn-dent100",
+     "anbieter": "ARAG",
+     "tarif": "Dent100",
+     "produkt": "Zahn-Zusatzversicherung",
+     "score": 90,
+     "klasse": "Top",
+     "stand": "2026-04",
+     "zweitpruefung_offen": 5,
+     "vorn": [
+      {
+       "frage": "Erstattung Zahnreinigung pro Jahr (€; 999 = unbegrenzt)",
+       "wert": "200 €",
+       "anteil": 31
+      },
+      {
+       "frage": "Kalkulation mit Alterungsrückstellungen bzw. keine Beitragssprünge nach Altersstufen",
+       "wert": "ja",
+       "anteil": 31
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "arag-zahn-dent90plus",
+     "anbieter": "ARAG",
+     "tarif": "Dent90+",
+     "produkt": "Zahn-Zusatzversicherung",
+     "score": 87,
+     "klasse": "Stark",
+     "stand": "2026-04",
+     "zweitpruefung_offen": 5,
+     "vorn": [
+      {
+       "frage": "Kalkulation mit Alterungsrückstellungen bzw. keine Beitragssprünge nach Altersstufen",
+       "wert": "ja",
+       "anteil": 31
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "sdk-zahn-zp1",
+     "anbieter": "SDK",
+     "tarif": "ZP1",
+     "produkt": "Zahn-Zusatzversicherung ZP",
+     "score": 87,
+     "klasse": "Stark",
+     "stand": "2022-01",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Erstattung Zahnersatz inkl. GKV-Festzuschuss (% der Rechnung)",
+       "wert": "100 %",
+       "anteil": 28
+      },
+      {
+       "frage": "Erstattung Zahnreinigung pro Jahr (€; 999 = unbegrenzt)",
+       "wert": "200 €",
+       "anteil": 31
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "wuerttembergische-zahn-zz100",
+     "anbieter": "Württembergische",
+     "tarif": "Zahnersatz100 + Zahnbehandlung",
+     "produkt": "Zahn-Zusatzversicherung",
+     "score": 87,
+     "klasse": "Stark",
+     "stand": "2022-03",
+     "zweitpruefung_offen": 3,
+     "vorn": [
+      {
+       "frage": "Erstattung Zahnersatz inkl. GKV-Festzuschuss (% der Rechnung)",
+       "wert": "100 %",
+       "anteil": 28
+      },
+      {
+       "frage": "Erstattung über den Regelhöchstsatz der GOZ hinaus (bis 3,5-fach bzw. darüber)",
+       "wert": "ja",
+       "anteil": 17
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 9,
+   "einstieg": [
+    {
+     "id": "universa-zahn-unident-top-75",
+     "anbieter": "uniVersa",
+     "tarif": "uni-dent|Top 75",
+     "produkt": "uni-dent|Top",
+     "score": 77,
+     "klasse": "Gut",
+     "stand": "2026-01",
+     "zweitpruefung_offen": 1
+    }
+   ]
+  },
+  {
+   "id": "stationaer",
+   "name": "Krankenhauszusatz",
+   "tarife": 13,
+   "anbieter": 9,
+   "median": 75,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "envivas-stationaer-klinikflex-max",
+     "anbieter": "Envivas",
+     "tarif": "KlinikFlex.MAX",
+     "produkt": "KlinikFlex",
+     "score": 91,
+     "klasse": "Top",
+     "stand": "2024-04",
+     "zweitpruefung_offen": 0,
+     "vorn": [
+      {
+       "frage": "Leistung auch in reinen Privatkliniken (ohne Kassenzulassung)",
+       "wert": "ja",
+       "anteil": 18
+      },
+      {
+       "frage": "Kalkulation mit Alterungsrückstellungen (Beitrag steigt nicht mit dem Alter)",
+       "wert": "ja",
+       "anteil": 50
+      },
+      {
+       "frage": "Option auf Wechsel in die private Vollversicherung bzw. Höherversicherung ohne Gesundheitsprüfung",
+       "wert": "ja",
+       "anteil": 46
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "continentale-stationaer-sg1",
+     "anbieter": "Continentale",
+     "tarif": "SG1",
+     "produkt": "Wahlleistungen stationär",
+     "score": 82,
+     "klasse": "Stark",
+     "stand": "2026-11",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Kalkulation mit Alterungsrückstellungen (Beitrag steigt nicht mit dem Alter)",
+       "wert": "ja",
+       "anteil": 50
+      },
+      {
+       "frage": "Leistung auch, wenn die GKV nicht vorleistet (z. B. Privatklinik)",
+       "wert": "ja",
+       "anteil": 38
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "barmenia-stationaer-mehr-komfort-1bett",
+     "anbieter": "Barmenia",
+     "tarif": "Mehr Komfort 1-Bett",
+     "produkt": "Mehr Komfort",
+     "score": 80,
+     "klasse": "Stark",
+     "stand": "2023-01",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Wartezeit für Krankenhausleistungen (Monate; 0 = keine)",
+       "wert": "keine",
+       "anteil": 23
+      },
+      {
+       "frage": "Leistung auch, wenn die GKV nicht vorleistet (z. B. Privatklinik)",
+       "wert": "ja",
+       "anteil": 38
+      },
+      {
+       "frage": "Option auf Wechsel in die private Vollversicherung bzw. Höherversicherung ohne Gesundheitsprüfung",
+       "wert": "ja",
+       "anteil": 46
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "envivas-stationaer-klinikflex-m",
+     "anbieter": "Envivas",
+     "tarif": "KlinikFlex.M",
+     "produkt": "KlinikFlex",
+     "score": 80,
+     "klasse": "Stark",
+     "stand": "2024-04",
+     "zweitpruefung_offen": 0,
+     "vorn": [
+      {
+       "frage": "Kalkulation mit Alterungsrückstellungen (Beitrag steigt nicht mit dem Alter)",
+       "wert": "ja",
+       "anteil": 50
+      },
+      {
+       "frage": "Option auf Wechsel in die private Vollversicherung bzw. Höherversicherung ohne Gesundheitsprüfung",
+       "wert": "ja",
+       "anteil": 46
+      },
+      {
+       "frage": "Direktabrechnung mit dem Krankenhaus (Klinikkarte)",
+       "wert": "ja",
+       "anteil": 18
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 0,
+   "einstieg": []
+  },
+  {
+   "id": "ambulant",
+   "name": "Ambulante Zusatzversicherung",
+   "tarife": 10,
+   "anbieter": 7,
+   "median": 60,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "muenchener-verein-ambulant-172-173-178",
+     "anbieter": "Münchener Verein",
+     "tarif": "172 + 173 + 178",
+     "produkt": "Deutsche AmbulantVersicherung",
+     "score": 80,
+     "klasse": "Stark",
+     "stand": "2026-06",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Höchstbetrag Sehhilfen innerhalb von zwei Jahren (€)",
+       "wert": "400 €",
+       "anteil": 30
+      },
+      {
+       "frage": "Höchstbetrag Heilpraktiker/Naturheilverfahren je Jahr (€; Zwei-Jahres-Beträge halbiert; 999999999 = unbegrenzt)",
+       "wert": "1.000 €",
+       "anteil": 50
+      },
+      {
+       "frage": "Auslandsreise-Krankenversicherung enthalten",
+       "wert": "ja",
+       "anteil": 40
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "continentale-ambulant-cek-plus",
+     "anbieter": "Continentale",
+     "tarif": "CEK-PLUS-U",
+     "produkt": "Ergänzungstarif CEK-PLUS",
+     "score": 73,
+     "klasse": "Gut",
+     "stand": "2026-11",
+     "zweitpruefung_offen": 2,
+     "vorn": [
+      {
+       "frage": "Höchstbetrag Sehhilfen innerhalb von zwei Jahren (€)",
+       "wert": "400 €",
+       "anteil": 30
+      },
+      {
+       "frage": "Höchstbetrag Heilpraktiker/Naturheilverfahren je Jahr (€; Zwei-Jahres-Beträge halbiert; 999999999 = unbegrenzt)",
+       "wert": "unbegrenzt",
+       "anteil": 50
+      },
+      {
+       "frage": "Auslandsreise-Krankenversicherung enthalten",
+       "wert": "ja",
+       "anteil": 40
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "wgv-ambulant",
+     "anbieter": "WGV",
+     "tarif": "Ambulant",
+     "produkt": "Krankenzusatzversicherung",
+     "score": 70,
+     "klasse": "Gut",
+     "stand": "2026-06",
+     "zweitpruefung_offen": 0,
+     "vorn": [
+      {
+       "frage": "Höchstbetrag Sehhilfen innerhalb von zwei Jahren (€)",
+       "wert": "400 €",
+       "anteil": 30
+      },
+      {
+       "frage": "Höchstbetrag Heilpraktiker/Naturheilverfahren je Jahr (€; Zwei-Jahres-Beträge halbiert; 999999999 = unbegrenzt)",
+       "wert": "1.000 €",
+       "anteil": 50
+      },
+      {
+       "frage": "Zuschuss zu Hörgeräten",
+       "wert": "ja",
+       "anteil": 40
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 2,
+   "einstieg": []
+  },
+  {
+   "id": "kranken",
+   "name": "Krankenvollversicherung",
+   "tarife": 16,
+   "anbieter": 10,
+   "median": 73,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "signal-iduna-kranken-exklusiv-si",
+     "anbieter": "SIGNAL IDUNA",
+     "tarif": "EXKLUSIV-SI 0",
+     "produkt": "privat-SI",
+     "score": 84,
+     "klasse": "Stark",
+     "stand": "2025-10",
+     "zweitpruefung_offen": 3,
+     "vorn": [
+      {
+       "frage": "Erstattung Zahnersatz und Implantate (%)",
+       "wert": "90 %",
+       "anteil": 50
+      },
+      {
+       "frage": "Beitragsentlastungskomponente für das Alter enthalten oder wählbar",
+       "wert": "ja",
+       "anteil": 19
+      },
+      {
+       "frage": "Erstattung ärztlicher Leistungen über den GOÄ-Höchstsatz hinaus (z. B. bei Honorarvereinbarung)",
+       "wert": "ja",
+       "anteil": 50
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "arag-kranken-medbest",
+     "anbieter": "ARAG",
+     "tarif": "MedBest MB0",
+     "produkt": "MedBest",
+     "score": 82,
+     "klasse": "Stark",
+     "stand": "2023-05",
+     "zweitpruefung_offen": 4,
+     "vorn": [
+      {
+       "frage": "Kumulierte Höchstbeträge Zahn bis Ende Jahr 4 (€; 999999999 = keine Zahnstaffel)",
+       "wert": "unbegrenzt",
+       "anteil": 25
+      },
+      {
+       "frage": "Erstattung Zahnersatz und Implantate (%)",
+       "wert": "90 %",
+       "anteil": 50
+      },
+      {
+       "frage": "Beitragsentlastungskomponente für das Alter enthalten oder wählbar",
+       "wert": "ja",
+       "anteil": 19
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "barmenia-kranken-einsa-expert-plus",
+     "anbieter": "Barmenia",
+     "tarif": "einsA expert+ Stufe 1",
+     "produkt": "einsA",
+     "score": 80,
+     "klasse": "Stark",
+     "stand": "2025-01",
+     "zweitpruefung_offen": 2,
+     "vorn": [
+      {
+       "frage": "Kumulierte Höchstbeträge Zahn bis Ende Jahr 4 (€; 999999999 = keine Zahnstaffel)",
+       "wert": "unbegrenzt",
+       "anteil": 25
+      },
+      {
+       "frage": "Erstattung Zahnersatz und Implantate (%)",
+       "wert": "90 %",
+       "anteil": 50
+      },
+      {
+       "frage": "Heilmittel (Physiotherapie u. a.) ohne feste Preisverzeichnis-Höchstsätze",
+       "wert": "ja",
+       "anteil": 20
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 3,
+   "einstieg": [
+    {
+     "id": "barmenia-kranken-einsa-prima",
+     "anbieter": "Barmenia",
+     "tarif": "einsA prima 300",
+     "produkt": "einsA",
+     "score": 58,
+     "klasse": "Solide",
+     "stand": "2023-01",
+     "zweitpruefung_offen": 2
+    }
+   ]
+  },
+  {
+   "id": "reise",
+   "name": "Auslandsreisekranken",
+   "tarife": 15,
+   "anbieter": 12,
+   "median": 85,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "adac-reise-premium",
+     "anbieter": "ADAC",
+     "tarif": "Premium",
+     "produkt": "Auslandskrankenschutz",
+     "score": 91,
+     "klasse": "Top",
+     "stand": "2025-11",
+     "zweitpruefung_offen": 0,
+     "vorn": [
+      {
+       "frage": "Reise- und Unterkunftskosten einer Begleit- oder Besuchsperson bei längerem Klinikaufenthalt",
+       "wert": "ja",
+       "anteil": 40
+      }
+     ]
+    },
+    {
+     "platz": 1,
+     "id": "ergo-reise-rd",
+     "anbieter": "ERGO",
+     "tarif": "RD",
+     "produkt": "Jahres-Reisekrankenversicherung",
+     "score": 91,
+     "klasse": "Top",
+     "stand": "2023-12",
+     "zweitpruefung_offen": 2,
+     "vorn": [
+      {
+       "frage": "Reise- und Unterkunftskosten einer Begleit- oder Besuchsperson bei längerem Klinikaufenthalt",
+       "wert": "ja",
+       "anteil": 40
+      },
+      {
+       "frage": "Höchstbetrag für Überführung bzw. Bestattung im Ausland",
+       "wert": "unbegrenzt",
+       "anteil": 47
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "huk-reise-rvu20",
+     "anbieter": "HUK-COBURG",
+     "tarif": "RVU20 (weltweit)",
+     "produkt": "Auslandsreise-Krankenversicherung",
+     "score": 90,
+     "klasse": "Top",
+     "stand": "2026-06",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Höchstdauer je Auslandsreise im Jahresvertrag",
+       "wert": "365 Tage",
+       "anteil": 13
+      },
+      {
+       "frage": "Höchstbetrag für Überführung bzw. Bestattung im Ausland",
+       "wert": "unbegrenzt",
+       "anteil": 47
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 4,
+   "einstieg": [
+    {
+     "id": "adac-reise-basis",
+     "anbieter": "ADAC",
+     "tarif": "Basis",
+     "produkt": "Auslandskrankenschutz",
+     "score": 88,
+     "klasse": "Stark",
+     "stand": "2025-11",
+     "zweitpruefung_offen": 1
+    }
+   ]
+  },
+  {
+   "id": "tierop",
+   "name": "Hunde-OP-Versicherung",
+   "tarife": 13,
+   "anbieter": 6,
+   "median": 67,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "allianz-hundeop-premium",
+     "anbieter": "Allianz",
+     "tarif": "Premium",
+     "produkt": "Hunde-OP-Versicherung",
+     "score": 85,
+     "klasse": "Stark",
+     "stand": "2026-01",
+     "zweitpruefung_offen": 5,
+     "vorn": [
+      {
+       "frage": "Höchstleistung je Versicherungsjahr (€, unbegrenzt = 999999999)",
+       "wert": "unbegrenzt",
+       "anteil": 38
+      },
+      {
+       "frage": "Angeborene und erbliche Erkrankungen (z. B. HD/ED) mitversichert",
+       "wert": "ja",
+       "anteil": 46
+      },
+      {
+       "frage": "Lebenslanger Schutz ohne Höchstalter für das Vertragsende",
+       "wert": "ja",
+       "anteil": 31
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "allianz-hundeop-komfort",
+     "anbieter": "Allianz",
+     "tarif": "Komfort",
+     "produkt": "Hunde-OP-Versicherung",
+     "score": 83,
+     "klasse": "Stark",
+     "stand": "2026-01",
+     "zweitpruefung_offen": 5,
+     "vorn": [
+      {
+       "frage": "Angeborene und erbliche Erkrankungen (z. B. HD/ED) mitversichert",
+       "wert": "ja",
+       "anteil": 46
+      },
+      {
+       "frage": "Lebenslanger Schutz ohne Höchstalter für das Vertragsende",
+       "wert": "ja",
+       "anteil": 31
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "allianz-hundeop-smart",
+     "anbieter": "Allianz",
+     "tarif": "Smart",
+     "produkt": "Hunde-OP-Versicherung",
+     "score": 82,
+     "klasse": "Stark",
+     "stand": "2026-01",
+     "zweitpruefung_offen": 5,
+     "vorn": [
+      {
+       "frage": "Angeborene und erbliche Erkrankungen (z. B. HD/ED) mitversichert",
+       "wert": "ja",
+       "anteil": 46
+      },
+      {
+       "frage": "Lebenslanger Schutz ohne Höchstalter für das Vertragsende",
+       "wert": "ja",
+       "anteil": 31
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 2,
+   "einstieg": []
+  },
+  {
+   "id": "fahrrad",
+   "name": "E-Bike- und Fahrradversicherung",
+   "tarife": 11,
+   "anbieter": 9,
+   "median": 74,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "barmenia-fahrrad-smart",
+     "anbieter": "Barmenia",
+     "tarif": "Smart",
+     "produkt": "Fahrrad/E-Bike",
+     "score": 86,
+     "klasse": "Stark",
+     "stand": "2023-04",
+     "zweitpruefung_offen": 2,
+     "vorn": [
+      {
+       "frage": "Verzicht auf Leistungskürzung bei grober Fahrlässigkeit",
+       "wert": "ja",
+       "anteil": 36
+      },
+      {
+       "frage": "Vertrag monatlich bzw. kurzfristig kündbar",
+       "wert": "ja",
+       "anteil": 27
+      }
+     ]
+    },
+    {
+     "platz": 1,
+     "id": "wgv-fahrrad-optimal",
+     "anbieter": "WGV",
+     "tarif": "OPTIMAL",
+     "produkt": "Fahrradversicherung",
+     "score": 86,
+     "klasse": "Stark",
+     "stand": "2026",
+     "zweitpruefung_offen": 1,
+     "vorn": [
+      {
+       "frage": "Verzicht auf Leistungskürzung bei grober Fahrlässigkeit",
+       "wert": "ja",
+       "anteil": 36
+      },
+      {
+       "frage": "Schäden bei Training oder Teilnahme an Radveranstaltungen nicht vollständig ausgeschlossen",
+       "wert": "ja",
+       "anteil": 27
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "huk-fahrrad-schutz",
+     "anbieter": "HUK-COBURG",
+     "tarif": "Diebstahl- und Reparatur-Schutz",
+     "produkt": "Fahrradschutz",
+     "score": 82,
+     "klasse": "Stark",
+     "stand": "2026",
+     "zweitpruefung_offen": 4,
+     "vorn": [
+      {
+       "frage": "Verzicht auf Leistungskürzung bei grober Fahrlässigkeit",
+       "wert": "ja",
+       "anteil": 36
+      },
+      {
+       "frage": "Schäden bei Training oder Teilnahme an Radveranstaltungen nicht vollständig ausgeschlossen",
+       "wert": "ja",
+       "anteil": 27
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 1,
+   "einstieg": []
+  },
+  {
+   "id": "gf",
+   "name": "Grundfähigkeitsversicherung",
+   "tarife": 11,
+   "anbieter": 7,
+   "median": 73,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "barmenia-gf-premium",
+     "anbieter": "BarmeniaGothaer",
+     "tarif": "Premium",
+     "produkt": "Fähigkeitenschutz",
+     "score": 83,
+     "klasse": "Stark",
+     "stand": "2026-10",
+     "zweitpruefung_offen": 2,
+     "vorn": [
+      {
+       "frage": "Anzahl der im Grundtarif versicherten Grundfähigkeiten (ohne zubuchbare Optionen)",
+       "wert": "22 Fähigkeiten",
+       "anteil": 36
+      },
+      {
+       "frage": "Autofahren im Grundtarif versichert",
+       "wert": "ja",
+       "anteil": 45
+      }
+     ]
+    },
+    {
+     "platz": 1,
+     "id": "hannoversche-gf-premium",
+     "anbieter": "Hannoversche",
+     "tarif": "Premium",
+     "produkt": "Grundfähigkeitsversicherung",
+     "score": 83,
+     "klasse": "Stark",
+     "stand": "2024-09",
+     "zweitpruefung_offen": 2,
+     "vorn": [
+      {
+       "frage": "Anzahl der im Grundtarif versicherten Grundfähigkeiten (ohne zubuchbare Optionen)",
+       "wert": "24 Fähigkeiten",
+       "anteil": 36
+      },
+      {
+       "frage": "Autofahren im Grundtarif versichert",
+       "wert": "ja",
+       "anteil": 45
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "hannoversche-gf-basis",
+     "anbieter": "Hannoversche",
+     "tarif": "Basis",
+     "produkt": "Grundfähigkeitsversicherung",
+     "score": 81,
+     "klasse": "Stark",
+     "stand": "2024-09",
+     "zweitpruefung_offen": 2,
+     "vorn": [
+      {
+       "frage": "Autofahren im Grundtarif versichert",
+       "wert": "ja",
+       "anteil": 45
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 3,
+   "einstieg": [
+    {
+     "id": "hannoversche-gf-basis",
+     "anbieter": "Hannoversche",
+     "tarif": "Basis",
+     "produkt": "Grundfähigkeitsversicherung",
+     "score": 81,
+     "klasse": "Stark",
+     "stand": "2024-09",
+     "zweitpruefung_offen": 2
+    }
+   ]
+  },
+  {
+   "id": "tierkranken",
+   "name": "Tierkrankenversicherung (Vollschutz)",
+   "tarife": 11,
+   "anbieter": 3,
+   "median": 70,
+   "plaetze": [
+    {
+     "platz": 1,
+     "id": "allianz-hundekranken-premium",
+     "anbieter": "Allianz",
+     "tarif": "Premium",
+     "produkt": "Hunde-Krankenversicherung Vollschutz",
+     "score": 85,
+     "klasse": "Stark",
+     "stand": "2026-01",
+     "zweitpruefung_offen": 7,
+     "vorn": [
+      {
+       "frage": "Angeborene und erbliche Erkrankungen (z. B. HD/ED beim Hund, HCM bei der Katze) mitversichert",
+       "wert": "ja",
+       "anteil": 36
+      },
+      {
+       "frage": "Zahnbehandlungen einschließlich Zahnsteinentfernung bzw. Extraktion ohne Zusatzbaustein",
+       "wert": "ja",
+       "anteil": 27
+      },
+      {
+       "frage": "Physiotherapie bzw. Reha",
+       "wert": "ja",
+       "anteil": 36
+      }
+     ]
+    },
+    {
+     "platz": 2,
+     "id": "allianz-hundekranken-komfort",
+     "anbieter": "Allianz",
+     "tarif": "Komfort",
+     "produkt": "Hunde-Krankenversicherung Vollschutz",
+     "score": 84,
+     "klasse": "Stark",
+     "stand": "2026-01",
+     "zweitpruefung_offen": 7,
+     "vorn": [
+      {
+       "frage": "Angeborene und erbliche Erkrankungen (z. B. HD/ED beim Hund, HCM bei der Katze) mitversichert",
+       "wert": "ja",
+       "anteil": 36
+      },
+      {
+       "frage": "Zahnbehandlungen einschließlich Zahnsteinentfernung bzw. Extraktion ohne Zusatzbaustein",
+       "wert": "ja",
+       "anteil": 27
+      },
+      {
+       "frage": "Physiotherapie bzw. Reha",
+       "wert": "ja",
+       "anteil": 36
+      }
+     ]
+    },
+    {
+     "platz": 3,
+     "id": "allianz-hundekranken-smart",
+     "anbieter": "Allianz",
+     "tarif": "Smart",
+     "produkt": "Hunde-Krankenversicherung Vollschutz",
+     "score": 83,
+     "klasse": "Stark",
+     "stand": "2026-01",
+     "zweitpruefung_offen": 7,
+     "vorn": [
+      {
+       "frage": "Angeborene und erbliche Erkrankungen (z. B. HD/ED beim Hund, HCM bei der Katze) mitversichert",
+       "wert": "ja",
+       "anteil": 36
+      },
+      {
+       "frage": "Zahnbehandlungen einschließlich Zahnsteinentfernung bzw. Extraktion ohne Zusatzbaustein",
+       "wert": "ja",
+       "anteil": 27
+      },
+      {
+       "frage": "Physiotherapie bzw. Reha",
+       "wert": "ja",
+       "anteil": 36
+      }
+     ]
+    }
+   ],
+   "einstieg_tarife": 3,
+   "einstieg": [
+    {
+     "id": "allianz-hundekranken-basis",
+     "anbieter": "Allianz",
+     "tarif": "Basis",
+     "produkt": "Hunde-Krankenversicherung Vollschutz",
+     "score": 70,
+     "klasse": "Gut",
+     "stand": "2026-01",
+     "zweitpruefung_offen": 6
+    }
+   ]
+  }
+ ],
+ "nicht_dabei": [
+  {
+   "id": "pflege",
+   "name": "Pflegezusatz (Pflegetagegeld)",
+   "tarife": 7
+  },
+  {
+   "id": "ktg",
+   "name": "Krankentagegeld",
+   "tarife": 5
+  },
+  {
+   "id": "reiseruecktritt",
+   "name": "Reiserücktrittsversicherung",
+   "tarife": 4
+  },
+  {
+   "id": "pferdehalter",
+   "name": "Pferdehalter-Haftpflicht",
+   "tarife": 6
+  },
+  {
+   "id": "katzenop",
+   "name": "Katzen-OP-Versicherung",
+   "tarife": 8
+  },
+  {
+   "id": "hug",
+   "name": "Haus- und Grundbesitzer-Haftpflicht",
+   "tarife": 2
+  },
+  {
+   "id": "bauherren",
+   "name": "Bauherren-Haftpflicht",
+   "tarife": 2
+  },
+  {
+   "id": "photovoltaik",
+   "name": "Photovoltaikversicherung",
+   "tarife": 3
+  },
+  {
+   "id": "cyber",
+   "name": "Cyberversicherung privat",
+   "tarife": 1
+  },
+  {
+   "id": "dd",
+   "name": "Schwere-Krankheiten-Versicherung (Dread Disease)",
+   "tarife": 1
+  },
+  {
+   "id": "rente",
+   "name": "Private Rentenversicherung",
+   "tarife": 2
+  },
+  {
+   "id": "bhv",
+   "name": "Betriebshaftpflicht",
+   "tarife": 0
+  },
+  {
+   "id": "gewinhalt",
+   "name": "Betriebs-Inhalt",
+   "tarife": 0
+  },
+  {
+   "id": "cybergewerbe",
+   "name": "Cyber Gewerbe",
+   "tarife": 0
+  }
+ ]
+}

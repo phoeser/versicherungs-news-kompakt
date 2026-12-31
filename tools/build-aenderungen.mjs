@@ -61,6 +61,6 @@ writeFileSync(ROOT + 'avb/aenderungen/feed.xml', `<?xml version="1.0" encoding="
 ${L.slice(0, 50).map(a => `<item><title>${esc(`${name(a.tarif)}: ${n(a.punkte.length, 'Regelung', 'Regelungen')} geändert`)}</title><link>${SITE}/avb/aenderungen/#${a.id}-${a.neu.stand}</link><guid isPermaLink="false">vnk-fassung-${a.id}-${a.neu.stand}</guid><pubDate>${zeit(a.entdeckt)}</pubDate><description>${esc(a.punkte.map(p => `${p.frage} Vorher: ${p.alt}. Jetzt: ${p.neu}.`).join(' '))}</description></item>`).join('\n')}
 </channel></rss>
 `);
-writeFileSync(ROOT + 'daten/avb-aenderungen.json', JSON.stringify({ titel: 'Änderungsmelder für Versicherungsbedingungen', seite: `${SITE}/avb/aenderungen/`, lizenz: 'CC BY 4.0', geprueft: wache?.geprueft ?? null,
+writeFileSync(ROOT + 'daten/avb-aenderungen.json', JSON.stringify({ titel: 'Änderungsmelder für Versicherungsbedingungen', seite: `${SITE}/avb/aenderungen/`, lizenz: 'CC BY 4.0', geprueft: wache?.geprueft ?? null, wartend: [...new Set(offen.flatMap(([, d]) => d.tarife))],
   aenderungen: L.map(a => ({ tarif: a.id, name: name(a.tarif), sparte: a.sparte, alte_fassung: a.alt, neue_fassung: a.neu, entdeckt: a.entdeckt, punkte: a.punkte })) }));
 console.log(`Änderungsmelder: ${L.length} Fassungen mit ${punkteGesamt} geänderten Regelungen, ${offen.length} Dokumente warten auf Auswertung.`);

@@ -11,14 +11,22 @@
   const korbSpeichern = k => { try { localStorage.setItem(KEY, JSON.stringify(k)); } catch {} };
   const datenP = fetch(base + 'daten/avb.json').then(r => r.json()).then(d => d.sparten.find(s => s.id === sparte));
 
+  // Gleiche Darstellung wie tools/klauseln.mjs (wertText).
   function wertText(k, e) {
-    if (!e || e.wert == null) return 'noch offen';
-    if (e.wert === 'entfaellt') return 'entfällt';
-    if (k.typ === 'janein') return e.wert ? 'ja' : 'nein';
-    if (k.typ === 'stufen') return (k.stufen.find(s => s.wert === e.wert) || {}).text || e.wert;
-    if (e.wert === 99 && k.id === 'ausland') return 'unbegrenzt';
-    return zahl(e.wert) + (k.einheit ? ' ' + k.einheit : '');
+    if (!e || (e.wert == null && !e.entfaellt)) return 'noch offen';
+    if (e.entfaellt || e.wert === 'entfaellt') return 'entfällt';
+    const w = e.wert;
+    if (k.typ === 'janein') return w ? 'ja' : 'nein';
+    if (k.typ === 'stufen') return (k.stufen.find(s => s.wert === w) || {}).text || w;
+    if (w >= 999999999 || (w === 999999 && k.einheit === '€') || (k.einheit === 'Jahre' && w >= 99)) return 'unbegrenzt';
+    if (w === 999 && /^(Tage|Monate|Jahre)$/.test(k.einheit) && !k.frage.includes('999 =')) return 'ohne feste Grenze';
+    const m = [...k.frage.matchAll(/(\d+) = ([^;,)]+)/g)].find(m => Number(m[1]) === w);
+    if (m) return m[2].trim();
+    if (k.einheit === '€' && w >= 1e6) return zahl(w / 1e6) + ' Mio. €';
+    return zahl(w) + (k.einheit ? ' ' + k.einheit : '');
   }
+  const klar = s => s.replace(/\s*\([^()]*=[^()]*\)/g, '');
+  const tag = s => /^\d{4}-\d{2}-\d{2}$/.test(s) ? s.split('-').reverse().join('.') : /^\d{4}-\d{2}$/.test(s) ? s.split('-').reverse().join('/') : s;
   const ton = p => p == null ? 'p-off' : p >= 80 ? 'p-hi' : p >= 50 ? 'p-mid' : 'p-lo';
 
   // ---------- Rangliste: Korb + Filter ----------
@@ -49,7 +57,7 @@
     const fil = D.getElementById('avb-filter');
     datenP.then(sp => {
       const box = fil.querySelector('.avb-fl');
-      box.innerHTML = sp.gruppen.map(g => `<fieldset><legend>${esc(g.name)}</legend>${sp.kriterien.filter(k => k.gruppe === g.id).map(k => `<label><input type="checkbox" value="${k.id}"> ${esc(k.frage)}</label>`).join('')}</fieldset>`).join('');
+      box.innerHTML = sp.gruppen.map(g => `<fieldset><legend>${esc(g.name)}</legend>${sp.kriterien.filter(k => k.gruppe === g.id).map(k => `<label><input type="checkbox" value="${k.id}"> ${esc(klar(k.frage))}</label>`).join('')}</fieldset>`).join('');
       const punkte = Object.fromEntries(sp.tarife.map(t => [t.id, t.bewertung.punkte]));
       const th = D.getElementById('th-wahl'), info = fil.querySelector('.avb-finfo');
       const rechnen = () => {
@@ -108,12 +116,22 @@
             const txt = T.map(t => wertText(k, t.kriterien[k.id]));
             const gleich = new Set(pk.map(String)).size === 1 && new Set(txt).size === 1;
             if (nurUnterschiede.checked && gleich) continue;
-            block += `<tr${gleich ? '' : ' class="avb-diffz"'}><th scope="row">${esc(k.frage)}</th>${T.map((t, i) => { const e = t.kriterien[k.id] || {}; return `<td class="${ton(pk[i])}"><b>${esc(txt[i])}</b>${e.hinweis ? `<span>${esc(e.hinweis)}</span>` : ''}${e.fundstelle ? `<small>${esc(e.fundstelle)}</small>` : ''}</td>`; }).join('')}</tr>`;
+            block += `<tr${gleich ? '' : ' class="avb-diffz"'}><th scope="row">${esc(klar(k.frage))}</th>${T.map((t, i) => { const e = t.kriterien[k.id] || {}; return `<td class="${ton(pk[i])}"><b>${esc(txt[i])}</b>${e.hinweis ? `<span>${esc(e.hinweis)}</span>` : ''}${e.fundstelle ? `<small>${esc(e.fundstelle)}</small>` : ''}</td>`; }).join('')}</tr>`;
           }
           if (block) zeilen += `<tr class="avb-gh"><th colspan="${T.length + 1}">${esc(g.name)}</th></tr>` + block;
         }
-        ziel.innerHTML = `<div class="vtab-wrap"><table class="vtab avb-vgl"><thead>${kopf}</thead><tbody><tr class="avb-gh"><th colspan="${T.length + 1}">Score nach Gruppen</th></tr>${gruppenZeilen}${zeilen || `<tr><td colspan="${T.length + 1}">In allen Kriterien gleich.</td></tr>`}</tbody></table></div>`;
+        const dokumente = T.map(t => `<li><b>${esc(t.anbieter)} ${esc(t.tarif)}</b>: ${esc(t.quelle.dokument)}, Fassung ${esc(tag(t.quelle.stand))}, gelesen am ${esc(tag(t.quelle.abgerufen))}. <a class="avb-url" href="${esc(t.quelle.url)}" rel="nofollow">${esc(t.quelle.url)}</a></li>`).join('');
+        ziel.innerHTML = `<div class="avb-nurdruck"><p id="avb-kz"></p></div><div class="vtab-wrap"><table class="vtab avb-vgl bt-vgl"><thead>${kopf}</thead><tbody><tr class="avb-gh"><th colspan="${T.length + 1}">Score nach Gruppen</th></tr>${gruppenZeilen}${zeilen || `<tr><td colspan="${T.length + 1}">In allen Kriterien gleich.</td></tr>`}</tbody></table></div><h2>Verwendete Dokumente</h2><ul class="avb-dok">${dokumente}</ul><p class="meta">Fundstellen beziehen sich auf diese Dokumente. „Noch offen“ heißt: im Bedingungswerk nicht gefunden. Quelle: AVB-Check von Versicherungs News Kompakt, versicherungs-news-kompakt.de/avb/${sparte}/</p>`;
+        document.body.classList.toggle('avb-quer', T.length > 2);
+        kopfzeile();
       }
+      const vorgang = D.getElementById('avb-vorgang');
+      function kopfzeile() {
+        const z = D.getElementById('avb-kz');
+        if (z) z.innerHTML = `${vorgang.value.trim() ? `Vorgang: <b>${esc(vorgang.value.trim())}</b> · ` : ''}Ausgedruckt am ${new Date().toLocaleDateString('de-DE')}${nurUnterschiede.checked ? ' · nur Unterschiede' : ''}`;
+      }
+      vorgang.addEventListener('input', kopfzeile);
+      D.getElementById('avb-druck').addEventListener('click', () => window.print());
       nurUnterschiede.addEventListener('change', render);
       render();
     });

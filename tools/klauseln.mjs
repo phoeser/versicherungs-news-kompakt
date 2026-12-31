@@ -67,3 +67,6 @@ export function ladeKlauseln(daten) {
     return { ...f, pfad, ...auswerten(sp, k) };
   });
 }
+
+// Kriterientext ohne technische Erläuterungen der Erfassung, z. B. „(999999999 = unbegrenzt)“.
+export const klarFrage = k => (typeof k === 'string' ? k : k.frage).replace(/\s*\([^()]*=[^()]*\)/g, '').trim();

@@ -59,6 +59,9 @@ Stand: 2026-12-31. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 - [Betriebshaftpflicht](https://versicherungs-news-kompakt.de/avb/bhv/): 9 Tarife, 23 Kriterien
 - [Betriebs-Inhalt](https://versicherungs-news-kompakt.de/avb/gewinhalt/): 6 Tarife, 22 Kriterien
 - [Cyber Gewerbe](https://versicherungs-news-kompakt.de/avb/cybergewerbe/): 6 Tarife, 23 Kriterien
+- [Beste Bedingungen 2027](https://versicherungs-news-kompakt.de/avb/beste-bedingungen-2027/): Jahresauswertung mit den Plätzen 1 bis 3 je Sparte, eingefroren zum 31.12.2026, mit Begründung und Methode
+- [Direktvergleich](https://versicherungs-news-kompakt.de/avb/vergleich/): zwei bis vier Tarife Punkt für Punkt mit Fundstellen, als PDF speicherbar
+- [Fehler melden, neue Bedingungen einreichen](https://versicherungs-news-kompakt.de/avb/korrektur/): Korrekturweg für Versicherer und Leser, Prüfregeln und Protokoll
 - [Anbieter-Score](https://versicherungs-news-kompakt.de/avb/anbieter/): Versicherer nach der Stärke ihrer Bedingungen über alle Sparten
 - [Klausel-Finder](https://versicherungs-news-kompakt.de/avb/klauseln/): 89 Leistungsfragen („Welche Hausratversicherung zahlt Fahrraddiebstahl ohne Zusatzbaustein?“) mit Tarifen und Fundstellen
 - [Alttarif-Check](https://versicherungs-news-kompakt.de/alttarif-check/): alte Verträge mit den Bedingungen heutiger Tarife vergleichen, dazu je Sparte, was heute üblich ist
