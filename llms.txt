@@ -60,6 +60,11 @@ Stand: 2026-12-31. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 - [Betriebs-Inhalt](https://versicherungs-news-kompakt.de/avb/gewinhalt/): 6 Tarife, 22 Kriterien
 - [Cyber Gewerbe](https://versicherungs-news-kompakt.de/avb/cybergewerbe/): 6 Tarife, 23 Kriterien
 - [Beste Bedingungen 2027](https://versicherungs-news-kompakt.de/avb/beste-bedingungen-2027/): Jahresauswertung mit den Plätzen 1 bis 3 je Sparte, eingefroren zum 31.12.2026, mit Begründung und Methode
+- [Marktstandard](https://versicherungs-news-kompakt.de/avb/marktstandard/): Anteil der Tarife je Leistung in jeder Sparte: was Standard ist und was selten ([JSON](https://versicherungs-news-kompakt.de/daten/marktstandard.json))
+- [Klauseln einfach erklärt](https://versicherungs-news-kompakt.de/avb/begriffe/): wichtige Begriffe aus Versicherungsbedingungen mit Beispiel, Marktzahlen und Tarifen
+- [Wegweiser nach Lebenslage](https://versicherungs-news-kompakt.de/lebenslagen/): Zusammenziehen, Kind, Hauskauf, Hausbau, Haustier, Berufsstart, Ruhestand: passende Sparten und Klauseln
+- [Benchmark je Versicherer](https://versicherungs-news-kompakt.de/avb/benchmark/): Lage jedes Tarifs zum Markt und fehlende Regelungen bis zur nächsten Klasse
+- [Merkliste](https://versicherungs-news-kompakt.de/merkliste/): Tarife im Browser merken, Änderungen sehen, RSS-Feed je Tarif
 - [Direktvergleich](https://versicherungs-news-kompakt.de/avb/vergleich/): zwei bis vier Tarife Punkt für Punkt mit Fundstellen, als PDF speicherbar
 - [Fehler melden, neue Bedingungen einreichen](https://versicherungs-news-kompakt.de/avb/korrektur/): Korrekturweg für Versicherer und Leser, Prüfregeln und Protokoll
 - [Anbieter-Score](https://versicherungs-news-kompakt.de/avb/anbieter/): Versicherer nach der Stärke ihrer Bedingungen über alle Sparten

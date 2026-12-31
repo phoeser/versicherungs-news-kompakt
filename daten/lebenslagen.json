@@ -1,0 +1,593 @@
+{
+ "hinweis": "Von Hand geschrieben. Zahlen und Tarife ergänzt tools/build-lebenslagen.mjs aus daten/avb.json.",
+ "lebenslagen": [
+  {
+   "slug": "zusammenziehen",
+   "titel": "Ich ziehe mit jemandem zusammen",
+   "kurz": "Zusammenziehen",
+   "frage": "Zusammenziehen: Welche Versicherungen brauchen wir noch doppelt?",
+   "antwort": "Eine Privathaftpflicht und eine Hausratversicherung reichen in der Regel für den gemeinsamen Haushalt. Berufsunfähigkeit, Risikoleben und Unfall bleiben dagegen Verträge für jede Person einzeln.",
+   "text": [
+    "Beim Zusammenziehen sind oft zwei Haftpflicht- und zwei Hausratverträge da. Zahlen würde bei einem Schaden trotzdem niemand doppelt. Prüfen Sie zuerst, welcher der beiden Verträge die besseren Bedingungen hat, und lösen Sie dann den anderen auf.",
+    "Für unverheiratete Paare ist ein Punkt wichtig: Der Partner oder die Partnerin sollte namentlich im Vertrag stehen. Ein gemeinsamer Vertrag hat auch eine Kehrseite. Schäden, die Sie sich gegenseitig zufügen, sind darüber meist nicht versichert."
+   ],
+   "wichtig": [
+    [
+     "phv/mietsachen_immobilie",
+     "In der gemeinsamen Mietwohnung haften Sie für Schäden an Türen, Böden und Waschbecken. Das ist einer der teuersten Alltagsschäden."
+    ],
+    [
+     "hausrat/unterversicherungsverzicht",
+     "Aus zwei Haushalten wird einer, der Wert steigt. Mit dieser Klausel prüft der Versicherer nicht nach, ob die Summe zu niedrig war."
+    ],
+    [
+     "phv/regress_angehoerige",
+     "Verletzt eine mitversicherte Person die andere, kann die Krankenkasse ihr Geld zurückfordern. Gute Tarife übernehmen das."
+    ]
+   ],
+   "sparten": [
+    [
+     "phv",
+     "Ein Vertrag für beide reicht. Partner oder Partnerin melden und bestätigen lassen.",
+     [
+      "mietsachen_immobilie",
+      "regress_angehoerige",
+      "forderungsausfall"
+     ]
+    ],
+    [
+     "hausrat",
+     "Ein Vertrag für die gemeinsame Wohnung. Neue Adresse, neue Wohnfläche und neue Summe melden.",
+     [
+      "unterversicherungsverzicht",
+      "fahrrad",
+      "umzug"
+     ]
+    ],
+    [
+     "risikoleben",
+     "Wichtig, wenn eine Person die Miete oder einen Kredit allein nicht tragen könnte. Unverheiratete haben keinen Anspruch auf Witwen- oder Witwerrente.",
+     [
+      "nachversicherung_ereignis",
+      "vorgezogene_leistung",
+      "verlaengerung_ohne_gp"
+     ]
+    ]
+   ],
+   "schritte": [
+    "Beide Haftpflicht- und Hausratverträge nebeneinanderlegen und die Bedingungen vergleichen.",
+    "Den schwächeren Vertrag auflösen. Beim jüngeren Haftpflichtvertrag geht das laut Finanztip in der Regel sofort, beim älteren zum Ende der Laufzeit.",
+    "Erst kündigen, wenn der andere Versicherer die Mitversicherung schriftlich bestätigt hat.",
+    "Den Umzug spätestens am Umzugstag melden. Beide Wohnungen sind meist nur für eine begrenzte Zeit zugleich versichert, häufig zwei Monate."
+   ],
+   "quellen": [
+    [
+     "Finanztip: Haftpflicht für Paare",
+     "https://www.finanztip.de/haftpflichtversicherung/paare/"
+    ],
+    [
+     "R+V: Hausrat beim Umzug",
+     "https://www.ruv.de/hausratversicherung/umzug-versicherungsanpassung"
+    ]
+   ]
+  },
+  {
+   "slug": "kind",
+   "titel": "Wir bekommen ein Kind",
+   "kurz": "Kind",
+   "frage": "Nachwuchs: Welche Versicherungen sind mit Kind wichtig?",
+   "antwort": "Zuerst das Einkommen der Eltern absichern, also Risikoleben und Berufsunfähigkeit. Danach die Haftpflicht auf Familie umstellen. Bei privat Versicherten zählt die Anmeldung des Kindes innerhalb von zwei Monaten.",
+   "text": [
+    "Mit einem Kind hängt mehr am Einkommen der Eltern. Viele Verträge lassen sich zur Geburt erhöhen, ohne dass neue Gesundheitsfragen gestellt werden. Dieses Recht heißt Nachversicherungsgarantie und ist zeitlich begrenzt. Die Frist steht in Ihren Bedingungen.",
+    "Kinder unter sieben Jahren haften für Schäden nicht selbst, im Straßenverkehr mit Fahrzeugen meist sogar erst ab zehn Jahren. Hat niemand die Aufsicht verletzt, bekommt der Geschädigte dann rechtlich nichts. Viele Haftpflichttarife zahlen trotzdem, damit der Frieden in der Nachbarschaft bleibt."
+   ],
+   "wichtig": [
+    [
+     "risikoleben/nachversicherung_ereignis",
+     "Zur Geburt die Summe erhöhen, ohne neue Gesundheitsfragen."
+    ],
+    [
+     "bu/nachversicherung_ereignis",
+     "Das Gleiche für die Rente bei Berufsunfähigkeit. Die Frist nach der Geburt nicht verpassen."
+    ],
+    [
+     "phv/deliktunfaehige_kinder",
+     "Zahlt auch, wenn ein kleines Kind rechtlich gar nicht haftet."
+    ]
+   ],
+   "sparten": [
+    [
+     "risikoleben",
+     "Schützt die Familie, wenn ein Elternteil stirbt. Meist die erste Lücke, die man schließen sollte.",
+     [
+      "nachversicherung_ereignis",
+      "nachversicherung_ohne_anlass",
+      "kinder_option"
+     ]
+    ],
+    [
+     "bu",
+     "Der eigene Verdienst ist mit Kind noch wichtiger. Vorhandenen Vertrag erhöhen, bevor man einen neuen abschließt.",
+     [
+      "nachversicherung_ereignis",
+      "verzicht_abstrakte_verweisung",
+      "au_klausel"
+     ]
+    ],
+    [
+     "phv",
+     "Vom Single- in den Familientarif wechseln. Kinder sind dann mitversichert, meist bis zum Ende der ersten Ausbildung.",
+     [
+      "deliktunfaehige_kinder",
+      "kinder_ausbildung",
+      "schluessel_privat"
+     ]
+    ],
+    [
+     "unfall",
+     "Die gesetzliche Unfallversicherung gilt in Kita und Schule, aber nicht in der Freizeit.",
+     [
+      "vergiftung",
+      "infektion_haut",
+      "beitragsfreiheit_kinder"
+     ]
+    ],
+    [
+     "stationaer",
+     "Mit einem kranken Kind im Krankenhaus bleiben: Rooming-in ist nicht überall enthalten.",
+     [
+      "rooming_in",
+      "chefarzt",
+      "kein_gkv_vorleistungszwang"
+     ]
+    ]
+   ],
+   "schritte": [
+    "Privat versichert? Das Neugeborene spätestens zwei Monate nach der Geburt anmelden. Dann muss der Versicherer es ohne Risikozuschlag und Wartezeiten aufnehmen, sofern ein Elternteil dort lang genug versichert ist, höchstens drei Monate.",
+    "Gesetzlich versichert? Bei der Krankenkasse nach der Familienversicherung fragen.",
+    "In Risikoleben- und BU-Verträgen die Frist für die Erhöhung nach der Geburt nachsehen.",
+    "Bezugsberechtigte Personen in Lebensversicherungen prüfen.",
+    "Haftpflicht auf Familie umstellen."
+   ],
+   "quellen": [
+    [
+     "§ 198 VVG: Kindernachversicherung",
+     "https://www.gesetze-im-internet.de/vvg_2008/__198.html"
+    ],
+    [
+     "§ 828 BGB: Haftung von Kindern",
+     "https://www.gesetze-im-internet.de/bgb/__828.html"
+    ]
+   ]
+  },
+  {
+   "slug": "hauskauf",
+   "titel": "Ich kaufe ein Haus",
+   "kurz": "Hauskauf",
+   "frage": "Hauskauf: Welche Versicherungen brauche ich ab wann?",
+   "antwort": "Die Wohngebäudeversicherung des Verkäufers geht mit dem Eigentum auf Sie über. Sie können sie danach innerhalb eines Monats kündigen. Neu dazu gehört vor allem der Schutz gegen Elementarschäden und, bei einem Kredit, eine Risikolebensversicherung.",
+   "text": [
+    "Beim Kauf eines gebrauchten Hauses übernehmen Sie den Gebäudevertrag des Verkäufers. Oft ist er alt und hat Lücken, die heute niemand mehr so abschließen würde. Lassen Sie sich deshalb vor dem Notartermin den Versicherungsschein und die Bedingungen geben.",
+    "Kündigen Sie den alten Vertrag erst, wenn der neue feststeht. Finanziert eine Bank mit, will sie meist einen Nachweis über den Gebäudeschutz sehen."
+   ],
+   "wichtig": [
+    [
+     "wohngebaeude/elementar",
+     "Starkregen, Rückstau und Hochwasser sind in vielen Tarifen nur gegen Aufpreis dabei."
+    ],
+    [
+     "wohngebaeude/grobe_fahrlaessigkeit",
+     "Kerze vergessen, Fenster gekippt: Ohne diese Klausel darf der Versicherer kürzen."
+    ],
+    [
+     "wohngebaeude/ableitungsrohre",
+     "Rohre unter Haus und Grundstück zu erneuern kostet schnell viel Geld, gerade bei älteren Häusern."
+    ]
+   ],
+   "sparten": [
+    [
+     "wohngebaeude",
+     "Der wichtigste Vertrag rund um das Haus. Auf den Verzicht auf Unterversicherung achten.",
+     [
+      "elementar",
+      "ableitungsrohre",
+      "unterversicherungsverzicht"
+     ]
+    ],
+    [
+     "risikoleben",
+     "Mit Kredit fast unverzichtbar. Eine fallende Summe kann zur Restschuld passen.",
+     [
+      "summe_fallend_waehlbar",
+      "verlaengerung_ohne_gp",
+      "nachversicherung_ereignis"
+     ]
+    ],
+    [
+     "hausrat",
+     "Mehr Fläche bedeutet mehr Hausrat. Neue Wohnfläche melden.",
+     [
+      "unterversicherungsverzicht",
+      "elementar",
+      "ueberspannung"
+     ]
+    ],
+    [
+     "phv",
+     "Schäden durch das selbst bewohnte Haus gehören in die Privathaftpflicht, zum Beispiel ein Dachziegel, der auf ein Auto fällt.",
+     [
+      "immobilie_selbstgenutzt",
+      "photovoltaik",
+      "allmaehlichkeit"
+     ]
+    ],
+    [
+     "hug",
+     "Nur nötig, wenn Sie vermieten oder das Haus nicht selbst bewohnen.",
+     [
+      "winterdienst",
+      "mietsach",
+      "vermoegensschaeden"
+     ]
+    ]
+   ],
+   "schritte": [
+    "Vor dem Notartermin: Versicherungsschein, Bedingungen und bekannte Vorschäden vom Verkäufer geben lassen.",
+    "Den Eigentümerwechsel dem Gebäudeversicherer melden.",
+    "Entscheiden, ob der Vertrag bleibt. Sie dürfen innerhalb eines Monats nach dem Erwerb kündigen, sofort oder zum Ende der laufenden Versicherungsperiode.",
+    "Der Erwerb gilt erst mit der Eintragung im Grundbuch, nicht schon mit dem Notarvertrag.",
+    "Den neuen Vertrag so beginnen lassen, dass keine Lücke entsteht."
+   ],
+   "quellen": [
+    [
+     "§ 95 VVG: Veräußerung der versicherten Sache",
+     "https://www.gesetze-im-internet.de/vvg_2008/__95.html"
+    ],
+    [
+     "§ 96 VVG: Kündigung nach Veräußerung",
+     "https://www.gesetze-im-internet.de/vvg_2008/__96.html"
+    ]
+   ]
+  },
+  {
+   "slug": "hausbau",
+   "titel": "Wir bauen ein Haus",
+   "kurz": "Hausbau",
+   "frage": "Hausbau: Welche Versicherungen brauchen Bauherren?",
+   "antwort": "Vor dem ersten Spatenstich brauchen Sie eine Bauherren-Haftpflicht, wenn Ihre Privathaftpflicht die Bausumme nicht abdeckt. Dazu kommt ein früher Abschluss der Wohngebäudeversicherung, die den Rohbau oft schon gegen Feuer schützt.",
+   "text": [
+    "Als Bauherr sind Sie für die Sicherheit auf der Baustelle mitverantwortlich, auch wenn eine Baufirma arbeitet. Fällt jemand in die Baugrube oder bekommt das Nachbarhaus Risse, kann das teuer werden. Kleine Bauvorhaben deckt manche Privathaftpflicht mit ab, aber nur bis zu einer festen Bausumme.",
+    "Streit mit Baufirmen ist im normalen Rechtsschutz fast immer ausgeschlossen. Rechnen Sie also nicht damit, dass ein vorhandener Vertrag hier hilft."
+   ],
+   "wichtig": [
+    [
+     "bauherren/nachbar_senkung",
+     "Zahlt, wenn sich das Nachbargrundstück durch den Bau senkt."
+    ],
+    [
+     "bauherren/eigenleistung",
+     "Wer selbst mit anpackt, muss das im Vertrag stehen haben."
+    ],
+    [
+     "bauherren/bauzeit_monate",
+     "Dauert der Bau länger als geplant, darf der Schutz nicht vorher enden."
+    ]
+   ],
+   "sparten": [
+    [
+     "bauherren",
+     "Für die Zeit vom Baubeginn bis zur Abnahme. Einmaliger Beitrag, abhängig von der Bausumme.",
+     [
+      "nachbar_senkung",
+      "eigenleistung",
+      "leitungsschaeden"
+     ]
+    ],
+    [
+     "wohngebaeude",
+     "Früh abschließen: Viele Versicherer schützen den Rohbau ohne Zusatzbeitrag gegen Feuer.",
+     [
+      "elementar",
+      "photovoltaik",
+      "waermepumpe"
+     ]
+    ],
+    [
+     "risikoleben",
+     "Der Kredit läuft lange. Fällt ein Einkommen weg, muss er trotzdem bezahlt werden.",
+     [
+      "summe_fallend_waehlbar",
+      "verlaengerung_ohne_gp",
+      "nachversicherung_ereignis"
+     ]
+    ],
+    [
+     "rechtsschutz",
+     "Baustreit ist meist ausgeschlossen. Nur wenige Tarife leisten hier überhaupt.",
+     [
+      "baurisiko",
+      "verwaltungsrecht",
+      "telefonberatung"
+     ]
+    ]
+   ],
+   "schritte": [
+    "In der Privathaftpflicht nachsehen, bis zu welcher Bausumme Bauvorhaben mitversichert sind.",
+    "Bauherren-Haftpflicht vor Beginn der ersten Arbeiten abschließen, auch vor einem Abriss.",
+    "Private Helfer bei der Berufsgenossenschaft der Bauwirtschaft (BG BAU) anmelden.",
+    "Nach dem Einzug den Vertrag für das fertige Haus prüfen: Wohnfläche, Photovoltaik, Wärmepumpe."
+   ],
+   "quellen": [
+    [
+     "BG BAU: Informationen für private Bauherren",
+     "https://www.bgbau.de"
+    ]
+   ]
+  },
+  {
+   "slug": "hund-oder-katze",
+   "titel": "Ein Hund oder eine Katze zieht ein",
+   "kurz": "Hund oder Katze",
+   "frage": "Neues Haustier: Welche Versicherungen brauchen Hund und Katze?",
+   "antwort": "Für einen Hund brauchen Sie eine eigene Hundehalter-Haftpflicht, in sechs Bundesländern ist sie für alle Hunde Pflicht. Eine Katze ist über die Privathaftpflicht mitversichert. Gegen hohe Tierarztkosten hilft bei beiden eine OP- oder Krankenversicherung.",
+   "text": [
+    "Als Halter haften Sie für Schäden durch Ihren Hund auch dann, wenn Sie nichts falsch gemacht haben. Die normale Privathaftpflicht zahlt dafür nicht. Für alle Hunde vorgeschrieben ist die Versicherung in Berlin, Hamburg, Niedersachsen, Sachsen-Anhalt, Schleswig-Holstein und Thüringen. In den meisten anderen Ländern gilt eine Pflicht nur für bestimmte Hunde.",
+    "Bei der Krankenversicherung zählt der Zeitpunkt. Was vor dem Abschluss bekannt war, ist meist ausgeschlossen, und viele Tarife nehmen ältere Tiere nicht mehr auf. Eine OP-Versicherung deckt nur Eingriffe, der Vollschutz auch normale Behandlungen."
+   ],
+   "wichtig": [
+    [
+     "tierhalter/leinenzwang",
+     "Der Schutz muss auch gelten, wenn der Hund trotz Leinenpflicht frei lief."
+    ],
+    [
+     "tierhalter/mietsach_immobilie",
+     "Zerkratzte Türen und Böden in der Mietwohnung sind ein häufiger Streitfall."
+    ],
+    [
+     "tierop/erbkrankheiten",
+     "Hüfte und Ellenbogen sind bei vielen Rassen das größte Kostenrisiko."
+    ]
+   ],
+   "sparten": [
+    [
+     "tierhalter",
+     "Der wichtigste Vertrag für Hundehalter.",
+     [
+      "leinenzwang",
+      "mietsach_immobilie",
+      "fremdhueter"
+     ]
+    ],
+    [
+     "tierop",
+     "Für Hunde: zahlt Operationen samt Vor- und Nachbehandlung.",
+     [
+      "erbkrankheiten",
+      "vor_nachbehandlung",
+      "lebenslang"
+     ]
+    ],
+    [
+     "katzenop",
+     "Für Katzen: zahlt Operationen, zum Beispiel nach einem Unfall.",
+     [
+      "erbkrankheiten",
+      "vor_nachbehandlung",
+      "lebenslang"
+     ]
+    ],
+    [
+     "tierkranken",
+     "Vollschutz für beide, deutlich umfassender als der OP-Schutz.",
+     [
+      "chronisch",
+      "medikamente",
+      "lebenslang"
+     ]
+    ],
+    [
+     "phv",
+     "Katzen und andere kleine Haustiere sind hier mitversichert. Wer fremde Hunde ausführt, sollte auf diese Klausel achten.",
+     [
+      "fremde_hunde_pferde",
+      "mietsachen_immobilie",
+      "gefaelligkeit"
+     ]
+    ]
+   ],
+   "schritte": [
+    "Die Haftpflicht vor dem Einzug des Hundes abschließen und die Regeln Ihres Bundeslandes nachlesen.",
+    "Alle Personen nennen, die mit dem Hund gehen. Hundesitter sollten mitversichert sein.",
+    "Bei OP- und Krankenversicherung zuerst Wartezeit, Höchstalter und Ausschlüsse vergleichen.",
+    "Tierarztberichte von Anfang an aufheben."
+   ],
+   "quellen": [
+    [
+     "transparent-beraten.de: Pflicht nach Bundesländern",
+     "https://www.transparent-beraten.de/hundehaftpflichtversicherung/pflicht/"
+    ],
+    [
+     "§ 833 BGB: Haftung des Tierhalters",
+     "https://www.gesetze-im-internet.de/bgb/__833.html"
+    ]
+   ]
+  },
+  {
+   "slug": "berufsstart",
+   "titel": "Ich starte in den Beruf",
+   "kurz": "Berufsstart",
+   "frage": "Berufsstart und erste eigene Wohnung: Welche Versicherungen zuerst?",
+   "antwort": "Zuerst eine eigene Privathaftpflicht, sobald der Schutz über die Eltern endet. Danach die Berufsunfähigkeitsversicherung, denn sie ist jung und gesund am leichtesten zu bekommen. Alles andere kann warten.",
+   "text": [
+    "Während der ersten Ausbildung sind Sie meist über die Haftpflicht der Eltern geschützt. Wann das genau endet, regeln die Tarife unterschiedlich, etwa bei einem zweiten Studium, einer Pause oder einer Heirat. Fragen Sie nach, bevor die erste Lücke entsteht.",
+    "Bei der Berufsunfähigkeit entscheidet die Gesundheit über Annahme und Beitrag. Jede Diagnose aus der Studienzeit kann später zu einem Ausschluss führen. Achten Sie darauf, dass Sie die Rente später ohne neue Fragen erhöhen können, denn das Einkommen wächst meist noch."
+   ],
+   "wichtig": [
+    [
+     "bu/verzicht_abstrakte_verweisung",
+     "Der Versicherer darf Sie nicht auf einen anderen Beruf verweisen, den Sie theoretisch ausüben könnten."
+    ],
+    [
+     "bu/nachversicherung_ohne_anlass",
+     "Die Rente wächst mit dem Gehalt, ohne neue Gesundheitsfragen."
+    ],
+    [
+     "phv/schluessel_beruflich",
+     "Verlieren Sie den Schlüssel oder die Karte der Firma, kann der Austausch der Schließanlage sehr teuer werden."
+    ]
+   ],
+   "sparten": [
+    [
+     "phv",
+     "Der wichtigste erste Vertrag: Ohne ihn zahlen Sie für Schäden bei anderen mit Ihrem ganzen Vermögen.",
+     [
+      "schluessel_beruflich",
+      "mietsachen_immobilie",
+      "forderungsausfall"
+     ]
+    ],
+    [
+     "bu",
+     "Je früher, desto leichter. Die Gesundheitsfragen genau und vollständig beantworten.",
+     [
+      "verzicht_abstrakte_verweisung",
+      "nachversicherung_ohne_anlass",
+      "ausscheiden_beruf"
+     ]
+    ],
+    [
+     "gf",
+     "Eine Alternative, wenn eine BU wegen des Berufs zu teuer ist. Gezahlt wird beim Verlust einer Fähigkeit, zum Beispiel Gehen oder Sehen.",
+     [
+      "umtausch_bu",
+      "nachversicherung",
+      "psyche"
+     ]
+    ],
+    [
+     "hausrat",
+     "Lohnt sich, wenn Sie die Einrichtung nicht aus eigener Tasche ersetzen könnten. Ein Zimmer in der Ausbildung ist oft noch über die Eltern geschützt.",
+     [
+      "fahrrad",
+      "unterversicherungsverzicht",
+      "phishing"
+     ]
+    ],
+    [
+     "rechtsschutz",
+     "Für Streit mit dem Arbeitgeber gilt meist eine Wartezeit von einigen Monaten.",
+     [
+      "arbeitsrecht",
+      "aufhebungsvertrag",
+      "telefonberatung"
+     ]
+    ]
+   ],
+   "schritte": [
+    "Bei den Eltern nachfragen, bis wann Sie dort mitversichert sind, am besten schriftlich vom Versicherer.",
+    "Vor dem BU-Antrag eine Auskunft über die gespeicherten Diagnosen bei der Krankenkasse anfordern.",
+    "Mit einer anonymen Voranfrage klären, welche Versicherer Sie zu normalen Bedingungen nehmen.",
+    "Handy-, Brillen- und Restschuldversicherungen kritisch prüfen. Sie sichern selten einen Schaden ab, der die Existenz bedroht."
+   ],
+   "quellen": [
+    [
+     "§ 19 VVG: Anzeigepflicht",
+     "https://www.gesetze-im-internet.de/vvg_2008/__19.html"
+    ]
+   ]
+  },
+  {
+   "slug": "ruhestand",
+   "titel": "Ich gehe in Rente",
+   "kurz": "Ruhestand",
+   "frage": "Ruhestand: Welche Versicherungen brauche ich noch?",
+   "antwort": "Haftpflicht, Hausrat und Wohngebäude bleiben wichtig. Berufsunfähigkeit und Krankentagegeld verlieren mit dem Ende des Arbeitslebens ihren Zweck. Neu in den Blick rücken Pflege, Reiseschutz und eine Unfallversicherung, die Vorerkrankungen fair behandelt.",
+   "text": [
+    "Mit dem letzten Arbeitstag fällt das Risiko weg, das Einkommen durch Krankheit zu verlieren. Ob eine Risikolebensversicherung noch nötig ist, hängt davon ab, ob noch ein Kredit läuft oder jemand auf Ihr Einkommen angewiesen ist.",
+    "Bei der Unfallversicherung kommt es im Alter auf eine Klausel besonders an: War eine Krankheit an den Folgen beteiligt, kürzen viele Tarife die Leistung. Gute Tarife tun das erst ab einem hohen Anteil oder gar nicht."
+   ],
+   "wichtig": [
+    [
+     "unfall/mitwirkung",
+     "Ab welchem Anteil einer Vorerkrankung wird gekürzt? Je höher die Grenze, desto besser."
+    ],
+    [
+     "phv/deliktunfaehige_erwachsene",
+     "Wer an Demenz erkrankt, haftet oft nicht mehr. Der Tarif sollte Geschädigten trotzdem zahlen."
+    ],
+    [
+     "pflege/ambulant_gleich_stationaer",
+     "Die meisten Menschen möchten zu Hause gepflegt werden. Dann sollte auch dort die volle Leistung fließen."
+    ]
+   ],
+   "sparten": [
+    [
+     "phv",
+     "Alten Vertrag prüfen. Deckungssumme und Demenzklausel sind in alten Tarifen oft schwach.",
+     [
+      "deliktunfaehige_erwachsene",
+      "fremde_hunde_pferde",
+      "schluessel_privat"
+     ]
+    ],
+    [
+     "unfall",
+     "Auf Mitwirkung, Knochenbrüche durch Kraftanstrengung und Hilfe zu Hause achten.",
+     [
+      "mitwirkung",
+      "kraftanstrengung",
+      "bewusstsein"
+     ]
+    ],
+    [
+     "reise",
+     "Für Reisen ins Ausland. Viele Tarife haben ein Höchstalter oder werden ab einem bestimmten Alter teurer.",
+     [
+      "ruecktransport_sinnvoll",
+      "vorerkrankung_akut",
+      "verlaengerung_transportunfaehig"
+     ]
+    ],
+    [
+     "pflege",
+     "Mit steigendem Alter teurer und schwerer zu bekommen. Vorerkrankungen entscheiden mit.",
+     [
+      "ambulant_gleich_stationaer",
+      "leistung_pg1",
+      "dynamik"
+     ]
+    ],
+    [
+     "sterbegeld",
+     "Nur sinnvoll, wenn für die Bestattung kein Geld zurückgelegt ist. Oft reicht Erspartes.",
+     [
+      "ohne_gesundheitsfragen",
+      "unfall_sofort",
+      "ueberschuss"
+     ]
+    ],
+    [
+     "rechtsschutz",
+     "Den Baustein Arbeitsrecht nach dem Berufsleben aus dem Vertrag nehmen lassen, das kann den Beitrag senken.",
+     [
+      "sozialrecht_widerspruch",
+      "verwaltungsrecht",
+      "familie_erbe"
+     ]
+    ]
+   ],
+   "schritte": [
+    "Liste aller Verträge machen und bei jedem fragen, welcher Schaden damit abgesichert ist.",
+    "Berufsunfähigkeit und Krankentagegeld: Enddatum nachsehen und zum Rentenbeginn beenden.",
+    "Alte Verträge nicht vorschnell kündigen. Erst prüfen, ob Sie im neuen Tarif noch angenommen werden.",
+    "Bezugsberechtigte Personen und wichtige Unterlagen für Angehörige zusammenstellen."
+   ],
+   "quellen": [
+    [
+     "Alttarif-Check: alte Verträge prüfen",
+     "../../alttarif-check/"
+    ]
+   ]
+  }
+ ]
+}

@@ -235,7 +235,7 @@ ${zeilen}
 </tbody></table></div>
 <div class="avb-korb" id="avb-korb" hidden><span><b>0</b> von 4 Tarifen im Vergleich</span><a class="btn" href="vergleich/">Jetzt vergleichen</a><button type="button" class="btn-ghost">Leeren</button></div>
 </div>
-${klauselLinks(sp)}${faqHtml}<h2 id="kriterien">Die ${kat.kriterien.length} Kriterien</h2>
+${klauselLinks(sp)}${faqHtml}${tarife.length >= 8 ? `<p>Was ist in dieser Sparte üblich, was selten? Das zeigt der <a href="../marktstandard/#${sp}">Marktstandard ${esc(kat.name)}</a>.</p>\n` : ''}<h2 id="kriterien">Die ${kat.kriterien.length} Kriterien</h2>
 <p class="meta">Katalog ${esc(kat.version)}. ${kat.regeln.map(esc).join(' ')}</p>
 <div class="vtab-wrap"><table class="vtab"><thead><tr><th scope="col">Kriterium</th><th scope="col">Gruppe</th><th scope="col" class="num">Gewicht</th><th scope="col">Mindeststandard</th></tr></thead><tbody>
 ${krit}
@@ -317,6 +317,11 @@ const startSeite = (daten) => {
 ${daten.sparten.map(s => `<a class="scard" href="${s.id}/"><h2>${esc(s.name)}</h2><p>${s.tarife.length} Tarife · ${s.kriterien.length} Kriterien</p><p class="meta">Top 3: ${s.tarife.slice(0, 3).map(t => esc(`${t.anbieter} ${t.tarif} (${t.bewertung.score})`)).join(' · ')}</p></a>`).join('\n')}
 <a class="scard" href="vergleich/"><h2>Direktvergleich als PDF</h2><p>Zwei bis vier Tarife Punkt für Punkt nebeneinander, jede Regelung mit Fundstelle.</p></a>
 <a class="scard" href="beste-bedingungen-2027/"><h2>Beste Bedingungen 2027</h2><p>Die ersten drei Plätze je Sparte und was die Tarife von den meisten abhebt.</p></a>
+<a class="scard" href="begriffe/"><h2>Klauseln einfach erklärt</h2><p>Was heißt grobe Fahrlässigkeit, Unterversicherung oder Gliedertaxe? Mit Beispiel und Tarifen, die es gut regeln.</p></a>
+<a class="scard" href="../lebenslagen/"><h2>Wegweiser nach Lebenslage</h2><p>Kind, Hauskauf oder Berufsstart: welche Sparten dann zählen und auf welche drei Klauseln es ankommt.</p></a>
+<a class="scard" href="marktstandard/"><h2>Marktstandard</h2><p>Was hat fast jeder Tarif, was ist selten? Der Anteil der Tarife je Leistung, für jede Sparte ausgezählt.</p></a>
+<a class="scard" href="../merkliste/"><h2>Merkliste</h2><p>Tarife merken und sehen, ob sich die Bedingungen geändert haben. Ohne Konto, auf Wunsch per RSS.</p></a>
+<a class="scard" href="benchmark/"><h2>Benchmark für Versicherer</h2><p>Wo steht jeder Tarif gegenüber dem Markt, und welche Regelungen fehlen bis zur nächsten Klasse?</p></a>
 <a class="scard" href="klauseln/"><h2>Klausel-Finder</h2><p>Wer zahlt Fahrraddiebstahl, Marderschäden oder Schäden bei Demenz? ${klauselFragen().length} konkrete Fragen, beantwortet aus den Bedingungen.</p></a>
 <a class="scard" href="../alttarif-check/"><h2>Alttarif-Check</h2><p>Ist der Vertrag von 2015 noch gut? Einige Fragen beantworten und mit heutigen Tarifen vergleichen.</p></a>
 <a class="scard" href="einbauen/"><h2>Vergleich zum Einbauen</h2><p>Unsere Ranglisten kostenlos auf der eigenen Website zeigen, zum Beispiel als Makler.</p></a>
@@ -383,7 +388,7 @@ const ANB_METHODE = `Der Anbieter-Score fasst die Bedingungsstärke eines Versic
 const anbieterSeite = (daten) => {
   const sp = daten.sparten;
   const zelle = (a, s) => { const x = a.sparten.find(y => y.sparte === s.id); return x?.spitze ? `<a href="../tarif/${x.spitze.id}/" title="${esc(x.spitze.tarif)}${x.vorlaeufig ? ' (vorläufig)' : ''}">${x.vorlaeufig ? '(' + x.spitze.score + ')' : x.spitze.score}</a>` : '–'; };
-  const zeile = a => `<tr id="${a.id}"><td class="num" data-l="Rang">${a.rang ?? '–'}</td><th scope="row">${esc(a.name)}<span>${a.tarife} Tarife in ${a.sparten_gesamt} Sparten</span></th><td class="num" data-l="Anbieter-Score"><b>${a.score ?? '–'}</b></td><td data-l="Klasse">${a.klasse ? `<span class="avb-kl ${KL_CSS[a.klasse]}">${esc(a.klasse)}</span>` : `<span class="avb-kl k0">${a.score == null ? 'vorläufig' : 'zu wenig Sparten'}</span>`}</td><td class="num vmute" data-l="Einstieg">${a.einstieg_score ?? '–'}</td>${sp.map(s => `<td class="num vmute" data-l="${esc(s.name)}">${zelle(a, s)}</td>`).join('')}</tr>`;
+  const zeile = a => `<tr id="${a.id}"><td class="num" data-l="Rang">${a.rang ?? '–'}</td><th scope="row">${esc(a.name)}<span>${a.tarife} Tarife in ${a.sparten_gesamt} Sparten · <a href="../benchmark/?v=${a.id}">Benchmark</a></span></th><td class="num" data-l="Anbieter-Score"><b>${a.score ?? '–'}</b></td><td data-l="Klasse">${a.klasse ? `<span class="avb-kl ${KL_CSS[a.klasse]}">${esc(a.klasse)}</span>` : `<span class="avb-kl k0">${a.score == null ? 'vorläufig' : 'zu wenig Sparten'}</span>`}</td><td class="num vmute" data-l="Einstieg">${a.einstieg_score ?? '–'}</td>${sp.map(s => `<td class="num vmute" data-l="${esc(s.name)}">${zelle(a, s)}</td>`).join('')}</tr>`;
   const G = daten.anbieter.filter(a => a.gewertet), R = daten.anbieter.filter(a => !a.gewertet);
   const tab = (L) => `<div class="vtab-wrap"><table class="vtab gtab rl"><thead><tr><th scope="col" class="num">Rang</th><th scope="col">Anbieter</th><th scope="col" class="num">Score</th><th scope="col">Klasse</th><th scope="col" class="num" title="Mittelwert der günstigsten Tarifstufen">Einstieg</th>${sp.map(s => `<th scope="col" class="num" title="${esc(s.name)}: Score des besten Tarifs">${esc(s.name.split(/[ -]/)[0])}</th>`).join('')}</tr></thead><tbody>
 ${L.map(zeile).join('\n')}
@@ -674,3 +679,7 @@ await import('./build-schadenfall.mjs'); // Schadenfall-Check aus daten/avb.json
 await import('./build-auswertung.mjs'); // Beste Bedingungen <Jahr> aus daten/avb/auswertung-<jahr>.json
 await import('./build-korrektur.mjs'); // Korrekturweg und Protokoll aus daten/avb/korrekturen.json
 await import('./build-aenderungen.mjs'); // Änderungsmelder aus daten/avb/fassungen.json
+await import('./build-marktstandard.mjs'); // Anteil der Tarife je Leistung
+await import('./build-begriffe.mjs'); // Klauseln einfach erklärt aus daten/avb/begriffe.json
+await import('./build-lebenslagen.mjs'); // Wegweiser aus daten/lebenslagen.json
+await import('./build-benchmark.mjs'); // Benchmark je Versicherer, Merkliste und RSS je Tarif

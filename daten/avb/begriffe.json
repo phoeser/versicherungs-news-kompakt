@@ -1,0 +1,359 @@
+{
+ "hinweis": "Von Hand geschrieben. Zahlen und Tarife ergänzt tools/build-begriffe.mjs aus daten/avb.json.",
+ "begriffe": [
+  {
+   "slug": "grobe-fahrlaessigkeit",
+   "name": "Grobe Fahrlässigkeit",
+   "frage": "Was heißt grobe Fahrlässigkeit in der Versicherung?",
+   "kurz": "Grob fahrlässig handelt, wer etwas nicht beachtet, das in der Situation jedem hätte einleuchten müssen. Der Versicherer darf dann je nach Schwere kürzen, es sei denn, der Vertrag verzichtet darauf.",
+   "text": [
+    "Ein kleiner Fehler ist einfache Fahrlässigkeit, dafür ist eine Versicherung da. Grob wird es, wenn die Sorgfalt in besonders schwerem Maß verletzt wurde. Das Gesetz erlaubt dem Versicherer dann, die Leistung passend zur Schwere der Schuld zu kürzen.",
+    "Viele neuere Tarife verzichten auf diese Kürzung. Entscheidend ist, bis zu welcher Schadenhöhe. Ein Verzicht bis 5.000 Euro hilft bei einem Wohnungsbrand kaum."
+   ],
+   "beispiel": "Sie zünden im Advent Kerzen an und gehen mit der Nachbarin auf einen Kaffee. Der Kranz brennt, der Schaden beträgt 40.000 Euro. Setzt der Versicherer eine Kürzung von 50 Prozent durch, bleiben Sie auf 20.000 Euro sitzen. Mit einem vollen Verzicht zahlt er alles.",
+   "achten": [
+    "Gilt der Verzicht bis zur vollen Versicherungssumme oder nur bis zu einem Betrag?",
+    "Sind Pflichten aus dem Vertrag ausgenommen, zum Beispiel Rauchmelder oder abgeschlossene Türen?",
+    "Im Auto bleiben Alkohol, Drogen und Diebstahl fast immer außen vor."
+   ],
+   "kriterien": [
+    "hausrat/grobe_fahrlaessigkeit",
+    "wohngebaeude/grobe_fahrlaessigkeit",
+    "kfz/grobe_fahrlaessigkeit"
+   ],
+   "recht": [
+    [
+     "§ 81 VVG",
+     "https://www.gesetze-im-internet.de/vvg_2008/__81.html"
+    ]
+   ]
+  },
+  {
+   "slug": "unterversicherung",
+   "name": "Unterversicherung",
+   "frage": "Was bedeutet Unterversicherung?",
+   "kurz": "Unterversichert ist, wer für seine Sachen eine deutlich zu niedrige Summe vereinbart hat. Der Versicherer zahlt dann auch kleine Schäden nur anteilig.",
+   "text": [
+    "Die Versicherungssumme soll dem Wert aller versicherten Sachen entsprechen, und zwar dem Neuwert. Liegt sie erheblich darunter, wird jeder Schaden im selben Verhältnis gekürzt. Das trifft auch einen kleinen Schaden, der weit unter der Summe liegt.",
+    "Der Unterversicherungsverzicht schaltet diese Rechnung ab. Meist gilt er nur, wenn Sie einen festen Betrag je Quadratmeter wählen oder die Wohnfläche richtig angeben."
+   ],
+   "beispiel": "Ihr Hausrat ist 80.000 Euro wert, versichert sind 40.000 Euro. Ein Rohrbruch verursacht 10.000 Euro Schaden. Weil nur die Hälfte des Werts versichert ist, bekommen Sie auch nur die Hälfte: 5.000 Euro.",
+   "achten": [
+    "Steht der Verzicht ausdrücklich in den Bedingungen und woran ist er geknüpft?",
+    "Umzug, Anbau und größere Anschaffungen melden.",
+    "Beim Haus auf den gleitenden Neuwert achten, damit die Summe mit den Baupreisen steigt."
+   ],
+   "kriterien": [
+    "hausrat/unterversicherungsverzicht",
+    "wohngebaeude/unterversicherungsverzicht"
+   ],
+   "recht": [
+    [
+     "§ 75 VVG",
+     "https://www.gesetze-im-internet.de/vvg_2008/__75.html"
+    ]
+   ]
+  },
+  {
+   "slug": "forderungsausfall",
+   "name": "Forderungsausfall",
+   "frage": "Was ist eine Forderungsausfalldeckung?",
+   "kurz": "Sie hilft, wenn Ihnen jemand einen Schaden zufügt, aber weder Geld noch eine Haftpflichtversicherung hat. Dann zahlt Ihre eigene Haftpflicht.",
+   "text": [
+    "Normalerweise schützt die Privathaftpflicht andere vor Schäden, die Sie verursachen. Mit der Forderungsausfalldeckung schützt sie auch Sie selbst. Eine Privathaftpflicht ist in Deutschland nicht vorgeschrieben, deshalb gibt es Menschen ohne diesen Schutz.",
+    "In der Regel müssen Sie erst ein Urteil oder einen anderen vollstreckbaren Titel haben und zeigen, dass beim Verursacher nichts zu holen ist."
+   ],
+   "beispiel": "Ein Radfahrer ohne Versicherung fährt Sie an. Sie fallen monatelang aus und bekommen vor Gericht 60.000 Euro zugesprochen. Der Radfahrer kann nicht zahlen. Mit der Klausel übernimmt Ihre eigene Haftpflicht den Betrag.",
+   "achten": [
+    "Gibt es eine Mindestschadenhöhe? Manche Tarife zahlen erst ab einigen Tausend Euro.",
+    "Zahlt der Tarif auch, wenn der andere mit Vorsatz gehandelt hat?",
+    "Hilft ein Rechtsschutz dabei, den Titel zu bekommen?"
+   ],
+   "kriterien": [
+    "phv/forderungsausfall",
+    "phv/forderungsausfall_vorsatz",
+    "phv/forderungsausfall_mindestschaden",
+    "tierhalter/forderungsausfall"
+   ],
+   "recht": []
+  },
+  {
+   "slug": "mietsachschaeden",
+   "name": "Mietsachschäden",
+   "frage": "Was sind Mietsachschäden?",
+   "kurz": "Das sind Schäden an Dingen, die Ihnen nicht gehören, sondern gemietet, geliehen oder gepachtet sind. Bei der Wohnung ist das meist versichert, bei beweglichen Sachen längst nicht immer.",
+   "text": [
+    "Früher schloss die Haftpflicht Schäden an fremden Sachen in Ihrer Obhut grundsätzlich aus. Heute ist die gemietete Wohnung fast überall eingeschlossen. Gemeint sind fest verbaute Teile wie Waschbecken, Böden und Türen.",
+    "Für bewegliche Sachen gelten oft niedrigere Höchstbeträge. Abnutzung, Glas und Schimmel sind häufig ausgenommen."
+   ],
+   "beispiel": "Ihnen fällt eine Parfümflasche ins Waschbecken der Mietwohnung, es bekommt einen Sprung. Das ist ein Mietsachschaden am Gebäude. Lassen Sie dagegen den geliehenen Beamer fallen, geht es um eine bewegliche Sache.",
+   "achten": [
+    "Wie hoch ist die Summe für bewegliche Sachen?",
+    "Sind Ferienwohnung und Hotelzimmer samt Einrichtung enthalten?",
+    "Beim Hund: Zählen zerkratzte Türen und Böden in der Mietwohnung mit?"
+   ],
+   "kriterien": [
+    "phv/mietsachen_immobilie",
+    "phv/mietsachen_beweglich",
+    "phv/mietsachen_beweglich_summe",
+    "tierhalter/mietsach_immobilie"
+   ],
+   "recht": []
+  },
+  {
+   "slug": "gefaelligkeitsschaeden",
+   "name": "Gefälligkeitsschäden",
+   "frage": "Was sind Gefälligkeitsschäden?",
+   "kurz": "Das sind Schäden, die beim unentgeltlichen Helfen passieren, etwa beim Umzug eines Freundes. Rechtlich haften Helfer oft nicht, deshalb zahlt die Haftpflicht nur mit einer passenden Klausel.",
+   "text": [
+    "Wer aus Freundschaft hilft, soll nicht für jedes Missgeschick geradestehen. Gerichte gehen deshalb bei leichter Fahrlässigkeit häufig davon aus, dass niemand haftet. Für die Haftpflicht heißt das: kein Anspruch, keine Zahlung.",
+    "Mit der Klausel verzichtet der Versicherer auf diesen Einwand und zahlt trotzdem. So muss der Freund nicht auf dem Schaden sitzen bleiben."
+   ],
+   "beispiel": "Sie tragen beim Umzug den Fernseher Ihres Bruders und stolpern. Ohne die Klausel lehnt der Versicherer ab, weil Sie rechtlich nicht haften. Mit der Klausel bekommt Ihr Bruder den Schaden ersetzt.",
+   "achten": [
+    "Gibt es einen Höchstbetrag?",
+    "Gilt die Klausel auch für Schäden an der Wohnung, die gerade renoviert wird?",
+    "Wer im selben Vertrag mitversichert ist, bekommt meist nichts."
+   ],
+   "kriterien": [
+    "phv/gefaelligkeit",
+    "tierhalter/gefaelligkeit"
+   ],
+   "recht": []
+  },
+  {
+   "slug": "deliktunfaehigkeit",
+   "name": "Deliktunfähigkeit",
+   "frage": "Was bedeutet deliktunfähig?",
+   "kurz": "Deliktunfähig ist, wer für einen Schaden rechtlich nicht verantwortlich gemacht werden kann. Das gilt für Kinder unter sieben Jahren und zum Beispiel für Menschen mit fortgeschrittener Demenz.",
+   "text": [
+    "Haftet niemand, muss auch keine Haftpflicht zahlen. Der Geschädigte geht leer aus, außer jemand hat seine Aufsichtspflicht verletzt. Bei Unfällen mit Autos, Bahnen und Seilbahnen liegt die Grenze für Kinder bei zehn Jahren, solange sie nicht mit Absicht handeln.",
+    "Manche Tarife zahlen auf Ihren Wunsch trotzdem. Wichtig sind die Höhe und ob nur Kinder oder auch Erwachsene genannt sind."
+   ],
+   "beispiel": "Ihre fünfjährige Tochter ritzt mit einem Stein ein Herz in das Auto des Nachbarn. Sie haben gut aufgepasst, es ging nur sehr schnell. Rechtlich bekommt der Nachbar nichts. Mit der Klausel ist der Lack bezahlt und der Frieden gerettet.",
+   "achten": [
+    "Bis zu welchem Betrag wird gezahlt?",
+    "Sind auch erwachsene Personen eingeschlossen, etwa ein Elternteil mit Demenz im Haushalt?",
+    "Zahlt der Tarif auch, wenn ein anderer Versicherer schon leisten müsste?"
+   ],
+   "kriterien": [
+    "phv/deliktunfaehige_kinder",
+    "phv/deliktunfaehige_erwachsene"
+   ],
+   "recht": [
+    [
+     "§ 827 BGB",
+     "https://www.gesetze-im-internet.de/bgb/__827.html"
+    ],
+    [
+     "§ 828 BGB",
+     "https://www.gesetze-im-internet.de/bgb/__828.html"
+    ]
+   ]
+  },
+  {
+   "slug": "allmaehlichkeitsschaeden",
+   "name": "Allmählichkeitsschäden",
+   "frage": "Was sind Allmählichkeitsschäden?",
+   "kurz": "Das sind Schäden, die langsam entstehen, durch Feuchtigkeit, Wärme, Rauch oder Gase. Es gibt keinen einzelnen Moment, in dem etwas kaputtging, und genau das ist in alten Verträgen das Problem.",
+   "text": [
+    "Ein geplatzter Schlauch ist ein plötzliches Ereignis. Ein undichter Anschluss, der wochenlang tropft, ist es nicht. Ältere Haftpflichtverträge schließen solche Schäden aus, neuere decken sie meist mit ab.",
+    "Die Klausel betrifft Schäden bei anderen, also zum Beispiel beim Vermieter oder beim Nachbarn. Für das eigene Haus ist die Wohngebäudeversicherung zuständig."
+   ],
+   "beispiel": "Sie schließen die Spülmaschine selbst an. Der Schlauch ist nicht ganz fest und tropft monatelang in die Wand. Erst als der Nachbar unter Ihnen einen Fleck an der Decke hat, fällt es auf.",
+   "achten": [
+    "Steht im Vertrag ein Ausschluss für Allmählichkeit? In älteren Verträgen kommt das öfter vor.",
+    "Schäden früh melden, sobald sie auffallen.",
+    "Schimmel durch falsches Lüften ist fast nie versichert."
+   ],
+   "kriterien": [
+    "phv/allmaehlichkeit",
+    "tierhalter/allmaehlichkeit",
+    "hug/allmaehlichkeit",
+    "bauherren/allmaehlichkeit"
+   ],
+   "recht": []
+  },
+  {
+   "slug": "elementarschaeden",
+   "name": "Elementarschäden",
+   "frage": "Was sind Elementarschäden und wer zahlt dafür?",
+   "kurz": "Gemeint sind Schäden durch Naturereignisse wie Starkregen, Hochwasser, Rückstau, Erdrutsch, Erdbeben und Schneedruck. Sie sind in der normalen Wohngebäude- und Hausratversicherung oft nicht enthalten.",
+   "text": [
+    "Sturm und Hagel gehören zum Grundschutz. Wasser, das von außen ins Haus läuft, gehört nicht dazu. Dafür braucht es den Elementarschutz, meist als Baustein mit eigener Selbstbeteiligung.",
+    "Betroffen sind nicht nur Häuser am Fluss. Starkregen kann überall fallen und Keller in wenigen Minuten füllen."
+   ],
+   "beispiel": "Ein Sommergewitter setzt Ihre Straße unter Wasser. Die Kanalisation ist voll, Wasser drückt durch den Abfluss in den Keller. Das ist ein Rückstau. Ohne Elementarschutz zahlen Sie Heizung, Boden und Waschmaschine selbst.",
+   "achten": [
+    "Ist Rückstau eingeschlossen und verlangt der Tarif eine Rückstauklappe?",
+    "Wie hoch ist die Selbstbeteiligung?",
+    "Gilt am Anfang eine Wartezeit?"
+   ],
+   "kriterien": [
+    "wohngebaeude/elementar",
+    "hausrat/elementar",
+    "kfz/elementar_erweitert"
+   ],
+   "recht": []
+  },
+  {
+   "slug": "abstrakte-verweisung",
+   "name": "Abstrakte Verweisung",
+   "frage": "Was ist die abstrakte Verweisung in der BU?",
+   "kurz": "Damit könnte der Versicherer die Rente ablehnen, weil Sie theoretisch noch einen anderen Beruf ausüben könnten. Ob es dort eine freie Stelle gibt, spielt keine Rolle. Gute Tarife verzichten darauf.",
+   "text": [
+    "Berufsunfähig ist, wer seinen zuletzt ausgeübten Beruf wegen Krankheit, Verletzung oder Kräfteverfall nicht mehr ausüben kann. Mit der abstrakten Verweisung reicht es dem Versicherer, wenn ein vergleichbarer Beruf denkbar ist.",
+    "Davon zu trennen ist die konkrete Verweisung. Sie greift nur, wenn Sie tatsächlich in einem anderen Beruf arbeiten, der Ihrer Ausbildung und Ihrem bisherigen Leben entspricht. Diese Regel ist weit verbreitet."
+   ],
+   "beispiel": "Eine Krankenpflegerin kann wegen ihres Rückens keine Patienten mehr heben. Mit abstrakter Verweisung könnte der Versicherer sagen: Sie könnten am Empfang einer Praxis arbeiten. Mit dem Verzicht zählt nur ihr bisheriger Beruf.",
+   "achten": [
+    "Gilt der Verzicht für die gesamte Laufzeit und auch bei einer späteren Nachprüfung?",
+    "Was gilt, wenn Sie längere Zeit nicht arbeiten, zum Beispiel in der Elternzeit?",
+    "Gibt es besondere Regeln für Selbstständige, Beamte und Studierende?"
+   ],
+   "kriterien": [
+    "bu/verzicht_abstrakte_verweisung",
+    "bu/ausscheiden_beruf",
+    "bu/nachpruefung_fair"
+   ],
+   "recht": [
+    [
+     "§ 172 VVG",
+     "https://www.gesetze-im-internet.de/vvg_2008/__172.html"
+    ]
+   ]
+  },
+  {
+   "slug": "nachversicherungsgarantie",
+   "name": "Nachversicherungsgarantie",
+   "frage": "Was ist eine Nachversicherungsgarantie?",
+   "kurz": "Sie dürfen Ihre Rente oder Summe später erhöhen, ohne dass der Versicherer neue Fragen zur Gesundheit stellt. Anlässe sind zum Beispiel Heirat, Geburt, Hauskauf oder ein höheres Gehalt.",
+   "text": [
+    "Ihr Bedarf wächst, Ihre Gesundheit wird mit den Jahren meist nicht besser. Mit der Garantie bleibt eine Erhöhung möglich, auch wenn inzwischen eine Krankheit dazugekommen ist.",
+    "Es gibt zwei Formen. Bei der einen brauchen Sie einen Anlass aus einer Liste, bei der anderen geht es auch ohne. Beide haben Grenzen bei Alter, Frist und Höhe."
+   ],
+   "beispiel": "Mit 27 schließen Sie eine BU über 1.500 Euro im Monat ab. Mit 33 kommt ein Kind, inzwischen waren Sie wegen Schlafstörungen in Behandlung. Ein neuer Vertrag wäre schwierig. Mit der Garantie erhöhen Sie einfach die Rente.",
+   "achten": [
+    "Wie lange nach dem Ereignis haben Sie Zeit?",
+    "Bis zu welchem Alter und bis zu welcher Rente oder Summe gilt das Recht?",
+    "Fragt der Versicherer nach Beruf, Hobbys oder Einkommen?"
+   ],
+   "kriterien": [
+    "bu/nachversicherung_ereignis",
+    "bu/nachversicherung_ohne_anlass",
+    "risikoleben/nachversicherung_ereignis",
+    "gf/nachversicherung",
+    "pflege/nachversicherung"
+   ],
+   "recht": []
+  },
+  {
+   "slug": "gliedertaxe",
+   "name": "Gliedertaxe",
+   "frage": "Was ist die Gliedertaxe in der Unfallversicherung?",
+   "kurz": "Das ist eine Tabelle mit festen Prozentwerten für den Verlust oder die Unbrauchbarkeit von Körperteilen und Sinnen. Sie bestimmt, wie viel der Versicherer nach einem Unfall zahlt.",
+   "text": [
+    "Der Prozentwert der Tabelle wird mit der vereinbarten Summe malgenommen. Ist eine Hand nur zum Teil unbrauchbar, gilt der entsprechende Teil. In den Musterbedingungen der Versicherer stehen für eine Hand 55 Prozent und für ein Auge 50 Prozent. Gute Tarife setzen deutlich mehr an.",
+    "Dazu kommt oft eine Progression. Sie erhöht die Zahlung bei schweren Schäden überproportional. Eine hohe Progression ersetzt aber keine gute Gliedertaxe."
+   ],
+   "beispiel": "Vereinbart sind 100.000 Euro. Nach einem Unfall ist die Hand dauerhaft zur Hälfte unbrauchbar. Bei 55 Prozent bekommen Sie 27.500 Euro. Setzt der Tarif 70 Prozent an, sind es 35.000 Euro.",
+   "achten": [
+    "Welche Werte gelten für Hand, Finger, Auge und Gehör?",
+    "Bis wann muss der Schaden eingetreten und ärztlich festgestellt sein? Wer die Frist verpasst, verliert den Anspruch.",
+    "Manche Berufe brauchen eine bessere Tabelle, zum Beispiel für Hände und Finger."
+   ],
+   "kriterien": [
+    "unfall/gliedertaxe_hand",
+    "unfall/gliedertaxe_auge",
+    "unfall/invaliditaet_feststellung"
+   ],
+   "recht": [
+    [
+     "§ 180 VVG",
+     "https://www.gesetze-im-internet.de/vvg_2008/__180.html"
+    ]
+   ]
+  },
+  {
+   "slug": "mitwirkungsanteil",
+   "name": "Mitwirkungsanteil",
+   "frage": "Was ist der Mitwirkungsanteil in der Unfallversicherung?",
+   "kurz": "Haben Krankheiten oder Gebrechen zu den Folgen eines Unfalls beigetragen, darf der Versicherer kürzen. Der Tarif legt fest, ab welchem Anteil das beginnt.",
+   "text": [
+    "In den Musterbedingungen beginnt die Kürzung ab 25 Prozent Mitwirkung. Gute Tarife kürzen erst ab einem viel höheren Anteil oder verzichten ganz darauf. Beweisen muss die Mitwirkung der Versicherer.",
+    "Die Klausel wird mit dem Alter wichtiger, weil dann öfter Verschleiß oder Krankheiten vorliegen."
+   ],
+   "beispiel": "Sie stürzen auf der Treppe, das Knie bleibt steif. Ein Gutachter sagt, dass Arthrose zu 40 Prozent beteiligt war. Bei einer Grenze von 25 Prozent wird um 40 Prozent gekürzt. Liegt die Grenze bei 50 Prozent, bekommen Sie alles.",
+   "achten": [
+    "Ab welchem Prozentsatz wird gekürzt?",
+    "Gilt die Grenze für alle Leistungen, auch für Rente und Todesfall?",
+    "Wie geht der Tarif mit Knochenbrüchen bei Osteoporose um?"
+   ],
+   "kriterien": [
+    "unfall/mitwirkung",
+    "unfall/kraftanstrengung",
+    "unfall/bandscheibe"
+   ],
+   "recht": [
+    [
+     "§ 182 VVG",
+     "https://www.gesetze-im-internet.de/vvg_2008/__182.html"
+    ]
+   ]
+  },
+  {
+   "slug": "wartezeit",
+   "name": "Wartezeit",
+   "frage": "Was bedeutet Wartezeit in der Versicherung?",
+   "kurz": "In der Wartezeit läuft der Vertrag schon und kostet Beitrag, aber der Versicherer zahlt noch nicht. So soll verhindert werden, dass jemand erst abschließt, wenn der Schaden schon absehbar ist.",
+   "text": [
+    "Üblich sind Wartezeiten bei Rechtsschutz, Zahnzusatz, Tierversicherungen und Sterbegeld. In der Krankenversicherung begrenzt das Gesetz sie: höchstens drei Monate allgemein und acht Monate für Geburt, Psychotherapie und Zahnbehandlung.",
+    "Nach einem Unfall entfällt die Wartezeit oft. Auch wer von einem anderen Versicherer ohne Lücke wechselt, bekommt die Zeit häufig angerechnet."
+   ],
+   "beispiel": "Im Januar schließen Sie einen Rechtsschutz mit drei Monaten Wartezeit ab. Im Februar bekommen Sie die Kündigung. Dafür gibt es kein Geld. Käme die Kündigung erst im Mai, würde der Versicherer zahlen.",
+   "achten": [
+    "Für welche Leistungen gilt die Wartezeit, für welche nicht?",
+    "Wird die Zeit beim Vorversicherer angerechnet?",
+    "Bei Zahnzusatz zusätzlich auf die Zahnstaffel achten. Sie begrenzt die Beträge in den ersten Jahren."
+   ],
+   "kriterien": [
+    "rechtsschutz/wartezeit",
+    "zahn/wartezeit",
+    "tierop/wartezeit",
+    "sterbegeld/wartezeit",
+    "stationaer/wartezeit"
+   ],
+   "recht": [
+    [
+     "§ 197 VVG",
+     "https://www.gesetze-im-internet.de/vvg_2008/__197.html"
+    ]
+   ]
+  },
+  {
+   "slug": "innovationsklausel",
+   "name": "Innovationsklausel",
+   "frage": "Was ist eine Innovationsklausel?",
+   "kurz": "Verbessert der Versicherer später seine Bedingungen, ohne mehr Beitrag zu verlangen, gelten diese Verbesserungen automatisch auch für Ihren alten Vertrag.",
+   "text": [
+    "Versicherungsverträge laufen oft viele Jahre. Neue Kunden bekommen in dieser Zeit bessere Bedingungen, alte nicht. Mit der Innovationsklausel altert Ihr Vertrag weniger schnell. Man nennt sie auch Leistungs-Update-Garantie.",
+    "Ähnlich klingt die Besserstellungsklausel. Sie hilft beim Wechsel: Was der alte Vertrag besser geregelt hat, gilt für eine Zeit oder auf Dauer weiter."
+   ],
+   "beispiel": "2027 schließen Sie eine Haftpflicht ab, in der Drohnen fehlen. 2029 nimmt der Versicherer sie ohne Mehrbeitrag in den Tarif auf. Mit der Klausel sind Sie ab dann mitversichert, ohne etwas zu tun.",
+   "achten": [
+    "Gilt die Klausel nur für Verbesserungen ohne Mehrbeitrag? Das ist der Normalfall.",
+    "Bezieht sie sich auf genau Ihren Tarif oder auch auf seinen Nachfolger?",
+    "Trotzdem alle paar Jahre prüfen, ob es einen besseren Tarif gibt."
+   ],
+   "kriterien": [
+    "phv/innovationsklausel",
+    "hausrat/innovationsklausel",
+    "wohngebaeude/innovationsklausel",
+    "unfall/innovationsklausel",
+    "kfz/innovationsklausel",
+    "rechtsschutz/innovationsklausel"
+   ],
+   "recht": []
+  }
+ ]
+}
