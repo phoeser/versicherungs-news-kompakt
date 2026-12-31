@@ -176,6 +176,22 @@
    "bis": 29,
    "hook": "Wohngebäude: Baupreisindex steigt um rund 5 Prozent",
    "unterzeile": "Dazu: Regional- und Typklassen für Kfz 2027"
+  },
+  {
+   "id": "f13-pflegegeld-2028",
+   "folge": 13,
+   "von": 13,
+   "bis": 15,
+   "hook": "Pflegegeld steigt 2028 um 9 Euro im Monat",
+   "unterzeile": "Pflegegrade 2 bis 5, laut neuem Pflegegesetz"
+  },
+  {
+   "id": "f13-rueckversicherung-cyber",
+   "folge": 13,
+   "von": 17,
+   "bis": 19,
+   "hook": "Rückversicherung günstiger, Ausnahme Cyber",
+   "unterzeile": "Erneuerung zum 1. Januar 2027"
   }
  ]
 }
