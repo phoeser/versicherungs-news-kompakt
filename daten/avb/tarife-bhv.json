@@ -1069,6 +1069,254 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "alte-leipziger-betriebshaftpflicht-classic",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Gewerbliche Haftpflicht Tarif 1",
+   "tarif": "classic",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vermittlerportal.de/sach/sach-gewerbe/sach-produkte/sach-gewerbliche-haftpflicht/deklarationsvergleich-haftpflicht-industrie-handel-gewerbe-fhs065.pdf",
+    "dokument": "Alte Leipziger Gewerbliche Haftpflicht Tarif 1 Industrie, Handel und Gewerbe, Leistungsvergleich classic & comfort (FHS 065, 10.2021)",
+    "stand": "2021-10",
+    "abgerufen": "2027-01-01"
+   },
+   "sparte": "bhv",
+   "kriterien": {
+    "mietsach_gebaeude": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "1 Mio. €, SB 10 %"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "300.000 €"
+    },
+    "taetigkeitsschaeden": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "Bearbeitungsschäden"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "100.000 €"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abwasser": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "nur Abscheider"
+    },
+    "umweltschaden": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "USV bis 4 Mio. €"
+    },
+    "nachbesserung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "3 Mio. €"
+    },
+    "produkt_erweitert": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065"
+    },
+    "datenhaftpflicht": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "100.000 €"
+    },
+    "be_entladen": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "nicht im Leistungsvergleich"
+    },
+    "deckungssumme": {
+     "wert": 3,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "Summe laut Leistungsvergleich"
+    },
+    "taetigkeit_summe": {
+     "wert": 1000000,
+     "fundstelle": "Alte Leipziger FHS 065"
+    },
+    "selbstbeteiligung": {
+     "wert": 250,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "10 %, mind. 250 €"
+    },
+    "ausland_usa": {
+     "wert": false,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "Direktexport USA/Kanada nur per Sondervereinbarung"
+    },
+    "subunternehmer": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "Beauftragung versichert"
+    },
+    "besserstellung": {
+     "wert": false,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "nicht in classic"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "Update-Garantie"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "Leistungsvergleich mit GDV-Abweichungen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "alte-leipziger-betriebshaftpflicht-comfort",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Gewerbliche Haftpflicht Tarif 1",
+   "tarif": "comfort",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.vermittlerportal.de/sach/sach-gewerbe/sach-produkte/sach-gewerbliche-haftpflicht/deklarationsvergleich-haftpflicht-industrie-handel-gewerbe-fhs065.pdf",
+    "dokument": "Alte Leipziger Gewerbliche Haftpflicht Tarif 1 Industrie, Handel und Gewerbe, Leistungsvergleich classic & comfort (FHS 065, 10.2021)",
+    "stand": "2021-10",
+    "abgerufen": "2027-01-01"
+   },
+   "sparte": "bhv",
+   "kriterien": {
+    "mietsach_gebaeude": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "3 Mio. €"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "3 Mio. €"
+    },
+    "taetigkeitsschaeden": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "Bearbeitungsschäden"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "3 Mio. €"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abwasser": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "nur Abscheider"
+    },
+    "umweltschaden": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "USV bis 4 Mio. €"
+    },
+    "nachbesserung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "3 Mio. €"
+    },
+    "produkt_erweitert": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065"
+    },
+    "datenhaftpflicht": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "3 Mio. €"
+    },
+    "be_entladen": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065"
+    },
+    "forderungsausfall": {
+     "wert": false,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "nicht im Leistungsvergleich"
+    },
+    "deckungssumme": {
+     "wert": 3,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "Summe laut Leistungsvergleich"
+    },
+    "taetigkeit_summe": {
+     "wert": 3000000,
+     "fundstelle": "Alte Leipziger FHS 065"
+    },
+    "selbstbeteiligung": {
+     "wert": 500,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "500 €"
+    },
+    "ausland_usa": {
+     "wert": false,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "Direktexport USA/Kanada nur per Sondervereinbarung"
+    },
+    "subunternehmer": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "Beauftragung versichert"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "Besitzstandsgarantie 500.000 €"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "Update-Garantie"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 065",
+     "hinweis": "Leistungsvergleich mit GDV-Abweichungen"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

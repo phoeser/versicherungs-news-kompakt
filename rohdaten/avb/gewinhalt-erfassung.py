@@ -82,6 +82,24 @@ TARIFE += [
  T(id="nuernberger-business-line-inhalt", gesellschaft="nurnberger-allgemeine", anbieter="NÜRNBERGER", produkt="Geschäftsinhaltsversicherung Business Line", tarif="F094", stufe="komfort", quelle=NBG_SRC, k=nbg()),
 ]
 
+
+ALI_SRC = dict(url="https://www.vermittlerportal.de/-/media/druckstuecke/deklarationsvergleich/fhs/028/deklarationsvergleichinhaltsversicherungdigitalfhs028pdf/deklarationsvergleich-inhaltsversicherung-digital-fhs028.pdf", dokument="Alte Leipziger Geschäftsinhalt #digitAL classic/comfort, Deklarationsvergleich FHS 028 (12.2025)", stand="2025-12", abgerufen="2027-01-01")
+def ali(cf):
+    P = "Alte Leipziger FHS 028"
+    return basis(
+     allgefahren=(True, P, "unbenannte Gefahren markiert; Variantenzuordnung unklar?"), elementar=(True, P, "markiert; Variantenzuordnung unklar?"),
+     betriebsunterbrechung=(True, P, "Klein-BU bis 20 %, max. 300.000 €" if cf else "Klein-BU bis 10 %, max. 150.000 €"),
+     glasbruch=(True, P, "bis 10.000 €"), ueberspannung=(True, P, "50.000 €" if cf else "25.000 €"), raub=(True, P, None),
+     aussenversicherung=(True, P, None), datenrettung=(True, P, "Geschäftsunterlagen 50.000 €"), mehrkosten=(True, P, "nachhaltige Maßnahmen"),
+     grobe_fahrlaessigkeit=(1500000 if cf else 25000, P, "Variantenzuordnung unklar?"), unterversicherungsverzicht=(250000 if cf else 100000, P, None),
+     selbstbeteiligung=(0, P, "keine allgemeine SB"), besserstellung=(cf, P, "Besitzstand 500.000 €" if cf else "nur comfort"),
+     innovationsklausel=(True, P, "Update-Garantie"), transparenz_uebersicht=(True, P, "Deklarationsvergleich"),
+    )
+TARIFE += [
+ T(id="alte-leipziger-geschaeftsinhalt-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Geschäftsinhalt #digitAL", tarif="classic", stufe="komfort", quelle=ALI_SRC, k=ali(False)),
+ T(id="alte-leipziger-geschaeftsinhalt-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Geschäftsinhalt #digitAL", tarif="comfort", stufe="premium", quelle=ALI_SRC, k=ali(True)),
+]
+
 def wandle(k):
     out = {}
     for kid, (w, f, h) in k.items():
