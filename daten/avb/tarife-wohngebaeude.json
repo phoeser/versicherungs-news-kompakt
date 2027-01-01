@@ -1068,7 +1068,7 @@
      "fundstelle": "pp142"
     },
     "aufraeumkosten": {
-     "wert": 25,
+     "wert": 25.0,
      "fundstelle": "pp142",
      "hinweis": "bis 100.000 €"
     },
@@ -2221,12 +2221,12 @@
      "fundstelle": "Leistungsübersicht S. 4"
     },
     "aufraeumkosten": {
-     "wert": 25,
+     "wert": 25.0,
      "fundstelle": "Leistungsübersicht S. 1",
      "hinweis": "bis 100.000 €"
     },
     "mehrkosten_behoerde": {
-     "wert": 25,
+     "wert": 25.0,
      "fundstelle": "Leistungsübersicht S. 1",
      "hinweis": "bis 100.000 € gemeinsam mit Aufräumkosten"
     },
@@ -3713,7 +3713,7 @@
      "fundstelle": "A.13.2.1"
     },
     "aufraeumkosten": {
-     "wert": 25,
+     "wert": 25.0,
      "fundstelle": "A.12.4.3",
      "hinweis": "bis 100.000 €"
     },
@@ -7995,7 +7995,7 @@
      "fundstelle": "11.6"
     },
     "aufraeumkosten": {
-     "wert": 75,
+     "wert": 75.0,
      "fundstelle": "11.1",
      "hinweis": "bis 300.000 €"
     },
@@ -8019,7 +8019,7 @@
      "hinweis": "bis 180 Tage, 100 € je Tag, max. 25.000 €"
     },
     "grobe_fahrlaessigkeit": {
-     "wert": 25,
+     "wert": 25.0,
      "fundstelle": "26.2",
      "hinweis": "bis 100.000 €, darüber Quotelung des gesamten Schadens"
     },
@@ -8163,7 +8163,7 @@
      "fundstelle": "11.6"
     },
     "aufraeumkosten": {
-     "wert": 125,
+     "wert": 125.0,
      "fundstelle": "11.1",
      "hinweis": "bis 500.000 €"
     },

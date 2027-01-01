@@ -112,5 +112,7 @@ for t in TARIFE:
     d = {k: v for k, v in t.items() if k != "k"}
     d["sparte"] = "cybergewerbe"; d["kriterien"] = wandle(t["k"])
     res.append(d)
+from nachtraege import anwenden
+anwenden(res)
 json.dump({"sparte": "cybergewerbe", "stand": "2026-12-25", "tarife": res}, open(os.path.join(root, "daten/avb/tarife-cybergewerbe.json"), "w"), ensure_ascii=False, indent=1)
 print(len(res), "Tarife")

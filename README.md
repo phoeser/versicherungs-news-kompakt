@@ -43,6 +43,7 @@ Website zum Podcast von Paul Höser: montags bis freitags die Nachrichten der Ve
 
 - Kriterienkatalog je Sparte: `daten/avb/kriterien-<sparte>.json` (Gruppen, Gewichte, Punkteskalen, Mindeststandards, Klassen)
 - Erfassung je Tarif: `rohdaten/avb/<sparte>-erfassung.py` → `daten/avb/tarife-<sparte>.json` (Wert, Fundstelle, Hinweis; `pruefen` = Zweitprüfung offen; Wert `null` = noch nicht gefunden)
+- Korrekturen und neue Fassungen einzelner Tarife: `rohdaten/avb/nachtraege.json`. Die Erfassungsskripte wenden sie zuletzt an. Nie nur `daten/avb/tarife-*.json` ändern, der nächste Lauf überschreibt es.
 - Score und Seiten: `node tools/build-avb.mjs` → `daten/avb.json` und `avb/` (danach `node tools/build-versicherer.mjs` für Navigation und Sitemap)
 - Keine AVB-Volltexte im Repo oder auf der Seite, nur Auswertung, Fundstelle und Link zum Original.
 - Vertriebshilfen für Berater: `daten/avb/berater.json` (Bedarfsfragen je Sparte, verweisen auf Kriterien-IDs) → `node tools/build-berater.mjs` (läuft am Ende von `build-avb.mjs`) → `avb/berater/` (Gesprächshilfe je Sparte, druckfertig) und `avb/berater/check/` (Kunden-Check Bestand gegen Angebot, Code `tools/berater-client.js`). Druckansicht in `versicherer.css` (`@media print`).

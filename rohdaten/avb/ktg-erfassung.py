@@ -165,5 +165,7 @@ for t in TARIFE:
     d = {k: v for k, v in t.items() if k != "k"}
     d["sparte"] = "ktg"; d["kriterien"] = wandle(t["k"])
     res.append(d)
+from nachtraege import anwenden
+anwenden(res)
 json.dump({"sparte": "ktg", "stand": "2026-12-18", "tarife": res}, open(os.path.join(root, "daten/avb/tarife-ktg.json"), "w"), ensure_ascii=False, indent=1)
 print(len(res), "Tarife")
