@@ -244,8 +244,9 @@ Der VNK-Bedingungsscore bewertet nur die Versicherungsbedingungen, nicht Preis, 
 
 
 ### Cyber Gewerbe
-1. Continentale 02/2024: 58 von 100 (Klasse Solide), https://versicherungs-news-kompakt.de/avb/tarif/continentale-kubus-cyber/
-2. Sparkassen-Versicherung Sachsen AVB Cyber 05/2023: 51 von 100 (Klasse Solide), https://versicherungs-news-kompakt.de/avb/tarif/sv-sachsen-cyber/
+1. Alte Leipziger ACB 2022: 66 von 100 (Klasse Gut), https://versicherungs-news-kompakt.de/avb/tarif/alte-leipziger-cyber/
+2. Continentale 02/2024: 60 von 100 (Klasse Solide), https://versicherungs-news-kompakt.de/avb/tarif/continentale-kubus-cyber/
+3. Sparkassen-Versicherung Sachsen AVB Cyber 05/2023: 55 von 100 (Klasse Solide), https://versicherungs-news-kompakt.de/avb/tarif/sv-sachsen-cyber/
 
 ## Häufige Fragen
 ### Was ist Versicherungs News Kompakt?
