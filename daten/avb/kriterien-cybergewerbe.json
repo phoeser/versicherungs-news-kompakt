@@ -7,19 +7,13 @@
   {
    "id": "umfang",
    "name": "Deckungsumfang",
-   "anteil": 35,
+   "anteil": 50,
    "kurz": "Umfang"
   },
   {
-   "id": "summen",
-   "name": "Summen und Grenzen",
-   "anteil": 25,
-   "kurz": "Summen"
-  },
-  {
    "id": "ausschluesse",
-   "name": "Ausschlüsse und Einschränkungen",
-   "anteil": 15,
+   "name": "Einschränkungen, Summen und Selbstbehalte",
+   "anteil": 25,
    "kurz": "Ausschlüsse"
   },
   {
@@ -157,7 +151,7 @@
   },
   {
    "id": "versicherungssumme",
-   "gruppe": "summen",
+   "gruppe": "ausschluesse",
    "frage": "Höchste Versicherungssumme (€)",
    "typ": "zahl",
    "einheit": "€",
@@ -184,7 +178,7 @@
   },
   {
    "id": "zeitlicher_selbstbehalt",
-   "gruppe": "summen",
+   "gruppe": "ausschluesse",
    "frage": "Zeitlicher Selbstbehalt bei Betriebsunterbrechung (Stunden)",
    "typ": "zahl",
    "einheit": "Std.",
@@ -212,7 +206,7 @@
   },
   {
    "id": "selbstbeteiligung",
-   "gruppe": "summen",
+   "gruppe": "ausschluesse",
    "frage": "Niedrigste Selbstbeteiligung je Schaden (€)",
    "typ": "zahl",
    "einheit": "€",
