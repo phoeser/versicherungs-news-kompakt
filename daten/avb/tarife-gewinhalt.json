@@ -698,6 +698,244 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "alte-leipziger-geschaeftsinhalt-classic",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Geschäftsinhalt #digitAL",
+   "tarif": "classic",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vermittlerportal.de/-/media/druckstuecke/deklarationsvergleich/fhs/028/deklarationsvergleichinhaltsversicherungdigitalfhs028pdf/deklarationsvergleich-inhaltsversicherung-digital-fhs028.pdf",
+    "dokument": "Alte Leipziger Geschäftsinhalt #digitAL classic/comfort, Deklarationsvergleich FHS 028 (12.2025)",
+    "stand": "2025-12",
+    "abgerufen": "2027-01-01"
+   },
+   "sparte": "gewinhalt",
+   "kriterien": {
+    "allgefahren": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "pruefen": true,
+     "hinweis": "unbenannte Gefahren markiert; Variantenzuordnung unklar"
+    },
+    "elementar": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "pruefen": true,
+     "hinweis": "markiert; Variantenzuordnung unklar"
+    },
+    "betriebsunterbrechung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "Klein-BU bis 10 %, max. 150.000 €"
+    },
+    "glasbruch": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "bis 10.000 €"
+    },
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "25.000 €"
+    },
+    "raub": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028"
+    },
+    "aussenversicherung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028"
+    },
+    "diebstahl_kfz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "elektronik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "datenrettung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "Geschäftsunterlagen 50.000 €"
+    },
+    "mehrkosten": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "nachhaltige Maßnahmen"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 25000,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "pruefen": true,
+     "hinweis": "Variantenzuordnung unklar"
+    },
+    "unterversicherungsverzicht": {
+     "wert": 100000,
+     "fundstelle": "Alte Leipziger FHS 028"
+    },
+    "vorsorge_prozent": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "keine allgemeine SB"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": false,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "nur comfort"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "Update-Garantie"
+    },
+    "neuwert": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "Deklarationsvergleich"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "alte-leipziger-geschaeftsinhalt-comfort",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Geschäftsinhalt #digitAL",
+   "tarif": "comfort",
+   "stufe": "premium",
+   "quelle": {
+    "url": "https://www.vermittlerportal.de/-/media/druckstuecke/deklarationsvergleich/fhs/028/deklarationsvergleichinhaltsversicherungdigitalfhs028pdf/deklarationsvergleich-inhaltsversicherung-digital-fhs028.pdf",
+    "dokument": "Alte Leipziger Geschäftsinhalt #digitAL classic/comfort, Deklarationsvergleich FHS 028 (12.2025)",
+    "stand": "2025-12",
+    "abgerufen": "2027-01-01"
+   },
+   "sparte": "gewinhalt",
+   "kriterien": {
+    "allgefahren": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "pruefen": true,
+     "hinweis": "unbenannte Gefahren markiert; Variantenzuordnung unklar"
+    },
+    "elementar": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "pruefen": true,
+     "hinweis": "markiert; Variantenzuordnung unklar"
+    },
+    "betriebsunterbrechung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "Klein-BU bis 20 %, max. 300.000 €"
+    },
+    "glasbruch": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "bis 10.000 €"
+    },
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "50.000 €"
+    },
+    "raub": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028"
+    },
+    "aussenversicherung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028"
+    },
+    "diebstahl_kfz": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "elektronik": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "datenrettung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "Geschäftsunterlagen 50.000 €"
+    },
+    "mehrkosten": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "nachhaltige Maßnahmen"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 1500000,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "pruefen": true,
+     "hinweis": "Variantenzuordnung unklar"
+    },
+    "unterversicherungsverzicht": {
+     "wert": 250000,
+     "fundstelle": "Alte Leipziger FHS 028"
+    },
+    "vorsorge_prozent": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": 0,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "keine allgemeine SB"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "Besitzstand 500.000 €"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "Update-Garantie"
+    },
+    "neuwert": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger FHS 028",
+     "hinweis": "Deklarationsvergleich"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

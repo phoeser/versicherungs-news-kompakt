@@ -115,6 +115,26 @@ TARIFE += [
  T(id="ruv-hai-hersteller-haendler", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="Haftpflicht All Inclusive Hersteller/Händler", tarif="HAI Individual", stufe="premium", quelle=RV_SRC, k=rv()),
 ]
 
+
+AL_SRC = dict(url="https://www.vermittlerportal.de/sach/sach-gewerbe/sach-produkte/sach-gewerbliche-haftpflicht/deklarationsvergleich-haftpflicht-industrie-handel-gewerbe-fhs065.pdf", dokument="Alte Leipziger Gewerbliche Haftpflicht Tarif 1 Industrie, Handel und Gewerbe, Leistungsvergleich classic & comfort (FHS 065, 10.2021)", stand="2021-10", abgerufen="2027-01-01")
+def al(cf):
+    P = "Alte Leipziger FHS 065"
+    return basis(
+     mietsach_gebaeude=(True, P, "3 Mio. €" if cf else "1 Mio. €, SB 10 %"), mietsach_beweglich=(True, P, "3 Mio. €" if cf else "300.000 €"),
+     taetigkeitsschaeden=(True, P, "Bearbeitungsschäden"), taetigkeit_summe=(3000000 if cf else 1000000, P, None),
+     schluesselverlust=(True, P, "3 Mio. €" if cf else "100.000 €"), abwasser=(True, P, "nur Abscheider"), umweltschaden=(True, P, "USV bis 4 Mio. €"),
+     nachbesserung=(True, P, "3 Mio. €"), produkt_erweitert=(True, P, None), datenhaftpflicht=(True, P, "3 Mio. €" if cf else "100.000 €"),
+     be_entladen=(True, P, None), forderungsausfall=(False, P, "nicht im Leistungsvergleich"),
+     deckungssumme=(3, P, "Summe laut Leistungsvergleich"), selbstbeteiligung=(500 if cf else 250, P, "500 €" if cf else "10 %, mind. 250 €"),
+     ausland_usa=(False, P, "Direktexport USA/Kanada nur per Sondervereinbarung"), subunternehmer=(True, P, "Beauftragung versichert"),
+     besserstellung=(cf, P, "Besitzstandsgarantie 500.000 €" if cf else "nicht in classic"), innovationsklausel=(True, P, "Update-Garantie"),
+     vorsorge=(True, P, None), transparenz_uebersicht=(True, P, "Leistungsvergleich mit GDV-Abweichungen"),
+    )
+TARIFE += [
+ T(id="alte-leipziger-betriebshaftpflicht-classic", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Gewerbliche Haftpflicht Tarif 1", tarif="classic", stufe="komfort", quelle=AL_SRC, k=al(False)),
+ T(id="alte-leipziger-betriebshaftpflicht-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Gewerbliche Haftpflicht Tarif 1", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al(True)),
+]
+
 def wandle(k):
     out = {}
     for kid, (w, f, h) in k.items():

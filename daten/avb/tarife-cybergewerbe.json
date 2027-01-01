@@ -696,6 +696,126 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "alte-leipziger-cyber",
+   "gesellschaft": "alte-leipziger-versicherung",
+   "anbieter": "Alte Leipziger",
+   "produkt": "Cyberversicherung",
+   "tarif": "ACB 2022",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.vermittlerportal.de/cyber-bedingungen-c01.pdf",
+    "dokument": "Alte Leipziger Cyberversicherung, Allgemeine Cyber-Bedingungen ACB 2022 (C01, 06.2022)",
+    "stand": "2022-06",
+    "abgerufen": "2027-01-01"
+   },
+   "sparte": "cybergewerbe",
+   "kriterien": {
+    "betriebsunterbrechung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 2.11",
+     "hinweis": "Haftzeit und zeitlicher SB laut Schein"
+    },
+    "datenwiederherstellung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 2.2"
+    },
+    "forensik": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 2.1",
+     "hinweis": "Kosten auch ohne versicherten Schaden bis zur Feststellung"
+    },
+    "krisenhotline": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 1.20",
+     "hinweis": "ohne SB und ohne Anrechnung"
+    },
+    "erpressung": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 2.5",
+     "hinweis": "Krisenmanagement, Lösegeld ausgeschlossen"
+    },
+    "haftpflicht": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 3.4"
+    },
+    "vertrauensschaden": {
+     "wert": false,
+     "fundstelle": "Alte Leipziger ACB 2022 A 2.12",
+     "hinweis": "nur wenn besonders vereinbart"
+    },
+    "zahlungsbetrug": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 2.7"
+    },
+    "benachrichtigung_pr": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 2.4, A 2.6, A 3.5"
+    },
+    "bussgelder": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 3.4.3, A 3.6",
+     "hinweis": "soweit versicherbar, PCI-Vertragsstrafen"
+    },
+    "hardware": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 2.10"
+    },
+    "bedienfehler": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 1.2.4",
+     "hinweis": "auch grob fahrlässig"
+    },
+    "cloudausfall": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 2.11.3",
+     "hinweis": "wenn Anbieter im Schein genannt"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zeitlicher_selbstbehalt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_it_mindeststandards": {
+     "wert": false,
+     "fundstelle": "Alte Leipziger ACB 2022 A 1.17, B 3.4",
+     "hinweis": "Sicherheitsobliegenheiten laut Schein"
+    },
+    "praevention": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 1.21",
+     "hinweis": "Schulung, Phishing-Simulation, SB halbiert"
+    },
+    "rueckwaerts": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 1.6"
+    },
+    "nachmeldefrist": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022 A 1.5"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Alte Leipziger ACB 2022",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Alte Leipziger ACB 2022",
+     "hinweis": "Summen im Schein"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

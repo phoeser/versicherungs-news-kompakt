@@ -87,6 +87,25 @@ TARIFE += [
  T(id="wuerttembergische-cyber-unternehmen", gesellschaft="wurttembergische-versicherung", anbieter="Württembergische", produkt="Cyber-Versicherung für Unternehmen", tarif="Standard", stufe="komfort", quelle=WUC_SRC, k=wuc()),
 ]
 
+
+ALC_SRC = dict(url="https://www.vermittlerportal.de/cyber-bedingungen-c01.pdf", dokument="Alte Leipziger Cyberversicherung, Allgemeine Cyber-Bedingungen ACB 2022 (C01, 06.2022)", stand="2022-06", abgerufen="2027-01-01")
+def alc():
+    P = "Alte Leipziger ACB 2022"
+    return basis(
+     betriebsunterbrechung=(True, P + " A 2.11", "Haftzeit und zeitlicher SB laut Schein"), datenwiederherstellung=(True, P + " A 2.2", None),
+     forensik=(True, P + " A 2.1", "Kosten auch ohne versicherten Schaden bis zur Feststellung"), krisenhotline=(True, P + " A 1.20", "ohne SB und ohne Anrechnung"),
+     erpressung=(True, P + " A 2.5", "Krisenmanagement, Lösegeld ausgeschlossen"), haftpflicht=(True, P + " A 3.4", None),
+     vertrauensschaden=(False, P + " A 2.12", "nur wenn besonders vereinbart"), zahlungsbetrug=(True, P + " A 2.7", None),
+     benachrichtigung_pr=(True, P + " A 2.4, A 2.6, A 3.5", None), bussgelder=(True, P + " A 3.4.3, A 3.6", "soweit versicherbar, PCI-Vertragsstrafen"),
+     hardware=(True, P + " A 2.10", None), bedienfehler=(True, P + " A 1.2.4", "auch grob fahrlässig"), cloudausfall=(True, P + " A 2.11.3", "wenn Anbieter im Schein genannt"),
+     keine_it_mindeststandards=(False, P + " A 1.17, B 3.4", "Sicherheitsobliegenheiten laut Schein"), praevention=(True, P + " A 1.21", "Schulung, Phishing-Simulation, SB halbiert"),
+     rueckwaerts=(True, P + " A 1.6", None), nachmeldefrist=(True, P + " A 1.5", None),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"), transparenz_uebersicht=(False, P, "Summen im Schein"),
+    )
+TARIFE += [
+ T(id="alte-leipziger-cyber", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Cyberversicherung", tarif="ACB 2022", stufe="komfort", quelle=ALC_SRC, k=alc()),
+]
+
 def wandle(k):
     out = {}
     for kid, (w, f, h) in k.items():
