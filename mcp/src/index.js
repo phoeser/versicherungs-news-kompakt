@@ -2,7 +2,7 @@
 // Liest die öffentliche Versicherer-Datenbank (daten/versicherer.json) und stellt sie
 // über MCP (Streamable HTTP, zustandslos, JSON-Antworten) unter /mcp bereit.
 
-const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.8.0' };
+const SERVER = { name: 'versicherungs-news-kompakt', title: 'Versicherungs News Kompakt', version: '2.8.1' };
 const PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const SITE = 'https://versicherungs-news-kompakt.de';
 const CACHE_MS = 10 * 60 * 1000;
@@ -322,6 +322,7 @@ const detailA = (t, s) => ({ ...kurzA(t, s), gesellschaft_id: t.gesellschaft, gr
 // Krankenversicherungstarifen im Plugin-Verzeichnis (noch) nicht zu (Prüfung 31.12.2026).
 const GESUNDHEIT = new Set(['zahn', 'stationaer', 'ambulant', 'kranken', 'reise', 'pflege', 'ktg', 'dd']);
 let ohneG = null;
+const OPENAI_CLIENT = /openai-mcp|chatgpt/i;
 function ohneGesundheit(A) {
   if (ohneG?.src === A) return ohneG.data;
   const sparten = A.sparten.filter(s => !GESUNDHEIT.has(s.id));
@@ -759,9 +760,13 @@ export default {
       await seitenaufruf(request, env, ctx);
       return new Response(null, { status: 204, headers: CORS });
     }
-    // /chatgpt/mcp = Fassung für das ChatGPT-Plugin (ohne Gesundheitssparten im AVB-Check).
-    const profil = pathname === '/chatgpt/mcp' ? 'chatgpt' : pathname === '/mcp' ? '' : null;
-    if (profil === null) return json({ error: 'Not found' }, 404);
+    // ChatGPT-Fassung (ohne Gesundheitssparten im AVB-Check): über /chatgpt/mcp oder automatisch,
+    // wenn der Client sich als ChatGPT/OpenAI meldet. Das Plugin-Verzeichnis erlaubt keinen Wechsel
+    // der MCP-URL, deshalb erkennt /mcp ChatGPT an clientInfo "openai-mcp" (Sitzungs-ID mit Präfix
+    // "chatgpt-") bzw. am User-Agent.
+    if (pathname !== '/mcp' && pathname !== '/chatgpt/mcp') return json({ error: 'Not found' }, 404);
+    const sid = request.headers.get('mcp-session-id') || '';
+    let profil = pathname === '/chatgpt/mcp' || sid.startsWith('chatgpt-') || OPENAI_CLIENT.test(request.headers.get('user-agent') || '') ? 'chatgpt' : '';
     if (request.method === 'GET' || request.method === 'DELETE') return new Response(null, { status: 405, headers: { allow: 'POST, OPTIONS', ...CORS } });
     if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
     let body;
@@ -770,7 +775,15 @@ export default {
       const out = (await Promise.all(body.map(m => handle(m, env, ctx, profil)))).filter(Boolean);
       return out.length ? json(out) : new Response(null, { status: 202, headers: CORS });
     }
+    let extra = null;
+    if (body?.method === 'initialize' && OPENAI_CLIENT.test(body.params?.clientInfo?.name || '')) {
+      profil = 'chatgpt';
+      extra = { 'mcp-session-id': `chatgpt-${crypto.randomUUID()}` };
+    }
     const res = await handle(body, env, ctx, profil);
-    return res ? json(res) : new Response(null, { status: 202, headers: CORS });
+    if (!res) return new Response(null, { status: 202, headers: CORS });
+    const r = json(res);
+    if (extra) for (const [k, v] of Object.entries(extra)) r.headers.set(k, v);
+    return r;
   },
 };

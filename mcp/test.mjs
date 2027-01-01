@@ -107,3 +107,13 @@ const cg = async (name, args) => (await (await worker.fetch(new Request('https:/
 const cgs = (await cg('vnk_avb_sparten', {})).structuredContent.sparten.map(x => x.id);
 assert(!['zahn', 'stationaer', 'ambulant', 'kranken', 'reise', 'pflege', 'ktg', 'dd'].some(x => cgs.includes(x)) && cgs.includes('phv'), `ChatGPT: ${cgs.length} Sparten ohne Gesundheit`);
 assert((await cg('vnk_avb_rangliste', { sparte: 'zahn' })).isError === true, 'ChatGPT: Zahn-Rangliste gesperrt');
+// ChatGPT über /mcp erkennen (clientInfo openai-mcp → Sitzungs-ID chatgpt-…)
+const ri = await worker.fetch(new Request('https://x/mcp', { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'openai-mcp', version: '1' } } }) }), env);
+const sidC = ri.headers.get('mcp-session-id') || '';
+assert(sidC.startsWith('chatgpt-'), 'ChatGPT-Initialize → Sitzungs-ID chatgpt-');
+const viaSid = async (h) => (await (await worker.fetch(new Request('https://x/mcp', { method: 'POST', headers: h, body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name: 'vnk_avb_rangliste', arguments: { sparte: 'zahn' } } }) }), env)).json()).result;
+assert((await viaSid({ 'mcp-session-id': sidC })).isError === true, 'ChatGPT-Sitzung auf /mcp: Zahn gesperrt');
+assert((await viaSid({ 'user-agent': 'openai-mcp/1.0.0' })).isError === true, 'ChatGPT-User-Agent auf /mcp: Zahn gesperrt');
+assert((await viaSid({})).isError === false, 'Andere Clients auf /mcp: Zahn verfügbar');
+const rn = await worker.fetch(new Request('https://x/mcp', { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'claude-ai', version: '1' } } }) }), env);
+assert(!rn.headers.get('mcp-session-id'), 'Claude-Initialize ohne Sitzungs-ID');
