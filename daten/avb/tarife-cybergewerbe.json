@@ -1011,8 +1011,9 @@
      "hinweis": "nicht geregelt"
     },
     "bedienfehler": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Continentale KuBuS Cyber",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "cloudausfall": {
      "wert": false,
@@ -1132,8 +1133,9 @@
      "hinweis": "nur Klausel CK1003"
     },
     "bedienfehler": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Mannheimer AVB Cyber 24",
+     "hinweis": "im Bedingungswerk nicht geregelt"
     },
     "cloudausfall": {
      "wert": false,

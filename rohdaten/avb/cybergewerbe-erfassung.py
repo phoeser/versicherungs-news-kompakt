@@ -132,7 +132,7 @@ def con():
      erpressung=(False, P + " A1-17.6", "Lösegeld ausgeschlossen, eigener Baustein nicht erkennbar?"), haftpflicht=(True, P + " A3-4.2", None),
      vertrauensschaden=(False, P + " A1-17.8", "Vermögensabflüsse ausgeschlossen"), zahlungsbetrug=(False, P + " A1-17.7", None),
      benachrichtigung_pr=(True, P + " A2-2", None), bussgelder=(True, P + " A4-3.5", "DSGVO-Bußgelder bei einfacher Fahrlässigkeit bis 250.000 €"),
-     hardware=(False, P, "nicht geregelt"), cloudausfall=(False, P + " A1-2.2", None), selbstbeteiligung=(500, P + " A1-15", None),
+     bedienfehler=(False, P, NG), hardware=(False, P, "nicht geregelt"), cloudausfall=(False, P + " A1-2.2", None), selbstbeteiligung=(500, P + " A1-15", None),
      keine_it_mindeststandards=(False, P + " B3-3.1.1", "Patches 14/30 Tage, wöchentliche Sicherung"), praevention=(True, P + " A2-3.1", "15 % der VS, max. 50.000 €"),
      rueckwaerts=(True, P + " A1-6", "60 Monate"), nachmeldefrist=(True, P + " A1-5", "5 Jahre"),
      transparenz_ein_werk=(True, P, "ein Bedingungswerk"), transparenz_uebersicht=(False, P, "Summen im Schein"),
@@ -143,7 +143,7 @@ def mhc():
     return basis(
      betriebsunterbrechung=(True, P + " A4-1", "Haftzeit und zeitlicher SB laut Aufstellung"), datenwiederherstellung=(True, P + " A4-2", None),
      forensik=(True, P + " A2-1.2", "ohne Bestätigung max. 48 Std."), krisenhotline=(True, P + " A2-1.1", "240 Min. ohne Anrechnung; 24/7 nicht genannt?"),
-     erpressung=(False, P, "nur optionale Klausel"), haftpflicht=(True, P + " A3-4.2", None),
+     erpressung=(False, P, "nur optionale Klausel"), haftpflicht=(True, P + " A3-4.2", None), bedienfehler=(False, P, NG),
      vertrauensschaden=(False, P + " A1-17.8", None), zahlungsbetrug=(False, P + " A1-17.7", None),
      benachrichtigung_pr=(True, P + " A2-2", None), bussgelder=(True, P + " A4-3.5", "DSGVO-Bußgelder bei einfacher Fahrlässigkeit"),
      hardware=(False, P, "nur Klausel CK1003"), cloudausfall=(False, P + " A1-2.2", "nur Klausel CK1002"),
