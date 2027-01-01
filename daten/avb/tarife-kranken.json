@@ -460,10 +460,10 @@
    "tarif": "uni-Top|Privat 300",
    "stufe": "premium",
    "quelle": {
-    "url": "https://www.universa.de/site/assets/files/121599/bedingungen-private_krankenversicherung-top_privat-1.pdf",
+    "url": "https://www.universa.de/site/assets/files/121599/bedingungen-private_krankenversicherung-top_privat.pdf",
     "dokument": "uniVersa Krankenversicherung a.G., Tarif uni-Top|Privat (uni-TP) KVB-123 10.25 mit MB/KK 2009 und AVB KVB-085",
     "stand": "2025-10",
-    "abgerufen": "2026-12-16"
+    "abgerufen": "2027-01-01"
    },
    "sparte": "kranken",
    "kriterien": {
@@ -1497,10 +1497,10 @@
    "tarif": "ECO1 (300 € SB)",
    "stufe": "basis",
    "quelle": {
-    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/APV204U_0125.pdf",
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_private-kranken_eco.pdf",
     "dokument": "VRK Krankenversicherung AG, Krankheitskostenvollversicherung Teil III Tarife ECO1/ECO1S/ECO3, APV204U 01.2025 (mit MB/KK 2009)",
     "stand": "2025-01",
-    "abgerufen": "2026-12-16"
+    "abgerufen": "2027-01-01"
    },
    "sparte": "kranken",
    "kriterien": {
@@ -1642,10 +1642,10 @@
    "tarif": "Premium0 (0 € SB)",
    "stufe": "premium",
    "quelle": {
-    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/PKV-Tarif-Premium-avb-APV1000U_01-25_avb.pdf",
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_private-kranken_premium.pdf",
     "dokument": "VRK Krankenversicherung AG, AVB Krankheitskosten- und Krankenhaustagegeldversicherung Teil III Tarife Premium, APV1000U 01.2025 (mit MB/KK 2009)",
     "stand": "2025-01",
-    "abgerufen": "2026-12-16"
+    "abgerufen": "2027-01-01"
    },
    "sparte": "kranken",
    "kriterien": {

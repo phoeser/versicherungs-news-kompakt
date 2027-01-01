@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://versicherungs-news-kompakt.de/</loc><lastmod>2026-12-31</lastmod><priority>1.0</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/</loc><lastmod>2027-01-01</lastmod><priority>1.0</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/impressum/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/datenschutz/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/alttarif-check/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -845,12 +845,13 @@
 <url><loc>https://versicherungs-news-kompakt.de/avb/wohngebaeude/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/zahn/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/avb/zahn/vergleich/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
-<url><loc>https://versicherungs-news-kompakt.de/folgen/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/folgen/</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/folgen/0-trailer/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/folgen/1-rueckblick-kw-50/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/folgen/10-produkte-tarife-29-dezember/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/folgen/11-marketing-marke-30-dezember/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/folgen/12-aufsicht-regeln-31-dezember/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/folgen/13-wochenrueckblick-kw-53/</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/folgen/2-ausblick-2027/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/folgen/3-wochenrueckblick-kw-51/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/folgen/4-wochenstart-21-dezember/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
@@ -859,7 +860,7 @@
 <url><loc>https://versicherungs-news-kompakt.de/folgen/7-aufsicht-regeln-24-dezember/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/folgen/8-wochenrueckblick-kw-52/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/folgen/9-wochenstart-28-dezember/</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
-<url><loc>https://versicherungs-news-kompakt.de/kalender/</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/kalender/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/lebenslagen/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/lebenslagen/berufsstart/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/lebenslagen/hausbau/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -868,9 +869,9 @@
 <url><loc>https://versicherungs-news-kompakt.de/lebenslagen/kind/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/lebenslagen/ruhestand/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/lebenslagen/zusammenziehen/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
-<url><loc>https://versicherungs-news-kompakt.de/meldungen/</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/meldungen/</loc><lastmod>2027-01-01</lastmod><priority>0.9</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/merkliste/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
-<url><loc>https://versicherungs-news-kompakt.de/personalien/</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority></url>
+<url><loc>https://versicherungs-news-kompakt.de/personalien/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/presse/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/reports/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://versicherungs-news-kompakt.de/reports/ambulante-zusatzversicherung-2027/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
