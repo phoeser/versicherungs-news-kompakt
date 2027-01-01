@@ -60,7 +60,8 @@
  "regeln": [
   "Was die Bedingungen nicht eindeutig regeln, gilt als nicht versichert (0 Punkte).",
   "Bewertet wird die höchste Tarifstufe ohne zubuchbare Bausteine; Bausteine gegen Mehrbeitrag zählen als nicht enthalten.",
-  "Höchste wählbare Summe, niedrigste wählbare Selbstbeteiligung."
+  "Höchste wählbare Summe, niedrigste wählbare Selbstbeteiligung.",
+  "Versicherungssumme, zeitlicher Selbstbehalt und Selbstbeteiligung werden bei Firmenkunden meist im Versicherungsschein vereinbart; fehlen sie in den Bedingungen, verhindert das keine Klasse."
  ],
  "kriterien": [
   {
@@ -178,7 +179,8 @@
      "ab": 1,
      "punkte": 10
     }
-   ]
+   ],
+   "annahme": true
   },
   {
    "id": "zeitlicher_selbstbehalt",
@@ -205,7 +207,8 @@
      "bis": 48,
      "punkte": 10
     }
-   ]
+   ],
+   "annahme": true
   },
   {
    "id": "selbstbeteiligung",
@@ -232,7 +235,8 @@
      "bis": 2500,
      "punkte": 10
     }
-   ]
+   ],
+   "annahme": true
   },
   {
    "id": "keine_it_mindeststandards",
