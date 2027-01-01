@@ -1,0 +1,712 @@
+{
+ "hinweis": "Spätere Korrekturen und neue Fassungen je Tarif. Die Erfassungsskripte wenden sie beim Erzeugen von daten/avb/tarife-<sparte>.json zuletzt an, sie gehen also vor. Wer einen Tarif im Skript neu erfasst, löscht hier seinen Eintrag.",
+ "tarife": {
+  "bayerische-bu-protect": {
+   "quelle": {
+    "url": "https://www.diebayerische.de/dam/jcr:98d4c273-82d0-49c5-9166-b99f31ed5e2b/B%20660120_AVB_BU_Protect_09-2025.pdf",
+    "dokument": "Die Bayerische BU PROTECT, Allgemeine Bedingungen für die Berufsunfähigkeits-Versicherung mit erweiterten Leistungen (B 660120, 26L07) und Leistungsübersicht B 660302 (06.24)",
+    "stand": "2025-09",
+    "abgerufen": "2027-01-01"
+   },
+   "kriterien": {
+    "verzicht_abstrakte_verweisung": {
+     "wert": true,
+     "fundstelle": "B 660120 § 2 Abs. 1"
+    },
+    "prognose_6_monate": {
+     "wert": true,
+     "fundstelle": "B 660120 § 2 Abs. 1"
+    },
+    "rueckwirkend": {
+     "wert": true,
+     "fundstelle": "B 660120 § 1 Abs. 1, § 22",
+     "pruefen": true,
+     "hinweis": "Kürzung nur bei grober Fahrlässigkeit nach Hinweis"
+    },
+    "au_klausel": {
+     "wert": false,
+     "fundstelle": "B 660120 §§ 6–8",
+     "hinweis": "nur als Option AU-Schutz"
+    },
+    "pflege_bu": {
+     "wert": true,
+     "fundstelle": "B 660120 § 1 Abs. 2",
+     "hinweis": "auch unter 50 % BU"
+    },
+    "ausscheiden_beruf": {
+     "wert": true,
+     "fundstelle": "B 660120 § 2 Abs. 4"
+    },
+    "weltweit": {
+     "wert": true,
+     "fundstelle": "B 660120 § 1 Abs. 8"
+    },
+    "wiedereingliederung": {
+     "wert": false,
+     "fundstelle": "B 660120 § 9",
+     "hinweis": "nur mit Prestige-Schutz"
+    },
+    "infektionsklausel": {
+     "wert": true,
+     "fundstelle": "B 660120 § 2 Abs. 11"
+    },
+    "bu_grad": {
+     "wert": 50,
+     "fundstelle": "B 660120 § 2 Abs. 1"
+    },
+    "umorganisation_ma": {
+     "wert": 5,
+     "fundstelle": "B 660120 § 2 Abs. 2",
+     "hinweis": "bis 5 Mitarbeiter inkl. Inhaber"
+    },
+    "keine_arztanordnung": {
+     "wert": true,
+     "fundstelle": "B 660120 § 17 Abs. 4",
+     "hinweis": "nur zumutbare Behandlungen und Hilfsmittel, keine Operationen"
+    },
+    "krieg_passiv": {
+     "wert": true,
+     "fundstelle": "B 660120 § 14 a"
+    },
+    "terror": {
+     "wert": true,
+     "fundstelle": "B 660120 § 14 g",
+     "hinweis": "ABC nur bei Massenereignis ausgeschlossen"
+    },
+    "ruecktritt_frist": {
+     "wert": 5,
+     "fundstelle": "B 660120 § 15 Abs. 16",
+     "hinweis": "10 Jahre bei Vorsatz/Arglist"
+    },
+    "keine_gefahrerhoehung": {
+     "wert": true,
+     "fundstelle": "B 660120 § 16",
+     "hinweis": "Verzicht auf Anzeige gefahrerhöhender Umstände"
+    },
+    "nachpruefung_fair": {
+     "wert": false,
+     "fundstelle": "B 660120 § 21 Abs. 1",
+     "hinweis": "neu erworbene Fähigkeiten zählen"
+    },
+    "stundung_pruefung": {
+     "wert": true,
+     "fundstelle": "B 660120 § 1 Abs. 7"
+    },
+    "beitragsstundung": {
+     "wert": false,
+     "fundstelle": "B 660120 § 25 Abs. 5",
+     "hinweis": "nur nach Vereinbarung"
+    },
+    "befristung_anerkenntnis": {
+     "wert": 12,
+     "fundstelle": "B 660120 § 20 Abs. 2",
+     "hinweis": "einmalig bis 12 Monate"
+    },
+    "entscheidung_frist": {
+     "wert": true,
+     "fundstelle": "B 660120 § 20 Abs. 4",
+     "hinweis": "10 Arbeitstage nach vollständigen Unterlagen"
+    },
+    "leistungsdynamik": {
+     "wert": true,
+     "fundstelle": "B 660120 § 1 Abs. 1 c",
+     "hinweis": "wählbar"
+    },
+    "gutachten_kosten": {
+     "wert": true,
+     "fundstelle": "B 660120 § 17 Abs. 2"
+    }
+   }
+  },
+  "universa-kranken-top-privat": {
+   "quelle": {
+    "url": "https://www.universa.de/site/assets/files/121599/bedingungen-private_krankenversicherung-top_privat.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "vrk-kranken-eco1": {
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_private-kranken_eco.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "vrk-kranken-premium0": {
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_private-kranken_premium.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "muenchener-verein-pflege-dpp430": {
+   "quelle": {
+    "url": "https://www.muenchener-verein.de/fileadmin/mediadb/PDFs/AVB-Endkundenrechner/DPP/Pflege_tDPP_Bedingungen_MuenchenerVerein_PKV-Zusatz_Deutsche_PrivatPflege_01.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "neodigital-phv-neo-s": {
+   "hinweis": "Neodigital hat seine Haftpflichtverträge zum 1. Januar 2026 an Adam Riese (Württembergische Versicherung AG) übertragen; die Bedingungen gelten laut Neodigital weiter. Das Dokument ist nicht mehr öffentlich abrufbar."
+  },
+  "neodigital-phv-neo-m": {
+   "hinweis": "Neodigital hat seine Haftpflichtverträge zum 1. Januar 2026 an Adam Riese (Württembergische Versicherung AG) übertragen; die Bedingungen gelten laut Neodigital weiter. Das Dokument ist nicht mehr öffentlich abrufbar."
+  },
+  "neodigital-phv-neo-l": {
+   "hinweis": "Neodigital hat seine Haftpflichtverträge zum 1. Januar 2026 an Adam Riese (Württembergische Versicherung AG) übertragen; die Bedingungen gelten laut Neodigital weiter. Das Dokument ist nicht mehr öffentlich abrufbar."
+  },
+  "bgv-rechtsschutz-exklusiv": {
+   "quelle": {
+    "url": "https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/verbraucherinfo-rechtsschutz.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "muenchener-verein-reise-501": {
+   "quelle": {
+    "url": "https://www.muenchener-verein.de/fileadmin/mediadb/PDFs/AVB-Endkundenrechner/ARKV/ARKV_T501T502_Bedingungen_MuenchenerVerein_PKV-Zusatz_AuslandsreiseKV_01.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "envivas-stationaer-klinikflex-max": {
+   "quelle": {
+    "url": "https://www.envivas.de/resource/blob/31332/2eb494c945f5d614ca1c65460cc2e61f/wichtige-vertragsunterlagen-klinikflex-data.pdf",
+    "dokument": "Envivas Krankenversicherung AG, Tarif KlinikFlex mit AVB/KK 2024 (EV 308 12.26) und Kundeninformation (EV 100 12.26)",
+    "stand": "2026-12",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "envivas-stationaer-klinikflex-m": {
+   "quelle": {
+    "url": "https://www.envivas.de/resource/blob/31332/2eb494c945f5d614ca1c65460cc2e61f/wichtige-vertragsunterlagen-klinikflex-data.pdf",
+    "dokument": "Envivas Krankenversicherung AG, Tarif KlinikFlex mit AVB/KK 2024 (EV 308 12.26) und Kundeninformation (EV 100 12.26)",
+    "stand": "2026-12",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "vgh-tierhalter-hund": {
+   "quelle": {
+    "url": "https://www.vgh.de/vgh/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/VGH_Hundehalterhaftpflicht_Leistungsuebersicht.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "vrk-unfall-basis": {
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_unfall.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "vrk-unfall-classic": {
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_unfall.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "continentale-wohngebaeude-xl": {
+   "quelle": {
+    "url": "https://www.continentale.de/documents/39054/16670358/Vertragsinformation+ImmoGuard+%E2%80%93+die+Wohngeb%C3%A4udeversicherung.pdf/54f0cc66-4d17-7cfa-3184-1fa59200cffc?version=12.1&t=1767002120381&download=true",
+    "dokument": "Continentale Vertragsinformation ImmoGuard – die Wohngebäudeversicherung, Stand 01.10.2025 (Gegenüberstellung S. 5–8)",
+    "stand": "2025-10",
+    "abgerufen": "2027-01-01"
+   },
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "S. 6"
+    },
+    "ableitungsrohre": {
+     "wert": false,
+     "fundstelle": "S. 7; A 4.4.2",
+     "hinweis": "nur XXL und höher"
+    },
+    "rohre_ausserhalb": {
+     "wert": false,
+     "fundstelle": "S. 7; A 4.4.2",
+     "hinweis": "nur XXL und höher"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "S. 5; A 8.7.1",
+     "hinweis": "wenn die Anlage im Antrag angegeben ist"
+    },
+    "waermepumpe": {
+     "wert": false,
+     "fundstelle": "S. 6",
+     "hinweis": "Ladestation mitversichert, Wärmepumpe nur XXL und höher"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "S. 6; A 8.5.3",
+     "hinweis": "Gartenhäuser und Nebengebäude bis 20 m² bis 10.000 €; Garagen und Carports nicht"
+    },
+    "verstopfung": {
+     "wert": false,
+     "fundstelle": "S. 7",
+     "hinweis": "nur XXL und höher"
+    },
+    "regenfallrohre": {
+     "wert": false,
+     "fundstelle": "S. 7",
+     "hinweis": "nur XXL und höher"
+    },
+    "tierbiss": {
+     "wert": false,
+     "fundstelle": "S. 6",
+     "hinweis": "nur XXL und höher"
+    },
+    "graffiti": {
+     "wert": false,
+     "fundstelle": "S. 5; A 12.3.1.4",
+     "hinweis": "nur XXL und höher"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "S. 6; A 3.9"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "S. 6; A 3.8"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "S. 6"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "S. 6 und 8; A 12.3.2.1, A 12.3.4.1",
+     "hinweis": "bis 10.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 1.5; A 5",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "mietausfall": {
+     "wert": 12,
+     "fundstelle": "S. 5"
+    },
+    "aufraeumkosten": {
+     "wert": 25,
+     "fundstelle": "S. 5; A 12.2.1",
+     "hinweis": "bis 100.000 €"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "S. 5; A 14.1.1.2",
+     "hinweis": "ohne Betragsgrenze"
+    },
+    "ableitungsrohre_summe": {
+     "wert": null,
+     "fundstelle": "S. 7; A 4.4.2"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "S. 6",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "A 12.2.4",
+     "hinweis": "100 € je Tag, bis 1 Jahr"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "B 4.12.1.2",
+     "hinweis": "Verzicht auf den Einwand"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A 15.2; A 18.8",
+     "hinweis": "bei Wert 1914; zusätzlich genereller Verzicht bis 5.000 €"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A 5.6",
+     "hinweis": "Höhe laut Vertrag"
+    },
+    "innovationsklausel": {
+     "wert": false,
+     "fundstelle": "A 25.1",
+     "hinweis": "nur XXL und höher"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A 25.2",
+     "hinweis": "mindestens GDV-Musterbedingungen VGB 2022"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A 14.1.1.4"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B 2.2 (Fassung 2021)",
+     "hinweis": "jede Partei kann nach Versicherungsfall kündigen; in der neuen Fassung noch nicht nachgelesen"
+    }
+   }
+  },
+  "continentale-wohngebaeude-xxl": {
+   "quelle": {
+    "url": "https://www.continentale.de/documents/39054/16670358/Vertragsinformation+ImmoGuard+%E2%80%93+die+Wohngeb%C3%A4udeversicherung.pdf/54f0cc66-4d17-7cfa-3184-1fa59200cffc?version=12.1&t=1767002120381&download=true",
+    "dokument": "Continentale Vertragsinformation ImmoGuard – die Wohngebäudeversicherung, Stand 01.10.2025 (Gegenüberstellung S. 5–8)",
+    "stand": "2025-10",
+    "abgerufen": "2027-01-01"
+   },
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "S. 6"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "S. 7; A 4.4.2",
+     "hinweis": "bis 5.000 €, Erhöhung gegen Zuschlag"
+    },
+    "rohre_ausserhalb": {
+     "wert": true,
+     "fundstelle": "S. 7; A 4.4.2",
+     "hinweis": "bis 5.000 €, zusammen mit Rohren auf dem Grundstück"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "S. 5; A 8.7.1",
+     "hinweis": "wenn die Anlage im Antrag angegeben ist"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "S. 6"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "S. 6; A 8.5.3",
+     "hinweis": "Gartenhäuser und Nebengebäude bis 20 m² bis 25.000 €; Garagen und Carports nicht"
+    },
+    "verstopfung": {
+     "wert": true,
+     "fundstelle": "S. 7",
+     "hinweis": "bis 2.000 € je Jahr"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "S. 7"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "S. 6",
+     "hinweis": "bis 5.000 €"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "S. 5; A 12.3.1.4",
+     "hinweis": "bis 10.000 €, 250 € Selbstbehalt"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "S. 6; A 3.9"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "S. 6; A 3.8"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "S. 6"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "S. 6 und 8; A 12.3.2.1, A 12.3.4.1",
+     "hinweis": "bis 15.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 1.5; A 5",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "mietausfall": {
+     "wert": 36,
+     "fundstelle": "S. 5"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "S. 5; A 12.2.1",
+     "hinweis": "ohne Betragsgrenze"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "S. 5; A 14.1.1.2",
+     "hinweis": "ohne Betragsgrenze"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 5000,
+     "fundstelle": "S. 7; A 4.4.2"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "S. 6",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "A 12.2.4",
+     "hinweis": "150 € je Tag, bis 1 Jahr"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "B 4.12.1.2",
+     "hinweis": "Verzicht auf den Einwand"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A 15.2; A 18.8",
+     "hinweis": "bei Wert 1914; zusätzlich genereller Verzicht bis 5.000 €"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A 5.6",
+     "hinweis": "Höhe laut Vertrag"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 25.1"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A 25.2",
+     "hinweis": "mindestens GDV-Musterbedingungen VGB 2022"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A 14.1.1.4"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B 2.2 (Fassung 2021)",
+     "hinweis": "jede Partei kann nach Versicherungsfall kündigen; in der neuen Fassung noch nicht nachgelesen"
+    }
+   }
+  },
+  "continentale-wohngebaeude-top": {
+   "quelle": {
+    "url": "https://www.continentale.de/documents/39054/16670358/Vertragsinformation+ImmoGuard+%E2%80%93+die+Wohngeb%C3%A4udeversicherung.pdf/54f0cc66-4d17-7cfa-3184-1fa59200cffc?version=12.1&t=1767002120381&download=true",
+    "dokument": "Continentale Vertragsinformation ImmoGuard – die Wohngebäudeversicherung, Stand 01.10.2025 (Gegenüberstellung S. 5–8)",
+    "stand": "2025-10",
+    "abgerufen": "2027-01-01"
+   },
+   "kriterien": {
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "S. 6"
+    },
+    "ableitungsrohre": {
+     "wert": true,
+     "fundstelle": "S. 7; A 4.4.2",
+     "hinweis": "bis 10.000 €, Erhöhung gegen Zuschlag"
+    },
+    "rohre_ausserhalb": {
+     "wert": true,
+     "fundstelle": "S. 7; A 4.4.2",
+     "hinweis": "bis 10.000 €, zusammen mit Rohren auf dem Grundstück"
+    },
+    "photovoltaik": {
+     "wert": true,
+     "fundstelle": "S. 5; A 8.7.1",
+     "hinweis": "wenn die Anlage im Antrag angegeben ist"
+    },
+    "waermepumpe": {
+     "wert": true,
+     "fundstelle": "S. 6"
+    },
+    "nebengebaeude": {
+     "wert": false,
+     "fundstelle": "S. 6; A 8.5.3",
+     "hinweis": "Gartenhäuser und Nebengebäude bis 20 m² bis 50.000 €; Garagen und Carports nicht"
+    },
+    "verstopfung": {
+     "wert": true,
+     "fundstelle": "S. 7",
+     "hinweis": "bis 2.000 € je Jahr"
+    },
+    "regenfallrohre": {
+     "wert": true,
+     "fundstelle": "S. 7"
+    },
+    "tierbiss": {
+     "wert": true,
+     "fundstelle": "S. 6",
+     "hinweis": "bis 10.000 €"
+    },
+    "graffiti": {
+     "wert": true,
+     "fundstelle": "S. 5; A 12.3.1.4",
+     "hinweis": "bis 15.000 €, 250 € Selbstbehalt"
+    },
+    "sengschaeden": {
+     "wert": true,
+     "fundstelle": "S. 6; A 3.9"
+    },
+    "rauch_russ": {
+     "wert": true,
+     "fundstelle": "S. 6; A 3.8"
+    },
+    "anprall": {
+     "wert": true,
+     "fundstelle": "S. 6"
+    },
+    "baeume": {
+     "wert": true,
+     "fundstelle": "S. 6 und 8; A 12.3.2.1, A 12.3.4.1",
+     "hinweis": "bis 25.000 €"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "A 1.5; A 5",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "mietausfall": {
+     "wert": 60,
+     "fundstelle": "S. 5"
+    },
+    "aufraeumkosten": {
+     "wert": 100,
+     "fundstelle": "S. 5; A 12.2.1",
+     "hinweis": "ohne Betragsgrenze"
+    },
+    "mehrkosten_behoerde": {
+     "wert": 100,
+     "fundstelle": "S. 5; A 14.1.1.2",
+     "hinweis": "ohne Betragsgrenze"
+    },
+    "ableitungsrohre_summe": {
+     "wert": 10000,
+     "fundstelle": "S. 7; A 4.4.2"
+    },
+    "ueberspannung_summe": {
+     "wert": 100,
+     "fundstelle": "S. 6",
+     "hinweis": "keine eigene Grenze"
+    },
+    "hotelkosten": {
+     "wert": 365,
+     "fundstelle": "A 12.2.4",
+     "hinweis": "200 € je Tag, bis 1 Jahr"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 100,
+     "fundstelle": "B 4.12.1.2",
+     "hinweis": "Verzicht auf den Einwand"
+    },
+    "unterversicherungsverzicht": {
+     "wert": true,
+     "fundstelle": "A 15.2; A 18.8",
+     "hinweis": "bei Wert 1914; zusätzlich genereller Verzicht bis 5.000 €"
+    },
+    "selbstbehalt": {
+     "wert": null,
+     "fundstelle": "A 5.6",
+     "hinweis": "Höhe laut Vertrag; unbenannte Gefahren 500 €"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "A 25.1"
+    },
+    "mindeststandard_garantie": {
+     "wert": true,
+     "fundstelle": "A 25.2",
+     "hinweis": "mindestens GDV-Musterbedingungen VGB 2022"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "A 14.1.1.4"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "B 2.2 (Fassung 2021)",
+     "hinweis": "jede Partei kann nach Versicherungsfall kündigen; in der neuen Fassung noch nicht nachgelesen"
+    }
+   }
+  },
+  "vrk-wohngebaeude-basis": {
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_wohngebaudeversicherung.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "vrk-wohngebaeude-classic": {
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_wohngebaudeversicherung.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "vrk-wohngebaeude-plus": {
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_wohngebaudeversicherung.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "vrk-zahn-professional": {
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_zahnzusatz_professional.pdf",
+    "dokument": "VRK Krankenversicherung AG Zahn-Zusatzversicherung, Tarifbedingungen Teil III Tarif ZZ Professional (APV352U, 07.2026)",
+    "stand": "2026-07",
+    "abgerufen": "2027-01-01"
+   },
+   "kriterien": {
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "ZZ Professional Ziff. 7",
+     "hinweis": "6,90 € bis 20 Jahre"
+    }
+   }
+  },
+  "sdk-zahn-zp5": {
+   "quelle": {
+    "url": "https://www.sdk.de/downloads/Bedingungen/AVB-Zusatzversicherung-ZP-Tarife-1.752a.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "sdk-zahn-zp7": {
+   "quelle": {
+    "url": "https://www.sdk.de/downloads/Bedingungen/AVB-Zusatzversicherung-ZP-Tarife-1.752a.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "sdk-zahn-zp9": {
+   "quelle": {
+    "url": "https://www.sdk.de/downloads/Bedingungen/AVB-Zusatzversicherung-ZP-Tarife-1.752a.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "sdk-zahn-zp1": {
+   "quelle": {
+    "url": "https://www.sdk.de/downloads/Bedingungen/AVB-Zusatzversicherung-ZP-Tarife-1.752a.pdf",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "envivas-zahn-zahnflex-max": {
+   "quelle": {
+    "url": "https://www.envivas.de/resource/blob/32254/2de511bb9ab38befd34e0fe66fbd2cf2/wichtige-vertragsunterlagen-zahnflex-ab-20230301-data.pdf",
+    "dokument": "Envivas Krankenversicherung AG, Vertragsunterlagen ZahnFlex mit Tarif ZahnFlex (EV 297 12.26), Informationsblatt (EV 298 12.26) und AVB (RB/KK 09, TB/KK 09)",
+    "stand": "2026-12",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "envivas-zahn-zahnflex-l": {
+   "quelle": {
+    "url": "https://www.envivas.de/resource/blob/32254/2de511bb9ab38befd34e0fe66fbd2cf2/wichtige-vertragsunterlagen-zahnflex-ab-20230301-data.pdf",
+    "dokument": "Envivas Krankenversicherung AG, Vertragsunterlagen ZahnFlex mit Tarif ZahnFlex (EV 297 12.26), Informationsblatt (EV 298 12.26) und AVB (RB/KK 09, TB/KK 09)",
+    "stand": "2026-12",
+    "abgerufen": "2027-01-01"
+   }
+  },
+  "vrk-zahn-start": {
+   "quelle": {
+    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_zahnzusatz_start.pdf",
+    "dokument": "VRK Krankenversicherung AG Zahn-Zusatzversicherung, Tarifbedingungen Teil III Tarif ZZ Start (APV350U, 07.2026)",
+    "stand": "2026-07",
+    "abgerufen": "2027-01-01"
+   },
+   "kriterien": {
+    "beitragsfrei_bei_kind": {
+     "wert": false,
+     "fundstelle": "ZZ Start Ziff. 7",
+     "hinweis": "6,80 € bis 12 Jahre"
+    }
+   }
+  }
+ }
+}
