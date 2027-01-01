@@ -39,22 +39,55 @@ def inter(pr):
      selbstbeteiligung=(250, P, "häufig 250 €"), leistungsgarantie_gdv=(True, P, None), besserstellung=(pr, P, "Bestklausel nur Premium"),
      innovationsklausel=(True, P, "Leistungs-Upgrade"), transparenz_uebersicht=(True, P, "Leistungsübersicht"),
     )
-BY_SRC = dict(url="https://www.diebayerische.de/dam/jcr:c51ee4d8-9571-452a-b8b5-d342a481dd4e/220267_highlightblatt_inhaltsversicherung%20_bf.pdf",
-              dokument="die Bayerische BayProtect Inhalt, Highlightblatt B 220267 (02.2025)", stand="2025-02", abgerufen="2026-12-25")
+BY_SRC = dict(url="https://www.dieBayerische.de/dam/jcr:039f7865-3172-438b-af29-b3a45a58c4f7/220221_avb_inhaltsversicherung.pdf",
+              dokument="die Bayerische, Allgemeine Bedingungen Verbundene Sach-Gewerbeversicherung (VSG 2022, Stand 01/2023) und Highlightblatt B 220267 (02.2025)", stand="2023-01", abgerufen="2027-01-01")
+BYP_SRC = dict(url="https://www.dieBayerische.de/dam/jcr:35b3ebdc-2ee8-44b0-8e4e-2d0ff90d24a9/220222_allgemeine_bedingungen_inhalt_plus-inhaltsversicherung.pdf",
+              dokument="die Bayerische, Allgemeine Bedingungen Allgefahren Gewerbeversicherung (AG 2022, Stand 01/2023) zur Inhaltsversicherung Plus", stand="2023-01", abgerufen="2027-01-01")
 def by(plus):
-    P = "Bayerische B 220267"
+    if not plus:
+        P = "VSG 01/2023"; H = "Highlightblatt B 220267"
+        return basis(
+         allgefahren=(False, P + " Teil B Ziff. 9.1", "unbenannte Gefahren nur bei besonderer Vereinbarung"),
+         elementar=(False, P + " Teil B Ziff. 4 Nr. 1 e", "nur wenn beantragt und vereinbart"),
+         betriebsunterbrechung=(False, P + " Teil B Ziff. 2", "Ertragsausfall nur bei Vereinbarung"),
+         glasbruch=(False, P + " Teil B Ziff. 4 Nr. 4", "nur bei Vereinbarung"),
+         ueberspannung=(False, P + " Teil B Ziff. 5 Nr. 2", "nur bei Blitzschaden anderer Art auf dem Grundstück"),
+         raub=(True, P + " Teil B Ziff. 6", "vereinbarte Entschädigungsgrenze"),
+         elektronik=(False, P + " Teil B Ziff. 13", "ergänzende Gefahren nur bei Vereinbarung"),
+         datenrettung=(True, P + " Teil B Ziff. 1 Nr. 2", "nur für die Grundfunktion notwendige Daten"),
+         diebstahl_kfz=(False, H, "optional (Transport/Autoinhalt)"),
+         grobe_fahrlaessigkeit=(100000, H, "50 % der VS, max. 100.000 €"), unterversicherungsverzicht=(250000, H, None),
+         besserstellung=(True, H, None), neuwert=(True, P + " Teil A Ziff. 15", "Neuwertanteil nach Wiederbeschaffung"),
+         transparenz_uebersicht=(True, H, "Highlightblatt"), transparenz_ein_werk=(False, P, "Bedingungen und Highlightblatt getrennt"),
+        )
+    P = "AG 01/2023"
     return basis(
-     allgefahren=(plus, P, "AllRisk" if plus else "nur optional"), elementar=(False, P, "optional"),
-     betriebsunterbrechung=(False, P, "optional"), glasbruch=(False, P, "optional"), elektronik=(False, P, "optional"),
-     diebstahl_kfz=(False, P, "optional (Transport/Autoinhalt)"),
-     grobe_fahrlaessigkeit=(100000, P, "50 % der VS, max. 100.000 €"), unterversicherungsverzicht=(250000, P, None),
-     besserstellung=(True, P, None), neuwert=(True, P, "Goldene Regel"), transparenz_uebersicht=(True, P, "Highlightblatt"),
+     allgefahren=(True, P + " Teil B Ziff. 1 Nr. 1", "unvorhergesehene Beschädigung oder Zerstörung"),
+     elementar=(False, P + " Teil B Ziff. 2 Nr. 7", "Überschwemmung/Rückstau nur bei Vereinbarung, SB 1.000 €"),
+     betriebsunterbrechung=(False, P + " Teil B Ziff. 5", "Ertragsausfall nur laut Versicherungsschein"),
+     glasbruch=(True, P + " Teil B Ziff. 3", "Verglasung und Werbeanlagen"),
+     ueberspannung=(True, P + " Teil B Ziff. 1", "über Allgefahren-Deckung, kein eigener Ausschluss?"),
+     raub=(True, P + " Teil B Ziff. 3 Nr. 2 c", "50.000 € im Gebäude, 25.000 € auf Transportwegen"),
+     aussenversicherung=(True, P + " Teil B Ziff. 5 Nr. 5", "Reparatur/Wartung voll, sonst nur Feuer-Gefahren; Baustellen 2.500 €"),
+     diebstahl_kfz=(True, P + " Teil B Ziff. 2 Nr. u", "Transporte mit eigenen Kfz bis 50.000 € im Jahr?"),
+     elektronik=(True, P + " Teil B Ziff. 1 Nr. 2–3", "innerer Betriebsschaden ausgeschlossen"),
+     datenrettung=(True, P + " Teil B Ziff. 4", "bei versichertem Schaden am Datenträger"),
+     mehrkosten=(True, P + " Teil B Ziff. 6 Nr. 3", "u. a. Preissteigerung, behördliche Auflagen"),
+     grobe_fahrlaessigkeit=(100000, P + " Teil B Ziff. 9 Nr. 6", "50 % der VS, max. 100.000 €"),
+     unterversicherungsverzicht=(250000, P + " Teil B Ziff. 9 Nr. 7 a", None),
+     vorsorge_prozent=(10, P, "Vorsorge für Investitionen 10 %"),
+     selbstbeteiligung=(O, P + " Teil B Ziff. 9 Nr. 9", "laut Versicherungsschein"),
+     leistungsgarantie_gdv=(True, P + " Teil A Ziff. 28", "Regulierung nach GDV-Empfehlungen auf Wunsch"),
+     besserstellung=(True, P + " Teil A Ziff. 30", "max. 10 Jahre, 500.000 €"),
+     innovationsklausel=(True, P + " Teil A Ziff. 26", "Bedingungsanpassungsvereinbarung"),
+     neuwert=(True, P + " Teil A Ziff. 15", "Neuwertanteil nach Wiederbeschaffung"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"), transparenz_uebersicht=(True, "Highlightblatt B 220267", None),
     )
 TARIFE = [
  T(id="inter-betriebsinhalt-exklusiv", gesellschaft="inter-allgemeine-versicherung", anbieter="INTER", produkt="GewerbeSchutz Inhalt", tarif="Exklusiv", stufe="komfort", quelle=IN_SRC, k=inter(False)),
  T(id="inter-betriebsinhalt-premium", gesellschaft="inter-allgemeine-versicherung", anbieter="INTER", produkt="GewerbeSchutz Inhalt", tarif="Premium", stufe="premium", quelle=IN_SRC, k=inter(True)),
- T(id="bayerische-bayprotect-inhalt", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="BayProtect Inhalt", tarif="B 220267", stufe="komfort", quelle=BY_SRC, k=by(False)),
- T(id="bayerische-bayprotect-inhalt-plus", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="BayProtect Inhalt Plus", tarif="B 220267", stufe="premium", quelle=BY_SRC, k=by(True)),
+ T(id="bayerische-bayprotect-inhalt", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="BayProtect Inhalt", tarif="VSG 2022", stufe="komfort", quelle=BY_SRC, k=by(False)),
+ T(id="bayerische-bayprotect-inhalt-plus", gesellschaft="die-bayerische-allgemeine-versicherung", anbieter="die Bayerische", produkt="BayProtect Inhalt Plus", tarif="AG 2022", stufe="premium", quelle=BYP_SRC, k=by(True)),
 ]
 
 

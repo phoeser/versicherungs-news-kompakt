@@ -247,43 +247,45 @@
    "gesellschaft": "die-bayerische-allgemeine-versicherung",
    "anbieter": "die Bayerische",
    "produkt": "BayProtect Inhalt",
-   "tarif": "B 220267",
+   "tarif": "VSG 2022",
    "stufe": "komfort",
    "quelle": {
-    "url": "https://www.diebayerische.de/dam/jcr:c51ee4d8-9571-452a-b8b5-d342a481dd4e/220267_highlightblatt_inhaltsversicherung%20_bf.pdf",
-    "dokument": "die Bayerische BayProtect Inhalt, Highlightblatt B 220267 (02.2025)",
-    "stand": "2025-02",
-    "abgerufen": "2026-12-25"
+    "url": "https://www.dieBayerische.de/dam/jcr:039f7865-3172-438b-af29-b3a45a58c4f7/220221_avb_inhaltsversicherung.pdf",
+    "dokument": "die Bayerische, Allgemeine Bedingungen Verbundene Sach-Gewerbeversicherung (VSG 2022, Stand 01/2023) und Highlightblatt B 220267 (02.2025)",
+    "stand": "2023-01",
+    "abgerufen": "2027-01-01"
    },
    "sparte": "gewinhalt",
    "kriterien": {
     "allgefahren": {
      "wert": false,
-     "fundstelle": "Bayerische B 220267",
-     "hinweis": "nur optional"
+     "fundstelle": "VSG 01/2023 Teil B Ziff. 9.1",
+     "hinweis": "unbenannte Gefahren nur bei besonderer Vereinbarung"
     },
     "elementar": {
      "wert": false,
-     "fundstelle": "Bayerische B 220267",
-     "hinweis": "optional"
+     "fundstelle": "VSG 01/2023 Teil B Ziff. 4 Nr. 1 e",
+     "hinweis": "nur wenn beantragt und vereinbart"
     },
     "betriebsunterbrechung": {
      "wert": false,
-     "fundstelle": "Bayerische B 220267",
-     "hinweis": "optional"
+     "fundstelle": "VSG 01/2023 Teil B Ziff. 2",
+     "hinweis": "Ertragsausfall nur bei Vereinbarung"
     },
     "glasbruch": {
      "wert": false,
-     "fundstelle": "Bayerische B 220267",
-     "hinweis": "optional"
+     "fundstelle": "VSG 01/2023 Teil B Ziff. 4 Nr. 4",
+     "hinweis": "nur bei Vereinbarung"
     },
     "ueberspannung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "VSG 01/2023 Teil B Ziff. 5 Nr. 2",
+     "hinweis": "nur bei Blitzschaden anderer Art auf dem Grundstück"
     },
     "raub": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "VSG 01/2023 Teil B Ziff. 6",
+     "hinweis": "vereinbarte Entschädigungsgrenze"
     },
     "aussenversicherung": {
      "wert": null,
@@ -291,17 +293,18 @@
     },
     "diebstahl_kfz": {
      "wert": false,
-     "fundstelle": "Bayerische B 220267",
+     "fundstelle": "Highlightblatt B 220267",
      "hinweis": "optional (Transport/Autoinhalt)"
     },
     "elektronik": {
      "wert": false,
-     "fundstelle": "Bayerische B 220267",
-     "hinweis": "optional"
+     "fundstelle": "VSG 01/2023 Teil B Ziff. 13",
+     "hinweis": "ergänzende Gefahren nur bei Vereinbarung"
     },
     "datenrettung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "VSG 01/2023 Teil B Ziff. 1 Nr. 2",
+     "hinweis": "nur für die Grundfunktion notwendige Daten"
     },
     "mehrkosten": {
      "wert": null,
@@ -309,12 +312,12 @@
     },
     "grobe_fahrlaessigkeit": {
      "wert": 100000,
-     "fundstelle": "Bayerische B 220267",
+     "fundstelle": "Highlightblatt B 220267",
      "hinweis": "50 % der VS, max. 100.000 €"
     },
     "unterversicherungsverzicht": {
      "wert": 250000,
-     "fundstelle": "Bayerische B 220267"
+     "fundstelle": "Highlightblatt B 220267"
     },
     "vorsorge_prozent": {
      "wert": null,
@@ -330,7 +333,7 @@
     },
     "besserstellung": {
      "wert": true,
-     "fundstelle": "Bayerische B 220267"
+     "fundstelle": "Highlightblatt B 220267"
     },
     "innovationsklausel": {
      "wert": null,
@@ -338,16 +341,17 @@
     },
     "neuwert": {
      "wert": true,
-     "fundstelle": "Bayerische B 220267",
-     "hinweis": "Goldene Regel"
+     "fundstelle": "VSG 01/2023 Teil A Ziff. 15",
+     "hinweis": "Neuwertanteil nach Wiederbeschaffung"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": false,
+     "fundstelle": "VSG 01/2023",
+     "hinweis": "Bedingungen und Highlightblatt getrennt"
     },
     "transparenz_uebersicht": {
      "wert": true,
-     "fundstelle": "Bayerische B 220267",
+     "fundstelle": "Highlightblatt B 220267",
      "hinweis": "Highlightblatt"
     },
     "transparenz_verstaendlich": {
@@ -360,108 +364,120 @@
    "gesellschaft": "die-bayerische-allgemeine-versicherung",
    "anbieter": "die Bayerische",
    "produkt": "BayProtect Inhalt Plus",
-   "tarif": "B 220267",
+   "tarif": "AG 2022",
    "stufe": "premium",
    "quelle": {
-    "url": "https://www.diebayerische.de/dam/jcr:c51ee4d8-9571-452a-b8b5-d342a481dd4e/220267_highlightblatt_inhaltsversicherung%20_bf.pdf",
-    "dokument": "die Bayerische BayProtect Inhalt, Highlightblatt B 220267 (02.2025)",
-    "stand": "2025-02",
-    "abgerufen": "2026-12-25"
+    "url": "https://www.dieBayerische.de/dam/jcr:35b3ebdc-2ee8-44b0-8e4e-2d0ff90d24a9/220222_allgemeine_bedingungen_inhalt_plus-inhaltsversicherung.pdf",
+    "dokument": "die Bayerische, Allgemeine Bedingungen Allgefahren Gewerbeversicherung (AG 2022, Stand 01/2023) zur Inhaltsversicherung Plus",
+    "stand": "2023-01",
+    "abgerufen": "2027-01-01"
    },
    "sparte": "gewinhalt",
    "kriterien": {
     "allgefahren": {
      "wert": true,
-     "fundstelle": "Bayerische B 220267",
-     "hinweis": "AllRisk"
+     "fundstelle": "AG 01/2023 Teil B Ziff. 1 Nr. 1",
+     "hinweis": "unvorhergesehene Beschädigung oder Zerstörung"
     },
     "elementar": {
      "wert": false,
-     "fundstelle": "Bayerische B 220267",
-     "hinweis": "optional"
+     "fundstelle": "AG 01/2023 Teil B Ziff. 2 Nr. 7",
+     "hinweis": "Überschwemmung/Rückstau nur bei Vereinbarung, SB 1.000 €"
     },
     "betriebsunterbrechung": {
      "wert": false,
-     "fundstelle": "Bayerische B 220267",
-     "hinweis": "optional"
+     "fundstelle": "AG 01/2023 Teil B Ziff. 5",
+     "hinweis": "Ertragsausfall nur laut Versicherungsschein"
     },
     "glasbruch": {
-     "wert": false,
-     "fundstelle": "Bayerische B 220267",
-     "hinweis": "optional"
+     "wert": true,
+     "fundstelle": "AG 01/2023 Teil B Ziff. 3",
+     "hinweis": "Verglasung und Werbeanlagen"
     },
     "ueberspannung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AG 01/2023 Teil B Ziff. 1",
+     "pruefen": true,
+     "hinweis": "über Allgefahren-Deckung, kein eigener Ausschluss"
     },
     "raub": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AG 01/2023 Teil B Ziff. 3 Nr. 2 c",
+     "hinweis": "50.000 € im Gebäude, 25.000 € auf Transportwegen"
     },
     "aussenversicherung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AG 01/2023 Teil B Ziff. 5 Nr. 5",
+     "hinweis": "Reparatur/Wartung voll, sonst nur Feuer-Gefahren; Baustellen 2.500 €"
     },
     "diebstahl_kfz": {
-     "wert": false,
-     "fundstelle": "Bayerische B 220267",
-     "hinweis": "optional (Transport/Autoinhalt)"
+     "wert": true,
+     "fundstelle": "AG 01/2023 Teil B Ziff. 2 Nr. u",
+     "pruefen": true,
+     "hinweis": "Transporte mit eigenen Kfz bis 50.000 € im Jahr"
     },
     "elektronik": {
-     "wert": false,
-     "fundstelle": "Bayerische B 220267",
-     "hinweis": "optional"
+     "wert": true,
+     "fundstelle": "AG 01/2023 Teil B Ziff. 1 Nr. 2–3",
+     "hinweis": "innerer Betriebsschaden ausgeschlossen"
     },
     "datenrettung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AG 01/2023 Teil B Ziff. 4",
+     "hinweis": "bei versichertem Schaden am Datenträger"
     },
     "mehrkosten": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AG 01/2023 Teil B Ziff. 6 Nr. 3",
+     "hinweis": "u. a. Preissteigerung, behördliche Auflagen"
     },
     "grobe_fahrlaessigkeit": {
      "wert": 100000,
-     "fundstelle": "Bayerische B 220267",
+     "fundstelle": "AG 01/2023 Teil B Ziff. 9 Nr. 6",
      "hinweis": "50 % der VS, max. 100.000 €"
     },
     "unterversicherungsverzicht": {
      "wert": 250000,
-     "fundstelle": "Bayerische B 220267"
+     "fundstelle": "AG 01/2023 Teil B Ziff. 9 Nr. 7 a"
     },
     "vorsorge_prozent": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": 10,
+     "fundstelle": "AG 01/2023",
+     "hinweis": "Vorsorge für Investitionen 10 %"
     },
     "selbstbeteiligung": {
      "wert": null,
-     "hinweis": "nicht angegeben"
+     "fundstelle": "AG 01/2023 Teil B Ziff. 9 Nr. 9",
+     "hinweis": "laut Versicherungsschein"
     },
     "leistungsgarantie_gdv": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AG 01/2023 Teil A Ziff. 28",
+     "hinweis": "Regulierung nach GDV-Empfehlungen auf Wunsch"
     },
     "besserstellung": {
      "wert": true,
-     "fundstelle": "Bayerische B 220267"
+     "fundstelle": "AG 01/2023 Teil A Ziff. 30",
+     "hinweis": "max. 10 Jahre, 500.000 €"
     },
     "innovationsklausel": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "AG 01/2023 Teil A Ziff. 26",
+     "hinweis": "Bedingungsanpassungsvereinbarung"
     },
     "neuwert": {
      "wert": true,
-     "fundstelle": "Bayerische B 220267",
-     "hinweis": "Goldene Regel"
+     "fundstelle": "AG 01/2023 Teil A Ziff. 15",
+     "hinweis": "Neuwertanteil nach Wiederbeschaffung"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": true,
+     "fundstelle": "AG 01/2023",
+     "hinweis": "ein Bedingungswerk"
     },
     "transparenz_uebersicht": {
      "wert": true,
-     "fundstelle": "Bayerische B 220267",
-     "hinweis": "Highlightblatt"
+     "fundstelle": "Highlightblatt B 220267"
     },
     "transparenz_verstaendlich": {
      "wert": "mittel"
