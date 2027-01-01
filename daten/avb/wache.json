@@ -57,7 +57,8 @@
     "barmenia-fahrrad-smart"
    ],
    "hash": "1002a0a52ce776750f430021bc9beac0",
-   "seit": "2027-01-01"
+   "seit": "2027-01-01",
+   "fehler": "nicht erreichbar"
   },
   "https://bav.volkswohl-bund.de/wp-content/uploads/2025/08/BED.SBU_.0625.pdf": {
    "tarife": [
@@ -95,38 +96,12 @@
    ],
    "fehler": "kein Text lesbar"
   },
-  "https://continentale.de/documents/39054/16670358/Vertragsinformation+ImmoGuard+%E2%80%93+die+Wohngeba%CC%88udeversicherung.pdf/Vertragsinformation%20ImmoGuard%20%E2%80%93%20die%20Wohngeba%CC%88udeversicherung.pdf": {
-   "tarife": [
-    "continentale-wohngebaeude-xl",
-    "continentale-wohngebaeude-xxl",
-    "continentale-wohngebaeude-top"
-   ],
-   "fehler": "weg"
-  },
-  "https://diebayerische.de/dam/jcr:c558b98c-36b0-4ce5-9f14-f4778af12ff3/660110_avb_bu-protect.pdf": {
-   "tarife": [
-    "bayerische-bu-protect"
-   ],
-   "fehler": "weg"
-  },
-  "https://direkt.muenchener-verein.de/ARKV_T501T502_20240401_Bedingungen_MuenchenerVerein_PKV_Zusatz_Auslandsreise_KV.pdf": {
-   "tarife": [
-    "muenchener-verein-reise-501"
-   ],
-   "fehler": "weg"
-  },
   "https://direkt.muenchener-verein.de/Ambulant_T172_20260717_Bedingungen_MuenchenerVerein_PKV-Zusatz_DeutscheAmbulantV.pdf": {
    "tarife": [
     "muenchener-verein-ambulant-172-173-178"
    ],
    "hash": "76dc31293a15f79f85f24f57e58cb6ab",
    "seit": "2026-12-25"
-  },
-  "https://direkt.muenchener-verein.de/Pflege_tDPP_20240401_lokal_Bedingungen_MuenchenerVerein_PKV-Zusatz_DeutschePrivatPflege.pdf": {
-   "tarife": [
-    "muenchener-verein-pflege-dpp430"
-   ],
-   "fehler": "weg"
   },
   "https://downloads.ammerlaender-versicherung.de/downloads/Downloads/Haftpflicht/Privat/Kundeninformation%20zur%20Privathaftpflicht%20Excellent.pdf": {
    "tarife": [
@@ -164,13 +139,6 @@
     "ergo-fahrrad-ebike"
    ],
    "fehler": "HTTP 503"
-  },
-  "https://envivas.de/resource/blob/10484/03d636091bf9a8c5d0b9dfd45170e4e7/digitale-broschuere-zahnflex-data.pdf": {
-   "tarife": [
-    "envivas-zahn-zahnflex-max",
-    "envivas-zahn-zahnflex-l"
-   ],
-   "fehler": "weg"
   },
   "https://futterhaus.de/assets/download/71/MS-201_1024_Leistungsu%CC%88bersicht_Hundehalter-Haftpflicht-4571.pdf": {
    "tarife": [
@@ -538,6 +506,13 @@
    "hash": "bdc0e216eaf0bcbc8cb637197f1ebade",
    "seit": "2026-12-25"
   },
+  "https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/verbraucherinfo-rechtsschutz.pdf": {
+   "tarife": [
+    "bgv-rechtsschutz-exklusiv"
+   ],
+   "hash": "ee83629f0e9072fc4bcc23e3f92973e4",
+   "seit": "2027-01-01"
+  },
   "https://medien.devk.de/assets/content/download/produkte/haftpflicht/devk-haftpflicht-kundeninfo-41064-2025-05.pdf?versionId=Ij7laGBNrekT7cvJyGk8bEe3M4rYBKWe": {
    "tarife": [
     "devk-phv-basis",
@@ -719,33 +694,6 @@
    "hash": "72bcd514f8c64c3651203ef9be8fbd46",
    "seit": "2026-12-25"
   },
-  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/APV204U_0125.pdf": {
-   "tarife": [
-    "vrk-kranken-eco1"
-   ],
-   "fehler": "weg"
-  },
-  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/HSV41124_10-24.pdf": {
-   "tarife": [
-    "vrk-unfall-basis",
-    "vrk-unfall-classic"
-   ],
-   "fehler": "weg"
-  },
-  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/HSV61126_0626.pdf": {
-   "tarife": [
-    "vrk-wohngebaeude-basis",
-    "vrk-wohngebaeude-classic",
-    "vrk-wohngebaeude-plus"
-   ],
-   "fehler": "weg"
-  },
-  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/PKV-Tarif-Premium-avb-APV1000U_01-25_avb.pdf": {
-   "tarife": [
-    "vrk-kranken-premium0"
-   ],
-   "fehler": "weg"
-  },
   "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_hausratversicherung.pdf": {
    "tarife": [
     "vrk-hausrat-basis",
@@ -764,12 +712,50 @@
    "hash": "5383d93e03798f9cc774872fc27e63dd",
    "seit": "2026-12-25"
   },
-  "https://tk.de/resource/blob/2172184/21421b792abc4c3abf4f783717cb4ea6/envivas-vertragsunterlagen-klinikflex-data-data.pdf": {
+  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_private-kranken_eco.pdf": {
    "tarife": [
-    "envivas-stationaer-klinikflex-max",
-    "envivas-stationaer-klinikflex-m"
+    "vrk-kranken-eco1"
    ],
-   "fehler": "weg"
+   "hash": "ce34b27e7dfff52661d0a6a658e16b07",
+   "seit": "2027-01-01"
+  },
+  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_private-kranken_premium.pdf": {
+   "tarife": [
+    "vrk-kranken-premium0"
+   ],
+   "hash": "d7bc79911d200b85e0dd51aaa1531cad",
+   "seit": "2027-01-01"
+  },
+  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_unfall.pdf": {
+   "tarife": [
+    "vrk-unfall-basis",
+    "vrk-unfall-classic"
+   ],
+   "hash": "0f24e8adaf5d79574cb633d9f44d11c3",
+   "seit": "2027-01-01"
+  },
+  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_wohngebaudeversicherung.pdf": {
+   "tarife": [
+    "vrk-wohngebaeude-basis",
+    "vrk-wohngebaeude-classic",
+    "vrk-wohngebaeude-plus"
+   ],
+   "hash": "3dafd5c1c59e88599213509004cf8405",
+   "seit": "2027-01-01"
+  },
+  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_zahnzusatz_professional.pdf": {
+   "tarife": [
+    "vrk-zahn-professional"
+   ],
+   "hash": "73045e578f213590b65dd9665d8e95b8",
+   "seit": "2027-01-01"
+  },
+  "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_zahnzusatz_start.pdf": {
+   "tarife": [
+    "vrk-zahn-start"
+   ],
+   "hash": "7e264926670aaa6eee40df1ae5ee6d2d",
+   "seit": "2027-01-01"
   },
   "https://uelzener.de/app/uploads/2025/07/Leistungsuebersicht_Katze_OP_KV_0725.pdf": {
    "tarife": [
@@ -834,12 +820,6 @@
    ],
    "hash": "cf623da4f4a170ae04dc392541753eff",
    "seit": "2026-12-25"
-  },
-  "https://vpv.de/content/produkte/dokumente/prospekte-und-bedingungen/photovoltaik-prospekt.pdf": {
-   "tarife": [
-    "vpv-photovoltaik-solarsafe"
-   ],
-   "fehler": "weg"
   },
   "https://vpv.de/content/produkte/dokumente/prospekte-und-bedingungen/volkspflege-bedingungen.pdf": {
    "tarife": [
@@ -1128,12 +1108,6 @@
    ],
    "fehler": "kein PDF"
   },
-  "https://www.bgv.de/media/verbraucherinfos/privat/verbraucherinfo-rechtsschutz-2024.pdf": {
-   "tarife": [
-    "bgv-rechtsschutz-exklusiv"
-   ],
-   "fehler": "weg"
-  },
   "https://www.concordia.de/fileadmin/user_upload/Website/Produkte/Gesundheit-Pflege/Kranken-und-Pflege/Zahn-Zusatz/Zahnaktion/KVu-501-2022-07.pdf": {
    "tarife": [
     "concordia-zahn-plus"
@@ -1179,6 +1153,15 @@
    ],
    "hash": "0e1bf9b0ea4184fd23c3b2806c9035d2",
    "seit": "2026-12-25"
+  },
+  "https://www.continentale.de/documents/39054/16670358/Vertragsinformation+ImmoGuard+%E2%80%93+die+Wohngeb%C3%A4udeversicherung.pdf/54f0cc66-4d17-7cfa-3184-1fa59200cffc?version=12.1&t=1767002120381&download=true": {
+   "tarife": [
+    "continentale-wohngebaeude-xl",
+    "continentale-wohngebaeude-xxl",
+    "continentale-wohngebaeude-top"
+   ],
+   "hash": "5b5626074d8bf72dd8ec1cd7cb2f513d",
+   "seit": "2027-01-01"
   },
   "https://www.continentale.de/hausratversicherung": {
    "tarife": [
@@ -1371,6 +1354,13 @@
    "hash": "c4faf601520761cac473f46682632154",
    "seit": "2026-12-25"
   },
+  "https://www.diebayerische.de/dam/jcr:98d4c273-82d0-49c5-9166-b99f31ed5e2b/B%20660120_AVB_BU_Protect_09-2025.pdf": {
+   "tarife": [
+    "bayerische-bu-protect"
+   ],
+   "hash": "211863f7c38c25caadc9c8cd529574a7",
+   "seit": "2027-01-01"
+  },
   "https://www.diebayerische.de/dam/jcr:9d7559c3-1cae-492a-afdd-4639ea60a13b/660800_avb_sterbegeldversicherung.pdf": {
    "tarife": [
     "bayerische-sterbegeld"
@@ -1408,6 +1398,22 @@
    ],
    "hash": "921358a779987fd190fdf096fff5bbe2",
    "seit": "2026-12-25"
+  },
+  "https://www.envivas.de/resource/blob/31332/2eb494c945f5d614ca1c65460cc2e61f/wichtige-vertragsunterlagen-klinikflex-data.pdf": {
+   "tarife": [
+    "envivas-stationaer-klinikflex-max",
+    "envivas-stationaer-klinikflex-m"
+   ],
+   "hash": "4e8c98fc5f438b41e36994a27c04001d",
+   "seit": "2027-01-01"
+  },
+  "https://www.envivas.de/resource/blob/32254/2de511bb9ab38befd34e0fe66fbd2cf2/wichtige-vertragsunterlagen-zahnflex-ab-20230301-data.pdf": {
+   "tarife": [
+    "envivas-zahn-zahnflex-max",
+    "envivas-zahn-zahnflex-l"
+   ],
+   "hash": "0f8739fa1456ac45ee56294508a580e2",
+   "seit": "2027-01-01"
   },
   "https://www.gev-versicherung.de/downloads/pdf/AB-BH-AVB-2026.pdf": {
    "tarife": [
@@ -1733,7 +1739,7 @@
     "lv1871-sterbegeld-comfort-plus",
     "lv1871-sterbegeld-premium"
    ],
-   "fehler": "nicht erreichbar"
+   "fehler": "kein PDF"
   },
   "https://www.lvm.de/cms/359eadcd-f978-4424-9dfc-e3aa06a987e0/021-privathaftpflicht-h700.pdf": {
    "tarife": [
@@ -1824,6 +1830,20 @@
    "hash": "5e61de20359b5872e52c153ac18a819c",
    "seit": "2026-12-25"
   },
+  "https://www.muenchener-verein.de/fileadmin/mediadb/PDFs/AVB-Endkundenrechner/ARKV/ARKV_T501T502_Bedingungen_MuenchenerVerein_PKV-Zusatz_AuslandsreiseKV_01.pdf": {
+   "tarife": [
+    "muenchener-verein-reise-501"
+   ],
+   "hash": "48c14f476cad4dcff567b5f036ea10f9",
+   "seit": "2027-01-01"
+  },
+  "https://www.muenchener-verein.de/fileadmin/mediadb/PDFs/AVB-Endkundenrechner/DPP/Pflege_tDPP_Bedingungen_MuenchenerVerein_PKV-Zusatz_Deutsche_PrivatPflege_01.pdf": {
+   "tarife": [
+    "muenchener-verein-pflege-dpp430"
+   ],
+   "hash": "f60e0707f0e236d45d16a0f98eeed794",
+   "seit": "2027-01-01"
+  },
   "https://www.nuernberger.de/medien/4allportal/ah204_p.pdf": {
    "tarife": [
     "nuernberger-phv-kompakt",
@@ -1869,7 +1889,8 @@
     "oeffentliche-braunschweig-wohngebaeude-gebaeudeschutz"
    ],
    "hash": "d8b36c8c5212b7864117e47635101a6e",
-   "seit": "2027-01-01"
+   "seit": "2027-01-01",
+   "fehler": "HTTP 405"
   },
   "https://www.online-pkv.de/wp-content/uploads/2025/09/AVB_Signal_Iduna_1395301_Okt25_EXKLUSIV-SI.pdf": {
    "tarife": [
@@ -1980,18 +2001,19 @@
    "hash": "006aefd4d7dea95546d11da8a8145842",
    "seit": "2026-12-25"
   },
-  "https://www.sdk.de/downloads/sdk/AVB_Krankentagegeld_TA_1.513_01.22.pdf": {
-   "tarife": [
-    "sdk-ktg-ta"
-   ],
-   "fehler": "weg"
-  },
-  "https://www.sdk.de/downloads/sdk/Tarifbeschreibung_ZP_1.671a_12.20.pdf": {
+  "https://www.sdk.de/downloads/Bedingungen/AVB-Zusatzversicherung-ZP-Tarife-1.752a.pdf": {
    "tarife": [
     "sdk-zahn-zp5",
     "sdk-zahn-zp7",
     "sdk-zahn-zp9",
     "sdk-zahn-zp1"
+   ],
+   "hash": "b011c904b0bcbefc9b225b9e72d32a91",
+   "seit": "2027-01-01"
+  },
+  "https://www.sdk.de/downloads/sdk/AVB_Krankentagegeld_TA_1.513_01.22.pdf": {
+   "tarife": [
+    "sdk-ktg-ta"
    ],
    "fehler": "weg"
   },
@@ -2128,11 +2150,12 @@
    "hash": "00d0117e3976b44b25cf0387c5a6ec6a",
    "seit": "2026-12-25"
   },
-  "https://www.universa.de/site/assets/files/121599/bedingungen-private_krankenversicherung-top_privat-1.pdf": {
+  "https://www.universa.de/site/assets/files/121599/bedingungen-private_krankenversicherung-top_privat.pdf": {
    "tarife": [
     "universa-kranken-top-privat"
    ],
-   "fehler": "weg"
+   "hash": "b24d8e17393de8c9fe29bfe96d09721b",
+   "seit": "2027-01-01"
   },
   "https://www.universa.de/site/assets/files/133630/bedingungen-private_zusatzversicherung-ambulant-uni_med_a.pdf": {
    "tarife": [
@@ -2221,7 +2244,8 @@
     "vgh-hausrat-premium"
    ],
    "hash": "0b1f2d8bb27dc4aea589f54e5ba6edfa",
-   "seit": "2026-12-27"
+   "seit": "2026-12-27",
+   "fehler": "Zeitüberschreitung"
   },
   "https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/bauenundwohnen/vgh_leistungsuebersicht_wohngebaeudeversicherung.pdf": {
    "tarife": [
@@ -2239,12 +2263,6 @@
    "hash": "f6b348be8af16da4fba18fabebeac7ae",
    "seit": "2026-12-27"
   },
-  "https://www.vgh.de/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/VGH_Hundehalterhaftpflicht_Leistungsuebersicht.pdf": {
-   "tarife": [
-    "vgh-tierhalter-hund"
-   ],
-   "fehler": "weg"
-  },
   "https://www.vgh.de/vgh/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/VGH_Haftpflicht_Versicherungsbedingungen_avb.pdf": {
    "tarife": [
     "vgh-phv-basis",
@@ -2253,6 +2271,13 @@
    ],
    "hash": "4c0613a05893e1f5472dd40d43122c99",
    "seit": "2026-12-25"
+  },
+  "https://www.vgh.de/vgh/export/sites/vgh/_resources/downloads/pdf/privat_versicherungen/haftpflichtundrechtsschutz/VGH_Hundehalterhaftpflicht_Leistungsuebersicht.pdf": {
+   "tarife": [
+    "vgh-tierhalter-hund"
+   ],
+   "hash": "f2adae855fe7f31da756669cd306ae88",
+   "seit": "2027-01-01"
   },
   "https://www.vgh.de/vgh/resources/pdf/produkt/kfz/Leistungsuebersicht_Kfz__VGH.pdf": {
    "tarife": [
@@ -2348,6 +2373,13 @@
    "hash": "ec8c0a1edb0dbcd9391838eedee6b6e0",
    "seit": "2026-12-25"
   },
+  "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/photovoltaik/photovoltaik-prospekt.pdf": {
+   "tarife": [
+    "vpv-photovoltaik-solarsafe"
+   ],
+   "hash": "4b00d25ffcf29095f5135e0efbfd985f",
+   "seit": "2027-01-01"
+  },
   "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/wohngebaeude/vpv-wohngebaeudeversicherung-bedingungen.pdf": {
    "tarife": [
     "vpv-wohngebaeude-kompakt",
@@ -2355,18 +2387,6 @@
    ],
    "hash": "bb65d602c1e4798533eb1b6920bd3000",
    "seit": "2026-12-25"
-  },
-  "https://www.vrk.de/content/dam/vrk/pdfs/produkte/zahnzusatzversicherung-professional_avb.pdf": {
-   "tarife": [
-    "vrk-zahn-professional"
-   ],
-   "fehler": "weg"
-  },
-  "https://www.vrk.de/content/dam/vrk/pdfs/produkte/zahnzusatzversicherung-start_avb.pdf": {
-   "tarife": [
-    "vrk-zahn-start"
-   ],
-   "fehler": "weg"
   },
   "https://www.waizmanntabelle.de/download/358_1622034742.pdf": {
    "tarife": [
@@ -2626,8 +2646,7 @@
     "zurich-hausrat-privatschutz-top"
    ],
    "hash": "ed51eeb42385fdae7972cd2571fb9bf8",
-   "seit": "2026-12-25",
-   "fehler": "kein PDF"
+   "seit": "2026-12-25"
   }
  }
 }
