@@ -1,13 +1,13 @@
 {
  "id": "gewinhalt",
  "name": "Betriebs-Inhalt",
- "katalog_version": "2026-12-25 (Entwurf 1)",
+ "katalog_version": "2027-01-01 (Entwurf 2: leere Gruppe Ausschlüsse entfernt, Umfang 45, Kunde 20)",
  "beschreibung": "Kriterienkatalog des VNK-Bedingungsscores für die Inhaltsversicherung kleiner Betriebe (Betriebseinrichtung, Waren, Vorräte). Ertragsausfall wird nur als Baustein erfasst. Jedes Kriterium wird mit 0 bis 100 Punkten bewertet, gemessen an der besten Regelung im Markt.",
  "gruppen": [
   {
    "id": "umfang",
    "name": "Deckungsumfang",
-   "anteil": 35,
+   "anteil": 45,
    "kurz": "Umfang"
   },
   {
@@ -17,15 +17,9 @@
    "kurz": "Summen"
   },
   {
-   "id": "ausschluesse",
-   "name": "Ausschlüsse und Einschränkungen",
-   "anteil": 15,
-   "kurz": "Ausschlüsse"
-  },
-  {
    "id": "kunde",
    "name": "Kundenfreundlichkeit",
-   "anteil": 15,
+   "anteil": 20,
    "kurz": "Kunde"
   },
   {
