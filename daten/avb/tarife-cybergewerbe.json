@@ -816,6 +816,375 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "sv-sachsen-cyber",
+   "gesellschaft": "sparkassen-versicherung-sachsen-allgemeine",
+   "anbieter": "Sparkassen-Versicherung Sachsen",
+   "produkt": "Cyberversicherung",
+   "tarif": "AVB Cyber 05/2023",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.sv-sachsen.de/export/sites/svsa/_micro/makler/_downloads/betriebshaftpflicht-und-cyberversicherung/AVB-Cyber.pdf",
+    "dokument": "Sparkassen-Versicherung Sachsen, AVB Cyber (882Nv-0523, Mai 2023)",
+    "stand": "2023-05",
+    "abgerufen": "2027-01-01"
+   },
+   "sparte": "cybergewerbe",
+   "kriterien": {
+    "betriebsunterbrechung": {
+     "wert": false,
+     "fundstelle": "SV Sachsen AVB Cyber A4-3",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "datenwiederherstellung": {
+     "wert": true,
+     "fundstelle": "SV Sachsen AVB Cyber A4-1"
+    },
+    "forensik": {
+     "wert": true,
+     "fundstelle": "SV Sachsen AVB Cyber A2-2",
+     "hinweis": "ohne Bestätigung max. 24 Std./10.000 €"
+    },
+    "krisenhotline": {
+     "wert": true,
+     "fundstelle": "SV Sachsen AVB Cyber A1-18, A2-1",
+     "hinweis": "rund um die Uhr, ohne SB"
+    },
+    "erpressung": {
+     "wert": true,
+     "fundstelle": "SV Sachsen AVB Cyber A2-3.3",
+     "hinweis": "IT-Dienstleister, Lösegeld ausgeschlossen"
+    },
+    "haftpflicht": {
+     "wert": true,
+     "fundstelle": "SV Sachsen AVB Cyber A3"
+    },
+    "vertrauensschaden": {
+     "wert": false,
+     "fundstelle": "SV Sachsen AVB Cyber A4-4",
+     "hinweis": "CEO-Fraud nur wenn vereinbart"
+    },
+    "zahlungsbetrug": {
+     "wert": false,
+     "fundstelle": "SV Sachsen AVB Cyber A4-4",
+     "hinweis": "nur wenn vereinbart"
+    },
+    "benachrichtigung_pr": {
+     "wert": true,
+     "fundstelle": "SV Sachsen AVB Cyber A2-3.1, A2-3.2"
+    },
+    "bussgelder": {
+     "wert": false,
+     "fundstelle": "SV Sachsen AVB Cyber A1-17.11",
+     "hinweis": "Bußgelder ausgeschlossen; PCI-Vertragsstrafen 50.000 €"
+    },
+    "hardware": {
+     "wert": false,
+     "fundstelle": "SV Sachsen AVB Cyber",
+     "hinweis": "nicht geregelt"
+    },
+    "bedienfehler": {
+     "wert": true,
+     "fundstelle": "SV Sachsen AVB Cyber A1-2.4",
+     "hinweis": "Handlung oder Unterlassung mit Datenschutzverstoß"
+    },
+    "cloudausfall": {
+     "wert": false,
+     "fundstelle": "SV Sachsen AVB Cyber A1-2.2",
+     "hinweis": "Dienstleisterausfall ausgeschlossen"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zeitlicher_selbstbehalt": {
+     "wert": 24,
+     "fundstelle": "SV Sachsen AVB Cyber A4-3",
+     "hinweis": "ein Arbeitstag"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_it_mindeststandards": {
+     "wert": false,
+     "fundstelle": "SV Sachsen AVB Cyber A1-16",
+     "hinweis": "Passwörter, Patches, wöchentliche Sicherung"
+    },
+    "praevention": {
+     "wert": true,
+     "fundstelle": "SV Sachsen AVB Cyber A2-4",
+     "hinweis": "Abwendungskosten 10.000 €"
+    },
+    "rueckwaerts": {
+     "wert": true,
+     "fundstelle": "SV Sachsen AVB Cyber A1-6",
+     "hinweis": "1 Jahr"
+    },
+    "nachmeldefrist": {
+     "wert": true,
+     "fundstelle": "SV Sachsen AVB Cyber A1-5",
+     "hinweis": "5 Jahre"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "SV Sachsen AVB Cyber",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "SV Sachsen AVB Cyber",
+     "hinweis": "Summen im Schein"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "continentale-kubus-cyber",
+   "gesellschaft": "continentale-sachversicherung",
+   "anbieter": "Continentale",
+   "produkt": "KuBuS Cyber-Versicherung",
+   "tarif": "02/2024",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://continentale.de/documents/39054/16670358/Vertragsinformationen+KuBuS%C2%AE+Cyber-Versicherung.pdf/Vertragsinformationen%20KuBuS%C2%AE%20Cyber-Versicherung.pdf",
+    "dokument": "Continentale KuBuS Cyber-Versicherung, Vertragsinformationen mit AVB (01.02.2024)",
+    "stand": "2024-02",
+    "abgerufen": "2027-01-01"
+   },
+   "sparte": "cybergewerbe",
+   "kriterien": {
+    "betriebsunterbrechung": {
+     "wert": true,
+     "fundstelle": "Continentale KuBuS Cyber A4-1",
+     "hinweis": "Haftzeit 12 Monate"
+    },
+    "datenwiederherstellung": {
+     "wert": true,
+     "fundstelle": "Continentale KuBuS Cyber A4-2"
+    },
+    "forensik": {
+     "wert": true,
+     "fundstelle": "Continentale KuBuS Cyber A2-1.2",
+     "hinweis": "ohne Bestätigung max. 48 Std./20.000 €"
+    },
+    "krisenhotline": {
+     "wert": true,
+     "fundstelle": "Continentale KuBuS Cyber A2-1.1",
+     "pruefen": true,
+     "hinweis": "Krisendienstleister, 240 Min. ohne Anrechnung; 24/7 nicht genannt"
+    },
+    "erpressung": {
+     "wert": false,
+     "fundstelle": "Continentale KuBuS Cyber A1-17.6",
+     "pruefen": true,
+     "hinweis": "Lösegeld ausgeschlossen, eigener Baustein nicht erkennbar"
+    },
+    "haftpflicht": {
+     "wert": true,
+     "fundstelle": "Continentale KuBuS Cyber A3-4.2"
+    },
+    "vertrauensschaden": {
+     "wert": false,
+     "fundstelle": "Continentale KuBuS Cyber A1-17.8",
+     "hinweis": "Vermögensabflüsse ausgeschlossen"
+    },
+    "zahlungsbetrug": {
+     "wert": false,
+     "fundstelle": "Continentale KuBuS Cyber A1-17.7"
+    },
+    "benachrichtigung_pr": {
+     "wert": true,
+     "fundstelle": "Continentale KuBuS Cyber A2-2"
+    },
+    "bussgelder": {
+     "wert": true,
+     "fundstelle": "Continentale KuBuS Cyber A4-3.5",
+     "hinweis": "DSGVO-Bußgelder bei einfacher Fahrlässigkeit bis 250.000 €"
+    },
+    "hardware": {
+     "wert": false,
+     "fundstelle": "Continentale KuBuS Cyber",
+     "hinweis": "nicht geregelt"
+    },
+    "bedienfehler": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "cloudausfall": {
+     "wert": false,
+     "fundstelle": "Continentale KuBuS Cyber A1-2.2"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zeitlicher_selbstbehalt": {
+     "wert": 8,
+     "fundstelle": "Continentale KuBuS Cyber A4-1.3.2"
+    },
+    "selbstbeteiligung": {
+     "wert": 500,
+     "fundstelle": "Continentale KuBuS Cyber A1-15"
+    },
+    "keine_it_mindeststandards": {
+     "wert": false,
+     "fundstelle": "Continentale KuBuS Cyber B3-3.1.1",
+     "hinweis": "Patches 14/30 Tage, wöchentliche Sicherung"
+    },
+    "praevention": {
+     "wert": true,
+     "fundstelle": "Continentale KuBuS Cyber A2-3.1",
+     "hinweis": "15 % der VS, max. 50.000 €"
+    },
+    "rueckwaerts": {
+     "wert": true,
+     "fundstelle": "Continentale KuBuS Cyber A1-6",
+     "hinweis": "60 Monate"
+    },
+    "nachmeldefrist": {
+     "wert": true,
+     "fundstelle": "Continentale KuBuS Cyber A1-5",
+     "hinweis": "5 Jahre"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Continentale KuBuS Cyber",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Continentale KuBuS Cyber",
+     "hinweis": "Summen im Schein"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "mannheimer-firmen-cyber",
+   "gesellschaft": "mannheimer-versicherung",
+   "anbieter": "Mannheimer",
+   "produkt": "Firmen-Cyberversicherung",
+   "tarif": "AVB Cyber 24",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://makler.mannheimer.de/cms-media/g/makler_portal/cyber/hf_054_0224.pdf",
+    "dokument": "Mannheimer Firmen-Cyberversicherung, AVB Cyber '24 (HF_054, 01.02.2024)",
+    "stand": "2024-02",
+    "abgerufen": "2027-01-01"
+   },
+   "sparte": "cybergewerbe",
+   "kriterien": {
+    "betriebsunterbrechung": {
+     "wert": true,
+     "fundstelle": "Mannheimer AVB Cyber 24 A4-1",
+     "hinweis": "Haftzeit und zeitlicher SB laut Aufstellung"
+    },
+    "datenwiederherstellung": {
+     "wert": true,
+     "fundstelle": "Mannheimer AVB Cyber 24 A4-2"
+    },
+    "forensik": {
+     "wert": true,
+     "fundstelle": "Mannheimer AVB Cyber 24 A2-1.2",
+     "hinweis": "ohne Bestätigung max. 48 Std."
+    },
+    "krisenhotline": {
+     "wert": true,
+     "fundstelle": "Mannheimer AVB Cyber 24 A2-1.1",
+     "pruefen": true,
+     "hinweis": "240 Min. ohne Anrechnung; 24/7 nicht genannt"
+    },
+    "erpressung": {
+     "wert": false,
+     "fundstelle": "Mannheimer AVB Cyber 24",
+     "hinweis": "nur optionale Klausel"
+    },
+    "haftpflicht": {
+     "wert": true,
+     "fundstelle": "Mannheimer AVB Cyber 24 A3-4.2"
+    },
+    "vertrauensschaden": {
+     "wert": false,
+     "fundstelle": "Mannheimer AVB Cyber 24 A1-17.8"
+    },
+    "zahlungsbetrug": {
+     "wert": false,
+     "fundstelle": "Mannheimer AVB Cyber 24 A1-17.7"
+    },
+    "benachrichtigung_pr": {
+     "wert": true,
+     "fundstelle": "Mannheimer AVB Cyber 24 A2-2"
+    },
+    "bussgelder": {
+     "wert": true,
+     "fundstelle": "Mannheimer AVB Cyber 24 A4-3.5",
+     "hinweis": "DSGVO-Bußgelder bei einfacher Fahrlässigkeit"
+    },
+    "hardware": {
+     "wert": false,
+     "fundstelle": "Mannheimer AVB Cyber 24",
+     "hinweis": "nur Klausel CK1003"
+    },
+    "bedienfehler": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "cloudausfall": {
+     "wert": false,
+     "fundstelle": "Mannheimer AVB Cyber 24 A1-2.2",
+     "hinweis": "nur Klausel CK1002"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zeitlicher_selbstbehalt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_it_mindeststandards": {
+     "wert": false,
+     "fundstelle": "Mannheimer AVB Cyber 24 A1-16",
+     "hinweis": "Patches 14/30 Tage, wöchentliche Sicherung"
+    },
+    "praevention": {
+     "wert": true,
+     "fundstelle": "Mannheimer AVB Cyber 24 A2-3"
+    },
+    "rueckwaerts": {
+     "wert": true,
+     "fundstelle": "Mannheimer AVB Cyber 24 A1-6",
+     "hinweis": "60 Monate"
+    },
+    "nachmeldefrist": {
+     "wert": true,
+     "fundstelle": "Mannheimer AVB Cyber 24 A1-5",
+     "hinweis": "5 Jahre"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Mannheimer AVB Cyber 24",
+     "hinweis": "ein Bedingungswerk mit Klauseln"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Mannheimer AVB Cyber 24",
+     "hinweis": "Summen in der Aufstellung"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

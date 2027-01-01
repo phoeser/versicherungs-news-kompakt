@@ -106,6 +106,57 @@ TARIFE += [
  T(id="alte-leipziger-cyber", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Cyberversicherung", tarif="ACB 2022", stufe="komfort", quelle=ALC_SRC, k=alc()),
 ]
 
+
+SVS_SRC = dict(url="https://www.sv-sachsen.de/export/sites/svsa/_micro/makler/_downloads/betriebshaftpflicht-und-cyberversicherung/AVB-Cyber.pdf", dokument="Sparkassen-Versicherung Sachsen, AVB Cyber (882Nv-0523, Mai 2023)", stand="2023-05", abgerufen="2027-01-01")
+def svs():
+    P = "SV Sachsen AVB Cyber"
+    return basis(
+     betriebsunterbrechung=(False, P + " A4-3", "nur wenn vereinbart"), datenwiederherstellung=(True, P + " A4-1", None),
+     forensik=(True, P + " A2-2", "ohne Bestätigung max. 24 Std./10.000 €"), krisenhotline=(True, P + " A1-18, A2-1", "rund um die Uhr, ohne SB"),
+     erpressung=(True, P + " A2-3.3", "IT-Dienstleister, Lösegeld ausgeschlossen"), haftpflicht=(True, P + " A3", None),
+     vertrauensschaden=(False, P + " A4-4", "CEO-Fraud nur wenn vereinbart"), zahlungsbetrug=(False, P + " A4-4", "nur wenn vereinbart"),
+     benachrichtigung_pr=(True, P + " A2-3.1, A2-3.2", None), bussgelder=(False, P + " A1-17.11", "Bußgelder ausgeschlossen; PCI-Vertragsstrafen 50.000 €"),
+     hardware=(False, P, "nicht geregelt"), bedienfehler=(True, P + " A1-2.4", "Handlung oder Unterlassung mit Datenschutzverstoß"),
+     cloudausfall=(False, P + " A1-2.2", "Dienstleisterausfall ausgeschlossen"), zeitlicher_selbstbehalt=(24, P + " A4-3", "ein Arbeitstag"),
+     keine_it_mindeststandards=(False, P + " A1-16", "Passwörter, Patches, wöchentliche Sicherung"), praevention=(True, P + " A2-4", "Abwendungskosten 10.000 €"),
+     rueckwaerts=(True, P + " A1-6", "1 Jahr"), nachmeldefrist=(True, P + " A1-5", "5 Jahre"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"), transparenz_uebersicht=(False, P, "Summen im Schein"),
+    )
+CON_SRC = dict(url="https://continentale.de/documents/39054/16670358/Vertragsinformationen+KuBuS%C2%AE+Cyber-Versicherung.pdf/Vertragsinformationen%20KuBuS%C2%AE%20Cyber-Versicherung.pdf", dokument="Continentale KuBuS Cyber-Versicherung, Vertragsinformationen mit AVB (01.02.2024)", stand="2024-02", abgerufen="2027-01-01")
+def con():
+    P = "Continentale KuBuS Cyber"
+    return basis(
+     betriebsunterbrechung=(True, P + " A4-1", "Haftzeit 12 Monate"), zeitlicher_selbstbehalt=(8, P + " A4-1.3.2", None),
+     datenwiederherstellung=(True, P + " A4-2", None), forensik=(True, P + " A2-1.2", "ohne Bestätigung max. 48 Std./20.000 €"),
+     krisenhotline=(True, P + " A2-1.1", "Krisendienstleister, 240 Min. ohne Anrechnung; 24/7 nicht genannt?"),
+     erpressung=(False, P + " A1-17.6", "Lösegeld ausgeschlossen, eigener Baustein nicht erkennbar?"), haftpflicht=(True, P + " A3-4.2", None),
+     vertrauensschaden=(False, P + " A1-17.8", "Vermögensabflüsse ausgeschlossen"), zahlungsbetrug=(False, P + " A1-17.7", None),
+     benachrichtigung_pr=(True, P + " A2-2", None), bussgelder=(True, P + " A4-3.5", "DSGVO-Bußgelder bei einfacher Fahrlässigkeit bis 250.000 €"),
+     hardware=(False, P, "nicht geregelt"), cloudausfall=(False, P + " A1-2.2", None), selbstbeteiligung=(500, P + " A1-15", None),
+     keine_it_mindeststandards=(False, P + " B3-3.1.1", "Patches 14/30 Tage, wöchentliche Sicherung"), praevention=(True, P + " A2-3.1", "15 % der VS, max. 50.000 €"),
+     rueckwaerts=(True, P + " A1-6", "60 Monate"), nachmeldefrist=(True, P + " A1-5", "5 Jahre"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"), transparenz_uebersicht=(False, P, "Summen im Schein"),
+    )
+MHC_SRC = dict(url="https://makler.mannheimer.de/cms-media/g/makler_portal/cyber/hf_054_0224.pdf", dokument="Mannheimer Firmen-Cyberversicherung, AVB Cyber '24 (HF_054, 01.02.2024)", stand="2024-02", abgerufen="2027-01-01")
+def mhc():
+    P = "Mannheimer AVB Cyber 24"
+    return basis(
+     betriebsunterbrechung=(True, P + " A4-1", "Haftzeit und zeitlicher SB laut Aufstellung"), datenwiederherstellung=(True, P + " A4-2", None),
+     forensik=(True, P + " A2-1.2", "ohne Bestätigung max. 48 Std."), krisenhotline=(True, P + " A2-1.1", "240 Min. ohne Anrechnung; 24/7 nicht genannt?"),
+     erpressung=(False, P, "nur optionale Klausel"), haftpflicht=(True, P + " A3-4.2", None),
+     vertrauensschaden=(False, P + " A1-17.8", None), zahlungsbetrug=(False, P + " A1-17.7", None),
+     benachrichtigung_pr=(True, P + " A2-2", None), bussgelder=(True, P + " A4-3.5", "DSGVO-Bußgelder bei einfacher Fahrlässigkeit"),
+     hardware=(False, P, "nur Klausel CK1003"), cloudausfall=(False, P + " A1-2.2", "nur Klausel CK1002"),
+     keine_it_mindeststandards=(False, P + " A1-16", "Patches 14/30 Tage, wöchentliche Sicherung"), praevention=(True, P + " A2-3", None),
+     rueckwaerts=(True, P + " A1-6", "60 Monate"), nachmeldefrist=(True, P + " A1-5", "5 Jahre"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk mit Klauseln"), transparenz_uebersicht=(False, P, "Summen in der Aufstellung"),
+    )
+TARIFE += [
+ T(id="sv-sachsen-cyber", gesellschaft="sparkassen-versicherung-sachsen-allgemeine", anbieter="Sparkassen-Versicherung Sachsen", produkt="Cyberversicherung", tarif="AVB Cyber 05/2023", stufe="komfort", quelle=SVS_SRC, k=svs()),
+ T(id="continentale-kubus-cyber", gesellschaft="continentale-sachversicherung", anbieter="Continentale", produkt="KuBuS Cyber-Versicherung", tarif="02/2024", stufe="komfort", quelle=CON_SRC, k=con()),
+ T(id="mannheimer-firmen-cyber", gesellschaft="mannheimer-versicherung", anbieter="Mannheimer", produkt="Firmen-Cyberversicherung", tarif="AVB Cyber 24", stufe="komfort", quelle=MHC_SRC, k=mhc()),
+]
+
 def wandle(k):
     out = {}
     for kid, (w, f, h) in k.items():
