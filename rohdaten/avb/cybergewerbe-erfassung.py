@@ -24,16 +24,22 @@ def basis(**kw):
 
 # ---- Tarife ----
 
-HX_SRC = dict(url="https://brochureware.hiscox.de/system/files/documents/2026/highlights-cyberclear-kleinunternehmen.pdf",
-              dokument="Hiscox CyberClear für Kleinunternehmen, Highlights (02/2026)", stand="2026-02", abgerufen="2026-12-25")
+HX_SRC = dict(url="https://brochureware.hiscox.de/sites/default/files/documents/bedingungen-hiscox-cyberclear-062022-1.pdf",
+              dokument="Hiscox CyberClear, Versicherungsbedingungen 06/2022; Plus-Variante laut Highlights Kleinunternehmen 02/2026", stand="2022-06", abgerufen="2027-01-01")
 def hx(plus):
-    P = "Hiscox CyberClear Highlights"
+    P = "Hiscox CyberClear Bedingungen 06/2022"
     return basis(
-     betriebsunterbrechung=(False, P, "optional (Tagespauschale)"), datenwiederherstellung=(True, P, "inkl. Hardware"),
-     forensik=(True, P, None), krisenhotline=(True, P, "Krisenmanagement"), haftpflicht=(True, P, None),
-     zahlungsbetrug=(True, P, "Forderungsausfall bei manipulierten Zahlungsdaten"), benachrichtigung_pr=(True, P, None),
-     hardware=(True, P, None), selbstbeteiligung=(0, P, "Plus: 0 €") if plus else NA, praevention=(True, P, "Schulung, Phishing-Test, Scan"),
-     transparenz_uebersicht=(True, P, "Highlightblatt"),
+     betriebsunterbrechung=(False, P + " II.4.1", "nur wenn im Schein vereinbart"), datenwiederherstellung=(True, P + " II.2.5", None),
+     forensik=(True, P + " II.2.2", None), krisenhotline=(True, P + " II.1.1", "Krisendienstleister ohne SB; 24/7 nicht genannt?"),
+     erpressung=(True, P + " I.4, II.2.9", "inkl. Lösegelderstattung"), haftpflicht=(True, P + " II.3", "auch immaterielle Schäden"),
+     vertrauensschaden=(False, P + " II.2.8", "nur wenn vereinbart"), zahlungsbetrug=(False, P + " II.2.7", "nur wenn vereinbart"),
+     benachrichtigung_pr=(True, P + " II.2.4, II.2.6", None), bussgelder=(True, P + " II.2.11, II.3.5", "Bußgelder nur im Ausland; PCI-Vertragsstrafen ohne Grenze"),
+     hardware=(True, P + " II.2.5", "Grenze laut Schein"), bedienfehler=(True, P + " I.2", "auch grob fahrlässig"),
+     cloudausfall=(False, P + " II.4.2", "nur wenn vereinbart"),
+     selbstbeteiligung=(0, "Hiscox Highlights 02/2026", "Plus: 0 €") if plus else NA,
+     keine_it_mindeststandards=(False, P + " IV.15", "wöchentliche Offline-Sicherung, Patches in 30 Tagen"),
+     praevention=(True, P + " II.1.2, IV.7", "Training, Krisenplan; SB -25 %"), rueckwaerts=(True, P + " IV.3.1", None), nachmeldefrist=(True, P + " IV.3.2", "5 Jahre"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"), transparenz_uebersicht=(True, "Hiscox Highlights 02/2026", None),
     )
 AZ_SRC = dict(url="https://goa-cdeportale.allianz.de/MMS/--7/MMS--7200Z0.pdf.open.pdf",
               dokument="Allianz CyberSchutz, Produktinformation MMS--7200Z0 (05V, Druck 5.24)", stand="2024-05", abgerufen="2026-12-25")

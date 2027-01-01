@@ -10,68 +10,75 @@
    "tarif": "Kleinunternehmen",
    "stufe": "komfort",
    "quelle": {
-    "url": "https://brochureware.hiscox.de/system/files/documents/2026/highlights-cyberclear-kleinunternehmen.pdf",
-    "dokument": "Hiscox CyberClear für Kleinunternehmen, Highlights (02/2026)",
-    "stand": "2026-02",
-    "abgerufen": "2026-12-25"
+    "url": "https://brochureware.hiscox.de/sites/default/files/documents/bedingungen-hiscox-cyberclear-062022-1.pdf",
+    "dokument": "Hiscox CyberClear, Versicherungsbedingungen 06/2022; Plus-Variante laut Highlights Kleinunternehmen 02/2026",
+    "stand": "2022-06",
+    "abgerufen": "2027-01-01"
    },
    "sparte": "cybergewerbe",
    "kriterien": {
     "betriebsunterbrechung": {
      "wert": false,
-     "fundstelle": "Hiscox CyberClear Highlights",
-     "hinweis": "optional (Tagespauschale)"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.4.1",
+     "hinweis": "nur wenn im Schein vereinbart"
     },
     "datenwiederherstellung": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights",
-     "hinweis": "inkl. Hardware"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.2.5"
     },
     "forensik": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.2.2"
     },
     "krisenhotline": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights",
-     "hinweis": "Krisenmanagement"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.1.1",
+     "pruefen": true,
+     "hinweis": "Krisendienstleister ohne SB; 24/7 nicht genannt"
     },
     "erpressung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 I.4, II.2.9",
+     "hinweis": "inkl. Lösegelderstattung"
     },
     "haftpflicht": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.3",
+     "hinweis": "auch immaterielle Schäden"
     },
     "vertrauensschaden": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.2.8",
+     "hinweis": "nur wenn vereinbart"
     },
     "zahlungsbetrug": {
-     "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights",
-     "hinweis": "Forderungsausfall bei manipulierten Zahlungsdaten"
+     "wert": false,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.2.7",
+     "hinweis": "nur wenn vereinbart"
     },
     "benachrichtigung_pr": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.2.4, II.2.6"
     },
     "bussgelder": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.2.11, II.3.5",
+     "hinweis": "Bußgelder nur im Ausland; PCI-Vertragsstrafen ohne Grenze"
     },
     "hardware": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.2.5",
+     "hinweis": "Grenze laut Schein"
     },
     "bedienfehler": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 I.2",
+     "hinweis": "auch grob fahrlässig"
     },
     "cloudausfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.4.2",
+     "hinweis": "nur wenn vereinbart"
     },
     "versicherungssumme": {
      "wert": null,
@@ -86,30 +93,32 @@
      "hinweis": "nicht angegeben"
     },
     "keine_it_mindeststandards": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 IV.15",
+     "hinweis": "wöchentliche Offline-Sicherung, Patches in 30 Tagen"
     },
     "praevention": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights",
-     "hinweis": "Schulung, Phishing-Test, Scan"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.1.2, IV.7",
+     "hinweis": "Training, Krisenplan; SB -25 %"
     },
     "rueckwaerts": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 IV.3.1"
     },
     "nachmeldefrist": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 IV.3.2",
+     "hinweis": "5 Jahre"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022",
+     "hinweis": "ein Bedingungswerk"
     },
     "transparenz_uebersicht": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights",
-     "hinweis": "Highlightblatt"
+     "fundstelle": "Hiscox Highlights 02/2026"
     },
     "transparenz_verstaendlich": {
      "wert": "mittel"
@@ -124,68 +133,75 @@
    "tarif": "Kleinunternehmen",
    "stufe": "premium",
    "quelle": {
-    "url": "https://brochureware.hiscox.de/system/files/documents/2026/highlights-cyberclear-kleinunternehmen.pdf",
-    "dokument": "Hiscox CyberClear für Kleinunternehmen, Highlights (02/2026)",
-    "stand": "2026-02",
-    "abgerufen": "2026-12-25"
+    "url": "https://brochureware.hiscox.de/sites/default/files/documents/bedingungen-hiscox-cyberclear-062022-1.pdf",
+    "dokument": "Hiscox CyberClear, Versicherungsbedingungen 06/2022; Plus-Variante laut Highlights Kleinunternehmen 02/2026",
+    "stand": "2022-06",
+    "abgerufen": "2027-01-01"
    },
    "sparte": "cybergewerbe",
    "kriterien": {
     "betriebsunterbrechung": {
      "wert": false,
-     "fundstelle": "Hiscox CyberClear Highlights",
-     "hinweis": "optional (Tagespauschale)"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.4.1",
+     "hinweis": "nur wenn im Schein vereinbart"
     },
     "datenwiederherstellung": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights",
-     "hinweis": "inkl. Hardware"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.2.5"
     },
     "forensik": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.2.2"
     },
     "krisenhotline": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights",
-     "hinweis": "Krisenmanagement"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.1.1",
+     "pruefen": true,
+     "hinweis": "Krisendienstleister ohne SB; 24/7 nicht genannt"
     },
     "erpressung": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 I.4, II.2.9",
+     "hinweis": "inkl. Lösegelderstattung"
     },
     "haftpflicht": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.3",
+     "hinweis": "auch immaterielle Schäden"
     },
     "vertrauensschaden": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.2.8",
+     "hinweis": "nur wenn vereinbart"
     },
     "zahlungsbetrug": {
-     "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights",
-     "hinweis": "Forderungsausfall bei manipulierten Zahlungsdaten"
+     "wert": false,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.2.7",
+     "hinweis": "nur wenn vereinbart"
     },
     "benachrichtigung_pr": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.2.4, II.2.6"
     },
     "bussgelder": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.2.11, II.3.5",
+     "hinweis": "Bußgelder nur im Ausland; PCI-Vertragsstrafen ohne Grenze"
     },
     "hardware": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.2.5",
+     "hinweis": "Grenze laut Schein"
     },
     "bedienfehler": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 I.2",
+     "hinweis": "auch grob fahrlässig"
     },
     "cloudausfall": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.4.2",
+     "hinweis": "nur wenn vereinbart"
     },
     "versicherungssumme": {
      "wert": null,
@@ -197,34 +213,36 @@
     },
     "selbstbeteiligung": {
      "wert": 0,
-     "fundstelle": "Hiscox CyberClear Highlights",
+     "fundstelle": "Hiscox Highlights 02/2026",
      "hinweis": "Plus: 0 €"
     },
     "keine_it_mindeststandards": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": false,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 IV.15",
+     "hinweis": "wöchentliche Offline-Sicherung, Patches in 30 Tagen"
     },
     "praevention": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights",
-     "hinweis": "Schulung, Phishing-Test, Scan"
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 II.1.2, IV.7",
+     "hinweis": "Training, Krisenplan; SB -25 %"
     },
     "rueckwaerts": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 IV.3.1"
     },
     "nachmeldefrist": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022 IV.3.2",
+     "hinweis": "5 Jahre"
     },
     "transparenz_ein_werk": {
-     "wert": null,
-     "hinweis": "AVB nicht gelesen"
+     "wert": true,
+     "fundstelle": "Hiscox CyberClear Bedingungen 06/2022",
+     "hinweis": "ein Bedingungswerk"
     },
     "transparenz_uebersicht": {
      "wert": true,
-     "fundstelle": "Hiscox CyberClear Highlights",
-     "hinweis": "Highlightblatt"
+     "fundstelle": "Hiscox Highlights 02/2026"
     },
     "transparenz_verstaendlich": {
      "wert": "mittel"
