@@ -163,6 +163,25 @@ TARIFE += [
  T(id="mannheimer-firmen-cyber", gesellschaft="mannheimer-versicherung", anbieter="Mannheimer", produkt="Firmen-Cyberversicherung", tarif="AVB Cyber 24", stufe="komfort", quelle=MHC_SRC, k=mhc()),
 ]
 
+RVC_SRC = dict(url="https://www.ruv.de/dam/jcr:3be8ec77-d0de-4526-884c-ced3a8702647/UNP_CyberRisk.147566e8c59d12fb162f0eea52b715e4.pdf", dokument="R+V UnternehmensPolice CyberRisk, Bedingungen KFM0127 (01.04.2026)", stand="2026-04", abgerufen="2027-01-01")
+def rvc():
+    P = "R+V CyberRisk KFM0127"
+    return basis(
+     betriebsunterbrechung=(True, P + " Ziff. 2.2", "Tagespauschale"), datenwiederherstellung=(True, P + " Ziff. 2.1", "auf Basis vorhandener Backups"),
+     forensik=(True, P + " Ziff. 4.4", None), krisenhotline=(True, P + " Ziff. 5.2.1", "telefonischer Ansprechpartner und IT-Dienstleister"),
+     erpressung=(False, P + " Ziff. 4.6/6.16", "Kosten ja, Lösegeld nur soweit vereinbart"), haftpflicht=(True, P + " Ziff. 3", "Datenschutz-, Schutzrechts- und Geheimnisverletzungen"),
+     vertrauensschaden=(False, P + " Ziff. 6.13 Nr. 4", "Untreue und Unterschlagung ausgeschlossen"), zahlungsbetrug=(False, P + " Ziff. 6.13/6.14/6.17", None),
+     benachrichtigung_pr=(True, P + " Ziff. 4.1–4.2", None), bussgelder=(False, P + " Ziff. 6.12", "ausgeschlossen"),
+     bedienfehler=(False, P, NG), hardware=(False, P, "nur Klausel CY201700"), cloudausfall=(False, P, "nur Klauseln CY201400/CY201500"),
+     keine_it_mindeststandards=(False, P + " Ziff. 7.10.1", "Passwörter, Virenschutz, zeitnahe Patches, wöchentliche Sicherung"),
+     praevention=(True, P + " Ziff. 5.1", "Assistance ohne Versicherungsfall (Vermittlung von Auditoren)"),
+     rueckwaerts=(True, P + " Ziff. 1.10.3", "10 Jahre, unbekannte Verstöße"), nachmeldefrist=(True, P + " Ziff. 1.10.2", "10 Jahre"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk mit Klauseln"), transparenz_uebersicht=(False, P, "Summen und SB im Versicherungsschein"),
+    )
+TARIFE += [
+ T(id="ruv-cyberrisk", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="UnternehmensPolice CyberRisk", tarif="KFM0127", stufe="komfort", quelle=RVC_SRC, k=rvc()),
+]
+
 def wandle(k):
     out = {}
     for kid, (w, f, h) in k.items():
