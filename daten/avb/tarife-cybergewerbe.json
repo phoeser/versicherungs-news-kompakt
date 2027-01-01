@@ -1205,6 +1205,130 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "ruv-cyberrisk",
+   "gesellschaft": "r-und-v-allgemeine-versicherung",
+   "anbieter": "R+V",
+   "produkt": "UnternehmensPolice CyberRisk",
+   "tarif": "KFM0127",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.ruv.de/dam/jcr:3be8ec77-d0de-4526-884c-ced3a8702647/UNP_CyberRisk.147566e8c59d12fb162f0eea52b715e4.pdf",
+    "dokument": "R+V UnternehmensPolice CyberRisk, Bedingungen KFM0127 (01.04.2026)",
+    "stand": "2026-04",
+    "abgerufen": "2027-01-01"
+   },
+   "sparte": "cybergewerbe",
+   "kriterien": {
+    "betriebsunterbrechung": {
+     "wert": true,
+     "fundstelle": "R+V CyberRisk KFM0127 Ziff. 2.2",
+     "hinweis": "Tagespauschale"
+    },
+    "datenwiederherstellung": {
+     "wert": true,
+     "fundstelle": "R+V CyberRisk KFM0127 Ziff. 2.1",
+     "hinweis": "auf Basis vorhandener Backups"
+    },
+    "forensik": {
+     "wert": true,
+     "fundstelle": "R+V CyberRisk KFM0127 Ziff. 4.4"
+    },
+    "krisenhotline": {
+     "wert": true,
+     "fundstelle": "R+V CyberRisk KFM0127 Ziff. 5.2.1",
+     "hinweis": "telefonischer Ansprechpartner und IT-Dienstleister"
+    },
+    "erpressung": {
+     "wert": false,
+     "fundstelle": "R+V CyberRisk KFM0127 Ziff. 4.6/6.16",
+     "hinweis": "Kosten ja, Lösegeld nur soweit vereinbart"
+    },
+    "haftpflicht": {
+     "wert": true,
+     "fundstelle": "R+V CyberRisk KFM0127 Ziff. 3",
+     "hinweis": "Datenschutz-, Schutzrechts- und Geheimnisverletzungen"
+    },
+    "vertrauensschaden": {
+     "wert": false,
+     "fundstelle": "R+V CyberRisk KFM0127 Ziff. 6.13 Nr. 4",
+     "hinweis": "Untreue und Unterschlagung ausgeschlossen"
+    },
+    "zahlungsbetrug": {
+     "wert": false,
+     "fundstelle": "R+V CyberRisk KFM0127 Ziff. 6.13/6.14/6.17"
+    },
+    "benachrichtigung_pr": {
+     "wert": true,
+     "fundstelle": "R+V CyberRisk KFM0127 Ziff. 4.1–4.2"
+    },
+    "bussgelder": {
+     "wert": false,
+     "fundstelle": "R+V CyberRisk KFM0127 Ziff. 6.12",
+     "hinweis": "ausgeschlossen"
+    },
+    "hardware": {
+     "wert": false,
+     "fundstelle": "R+V CyberRisk KFM0127",
+     "hinweis": "nur Klausel CY201700"
+    },
+    "bedienfehler": {
+     "wert": false,
+     "fundstelle": "R+V CyberRisk KFM0127",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "cloudausfall": {
+     "wert": false,
+     "fundstelle": "R+V CyberRisk KFM0127",
+     "hinweis": "nur Klauseln CY201400/CY201500"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zeitlicher_selbstbehalt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_it_mindeststandards": {
+     "wert": false,
+     "fundstelle": "R+V CyberRisk KFM0127 Ziff. 7.10.1",
+     "hinweis": "Passwörter, Virenschutz, zeitnahe Patches, wöchentliche Sicherung"
+    },
+    "praevention": {
+     "wert": true,
+     "fundstelle": "R+V CyberRisk KFM0127 Ziff. 5.1",
+     "hinweis": "Assistance ohne Versicherungsfall (Vermittlung von Auditoren)"
+    },
+    "rueckwaerts": {
+     "wert": true,
+     "fundstelle": "R+V CyberRisk KFM0127 Ziff. 1.10.3",
+     "hinweis": "10 Jahre, unbekannte Verstöße"
+    },
+    "nachmeldefrist": {
+     "wert": true,
+     "fundstelle": "R+V CyberRisk KFM0127 Ziff. 1.10.2",
+     "hinweis": "10 Jahre"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "R+V CyberRisk KFM0127",
+     "hinweis": "ein Bedingungswerk mit Klauseln"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "R+V CyberRisk KFM0127",
+     "hinweis": "Summen und SB im Versicherungsschein"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
