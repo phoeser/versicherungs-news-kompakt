@@ -415,10 +415,10 @@
    "tarif": "SolarSafe",
    "stufe": "komfort",
    "quelle": {
-    "url": "https://vpv.de/content/produkte/dokumente/prospekte-und-bedingungen/photovoltaik-prospekt.pdf",
-    "dokument": "VPV Photovoltaikversicherung SolarSafe/SolarExtra, Prospekt (Bedingungen ABE 2024)",
-    "stand": "2024",
-    "abgerufen": "2026-12-25"
+    "url": "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/photovoltaik/photovoltaik-prospekt.pdf",
+    "dokument": "VPV Photovoltaikversicherung SolarSafe/SolarExtra, Prospekt (7349, Stand 09.2026, Bedingungen ABE 2024)",
+    "stand": "2026-09",
+    "abgerufen": "2027-01-01"
    },
    "sparte": "photovoltaik",
    "kriterien": {
