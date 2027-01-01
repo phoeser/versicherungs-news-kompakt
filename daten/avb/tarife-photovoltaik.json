@@ -415,60 +415,63 @@
    "tarif": "SolarSafe",
    "stufe": "komfort",
    "quelle": {
-    "url": "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/photovoltaik/photovoltaik-prospekt.pdf",
-    "dokument": "VPV Photovoltaikversicherung SolarSafe/SolarExtra, Prospekt (7349, Stand 09.2026, Bedingungen ABE 2024)",
-    "stand": "2026-09",
+    "url": "https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/photovoltaik/photovoltaik-bedingungen.pdf",
+    "dokument": "VPV Photovoltaikversicherung SolarSafe, Versicherungsbedingungen (Teil A–C); Ertragsausfall-Werte aus dem Prospekt",
+    "stand": "2026",
     "abgerufen": "2027-01-01"
    },
    "sparte": "photovoltaik",
    "kriterien": {
     "allgefahren": {
      "wert": true,
-     "fundstelle": "VPV Prospekt Photovoltaik",
-     "hinweis": "Bedienungsfehler, Überspannung, Kurzschluss"
+     "fundstelle": "VPV AVB Photovoltaik A1.2.1",
+     "hinweis": "unvorhergesehene Beschädigung, inkl. Bedienfehler, Überspannung"
     },
     "diebstahl": {
      "wert": true,
-     "fundstelle": "VPV Prospekt Photovoltaik"
+     "fundstelle": "VPV AVB Photovoltaik A1.2.1"
     },
     "tierbiss": {
      "wert": true,
-     "fundstelle": "VPV Prospekt Photovoltaik",
-     "hinweis": "Marder"
+     "fundstelle": "VPV AVB Photovoltaik C2.2",
+     "hinweis": "z. B. Marder"
     },
     "elementar": {
      "wert": true,
-     "fundstelle": "VPV Prospekt Photovoltaik",
-     "hinweis": "Hagel, Sturm, Frost, Schneedruck, Überschwemmung"
+     "fundstelle": "VPV AVB Photovoltaik A1.2.1",
+     "pruefen": true,
+     "hinweis": "Sturm, Frost, Eisgang, Überschwemmung; Schneedruck nicht ausdrücklich"
     },
     "feuer_blitz": {
      "wert": true,
-     "fundstelle": "VPV Prospekt Photovoltaik",
-     "hinweis": "Feuer, Blitz, Explosion"
+     "fundstelle": "VPV AVB Photovoltaik A1.2.1"
     },
     "konstruktionsfehler": {
-     "wert": false,
-     "fundstelle": "VPV Prospekt Photovoltaik",
-     "hinweis": "vorhandene Mängel und Garantieschäden ausgeschlossen"
+     "wert": true,
+     "fundstelle": "VPV AVB Photovoltaik A1.2.1",
+     "hinweis": "Konstruktions-, Material- und Ausführungsfehler"
     },
     "speicher": {
      "wert": true,
-     "fundstelle": "VPV Prospekt Photovoltaik"
+     "fundstelle": "VPV AVB Photovoltaik C2.1.1",
+     "hinweis": "Abzug 1 % (Lithium) bzw. 2 % (Blei) je Monat, max. 80 %"
     },
     "wallbox": {
      "wert": true,
-     "fundstelle": "VPV Prospekt Photovoltaik",
-     "hinweis": "Allgefahrenschutz"
+     "fundstelle": "VPV AVB Photovoltaik C2.1",
+     "hinweis": "bis 2.500 € je Schaden"
     },
     "ertragsausfall": {
      "wert": true,
      "fundstelle": "VPV Prospekt Photovoltaik",
-     "hinweis": "bis 2,50 € je kWp und Tag"
+     "pruefen": true,
+     "hinweis": "bis 2,50 € je kWp und Tag; C7 nicht gelesen"
     },
     "minderertrag": {
      "wert": true,
      "fundstelle": "VPV Prospekt Photovoltaik",
-     "hinweis": "ab 10 % Unterschreitung, max. 50 %"
+     "pruefen": true,
+     "hinweis": "ab 10 % Unterschreitung; C9 nicht gelesen"
     },
     "betreiberhaftpflicht": {
      "wert": false,
@@ -477,23 +480,25 @@
     },
     "neuwert": {
      "wert": false,
-     "fundstelle": "VPV Prospekt Photovoltaik",
-     "hinweis": "Totalschaden zum Zeitwert, mind. Restschuld"
+     "fundstelle": "VPV AVB Photovoltaik A3.1.4",
+     "hinweis": "Zeitwert, wenn nicht repariert oder ersetzt wird; Speicher mit Abzug"
     },
     "ertragsausfall_monate": {
      "wert": 9,
      "fundstelle": "VPV Prospekt Photovoltaik",
      "pruefen": true,
-     "hinweis": "9 Monate, Erhöhung auf 12 möglich"
+     "hinweis": "9 Monate"
     },
     "selbstbeteiligung": {
      "wert": 150,
      "fundstelle": "VPV Prospekt Photovoltaik",
-     "hinweis": "150 € je Schaden"
+     "pruefen": true,
+     "hinweis": "150 € je Schaden; im Vertrag festgelegt"
     },
     "unterversicherungsverzicht": {
-     "wert": null,
-     "hinweis": "nicht angegeben"
+     "wert": true,
+     "fundstelle": "VPV AVB Photovoltaik C2.4",
+     "hinweis": "bis dokumentierte Summe + 50 %, max. 450.000 €"
     },
     "grobe_fahrlaessigkeit": {
      "wert": null,
@@ -504,32 +509,34 @@
      "hinweis": "nicht angegeben"
     },
     "garantie_vorleistung": {
-     "wert": false,
-     "fundstelle": "VPV Prospekt Photovoltaik",
-     "hinweis": "Garantieschäden ausgeschlossen"
-    },
-    "kuendigungsverzicht": {
      "wert": null,
      "hinweis": "nicht angegeben"
+    },
+    "kuendigungsverzicht": {
+     "wert": false,
+     "fundstelle": "VPV AVB Photovoltaik B2.2.1",
+     "hinweis": "Kündigung nach Schaden durch beide Seiten möglich"
     },
     "innovationsklausel": {
      "wert": true,
      "fundstelle": "VPV Prospekt Photovoltaik",
-     "hinweis": "Technologiefortschritt"
+     "pruefen": true,
+     "hinweis": "C2.15 nicht gelesen"
     },
     "vorsorge": {
      "wert": true,
-     "fundstelle": "VPV Prospekt Photovoltaik"
+     "fundstelle": "VPV AVB Photovoltaik C2.5",
+     "hinweis": "bis dokumentierte Summe + 50 %"
     },
     "transparenz_ein_werk": {
-     "wert": false,
-     "fundstelle": "VPV Prospekt Photovoltaik",
-     "hinweis": "Prospekt, AVB separat"
+     "wert": true,
+     "fundstelle": "VPV AVB Photovoltaik",
+     "hinweis": "ein Bedingungswerk Teil A–C"
     },
     "transparenz_uebersicht": {
-     "wert": true,
-     "fundstelle": "VPV Prospekt Photovoltaik",
-     "hinweis": "Leistungstabelle"
+     "wert": false,
+     "fundstelle": "VPV AVB Photovoltaik",
+     "hinweis": "keine Leistungstabelle in den AVB"
     },
     "transparenz_verstaendlich": {
      "wert": "mittel"

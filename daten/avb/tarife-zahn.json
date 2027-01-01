@@ -991,10 +991,10 @@
    "tarif": "ZZ Professional",
    "stufe": "premium",
    "quelle": {
-    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_zahnzusatz_professional.pdf",
-    "dokument": "VRK Krankenversicherung AG Zahn-Zusatzversicherung, Tarifbedingungen Teil III Tarif ZZ Professional (APV352U, 07.2026)",
-    "stand": "2026-07",
-    "abgerufen": "2027-01-01"
+    "url": "https://www.vrk.de/content/dam/vrk/pdfs/produkte/zahnzusatzversicherung-professional_avb.pdf",
+    "dokument": "VRK Krankenversicherung AG Zahn-Zusatzversicherung, Tarifbedingungen Teil III Tarif ZZ Professional",
+    "stand": "2022-01",
+    "abgerufen": "2026-12-16"
    },
    "sparte": "zahn",
    "kriterien": {
@@ -1102,7 +1102,7 @@
     "beitragsfrei_bei_kind": {
      "wert": false,
      "fundstelle": "ZZ Professional Ziff. 7",
-     "hinweis": "6,90 € bis 20 Jahre"
+     "hinweis": "6,50 € bis 20 Jahre"
     },
     "transparenz_ein_werk": {
      "wert": false,
@@ -2400,10 +2400,10 @@
    "tarif": "ZP5",
    "stufe": "basis",
    "quelle": {
-    "url": "https://www.sdk.de/downloads/Bedingungen/AVB-Zusatzversicherung-ZP-Tarife-1.752a.pdf",
+    "url": "https://www.sdk.de/downloads/sdk/Tarifbeschreibung_ZP_1.671a_12.20.pdf",
     "dokument": "Süddeutsche Krankenversicherung a.G., AVB Kranken-Zusatzversicherung Teil I (1.751/01.22) und Teil II Tarife ZP5/ZP7/ZP9/ZP1 (1.752a/12.20)",
     "stand": "2022-01",
-    "abgerufen": "2027-01-01"
+    "abgerufen": "2026-12-16"
    },
    "sparte": "zahn",
    "kriterien": {
@@ -2539,10 +2539,10 @@
    "tarif": "ZP7",
    "stufe": "basis",
    "quelle": {
-    "url": "https://www.sdk.de/downloads/Bedingungen/AVB-Zusatzversicherung-ZP-Tarife-1.752a.pdf",
+    "url": "https://www.sdk.de/downloads/sdk/Tarifbeschreibung_ZP_1.671a_12.20.pdf",
     "dokument": "Süddeutsche Krankenversicherung a.G., AVB Kranken-Zusatzversicherung Teil I (1.751/01.22) und Teil II Tarife ZP5/ZP7/ZP9/ZP1 (1.752a/12.20)",
     "stand": "2022-01",
-    "abgerufen": "2027-01-01"
+    "abgerufen": "2026-12-16"
    },
    "sparte": "zahn",
    "kriterien": {
@@ -2678,10 +2678,10 @@
    "tarif": "ZP9",
    "stufe": "komfort",
    "quelle": {
-    "url": "https://www.sdk.de/downloads/Bedingungen/AVB-Zusatzversicherung-ZP-Tarife-1.752a.pdf",
+    "url": "https://www.sdk.de/downloads/sdk/Tarifbeschreibung_ZP_1.671a_12.20.pdf",
     "dokument": "Süddeutsche Krankenversicherung a.G., AVB Kranken-Zusatzversicherung Teil I (1.751/01.22) und Teil II Tarife ZP5/ZP7/ZP9/ZP1 (1.752a/12.20)",
     "stand": "2022-01",
-    "abgerufen": "2027-01-01"
+    "abgerufen": "2026-12-16"
    },
    "sparte": "zahn",
    "kriterien": {
@@ -2817,10 +2817,10 @@
    "tarif": "ZP1",
    "stufe": "premium",
    "quelle": {
-    "url": "https://www.sdk.de/downloads/Bedingungen/AVB-Zusatzversicherung-ZP-Tarife-1.752a.pdf",
+    "url": "https://www.sdk.de/downloads/sdk/Tarifbeschreibung_ZP_1.671a_12.20.pdf",
     "dokument": "Süddeutsche Krankenversicherung a.G., AVB Kranken-Zusatzversicherung Teil I (1.751/01.22) und Teil II Tarife ZP5/ZP7/ZP9/ZP1 (1.752a/12.20)",
     "stand": "2022-01",
-    "abgerufen": "2027-01-01"
+    "abgerufen": "2026-12-16"
    },
    "sparte": "zahn",
    "kriterien": {
@@ -2956,10 +2956,10 @@
    "tarif": "ZahnFlex.MAX",
    "stufe": "premium",
    "quelle": {
-    "url": "https://www.envivas.de/resource/blob/32254/2de511bb9ab38befd34e0fe66fbd2cf2/wichtige-vertragsunterlagen-zahnflex-ab-20230301-data.pdf",
-    "dokument": "Envivas Krankenversicherung AG, Vertragsunterlagen ZahnFlex mit Tarif ZahnFlex (EV 297 12.26), Informationsblatt (EV 298 12.26) und AVB (RB/KK 09, TB/KK 09)",
-    "stand": "2026-12",
-    "abgerufen": "2027-01-01"
+    "url": "https://envivas.de/resource/blob/10484/03d636091bf9a8c5d0b9dfd45170e4e7/digitale-broschuere-zahnflex-data.pdf",
+    "dokument": "Envivas Krankenversicherung AG, Broschüre ZahnFlex mit Tarif ZahnFlex (EV 297 03.23), Informationsblatt (EV 298 03.23) und AVB (RB/KK 09, TB/KK 09)",
+    "stand": "2023-03",
+    "abgerufen": "2026-12-16"
    },
    "sparte": "zahn",
    "kriterien": {
@@ -3092,10 +3092,10 @@
    "tarif": "ZahnFlex.L",
    "stufe": "komfort",
    "quelle": {
-    "url": "https://www.envivas.de/resource/blob/32254/2de511bb9ab38befd34e0fe66fbd2cf2/wichtige-vertragsunterlagen-zahnflex-ab-20230301-data.pdf",
-    "dokument": "Envivas Krankenversicherung AG, Vertragsunterlagen ZahnFlex mit Tarif ZahnFlex (EV 297 12.26), Informationsblatt (EV 298 12.26) und AVB (RB/KK 09, TB/KK 09)",
-    "stand": "2026-12",
-    "abgerufen": "2027-01-01"
+    "url": "https://envivas.de/resource/blob/10484/03d636091bf9a8c5d0b9dfd45170e4e7/digitale-broschuere-zahnflex-data.pdf",
+    "dokument": "Envivas Krankenversicherung AG, Broschüre ZahnFlex mit Tarif ZahnFlex (EV 297 03.23), Informationsblatt (EV 298 03.23) und AVB (RB/KK 09, TB/KK 09)",
+    "stand": "2023-03",
+    "abgerufen": "2026-12-16"
    },
    "sparte": "zahn",
    "kriterien": {
@@ -3228,10 +3228,10 @@
    "tarif": "ZZ Start",
    "stufe": "basis",
    "quelle": {
-    "url": "https://static.c.vrk.de/content/dam/vrk/pdfs/produkte/allgemeine_versicherungsbedingungen_zahnzusatz_start.pdf",
-    "dokument": "VRK Krankenversicherung AG Zahn-Zusatzversicherung, Tarifbedingungen Teil III Tarif ZZ Start (APV350U, 07.2026)",
-    "stand": "2026-07",
-    "abgerufen": "2027-01-01"
+    "url": "https://www.vrk.de/content/dam/vrk/pdfs/produkte/zahnzusatzversicherung-start_avb.pdf",
+    "dokument": "VRK Krankenversicherung AG Zahn-Zusatzversicherung, Tarifbedingungen Teil III Tarif ZZ Start",
+    "stand": "2022-01",
+    "abgerufen": "2026-12-16"
    },
    "sparte": "zahn",
    "kriterien": {
@@ -3340,7 +3340,7 @@
     "beitragsfrei_bei_kind": {
      "wert": false,
      "fundstelle": "ZZ Start Ziff. 7",
-     "hinweis": "6,80 € bis 12 Jahre"
+     "hinweis": "9,60 € bis 12 Jahre"
     },
     "transparenz_ein_werk": {
      "wert": false,

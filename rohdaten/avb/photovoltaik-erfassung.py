@@ -75,26 +75,29 @@ def bypv():
      transparenz_ein_werk=(False, P, "Baustein zur Wohngebäudeversicherung"), transparenz_uebersicht=(False, P, "keine Leistungstabelle"),
     )
 
-VPVPV_SRC = dict(url="https://vpv.de/content/produkte/dokumente/prospekte-und-bedingungen/photovoltaik-prospekt.pdf",
-                 dokument="VPV Photovoltaikversicherung SolarSafe/SolarExtra, Prospekt (Bedingungen ABE 2024)", stand="2024", abgerufen="2026-12-25")
+VPVPV_SRC = dict(url="https://www.vpv.de/media/content/produkte/dokumente/wohnen-und-kfz/photovoltaik/photovoltaik-bedingungen.pdf",
+                 dokument="VPV Photovoltaikversicherung SolarSafe, Versicherungsbedingungen (Teil A–C); Ertragsausfall-Werte aus dem Prospekt", stand="2026", abgerufen="2027-01-01")
 def vpvpv():
-    P = "VPV Prospekt Photovoltaik"
+    P = "VPV AVB Photovoltaik"; Q = "VPV Prospekt Photovoltaik"
     return basis(
-     allgefahren=(True, P, "Bedienungsfehler, Überspannung, Kurzschluss"),
-     diebstahl=(True, P, None), tierbiss=(True, P, "Marder"),
-     elementar=(True, P, "Hagel, Sturm, Frost, Schneedruck, Überschwemmung"),
-     feuer_blitz=(True, P, "Feuer, Blitz, Explosion"),
-     konstruktionsfehler=(False, P, "vorhandene Mängel und Garantieschäden ausgeschlossen"),
-     speicher=(True, P, None), wallbox=(True, P, "Allgefahrenschutz"),
-     ertragsausfall=(True, P, "bis 2,50 € je kWp und Tag"), minderertrag=(True, P, "ab 10 % Unterschreitung, max. 50 %"),
-     betreiberhaftpflicht=(False, P, "optional"),
-     neuwert=(False, P, "Totalschaden zum Zeitwert, mind. Restschuld"),
-     ertragsausfall_monate=(9, P, "9 Monate, Erhöhung auf 12 möglich?"),
-     selbstbeteiligung=(150, P, "150 € je Schaden"),
-     unterversicherungsverzicht=NA, grobe_fahrlaessigkeit=NA, keine_wartungspflicht=NA, garantie_vorleistung=(False, P, "Garantieschäden ausgeschlossen"),
-     kuendigungsverzicht=NA, innovationsklausel=(True, P, "Technologiefortschritt"),
-     vorsorge=(True, P, None),
-     transparenz_ein_werk=(False, P, "Prospekt, AVB separat"), transparenz_uebersicht=(True, P, "Leistungstabelle"),
+     allgefahren=(True, P + " A1.2.1", "unvorhergesehene Beschädigung, inkl. Bedienfehler, Überspannung"),
+     diebstahl=(True, P + " A1.2.1", None), tierbiss=(True, P + " C2.2", "z. B. Marder"),
+     elementar=(True, P + " A1.2.1", "Sturm, Frost, Eisgang, Überschwemmung; Schneedruck nicht ausdrücklich?"),
+     feuer_blitz=(True, P + " A1.2.1", None),
+     konstruktionsfehler=(True, P + " A1.2.1", "Konstruktions-, Material- und Ausführungsfehler"),
+     speicher=(True, P + " C2.1.1", "Abzug 1 % (Lithium) bzw. 2 % (Blei) je Monat, max. 80 %"),
+     wallbox=(True, P + " C2.1", "bis 2.500 € je Schaden"),
+     ertragsausfall=(True, Q, "bis 2,50 € je kWp und Tag; C7 nicht gelesen?"), minderertrag=(True, Q, "ab 10 % Unterschreitung; C9 nicht gelesen?"),
+     betreiberhaftpflicht=(False, Q, "optional"),
+     neuwert=(False, P + " A3.1.4", "Zeitwert, wenn nicht repariert oder ersetzt wird; Speicher mit Abzug"),
+     ertragsausfall_monate=(9, Q, "9 Monate?"),
+     selbstbeteiligung=(150, Q, "150 € je Schaden; im Vertrag festgelegt?"),
+     unterversicherungsverzicht=(True, P + " C2.4", "bis dokumentierte Summe + 50 %, max. 450.000 €"),
+     grobe_fahrlaessigkeit=NA, keine_wartungspflicht=NA, garantie_vorleistung=NA,
+     kuendigungsverzicht=(False, P + " B2.2.1", "Kündigung nach Schaden durch beide Seiten möglich"),
+     innovationsklausel=(True, Q, "C2.15 nicht gelesen?"),
+     vorsorge=(True, P + " C2.5", "bis dokumentierte Summe + 50 %"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk Teil A–C"), transparenz_uebersicht=(False, P, "keine Leistungstabelle in den AVB"),
     )
 
 TARIFE = [

@@ -871,10 +871,10 @@
    "tarif": "KlinikFlex.MAX",
    "stufe": "premium",
    "quelle": {
-    "url": "https://www.envivas.de/resource/blob/31332/2eb494c945f5d614ca1c65460cc2e61f/wichtige-vertragsunterlagen-klinikflex-data.pdf",
-    "dokument": "Envivas Krankenversicherung AG, Tarif KlinikFlex mit AVB/KK 2024 (EV 308 12.26) und Kundeninformation (EV 100 12.26)",
-    "stand": "2026-12",
-    "abgerufen": "2027-01-01"
+    "url": "https://tk.de/resource/blob/2172184/21421b792abc4c3abf4f783717cb4ea6/envivas-vertragsunterlagen-klinikflex-data-data.pdf",
+    "dokument": "Envivas Krankenversicherung AG, Tarif KlinikFlex (EV 308) mit AVB/KK 2024 (EV 100), Stand 04.24",
+    "stand": "2024-04",
+    "abgerufen": "2026-12-16"
    },
    "sparte": "stationaer",
    "kriterien": {
@@ -1011,10 +1011,10 @@
    "tarif": "KlinikFlex.M",
    "stufe": "komfort",
    "quelle": {
-    "url": "https://www.envivas.de/resource/blob/31332/2eb494c945f5d614ca1c65460cc2e61f/wichtige-vertragsunterlagen-klinikflex-data.pdf",
-    "dokument": "Envivas Krankenversicherung AG, Tarif KlinikFlex mit AVB/KK 2024 (EV 308 12.26) und Kundeninformation (EV 100 12.26)",
-    "stand": "2026-12",
-    "abgerufen": "2027-01-01"
+    "url": "https://tk.de/resource/blob/2172184/21421b792abc4c3abf4f783717cb4ea6/envivas-vertragsunterlagen-klinikflex-data-data.pdf",
+    "dokument": "Envivas Krankenversicherung AG, Tarif KlinikFlex (EV 308) mit AVB/KK 2024 (EV 100), Stand 04.24",
+    "stand": "2024-04",
+    "abgerufen": "2026-12-16"
    },
    "sparte": "stationaer",
    "kriterien": {
