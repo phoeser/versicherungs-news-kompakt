@@ -1,5 +1,5 @@
 {
- "geprueft": "2026-12-27",
+ "geprueft": "2027-01-01",
  "dokumente": {
   "https://aks.devk.de/media/content/download/produkte/kranken/DEVK-Krankenzusatz-Kundeninfo-90039-2024-07.pdf": {
    "tarife": [
@@ -56,7 +56,8 @@
    "tarife": [
     "barmenia-fahrrad-smart"
    ],
-   "fehler": "nicht erreichbar"
+   "hash": "1002a0a52ce776750f430021bc9beac0",
+   "seit": "2027-01-01"
   },
   "https://bav.volkswohl-bund.de/wp-content/uploads/2025/08/BED.SBU_.0625.pdf": {
    "tarife": [
@@ -1470,14 +1471,14 @@
    "tarife": [
     "haftpflichtkasse-betriebshaftpflicht"
    ],
-   "fehler": "nicht erreichbar"
+   "fehler": "HTTP 503"
   },
   "https://www.haftpflichtkasse.de/export/sites/default/.downloads/Verbraucherinformationen/Verbraucherinformationen-Hausrat-Stand.pdf": {
    "tarife": [
     "haftpflichtkasse-hausrat-einfach-besser",
     "haftpflichtkasse-hausrat-einfach-komplett"
    ],
-   "fehler": "nicht erreichbar"
+   "fehler": "HTTP 503"
   },
   "https://www.hallesche.de/-/media/druckstuecke/bedingungen/pm/25/bedingungenmbktpm25pdf/bedingungen-mbkt-pm25.pdf": {
    "tarife": [
@@ -1618,7 +1619,8 @@
     "ergo-rechtsschutz-best"
    ],
    "hash": "9df8b2840665350e2136e6723bd142a2",
-   "seit": "2026-12-25"
+   "seit": "2026-12-25",
+   "fehler": "HTTP 403"
   },
   "https://www.ideal-versicherung.de/idam2.0/Dokumente/Produkte/ISG/Flyer_IDEAL_SterbeGeld.pdf": {
    "tarife": [
@@ -1731,7 +1733,7 @@
     "lv1871-sterbegeld-comfort-plus",
     "lv1871-sterbegeld-premium"
    ],
-   "fehler": "kein PDF"
+   "fehler": "nicht erreichbar"
   },
   "https://www.lvm.de/cms/359eadcd-f978-4424-9dfc-e3aa06a987e0/021-privathaftpflicht-h700.pdf": {
    "tarife": [
@@ -1866,7 +1868,8 @@
    "tarife": [
     "oeffentliche-braunschweig-wohngebaeude-gebaeudeschutz"
    ],
-   "fehler": "HTTP 405"
+   "hash": "d8b36c8c5212b7864117e47635101a6e",
+   "seit": "2027-01-01"
   },
   "https://www.online-pkv.de/wp-content/uploads/2025/09/AVB_Signal_Iduna_1395301_Okt25_EXKLUSIV-SI.pdf": {
    "tarife": [
@@ -2623,7 +2626,8 @@
     "zurich-hausrat-privatschutz-top"
    ],
    "hash": "ed51eeb42385fdae7972cd2571fb9bf8",
-   "seit": "2026-12-25"
+   "seit": "2026-12-25",
+   "fehler": "kein PDF"
   }
  }
 }
