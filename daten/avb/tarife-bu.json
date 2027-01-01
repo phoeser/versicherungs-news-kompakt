@@ -1044,40 +1044,40 @@
    "tarif": "BU PROTECT",
    "stufe": "komfort",
    "quelle": {
-    "url": "https://diebayerische.de/dam/jcr:c558b98c-36b0-4ce5-9f14-f4778af12ff3/660110_avb_bu-protect.pdf",
-    "dokument": "Die Bayerische BU PROTECT, Allgemeine Bedingungen für die Berufsunfähigkeits-Versicherung mit erweiterten Leistungen (B 660110, 25L07) und Leistungsübersicht B 660302 (06.24)",
-    "stand": "2025-01",
-    "abgerufen": "2026-12-16"
+    "url": "https://www.diebayerische.de/dam/jcr:98d4c273-82d0-49c5-9166-b99f31ed5e2b/B%20660120_AVB_BU_Protect_09-2025.pdf",
+    "dokument": "Die Bayerische BU PROTECT, Allgemeine Bedingungen für die Berufsunfähigkeits-Versicherung mit erweiterten Leistungen (B 660120, 26L07) und Leistungsübersicht B 660302 (06.24)",
+    "stand": "2025-09",
+    "abgerufen": "2027-01-01"
    },
    "sparte": "bu",
    "kriterien": {
     "verzicht_abstrakte_verweisung": {
      "wert": true,
-     "fundstelle": "B 660110 § 2 Abs. 1"
+     "fundstelle": "B 660120 § 2 Abs. 1"
     },
     "prognose_6_monate": {
      "wert": true,
-     "fundstelle": "B 660110 § 2 Abs. 1"
+     "fundstelle": "B 660120 § 2 Abs. 1"
     },
     "rueckwirkend": {
      "wert": true,
-     "fundstelle": "B 660110 § 1 Abs. 1, § 22",
+     "fundstelle": "B 660120 § 1 Abs. 1, § 22",
      "pruefen": true,
      "hinweis": "Kürzung nur bei grober Fahrlässigkeit nach Hinweis"
     },
     "au_klausel": {
      "wert": false,
-     "fundstelle": "B 660110 §§ 6–8",
+     "fundstelle": "B 660120 §§ 6–8",
      "hinweis": "nur als Option AU-Schutz"
     },
     "pflege_bu": {
      "wert": true,
-     "fundstelle": "B 660110 § 1 Abs. 2",
+     "fundstelle": "B 660120 § 1 Abs. 2",
      "hinweis": "auch unter 50 % BU"
     },
     "ausscheiden_beruf": {
      "wert": true,
-     "fundstelle": "B 660110 § 2 Abs. 4"
+     "fundstelle": "B 660120 § 2 Abs. 4"
     },
     "nachversicherung_ereignis": {
      "wert": true,
@@ -1096,20 +1096,20 @@
     },
     "weltweit": {
      "wert": true,
-     "fundstelle": "B 660110 § 1 Abs. 8"
+     "fundstelle": "B 660120 § 1 Abs. 8"
     },
     "wiedereingliederung": {
      "wert": false,
-     "fundstelle": "B 660110 § 9",
+     "fundstelle": "B 660120 § 9",
      "hinweis": "nur mit Prestige-Schutz"
     },
     "infektionsklausel": {
      "wert": true,
-     "fundstelle": "B 660110 § 2 Abs. 11"
+     "fundstelle": "B 660120 § 2 Abs. 11"
     },
     "bu_grad": {
      "wert": 50,
-     "fundstelle": "B 660110 § 2 Abs. 1"
+     "fundstelle": "B 660120 § 2 Abs. 1"
     },
     "endalter": {
      "wert": null,
@@ -1121,7 +1121,7 @@
     },
     "umorganisation_ma": {
      "wert": 5,
-     "fundstelle": "B 660110 § 2 Abs. 2",
+     "fundstelle": "B 660120 § 2 Abs. 2",
      "hinweis": "bis 5 Mitarbeiter inkl. Inhaber"
     },
     "rente_max": {
@@ -1129,57 +1129,56 @@
      "hinweis": "nicht angegeben"
     },
     "keine_arztanordnung": {
-     "wert": false,
-     "fundstelle": "B 660110",
-     "pruefen": true,
-     "hinweis": "im gelesenen Teil nicht geregelt"
+     "wert": true,
+     "fundstelle": "B 660120 § 17 Abs. 4",
+     "hinweis": "nur zumutbare Behandlungen und Hilfsmittel, keine Operationen"
     },
     "krieg_passiv": {
      "wert": true,
-     "fundstelle": "B 660110 § 14 a"
+     "fundstelle": "B 660120 § 14 a"
     },
     "terror": {
      "wert": true,
-     "fundstelle": "B 660110 § 14 g",
+     "fundstelle": "B 660120 § 14 g",
      "hinweis": "ABC nur bei Massenereignis ausgeschlossen"
     },
     "ruecktritt_frist": {
      "wert": 5,
-     "fundstelle": "B 660110 § 15 Abs. 16",
+     "fundstelle": "B 660120 § 15 Abs. 16",
      "hinweis": "10 Jahre bei Vorsatz/Arglist"
     },
     "keine_gefahrerhoehung": {
      "wert": true,
-     "fundstelle": "B 660110 § 16",
+     "fundstelle": "B 660120 § 16",
      "hinweis": "Verzicht auf Anzeige gefahrerhöhender Umstände"
     },
     "nachpruefung_fair": {
      "wert": false,
-     "fundstelle": "B 660110 § 21 Abs. 1",
+     "fundstelle": "B 660120 § 21 Abs. 1",
      "hinweis": "neu erworbene Fähigkeiten zählen"
     },
     "stundung_pruefung": {
      "wert": true,
-     "fundstelle": "B 660110 § 1 Abs. 7"
+     "fundstelle": "B 660120 § 1 Abs. 7"
     },
     "beitragsstundung": {
      "wert": false,
-     "fundstelle": "B 660110 § 25 Abs. 5",
+     "fundstelle": "B 660120 § 25 Abs. 5",
      "hinweis": "nur nach Vereinbarung"
     },
     "befristung_anerkenntnis": {
      "wert": 12,
-     "fundstelle": "B 660110 § 20 Abs. 2",
+     "fundstelle": "B 660120 § 20 Abs. 2",
      "hinweis": "einmalig bis 12 Monate"
     },
     "entscheidung_frist": {
-     "wert": false,
-     "fundstelle": "B 660110 § 20 Abs. 1",
-     "hinweis": "keine Frist"
+     "wert": true,
+     "fundstelle": "B 660120 § 20 Abs. 4",
+     "hinweis": "10 Arbeitstage nach vollständigen Unterlagen"
     },
     "leistungsdynamik": {
      "wert": true,
-     "fundstelle": "B 660110 § 1 Abs. 1 c",
+     "fundstelle": "B 660120 § 1 Abs. 1 c",
      "hinweis": "wählbar"
     },
     "beitragsdynamik": {
@@ -1189,7 +1188,7 @@
     },
     "gutachten_kosten": {
      "wert": true,
-     "fundstelle": "B 660110 § 17 Abs. 2"
+     "fundstelle": "B 660120 § 17 Abs. 2"
     },
     "transparenz_ein_werk": {
      "wert": true,
