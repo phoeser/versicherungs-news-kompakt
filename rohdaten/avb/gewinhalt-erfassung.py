@@ -133,6 +133,42 @@ TARIFE += [
  T(id="alte-leipziger-geschaeftsinhalt-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Geschäftsinhalt #digitAL", tarif="comfort", stufe="premium", quelle=ALI_SRC, k=ali(True)),
 ]
 
+BGV_SRC = dict(url="https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/f10172-verbraucherinformation-inhalts-betriebsunterbrechungsversicherung.pdf", dokument="BGV Inhalts- und Betriebsunterbrechungsversicherung, Verbraucherinformation mit AVB-Inhalt 2022 (Ausgabe 02/2023)", stand="2023-02", abgerufen="2027-01-02")
+def bgv():
+    P = "BGV AVB-Inhalt 2022"
+    vb = "nur wenn vereinbart (Teil B Ziff. 3.1)"
+    return basis(
+     allgefahren=(False, P + " Teil B Ziff. 10", vb), elementar=(False, P + " Teil B Ziff. 8", vb),
+     betriebsunterbrechung=(False, P + " Teil C", "eigener Vertrag"), glasbruch=(False, P + " Teil B Ziff. 9", vb),
+     ueberspannung=(True, P + " Teil B Ziff. 4.3", "subsidiär"), raub=(True, P + " Teil B Ziff. 3.1", None),
+     aussenversicherung=(True, P + " Teil B Ziff. 14.3", "vereinbarte Entschädigungsgrenze"), diebstahl_kfz=(False, P + " Teil B Ziff. 12", "Autoinhalt " + vb),
+     elektronik=(False, P + " Teil B Ziff. 11", vb), datenrettung=(True, P + " Teil B Ziff. 1.5", "Daten und Programme"),
+     mehrkosten=(True, P + " Teil B Ziff. 2.3", "bis zur vereinbarten Summe"),
+     grobe_fahrlaessigkeit=(250000, P + " Teil B Ziff. 20", "voll bis 250.000 €, darüber gestaffelt"),
+     unterversicherungsverzicht=(250000, P + " Teil B Ziff. 18.2 d", "500.000 € bei Neuwert mit Summenanpassung"),
+     vorsorge_prozent=(30, P + " Teil B Ziff. 17.5", "max. 500.000 €, nur mit Summenanpassung"),
+     selbstbeteiligung=(O, P + " Teil A Ziff. 24", "laut Versicherungsschein"),
+     leistungsgarantie_gdv=(False, P, NG), besserstellung=(True, P + " Teil B Ziff. 22", "Vorvertrag"),
+     innovationsklausel=(True, P + " Teil B Ziff. 21", "Leistungs-Update-Garantie"), neuwert=(True, P + " Teil B Ziff. 16.1", None),
+     transparenz_ein_werk=(True, P, "ein Dokument"), transparenz_uebersicht=(True, P, "Produktinformationsblatt"),
+    )
+MBI_SRC = dict(url="https://www.mecklenburgische.de/pdfs/produkte/kundeninformationen/gewerbe/inhaltsversicherung_kundeninfo.pdf", dokument="Mecklenburgische Inhalts-Versicherung, Kundeninformation VF1120.0293b (01.26)", stand="2026-01", abgerufen="2027-01-02")
+def mbi(kf):
+    P = "Mecklenburgische VF1120.0293b"
+    return basis(
+     allgefahren=(False, P, "benannte Gefahren plus Extended Coverage"), betriebsunterbrechung=(False, P, "optional"),
+     glasbruch=(False, P, "eigene Glasversicherung"), ueberspannung=(True, P, "25.000 €"), raub=(True, P, "Bargeld/Wertsachen 25.000 €"),
+     diebstahl_kfz=(kf, P, "1.000 €" if kf else "nur Komfort"), elektronik=(False, P, "eigene Elektronikversicherung"),
+     datenrettung=(False, P, "nur im optionalen Cyber-Schutzbrief"),
+     grobe_fahrlaessigkeit=(2500000 if kf else O, P, None if kf else "Grunddeckung nicht angegeben"),
+     neuwert=(True, P, None), transparenz_uebersicht=(True, P, "Kundeninformation"),
+    )
+TARIFE += [
+ T(id="bgv-inhaltsversicherung", gesellschaft="bgv-versicherung-ag", anbieter="BGV", produkt="Inhaltsversicherung", tarif="AVB-Inhalt 2022", stufe="komfort", quelle=BGV_SRC, k=bgv()),
+ T(id="mecklenburgische-inhalt-grund", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Inhalts-Versicherung", tarif="Grunddeckung", stufe="basis", quelle=MBI_SRC, k=mbi(False)),
+ T(id="mecklenburgische-inhalt-komfort", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Inhalts-Versicherung", tarif="Komfortdeckung", stufe="komfort", quelle=MBI_SRC, k=mbi(True)),
+]
+
 def wandle(k):
     out = {}
     for kid, (w, f, h) in k.items():
