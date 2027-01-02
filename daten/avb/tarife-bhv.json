@@ -1317,6 +1317,248 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "mecklenburgische-betriebshaftpflicht-grund",
+   "gesellschaft": "mecklenburgische-versicherung",
+   "anbieter": "Mecklenburgische",
+   "produkt": "Gewerbliche Haftpflicht",
+   "tarif": "Grunddeckung",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/betriebshaftpflicht_vertragsinformationen.pdf",
+    "dokument": "Mecklenburgische, Vertragsinformationen zur gewerblichen Haftpflicht-Versicherung 83-AHG-0126 (AHB 2024, BBR 10 D, Stand 01/2026)",
+    "stand": "2026-01",
+    "abgerufen": "2027-01-02"
+   },
+   "sparte": "bhv",
+   "kriterien": {
+    "mietsach_gebaeude": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "300.000 €"
+    },
+    "mietsach_beweglich": {
+     "wert": false,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "nur mit Vereinbarung (Grunddeckung)"
+    },
+    "taetigkeitsschaeden": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D Ziff. IV Nr. 40",
+     "hinweis": "auf fremden Grundstücken"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "20.000 €"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abwasser": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "300.000 €"
+    },
+    "umweltschaden": {
+     "wert": false,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "nur mit Vereinbarung (Grunddeckung)"
+    },
+    "nachbesserung": {
+     "wert": false,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "nur mit Vereinbarung (Grunddeckung)"
+    },
+    "produkt_erweitert": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "datenhaftpflicht": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D Ziff. IV Nr. 32/50",
+     "hinweis": "Internet und Datenschutz je 100.000 €"
+    },
+    "be_entladen": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "bis Versicherungssumme"
+    },
+    "forderungsausfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "taetigkeit_summe": {
+     "wert": 30000,
+     "fundstelle": "Mecklenburgische BBR 10 D Ziff. IV Nr. 40"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ausland_usa": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "subunternehmer": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "bis Versicherungssumme"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "bis Versicherungssumme"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "ein Dokument mit AHB und BBR"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "Leistungstabellen je Branche"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "mecklenburgische-betriebshaftpflicht-komfort",
+   "gesellschaft": "mecklenburgische-versicherung",
+   "anbieter": "Mecklenburgische",
+   "produkt": "Gewerbliche Haftpflicht (Business-Kompakt-Police)",
+   "tarif": "Komfortdeckung",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/betriebshaftpflicht_vertragsinformationen.pdf",
+    "dokument": "Mecklenburgische, Vertragsinformationen zur gewerblichen Haftpflicht-Versicherung 83-AHG-0126 (AHB 2024, BBR 10 D, Stand 01/2026)",
+    "stand": "2026-01",
+    "abgerufen": "2027-01-02"
+   },
+   "sparte": "bhv",
+   "kriterien": {
+    "mietsach_gebaeude": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "3 Mio. €"
+    },
+    "mietsach_beweglich": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "50.000 €, SB 500 €"
+    },
+    "taetigkeitsschaeden": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D Ziff. IV Nr. 40",
+     "hinweis": "auf fremden Grundstücken"
+    },
+    "schluesselverlust": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "3 Mio. €"
+    },
+    "allmaehlichkeit": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "abwasser": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "3 Mio. €"
+    },
+    "umweltschaden": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "Umweltschaden-Regress 3 Mio. €"
+    },
+    "nachbesserung": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "50.000 €"
+    },
+    "produkt_erweitert": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "datenhaftpflicht": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D Ziff. IV Nr. 32/50",
+     "hinweis": "Internet und Datenschutz je 100.000 €"
+    },
+    "be_entladen": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "bis Versicherungssumme"
+    },
+    "forderungsausfall": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "deckungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "taetigkeit_summe": {
+     "wert": 3000000,
+     "fundstelle": "Mecklenburgische BBR 10 D Ziff. IV Nr. 40"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "ausland_usa": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "subunternehmer": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "bis Versicherungssumme"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "bis Versicherungssumme"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "ein Dokument mit AHB und BBR"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische BBR 10 D",
+     "hinweis": "Leistungstabellen je Branche"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
