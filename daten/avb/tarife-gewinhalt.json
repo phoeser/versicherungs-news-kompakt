@@ -952,6 +952,356 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "bgv-inhaltsversicherung",
+   "gesellschaft": "bgv-versicherung-ag",
+   "anbieter": "BGV",
+   "produkt": "Inhaltsversicherung",
+   "tarif": "AVB-Inhalt 2022",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://media.bgv.de/cmsmedia/cmsmedia-www21/verbraucherinfos/privat/f10172-verbraucherinformation-inhalts-betriebsunterbrechungsversicherung.pdf",
+    "dokument": "BGV Inhalts- und Betriebsunterbrechungsversicherung, Verbraucherinformation mit AVB-Inhalt 2022 (Ausgabe 02/2023)",
+    "stand": "2023-02",
+    "abgerufen": "2027-01-02"
+   },
+   "sparte": "gewinhalt",
+   "kriterien": {
+    "allgefahren": {
+     "wert": false,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 10",
+     "hinweis": "nur wenn vereinbart (Teil B Ziff. 3.1)"
+    },
+    "elementar": {
+     "wert": false,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 8",
+     "hinweis": "nur wenn vereinbart (Teil B Ziff. 3.1)"
+    },
+    "betriebsunterbrechung": {
+     "wert": false,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil C",
+     "hinweis": "eigener Vertrag"
+    },
+    "glasbruch": {
+     "wert": false,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 9",
+     "hinweis": "nur wenn vereinbart (Teil B Ziff. 3.1)"
+    },
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 4.3",
+     "hinweis": "subsidiär"
+    },
+    "raub": {
+     "wert": true,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 3.1"
+    },
+    "aussenversicherung": {
+     "wert": true,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 14.3",
+     "hinweis": "vereinbarte Entschädigungsgrenze"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 12",
+     "hinweis": "Autoinhalt nur wenn vereinbart (Teil B Ziff. 3.1)"
+    },
+    "elektronik": {
+     "wert": false,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 11",
+     "hinweis": "nur wenn vereinbart (Teil B Ziff. 3.1)"
+    },
+    "datenrettung": {
+     "wert": true,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 1.5",
+     "hinweis": "Daten und Programme"
+    },
+    "mehrkosten": {
+     "wert": true,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 2.3",
+     "hinweis": "bis zur vereinbarten Summe"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 250000,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 20",
+     "hinweis": "voll bis 250.000 €, darüber gestaffelt"
+    },
+    "unterversicherungsverzicht": {
+     "wert": 250000,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 18.2 d",
+     "hinweis": "500.000 € bei Neuwert mit Summenanpassung"
+    },
+    "vorsorge_prozent": {
+     "wert": 30,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 17.5",
+     "hinweis": "max. 500.000 €, nur mit Summenanpassung"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil A Ziff. 24",
+     "hinweis": "laut Versicherungsschein"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": false,
+     "fundstelle": "BGV AVB-Inhalt 2022",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "besserstellung": {
+     "wert": true,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 22",
+     "hinweis": "Vorvertrag"
+    },
+    "innovationsklausel": {
+     "wert": true,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 21",
+     "hinweis": "Leistungs-Update-Garantie"
+    },
+    "neuwert": {
+     "wert": true,
+     "fundstelle": "BGV AVB-Inhalt 2022 Teil B Ziff. 16.1"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "BGV AVB-Inhalt 2022",
+     "hinweis": "ein Dokument"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "BGV AVB-Inhalt 2022",
+     "hinweis": "Produktinformationsblatt"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "mecklenburgische-inhalt-grund",
+   "gesellschaft": "mecklenburgische-versicherung",
+   "anbieter": "Mecklenburgische",
+   "produkt": "Inhalts-Versicherung",
+   "tarif": "Grunddeckung",
+   "stufe": "basis",
+   "quelle": {
+    "url": "https://www.mecklenburgische.de/pdfs/produkte/kundeninformationen/gewerbe/inhaltsversicherung_kundeninfo.pdf",
+    "dokument": "Mecklenburgische Inhalts-Versicherung, Kundeninformation VF1120.0293b (01.26)",
+    "stand": "2026-01",
+    "abgerufen": "2027-01-02"
+   },
+   "sparte": "gewinhalt",
+   "kriterien": {
+    "allgefahren": {
+     "wert": false,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "benannte Gefahren plus Extended Coverage"
+    },
+    "elementar": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "betriebsunterbrechung": {
+     "wert": false,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "optional"
+    },
+    "glasbruch": {
+     "wert": false,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "eigene Glasversicherung"
+    },
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "25.000 €"
+    },
+    "raub": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "Bargeld/Wertsachen 25.000 €"
+    },
+    "aussenversicherung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "diebstahl_kfz": {
+     "wert": false,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "nur Komfort"
+    },
+    "elektronik": {
+     "wert": false,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "eigene Elektronikversicherung"
+    },
+    "datenrettung": {
+     "wert": false,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "nur im optionalen Cyber-Schutzbrief"
+    },
+    "mehrkosten": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": null,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "Grunddeckung nicht angegeben"
+    },
+    "unterversicherungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge_prozent": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "neuwert": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische VF1120.0293b"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "Kundeninformation"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
+  },
+  {
+   "id": "mecklenburgische-inhalt-komfort",
+   "gesellschaft": "mecklenburgische-versicherung",
+   "anbieter": "Mecklenburgische",
+   "produkt": "Inhalts-Versicherung",
+   "tarif": "Komfortdeckung",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://www.mecklenburgische.de/pdfs/produkte/kundeninformationen/gewerbe/inhaltsversicherung_kundeninfo.pdf",
+    "dokument": "Mecklenburgische Inhalts-Versicherung, Kundeninformation VF1120.0293b (01.26)",
+    "stand": "2026-01",
+    "abgerufen": "2027-01-02"
+   },
+   "sparte": "gewinhalt",
+   "kriterien": {
+    "allgefahren": {
+     "wert": false,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "benannte Gefahren plus Extended Coverage"
+    },
+    "elementar": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "betriebsunterbrechung": {
+     "wert": false,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "optional"
+    },
+    "glasbruch": {
+     "wert": false,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "eigene Glasversicherung"
+    },
+    "ueberspannung": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "25.000 €"
+    },
+    "raub": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "Bargeld/Wertsachen 25.000 €"
+    },
+    "aussenversicherung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "diebstahl_kfz": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "1.000 €"
+    },
+    "elektronik": {
+     "wert": false,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "eigene Elektronikversicherung"
+    },
+    "datenrettung": {
+     "wert": false,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "nur im optionalen Cyber-Schutzbrief"
+    },
+    "mehrkosten": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "grobe_fahrlaessigkeit": {
+     "wert": 2500000,
+     "fundstelle": "Mecklenburgische VF1120.0293b"
+    },
+    "unterversicherungsverzicht": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "vorsorge_prozent": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "leistungsgarantie_gdv": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "besserstellung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "innovationsklausel": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "neuwert": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische VF1120.0293b"
+    },
+    "transparenz_ein_werk": {
+     "wert": null,
+     "hinweis": "AVB nicht gelesen"
+    },
+    "transparenz_uebersicht": {
+     "wert": true,
+     "fundstelle": "Mecklenburgische VF1120.0293b",
+     "hinweis": "Kundeninformation"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }
