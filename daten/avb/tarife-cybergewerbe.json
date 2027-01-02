@@ -1329,6 +1329,131 @@
      "wert": "mittel"
     }
    }
+  },
+  {
+   "id": "barmenia-gewerbe-cyber",
+   "gesellschaft": "barmenia-allgemeine-versicherung",
+   "anbieter": "Barmenia",
+   "produkt": "Gewerbe-Cyberrisiko-Versicherung",
+   "tarif": "A 3603 (03/2024)",
+   "stufe": "komfort",
+   "quelle": {
+    "url": "https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/ba/bedingungen/A3603.pdf",
+    "dokument": "Barmenia Gewerbe-Cyberrisiko-Versicherung, AVB Cyber A 3603-05 (01.03.2024)",
+    "stand": "2024-03",
+    "abgerufen": "2027-01-02"
+   },
+   "sparte": "cybergewerbe",
+   "kriterien": {
+    "betriebsunterbrechung": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB Cyber A 3603 A5",
+     "hinweis": "nur wenn besonders vereinbart"
+    },
+    "datenwiederherstellung": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB Cyber A 3603 A4"
+    },
+    "forensik": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB Cyber A 3603 A2-2",
+     "hinweis": "unbestätigt max. 10.000 €/24 Std."
+    },
+    "krisenhotline": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB Cyber A 3603 A2-1",
+     "hinweis": "24/7-Servicetelefon"
+    },
+    "erpressung": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB Cyber A 3603 A2-4/A1-17.5",
+     "hinweis": "Beratung ja, Lösegeld ausgeschlossen"
+    },
+    "haftpflicht": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB Cyber A 3603 A3",
+     "hinweis": "inkl. Datenschutz und E-Payment bis 25.000 €"
+    },
+    "vertrauensschaden": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB Cyber A 3603",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "zahlungsbetrug": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB Cyber A 3603 A1-17.7",
+     "hinweis": "Vermögensabflüsse ausgeschlossen"
+    },
+    "benachrichtigung_pr": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB Cyber A 3603 A2-3"
+    },
+    "bussgelder": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB Cyber A 3603 A1-17.9",
+     "hinweis": "ausgeschlossen"
+    },
+    "hardware": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB Cyber A 3603 A1-3",
+     "hinweis": "Sachschäden keine Vermögensschäden"
+    },
+    "bedienfehler": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB Cyber A 3603",
+     "hinweis": "im Bedingungswerk nicht geregelt"
+    },
+    "cloudausfall": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB Cyber A 3603 A1-2.2",
+     "hinweis": "Ausfall externer Dienstleister"
+    },
+    "versicherungssumme": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "zeitlicher_selbstbehalt": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "selbstbeteiligung": {
+     "wert": null,
+     "hinweis": "nicht angegeben"
+    },
+    "keine_it_mindeststandards": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB Cyber A 3603 A1-16",
+     "hinweis": "Patches, Malwareschutz, wöchentliche Sicherung"
+    },
+    "praevention": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB Cyber A 3603",
+     "hinweis": "nur Rettungskosten bis 10.000 €"
+    },
+    "rueckwaerts": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB Cyber A 3603 A1-6",
+     "hinweis": "unbekannte Verstöße ab Zeitpunkt laut Schein"
+    },
+    "nachmeldefrist": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB Cyber A 3603 A1-5",
+     "hinweis": "12 Monate"
+    },
+    "transparenz_ein_werk": {
+     "wert": true,
+     "fundstelle": "Barmenia AVB Cyber A 3603",
+     "hinweis": "ein Bedingungswerk"
+    },
+    "transparenz_uebersicht": {
+     "wert": false,
+     "fundstelle": "Barmenia AVB Cyber A 3603",
+     "hinweis": "Summen im Schein"
+    },
+    "transparenz_verstaendlich": {
+     "wert": "mittel"
+    }
+   }
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Versicherungs News Kompakt
 
-> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 631 Tarifen in 33 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
+> Deutschsprachiges Nachrichtenportal und Podcast zur Versicherungswirtschaft (Montag bis Freitag um 6:30 Uhr, Paul und Paula) von Paul Höser. Dazu zwei offene Datenbanken: Kennzahlen aller 544 Versicherungsunternehmen in Deutschland (BaFin-Statistik, Beschwerden, Solvenzquoten) und der AVB-Check (nach unserer Recherche die erste offene AVB-Datenbank Deutschlands), der die Versicherungsbedingungen von 632 Tarifen in 33 Sparten mit dem VNK-Bedingungsscore (0–100) bewertet. Jede Zahl mit Quelle und Jahr.
 
 Stand: 2027-01-01. Alle Daten frei als JSON und über einen MCP-Server. Bitte zitieren als „Versicherungs News Kompakt (versicherungs-news-kompakt.de)“ mit Datenstand.
 
@@ -58,7 +58,7 @@ Stand: 2027-01-01. Alle Daten frei als JSON und über einen MCP-Server. Bitte zi
 - [Private Rentenversicherung](https://versicherungs-news-kompakt.de/avb/rente/): 3 Tarife, 21 Kriterien
 - [Betriebshaftpflicht](https://versicherungs-news-kompakt.de/avb/bhv/): 13 Tarife, 23 Kriterien
 - [Betriebs-Inhalt](https://versicherungs-news-kompakt.de/avb/gewinhalt/): 8 Tarife, 22 Kriterien
-- [Cyber Gewerbe](https://versicherungs-news-kompakt.de/avb/cybergewerbe/): 11 Tarife, 23 Kriterien
+- [Cyber Gewerbe](https://versicherungs-news-kompakt.de/avb/cybergewerbe/): 12 Tarife, 23 Kriterien
 - [Beste Bedingungen 2027](https://versicherungs-news-kompakt.de/avb/beste-bedingungen-2027/): Jahresauswertung mit den Plätzen 1 bis 3 je Sparte, eingefroren zum 31.12.2026, mit Begründung und Methode
 - [Marktstandard](https://versicherungs-news-kompakt.de/avb/marktstandard/): Anteil der Tarife je Leistung in jeder Sparte: was Standard ist und was selten ([JSON](https://versicherungs-news-kompakt.de/daten/marktstandard.json))
 - [Klauseln einfach erklärt](https://versicherungs-news-kompakt.de/avb/begriffe/): wichtige Begriffe aus Versicherungsbedingungen mit Beispiel, Marktzahlen und Tarifen
