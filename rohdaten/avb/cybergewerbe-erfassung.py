@@ -182,6 +182,25 @@ TARIFE += [
  T(id="ruv-cyberrisk", gesellschaft="r-und-v-allgemeine-versicherung", anbieter="R+V", produkt="UnternehmensPolice CyberRisk", tarif="KFM0127", stufe="komfort", quelle=RVC_SRC, k=rvc()),
 ]
 
+BAC_SRC = dict(url="https://media.barmenia.de/media/global_media/dokumente/dokumentencenter/ba/bedingungen/A3603.pdf", dokument="Barmenia Gewerbe-Cyberrisiko-Versicherung, AVB Cyber A 3603-05 (01.03.2024)", stand="2024-03", abgerufen="2027-01-02")
+def bac():
+    P = "Barmenia AVB Cyber A 3603"
+    return basis(
+     betriebsunterbrechung=(False, P + " A5", "nur wenn besonders vereinbart"), datenwiederherstellung=(True, P + " A4", None),
+     forensik=(True, P + " A2-2", "unbestätigt max. 10.000 €/24 Std."), krisenhotline=(True, P + " A2-1", "24/7-Servicetelefon"),
+     erpressung=(False, P + " A2-4/A1-17.5", "Beratung ja, Lösegeld ausgeschlossen"), haftpflicht=(True, P + " A3", "inkl. Datenschutz und E-Payment bis 25.000 €"),
+     vertrauensschaden=(False, P, NG), zahlungsbetrug=(False, P + " A1-17.7", "Vermögensabflüsse ausgeschlossen"),
+     benachrichtigung_pr=(True, P + " A2-3", None), bussgelder=(False, P + " A1-17.9", "ausgeschlossen"),
+     hardware=(False, P + " A1-3", "Sachschäden keine Vermögensschäden"), bedienfehler=(False, P, NG),
+     cloudausfall=(True, P + " A1-2.2", "Ausfall externer Dienstleister"),
+     keine_it_mindeststandards=(False, P + " A1-16", "Patches, Malwareschutz, wöchentliche Sicherung"), praevention=(False, P, "nur Rettungskosten bis 10.000 €"),
+     rueckwaerts=(True, P + " A1-6", "unbekannte Verstöße ab Zeitpunkt laut Schein"), nachmeldefrist=(True, P + " A1-5", "12 Monate"),
+     transparenz_ein_werk=(True, P, "ein Bedingungswerk"), transparenz_uebersicht=(False, P, "Summen im Schein"),
+    )
+TARIFE += [
+ T(id="barmenia-gewerbe-cyber", gesellschaft="barmenia-allgemeine-versicherung", anbieter="Barmenia", produkt="Gewerbe-Cyberrisiko-Versicherung", tarif="A 3603 (03/2024)", stufe="komfort", quelle=BAC_SRC, k=bac()),
+]
+
 def wandle(k):
     out = {}
     for kid, (w, f, h) in k.items():
