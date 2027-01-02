@@ -135,6 +135,24 @@ TARIFE += [
  T(id="alte-leipziger-betriebshaftpflicht-comfort", gesellschaft="alte-leipziger-versicherung", anbieter="Alte Leipziger", produkt="Gewerbliche Haftpflicht Tarif 1", tarif="comfort", stufe="premium", quelle=AL_SRC, k=al(True)),
 ]
 
+MB_SRC = dict(url="https://www.mecklenburgische.de/pdfs/produkte/vertragsinformationen/betriebshaftpflicht_vertragsinformationen.pdf", dokument="Mecklenburgische, Vertragsinformationen zur gewerblichen Haftpflicht-Versicherung 83-AHG-0126 (AHB 2024, BBR 10 D, Stand 01/2026)", stand="2026-01", abgerufen="2027-01-02")
+def mb(kf):
+    P = "Mecklenburgische BBR 10 D"
+    opt = "nur mit Vereinbarung (Grunddeckung)"
+    return basis(
+     mietsach_gebaeude=(True, P, "3 Mio. €" if kf else "300.000 €"), mietsach_beweglich=(kf, P, "50.000 €, SB 500 €" if kf else opt),
+     taetigkeitsschaeden=(True, P + " Ziff. IV Nr. 40", "auf fremden Grundstücken"), taetigkeit_summe=(3000000 if kf else 30000, P + " Ziff. IV Nr. 40", None),
+     schluesselverlust=(True, P, "3 Mio. €" if kf else "20.000 €"), abwasser=(True, P, "3 Mio. €" if kf else "300.000 €"),
+     umweltschaden=(kf, P, "Umweltschaden-Regress 3 Mio. €" if kf else opt), nachbesserung=(kf, P, "50.000 €" if kf else opt),
+     datenhaftpflicht=(True, P + " Ziff. IV Nr. 32/50", "Internet und Datenschutz je 100.000 €"), be_entladen=(True, P, "bis Versicherungssumme"),
+     subunternehmer=(True, P, "bis Versicherungssumme"), vorsorge=(True, P, "bis Versicherungssumme"),
+     transparenz_uebersicht=(True, P, "Leistungstabellen je Branche"), transparenz_ein_werk=(True, P, "ein Dokument mit AHB und BBR"),
+    )
+TARIFE += [
+ T(id="mecklenburgische-betriebshaftpflicht-grund", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Gewerbliche Haftpflicht", tarif="Grunddeckung", stufe="basis", quelle=MB_SRC, k=mb(False)),
+ T(id="mecklenburgische-betriebshaftpflicht-komfort", gesellschaft="mecklenburgische-versicherung", anbieter="Mecklenburgische", produkt="Gewerbliche Haftpflicht (Business-Kompakt-Police)", tarif="Komfortdeckung", stufe="komfort", quelle=MB_SRC, k=mb(True)),
+]
+
 def wandle(k):
     out = {}
     for kid, (w, f, h) in k.items():
